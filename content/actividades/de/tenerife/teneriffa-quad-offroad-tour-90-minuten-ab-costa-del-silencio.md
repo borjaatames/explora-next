@@ -21,6 +21,8 @@ proveedor: bokun
 bokunProductId: 1065155
 urlReserva: ''
 cancelacionGratuita: true
+precioPorGrupo: true
+precioPorVehiculo: true
 highlights:
 - "90 Minuten geführte Tour, komplett auf Erdpisten und Vulkangelände"
 - "Einzelquad für eine Person oder Doppelquad für zwei"
@@ -89,11 +91,11 @@ keywords:
 - "quad teneriffa süd offroad"
 - "quad tour costa del silencio"
 - "quad teneriffa 90 minuten mit abholung"
-imagen: /images/actividades/tenerife/quad-freedom-tours/quads-canon-volcanico-guia.webp
-imagenAlt: "Quad-Guide winkt beim Verlassen einer Vulkanschlucht, die Gruppe dahinter"
+imagen: /images/actividades/tenerife/quad-freedom-tours/quads-pista-tierra-polvo.webp
+imagenAlt: "Drei Quads wirbeln Staub auf einer Erdpiste auf"
 galeria:
-- src: /images/actividades/tenerife/quad-freedom-tours/quads-pista-tierra-polvo.webp
-  alt: "Drei Quads wirbeln Staub auf einer Erdpiste auf"
+- src: /images/actividades/tenerife/quad-freedom-tours/quads-canon-volcanico-guia.webp
+  alt: "Quad-Guide winkt beim Verlassen einer Vulkanschlucht, die Gruppe dahinter"
 - src: /images/actividades/tenerife/quad-freedom-tours/quad-doble-pista-tierra.webp
   alt: "Zwei Quads mit Fahrer und Beifahrer auf einer Erdpiste"
 - src: /images/actividades/tenerife/quad-freedom-tours/quads-polvo-dorado-atardecer.webp

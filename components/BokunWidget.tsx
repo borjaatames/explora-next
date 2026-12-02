@@ -51,6 +51,7 @@ type Props = {
   moneda?: string;
   /** true → "por grupo" (experiencias privadas); false → "por persona". */
   porGrupo?: boolean;
+  porVehiculo?: boolean;
   /** Nota media del proveedor (frontmatter `ratingProveedor`). */
   ratingProveedor?: number;
   /** Nº de opiniones (frontmatter `numeroOpiniones`). */
@@ -199,6 +200,7 @@ export default function BokunWidget({
   precioDesde,
   moneda,
   porGrupo,
+  porVehiculo,
   ratingProveedor,
   numeroOpiniones,
   minimoPersonas,
@@ -314,7 +316,7 @@ export default function BokunWidget({
             {formatoPrecio.format(precioDesde)}
           </p>
           <p className="text-xs text-piedra-500">
-            {textoUnidadBokun({ porGrupo: Boolean(porGrupo), minimoPersonas }, idioma)}
+            {textoUnidadBokun({ porGrupo: Boolean(porGrupo), porVehiculo, minimoPersonas }, idioma)}
           </p>
           {porGrupo && comparable.personasReferencia ? (
             <p className="mt-1 text-sm font-semibold text-piedra-800">

@@ -9,6 +9,8 @@ export type DatosPrecioBokun = {
   moneda?: string;
   /** true → precio por grupo (experiencias privadas con tarifa cerrada). */
   porGrupo: boolean;
+  /** true → el precio es por vehículo (quad, buggy…), no por persona ni por grupo. Solo cambia la etiqueta. */
+  porVehiculo?: boolean;
   /** Mínimo de personas por reserva cuando el precio es por persona. */
   minimoPersonas?: number;
 };
@@ -28,6 +30,7 @@ const TEXTOS: Record<
   {
     desde: string;
     porGrupo: string;
+    porVehiculo: string;
     porPersona: string;
     minimo: (n: number) => string;
     verFechas: string;
@@ -36,6 +39,7 @@ const TEXTOS: Record<
   es: {
     desde: "Desde",
     porGrupo: "por grupo",
+    porVehiculo: "por vehículo",
     porPersona: "por persona",
     minimo: (n) => `mínimo ${n}`,
     verFechas: "Ver fechas disponibles",
@@ -43,6 +47,7 @@ const TEXTOS: Record<
   en: {
     desde: "From",
     porGrupo: "per group",
+    porVehiculo: "per vehicle",
     porPersona: "per person",
     minimo: (n) => `min. ${n} people`,
     verFechas: "Check availability",
@@ -50,6 +55,7 @@ const TEXTOS: Record<
   de: {
     desde: "Ab",
     porGrupo: "pro Gruppe",
+    porVehiculo: "pro Fahrzeug",
     porPersona: "pro Person",
     minimo: (n) => `mind. ${n} Personen`,
     verFechas: "Verfügbare Termine ansehen",
@@ -57,6 +63,7 @@ const TEXTOS: Record<
   fr: {
     desde: "À partir de",
     porGrupo: "par groupe",
+    porVehiculo: "par véhicule",
     porPersona: "par personne",
     minimo: (n) => `min. ${n} personnes`,
     verFechas: "Voir les disponibilités",
@@ -64,6 +71,7 @@ const TEXTOS: Record<
   it: {
     desde: "Da",
     porGrupo: "a gruppo",
+    porVehiculo: "a veicolo",
     porPersona: "a persona",
     minimo: (n) => `min. ${n} persone`,
     verFechas: "Vedi le date disponibili",
@@ -71,6 +79,7 @@ const TEXTOS: Record<
   pt: {
     desde: "Desde",
     porGrupo: "por grupo",
+    porVehiculo: "por veículo",
     porPersona: "por pessoa",
     minimo: (n) => `mín. ${n} pessoas`,
     verFechas: "Ver datas disponíveis",
@@ -94,12 +103,18 @@ export function formatearPrecioBokun(
   }).format(precio);
 }
 
+/** Etiqueta de precio por vehículo en el idioma dado. */
+export function textoPorVehiculo(idioma: Idioma): string {
+  return TEXTOS[idioma].porVehiculo;
+}
+
 /** "por persona · mínimo 2" / "per person · min. 2 people" / "por grupo". */
 export function textoUnidadBokun(
-  datos: Pick<DatosPrecioBokun, "porGrupo" | "minimoPersonas">,
+  datos: Pick<DatosPrecioBokun, "porGrupo" | "porVehiculo" | "minimoPersonas">,
   idioma: Idioma
 ): string {
   const t = TEXTOS[idioma];
+  if (datos.porVehiculo) return t.porVehiculo;
   if (datos.porGrupo) return t.porGrupo;
   const minimo = datos.minimoPersonas;
   if (typeof minimo !== "number" || minimo < 2) return t.porPersona;

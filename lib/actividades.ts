@@ -191,6 +191,8 @@ export type ActividadFrontmatter = {
   privada?: boolean;
   /** El precio «desde» es por grupo, no por persona. */
   precioPorGrupo?: boolean;
+  /** El precio «desde» es por vehículo (quad, buggy). Va junto a precioPorGrupo y solo cambia la etiqueta. */
+  precioPorVehiculo?: boolean;
   /**
    * Privadas: total del grupo según cuántos sois (de los precios reales de
    * Bókun). Sirve para enseñar el precio por persona, que es como compara
@@ -676,6 +678,7 @@ function construirListItem(
     bokunPedirPersonas: fm.bokunPedirPersonas === true,
     privada: fm.privada === true,
     precioPorGrupo: fm.precioPorGrupo === true,
+    precioPorVehiculo: fm.precioPorVehiculo === true,
     preciosGrupo: leerPreciosGrupo(fm.preciosGrupo),
 
     highlights: fm.highlights || [],

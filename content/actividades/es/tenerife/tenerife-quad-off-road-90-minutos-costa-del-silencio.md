@@ -21,6 +21,8 @@ proveedor: bokun
 bokunProductId: 1065155
 urlReserva: ''
 cancelacionGratuita: true
+precioPorGrupo: true
+precioPorVehiculo: true
 highlights:
 - '90 minutos de ruta guiada, toda por pistas de tierra y terreno volcánico'
 - 'Quad individual para una persona o doble para dos'
@@ -87,11 +89,11 @@ keywords:
 - quad tenerife sur off road
 - ruta en quad costa del silencio
 - quad tenerife 90 minutos con recogida
-imagen: /images/actividades/tenerife/quad-freedom-tours/quads-canon-volcanico-guia.webp
-imagenAlt: "Guía en quad saludando al salir de un cañón volcánico, con el grupo detrás"
+imagen: /images/actividades/tenerife/quad-freedom-tours/quads-pista-tierra-polvo.webp
+imagenAlt: "Tres quads levantando polvo en una pista de tierra"
 galeria:
-- src: /images/actividades/tenerife/quad-freedom-tours/quads-pista-tierra-polvo.webp
-  alt: "Tres quads levantando polvo en una pista de tierra"
+- src: /images/actividades/tenerife/quad-freedom-tours/quads-canon-volcanico-guia.webp
+  alt: "Guía en quad saludando al salir de un cañón volcánico, con el grupo detrás"
 - src: /images/actividades/tenerife/quad-freedom-tours/quad-doble-pista-tierra.webp
   alt: "Dos quads con conductor y pasajero en una pista de tierra"
 - src: /images/actividades/tenerife/quad-freedom-tours/quads-polvo-dorado-atardecer.webp

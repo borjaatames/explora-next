@@ -21,6 +21,8 @@ proveedor: bokun
 bokunProductId: 1065155
 urlReserva: ''
 cancelacionGratuita: true
+precioPorGrupo: true
+precioPorVehiculo: true
 highlights:
 - "90 minuti di giro guidato, tutto su piste sterrate e terreno vulcanico"
 - "Quad singolo per una persona o doppio per due"
@@ -89,11 +91,11 @@ keywords:
 - "quad tenerife sud fuoristrada"
 - "giro in quad costa del silencio"
 - "quad tenerife 90 minuti con prelievo"
-imagen: /images/actividades/tenerife/quad-freedom-tours/quads-canon-volcanico-guia.webp
-imagenAlt: "Guida in quad che saluta all'uscita da un canyon vulcanico, con il gruppo dietro"
+imagen: /images/actividades/tenerife/quad-freedom-tours/quads-pista-tierra-polvo.webp
+imagenAlt: "Tre quad che sollevano polvere su una pista sterrata"
 galeria:
-- src: /images/actividades/tenerife/quad-freedom-tours/quads-pista-tierra-polvo.webp
-  alt: "Tre quad che sollevano polvere su una pista sterrata"
+- src: /images/actividades/tenerife/quad-freedom-tours/quads-canon-volcanico-guia.webp
+  alt: "Guida in quad che saluta all'uscita da un canyon vulcanico, con il gruppo dietro"
 - src: /images/actividades/tenerife/quad-freedom-tours/quad-doble-pista-tierra.webp
   alt: "Due quad con conducente e passeggero su una pista sterrata"
 - src: /images/actividades/tenerife/quad-freedom-tours/quads-polvo-dorado-atardecer.webp

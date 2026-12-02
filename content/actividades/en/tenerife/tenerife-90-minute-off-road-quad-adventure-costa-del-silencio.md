@@ -21,6 +21,8 @@ proveedor: bokun
 bokunProductId: 1065155
 urlReserva: ''
 cancelacionGratuita: true
+precioPorGrupo: true
+precioPorVehiculo: true
 highlights:
 - '90 minutes of guided riding, all on dirt tracks and volcanic terrain'
 - 'Single quad for one person or double quad for two'
@@ -86,11 +88,11 @@ keywords:
 - off road quad tenerife south
 - quad ride costa del silencio
 - 90 minute quad tenerife with pick-up
-imagen: /images/actividades/tenerife/quad-freedom-tours/quads-canon-volcanico-guia.webp
-imagenAlt: "Quad guide waving as he rides out of a volcanic canyon with the group behind"
+imagen: /images/actividades/tenerife/quad-freedom-tours/quads-pista-tierra-polvo.webp
+imagenAlt: "Three quads kicking up dust on a dirt track"
 galeria:
-- src: /images/actividades/tenerife/quad-freedom-tours/quads-pista-tierra-polvo.webp
-  alt: "Three quads kicking up dust on a dirt track"
+- src: /images/actividades/tenerife/quad-freedom-tours/quads-canon-volcanico-guia.webp
+  alt: "Quad guide waving as he rides out of a volcanic canyon with the group behind"
 - src: /images/actividades/tenerife/quad-freedom-tours/quad-doble-pista-tierra.webp
   alt: "Two quads with driver and passenger on a dirt track"
 - src: /images/actividades/tenerife/quad-freedom-tours/quads-polvo-dorado-atardecer.webp

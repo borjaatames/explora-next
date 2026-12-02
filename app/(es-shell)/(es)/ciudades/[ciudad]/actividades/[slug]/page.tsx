@@ -37,7 +37,7 @@ import ResenasClientes from "@/components/ficha/ResenasClientes";
 import { datosTripadvisorBokun, fuenteResenasGyg } from "@/lib/tripadvisor";
 import SeccionMovil from "@/components/ficha/SeccionMovil";
 import StickyReservaBokun from "@/components/ficha/StickyReservaBokun";
-import { ANCLA_RESERVA } from "@/lib/reservaBokun";
+import { ANCLA_RESERVA, textoPorVehiculo } from "@/lib/reservaBokun";
 import SelloProveedor from "@/components/SelloProveedor";
 import DetallesPracticos from "@/components/DetallesPracticos";
 import InformacionImportante from "@/components/InformacionImportante";
@@ -238,9 +238,11 @@ export default async function ActividadPage({ params }: Props) {
 
 
   const tourWidget = tourWidgetGyg(actividad.proveedor, actividad.urlReserva);
-  const etiquetaPrecio = actividad.precioPorGrupo
-    ? dict.actividades.porGrupo
-    : dict.actividades.porPersona;
+  const etiquetaPrecio = actividad.precioPorVehiculo
+    ? textoPorVehiculo("es")
+    : actividad.precioPorGrupo
+      ? dict.actividades.porGrupo
+      : dict.actividades.porPersona;
   const precioWidget = (
     <PrecioDestacado
       textoDesde={dict.actividades.desde}
@@ -458,6 +460,7 @@ export default async function ActividadPage({ params }: Props) {
             precioDesde={actividad.precioDesde}
             moneda={actividad.moneda}
             porGrupo={actividad.precioPorGrupo === true}
+            porVehiculo={actividad.precioPorVehiculo === true}
             minimoPersonas={actividad.minimoPersonas}
             preciosGrupo={actividad.preciosGrupo}
           />
@@ -560,6 +563,7 @@ export default async function ActividadPage({ params }: Props) {
                     precioDesde={actividad.precioDesde}
                     moneda={actividad.moneda}
                     porGrupo={actividad.precioPorGrupo === true}
+                    porVehiculo={actividad.precioPorVehiculo === true}
                     ratingProveedor={actividad.ratingProveedor}
                     numeroOpiniones={actividad.numeroOpiniones}
                     minimoPersonas={actividad.minimoPersonas}
@@ -808,6 +812,7 @@ export default async function ActividadPage({ params }: Props) {
           precioDesde={actividad.precioDesde}
           moneda={actividad.moneda}
           porGrupo={actividad.precioPorGrupo === true}
+          porVehiculo={actividad.precioPorVehiculo === true}
           minimoPersonas={actividad.minimoPersonas}
         />
       )}

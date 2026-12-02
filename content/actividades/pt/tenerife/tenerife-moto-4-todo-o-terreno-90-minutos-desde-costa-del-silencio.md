@@ -21,6 +21,8 @@ proveedor: bokun
 bokunProductId: 1065155
 urlReserva: ''
 cancelacionGratuita: true
+precioPorGrupo: true
+precioPorVehiculo: true
 highlights:
 - "90 minutos de passeio guiado, todo por pistas de terra e terreno vulcânico"
 - "Moto 4 individual para uma pessoa ou dupla para duas"
@@ -89,11 +91,11 @@ keywords:
 - "moto 4 tenerife sul todo o terreno"
 - "passeio de moto 4 costa del silencio"
 - "moto 4 tenerife 90 minutos com recolha"
-imagen: /images/actividades/tenerife/quad-freedom-tours/quads-canon-volcanico-guia.webp
-imagenAlt: "Guia de moto 4 a acenar à saída de um desfiladeiro vulcânico, com o grupo atrás"
+imagen: /images/actividades/tenerife/quad-freedom-tours/quads-pista-tierra-polvo.webp
+imagenAlt: "Três motos 4 a levantar pó numa pista de terra"
 galeria:
-- src: /images/actividades/tenerife/quad-freedom-tours/quads-pista-tierra-polvo.webp
-  alt: "Três motos 4 a levantar pó numa pista de terra"
+- src: /images/actividades/tenerife/quad-freedom-tours/quads-canon-volcanico-guia.webp
+  alt: "Guia de moto 4 a acenar à saída de um desfiladeiro vulcânico, com o grupo atrás"
 - src: /images/actividades/tenerife/quad-freedom-tours/quad-doble-pista-tierra.webp
   alt: "Duas motos 4 com condutor e passageiro numa pista de terra"
 - src: /images/actividades/tenerife/quad-freedom-tours/quads-polvo-dorado-atardecer.webp
