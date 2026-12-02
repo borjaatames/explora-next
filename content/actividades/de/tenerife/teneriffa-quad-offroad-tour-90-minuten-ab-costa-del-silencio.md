@@ -91,15 +91,29 @@ keywords:
 - "quad teneriffa süd offroad"
 - "quad tour costa del silencio"
 - "quad teneriffa 90 minuten mit abholung"
-imagen: /images/actividades/tenerife/quad-freedom-tours/quads-pista-tierra-polvo.webp
-imagenAlt: "Drei Quads wirbeln Staub auf einer Erdpiste auf"
+imagen: /images/actividades/tenerife/quad-freedom-tours/quads-fila-pista-paisaje-abierto.webp
+imagenAlt: "Vier Quads hintereinander auf einer Erdpiste in offener Vulkanlandschaft"
 galeria:
+- src: /images/actividades/tenerife/quad-freedom-tours/quads-grupo-bajo-roca.webp
+  alt: "Quad-Gruppe hält am Fuß einer Felswand"
 - src: /images/actividades/tenerife/quad-freedom-tours/quads-canon-volcanico-guia.webp
   alt: "Quad-Guide winkt beim Verlassen einer Vulkanschlucht, die Gruppe dahinter"
-- src: /images/actividades/tenerife/quad-freedom-tours/quad-doble-pista-tierra.webp
-  alt: "Zwei Quads mit Fahrer und Beifahrer auf einer Erdpiste"
 - src: /images/actividades/tenerife/quad-freedom-tours/quads-polvo-dorado-atardecer.webp
   alt: "Quads im goldenen Staub bei Sonnenuntergang"
+- src: /images/actividades/tenerife/quad-freedom-tours/quad-doble-pista-tierra.webp
+  alt: "Zwei Quads mit Fahrer und Beifahrer auf einer Erdpiste"
+- src: /images/actividades/tenerife/quad-freedom-tours/quads-lejos-mar-al-fondo.webp
+  alt: "Quads in der Ferne auf einer Piste, dahinter das Meer"
+- src: /images/actividades/tenerife/quad-freedom-tours/quads-fila-de-frente.webp
+  alt: "Quads in einer Reihe auf einer Erdpiste bergab"
+- src: /images/actividades/tenerife/quad-freedom-tours/quad-de-frente-hierba-seca.webp
+  alt: "Quad von vorn im trockenen Gras, weitere dahinter"
+- src: /images/actividades/tenerife/quad-freedom-tours/quads-fila-ladera-volcanica.webp
+  alt: "Reihe von Quads an einem Vulkanhang"
+- src: /images/actividades/tenerife/quad-freedom-tours/quads-entre-hierba-dorada.webp
+  alt: "Quad mit Fahrer und Beifahrer im goldenen Gras"
+- src: /images/actividades/tenerife/quad-freedom-tours/quads-pista-tierra-polvo.webp
+  alt: "Drei Quads wirbeln Staub auf einer Erdpiste auf"
 - src: /images/actividades/tenerife/quad-freedom-tours/quads-pared-roca-volcanica.webp
   alt: "Quad-Gruppe am Fuß einer vulkanischen Felswand"
 - src: /images/actividades/tenerife/quad-freedom-tours/guia-quad-pista-polvo.webp

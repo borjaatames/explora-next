@@ -88,15 +88,29 @@ keywords:
 - off road quad tenerife south
 - quad ride costa del silencio
 - 90 minute quad tenerife with pick-up
-imagen: /images/actividades/tenerife/quad-freedom-tours/quads-pista-tierra-polvo.webp
-imagenAlt: "Three quads kicking up dust on a dirt track"
+imagen: /images/actividades/tenerife/quad-freedom-tours/quads-fila-pista-paisaje-abierto.webp
+imagenAlt: "Four quads in a line on a dirt track in open volcanic scenery"
 galeria:
+- src: /images/actividades/tenerife/quad-freedom-tours/quads-grupo-bajo-roca.webp
+  alt: "Group of quads stopped at the foot of a rock wall"
 - src: /images/actividades/tenerife/quad-freedom-tours/quads-canon-volcanico-guia.webp
   alt: "Quad guide waving as he rides out of a volcanic canyon with the group behind"
-- src: /images/actividades/tenerife/quad-freedom-tours/quad-doble-pista-tierra.webp
-  alt: "Two quads with driver and passenger on a dirt track"
 - src: /images/actividades/tenerife/quad-freedom-tours/quads-polvo-dorado-atardecer.webp
   alt: "Quads raising golden dust at sunset"
+- src: /images/actividades/tenerife/quad-freedom-tours/quad-doble-pista-tierra.webp
+  alt: "Two quads with driver and passenger on a dirt track"
+- src: /images/actividades/tenerife/quad-freedom-tours/quads-lejos-mar-al-fondo.webp
+  alt: "Quads in the distance on a track with the sea behind"
+- src: /images/actividades/tenerife/quad-freedom-tours/quads-fila-de-frente.webp
+  alt: "Quads in a line riding down a dirt track"
+- src: /images/actividades/tenerife/quad-freedom-tours/quad-de-frente-hierba-seca.webp
+  alt: "Quad head-on through dry grass with others behind"
+- src: /images/actividades/tenerife/quad-freedom-tours/quads-fila-ladera-volcanica.webp
+  alt: "Line of quads beside a volcanic slope"
+- src: /images/actividades/tenerife/quad-freedom-tours/quads-entre-hierba-dorada.webp
+  alt: "Quad with driver and passenger in golden grass"
+- src: /images/actividades/tenerife/quad-freedom-tours/quads-pista-tierra-polvo.webp
+  alt: "Three quads kicking up dust on a dirt track"
 - src: /images/actividades/tenerife/quad-freedom-tours/quads-pared-roca-volcanica.webp
   alt: "Group of quads at the foot of a volcanic rock wall"
 - src: /images/actividades/tenerife/quad-freedom-tours/guia-quad-pista-polvo.webp

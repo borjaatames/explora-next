@@ -91,15 +91,29 @@ keywords:
 - "moto 4 tenerife sul todo o terreno"
 - "passeio de moto 4 costa del silencio"
 - "moto 4 tenerife 90 minutos com recolha"
-imagen: /images/actividades/tenerife/quad-freedom-tours/quads-pista-tierra-polvo.webp
-imagenAlt: "Três motos 4 a levantar pó numa pista de terra"
+imagen: /images/actividades/tenerife/quad-freedom-tours/quads-fila-pista-paisaje-abierto.webp
+imagenAlt: "Quatro motos 4 em fila numa pista de terra, na paisagem vulcânica aberta"
 galeria:
+- src: /images/actividades/tenerife/quad-freedom-tours/quads-grupo-bajo-roca.webp
+  alt: "Grupo de motos 4 parado junto a uma parede de rocha"
 - src: /images/actividades/tenerife/quad-freedom-tours/quads-canon-volcanico-guia.webp
   alt: "Guia de moto 4 a acenar à saída de um desfiladeiro vulcânico, com o grupo atrás"
-- src: /images/actividades/tenerife/quad-freedom-tours/quad-doble-pista-tierra.webp
-  alt: "Duas motos 4 com condutor e passageiro numa pista de terra"
 - src: /images/actividades/tenerife/quad-freedom-tours/quads-polvo-dorado-atardecer.webp
   alt: "Motos 4 a levantar pó dourado ao pôr do sol"
+- src: /images/actividades/tenerife/quad-freedom-tours/quad-doble-pista-tierra.webp
+  alt: "Duas motos 4 com condutor e passageiro numa pista de terra"
+- src: /images/actividades/tenerife/quad-freedom-tours/quads-lejos-mar-al-fondo.webp
+  alt: "Motos 4 ao longe numa pista, com o mar ao fundo"
+- src: /images/actividades/tenerife/quad-freedom-tours/quads-fila-de-frente.webp
+  alt: "Motos 4 em fila a descer uma pista de terra"
+- src: /images/actividades/tenerife/quad-freedom-tours/quad-de-frente-hierba-seca.webp
+  alt: "Moto 4 de frente no meio da erva seca, com outras atrás"
+- src: /images/actividades/tenerife/quad-freedom-tours/quads-fila-ladera-volcanica.webp
+  alt: "Fila de motos 4 junto a uma encosta vulcânica"
+- src: /images/actividades/tenerife/quad-freedom-tours/quads-entre-hierba-dorada.webp
+  alt: "Moto 4 com condutor e passageiro no meio da erva dourada"
+- src: /images/actividades/tenerife/quad-freedom-tours/quads-pista-tierra-polvo.webp
+  alt: "Três motos 4 a levantar pó numa pista de terra"
 - src: /images/actividades/tenerife/quad-freedom-tours/quads-pared-roca-volcanica.webp
   alt: "Grupo de motos 4 junto a uma parede de rocha vulcânica"
 - src: /images/actividades/tenerife/quad-freedom-tours/guia-quad-pista-polvo.webp

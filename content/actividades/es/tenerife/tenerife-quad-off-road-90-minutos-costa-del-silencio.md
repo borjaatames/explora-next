@@ -89,15 +89,29 @@ keywords:
 - quad tenerife sur off road
 - ruta en quad costa del silencio
 - quad tenerife 90 minutos con recogida
-imagen: /images/actividades/tenerife/quad-freedom-tours/quads-pista-tierra-polvo.webp
-imagenAlt: "Tres quads levantando polvo en una pista de tierra"
+imagen: /images/actividades/tenerife/quad-freedom-tours/quads-fila-pista-paisaje-abierto.webp
+imagenAlt: "Cuatro quads en fila por una pista de tierra, con el paisaje volcánico abierto"
 galeria:
+- src: /images/actividades/tenerife/quad-freedom-tours/quads-grupo-bajo-roca.webp
+  alt: "Grupo de quads parado al pie de una pared de roca"
 - src: /images/actividades/tenerife/quad-freedom-tours/quads-canon-volcanico-guia.webp
   alt: "Guía en quad saludando al salir de un cañón volcánico, con el grupo detrás"
-- src: /images/actividades/tenerife/quad-freedom-tours/quad-doble-pista-tierra.webp
-  alt: "Dos quads con conductor y pasajero en una pista de tierra"
 - src: /images/actividades/tenerife/quad-freedom-tours/quads-polvo-dorado-atardecer.webp
   alt: "Quads levantando polvo dorado al atardecer"
+- src: /images/actividades/tenerife/quad-freedom-tours/quad-doble-pista-tierra.webp
+  alt: "Dos quads con conductor y pasajero en una pista de tierra"
+- src: /images/actividades/tenerife/quad-freedom-tours/quads-lejos-mar-al-fondo.webp
+  alt: "Quads a lo lejos por una pista, con el mar al fondo"
+- src: /images/actividades/tenerife/quad-freedom-tours/quads-fila-de-frente.webp
+  alt: "Quads en fila bajando por una pista de tierra"
+- src: /images/actividades/tenerife/quad-freedom-tours/quad-de-frente-hierba-seca.webp
+  alt: "Quad de frente entre hierba seca, con otros detrás"
+- src: /images/actividades/tenerife/quad-freedom-tours/quads-fila-ladera-volcanica.webp
+  alt: "Fila de quads junto a una ladera volcánica"
+- src: /images/actividades/tenerife/quad-freedom-tours/quads-entre-hierba-dorada.webp
+  alt: "Quad con conductor y pasajero entre hierba dorada"
+- src: /images/actividades/tenerife/quad-freedom-tours/quads-pista-tierra-polvo.webp
+  alt: "Tres quads levantando polvo en una pista de tierra"
 - src: /images/actividades/tenerife/quad-freedom-tours/quads-pared-roca-volcanica.webp
   alt: "Grupo de quads al pie de una pared de roca volcánica"
 - src: /images/actividades/tenerife/quad-freedom-tours/guia-quad-pista-polvo.webp
