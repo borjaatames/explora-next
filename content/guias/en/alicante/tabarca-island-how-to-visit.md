@@ -27,7 +27,6 @@ slugs:
 respuestaCorta: 'To visit Tabarca, take the boat from **Alicante port** (about 1 hour; return **from €25**) or the shorter ferry from **Santa Pola** (about 30 minutes; **from €9**). Plan 4–5 hours on the island for the walled village, a swim with snorkel in the marine reserve and a caldero lunch, and check the last boat back before you go.'
 reservasArriba: true
 actividades:
-  - ferry-santa-pola-tabarca
   - barco-alicante-isla-tabarca-ida-vuelta
   - snorkel-tabarca-reserva-marina
 opciones:

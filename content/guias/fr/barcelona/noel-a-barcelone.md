@@ -46,7 +46,6 @@ actividades:
   - tablao-flamenco-cordobes-cena-show-las-ramblas
   - barcelona-tour-privado-familias-churros-juegos
   - sagrada-familia-visita-guiada-guia-oficial
-  - casa-batllo-visita-nocturna-copa-cava-bienvenida
   - palau-dalmases-flamenco-show-palacio-siglo-xvii
   - montserrat-medio-dia-grupo-pequeno
 ---

@@ -44,7 +44,6 @@ imagen_portada: "/images/guias/roque-nublo-como-subir.jpg"
 imagen_alt: "Roque Nublo on the summit of Gran Canaria"
 ---
 
-
 **Roque Nublo is the symbol of Gran Canaria**: a basalt monolith of around 80 metres whose top stands at 1,813 metres. Walking up to its base is one of the prettiest and easiest hikes in the Canaries, and on clear days it rewards you with Tenerife's Teide floating above the sea of clouds. Since 2025 the visit works differently: **you need a booking during the day and you can no longer park at the trailhead.**
 
 ## Book the essentials

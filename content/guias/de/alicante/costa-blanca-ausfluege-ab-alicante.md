@@ -35,7 +35,6 @@ actividades:
   - tour-vino-bodega-alicante-4-catas
   - terra-mitica-benidorm-entrada
   - mundomar-benidorm-entrada
-  - ferry-santa-pola-tabarca
   - huerto-del-cura-elche-entrada
   - granadella-kayak-esnorquel-javea
 ---

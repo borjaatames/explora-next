@@ -42,8 +42,6 @@ actividades:
   - cuevas-del-drach-concierto-barca-desde-palma
   - avistamiento-delfines-alcudia
   - forestal-park-mallorca-aventura
-  - western-water-park-magaluf-entrada
-  - marineland-mallorca-entrada
   - barco-soller-sa-calobra
 ---
 

@@ -173,8 +173,6 @@ Teurer als die anderen Viertel dieser Liste, aber mit ernsthaftem Niveau, wenn d
 4. **Bei Malacatín oder Casa Lucio am Wochenende nicht reservieren.** Es sind kleine Lokale mit hoher Nachfrage; ohne Reservierung kann die Wartezeit lang sein.
 5. **Bei Casa Labra Schinken-Croquetas bestellen.** Dort ist Kabeljau die Spezialität — für Schinken lieber zu Casa Julio.
 
-[actividad: aventura-vino-tapas-la-latina]
-
 ## Häufig gestellte Fragen
 
 **Welche ist die originale Bravas-Bar in Madrid?**

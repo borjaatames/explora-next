@@ -95,8 +95,6 @@ Se hai tempo solo per sette tappe a Madrid, questa è la lista breve: **Las Brav
 4. Non prenotare da Malacatín o Casa Lucio nel fine settimana.
 5. Ordinare crocchette di jamón da Casa Labra: lì, baccalà.
 
-[actividad: aventura-vino-tapas-la-latina]
-
 ## Domande frequenti
 
 **Qual è il bar delle bravas originale?** Las Bravas, vicino a Sol, con la salsa registrata dal 1959.

@@ -95,8 +95,6 @@ Si vous n'avez le temps que pour sept arrêts à Madrid, voici la liste courte :
 4. Ne pas réserver à Malacatín ou chez Casa Lucio le week-end.
 5. Commander des croquetas au jambon chez Casa Labra : là-bas, c'est la morue.
 
-[actividad: aventura-vino-tapas-la-latina]
-
 ## Questions fréquentes
 
 **Quel est le bar de bravas d'origine ?** Las Bravas, près de Sol, avec sa sauce déposée depuis 1959.

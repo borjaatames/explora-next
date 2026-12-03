@@ -29,7 +29,6 @@ slugs:
 reservasArriba: true
 respuestaCorta: 'Siviglia è **pianeggiante e compatta** (dall''Alcázar a Plaza de España ci sono 10 minuti a piedi), quindi funziona benissimo con i bambini se segui una regola: **monumenti al mattino**, acqua o parco nel pomeriggio e tutto ciò che ha coda, comprato prima. Con il caldo, **Isla Mágica** (4-11 anni, da 27 €) o l''**Acquario** (18 € adulti, 13 € bambini dai 4 ai 14 anni).'
 actividades:
-  - isla-magica-sevilla-entrada
   - acuario-sevilla-entrada
   - tuk-tuk-privado-sevilla
   - tuk-tuk-privado-sevilla-2-horas

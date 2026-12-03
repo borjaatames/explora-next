@@ -41,7 +41,6 @@ reservasArriba: true
 respuestaCorta: 'Von Girona aus erreichst du das **Dalí-Theatermuseum in Figueres** in 15 Minuten mit dem AVE (30–35 mit dem Regionalzug), **Besalú** in 45 Minuten mit dem Auto und **Cadaqués** in 1 Std. 15 Min. Ohne Auto ist es am bequemsten, mit dem Zug nach Figueres zu fahren und die Führung durch das Dalí-Theatermuseum zu machen (ab 31 €), oder einen Ausflug per Boot zu wählen, etwa Roses–Cadaqués um das Cap de Creus (ab 27 €).'
 actividades:
   - costa-brava-kayak-esnorquel-cuevas-sagaro
-  - roses-cadaques-barco-cap-de-creus
   - islas-medes-barco-cuevas-estartit
   - teatro-museo-dali-figueres-visita-guiada
   - girona-figueres-dali-cadaques-desde-barcelona

@@ -41,7 +41,6 @@ actividades:
   - cordoba-en-tren-excursion-privada-desde-sevilla
   - ronda-excursion-privada-desde-sevilla-con-o-sin-guia
   - pueblos-blancos-ronda-excursion-dia-desde-sevilla
-  - cordoba-excursion-premium-grupo-pequeno-ave-desde-sevilla
   - cadiz-jerez-excursion-privada-desde-sevilla-bodega
   - gibraltar-excursion-privada-desde-sevilla
   - cadiz-jerez-frontera-excursion-dia-desde-sevilla

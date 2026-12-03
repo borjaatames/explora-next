@@ -24,11 +24,9 @@ slugs:
   pt: o-que-ver-em-ibiza
 reservasArriba: true
 actividades:
-  - ruta-calas-ibiza-todo-incluido-paddle-esnorquel
   - crucero-es-vedra-sant-antoni
   - ferry-ida-vuelta-ibiza-formentera
   - fiesta-en-barco-ibiza-dj-sant-antoni
-  - crucero-calas-ibiza-paddle-surf-barra-libre
   - barco-atardecer-ibiza-bebidas-bano
 imagen_portada: "/images/guias/que-ver-en-ibiza.jpg"
 imagen_alt: "Dalt Vila, die Altstadt von Ibiza"

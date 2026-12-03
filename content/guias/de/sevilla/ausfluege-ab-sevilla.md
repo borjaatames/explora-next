@@ -36,7 +36,6 @@ opciones:
     etiqueta: "Am günstigsten"
 actividades:
   - pueblos-blancos-ronda-excursion-dia-desde-sevilla
-  - cordoba-excursion-premium-grupo-pequeno-ave-desde-sevilla
   - cadiz-jerez-frontera-excursion-dia-desde-sevilla
   - italica-ruinas-romanas-monasterio-desde-sevilla
   - cordoba-excursion-dia-completo-mezquita-desde-sevilla

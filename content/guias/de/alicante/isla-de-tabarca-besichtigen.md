@@ -28,7 +28,6 @@ slugs:
   it: isola-di-tabarca-come-visitarla
   pt: ilha-de-tabarca-como-visitar
 actividades:
-  - ferry-santa-pola-tabarca
   - barco-alicante-isla-tabarca-ida-vuelta
   - snorkel-tabarca-reserva-marina
 opciones:

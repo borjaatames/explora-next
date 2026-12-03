@@ -51,7 +51,6 @@ actividades:
   - cuevas-nerja-frigiliana-desde-malaga
 ---
 
-
 ## The season at a glance
 
 | What | Where | When (2026-27) | Price |

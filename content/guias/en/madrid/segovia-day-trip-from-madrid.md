@@ -49,7 +49,6 @@ faq:
     respuesta: 'At weekends and on Spanish public holidays, yes, especially at the classic roast houses near the aqueduct and the Plaza Mayor. On weekdays you can usually walk in at 2 pm. One portion of suckling pig is for one person.'
 ---
 
-
 Segovia is the easiest day trip from Madrid. It's half an hour by train, the old town runs in a straight line, and it has three sights you won't see anywhere else: a **Roman aqueduct** standing in the middle of town, a **Gothic cathedral** (the last big one built in Spain), and an **Alcázar** that looks like a drawing. It all fits into one day, with a long Castilian lunch in the middle, which locals treat as part of the visit. Here is how we would plan it.
 
 ## When to go

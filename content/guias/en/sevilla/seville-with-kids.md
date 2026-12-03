@@ -28,7 +28,6 @@ slugs:
 reservasArriba: true
 respuestaCorta: 'Seville is **flat and compact** (the Alcázar to Plaza de España is a 10-minute walk), so it works very well with kids if you follow one rule: **monuments in the morning**, water or a park in the afternoon, and anything with a queue booked in advance. In the heat, **Isla Mágica** (ages 4–11, from €27) or the **Aquarium** (€18 adults, €13 children aged 4–14).'
 actividades:
-  - isla-magica-sevilla-entrada
   - acuario-sevilla-entrada
   - tuk-tuk-privado-sevilla
   - tuk-tuk-privado-sevilla-2-horas

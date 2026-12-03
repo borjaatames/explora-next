@@ -95,8 +95,6 @@ Si solo tienes tiempo para siete paradas en Madrid, esta es la lista corta: **La
 4. No reservar en Malacatín o Casa Lucio el fin de semana.
 5. Pedir croquetas de jamón en Casa Labra: allí, bacalao.
 
-[actividad: aventura-vino-tapas-la-latina]
-
 ## Preguntas frecuentes
 
 **¿Cuál es el bar de bravas original?** Las Bravas, junto a Sol, con la salsa registrada desde 1959.

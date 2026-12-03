@@ -50,7 +50,6 @@ imagen_portada: "/images/guias/que-ver-en-tenerife.jpg"
 imagen_alt: "Roques de García in Teide National Park"
 ---
 
-
 **Tenerife is the most complete of the Canary Islands.** It has Spain's highest peak, a World Heritage colonial city, laurel forests, cliffs hundreds of metres high and whales living off its coast all year. The typical mistake is staying in Costa Adeje and treating Teide as a quick stop: the island offers far more.
 
 ## Book the essentials

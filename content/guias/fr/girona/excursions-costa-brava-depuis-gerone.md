@@ -38,7 +38,6 @@ reservasArriba: true
 respuestaCorta: "Depuis Gérone, le **Théâtre-Musée Dalí de Figueres** est à 15 minutes en train à grande vitesse, **Besalú** à 45 minutes en voiture et **Cadaqués** à 1 h 15. Sans voiture, le plus simple est le train jusqu'à Figueres et une visite guidée du Théâtre-Musée Dalí (à partir de 31 €), ou une sortie en bateau, comme Roses–Cadaqués autour du cap de Creus (à partir de 27 €)."
 actividades:
   - costa-brava-kayak-esnorquel-cuevas-sagaro
-  - roses-cadaques-barco-cap-de-creus
   - islas-medes-barco-cuevas-estartit
   - teatro-museo-dali-figueres-visita-guiada
   - girona-figueres-dali-cadaques-desde-barcelona

@@ -95,8 +95,6 @@ Se só tiver tempo para sete paragens em Madrid, esta é a lista curta: **Las Br
 4. Não reservar no Malacatín ou na Casa Lucio ao fim de semana.
 5. Pedir croquetes de presunto na Casa Labra: lá, bacalhau.
 
-[actividad: aventura-vino-tapas-la-latina]
-
 ## Perguntas frequentes
 
 **Qual é o bar de bravas original?** Las Bravas, junto a Sol, com o molho registado desde 1959.

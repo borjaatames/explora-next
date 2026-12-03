@@ -27,7 +27,6 @@ slugs:
   pt: ilha-de-tabarca-como-visitar
 reservasArriba: true
 actividades:
-  - ferry-santa-pola-tabarca
   - barco-alicante-isla-tabarca-ida-vuelta
   - snorkel-tabarca-reserva-marina
 opciones:
