@@ -1,11 +1,11 @@
 ---
 titulo: "Navidad en Sevilla 2026: luces, mapping de San Francisco, belenes y Cabalgata"
-descripcion: "Navidad en Sevilla 2026: mapping de San Francisco (18:30-23:00), Feria del Belén, mercadillos, dulces de convento, zambombas, Cabalgata y festivos."
+descripcion: "Navidad en Sevilla 2026: mapping de San Francisco (18:30-22:15), Feria del Belén, mercadillos, dulces de convento, zambombas, Cabalgata y festivos."
 categoria: "sevilla"
 slug: "navidad-sevilla"
 fecha: "2026-05-14"
-fecha_actualizacion: "2026-11-27"
-datosComprobados: "2026-11-01"
+fecha_actualizacion: "2026-12-03"
+datosComprobados: "2026-12-03"
 autor: Borja
 publicada: true
 destacada: false
@@ -28,12 +28,12 @@ slugs:
   it: natale-a-siviglia
   pt: natal-em-sevilha
 reservasArriba: true
-respuestaCorta: 'Las luces se encienden a **finales de noviembre** (el 29 en 2025) en unas **300 calles**, y desde ese día la fachada del Ayuntamiento acoge un **mapping gratuito en la Plaza de San Francisco**, con pases de **18:30 a 23:00**. Lo imprescindible: la **Feria del Belén** junto a la Catedral, los **dulces de convento**, una **zambomba** y la **Cabalgata del Ateneo** el 5 de enero por la tarde. El **Alcázar cierra el 25 de diciembre y el 1 y el 6 de enero**.'
+respuestaCorta: 'Las luces se encendieron el **27 de noviembre de 2026** en **316 calles y plazas** y siguen hasta el 5 de enero, y desde ese día la fachada del Ayuntamiento acoge un **mapping gratuito en la Plaza de San Francisco**, con **seis pases diarios entre las 18:30 y las 22:15**. Lo imprescindible: la **Feria del Belén** junto a la Catedral, los **dulces de convento**, una **zambomba** y la **Cabalgata del Ateneo** el 5 de enero por la tarde. El **Alcázar cierra el 25 de diciembre y el 1 y el 6 de enero**.'
 faq:
   - pregunta: "¿Cuándo se encienden las luces de Navidad en Sevilla en 2026?"
-    respuesta: "El Ayuntamiento aún no ha publicado la fecha de 2026. En 2025 el alumbrado se inauguró el sábado 29 de noviembre a las 18:30, con unas 300 calles iluminadas con motivos navideños como la Avenida de la Constitución, Tetuán, Reyes Católicos o San Pablo."
+    respuesta: "Se encendieron el viernes 27 de noviembre de 2026, con un acto a las 17:30 en la Avenida de la Constitución. Son más de 9,2 millones de LED en 316 calles y plazas de todos los barrios, encendidos cada día de 18:30 a 1:00 hasta el 5 de enero; en Nochevieja, hasta las 8:00 del día 1."
   - pregunta: "¿A qué hora es el espectáculo de luces de la Plaza de San Francisco?"
-    respuesta: "En la edición 2025 el mapping «Acordes de Sevilla» se proyectaba sobre la fachada del Ayuntamiento cada día de 18:30 a 23:00, con pases de unos 14 minutos, y alargaba el horario hasta medianoche en noches señaladas. Es gratis y sin reserva: los primeros pases son los más tranquilos."
+    respuesta: "En 2026-27 el mapping, sobre la historia del propio Ayuntamiento, se proyecta en su fachada desde el 28 de noviembre con seis pases diarios de unos 15 minutos entre las 18:30 y las 22:15. Es gratis y sin reserva: los primeros pases son los más tranquilos."
   - pregunta: "¿Abre el Real Alcázar en Navidad?"
     respuesta: "Cierra el 25 de diciembre, el 1 de enero y el 6 de enero, y el 24 y el 31 de diciembre tiene horario reducido. El resto del invierno abre de 9:30 a 17:00, con última entrada una hora antes. Por la noche, sus jardines acogen el espectáculo de luz Naturaleza Encendida, con entrada aparte."
   - pregunta: "¿A qué hora es la Cabalgata de Reyes de Sevilla?"
@@ -52,10 +52,10 @@ actividades:
 ---
 ## El calendario de un vistazo
 
-| Qué | Dónde | Cuándo (edición 2025) | Precio |
+| Qué | Dónde | Cuándo | Precio |
 | --- | --- | --- | --- |
-| Encendido del alumbrado | Centro y barrios, unas 300 calles | 29 de noviembre, 18:30 | Gratis |
-| Mapping «Acordes de Sevilla» | Plaza de San Francisco, fachada del Ayuntamiento | Desde el 29 de noviembre, de 18:30 a 23:00 | Gratis |
+| Encendido del alumbrado | Centro y barrios, 316 calles y plazas | 27 de noviembre de 2026 (ya celebrado); luces de 18:30 a 1:00 hasta el 5 de enero | Gratis |
+| Mapping navideño | Plaza de San Francisco, fachada del Ayuntamiento | Desde el 28 de noviembre, seis pases entre las 18:30 y las 22:15 | Gratis |
 | Feria del Belén | Entre la Catedral y el Archivo de Indias | 8 de noviembre – 23 de diciembre | Gratis |
 | Belén del Ayuntamiento | Arquillo del Ayuntamiento | Todo el día | Gratis |
 | Setalandia | Plaza de la Encarnación (Setas) | 25 de noviembre – 5 de enero (cierra 24 y 31) | Gratis |
@@ -67,13 +67,13 @@ actividades:
 | Campanadas | Plaza Nueva | 31 de diciembre | Gratis |
 | Cabalgata del Ateneo | Centro y Triana | 5 de enero, por la tarde | Gratis |
 
-Son fechas de la edición 2025-26: el Ayuntamiento publica el programa de 2026 a finales de noviembre y actualizaremos la guía en cuanto salga.
+El encendido y el mapping son de 2026-27. El resto de fechas son de la edición 2025-26 hasta que el Ayuntamiento detalle el programa de este año (lema «Y la estrella paró aquí»); compruébalas antes de ir.
 
 ## Luces y el mapping de la Plaza de San Francisco
 
 Sevilla ilumina unas **300 calles con motivos religiosos**: el Niño, la Virgen, el buey y la mula, algunos a gran escala. Las calles con más ambiente son **Tetuán, Sierpes, Salvador, Reyes Católicos y la Avenida de la Constitución**.
 
-El plato fuerte es el **mapping sobre la fachada plateresca del Ayuntamiento**, en la Plaza de San Francisco. En 2025 se llamó «Acordes de Sevilla», duraba unos 14 minutos y sonaban *Carmen* y el grupo Triana. Se repite cada tarde de 18:30 a 23:00; en Nochebuena, Navidad y la víspera de Reyes alargó hasta medianoche.
+El plato fuerte es el **mapping sobre la fachada plateresca del Ayuntamiento**, en la Plaza de San Francisco. En 2026-27 cuenta la historia del edificio en unos 15 minutos, con seis pases cada tarde entre las 18:30 y las 22:15 (en 2025 fue «Acordes de Sevilla», con música de *Carmen* y del grupo Triana).
 
 Para verlo sin agobios y sin andar, el **tuk tuk privado eléctrico** recorre en una hora el centro y la Plaza de España, solo para tu grupo de hasta cuatro.
 

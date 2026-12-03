@@ -1,11 +1,11 @@
 ---
 titulo: "Navidad en Barcelona 2026: luces, Fira de Santa Llúcia, Nochevieja y Reyes"
-descripcion: "Navidad en Barcelona 2026: Fira de Santa Llúcia, luces en 130 km de calles, pesebre, caga tió, campanadas en Montjuïc, Cabalgata y horarios en festivos."
+descripcion: "Navidad en Barcelona 2026: Fira de Santa Llúcia, luces en 140 km de calles, pesebre, caga tió, campanadas en Montjuïc, Cabalgata y horarios en festivos."
 categoria: "barcelona"
 slug: "navidad-barcelona"
 fecha: "2026-10-01"
-fecha_actualizacion: "2026-11-15"
-datosComprobados: "2026-11-01"
+fecha_actualizacion: "2026-12-03"
+datosComprobados: "2026-12-03"
 autor: Borja
 publicada: true
 destacada: false
@@ -28,10 +28,10 @@ slugs:
   it: natale-a-barcellona
   pt: natal-em-barcelona
 reservasArriba: true
-respuestaCorta: 'Barcelona es **Capital Europea de la Navidad 2026** y amplía las luces a **130 km de calles**. Lo imprescindible: la **Fira de Santa Llúcia** frente a la catedral (del 28 de noviembre al 23 de diciembre en 2025), la proyección de la **Plaça Sant Jaume**, las **campanadas gratis ante la Font Màgica de Montjuïc** y la **Cabalgata del 5 de enero** desde las 18:00. Ojo: el **26 de diciembre (Sant Esteve) también es festivo** en Cataluña.'
+respuestaCorta: 'Barcelona es **Capital Europea de la Navidad 2026** y amplía las luces a **140 km de calles**. Lo imprescindible: la **Fira de Santa Llúcia** frente a la catedral (del 28 de noviembre al 23 de diciembre), la proyección de la **Plaça Sant Jaume**, las **campanadas gratis ante la Font Màgica de Montjuïc** y la **Cabalgata del 5 de enero** desde las 18:00. Ojo: el **26 de diciembre (Sant Esteve) también es festivo** en Cataluña.'
 faq:
   - pregunta: "¿Cuándo se encienden las luces de Navidad de Barcelona en 2026?"
-    respuesta: "El jueves 26 de noviembre de 2026, con un espectáculo de danza aérea entre las 18:00 y las 18:30 en el Passeig de Gràcia (tramo entre Rosselló y la Diagonal). Lucen hasta el 6 de enero, cada día de 17:30 a 1:00, y hasta las 2:00 los viernes, sábados, el 24, 25 y 31 de diciembre y el 5 de enero. Para 2026, año en que Barcelona es Capital Europea de la Navidad, la iluminación llega a 130 km de calles."
+    respuesta: "El jueves 26 de noviembre de 2026, con un espectáculo de danza aérea entre las 18:00 y las 18:30 en el Passeig de Gràcia (tramo entre Rosselló y la Diagonal). Lucen hasta el 6 de enero, cada día de 17:30 a 1:00, y hasta las 2:00 los viernes, sábados, el 24, 25 y 31 de diciembre y el 5 de enero. Para 2026, año en que Barcelona es Capital Europea de la Navidad, la iluminación llega a 140 km de calles."
   - pregunta: "¿Hay pesebre en la Plaça Sant Jaume?"
     respuesta: "En 2024 y 2025 no hubo pesebre en la plaza: en su lugar se proyectó un espectáculo de luz sobre las fachadas del Ayuntamiento y la Generalitat, cada tarde desde las 18:30. El pesebre tradicional se trasladó al Pati dels Carruatges del Ayuntamiento, con entrada gratis por la calle Ciutat, del 13 de diciembre al 5 de enero."
   - pregunta: "¿Abre la Sagrada Família en Navidad?"
@@ -52,11 +52,11 @@ actividades:
 ---
 ## El calendario de un vistazo
 
-| Qué | Dónde | Cuándo (edición 2025) | Precio |
+| Qué | Dónde | Cuándo | Precio |
 | --- | --- | --- | --- |
-| Encendido de luces | Passeig de Gràcia | 26 de noviembre de 2026, 18:00 | Gratis |
+| Encendido de luces | Passeig de Gràcia | 26 de noviembre de 2026, 18:00 (ya celebrado) | Gratis |
 | Fira de Santa Llúcia | Avinguda de la Catedral | 28 de noviembre – 23 de diciembre, de 10:00 a 21:00 | Gratis |
-| Fira de Nadal de la Sagrada Família | Junto al templo | 22 de noviembre – 23 de diciembre | Gratis |
+| Fira de Nadal de la Sagrada Família | Junto al templo | 21 de noviembre – 23 de diciembre | Gratis |
 | Nadal a Sant Jaume (proyección) | Plaça Sant Jaume | 22 de noviembre – 5 de enero, desde las 18:30 | Gratis |
 | Pesebre tradicional | Pati dels Carruatges del Ayuntamiento (calle Ciutat) | 13 de diciembre – 5 de enero | Gratis |
 | Nadal al Port | Moll de la Fusta | 28 de noviembre – 6 de enero, de 11:00 a 23:00 | Gratis (atracciones de pago) |
@@ -65,11 +65,11 @@ actividades:
 | Campanadas | Av. Reina Maria Cristina (Montjuïc) | 31 de diciembre, desde las 22:00 | Gratis |
 | Cabalgata de Reyes | Ciutadella – Montjuïc | 5 de enero, 18:00 | Gratis |
 
-Salvo el encendido (ya confirmado para el 26 de noviembre de 2026), son las fechas de la edición 2025: el programa de 2026 se publica en noviembre en barcelona.cat/nadal y actualizaremos la guía entonces. En 2026 Barcelona es **Capital Europea de la Navidad**, así que habrá más actos que de costumbre.
+El encendido, la Fira de Santa Llúcia y la Fira de la Sagrada Família tienen fechas de 2026. El resto de la tabla son fechas de 2025, a falta de que el Ayuntamiento complete el programa de 2026-27 en barcelona.cat/nadal. En 2026 Barcelona es **Capital Europea de la Navidad**, así que habrá más actos que de costumbre.
 
 ## Las luces y la Fira de Santa Llúcia
 
-La iluminación de 2026 cubre **130 km de calles**, con 255 arcos y 272 figuras de luz, y estrena diseños de autor en el paseo de Maragall (un poema escrito con luces) y la rambla de Prim. El eje clásico sigue siendo **Passeig de Gràcia, Rambla de Catalunya y Portal de l'Àngel**.
+La iluminación de 2026 cubre **140 km de calles**, con 255 arcos y 272 figuras de luz, y estrena diseños de autor en el paseo de Maragall (un poema escrito con luces) y la rambla de Prim. El eje clásico sigue siendo **Passeig de Gràcia, Rambla de Catalunya y Portal de l'Àngel**.
 
 La **Fira de Santa Llúcia** es la feria navideña más antigua de la ciudad: más de 160 puestos de figuras de pesebre, musgo, árboles y tions, más una treintena de artesanía, a los pies de la catedral. Es de día cuando mejor se ve; al anochecer se llena.
 

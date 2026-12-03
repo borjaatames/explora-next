@@ -1,11 +1,11 @@
 ---
 titulo: "Natale a Siviglia 2026: luci, mapping di San Francisco, presepi e Cabalgata"
-descripcion: "Natale a Siviglia 2026: mapping di Plaza de San Francisco (18:30-23:00), Feria del Belén, mercatini, dolci dei conventi, zambombas, Cabalgata e festivi."
+descripcion: "Natale a Siviglia 2026: mapping di Plaza de San Francisco (18:30-22:15), Feria del Belén, mercatini, dolci dei conventi, zambombas, Cabalgata e festivi."
 categoria: "sevilla"
 slug: "natale-a-siviglia"
 fecha: "2026-05-14"
-fecha_actualizacion: "2026-11-27"
-datosComprobados: "2026-11-01"
+fecha_actualizacion: "2026-12-03"
+datosComprobados: "2026-12-03"
 autor: Borja
 publicada: true
 destacada: false
@@ -28,12 +28,12 @@ slugs:
   it: natale-a-siviglia
   pt: natal-em-sevilha
 reservasArriba: true
-respuestaCorta: 'Le luci si accendono a **fine novembre** (il 29 nel 2025) in circa **300 strade**, e da quel giorno la facciata del Municipio ospita un **mapping gratuito in Plaza de San Francisco**, con proiezioni **dalle 18:30 alle 23:00**. Da non perdere: la **Feria del Belén** vicino alla Cattedrale, i **dolci dei conventi**, una **zambomba** e la **Cabalgata dell''Ateneo** il 5 gennaio pomeriggio. L''**Alcázar chiude il 25 dicembre e il 1° e il 6 gennaio**.'
+respuestaCorta: 'Le luci si sono accese il **27 novembre 2026** in **316 strade e piazze** e restano accese fino al 5 gennaio, e da quel giorno la facciata del Municipio ospita un **mapping gratuito in Plaza de San Francisco**, con **sei proiezioni al giorno tra le 18:30 e le 22:15**. Da non perdere: la **Feria del Belén** vicino alla Cattedrale, i **dolci dei conventi**, una **zambomba** e la **Cabalgata dell''Ateneo** il 5 gennaio pomeriggio. L''**Alcázar chiude il 25 dicembre e il 1° e il 6 gennaio**.'
 faq:
   - pregunta: "Quando si accendono le luci di Natale a Siviglia nel 2026?"
-    respuesta: "Il Comune non ha ancora pubblicato la data del 2026. Nel 2025 le luminarie sono state inaugurate sabato 29 novembre alle 18:30, con circa 300 strade illuminate con motivi natalizi, come Avenida de la Constitución, Tetuán, Reyes Católicos o San Pablo."
+    respuesta: "Si sono accese venerdì 27 novembre 2026, con una cerimonia alle 17:30 in Avenida de la Constitución. Sono oltre 9,2 milioni di LED in 316 strade e piazze di tutti i quartieri, accesi ogni giorno dalle 18:30 all'1:00 fino al 5 gennaio; a Capodanno, fino alle 8:00 del 1° gennaio."
   - pregunta: "A che ora è lo spettacolo di luci di Plaza de San Francisco?"
-    respuesta: "Nell'edizione 2025 il mapping «Acordes de Sevilla» veniva proiettato sulla facciata del Municipio ogni giorno dalle 18:30 alle 23:00, con proiezioni di circa 14 minuti, e l'orario si prolungava fino a mezzanotte nelle serate speciali. È gratis e senza prenotazione: le prime proiezioni sono le più tranquille."
+    respuesta: "Nel 2026-27 il mapping, dedicato alla storia del Municipio stesso, viene proiettato sulla sua facciata dal 28 novembre con sei proiezioni al giorno di circa 15 minuti tra le 18:30 e le 22:15. È gratis e senza prenotazione: le prime proiezioni sono le più tranquille."
   - pregunta: "Il Real Alcázar è aperto a Natale?"
     respuesta: "Chiude il 25 dicembre, il 1° gennaio e il 6 gennaio, e il 24 e il 31 dicembre ha orario ridotto. Nel resto dell'inverno è aperto dalle 9:30 alle 17:00, con ultimo ingresso un'ora prima. La sera, i suoi giardini ospitano lo spettacolo di luci Naturaleza Encendida, con biglietto a parte."
   - pregunta: "A che ora è la Cabalgata dei Re Magi di Siviglia?"
@@ -52,10 +52,10 @@ actividades:
 ---
 ## Il calendario in breve
 
-| Cosa | Dove | Quando (edizione 2025) | Prezzo |
+| Cosa | Dove | Quando | Prezzo |
 | --- | --- | --- | --- |
-| Accensione delle luminarie | Centro e quartieri, circa 300 strade | 29 novembre, 18:30 | Gratis |
-| Mapping «Acordes de Sevilla» | Plaza de San Francisco, facciata del Municipio | Dal 29 novembre, dalle 18:30 alle 23:00 | Gratis |
+| Accensione delle luminarie | Centro e quartieri, 316 strade e piazze | 27 novembre 2026 (già avvenuta); luci dalle 18:30 all'1:00 fino al 5 gennaio | Gratis |
+| Mapping di Natale | Plaza de San Francisco, facciata del Municipio | Dal 28 novembre, sei proiezioni tra le 18:30 e le 22:15 | Gratis |
 | Feria del Belén | Tra la Cattedrale e l'Archivo de Indias | 8 novembre – 23 dicembre | Gratis |
 | Presepe del Municipio | Arquillo del Ayuntamiento | Tutto il giorno | Gratis |
 | Setalandia | Plaza de la Encarnación (Setas) | 25 novembre – 5 gennaio (chiuso il 24 e il 31) | Gratis |
@@ -67,13 +67,13 @@ actividades:
 | Rintocchi di mezzanotte | Plaza Nueva | 31 dicembre | Gratis |
 | Cabalgata dell'Ateneo | Centro e Triana | 5 gennaio, pomeriggio | Gratis |
 
-Sono le date dell'edizione 2025-26: il Comune pubblica il programma del 2026 a fine novembre e aggiorneremo la guida appena esce.
+Accensione e mapping sono del 2026-27. Le altre date sono dell'edizione 2025-26 finché il Comune non dettaglia il programma di quest'anno (motto «Y la estrella paró aquí»); controllale prima di andare.
 
 ## Luci e il mapping di Plaza de San Francisco
 
 Siviglia illumina circa **300 strade con motivi religiosi**: il Bambino, la Madonna, il bue e l'asinello, alcuni in grande scala. Le strade con più atmosfera sono **Tetuán, Sierpes, Salvador, Reyes Católicos e Avenida de la Constitución**.
 
-Il piatto forte è il **mapping sulla facciata plateresca del Municipio**, in Plaza de San Francisco. Nel 2025 si chiamava «Acordes de Sevilla», durava circa 14 minuti e risuonavano la *Carmen* e il gruppo Triana. Si ripete ogni sera dalle 18:30 alle 23:00; la Vigilia, il giorno di Natale e la vigilia dell'Epifania l'orario è stato prolungato fino a mezzanotte.
+Il piatto forte è il **mapping sulla facciata plateresca del Municipio**, in Plaza de San Francisco. Nel 2026-27 racconta la storia dell'edificio in circa 15 minuti, con sei proiezioni ogni sera tra le 18:30 e le 22:15 (nel 2025 era «Acordes de Sevilla», con musiche della *Carmen* e del gruppo Triana).
 
 Per vederlo senza ressa e senza camminare, il **tuk tuk elettrico privato** percorre in un'ora il centro e Plaza de España, solo per il tuo gruppo fino a quattro persone.
 

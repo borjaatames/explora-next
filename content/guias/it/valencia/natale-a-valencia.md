@@ -1,11 +1,11 @@
 ---
 titulo: "Natale a Valencia 2026: luci, mercatini, Expojove e Cabalgata dei Re Magi"
-descripcion: "Natale a Valencia 2026: piromusicales il sabato alle 18:30 in Plaza del Ayuntamiento, mercatini, presepi, Expojove (26 dic-4 gen) e Cabalgata."
+descripcion: "Natale a Valencia 2026: piromusicales il sabato alle 20:30 in Plaza del Ayuntamiento, mercatini, presepi, Expojove (26 dic-4 gen) e Cabalgata."
 categoria: "valencia"
 slug: "natale-a-valencia"
 fecha: "2026-07-30"
-fecha_actualizacion: "2026-11-27"
-datosComprobados: "2026-11-01"
+fecha_actualizacion: "2026-12-03"
+datosComprobados: "2026-12-03"
 autor: Borja
 publicada: true
 destacada: false
@@ -28,10 +28,10 @@ slugs:
   it: natale-a-valencia
   pt: natal-em-valencia
 reservasArriba: true
-respuestaCorta: 'Il Natale valenciano ruota intorno a **Plaza del Ayuntamiento**: accensione con fuochi d''artificio (nel 2026, **venerdì 4 dicembre alle 19:00**), **piromusicales gratuiti ogni sabato alle 18:30**, albero di 25 metri e presepe comunale. A cinque minuti, la **Fiera dell''Artigianato di Plaza de la Reina** (dal 29 novembre al 6 gennaio nel 2025). Con i bambini, **Expojove** va dal **26 dicembre 2026 al 4 gennaio 2027**, da 3 €. La **Cabalgata** parte il 5 gennaio alle 17:30.'
+respuestaCorta: 'Il Natale valenciano ruota intorno a **Plaza del Ayuntamiento**: accensione con fuochi d''artificio (nel 2026, **venerdì 4 dicembre alle 19:30**), **piromusicales gratuiti ogni sabato alle 20:30**, albero di 25 metri e presepe comunale. A cinque minuti, la **Fiera dell''Artigianato di Plaza de la Reina** (dal 29 novembre al 6 gennaio nel 2025). Con i bambini, **Expojove** va dal **26 dicembre 2026 al 4 gennaio 2027**, da 3 €. La **Cabalgata** parte il 5 gennaio alle 17:30.'
 faq:
   - pregunta: "Quando si accendono le luci di Natale a Valencia nel 2026?"
-    respuesta: "Nel 2026 l'accensione è **venerdì 4 dicembre, dalle 19:00 alle 20:00**, in Plaza del Ayuntamiento; gli autobus vengono deviati dalle 17:00. Nel 2025 è stata il 21 novembre alle 19:30, con musica dal vivo, un piromusical e un albero di 25 metri. Ci sono stati più di 300 archi luminosi e 45 alberi di Natale distribuiti tra quartieri e frazioni."
+    respuesta: "Nel 2026 l'accensione è **venerdì 4 dicembre alle 19:30** in Plaza del Ayuntamiento, con le falleras mayores 2027; quel giorno ci sono chiusure al traffico e autobus deviati. Nel 2025 è stata il 21 novembre, con musica dal vivo, un piromusical e un albero di 25 metri."
   - pregunta: "Dove sono i mercatini di Natale a Valencia?"
     respuesta: "I principali nel 2025 sono stati la Fiera dell'Artigianato di Plaza de la Reina (dal 29 novembre al 6 gennaio, con 30 casette di legno), il mercatino popolare di calle Hospital e avenida del Oeste (dal 10 dicembre al 4 gennaio, dalle 9:00 alle 22:00), il mercato della Ciutat de les Arts vicino all'Umbracle (dal 12 dicembre al 6 gennaio, con 50 bancarelle) e quelli del Mercado de Colón."
   - pregunta: "Quando è Expojove 2026?"
@@ -39,7 +39,7 @@ faq:
   - pregunta: "A che ora è la Cabalgata dei Re Magi di Valencia?"
     respuesta: "Nel 2026 i Re Magi sono arrivati in barca alle 16:30 in Plaza de la Sal, nella Marina Norte, e la Cabalgata è partita alle 17:30 dal Puente de las Flores. Ha percorso Porta de la Mar, General Tovar, calle de la Paz, Plaza de la Reina e San Vicente fino a Plaza del Ayuntamiento, con più di 1.300 partecipanti."
   - pregunta: "Ci sono fuochi d'artificio a Natale a Valencia?"
-    respuesta: "Sì. Nell'edizione 2025-26 c'è stato un piromusical di circa tre minuti ogni sabato alle 18:30 in Plaza del Ayuntamiento, dall'accensione del 21 novembre fino al 3 gennaio, e un altro di chiusura il 5 gennaio. Sono gratuiti; arriva dieci minuti prima per trovare posto."
+    respuesta: "Sì. Nel 2026-27 lo spettacolo pirotecnico «Espurnes de Nadal» si spara alle **20:30** in Plaza del Ayuntamiento i sabati **5, 12, 19 e 26 dicembre e 2 gennaio**, oltre all'accensione del 4 dicembre e a un ultimo spettacolo il 5 gennaio, durante la Cabalgata. A Capodanno ci sono i fuochi subito dopo i rintocchi. Sono gratuiti; arriva dieci minuti prima per trovare posto."
 actividades:
   - tour-tapas-bebidas-noche-valencia
   - tuk-tuk-privado-valencia-1-hora
@@ -52,10 +52,10 @@ actividades:
 ---
 ## Il calendario in breve
 
-| Cosa | Dove | Quando (edizione 2025-26) | Prezzo |
+| Cosa | Dove | Quando (2026-27) | Prezzo |
 | --- | --- | --- | --- |
-| Accensione delle luci e piromusical | Plaza del Ayuntamiento | **4 dicembre 2026, 19:00** | Gratis |
-| Piromusicales | Plaza del Ayuntamiento | Il sabato alle 18:30, fino al 3 gennaio, e il 5 gennaio | Gratis |
+| Accensione delle luci e piromusical | Plaza del Ayuntamiento | **4 dicembre 2026, 19:30** | Gratis |
+| Piromusicales («Espurnes de Nadal») | Plaza del Ayuntamiento | Sabato 5, 12, 19 e 26 dicembre e 2 gennaio alle 20:30; e il 5 gennaio, con la Cabalgata | Gratis |
 | Albero di 25 m e presepe comunale | Plaza del Ayuntamiento | Dall'accensione fino all'Epifania | Gratis |
 | Fiera dell'Artigianato di Natale | Plaza de la Reina | 29 novembre – 6 gennaio | Gratis |
 | Mercato dei presepisti | Mercado de Colón | 29 novembre – 8 dicembre | Gratis |
@@ -66,13 +66,13 @@ actividades:
 | Arrivo dei Re Magi dal mare | Plaza de la Sal, Marina Norte | 5 gennaio, 16:30 | Gratis |
 | Cabalgata dei Re Magi | Puente de las Flores – Plaza del Ayuntamiento | 5 gennaio, 17:30 | Gratis |
 
-L'accensione (4 dicembre) ed Expojove hanno già le date del 2026; le altre sono quelle dell'edizione 2025-26, in attesa del programma completo 2026-27 del Comune. Controllale prima di andare.
+L'accensione (4 dicembre, 19:30), i piromusicales del sabato ed Expojove sono confermati per il 2026-27; il resto sono le date dell'edizione 2025-26 in attesa del programma completo del Comune. Controllale prima di andare.
 
 ## Luci e fuochi d'artificio in Plaza del Ayuntamiento
 
 Nel 2025 Valencia ha acceso il Natale con un piromusical, musica dal vivo e un **albero di 25 metri**, cinque in più dell'anno precedente. Ci sono stati più di 300 archi luminosi, 60 archi scintillanti in **calle de la Paz**, un aquilone gigante vicino alle **Torres de Serranos**, un presepe luminoso in calle del Hospital e una sfera e una campana da attraversare nelle piazze di Segrelles e del Patriarca.
 
-La cosa più valenciana sono i **piromusicales del sabato alle 18:30**: tre minuti di fuochi d'artificio a ritmo di una canzone, gratis, nella stessa piazza. Nel 2025 i commercianti del centro hanno allestito anche una pista di pattinaggio, una giostra, un trenino e una ruota panoramica tra Plaza del Ayuntamiento e Plaza de San Agustín.
+La cosa più valenciana sono i **piromusicales del sabato alle 20:30**: tre minuti di fuochi d'artificio a ritmo di una canzone, gratis, nella stessa piazza. Nel 2025 i commercianti del centro hanno allestito anche una pista di pattinaggio, una giostra, un trenino e una ruota panoramica tra Plaza del Ayuntamiento e Plaza de San Agustín.
 
 Se siete in gruppo e non volete camminare, il **tuk-tuk privato** percorre in un'ora il tragitto dalle Torres de Serranos alla Marina, alla spiaggia e alla Città delle Arti, fino a 8 persone.
 
@@ -89,7 +89,7 @@ Se siete in gruppo e non volete camminare, il **tuk-tuk privato** percorre in un
 
 1. **17:00, Plaza de la Reina:** la fiera dell'artigianato e la Cattedrale con la luce del pomeriggio.
 2. **17:45, calle de la Paz:** gli archi scintillanti, ormai di notte.
-3. **18:30, Plaza del Ayuntamiento:** il piromusical, se è sabato, e l'albero e il presepe.
+3. **18:30, Plaza del Ayuntamiento:** l'albero e il presepe (se è sabato, torna alle 20:30 per il piromusical).
 4. **19:15, Mercado de Colón:** horchata o cioccolata sotto la struttura modernista.
 5. **20:00, tapas a Ruzafa o al Carmen.**
 

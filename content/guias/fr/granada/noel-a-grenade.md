@@ -4,8 +4,8 @@ descripcion: "Noël à Grenade 2026 : illuminations de la Plaza del Carmen, marc
 categoria: "granada"
 slug: "noel-a-grenade"
 fecha: "2026-10-03"
-fecha_actualizacion: "2026-11-07"
-datosComprobados: "2026-11-01"
+fecha_actualizacion: "2026-12-03"
+datosComprobados: "2026-12-03"
 autor: Borja
 publicada: true
 destacada: false
@@ -28,10 +28,10 @@ slugs:
   it: natale-a-granada
   pt: natal-em-granada
 reservasArriba: true
-respuestaCorta: 'Les illuminations s''allument **fin novembre** (le 29 en 2025) et restent jusqu''au 7 janvier, avec un **spectacle de lumière et de chants de Noël sur la Plaza del Carmen à 19 h, 20 h et 21 h**. L''**Alhambra** ouvre en hiver de 8 h 30 à 18 h et **ne ferme que le 25 décembre et le 1er janvier** ; ses billets de Noël partent très vite. Et aussi : la **Sierra Nevada** à une trentaine de kilomètres (ouverte le 29 novembre en 2025), la **Cavalcade** du 5 janvier à 17 h et le **2 janvier**, jour de la Toma, avec l''**Alcazaba gratuite** pour faire sonner la cloche de la Torre de la Vela (fermée depuis les séismes d''août 2026 : vérifiez si elle ouvre).'
+respuestaCorta: 'Les illuminations se sont allumées le **2 décembre 2026** à Puerta Real et restent jusqu''au 6 janvier, de 18 h 30 à 1 h dans le centre ; en 2025, la **Plaza del Carmen** a aussi accueilli un spectacle de lumière et de chants de Noël à 19 h, 20 h et 21 h. L''**Alhambra** ouvre en hiver de 8 h 30 à 18 h et **ne ferme que le 25 décembre et le 1er janvier** ; ses billets de Noël partent très vite. Et aussi : la **Sierra Nevada** à une trentaine de kilomètres (ouverte le 29 novembre en 2025), la **Cavalcade** du 5 janvier à 17 h et le **2 janvier**, jour de la Toma, avec l''**Alcazaba gratuite** pour faire sonner la cloche de la Torre de la Vela (fermée depuis les séismes d''août 2026 : vérifiez si elle ouvre).'
 faq:
   - pregunta: "Quand s'allument les illuminations de Noël à Grenade en 2026 ?"
-    respuesta: "La date 2026 n'est pas encore officielle. En 2025, l'allumage a eu lieu le samedi 29 novembre sur la Plaza del Carmen, avec un spectacle à 20 h et l'allumage à 20 h 30. Les illuminations du centre s'allument à 18 h 30 et s'éteignent à 1 h, à 3 h les vendredis, samedis et veilles de jours fériés, et à 5 h les soirs du 24 et du 31 décembre."
+    respuesta: "Elles se sont allumées le mercredi 2 décembre 2026 à 19 h 30 à Puerta Real, après un défilé depuis la Plaza del Carmen. Plus de 2,7 millions de points LED, allumés chaque jour de 18 h 30 à 1 h dans le centre (minuit dans les quartiers), avec des horaires prolongés les vendredis, samedis et veilles de jours fériés, jusqu'au 6 janvier."
   - pregunta: "L'Alhambra est-elle ouverte à Noël ?"
     respuesta: "Oui, tous les jours sauf le 25 décembre et le 1er janvier. En hiver, elle ouvre de 8 h 30 à 18 h, et la visite nocturne des palais nasrides a lieu le vendredi et le samedi de 20 h à 21 h 30. Les billets sont mis en vente jusqu'à un an avant et ceux des ponts de décembre et de Noël s'épuisent vite : s'il n'y en a plus, une visite guidée avec entrée, qui a souvent encore des places, est l'alternative."
   - pregunta: "Que célèbre-t-on à Grenade le 2 janvier ?"
@@ -52,9 +52,9 @@ actividades:
 ---
 ## Le calendrier en un coup d'œil
 
-| Quoi | Où | Quand (édition 2025-26) | Prix |
+| Quoi | Où | Quand | Prix |
 | --- | --- | --- | --- |
-| Allumage des illuminations | Plaza del Carmen | 29 novembre, 20 h | Gratuit |
+| Allumage des illuminations | Puerta Real | 2 décembre 2026, 19 h 30 (déjà eu lieu) ; illuminations jusqu'au 6 janvier | Gratuit |
 | Spectacle de lumière et chants de Noël | Plaza del Carmen | Tous les jours, 19 h, 20 h et 21 h | Gratuit |
 | Marché d'artisanat | Puerta Real | Décembre | Gratuit |
 | Marché de crèches et de douceurs des couvents | Plaza Bib-Rambla | Décembre | Gratuit |
@@ -66,11 +66,11 @@ actividades:
 | Jour de la Toma | Hôtel de ville, Chapelle royale, Alcazaba | 2 janvier | Gratuit |
 | Cavalcade des Rois | Constitución – Gran Vía – hôtel de ville | 5 janvier, 17 h | Gratuit |
 
-Ce sont les dates de l'édition 2025-26. La mairie présente le programme fin novembre ; nous mettrons le guide à jour dès sa publication.
+L'allumage est une date 2026 ; les autres sont celles de l'édition 2025-26, en attendant le détail du programme de cette année. Vérifiez-les avant de partir.
 
 ## Illuminations, marchés et le spectacle de la Plaza del Carmen
 
-En 2025, les illuminations se sont allumées le **samedi 29 novembre** : spectacle de danse et chants de Noël grenadins à 20 h et allumage à 20 h 30, avec des chorales réparties entre Bib-Rambla, Puerta Real, Zacatín et la Fuente de las Batallas. Elles sont restées jusqu'au 7 janvier.
+En 2026, les illuminations se sont allumées le **mercredi 2 décembre à 19 h 30 à Puerta Real**, avec un défilé depuis la Plaza del Carmen, plus de 2,7 millions de points LED et de grands nouveaux éléments lumineux ; elles restent jusqu'au 6 janvier. En 2025, la cérémonie avait eu lieu sur la Plaza del Carmen, avec danse, chants de Noël grenadins et chorales à Bib-Rambla, Zacatín et la Fuente de las Batallas.
 
 - **Spectacle de lumière et chants de Noël :** tous les jours à 19 h, 20 h et 21 h sur la Plaza del Carmen, devant l'hôtel de ville.
 - **Horaires des illuminations dans le centre :** de 18 h 30 à 1 h ; jusqu'à 3 h les vendredis, samedis et veilles de fêtes ; jusqu'à 5 h le 24 et le 31.

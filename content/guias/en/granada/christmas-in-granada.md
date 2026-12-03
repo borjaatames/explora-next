@@ -4,8 +4,8 @@ descripcion: "Christmas in Granada 2026: Plaza del Carmen light show, markets, A
 categoria: "granada"
 slug: "christmas-in-granada"
 fecha: "2026-10-03"
-fecha_actualizacion: "2026-11-07"
-datosComprobados: "2026-11-01"
+fecha_actualizacion: "2026-12-03"
+datosComprobados: "2026-12-03"
 autor: Borja
 publicada: true
 destacada: false
@@ -28,10 +28,10 @@ slugs:
   it: natale-a-granada
   pt: natal-em-granada
 reservasArriba: true
-respuestaCorta: "The lights go on in **late November** (the 29th in 2025) and stay up until 7 January, with a **light and carol show on Plaza del Carmen at 19:00, 20:00 and 21:00**. The **Alhambra** opens 8:30 to 18:00 in winter and **closes only on 25 December and 1 January**; its Christmas tickets go fast. Plus: **Sierra Nevada** about 30 km away (it opened on 29 November in 2025), the **Three Kings Parade** on 5 January at 17:00 and **2 January**, the Día de la Toma, when the **Alcazaba is free** so you can ring the Torre de la Vela bell (the tower has been closed since the August 2026 earthquakes, so check whether it opens)."
+respuestaCorta: "The lights went on on **2 December 2026** at Puerta Real and stay up until 6 January, from 18:30 to 1:00 in the centre; in 2025 **Plaza del Carmen** also had a light and carol show at 19:00, 20:00 and 21:00. The **Alhambra** opens 8:30 to 18:00 in winter and **closes only on 25 December and 1 January**; its Christmas tickets go fast. Plus: **Sierra Nevada** about 30 km away (it opened on 29 November in 2025), the **Three Kings Parade** on 5 January at 17:00 and **2 January**, the Día de la Toma, when the **Alcazaba is free** so you can ring the Torre de la Vela bell (the tower has been closed since the August 2026 earthquakes, so check whether it opens)."
 faq:
   - pregunta: "When do the Granada Christmas lights go on in 2026?"
-    respuesta: "The 2026 date isn't official yet. In 2025 the switch-on was on Saturday 29 November on Plaza del Carmen, with a show at 20:00 and the lights going on at 20:30. In the centre they come on at 18:30 and go off at 1:00, at 3:00 on Fridays, Saturdays and the eve of holidays, and at 5:00 on Christmas Eve and New Year's Eve."
+    respuesta: "They went on on Wednesday 2 December 2026 at 19:30 at Puerta Real, after a street parade from Plaza del Carmen. There are more than 2.7 million LED points, lit every day from 18:30 to 1:00 in the centre (midnight in the outer neighbourhoods), with longer hours on Fridays, Saturdays and the eve of holidays, until 6 January."
   - pregunta: "Is the Alhambra open at Christmas?"
     respuesta: "Yes, every day except 25 December and 1 January. In winter it's open 8:30 to 18:00, and the night visit to the Nasrid Palaces runs on Fridays and Saturdays from 20:00 to 21:30. Tickets go on sale up to a year ahead and those for the December bank holidays and Christmas sell out early: if there are none left, a guided tour with entry included often still has places."
   - pregunta: "What happens in Granada on 2 January?"
@@ -52,9 +52,9 @@ actividades:
 ---
 ## The season at a glance
 
-| What | Where | When (2025-26 edition) | Price |
+| What | Where | When | Price |
 | --- | --- | --- | --- |
-| Lights switch-on | Plaza del Carmen | 29 November, 20:00 | Free |
+| Lights switch-on | Puerta Real | 2 December 2026, 19:30 (already held); lights until 6 January | Free |
 | Light and carol show | Plaza del Carmen | Daily, 19:00, 20:00 and 21:00 | Free |
 | Crafts market | Puerta Real | December | Free |
 | Nativity and convent-sweets markets | Plaza Bib-Rambla | December | Free |
@@ -66,11 +66,11 @@ actividades:
 | Día de la Toma | City Hall, Royal Chapel, Alcazaba | 2 January | Free |
 | Three Kings Parade | Constitución – Gran Vía – City Hall | 5 January, 17:00 | Free |
 
-These are the 2025-26 dates. The city presents its programme in late November; we'll update this guide when it's out.
+The switch-on is a 2026 date; the rest are from the 2025-26 edition until the city details this year's programme. Check before you go.
 
 ## Lights, markets and the Plaza del Carmen show
 
-In 2025 the lights went on on **Saturday 29 November**: a dance show with Granada carols at 20:00 and the switch-on at 20:30, with choirs dotted around Bib-Rambla, Puerta Real, Zacatín and the Fuente de las Batallas. The lights stayed up until 7 January.
+In 2026 the lights went on on **Wednesday 2 December at 19:30 at Puerta Real**, with a street parade from Plaza del Carmen, more than 2.7 million LED points and large new light installations; they stay up until 6 January. In 2025 the ceremony was on Plaza del Carmen, with dancing, Granada carols and choirs around Bib-Rambla, Zacatín and the Fuente de las Batallas.
 
 - **Light and carol show:** every day at 19:00, 20:00 and 21:00 on Plaza del Carmen, in front of City Hall.
 - **Lighting hours in the centre:** 18:30 to 1:00; until 3:00 on Fridays, Saturdays and the eve of holidays; until 5:00 on the 24th and 31st.

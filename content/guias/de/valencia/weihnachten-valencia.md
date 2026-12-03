@@ -1,11 +1,11 @@
 ---
 titulo: "Weihnachten in Valencia 2026: Lichter, Weihnachtsmärkte, Expojove und Dreikönigsumzug"
-descripcion: "Weihnachten in Valencia 2026: Feuerwerk samstags 18:30 Uhr auf der Plaza del Ayuntamiento, Weihnachtsmärkte, Krippen, Expojove (26.12.-4.1.) und Umzug."
+descripcion: "Weihnachten in Valencia 2026: Feuerwerk samstags 20:30 Uhr auf der Plaza del Ayuntamiento, Weihnachtsmärkte, Krippen, Expojove (26.12.-4.1.) und Umzug."
 categoria: "valencia"
 slug: "weihnachten-valencia"
 fecha: "2026-07-30"
-fecha_actualizacion: "2026-11-27"
-datosComprobados: "2026-11-01"
+fecha_actualizacion: "2026-12-03"
+datosComprobados: "2026-12-03"
 autor: Borja
 publicada: true
 destacada: false
@@ -27,10 +27,10 @@ slugs:
   it: natale-a-valencia
   pt: natal-em-valencia
 reservasArriba: true
-respuestaCorta: "Weihnachten in Valencia dreht sich um die **Plaza del Ayuntamiento**: Einschalten mit Feuerwerk (2026 am **Freitag, 4. Dezember, um 19:00 Uhr**), **kostenlose Feuerwerk-Musik-Shows jeden Samstag um 18:30 Uhr**, ein 25 Meter hoher Baum und die städtische Krippe. Fünf Minuten entfernt liegt der **Kunsthandwerksmarkt auf der Plaza de la Reina** (2025 vom 29. November bis 6. Januar). Mit Kindern: **Expojove** vom **26. Dezember 2026 bis 4. Januar 2027**, ab 3 €. Der **Dreikönigsumzug** startet am 5. Januar um 17:30 Uhr."
+respuestaCorta: "Weihnachten in Valencia dreht sich um die **Plaza del Ayuntamiento**: Einschalten mit Feuerwerk (2026 am **Freitag, 4. Dezember, um 19:30 Uhr**), **kostenlose Feuerwerk-Musik-Shows jeden Samstag um 20:30 Uhr**, ein 25 Meter hoher Baum und die städtische Krippe. Fünf Minuten entfernt liegt der **Kunsthandwerksmarkt auf der Plaza de la Reina** (2025 vom 29. November bis 6. Januar). Mit Kindern: **Expojove** vom **26. Dezember 2026 bis 4. Januar 2027**, ab 3 €. Der **Dreikönigsumzug** startet am 5. Januar um 17:30 Uhr."
 faq:
   - pregunta: "Wann gehen die Weihnachtslichter in Valencia 2026 an?"
-    respuesta: "2026 werden die Lichter am **Freitag, 4. Dezember, zwischen 19:00 und 20:00 Uhr** auf der Plaza del Ayuntamiento eingeschaltet; die Busse werden ab 17:00 Uhr umgeleitet. 2025 war es am 21. November um 19:30 Uhr, mit Livemusik, Feuerwerk und einem 25 Meter hohen Baum. Es gab über 300 Lichtbögen und 45 Weihnachtsbäume in den Stadtteilen."
+    respuesta: "2026 werden die Lichter am **Freitag, 4. Dezember, um 19:30 Uhr** auf der Plaza del Ayuntamiento eingeschaltet, mit den Falleras Mayores 2027; an dem Tag gibt es Straßensperrungen und Busumleitungen. 2025 war es am 21. November, mit Livemusik, Feuerwerk und einem 25 Meter hohen Baum."
   - pregunta: "Wo sind die Weihnachtsmärkte in Valencia?"
     respuesta: "2025 waren die wichtigsten: der Kunsthandwerksmarkt auf der Plaza de la Reina (29. November bis 6. Januar, 30 Holzbuden), der traditionelle Markt in der Calle Hospital und der Avenida del Oeste (10. Dezember bis 4. Januar, 9:00–22:00 Uhr), der Markt an der Stadt der Künste und Wissenschaften beim Umbracle (12. Dezember bis 6. Januar, 50 Stände) und die im Mercado de Colón."
   - pregunta: "Wann ist Expojove 2026?"
@@ -38,7 +38,7 @@ faq:
   - pregunta: "Wann ist der Dreikönigsumzug in Valencia?"
     respuesta: "2026 kamen die Könige um 16:30 Uhr per Schiff an der Plaza de la Sal in der Marina Norte an, um 17:30 Uhr startete der Umzug an der Puente de las Flores. Er führte über Porta de la Mar, General Tovar, die Calle de la Paz, die Plaza de la Reina und San Vicente zur Plaza del Ayuntamiento, mit über 1.300 Teilnehmenden."
   - pregunta: "Gibt es in Valencia an Weihnachten Feuerwerk?"
-    respuesta: "Ja. 2025/26 gab es jeden Samstag um 18:30 Uhr auf der Plaza del Ayuntamiento ein etwa dreiminütiges Feuerwerk mit Musik (Piromusical), vom Einschalten am 21. November bis zum 3. Januar, dazu ein Abschluss-Feuerwerk am 5. Januar. Kostenlos; komm zehn Minuten früher für einen guten Platz."
+    respuesta: "Ja. 2026/27 wird das Feuerwerk „Espurnes de Nadal“ um **20:30 Uhr** auf der Plaza del Ayuntamiento gezündet, an den Samstagen **5., 12., 19. und 26. Dezember und 2. Januar**, dazu beim Einschalten am 4. Dezember und ein letztes Mal am 5. Januar beim Dreikönigsumzug. An Silvester gibt es direkt nach den Glockenschlägen ein Feuerwerk. Alles kostenlos; komm zehn Minuten früher für einen guten Platz."
 actividades:
   - tour-tapas-bebidas-noche-valencia
   - tuk-tuk-privado-valencia-1-hora
@@ -51,10 +51,10 @@ actividades:
 ---
 ## Der Kalender auf einen Blick
 
-| Was | Wo | Wann (Ausgabe 2025/26) | Preis |
+| Was | Wo | Wann (2026/27) | Preis |
 | --- | --- | --- | --- |
-| Einschalten der Lichter mit Feuerwerk | Plaza del Ayuntamiento | **4. Dezember 2026, 19:00 Uhr** | Kostenlos |
-| Piromusicales (Feuerwerk mit Musik) | Plaza del Ayuntamiento | Samstags 18:30 Uhr bis 3. Januar, dazu 5. Januar | Kostenlos |
+| Einschalten der Lichter mit Feuerwerk | Plaza del Ayuntamiento | **4. Dezember 2026, 19:30 Uhr** | Kostenlos |
+| Piromusicales (Feuerwerk „Espurnes de Nadal“) | Plaza del Ayuntamiento | Samstag 5., 12., 19. und 26. Dezember und 2. Januar, 20:30 Uhr; dazu 5. Januar beim Umzug | Kostenlos |
 | 25-m-Baum und städtische Krippe | Plaza del Ayuntamiento | Vom Einschalten bis Dreikönig | Kostenlos |
 | Weihnachts-Kunsthandwerksmarkt | Plaza de la Reina | 29. November – 6. Januar | Kostenlos |
 | Markt der Krippenbauer | Mercado de Colón | 29. November – 8. Dezember | Kostenlos |
@@ -65,13 +65,13 @@ actividades:
 | Ankunft der Könige per Schiff | Plaza de la Sal, Marina Norte | 5. Januar, 16:30 Uhr | Kostenlos |
 | Dreikönigsumzug | Puente de las Flores – Plaza del Ayuntamiento | 5. Januar, 17:30 Uhr | Kostenlos |
 
-Das Einschalten (4. Dezember) und Expojove haben schon ihre Termine für 2026; die übrigen sind die von 2025/26, bis die Stadt das ganze Programm 2026/27 veröffentlicht. Prüfe sie vor deinem Besuch.
+Das Einschalten (4. Dezember, 19:30 Uhr), die Samstagsfeuerwerke und Expojove sind für 2026/27 bestätigt; die übrigen Termine sind die von 2025/26, bis die Stadt das ganze Programm veröffentlicht. Prüfe sie vor deinem Besuch.
 
 ## Lichter und Feuerwerk auf der Plaza del Ayuntamiento
 
 2025 startete Valencia mit Feuerwerk, Livemusik und einem **25 Meter hohen Baum** in die Weihnachtszeit, fünf Meter höher als im Vorjahr. Dazu über 300 Lichtbögen, 60 glitzernde Bögen in der **Calle de la Paz**, ein Riesenkomet an den **Torres de Serranos**, eine Lichterkrippe in der Calle del Hospital sowie eine begehbare Kugel und Glocke auf der Plaza de Segrelles und der Plaza del Patriarca.
 
-Am valencianischsten sind die **Piromusicales samstags um 18:30 Uhr**: drei Minuten Feuerwerk im Takt eines Liedes, kostenlos, auf demselben Platz. 2025 stellten die Händler im Zentrum außerdem Eisbahn, Karussell, Bimmelbahn und Riesenrad zwischen der Plaza del Ayuntamiento und der Plaza de San Agustín auf.
+Am valencianischsten sind die **Piromusicales samstags um 20:30 Uhr**: drei Minuten Feuerwerk im Takt eines Liedes, kostenlos, auf demselben Platz. 2025 stellten die Händler im Zentrum außerdem Eisbahn, Karussell, Bimmelbahn und Riesenrad zwischen der Plaza del Ayuntamiento und der Plaza de San Agustín auf.
 
 Wenn ihr als Gruppe unterwegs seid und nicht laufen wollt: Das **private Tuk-Tuk** fährt in einer Stunde von den Torres de Serranos zur Marina, an den Strand und zur Stadt der Künste und Wissenschaften, für bis zu 8 Personen.
 
@@ -88,7 +88,7 @@ Wenn ihr als Gruppe unterwegs seid und nicht laufen wollt: Das **private Tuk-Tuk
 
 1. **17:00 Uhr, Plaza de la Reina:** Kunsthandwerksmarkt und Kathedrale im Nachmittagslicht.
 2. **17:45 Uhr, Calle de la Paz:** die glitzernden Bögen, jetzt im Dunkeln.
-3. **18:30 Uhr, Plaza del Ayuntamiento:** samstags das Feuerwerk, dazu Baum und Krippe.
+3. **18:30 Uhr, Plaza del Ayuntamiento:** Baum und Krippe (samstags um 20:30 Uhr fürs Feuerwerk zurückkommen).
 4. **19:15 Uhr, Mercado de Colón:** Horchata oder heiße Schokolade unter der Jugendstil-Konstruktion.
 5. **20:00 Uhr, Tapas in Ruzafa oder im Carmen-Viertel.**
 

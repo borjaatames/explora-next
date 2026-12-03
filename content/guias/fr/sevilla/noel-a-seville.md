@@ -1,11 +1,11 @@
 ---
 titulo: "Noël à Séville 2026 : illuminations, mapping de San Francisco, crèches et défilé des Rois mages"
-descripcion: "Noël à Séville 2026 : mapping de la Plaza de San Francisco (18 h 30-23 h), Feria del Belén, marchés, douceurs des couvents, zambombas, défilé des Rois mages et jours fériés."
+descripcion: "Noël à Séville 2026 : mapping de la Plaza de San Francisco (18 h 30-22 h 15), Feria del Belén, marchés, douceurs des couvents, zambombas, défilé des Rois mages et jours fériés."
 categoria: "sevilla"
 slug: "noel-a-seville"
 fecha: "2026-05-14"
-fecha_actualizacion: "2026-11-27"
-datosComprobados: "2026-11-01"
+fecha_actualizacion: "2026-12-03"
+datosComprobados: "2026-12-03"
 autor: Borja
 publicada: true
 destacada: false
@@ -28,12 +28,12 @@ slugs:
   it: natale-a-siviglia
   pt: natal-em-sevilha
 reservasArriba: true
-respuestaCorta: 'Les illuminations s''allument **fin novembre** (le 29 en 2025) dans quelque **300 rues**, et dès ce jour la façade de l''hôtel de ville accueille un **mapping gratuit sur la Plaza de San Francisco**, avec des représentations **de 18 h 30 à 23 h**. L''incontournable : la **Feria del Belén** près de la cathédrale, les **douceurs des couvents**, une **zambomba** et le **défilé des Rois mages de l''Ateneo** le 5 janvier en fin d''après-midi. L''**Alcázar est fermé le 25 décembre et les 1er et 6 janvier**.'
+respuestaCorta: 'Les illuminations se sont allumées le **27 novembre 2026** dans **316 rues et places** et restent allumées jusqu''au 5 janvier, et dès ce jour la façade de l''hôtel de ville accueille un **mapping gratuit sur la Plaza de San Francisco**, avec **six représentations par jour entre 18 h 30 et 22 h 15**. L''incontournable : la **Feria del Belén** près de la cathédrale, les **douceurs des couvents**, une **zambomba** et le **défilé des Rois mages de l''Ateneo** le 5 janvier en fin d''après-midi. L''**Alcázar est fermé le 25 décembre et les 1er et 6 janvier**.'
 faq:
   - pregunta: "Quand s'allument les illuminations de Noël à Séville en 2026 ?"
-    respuesta: "La mairie n'a pas encore publié la date pour 2026. En 2025, les illuminations ont été inaugurées le samedi 29 novembre à 18 h 30, avec quelque 300 rues décorées de motifs de Noël, comme l'Avenida de la Constitución, Tetuán, Reyes Católicos ou San Pablo."
+    respuesta: "Elles se sont allumées le vendredi 27 novembre 2026, avec une cérémonie à 17 h 30 sur l'Avenida de la Constitución. Plus de 9,2 millions de LED dans 316 rues et places de tous les quartiers, allumées chaque jour de 18 h 30 à 1 h jusqu'au 5 janvier ; le soir du réveillon, jusqu'à 8 h le 1er janvier."
   - pregunta: "À quelle heure a lieu le spectacle de lumière de la Plaza de San Francisco ?"
-    respuesta: "Lors de l'édition 2025, le mapping « Acordes de Sevilla » était projeté sur la façade de l'hôtel de ville chaque jour de 18 h 30 à 23 h, avec des représentations d'environ 14 minutes, et se prolongeait jusqu'à minuit certains soirs de fête. C'est gratuit et sans réservation : les premières représentations sont les plus tranquilles."
+    respuesta: "En 2026-27, le mapping, consacré à l'histoire de l'hôtel de ville lui-même, est projeté sur sa façade depuis le 28 novembre, avec six représentations par jour d'environ 15 minutes entre 18 h 30 et 22 h 15. C'est gratuit et sans réservation : les premières représentations sont les plus tranquilles."
   - pregunta: "Le Real Alcázar est-il ouvert à Noël ?"
     respuesta: "Il est fermé le 25 décembre, le 1er janvier et le 6 janvier, et les 24 et 31 décembre il a des horaires réduits. Le reste de l'hiver, il ouvre de 9 h 30 à 17 h, avec une dernière entrée une heure avant. Le soir, ses jardins accueillent le spectacle de lumière Naturaleza Encendida, avec un billet séparé."
   - pregunta: "À quelle heure a lieu le défilé des Rois mages de Séville ?"
@@ -52,10 +52,10 @@ actividades:
 ---
 ## Le calendrier en un coup d'œil
 
-| Quoi | Où | Quand (édition 2025) | Prix |
+| Quoi | Où | Quand | Prix |
 | --- | --- | --- | --- |
-| Allumage des illuminations | Centre et quartiers, quelque 300 rues | 29 novembre, 18 h 30 | Gratuit |
-| Mapping « Acordes de Sevilla » | Plaza de San Francisco, façade de l'hôtel de ville | À partir du 29 novembre, de 18 h 30 à 23 h | Gratuit |
+| Allumage des illuminations | Centre et quartiers, 316 rues et places | 27 novembre 2026 (déjà eu lieu) ; illuminations de 18 h 30 à 1 h jusqu'au 5 janvier | Gratuit |
+| Mapping de Noël | Plaza de San Francisco, façade de l'hôtel de ville | À partir du 28 novembre, six représentations entre 18 h 30 et 22 h 15 | Gratuit |
 | Feria del Belén | Entre la cathédrale et l'Archivo de Indias | 8 novembre – 23 décembre | Gratuit |
 | Crèche de l'hôtel de ville | Arquillo del Ayuntamiento | Toute la journée | Gratuit |
 | Setalandia | Plaza de la Encarnación (Setas) | 25 novembre – 5 janvier (fermé les 24 et 31) | Gratuit |
@@ -67,13 +67,13 @@ actividades:
 | Douze coups de minuit | Plaza Nueva | 31 décembre | Gratuit |
 | Défilé des Rois mages de l'Ateneo | Centre et Triana | 5 janvier, en fin d'après-midi | Gratuit |
 
-Ce sont les dates de l'édition 2025-26 : la mairie publie le programme 2026 fin novembre et nous mettrons le guide à jour dès sa parution.
+L'allumage et le mapping sont ceux de 2026-27. Les autres dates sont celles de l'édition 2025-26, en attendant le détail du programme de cette année (devise « Y la estrella paró aquí ») ; vérifiez-les avant de partir.
 
 ## Les illuminations et le mapping de la Plaza de San Francisco
 
 Séville illumine quelque **300 rues avec des motifs religieux** : l'Enfant Jésus, la Vierge, le bœuf et l'âne, certains à grande échelle. Les rues les plus animées sont **Tetuán, Sierpes, Salvador, Reyes Católicos et l'Avenida de la Constitución**.
 
-Le clou du spectacle est le **mapping sur la façade plateresque de l'hôtel de ville**, sur la Plaza de San Francisco. En 2025, il s'appelait « Acordes de Sevilla », durait environ 14 minutes et faisait entendre *Carmen* et le groupe Triana. Il est répété chaque soir de 18 h 30 à 23 h ; le soir de Noël, le jour de Noël et la veille de l'Épiphanie, il s'est prolongé jusqu'à minuit.
+Le clou du spectacle est le **mapping sur la façade plateresque de l'hôtel de ville**, sur la Plaza de San Francisco. En 2026-27, il raconte l'histoire du bâtiment en une quinzaine de minutes, avec six représentations chaque soir entre 18 h 30 et 22 h 15 (en 2025, c'était « Acordes de Sevilla », sur des musiques de *Carmen* et du groupe Triana).
 
 Pour le voir sans bousculade et sans marcher, le **tuk-tuk électrique privé** parcourt en une heure le centre et la Plaza de España, rien que pour votre groupe, jusqu'à quatre personnes.
 

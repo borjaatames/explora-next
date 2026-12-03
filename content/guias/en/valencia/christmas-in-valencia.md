@@ -1,11 +1,11 @@
 ---
 titulo: "Christmas in Valencia 2026: lights, Christmas markets, Expojove and the Three Kings Parade"
-descripcion: "Christmas in Valencia 2026: free Saturday fireworks at 18:30 on Plaza del Ayuntamiento, Christmas markets, nativity scenes, Expojove (26 Dec-4 Jan), parade."
+descripcion: "Christmas in Valencia 2026: free Saturday fireworks at 20:30 on Plaza del Ayuntamiento, Christmas markets, nativity scenes, Expojove (26 Dec-4 Jan), parade."
 categoria: "valencia"
 slug: "christmas-in-valencia"
 fecha: "2026-07-30"
-fecha_actualizacion: "2026-11-27"
-datosComprobados: "2026-11-01"
+fecha_actualizacion: "2026-12-03"
+datosComprobados: "2026-12-03"
 autor: Borja
 publicada: true
 destacada: false
@@ -28,10 +28,10 @@ slugs:
   it: natale-a-valencia
   pt: natal-em-valencia
 reservasArriba: true
-respuestaCorta: "Christmas in Valencia revolves around **Plaza del Ayuntamiento**: a switch-on with fireworks (in 2026, **Friday 4 December at 19:00**), **free firework-and-music shows every Saturday at 18:30**, a 25-metre tree and the city nativity scene. Five minutes away is the **Plaza de la Reina crafts market** (29 November to 6 January in 2025). With kids, **Expojove** runs from **26 December 2026 to 4 January 2027**, from €3. The **Three Kings Parade** sets off on 5 January at 17:30."
+respuestaCorta: "Christmas in Valencia revolves around **Plaza del Ayuntamiento**: a switch-on with fireworks (in 2026, **Friday 4 December at 19:30**), **free firework-and-music shows every Saturday at 20:30**, a 25-metre tree and the city nativity scene. Five minutes away is the **Plaza de la Reina crafts market** (29 November to 6 January in 2025). With kids, **Expojove** runs from **26 December 2026 to 4 January 2027**, from €3. The **Three Kings Parade** sets off on 5 January at 17:30."
 faq:
   - pregunta: "When do the Valencia Christmas lights go on in 2026?"
-    respuesta: "In 2026 the switch-on is on **Friday 4 December, from 19:00 to 20:00**, on Plaza del Ayuntamiento; buses are diverted from 17:00. In 2025 it was on 21 November at 19:30, with live music, a firework show and a 25-metre tree. There were more than 300 light arches and 45 Christmas trees spread across the districts."
+    respuesta: "In 2026 the switch-on is on **Friday 4 December at 19:30** on Plaza del Ayuntamiento, led by the 2027 Falleras Mayores; expect road closures and bus diversions that day. In 2025 it was on 21 November, with live music, a firework show and a 25-metre tree."
   - pregunta: "Where are the Christmas markets in Valencia?"
     respuesta: "The main ones in 2025 were the Christmas crafts fair on Plaza de la Reina (29 November to 6 January, with 30 wooden stalls), the traditional market on Calle Hospital and Avenida del Oeste (10 December to 4 January, 9:00 to 22:00), the market at the City of Arts and Sciences by the Umbracle (12 December to 6 January, with 50 stalls) and those at the Mercado de Colón."
   - pregunta: "When is Expojove 2026?"
@@ -39,7 +39,7 @@ faq:
   - pregunta: "What time is the Three Kings Parade in Valencia?"
     respuesta: "In 2026 the Kings arrived by boat at 16:30 at Plaza de la Sal in the Marina Norte, and the parade left Puente de las Flores at 17:30. It went along Porta de la Mar, General Tovar, Calle de la Paz, Plaza de la Reina and San Vicente to Plaza del Ayuntamiento, with more than 1,300 participants."
   - pregunta: "Are there fireworks at Christmas in Valencia?"
-    respuesta: "Yes. In 2025-26 there was a firework-and-music show (piromusical) of about three minutes every Saturday at 18:30 on Plaza del Ayuntamiento, from the 21 November switch-on until 3 January, plus a closing one on 5 January. They're free; get there ten minutes early for a good spot."
+    respuesta: "Yes. In 2026-27 the Espurnes de Nadal fireworks go off at **20:30** on Plaza del Ayuntamiento on Saturdays **5, 12, 19 and 26 December and 2 January**, on top of the 4 December switch-on and a final show on 5 January as part of the Three Kings Parade. On New Year's Eve there's a fireworks display right after the midnight chimes. They're free; get there ten minutes early for a good spot."
 actividades:
   - tour-tapas-bebidas-noche-valencia
   - tuk-tuk-privado-valencia-1-hora
@@ -52,10 +52,10 @@ actividades:
 ---
 ## The season at a glance
 
-| What | Where | When (2025-26 edition) | Price |
+| What | Where | When (2026-27) | Price |
 | --- | --- | --- | --- |
-| Lights switch-on and fireworks | Plaza del Ayuntamiento | **4 December 2026, 19:00** | Free |
-| Piromusicales (firework shows) | Plaza del Ayuntamiento | Saturdays at 18:30 until 3 January, plus 5 January | Free |
+| Lights switch-on and fireworks | Plaza del Ayuntamiento | **4 December 2026, 19:30** | Free |
+| Piromusicales (Espurnes de Nadal fireworks) | Plaza del Ayuntamiento | Saturdays 5, 12, 19 and 26 December and 2 January at 20:30; plus 5 January, with the parade | Free |
 | 25 m tree and city nativity scene | Plaza del Ayuntamiento | From the switch-on until Epiphany | Free |
 | Christmas crafts fair | Plaza de la Reina | 29 November – 6 January | Free |
 | Nativity-makers' market | Mercado de Colón | 29 November – 8 December | Free |
@@ -66,13 +66,13 @@ actividades:
 | Kings arrive by sea | Plaza de la Sal, Marina Norte | 5 January, 16:30 | Free |
 | Three Kings Parade | Puente de las Flores – Plaza del Ayuntamiento | 5 January, 17:30 | Free |
 
-The switch-on (4 December) and Expojove already have their 2026 dates; the rest are the 2025-26 dates while the city publishes the full 2026-27 programme. Check again before you go.
+The switch-on (4 December, 19:30), the Saturday fireworks and Expojove are confirmed for 2026-27; the rest are 2025-26 dates until the city publishes its full programme. Check again before you go.
 
 ## Lights and fireworks on Plaza del Ayuntamiento
 
 In 2025 Valencia switched on Christmas with fireworks, live music and a **25-metre tree**, five metres taller than the year before. There were more than 300 arches, 60 glittering arches on **Calle de la Paz**, a giant comet by the **Torres de Serranos**, an illuminated nativity scene on Calle del Hospital, and a walk-through bauble and bell on Plaza de Segrelles and Plaza del Patriarca.
 
-The most Valencian touch is the **Saturday piromusicales at 18:30**: three minutes of fireworks timed to a song, free, on the same square. In 2025 city-centre shopkeepers also set up an ice rink, a carousel, a little train and a Ferris wheel between Plaza del Ayuntamiento and Plaza de San Agustín.
+The most Valencian touch is the **Saturday piromusicales at 20:30**: three minutes of fireworks timed to a song, free, on the same square. In 2025 city-centre shopkeepers also set up an ice rink, a carousel, a little train and a Ferris wheel between Plaza del Ayuntamiento and Plaza de San Agustín.
 
 If you're a group and don't fancy walking, the **private tuk-tuk** covers the Torres de Serranos, the Marina, the beach and the City of Arts and Sciences in an hour, for up to 8 people.
 
@@ -89,7 +89,7 @@ If you're a group and don't fancy walking, the **private tuk-tuk** covers the To
 
 1. **17:00, Plaza de la Reina:** the crafts fair and the cathedral in the late-afternoon light.
 2. **17:45, Calle de la Paz:** the glittering arches, now in the dark.
-3. **18:30, Plaza del Ayuntamiento:** the firework show if it's a Saturday, plus the tree and nativity scene.
+3. **18:30, Plaza del Ayuntamiento:** the tree and nativity scene (on a Saturday, come back at 20:30 for the fireworks).
 4. **19:15, Mercado de Colón:** horchata or hot chocolate under the Art Nouveau ironwork.
 5. **20:00, tapas in Ruzafa or El Carmen.**
 

@@ -4,8 +4,8 @@ descripcion: "Navidad en Granada 2026: luces de la Plaza del Carmen, mercadillos
 categoria: "granada"
 slug: "navidad-granada"
 fecha: "2026-10-03"
-fecha_actualizacion: "2026-11-07"
-datosComprobados: "2026-11-01"
+fecha_actualizacion: "2026-12-03"
+datosComprobados: "2026-12-03"
 autor: Borja
 publicada: true
 destacada: false
@@ -28,10 +28,10 @@ slugs:
   it: natale-a-granada
   pt: natal-em-granada
 reservasArriba: true
-respuestaCorta: 'Las luces se encienden a **finales de noviembre** (el 29 en 2025) y siguen hasta el 7 de enero, con un **espectáculo de luz y villancicos en la Plaza del Carmen a las 19:00, 20:00 y 21:00**. La **Alhambra** abre en invierno de 8:30 a 18:00 y **cierra solo el 25 de diciembre y el 1 de enero**; sus entradas de Navidad vuelan. Además: **Sierra Nevada** a unos 30 km (abrió el 29 de noviembre en 2025), la **Cabalgata** del 5 de enero a las 17:00 y el **2 de enero**, Día de la Toma, con la **Alcazaba gratis** y la tradición de tocar la campana de la Torre de la Vela (cerrada temporalmente desde los terremotos de agosto de 2026: comprueba si abre).'
+respuestaCorta: 'Las luces se encendieron el **2 de diciembre de 2026** en Puerta Real y siguen hasta el 6 de enero, de 18:30 a 1:00 en el centro; en 2025 la **Plaza del Carmen** tuvo además un espectáculo de luz y villancicos a las 19:00, 20:00 y 21:00. La **Alhambra** abre en invierno de 8:30 a 18:00 y **cierra solo el 25 de diciembre y el 1 de enero**; sus entradas de Navidad vuelan. Además: **Sierra Nevada** a unos 30 km (abrió el 29 de noviembre en 2025), la **Cabalgata** del 5 de enero a las 17:00 y el **2 de enero**, Día de la Toma, con la **Alcazaba gratis** y la tradición de tocar la campana de la Torre de la Vela (cerrada temporalmente desde los terremotos de agosto de 2026: comprueba si abre).'
 faq:
   - pregunta: "¿Cuándo se encienden las luces de Navidad en Granada en 2026?"
-    respuesta: "La fecha de 2026 aún no es oficial. En 2025 el encendido fue el sábado 29 de noviembre en la Plaza del Carmen, con un espectáculo a las 20:00 y el encendido a las 20:30. Las luces del centro se encienden a las 18:30 y se apagan a la 1:00, a las 3:00 los viernes, sábados y vísperas de festivo, y a las 5:00 en Nochebuena y Nochevieja."
+    respuesta: "Se encendieron el miércoles 2 de diciembre de 2026 a las 19:30 en Puerta Real, tras un pasacalles desde la Plaza del Carmen. Son más de 2,7 millones de puntos de luz LED, encendidos cada día desde las 18:30 hasta la 1:00 en el centro (medianoche en los barrios), con horario ampliado los viernes, sábados y vísperas de festivo, hasta el 6 de enero."
   - pregunta: "¿Abre la Alhambra en Navidad?"
     respuesta: "Sí, todos los días menos el 25 de diciembre y el 1 de enero. En invierno abre de 8:30 a 18:00, y la visita nocturna a los Palacios Nazaríes es los viernes y sábados de 20:00 a 21:30. Las entradas salen hasta un año antes y las de los puentes de diciembre y Navidad se agotan pronto: si no hay, una visita guiada con la entrada incluida es la alternativa."
   - pregunta: "¿Qué se celebra en Granada el 2 de enero?"
@@ -52,9 +52,9 @@ actividades:
 ---
 ## El calendario de un vistazo
 
-| Qué | Dónde | Cuándo (edición 2025-26) | Precio |
+| Qué | Dónde | Cuándo | Precio |
 | --- | --- | --- | --- |
-| Encendido de luces | Plaza del Carmen | 29 de noviembre, 20:00 | Gratis |
+| Encendido de luces | Puerta Real | 2 de diciembre de 2026, 19:30 (ya celebrado); luces hasta el 6 de enero | Gratis |
 | Espectáculo de luz y villancicos | Plaza del Carmen | Cada día, 19:00, 20:00 y 21:00 | Gratis |
 | Mercado de artesanía | Puerta Real | Diciembre | Gratis |
 | Mercado de belenes y de dulces conventuales | Plaza Bib-Rambla | Diciembre | Gratis |
@@ -66,11 +66,11 @@ actividades:
 | Día de la Toma | Ayuntamiento, Capilla Real, Alcazaba | 2 de enero | Gratis |
 | Cabalgata de Reyes | Constitución – Gran Vía – Ayuntamiento | 5 de enero, 17:00 | Gratis |
 
-Son fechas de la edición 2025-26. El Ayuntamiento presenta el programa a finales de noviembre; actualizaremos la guía cuando salga.
+El encendido es de 2026; el resto son fechas de la edición 2025-26 hasta que el Ayuntamiento detalle el programa de este año. Compruébalas antes de ir.
 
 ## Luces, mercadillos y el espectáculo de la Plaza del Carmen
 
-En 2025 el alumbrado se encendió el **sábado 29 de noviembre**: espectáculo de baile y villancicos granadinos a las 20:00 y encendido a las 20:30, con coros repartidos por Bib-Rambla, Puerta Real, Zacatín y la Fuente de las Batallas. Las luces duraron hasta el 7 de enero.
+En 2026 el alumbrado se encendió el **miércoles 2 de diciembre a las 19:30 en Puerta Real**, con un pasacalles desde la Plaza del Carmen, más de 2,7 millones de puntos LED y nuevos elementos luminosos de gran tamaño; dura hasta el 6 de enero. En 2025 el acto fue en la Plaza del Carmen, con baile y villancicos granadinos y coros por Bib-Rambla, Zacatín y la Fuente de las Batallas.
 
 - **Espectáculo de luz y villancicos:** cada día a las 19:00, 20:00 y 21:00 en la Plaza del Carmen, ante el Ayuntamiento.
 - **Horario de las luces en el centro:** de 18:30 a 1:00; hasta las 3:00 viernes, sábados y vísperas; hasta las 5:00 el 24 y el 31.

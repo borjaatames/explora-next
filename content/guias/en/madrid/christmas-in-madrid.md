@@ -5,7 +5,7 @@ metaTitle: 'Christmas in Madrid 2026: lights, Naviluz, markets'
 categoria: "madrid"
 slug: "christmas-in-madrid"
 fecha: "2026-08-30"
-fecha_actualizacion: "2026-11-15"
+fecha_actualizacion: "2026-12-03"
 autor: Borja
 publicada: true
 destacada: true
@@ -51,7 +51,7 @@ actividades:
 | New Year's Eve chimes | Puerta del Sol | 31 December | Free, capacity-limited |
 | Three Kings Parade | Castellana – Cibeles | 5 January, from 18:00 | Free |
 
-**Confirmed (4 November 2026):** the city switches the lights on on Saturday 21 November with an event in Plaza de Cibeles, and they stay on until 6 January 2027. The event starts at 19:30. The other dates are from the last edition until the 2026 programme is out.
+**Confirmed (4 November 2026):** the city switches the lights on on Saturday 21 November with an event in Plaza de Cibeles, and they stay on until 6 January 2027. The event (already held) began at 19:00, with drones and fireworks. The other dates are from the last edition until the 2026 programme is out.
 
 ## Seeing the lights
 

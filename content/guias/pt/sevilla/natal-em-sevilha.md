@@ -1,11 +1,11 @@
 ---
 titulo: "Natal em Sevilha 2026: luzes, mapping de San Francisco, presépios e Cavalgada"
-descripcion: "Natal em Sevilha 2026: mapping de San Francisco (18h30-23h00), Feira do Presépio, mercados, doces conventuais, zambombas, Cavalgada e feriados."
+descripcion: "Natal em Sevilha 2026: mapping de San Francisco (18h30-22h15), Feira do Presépio, mercados, doces conventuais, zambombas, Cavalgada e feriados."
 categoria: "sevilla"
 slug: "natal-em-sevilha"
 fecha: "2026-05-14"
-fecha_actualizacion: "2026-11-27"
-datosComprobados: "2026-11-01"
+fecha_actualizacion: "2026-12-03"
+datosComprobados: "2026-12-03"
 autor: Borja
 publicada: true
 destacada: false
@@ -28,12 +28,12 @@ slugs:
   it: natale-a-siviglia
   pt: natal-em-sevilha
 reservasArriba: true
-respuestaCorta: 'As luzes acendem-se no **final de novembro** (a 29 em 2025) em cerca de **300 ruas**, e a partir desse dia a fachada da Câmara Municipal acolhe um **mapping gratuito na Plaza de San Francisco**, com sessões das **18h30 às 23h00**. O imprescindível: a **Feira do Presépio** junto à Catedral, os **doces conventuais**, uma **zambomba** e a **Cavalgada do Ateneo** a 5 de janeiro à tarde. O **Alcázar fecha a 25 de dezembro e a 1 e 6 de janeiro**.'
+respuestaCorta: 'As luzes acenderam-se a **27 de novembro de 2026** em **316 ruas e praças** e ficam até 5 de janeiro, e a partir desse dia a fachada da Câmara Municipal acolhe um **mapping gratuito na Plaza de San Francisco**, com **seis sessões diárias entre as 18h30 e as 22h15**. O imprescindível: a **Feira do Presépio** junto à Catedral, os **doces conventuais**, uma **zambomba** e a **Cavalgada do Ateneo** a 5 de janeiro à tarde. O **Alcázar fecha a 25 de dezembro e a 1 e 6 de janeiro**.'
 faq:
   - pregunta: "Quando se acendem as luzes de Natal em Sevilha em 2026?"
-    respuesta: "A Câmara Municipal ainda não publicou a data de 2026. Em 2025 a iluminação foi inaugurada no sábado, 29 de novembro, às 18h30, com cerca de 300 ruas iluminadas com motivos natalícios, como a Avenida de la Constitución, Tetuán, Reyes Católicos ou San Pablo."
+    respuesta: "Acenderam-se na sexta-feira, 27 de novembro de 2026, com uma cerimónia às 17h30 na Avenida de la Constitución. São mais de 9,2 milhões de LED em 316 ruas e praças de todos os bairros, acesos todos os dias das 18h30 à 1h00 até 5 de janeiro; na passagem de ano, até às 8h00 do dia 1."
   - pregunta: "A que horas é o espetáculo de luzes da Plaza de San Francisco?"
-    respuesta: "Na edição de 2025 o mapping «Acordes de Sevilla» era projetado na fachada da Câmara Municipal todos os dias das 18h30 às 23h00, com sessões de cerca de 14 minutos, e prolongava o horário até à meia-noite em noites especiais. É grátis e sem reserva: as primeiras sessões são as mais tranquilas."
+    respuesta: "Em 2026-27 o mapping, sobre a história da própria Câmara Municipal, é projetado na fachada desde 28 de novembro, com seis sessões diárias de cerca de 15 minutos entre as 18h30 e as 22h15. É grátis e sem reserva: as primeiras sessões são as mais tranquilas."
   - pregunta: "O Real Alcázar abre no Natal?"
     respuesta: "Fecha a 25 de dezembro, a 1 de janeiro e a 6 de janeiro, e a 24 e 31 de dezembro tem horário reduzido. No resto do inverno abre das 9h30 às 17h00, com última entrada uma hora antes. À noite, os seus jardins acolhem o espetáculo de luz Naturaleza Encendida, com bilhete à parte."
   - pregunta: "A que horas é a Cavalgada de Reis de Sevilha?"
@@ -52,10 +52,10 @@ actividades:
 ---
 ## O calendário num relance
 
-| O quê | Onde | Quando (edição 2025) | Preço |
+| O quê | Onde | Quando | Preço |
 | --- | --- | --- | --- |
-| Acendimento da iluminação | Centro e bairros, cerca de 300 ruas | 29 de novembro, 18h30 | Grátis |
-| Mapping «Acordes de Sevilla» | Plaza de San Francisco, fachada da Câmara Municipal | A partir de 29 de novembro, das 18h30 às 23h00 | Grátis |
+| Acendimento da iluminação | Centro e bairros, 316 ruas e praças | 27 de novembro de 2026 (já realizado); luzes das 18h30 à 1h00 até 5 de janeiro | Grátis |
+| Mapping de Natal | Plaza de San Francisco, fachada da Câmara Municipal | A partir de 28 de novembro, seis sessões entre as 18h30 e as 22h15 | Grátis |
 | Feira do Presépio | Entre a Catedral e o Arquivo das Índias | 8 de novembro – 23 de dezembro | Grátis |
 | Presépio da Câmara Municipal | Arquillo do Ayuntamiento | Todo o dia | Grátis |
 | Setalandia | Plaza de la Encarnación (Setas) | 25 de novembro – 5 de janeiro (fecha a 24 e 31) | Grátis |
@@ -67,13 +67,13 @@ actividades:
 | Badaladas | Plaza Nueva | 31 de dezembro | Grátis |
 | Cavalgada do Ateneo | Centro e Triana | 5 de janeiro, à tarde | Grátis |
 
-São datas da edição 2025-26: a Câmara publica o programa de 2026 no final de novembro e atualizaremos o guia assim que sair.
+O acendimento e o mapping são de 2026-27. As restantes datas são da edição 2025-26 até a Câmara detalhar o programa deste ano (lema «Y la estrella paró aquí»); confirme-as antes de ir.
 
 ## Luzes e o mapping da Plaza de San Francisco
 
 Sevilha ilumina cerca de **300 ruas com motivos religiosos**: o Menino, a Virgem, o boi e a mula, alguns em grande escala. As ruas com mais ambiente são **Tetuán, Sierpes, Salvador, Reyes Católicos e a Avenida de la Constitución**.
 
-O prato forte é o **mapping sobre a fachada plateresca da Câmara Municipal**, na Plaza de San Francisco. Em 2025 chamou-se «Acordes de Sevilla», durava cerca de 14 minutos e soavam *Carmen* e o grupo Triana. Repete-se todas as tardes das 18h30 às 23h00; na Consoada, no dia de Natal e na véspera de Reis prolongou-se até à meia-noite.
+O prato forte é o **mapping sobre a fachada plateresca da Câmara Municipal**, na Plaza de San Francisco. Em 2026-27 conta a história do edifício em cerca de 15 minutos, com seis sessões todas as tardes entre as 18h30 e as 22h15 (em 2025 foi «Acordes de Sevilla», com música de *Carmen* e do grupo Triana).
 
 Para o ver sem confusão e sem caminhar, o **tuk-tuk privado elétrico** percorre numa hora o centro e a Plaza de España, só para o seu grupo de até quatro pessoas.
 

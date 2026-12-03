@@ -1,11 +1,11 @@
 ---
 titulo: "Weihnachten in Sevilla 2026: Lichter, Lichtshow an der Plaza de San Francisco, Krippen und Dreikönigsumzug"
-descripcion: "Weihnachten in Sevilla 2026: Lichtshow an der Plaza de San Francisco (18:30-23:00), Krippenmarkt, Klostergebäck, Zambombas, Umzug und Feiertage."
+descripcion: "Weihnachten in Sevilla 2026: Lichtshow an der Plaza de San Francisco (18:30-22:15), Krippenmarkt, Klostergebäck, Zambombas, Umzug und Feiertage."
 categoria: "sevilla"
 slug: "weihnachten-sevilla"
 fecha: "2026-05-14"
-fecha_actualizacion: "2026-09-24"
-datosComprobados: "2026-11-01"
+fecha_actualizacion: "2026-12-03"
+datosComprobados: "2026-12-03"
 autor: Borja
 publicada: true
 destacada: false
@@ -27,12 +27,12 @@ slugs:
   it: natale-a-siviglia
   pt: natal-em-sevilha
 reservasArriba: true
-respuestaCorta: "Die Lichter gehen **Ende November** an (2025 am 29.), in rund **300 Straßen**, und ab diesem Tag läuft an der Rathausfassade eine **kostenlose Lichtprojektion auf der Plaza de San Francisco**, von **18:30 bis 23:00 Uhr**. Nicht verpassen: den **Krippenmarkt** an der Kathedrale, **Klostergebäck**, eine **Zambomba** und den **Dreikönigsumzug** am Nachmittag des 5. Januar. Der **Alcázar ist am 25. Dezember sowie am 1. und 6. Januar geschlossen**."
+respuestaCorta: "Die Lichter gingen am **27. November 2026** an, in **316 Straßen und Plätzen**, und leuchten bis zum 5. Januar, und ab diesem Tag läuft an der Rathausfassade eine **kostenlose Lichtprojektion auf der Plaza de San Francisco**, mit **sechs Vorführungen täglich zwischen 18:30 und 22:15 Uhr**. Nicht verpassen: den **Krippenmarkt** an der Kathedrale, **Klostergebäck**, eine **Zambomba** und den **Dreikönigsumzug** am Nachmittag des 5. Januar. Der **Alcázar ist am 25. Dezember sowie am 1. und 6. Januar geschlossen**."
 faq:
   - pregunta: "Wann gehen die Weihnachtslichter in Sevilla 2026 an?"
-    respuesta: "Das Datum für 2026 ist noch nicht veröffentlicht. 2025 wurde die Beleuchtung am Samstag, 29. November, um 18:30 Uhr eingeschaltet, in rund 300 Straßen, darunter Avenida de la Constitución, Tetuán, Reyes Católicos und San Pablo."
+    respuesta: "Sie gingen am Freitag, 27. November 2026, an, mit einer Feier um 17:30 Uhr auf der Avenida de la Constitución. Über 9,2 Millionen LEDs in 316 Straßen und Plätzen aller Viertel leuchten täglich von 18:30 bis 1:00 Uhr bis zum 5. Januar; an Silvester bis 8:00 Uhr am 1. Januar."
   - pregunta: "Wann läuft die Lichtshow an der Plaza de San Francisco?"
-    respuesta: "2025 lief die Projektion „Acordes de Sevilla“ täglich von 18:30 bis 23:00 Uhr auf der Rathausfassade, jede Vorführung dauerte etwa 14 Minuten, an einigen besonderen Abenden bis Mitternacht. Kostenlos und ohne Reservierung: Die ersten Vorführungen sind am ruhigsten."
+    respuesta: "2026/27 läuft die Projektion über die Geschichte des Rathauses ab dem 28. November an seiner Fassade, mit sechs Vorführungen täglich von je etwa 15 Minuten zwischen 18:30 und 22:15 Uhr. Kostenlos und ohne Reservierung: Die ersten Vorführungen sind am ruhigsten."
   - pregunta: "Hat der Real Alcázar an Weihnachten geöffnet?"
     respuesta: "Am 25. Dezember, 1. Januar und 6. Januar ist er geschlossen, am 24. und 31. Dezember gelten verkürzte Zeiten. Sonst im Winter 9:30 bis 17:00 Uhr, letzter Einlass eine Stunde vorher. Abends gibt es in den Gärten die Lichtshow Naturaleza Encendida mit eigenem Ticket."
   - pregunta: "Wann ist der Dreikönigsumzug in Sevilla?"
@@ -51,10 +51,10 @@ actividades:
 ---
 ## Der Kalender auf einen Blick
 
-| Was | Wo | Wann (Ausgabe 2025) | Preis |
+| Was | Wo | Wann | Preis |
 | --- | --- | --- | --- |
-| Einschalten der Lichter | Zentrum und Viertel, rund 300 Straßen | 29. November, 18:30 Uhr | Kostenlos |
-| Projektion „Acordes de Sevilla“ | Plaza de San Francisco, Rathausfassade | Ab 29. November, 18:30–23:00 Uhr | Kostenlos |
+| Einschalten der Lichter | Zentrum und Viertel, 316 Straßen und Plätze | 27. November 2026 (bereits erfolgt); Licht 18:30–1:00 Uhr bis 5. Januar | Kostenlos |
+| Weihnachtsprojektion | Plaza de San Francisco, Rathausfassade | Ab 28. November, sechs Vorführungen zwischen 18:30 und 22:15 Uhr | Kostenlos |
 | Krippenmarkt (Feria del Belén) | Zwischen Kathedrale und Archivo de Indias | 8. November – 23. Dezember | Kostenlos |
 | Krippe des Rathauses | Rathaus-Torbogen | Ganztägig | Kostenlos |
 | Setalandia | Plaza de la Encarnación (Setas) | 25. November – 5. Januar (24. und 31. zu) | Kostenlos |
@@ -66,13 +66,13 @@ actividades:
 | Glockenschläge an Silvester | Plaza Nueva | 31. Dezember | Kostenlos |
 | Dreikönigsumzug | Zentrum und Triana | 5. Januar, nachmittags | Kostenlos |
 
-Das sind die Termine 2025/26: Die Stadt veröffentlicht das Programm 2026 Ende November, dann aktualisieren wir den Artikel.
+Einschalten und Projektion sind Termine von 2026/27. Die übrigen stammen aus der Ausgabe 2025/26, bis die Stadt das diesjährige Programm (Motto „Y la estrella paró aquí“) im Detail veröffentlicht; prüfe sie vor dem Besuch.
 
 ## Die Lichter und die Show an der Plaza de San Francisco
 
 Sevilla schmückt rund **300 Straßen mit religiösen Motiven**: Jesuskind, Maria, Ochs und Esel, manche riesengroß. Die stimmungsvollsten Straßen sind **Tetuán, Sierpes, Salvador, Reyes Católicos und die Avenida de la Constitución**.
 
-Höhepunkt ist die **Projektion auf die platereske Rathausfassade** an der Plaza de San Francisco. 2025 hieß sie „Acordes de Sevilla“, dauerte etwa 14 Minuten, mit Musik aus *Carmen* und der Rockband Triana. Sie läuft jeden Abend von 18:30 bis 23:00 Uhr; an Heiligabend, am ersten Weihnachtstag und am Vorabend von Dreikönig bis Mitternacht.
+Höhepunkt ist die **Projektion auf die platereske Rathausfassade** an der Plaza de San Francisco. 2026/27 erzählt sie in etwa 15 Minuten die Geschichte des Gebäudes, mit sechs Vorführungen jeden Abend zwischen 18:30 und 22:15 Uhr (2025 hieß sie „Acordes de Sevilla“, mit Musik aus *Carmen* und der Rockband Triana).
 
 Um die Lichter ohne Gedränge und lange Wege zu sehen: Das **private Elektro-Tuk-Tuk** fährt in einer Stunde durch das Zentrum und zur Plaza de España, nur für deine Gruppe mit bis zu vier Personen.
 

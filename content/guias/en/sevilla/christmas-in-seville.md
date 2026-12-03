@@ -1,11 +1,11 @@
 ---
 titulo: "Christmas in Seville 2026: lights, the Plaza de San Francisco light show, nativity scenes and the Three Kings Parade"
-descripcion: "Christmas in Seville 2026: free Plaza de San Francisco light show (18:30-23:00), nativity fair, markets, convent sweets, the parade and holiday hours."
+descripcion: "Christmas in Seville 2026: free Plaza de San Francisco light show (18:30-22:15), nativity fair, markets, convent sweets, the parade and holiday hours."
 categoria: "sevilla"
 slug: "christmas-in-seville"
 fecha: "2026-05-14"
-fecha_actualizacion: "2026-11-27"
-datosComprobados: "2026-11-01"
+fecha_actualizacion: "2026-12-03"
+datosComprobados: "2026-12-03"
 autor: Borja
 publicada: true
 destacada: false
@@ -27,12 +27,12 @@ slugs:
   it: natale-a-siviglia
   pt: natal-em-sevilha
 reservasArriba: true
-respuestaCorta: "The lights go on in **late November** (the 29th in 2025) across some **300 streets**, and from that day the City Hall façade hosts a **free projection show on Plaza de San Francisco**, running from **18:30 to 23:00**. The must-dos: the **nativity fair** by the cathedral, **convent sweets**, a **zambomba** and the **Three Kings Parade** on the afternoon of 5 January. The **Alcázar is closed on 25 December and on 1 and 6 January**."
+respuestaCorta: "The lights went on on **27 November 2026** across **316 streets and squares** and stay on until 5 January, and from that day the City Hall façade hosts a **free projection show on Plaza de San Francisco**, with **six showings a day between 18:30 and 22:15**. The must-dos: the **nativity fair** by the cathedral, **convent sweets**, a **zambomba** and the **Three Kings Parade** on the afternoon of 5 January. The **Alcázar is closed on 25 December and on 1 and 6 January**."
 faq:
   - pregunta: "When do the Seville Christmas lights go on in 2026?"
-    respuesta: "The city hasn't published the 2026 date yet. In 2025 the lights were switched on on Saturday 29 November at 18:30, with about 300 streets decorated, including Avenida de la Constitución, Tetuán, Reyes Católicos and San Pablo."
+    respuesta: "They went on on Friday 27 November 2026, with a ceremony at 17:30 on Avenida de la Constitución. There are more than 9.2 million LEDs across 316 streets and squares in every district, lit daily from 18:30 to 1:00 until 5 January; on New Year's Eve, until 8:00 on the 1st."
   - pregunta: "What time is the light show on Plaza de San Francisco?"
-    respuesta: "In 2025 the projection, called Acordes de Sevilla, ran on the City Hall façade every day from 18:30 to 23:00, each showing lasting about 14 minutes, and ran until midnight on a few special nights. It's free with no booking: the first showings are the calmest."
+    respuesta: "In 2026-27 the projection, about the history of City Hall itself, runs on its façade from 28 November with six showings a day, each about 15 minutes long, between 18:30 and 22:15. It's free with no booking: the first showings are the calmest."
   - pregunta: "Is the Real Alcázar open at Christmas?"
     respuesta: "It's closed on 25 December, 1 January and 6 January, and opens shorter hours on 24 and 31 December. The rest of the winter it's open 9:30 to 17:00, with last entry an hour before. At night its gardens host the Naturaleza Encendida light trail, ticketed separately."
   - pregunta: "What time is the Three Kings Parade in Seville?"
@@ -51,10 +51,10 @@ actividades:
 ---
 ## The season at a glance
 
-| What | Where | When (2025 edition) | Price |
+| What | Where | When | Price |
 | --- | --- | --- | --- |
-| Lights switch-on | Centre and neighbourhoods, about 300 streets | 29 November, 18:30 | Free |
-| Acordes de Sevilla projection | Plaza de San Francisco, City Hall façade | From 29 November, 18:30 to 23:00 | Free |
+| Lights switch-on | Centre and neighbourhoods, 316 streets and squares | 27 November 2026 (already held); lights 18:30 to 1:00 until 5 January | Free |
+| Christmas projection | Plaza de San Francisco, City Hall façade | From 28 November, six showings between 18:30 and 22:15 | Free |
 | Nativity fair (Feria del Belén) | Between the cathedral and the Archivo de Indias | 8 November – 23 December | Free |
 | City Hall nativity scene | City Hall archway | All day | Free |
 | Setalandia | Plaza de la Encarnación (Las Setas) | 25 November – 5 January (closed 24 & 31) | Free |
@@ -66,13 +66,13 @@ actividades:
 | New Year's Eve chimes | Plaza Nueva | 31 December | Free |
 | Three Kings Parade | Centre and Triana | 5 January, afternoon | Free |
 
-These are the 2025-26 dates: the city publishes the 2026 programme in late November and we'll update the guide as soon as it's out.
+The switch-on and the projection are 2026-27 dates. The rest are from the 2025-26 edition until the city details this year's programme (slogan: Y la estrella paró aquí); check before you go.
 
 ## The lights and the Plaza de San Francisco show
 
 Seville lights up about **300 streets with religious motifs**: the Christ Child, the Virgin, the ox and the mule, some of them huge. The streets with the most atmosphere are **Tetuán, Sierpes, Salvador, Reyes Católicos and Avenida de la Constitución**.
 
-The highlight is the **projection on the plateresque City Hall façade** on Plaza de San Francisco. In 2025 it was called Acordes de Sevilla, lasted about 14 minutes and featured music from *Carmen* and the Andalusian rock band Triana. It repeats every evening from 18:30 to 23:00; on Christmas Eve, Christmas Day and the eve of Epiphany it ran until midnight.
+The highlight is the **projection on the plateresque City Hall façade** on Plaza de San Francisco. In 2026-27 it tells the story of the building in about 15 minutes, with six showings every evening between 18:30 and 22:15 (in 2025 it was Acordes de Sevilla, with music from *Carmen* and the Andalusian rock band Triana).
 
 To see the lights without battling crowds or walking miles, the **private electric tuk-tuk** covers the centre and Plaza de España in an hour, just for your group of up to four.
 

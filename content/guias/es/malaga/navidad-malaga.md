@@ -4,8 +4,8 @@ descripcion: "Navidad en Málaga 2026: pases de luces en calle Larios a las 18:3
 categoria: "malaga"
 slug: "navidad-malaga"
 fecha: "2026-06-07"
-fecha_actualizacion: "2026-10-23"
-datosComprobados: "2026-11-01"
+fecha_actualizacion: "2026-12-03"
+datosComprobados: "2026-12-03"
 autor: Borja
 publicada: true
 destacada: false
@@ -28,12 +28,12 @@ slugs:
   it: natale-a-malaga
   pt: natal-em-malaga
 reservasArriba: true
-respuestaCorta: 'El espectáculo de luz y sonido de **calle Larios** tiene tres pases diarios, a las **18:30, 20:30 y 22:00**, desde el encendido de finales de noviembre (el 28 en 2025) hasta el 4 de enero, salvo el **24 y el 31 de diciembre**. A dos minutos, la **Catedral** tiene su propio mapping a las 19:00, 20:30 y 22:00. Completa con el **mercadillo del Paseo del Parque**, el **belén del Ayuntamiento** y la **Cabalgata del 5 de enero** a las 18:00. Y con 17 °C de máxima media en diciembre, el paseo por la playa es plan.'
+respuestaCorta: 'El espectáculo de luz y sonido de **calle Larios** tiene tres pases diarios, a las **18:30, 20:30 y 22:00**, desde el encendido del 27 de noviembre de 2026 hasta el 4 de enero de 2027, salvo el **24 y el 31 de diciembre**. A dos minutos, la **Catedral** estrena el mapping «El cielo desciende» a las 19:00, 20:30 y 22:00. Completa con el **mercadillo del Paseo del Parque**, el **belén del Ayuntamiento** y la **Cabalgata del 5 de enero** a las 18:00. Y con 17 °C de máxima media en diciembre, el paseo por la playa es plan.'
 faq:
   - pregunta: "¿A qué hora es el espectáculo de luces de calle Larios?"
-    respuesta: "En la edición 2025 hubo tres pases diarios, a las 18:30, 20:30 y 22:00, del 28 de noviembre al 4 de enero. El 24 y el 31 de diciembre y el 5 de enero las luces se encienden, pero sin música. Cada pase dura unos minutos y es gratis: para verlo bien, colócate en la mitad de la calle, entre la Plaza de la Constitución y la Alameda."
+    respuesta: "En 2026-27 hay tres pases diarios, a las 18:30, 20:30 y 22:00, del 27 de noviembre al 4 de enero. El 24 y el 31 de diciembre las luces se encienden, pero sin espectáculo. Cada pase dura unos minutos y es gratis: para verlo bien, colócate en la mitad de la calle, entre la Plaza de la Constitución y la Alameda."
   - pregunta: "¿Cuándo se encienden las luces de Navidad de Málaga en 2026?"
-    respuesta: "El Ayuntamiento anuncia la fecha a principios de noviembre. En 2025 fue el viernes 28 de noviembre a las 18:30 en calle Larios, con más de 2,7 millones de puntos de luz en el centro y unas 500 calles decoradas en los barrios."
+    respuesta: "Se encendieron el viernes 27 de noviembre de 2026, a partir de las 18:30, en calle Larios: pulsó el botón Matías Prats y después hubo concierto gratis de El Kanka. Las luces siguen hasta el 6 de enero."
   - pregunta: "¿Se puede ir a la playa en Málaga en Navidad?"
     respuesta: "A pasear y comer espetos, sí: según AEMET, la máxima media de diciembre en Málaga es de 17,5 °C, con unas 160 horas de sol y poco más de seis días de lluvia al mes. El baño es para valientes. La Malagueta está a diez minutos a pie de calle Larios."
   - pregunta: "¿Dónde tomar las uvas en Málaga?"
@@ -52,29 +52,29 @@ actividades:
 ---
 ## El calendario de un vistazo
 
-| Qué | Dónde | Cuándo (edición 2025) | Precio |
+| Qué | Dónde | Cuándo (2026-27) | Precio |
 | --- | --- | --- | --- |
-| Encendido de luces | Calle Larios | 28 de noviembre, 18:30 | Gratis |
-| «Natividad de luz» (luz y sonido) | Calle Larios | 28 de noviembre – 4 de enero; 18:30, 20:30 y 22:00 | Gratis |
-| «El pescador de sueños» (mapping) | Catedral, calle Molina Lario | 29 de noviembre – 4 de enero; 19:00, 20:30 y 22:00 | Gratis |
-| Mercadillo navideño | Paseo del Parque | 28 de noviembre – 6 de enero | Gratis |
-| Belén municipal | Patio del Ayuntamiento | 6 de diciembre – 6 de enero | Gratis |
-| Alice Christmas (jardín iluminado) | Jardín Botánico-Histórico La Concepción | 28 de noviembre – 6 de enero, de 18:30 a 22:30 | De pago |
-| Zambombas | Centro (Félix Sáenz, la Merced, Soho) | 12, 13, 17, 18 y 19 de diciembre, 19:00 | Gratis |
-| Música en Navidad | Plaza de la Constitución | 20 – 29 de diciembre | Gratis |
+| Encendido de luces | Calle Larios | 27 de noviembre, 18:30 (ya celebrado) | Gratis |
+| «Natividad de luz» (luz y sonido) | Calle Larios | 27 de noviembre – 4 de enero; 18:30, 20:30 y 22:00, salvo el 24 y el 31 | Gratis |
+| «El cielo desciende» (mapping, nuevo) | Torre sur de la Catedral, calle Molina Lario | 28 de noviembre – 4 de enero; 19:00, 20:30 y 22:00, salvo el 24 y el 31 | Gratis |
+| Mercadillo navideño | Paseo del Parque | Finales de noviembre – 7 de enero | Gratis |
+| Belén municipal | Patio del Ayuntamiento | Por confirmar (en 2025, 6 de diciembre – 6 de enero) | Gratis |
+| «Navidad en el Jardín de Oz» (jardín iluminado) | Jardín Botánico-Histórico La Concepción | 27 de noviembre – 6 de enero, por la tarde-noche | De pago |
+| Zambombas | Centro (Félix Sáenz, la Merced, Soho) | Por confirmar (en 2025, 12, 13, 17, 18 y 19 de diciembre, 19:00) | Gratis |
+| Música en Navidad | Plaza de la Constitución | Por confirmar (en 2025, 20 – 29 de diciembre) | Gratis |
 | Campanadas | Plaza de la Constitución | 31 de diciembre | Gratis |
-| Heraldo Real | Sale de la Alcazaba | 2 de enero, 17:30 | Gratis |
-| Cabalgata de Reyes | Sale del Ayuntamiento | 5 de enero, 18:00 | Gratis |
+| Heraldo Real | Sale de la Alcazaba | 2 de enero (en 2026, a las 17:30) | Gratis |
+| Cabalgata de Reyes | Sale del Ayuntamiento | 5 de enero (en 2026, a las 18:00) | Gratis |
 
-Son las fechas de la edición 2025-26. El Ayuntamiento suele anunciar el encendido a principios de noviembre y el programa completo a primeros de diciembre: actualizaremos la guía cuando salgan.
+El encendido, los pases de Larios, el mapping de la Catedral y el Jardín de Oz están confirmados para 2026-27. El resto sale del programa completo que el Ayuntamiento presenta a primeros de diciembre (en 2025, el día 3); mientras tanto damos como referencia las fechas de 2025.
 
 ## Las luces de calle Larios: horarios de los pases
 
-Málaga monta uno de los alumbrados más vistos de España. En 2025 el diseño se llamó **«Natividad de luz»**: estrellas, columnas y grandes medallones con escenas del nacimiento a lo largo de toda la calle, más de 2,7 millones de puntos LED en el centro y unas 500 calles decoradas en los barrios.
+Málaga monta uno de los alumbrados más vistos de España. En 2026-27 repite el espectáculo **«Natividad de luz»**: estrellas, columnas y grandes medallones con escenas del nacimiento a lo largo de toda la calle, sincronizados con la música. Además, 19 puntos de la ciudad estrenan arcos y adornos luminosos.
 
-- **Pases con música:** 18:30, 20:30 y 22:00, cada día del 28 de noviembre al 4 de enero. El **24 y el 31 de diciembre y el 5 de enero** las luces se encienden, pero sin espectáculo.
+- **Pases con música:** 18:30, 20:30 y 22:00, cada día del 27 de noviembre al 4 de enero. El **24 y el 31 de diciembre** las luces se encienden, pero sin espectáculo.
 - **Horario del alumbrado:** de 18:30 a 24:00 de domingo a miércoles; hasta las 2:00 de jueves a sábado y vísperas de festivo; el 24 y el 31, hasta las 6:00.
-- **Mapping de la Catedral:** «El pescador de sueños», de 8 a 9 minutos, a las 19:00, 20:30 y 22:00. Se puede encadenar con el pase de Larios de las 20:30 si sales rápido, pero es más cómodo hacer el de las 18:30 en Larios y el de las 19:00 en la Catedral.
+- **Mapping de la Catedral:** «El cielo desciende», nuevo este año, sobre la torre sur: un cuento de Navidad de unos 10 minutos protagonizado por una niña y por la fauna y la flora de Málaga, a las 19:00, 20:30 y 22:00 (no hay pases el 24 ni el 31). Se puede encadenar con el pase de Larios de las 20:30 si sales rápido, pero es más cómodo hacer el de las 18:30 en Larios y el de las 19:00 en la Catedral.
 - **El «bosque» de la Alameda:** la Alameda Principal se ilumina simulando un bosque bajo los ficus, y el **Paseo del Parque** suma 14 arcos y 36 árboles de luz junto al mercadillo.
 
 ## Una tarde de diciembre bien aprovechada
@@ -93,7 +93,7 @@ Para no tener que elegir bar, el **tour de vino y tapas** recorre cuatro locales
 
 ## Con niños
 
-- **Alice Christmas**, en el Jardín Botánico-Histórico La Concepción, a las afueras: un recorrido iluminado de 18:30 a 22:30. Las entradas se venden en lucesdelaconcepcion.es.
+- **«Navidad en el Jardín de Oz»**, en el Jardín Botánico-Histórico La Concepción, a las afueras: un recorrido de luz y música inspirado en *El mago de Oz*, del 27 de noviembre al 6 de enero. Las entradas se venden en lucesdelaconcepcion.es.
 - **Belén municipal** en el patio del Ayuntamiento y una **guía de 73 belenes** por la ciudad en belenes.malaga.eu.
 - **Reyes gigantes:** en 2025 Melchor estuvo en calle Alcazabilla, Gaspar en la Plaza Félix Sáenz y Baltasar en calle Compañía.
 - **Fiesta infantil con títeres** y cuentacuentos en diciembre, dentro del programa municipal.

@@ -1,11 +1,11 @@
 ---
 titulo: "Navidad en Valencia 2026: luces, mercadillos, Expojove y Cabalgata de Reyes"
-descripcion: "Navidad en Valencia 2026: piromusicales los sábados a las 18:30 en la Plaza del Ayuntamiento, mercadillos, belenes, Expojove (26 dic-4 ene) y Cabalgata."
+descripcion: "Navidad en Valencia 2026: piromusicales los sábados a las 20:30 en la Plaza del Ayuntamiento, mercadillos, belenes, Expojove (26 dic-4 ene) y Cabalgata."
 categoria: "valencia"
 slug: "navidad-valencia"
 fecha: "2026-07-30"
-fecha_actualizacion: "2026-11-27"
-datosComprobados: "2026-11-01"
+fecha_actualizacion: "2026-12-03"
+datosComprobados: "2026-12-03"
 autor: Borja
 publicada: true
 destacada: false
@@ -28,10 +28,10 @@ slugs:
   it: natale-a-valencia
   pt: natal-em-valencia
 reservasArriba: true
-respuestaCorta: 'La Navidad valenciana gira en torno a la **Plaza del Ayuntamiento**: encendido con pólvora (en 2026, el **viernes 4 de diciembre a las 19:00**), **piromusicales gratis cada sábado a las 18:30**, árbol de 25 metros y belén municipal. A cinco minutos, la **Feria de Artesanía de la Plaza de la Reina** (del 29 de noviembre al 6 de enero en 2025). Con niños, **Expojove** va del **26 de diciembre de 2026 al 4 de enero de 2027**, desde 3 €. La **Cabalgata** sale el 5 de enero a las 17:30.'
+respuestaCorta: 'La Navidad valenciana gira en torno a la **Plaza del Ayuntamiento**: encendido con pólvora (en 2026, el **viernes 4 de diciembre a las 19:30**), **piromusicales gratis cada sábado a las 20:30**, árbol de 25 metros y belén municipal. A cinco minutos, la **Feria de Artesanía de la Plaza de la Reina** (del 29 de noviembre al 6 de enero en 2025). Con niños, **Expojove** va del **26 de diciembre de 2026 al 4 de enero de 2027**, desde 3 €. La **Cabalgata** sale el 5 de enero a las 17:30.'
 faq:
   - pregunta: "¿Cuándo se encienden las luces de Navidad de Valencia en 2026?"
-    respuesta: "En 2026 el encendido es el **viernes 4 de diciembre, de 19:00 a 20:00**, en la Plaza del Ayuntamiento; la EMT desvía sus líneas desde las 17:00. En 2025 fue el 21 de noviembre a las 19:30, con música en directo, un piromusical y un árbol de 25 metros. Hubo más de 300 arcos y 45 árboles de Navidad repartidos por distritos y pedanías."
+    respuesta: "En 2026 el encendido es el **viernes 4 de diciembre a las 19:30**, en la Plaza del Ayuntamiento, con las falleras mayores de 2027; ese día hay cortes de tráfico y desvíos de la EMT. En 2025 fue el 21 de noviembre, con música en directo, un piromusical y un árbol de 25 metros."
   - pregunta: "¿Dónde están los mercadillos de Navidad en Valencia?"
     respuesta: "Los principales en 2025 fueron la Feria de Artesanía de la Plaza de la Reina (del 29 de noviembre al 6 de enero, con 30 casetas de madera), el mercadillo popular de la calle Hospital y la avenida del Oeste (del 10 de diciembre al 4 de enero, de 9:00 a 22:00), el mercado de la Ciutat de les Arts junto al Umbracle (del 12 de diciembre al 6 de enero, con 50 puestos) y los del Mercado de Colón."
   - pregunta: "¿Cuándo es Expojove 2026?"
@@ -39,7 +39,7 @@ faq:
   - pregunta: "¿A qué hora es la Cabalgata de Reyes de Valencia?"
     respuesta: "En 2026 los Reyes llegaron en barco a las 16:30 a la Plaza de la Sal, en la Marina Norte, y la Cabalgata salió a las 17:30 del Puente de las Flores. Recorrió Porta de la Mar, General Tovar, la calle de la Paz, la Plaza de la Reina y San Vicente hasta la Plaza del Ayuntamiento, con más de 1.300 participantes."
   - pregunta: "¿Hay pólvora en Navidad en Valencia?"
-    respuesta: "Sí. En la edición 2025-26 hubo un piromusical de unos tres minutos cada sábado a las 18:30 en la Plaza del Ayuntamiento, desde el encendido del 21 de noviembre hasta el 3 de enero, y otro de cierre el 5 de enero. Son gratis; llega diez minutos antes para coger sitio."
+    respuesta: "Sí. En 2026-27 el espectáculo «Espurnes de Nadal» se dispara a las **20:30** en la Plaza del Ayuntamiento los sábados **5, 12, 19 y 26 de diciembre y 2 de enero**, además del encendido del 4 de diciembre y de un último pase el 5 de enero, dentro de la Cabalgata. En Nochevieja hay castillo de fuegos justo después de las campanadas. Son gratis; llega diez minutos antes para coger sitio."
 actividades:
   - tour-tapas-bebidas-noche-valencia
   - tuk-tuk-privado-valencia-1-hora
@@ -52,10 +52,10 @@ actividades:
 ---
 ## El calendario de un vistazo
 
-| Qué | Dónde | Cuándo (edición 2025-26) | Precio |
+| Qué | Dónde | Cuándo (2026-27) | Precio |
 | --- | --- | --- | --- |
-| Encendido de luces y piromusical | Plaza del Ayuntamiento | **4 de diciembre de 2026, 19:00** | Gratis |
-| Piromusicales | Plaza del Ayuntamiento | Sábados a las 18:30, hasta el 3 de enero, y el 5 de enero | Gratis |
+| Encendido de luces y piromusical | Plaza del Ayuntamiento | **4 de diciembre de 2026, 19:30** | Gratis |
+| Piromusicales («Espurnes de Nadal») | Plaza del Ayuntamiento | Sábados 5, 12, 19 y 26 de diciembre y 2 de enero, a las 20:30; y el 5 de enero, con la Cabalgata | Gratis |
 | Árbol de 25 m y belén municipal | Plaza del Ayuntamiento | Desde el encendido hasta Reyes | Gratis |
 | Feria de Artesanía de Navidad | Plaza de la Reina | 29 de noviembre – 6 de enero | Gratis |
 | Mercado de belenistas | Mercado de Colón | 29 de noviembre – 8 de diciembre | Gratis |
@@ -66,13 +66,13 @@ actividades:
 | Llegada de los Reyes por mar | Plaza de la Sal, Marina Norte | 5 de enero, 16:30 | Gratis |
 | Cabalgata de Reyes | Puente de las Flores – Plaza del Ayuntamiento | 5 de enero, 17:30 | Gratis |
 
-El encendido (4 de diciembre) y Expojove ya tienen fecha de 2026; el resto son las de la edición 2025-26 mientras el Ayuntamiento publica el programa completo de 2026-27. Compruébalo antes de ir.
+El encendido (4 de diciembre, 19:30), los piromusicales de los sábados y Expojove están confirmados para 2026-27; el resto son fechas de la edición 2025-26 a falta del programa completo del Ayuntamiento. Compruébalo antes de ir.
 
 ## Luces y pólvora en la Plaza del Ayuntamiento
 
 En 2025 Valencia encendió la Navidad con un piromusical, música en directo y un **árbol de 25 metros**, cinco más que el año anterior. Hubo más de 300 arcos, 60 arcos brillantes en la **calle de la Paz**, una cometa gigante junto a las **Torres de Serranos**, un belén luminoso en la calle del Hospital y una esfera y una campana por las que se puede pasar en las plazas de Segrelles y del Patriarca.
 
-Lo más valenciano son los **piromusicales de los sábados a las 18:30**: tres minutos de pólvora al ritmo de una canción, gratis, en la misma plaza. En 2025 los comerciantes del centro montaron además pista de hielo, carrusel, tren y noria entre la Plaza del Ayuntamiento y la de San Agustín.
+Lo más valenciano son los **piromusicales de los sábados a las 20:30**: tres minutos de pólvora al ritmo de una canción, gratis, en la misma plaza. En 2025 los comerciantes del centro montaron además pista de hielo, carrusel, tren y noria entre la Plaza del Ayuntamiento y la de San Agustín.
 
 Si vais en grupo y no queréis andar, el **tuk-tuk privado** recorre en una hora de las Torres de Serranos a la Marina, la playa y la Ciudad de las Artes, para hasta 8 personas.
 
@@ -89,7 +89,7 @@ Si vais en grupo y no queréis andar, el **tuk-tuk privado** recorre en una hora
 
 1. **17:00, Plaza de la Reina:** la feria de artesanía y la Catedral con luz de tarde.
 2. **17:45, calle de la Paz:** los arcos brillantes, ya de noche.
-3. **18:30, Plaza del Ayuntamiento:** el piromusical, si es sábado, y el árbol y el belén.
+3. **18:30, Plaza del Ayuntamiento:** el árbol y el belén (si es sábado, vuelve a las 20:30 para el piromusical).
 4. **19:15, Mercado de Colón:** horchata o chocolate bajo la estructura modernista.
 5. **20:00, de tapas por Ruzafa o el Carmen.**
 

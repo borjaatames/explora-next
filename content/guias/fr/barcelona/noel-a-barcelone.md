@@ -1,11 +1,11 @@
 ---
 titulo: "Noël à Barcelone 2026 : illuminations, Fira de Santa Llúcia, Saint-Sylvestre et Rois mages"
-descripcion: "Noël à Barcelone 2026 : Fira de Santa Llúcia, illuminations dans 130 km de rues, crèche, caga tió, douze coups de minuit à Montjuïc, cavalcade et horaires des jours fériés."
+descripcion: "Noël à Barcelone 2026 : Fira de Santa Llúcia, illuminations dans 140 km de rues, crèche, caga tió, douze coups de minuit à Montjuïc, cavalcade et horaires des jours fériés."
 categoria: "barcelona"
 slug: "noel-a-barcelone"
 fecha: "2026-10-01"
-fecha_actualizacion: "2026-11-15"
-datosComprobados: "2026-11-01"
+fecha_actualizacion: "2026-12-03"
+datosComprobados: "2026-12-03"
 autor: Borja
 publicada: true
 destacada: false
@@ -28,10 +28,10 @@ slugs:
   it: natale-a-barcellona
   pt: natal-em-barcelona
 reservasArriba: true
-respuestaCorta: 'Barcelone est **Capitale européenne de Noël 2026** et étend ses illuminations à **130 km de rues**. L''essentiel : la **Fira de Santa Llúcia** devant la cathédrale (du 28 novembre au 23 décembre en 2025), la projection de la **Plaça Sant Jaume**, les **douze coups de minuit gratuits devant la Font Màgica de Montjuïc** et la **cavalcade du 5 janvier** à partir de 18 h. Attention : le **26 décembre (Sant Esteve) est aussi férié** en Catalogne.'
+respuestaCorta: 'Barcelone est **Capitale européenne de Noël 2026** et étend ses illuminations à **140 km de rues**. L''essentiel : la **Fira de Santa Llúcia** devant la cathédrale (du 28 novembre au 23 décembre), la projection de la **Plaça Sant Jaume**, les **douze coups de minuit gratuits devant la Font Màgica de Montjuïc** et la **cavalcade du 5 janvier** à partir de 18 h. Attention : le **26 décembre (Sant Esteve) est aussi férié** en Catalogne.'
 faq:
   - pregunta: "Quand s'allument les illuminations de Noël de Barcelone en 2026 ?"
-    respuesta: "Le jeudi 26 novembre 2026, avec un spectacle de danse aérienne entre 18 h et 18 h 30 sur le Passeig de Gràcia (entre Rosselló et la Diagonal). Elles restent allumées jusqu'au 6 janvier, chaque jour de 17 h 30 à 1 h, et jusqu'à 2 h les vendredis, samedis, les 24, 25 et 31 décembre et le 5 janvier. Pour 2026, année où Barcelone est Capitale européenne de Noël, l'éclairage couvre 130 km de rues."
+    respuesta: "Le jeudi 26 novembre 2026, avec un spectacle de danse aérienne entre 18 h et 18 h 30 sur le Passeig de Gràcia (entre Rosselló et la Diagonal). Elles restent allumées jusqu'au 6 janvier, chaque jour de 17 h 30 à 1 h, et jusqu'à 2 h les vendredis, samedis, les 24, 25 et 31 décembre et le 5 janvier. Pour 2026, année où Barcelone est Capitale européenne de Noël, l'éclairage couvre 140 km de rues."
   - pregunta: "Y a-t-il une crèche sur la Plaça Sant Jaume ?"
     respuesta: "En 2024 et 2025, il n'y a pas eu de crèche sur la place : à la place, un spectacle de lumière a été projeté sur les façades de l'hôtel de ville et de la Generalitat, chaque soir à partir de 18 h 30. La crèche traditionnelle a été déplacée dans le Pati dels Carruatges de l'hôtel de ville, avec entrée gratuite par la rue Ciutat, du 13 décembre au 5 janvier."
   - pregunta: "La Sagrada Família est-elle ouverte à Noël ?"
@@ -52,11 +52,11 @@ actividades:
 ---
 ## Le calendrier en un coup d'œil
 
-| Quoi | Où | Quand (édition 2025) | Prix |
+| Quoi | Où | Quand | Prix |
 | --- | --- | --- | --- |
-| Allumage des illuminations | Passeig de Gràcia | 26 novembre 2026, 18 h | Gratuit |
+| Allumage des illuminations | Passeig de Gràcia | 26 novembre 2026, 18 h (déjà eu lieu) | Gratuit |
 | Fira de Santa Llúcia | Avinguda de la Catedral | 28 novembre – 23 décembre, de 10 h à 21 h | Gratuit |
-| Fira de Nadal de la Sagrada Família | À côté de la basilique | 22 novembre – 23 décembre | Gratuit |
+| Fira de Nadal de la Sagrada Família | À côté de la basilique | 21 novembre – 23 décembre | Gratuit |
 | Nadal a Sant Jaume (projection) | Plaça Sant Jaume | 22 novembre – 5 janvier, à partir de 18 h 30 | Gratuit |
 | Crèche traditionnelle | Pati dels Carruatges de l'hôtel de ville (rue Ciutat) | 13 décembre – 5 janvier | Gratuit |
 | Nadal al Port | Moll de la Fusta | 28 novembre – 6 janvier, de 11 h à 23 h | Gratuit (manèges payants) |
@@ -65,11 +65,11 @@ actividades:
 | Douze coups de minuit | Av. Reina Maria Cristina (Montjuïc) | 31 décembre, à partir de 22 h | Gratuit |
 | Cavalcade des Rois mages | Ciutadella – Montjuïc | 5 janvier, 18 h | Gratuit |
 
-Sauf l'allumage (confirmé pour le 26 novembre 2026), ce sont les dates de l'édition 2025 : le programme 2026 est publié en novembre sur barcelona.cat/nadal et nous mettrons alors le guide à jour. En 2026, Barcelone est **Capitale européenne de Noël**, il y aura donc plus d'événements que d'habitude.
+L'allumage, la Fira de Santa Llúcia et la foire de la Sagrada Família ont leurs dates 2026. Le reste du tableau donne les dates de 2025, en attendant que la mairie complète le programme 2026-27 sur barcelona.cat/nadal. En 2026, Barcelone est **Capitale européenne de Noël**, il y aura donc plus d'événements que d'habitude.
 
 ## Les illuminations et la Fira de Santa Llúcia
 
-L'éclairage 2026 couvre **130 km de rues**, avec 255 arches et 272 figures lumineuses, et inaugure des créations d'auteur sur le passeig de Maragall (un poème écrit en lumières) et la rambla de Prim. L'axe classique reste **Passeig de Gràcia, Rambla de Catalunya et Portal de l'Àngel**.
+L'éclairage 2026 couvre **140 km de rues**, avec 255 arches et 272 figures lumineuses, et inaugure des créations d'auteur sur le passeig de Maragall (un poème écrit en lumières) et la rambla de Prim. L'axe classique reste **Passeig de Gràcia, Rambla de Catalunya et Portal de l'Àngel**.
 
 La **Fira de Santa Llúcia** est le plus ancien marché de Noël de la ville : plus de 160 stands de santons, de mousse, de sapins et de tions, plus une trentaine d'artisanat, au pied de la cathédrale. C'est de jour qu'on la voit le mieux ; à la tombée de la nuit, elle se remplit.
 

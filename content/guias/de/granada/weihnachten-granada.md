@@ -4,8 +4,8 @@ descripcion: "Weihnachten in Granada 2026: Lichtshow, Märkte, Alhambra an Feier
 categoria: "granada"
 slug: "weihnachten-granada"
 fecha: "2026-10-03"
-fecha_actualizacion: "2026-11-07"
-datosComprobados: "2026-11-01"
+fecha_actualizacion: "2026-12-03"
+datosComprobados: "2026-12-03"
 autor: Borja
 publicada: true
 destacada: false
@@ -27,10 +27,10 @@ slugs:
   it: natale-a-granada
   pt: natal-em-granada
 reservasArriba: true
-respuestaCorta: "Die Lichter gehen **Ende November** an (2025 am 29.) und bleiben bis zum 7. Januar, mit einer **Licht- und Weihnachtslieder-Show auf der Plaza del Carmen um 19:00, 20:00 und 21:00 Uhr**. Die **Alhambra** ist im Winter von 8:30 bis 18:00 Uhr geöffnet und **nur am 25. Dezember und 1. Januar geschlossen**; Weihnachtstickets sind schnell weg. Außerdem: die **Sierra Nevada** rund 30 km entfernt (2025 Saisonstart am 29. November), der **Dreikönigsumzug** am 5. Januar um 17:00 Uhr und der **2. Januar**, Día de la Toma, mit **freiem Eintritt in die Alcazaba**, um die Glocke der Torre de la Vela zu läuten (der Turm ist seit den Erdbeben im August 2026 geschlossen, prüf also, ob er öffnet)."
+respuestaCorta: "Die Lichter gingen am **2. Dezember 2026** an der Puerta Real an und bleiben bis zum 6. Januar, im Zentrum von 18:30 bis 1:00 Uhr; 2025 gab es auf der **Plaza del Carmen** zusätzlich eine Licht- und Weihnachtslieder-Show um 19:00, 20:00 und 21:00 Uhr. Die **Alhambra** ist im Winter von 8:30 bis 18:00 Uhr geöffnet und **nur am 25. Dezember und 1. Januar geschlossen**; Weihnachtstickets sind schnell weg. Außerdem: die **Sierra Nevada** rund 30 km entfernt (2025 Saisonstart am 29. November), der **Dreikönigsumzug** am 5. Januar um 17:00 Uhr und der **2. Januar**, Día de la Toma, mit **freiem Eintritt in die Alcazaba**, um die Glocke der Torre de la Vela zu läuten (der Turm ist seit den Erdbeben im August 2026 geschlossen, prüf also, ob er öffnet)."
 faq:
   - pregunta: "Wann gehen die Weihnachtslichter in Granada 2026 an?"
-    respuesta: "Das Datum für 2026 ist noch nicht offiziell. 2025 war das Einschalten am Samstag, 29. November, auf der Plaza del Carmen, mit einer Show um 20:00 Uhr und dem Einschalten um 20:30 Uhr. Im Zentrum brennen die Lichter ab 18:30 bis 1:00 Uhr, freitags, samstags und vor Feiertagen bis 3:00 Uhr, an Heiligabend und Silvester bis 5:00 Uhr."
+    respuesta: "Sie gingen am Mittwoch, 2. Dezember 2026, um 19:30 Uhr an der Puerta Real an, nach einem Umzug von der Plaza del Carmen. Über 2,7 Millionen LED-Punkte leuchten täglich ab 18:30 bis 1:00 Uhr im Zentrum (in den Vierteln bis Mitternacht), freitags, samstags und vor Feiertagen länger, bis zum 6. Januar."
   - pregunta: "Hat die Alhambra an Weihnachten geöffnet?"
     respuesta: "Ja, jeden Tag außer am 25. Dezember und am 1. Januar. Im Winter von 8:30 bis 18:00 Uhr; die Nachtbesichtigung der Nasridenpaläste gibt es freitags und samstags von 20:00 bis 21:30 Uhr. Tickets gibt es bis zu einem Jahr im Voraus, für die Dezember-Feiertage und Weihnachten sind sie früh weg: Ist nichts mehr frei, hat eine Führung mit Eintritt oft noch Plätze."
   - pregunta: "Was wird in Granada am 2. Januar gefeiert?"
@@ -51,9 +51,9 @@ actividades:
 ---
 ## Der Kalender auf einen Blick
 
-| Was | Wo | Wann (Ausgabe 2025/26) | Preis |
+| Was | Wo | Wann | Preis |
 | --- | --- | --- | --- |
-| Einschalten der Lichter | Plaza del Carmen | 29. November, 20:00 Uhr | Kostenlos |
+| Einschalten der Lichter | Puerta Real | 2. Dezember 2026, 19:30 Uhr (bereits erfolgt); Licht bis 6. Januar | Kostenlos |
 | Licht- und Weihnachtslieder-Show | Plaza del Carmen | Täglich 19:00, 20:00 und 21:00 Uhr | Kostenlos |
 | Kunsthandwerksmarkt | Puerta Real | Dezember | Kostenlos |
 | Krippen- und Klostergebäckmarkt | Plaza Bib-Rambla | Dezember | Kostenlos |
@@ -65,11 +65,11 @@ actividades:
 | Día de la Toma | Rathaus, Capilla Real, Alcazaba | 2. Januar | Kostenlos |
 | Dreikönigsumzug | Constitución – Gran Vía – Rathaus | 5. Januar, 17:00 Uhr | Kostenlos |
 
-Das sind die Termine 2025/26. Die Stadt stellt ihr Programm Ende November vor; dann aktualisieren wir den Artikel.
+Das Einschalten ist ein Termin von 2026; die übrigen stammen aus der Ausgabe 2025/26, bis die Stadt das diesjährige Programm im Detail veröffentlicht. Prüfe sie vor dem Besuch.
 
 ## Lichter, Märkte und die Show an der Plaza del Carmen
 
-2025 gingen die Lichter am **Samstag, 29. November**, an: um 20:00 Uhr eine Tanzshow mit Weihnachtsliedern aus Granada, um 20:30 Uhr das Einschalten, dazu Chöre an Bib-Rambla, Puerta Real, Zacatín und Fuente de las Batallas. Die Beleuchtung blieb bis zum 7. Januar.
+2026 gingen die Lichter am **Mittwoch, 2. Dezember, um 19:30 Uhr an der Puerta Real** an, mit einem Umzug von der Plaza del Carmen, über 2,7 Millionen LED-Punkten und großen neuen Lichtelementen; sie bleiben bis zum 6. Januar. 2025 fand die Feier auf der Plaza del Carmen statt, mit Tanz, Weihnachtsliedern aus Granada und Chören an Bib-Rambla, Zacatín und Fuente de las Batallas.
 
 - **Licht- und Weihnachtslieder-Show:** täglich um 19:00, 20:00 und 21:00 Uhr auf der Plaza del Carmen vor dem Rathaus.
 - **Beleuchtungszeiten im Zentrum:** 18:30 bis 1:00 Uhr; freitags, samstags und vor Feiertagen bis 3:00 Uhr; am 24. und 31. bis 5:00 Uhr.

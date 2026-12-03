@@ -4,8 +4,8 @@ descripcion: "Weihnachten in Málaga 2026: Lichtshow in der Calle Larios um 18:3
 categoria: "malaga"
 slug: "weihnachten-malaga"
 fecha: "2026-06-07"
-fecha_actualizacion: "2026-10-23"
-datosComprobados: "2026-11-01"
+fecha_actualizacion: "2026-12-03"
+datosComprobados: "2026-12-03"
 autor: Borja
 publicada: true
 destacada: false
@@ -28,12 +28,12 @@ slugs:
   it: natale-a-malaga
   pt: natal-em-malaga
 reservasArriba: true
-respuestaCorta: "Die Licht- und Musikshow in der **Calle Larios** läuft dreimal täglich, um **18:30, 20:30 und 22:00 Uhr**, vom Einschalten Ende November (2025 am 28.) bis zum 4. Januar, außer am **24. und 31. Dezember**. Zwei Minuten entfernt zeigt die **Kathedrale** eine eigene Projektion um 19:00, 20:30 und 22:00 Uhr. Dazu der **Weihnachtsmarkt am Paseo del Parque**, die **Krippe im Rathaus** und der **Dreikönigsumzug am 5. Januar** um 18:00 Uhr. Und bei 17 °C Durchschnittshöchstwert im Dezember ist ein Strandspaziergang drin."
+respuestaCorta: "Die Licht- und Musikshow in der **Calle Larios** läuft dreimal täglich, um **18:30, 20:30 und 22:00 Uhr**, vom Einschalten am 27. November 2026 bis zum 4. Januar 2027, außer am **24. und 31. Dezember**. Zwei Minuten entfernt zeigt die **Kathedrale** ihre neue Projektion „El cielo desciende“ um 19:00, 20:30 und 22:00 Uhr. Dazu der **Weihnachtsmarkt am Paseo del Parque**, die **Krippe im Rathaus** und der **Dreikönigsumzug am 5. Januar** um 18:00 Uhr. Und bei 17 °C Durchschnittshöchstwert im Dezember ist ein Strandspaziergang drin."
 faq:
   - pregunta: "Wann ist die Lichtshow in der Calle Larios?"
-    respuesta: "2025 gab es täglich drei Vorführungen, um 18:30, 20:30 und 22:00 Uhr, vom 28. November bis 4. Januar. Am 24. und 31. Dezember und am 5. Januar leuchten die Lichter, aber ohne Musik. Jede Vorführung dauert wenige Minuten und ist kostenlos: Am besten stellst du dich in die Mitte der Straße, zwischen Plaza de la Constitución und Alameda."
+    respuesta: "2026/27 gibt es täglich drei Vorführungen, um 18:30, 20:30 und 22:00 Uhr, vom 27. November bis 4. Januar. Am 24. und 31. Dezember leuchten die Lichter, aber ohne Show. Jede Vorführung dauert wenige Minuten und ist kostenlos: Am besten stellst du dich in die Mitte der Straße, zwischen Plaza de la Constitución und Alameda."
   - pregunta: "Wann gehen die Weihnachtslichter in Málaga 2026 an?"
-    respuesta: "Die Stadt gibt das Datum Anfang November bekannt. 2025 war es Freitag, der 28. November, um 18:30 Uhr in der Calle Larios, mit über 2,7 Millionen LED-Punkten im Zentrum und rund 500 geschmückten Straßen in den Vierteln."
+    respuesta: "Sie gingen am Freitag, 27. November 2026, ab 18:30 Uhr in der Calle Larios an: Der Journalist Matías Prats drückte den Knopf, danach gab es ein Gratiskonzert von El Kanka. Die Lichter bleiben bis zum 6. Januar an."
   - pregunta: "Kann man in Málaga an Weihnachten an den Strand?"
     respuesta: "Zum Spazierengehen und für gegrillte Sardinen auf jeden Fall: Laut dem spanischen Wetterdienst AEMET liegt die durchschnittliche Höchsttemperatur im Dezember bei 17,5 °C, mit rund 160 Sonnenstunden und gut sechs Regentagen im Monat. Baden ist etwas für Mutige. Der Strand La Malagueta liegt zehn Gehminuten von der Calle Larios entfernt."
   - pregunta: "Wo feiert man Silvester in Málaga?"
@@ -52,29 +52,29 @@ actividades:
 ---
 ## Der Kalender auf einen Blick
 
-| Was | Wo | Wann (Ausgabe 2025) | Preis |
+| Was | Wo | Wann (2026/27) | Preis |
 | --- | --- | --- | --- |
-| Einschalten der Lichter | Calle Larios | 28. November, 18:30 Uhr | Kostenlos |
-| „Natividad de luz“ (Licht und Musik) | Calle Larios | 28. November – 4. Januar; 18:30, 20:30 und 22:00 Uhr | Kostenlos |
-| „El pescador de sueños“ (Projektion) | Kathedrale, Calle Molina Lario | 29. November – 4. Januar; 19:00, 20:30 und 22:00 Uhr | Kostenlos |
-| Weihnachtsmarkt | Paseo del Parque | 28. November – 6. Januar | Kostenlos |
-| Städtische Krippe | Innenhof des Rathauses | 6. Dezember – 6. Januar | Kostenlos |
-| Alice Christmas (beleuchteter Garten) | Botanischer Garten La Concepción | 28. November – 6. Januar, 18:30–22:30 Uhr | Kostenpflichtig |
-| Zambombas | Zentrum (Félix Sáenz, La Merced, Soho) | 12., 13., 17., 18. und 19. Dezember, 19:00 Uhr | Kostenlos |
-| Weihnachtsmusik | Plaza de la Constitución | 20. – 29. Dezember | Kostenlos |
+| Einschalten der Lichter | Calle Larios | 27. November, 18:30 Uhr (bereits erfolgt) | Kostenlos |
+| „Natividad de luz“ (Licht und Musik) | Calle Larios | 27. November – 4. Januar; 18:30, 20:30 und 22:00 Uhr, außer 24. und 31. | Kostenlos |
+| „El cielo desciende“ (Projektion, neu) | Südturm der Kathedrale, Calle Molina Lario | 28. November – 4. Januar; 19:00, 20:30 und 22:00 Uhr, außer 24. und 31. | Kostenlos |
+| Weihnachtsmarkt | Paseo del Parque | Ende November – 7. Januar | Kostenlos |
+| Städtische Krippe | Innenhof des Rathauses | Noch offen (2025: 6. Dezember – 6. Januar) | Kostenlos |
+| „Navidad en el Jardín de Oz“ (beleuchteter Garten) | Botanischer Garten La Concepción | 27. November – 6. Januar, abends | Kostenpflichtig |
+| Zambombas | Zentrum (Félix Sáenz, La Merced, Soho) | Noch offen (2025: 12., 13., 17., 18. und 19. Dezember, 19:00 Uhr) | Kostenlos |
+| Weihnachtsmusik | Plaza de la Constitución | Noch offen (2025: 20. – 29. Dezember) | Kostenlos |
 | Glockenschläge an Silvester | Plaza de la Constitución | 31. Dezember | Kostenlos |
-| Königlicher Herold | Start an der Alcazaba | 2. Januar, 17:30 Uhr | Kostenlos |
-| Dreikönigsumzug | Start am Rathaus | 5. Januar, 18:00 Uhr | Kostenlos |
+| Königlicher Herold | Start an der Alcazaba | 2. Januar (2026 um 17:30 Uhr) | Kostenlos |
+| Dreikönigsumzug | Start am Rathaus | 5. Januar (2026 um 18:00 Uhr) | Kostenlos |
 
-Das sind die Termine 2025/26. Die Stadt nennt das Einschalt-Datum meist Anfang November und das ganze Programm Anfang Dezember; dann aktualisieren wir den Artikel.
+Einschalten, Larios-Show, Projektion an der Kathedrale und Jardín de Oz sind für 2026/27 bestätigt. Der Rest steht im Gesamtprogramm, das die Stadt Anfang Dezember vorstellt (2025 am 3.); bis dahin nennen wir die Termine von 2025 als Richtwert.
 
 ## Die Lichter der Calle Larios: Uhrzeiten der Show
 
-Málaga hat eine der meistfotografierten Weihnachtsbeleuchtungen Spaniens. 2025 hieß das Design **„Natividad de luz“**: Sterne, Säulen und große Medaillons mit Krippenszenen entlang der ganzen Straße, über 2,7 Millionen LED-Punkte im Zentrum und rund 500 geschmückte Straßen in den Vierteln.
+Málaga hat eine der meistfotografierten Weihnachtsbeleuchtungen Spaniens. 2026/27 kehrt die Show **„Natividad de luz“** zurück: Sterne, Säulen und große Medaillons mit Krippenszenen entlang der ganzen Straße, synchron zur Musik. Dazu zeigen 19 Orte in der Stadt neue Lichtbögen und Dekorationen.
 
-- **Vorführungen mit Musik:** 18:30, 20:30 und 22:00 Uhr, täglich vom 28. November bis 4. Januar. Am **24. und 31. Dezember und am 5. Januar** leuchten die Lichter, aber ohne Show.
+- **Vorführungen mit Musik:** 18:30, 20:30 und 22:00 Uhr, täglich vom 27. November bis 4. Januar. Am **24. und 31. Dezember** leuchten die Lichter, aber ohne Show.
 - **Beleuchtungszeiten:** 18:30 bis 24:00 Uhr sonntags bis mittwochs; bis 2:00 Uhr donnerstags bis samstags und vor Feiertagen; am 24. und 31. bis 6:00 Uhr.
-- **Projektion an der Kathedrale:** „El pescador de sueños“, 8 bis 9 Minuten, um 19:00, 20:30 und 22:00 Uhr. Mit der Larios-Show um 20:30 Uhr lässt sie sich kombinieren, wenn du schnell bist; entspannter ist 18:30 Uhr in der Larios und 19:00 Uhr an der Kathedrale.
+- **Projektion an der Kathedrale:** „El cielo desciende“, neu in diesem Jahr, am Südturm: ein etwa zehnminütiges Weihnachtsmärchen mit einem Mädchen und der Tier- und Pflanzenwelt Málagas, um 19:00, 20:30 und 22:00 Uhr (nicht am 24. und 31.). Mit der Larios-Show um 20:30 Uhr lässt sie sich kombinieren, wenn du schnell bist; entspannter ist 18:30 Uhr in der Larios und 19:00 Uhr an der Kathedrale.
 - **Der „Wald“ der Alameda:** Die Alameda Principal ist unter ihren Ficus-Bäumen wie ein Wald beleuchtet, der **Paseo del Parque** hat neben dem Markt 14 Lichtbögen und 36 Lichterbäume.
 
 ## Ein Dezemberabend, gut geplant
@@ -93,7 +93,7 @@ Wer keine Bars aussuchen will: Die **Wein- und Tapas-Tour** führt in dreieinhal
 
 ## Mit Kindern
 
-- **Alice Christmas** im Botanischen Garten La Concepción am Stadtrand: ein beleuchteter Rundgang von 18:30 bis 22:30 Uhr. Tickets gibt es auf lucesdelaconcepcion.es.
+- **„Navidad en el Jardín de Oz“** im Botanischen Garten La Concepción am Stadtrand: ein Licht- und Musikrundgang nach dem *Zauberer von Oz*, vom 27. November bis 6. Januar. Tickets gibt es auf lucesdelaconcepcion.es.
 - **Die städtische Krippe** im Rathaushof und ein **Führer zu 73 Krippen** in der Stadt auf belenes.malaga.eu.
 - **Riesige Könige:** 2025 stand Melchior in der Calle Alcazabilla, Caspar auf der Plaza Félix Sáenz und Balthasar in der Calle Compañía.
 - **Kinderfest mit Puppentheater** und Märchenstunden im Dezember, im städtischen Programm.

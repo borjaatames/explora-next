@@ -4,8 +4,8 @@ descripcion: "Natale a Malaga 2026: spettacoli di luci in calle Larios alle 18:3
 categoria: "malaga"
 slug: "natale-a-malaga"
 fecha: "2026-06-07"
-fecha_actualizacion: "2026-10-23"
-datosComprobados: "2026-11-01"
+fecha_actualizacion: "2026-12-03"
+datosComprobados: "2026-12-03"
 autor: Borja
 publicada: true
 destacada: false
@@ -28,12 +28,12 @@ slugs:
   it: natale-a-malaga
   pt: natal-em-malaga
 reservasArriba: true
-respuestaCorta: 'Lo spettacolo di luci e suoni di **calle Larios** ha tre repliche al giorno, alle **18:30, 20:30 e 22:00**, dall''accensione di fine novembre (il 28 nel 2025) fino al 4 gennaio, tranne il **24 e il 31 dicembre**. A due minuti, la **Cattedrale** ha il suo mapping alle 19:00, 20:30 e 22:00. Completa con il **mercatino del Paseo del Parque**, il **presepe del Comune** e la **Cabalgata del 5 gennaio** alle 18:00. E con 17 °C di massima media a dicembre, la passeggiata in spiaggia è un programma valido.'
+respuestaCorta: 'Lo spettacolo di luci e suoni di **calle Larios** ha tre repliche al giorno, alle **18:30, 20:30 e 22:00**, dall''accensione del 27 novembre 2026 fino al 4 gennaio 2027, tranne il **24 e il 31 dicembre**. A due minuti, la **Cattedrale** inaugura il nuovo mapping «El cielo desciende» alle 19:00, 20:30 e 22:00. Completa con il **mercatino del Paseo del Parque**, il **presepe del Comune** e la **Cabalgata del 5 gennaio** alle 18:00. E con 17 °C di massima media a dicembre, la passeggiata in spiaggia è un programma valido.'
 faq:
   - pregunta: "A che ora è lo spettacolo di luci di calle Larios?"
-    respuesta: "Nell'edizione 2025 ci sono state tre repliche al giorno, alle 18:30, 20:30 e 22:00, dal 28 novembre al 4 gennaio. Il 24 e il 31 dicembre e il 5 gennaio le luci si accendono, ma senza musica. Ogni spettacolo dura pochi minuti ed è gratuito: per vederlo bene, mettiti a metà della via, tra Plaza de la Constitución e la Alameda."
+    respuesta: "Nel 2026-27 ci sono tre repliche al giorno, alle 18:30, 20:30 e 22:00, dal 27 novembre al 4 gennaio. Il 24 e il 31 dicembre le luci si accendono, ma senza spettacolo. Ogni spettacolo dura pochi minuti ed è gratuito: per vederlo bene, mettiti a metà della via, tra Plaza de la Constitución e la Alameda."
   - pregunta: "Quando si accendono le luminarie di Natale di Malaga nel 2026?"
-    respuesta: "Il Comune annuncia la data all'inizio di novembre. Nel 2025 è stato venerdì 28 novembre alle 18:30 in calle Larios, con oltre 2,7 milioni di punti luce in centro e circa 500 vie decorate nei quartieri."
+    respuesta: "Si sono accese venerdì 27 novembre 2026, dalle 18:30, in calle Larios: ha premuto il pulsante il giornalista Matías Prats, seguito da un concerto gratuito di El Kanka. Le luci restano accese fino al 6 gennaio."
   - pregunta: "Si può andare in spiaggia a Malaga a Natale?"
     respuesta: "Per passeggiare e mangiare gli espetos, sì: secondo l'AEMET, la massima media di dicembre a Malaga è di 17,5 °C, con circa 160 ore di sole e poco più di sei giorni di pioggia al mese. Il bagno è per i coraggiosi. La Malagueta è a dieci minuti a piedi da calle Larios."
   - pregunta: "Dove mangiare l'uva di Capodanno a Malaga?"
@@ -52,29 +52,29 @@ actividades:
 ---
 ## Il calendario in sintesi
 
-| Cosa | Dove | Quando (edizione 2025) | Prezzo |
+| Cosa | Dove | Quando (2026-27) | Prezzo |
 | --- | --- | --- | --- |
-| Accensione delle luminarie | Calle Larios | 28 novembre, 18:30 | Gratis |
-| «Natividad de luz» (luci e suoni) | Calle Larios | 28 novembre – 4 gennaio; 18:30, 20:30 e 22:00 | Gratis |
-| «El pescador de sueños» (mapping) | Cattedrale, calle Molina Lario | 29 novembre – 4 gennaio; 19:00, 20:30 e 22:00 | Gratis |
-| Mercatino di Natale | Paseo del Parque | 28 novembre – 6 gennaio | Gratis |
-| Presepe comunale | Cortile del Comune | 6 dicembre – 6 gennaio | Gratis |
-| Alice Christmas (giardino illuminato) | Jardín Botánico-Histórico La Concepción | 28 novembre – 6 gennaio, dalle 18:30 alle 22:30 | A pagamento |
-| Zambombas | Centro (Félix Sáenz, la Merced, Soho) | 12, 13, 17, 18 e 19 dicembre, 19:00 | Gratis |
-| Musica a Natale | Plaza de la Constitución | 20 – 29 dicembre | Gratis |
+| Accensione delle luminarie | Calle Larios | 27 novembre, 18:30 (già avvenuta) | Gratis |
+| «Natividad de luz» (luci e suoni) | Calle Larios | 27 novembre – 4 gennaio; 18:30, 20:30 e 22:00, tranne il 24 e il 31 | Gratis |
+| «El cielo desciende» (mapping, nuovo) | Torre sud della Cattedrale, calle Molina Lario | 28 novembre – 4 gennaio; 19:00, 20:30 e 22:00, tranne il 24 e il 31 | Gratis |
+| Mercatino di Natale | Paseo del Parque | Fine novembre – 7 gennaio | Gratis |
+| Presepe comunale | Cortile del Comune | Da confermare (nel 2025, 6 dicembre – 6 gennaio) | Gratis |
+| «Navidad en el Jardín de Oz» (giardino illuminato) | Jardín Botánico-Histórico La Concepción | 27 novembre – 6 gennaio, di sera | A pagamento |
+| Zambombas | Centro (Félix Sáenz, la Merced, Soho) | Da confermare (nel 2025, 12, 13, 17, 18 e 19 dicembre, 19:00) | Gratis |
+| Musica a Natale | Plaza de la Constitución | Da confermare (nel 2025, 20 – 29 dicembre) | Gratis |
 | Rintocchi di mezzanotte | Plaza de la Constitución | 31 dicembre | Gratis |
-| Araldo Reale | Parte dall'Alcazaba | 2 gennaio, 17:30 | Gratis |
-| Cabalgata dei Re Magi | Parte dal Comune | 5 gennaio, 18:00 | Gratis |
+| Araldo Reale | Parte dall'Alcazaba | 2 gennaio (nel 2026, alle 17:30) | Gratis |
+| Cabalgata dei Re Magi | Parte dal Comune | 5 gennaio (nel 2026, alle 18:00) | Gratis |
 
-Sono le date dell'edizione 2025-26. Il Comune di solito annuncia l'accensione all'inizio di novembre e il programma completo nei primi giorni di dicembre: aggiorneremo la guida quando usciranno.
+Accensione, spettacoli di Larios, mapping della Cattedrale e Jardín de Oz sono confermati per il 2026-27. Il resto è nel programma completo che il Comune presenta all'inizio di dicembre (nel 2025, il giorno 3); nel frattempo diamo come riferimento le date del 2025.
 
 ## Le luci di calle Larios: orari degli spettacoli
 
-Malaga allestisce una delle illuminazioni più viste di Spagna. Nel 2025 il progetto si chiamava **«Natividad de luz»**: stelle, colonne e grandi medaglioni con scene della Natività lungo tutta la via, oltre 2,7 milioni di punti LED in centro e circa 500 vie decorate nei quartieri.
+Malaga allestisce una delle illuminazioni più viste di Spagna. Nel 2026-27 torna lo spettacolo **«Natividad de luz»**: stelle, colonne e grandi medaglioni con scene della Natività lungo tutta la via, sincronizzati con la musica. Inoltre, 19 punti della città inaugurano nuovi archi e decorazioni luminose.
 
-- **Spettacoli con musica:** 18:30, 20:30 e 22:00, ogni giorno dal 28 novembre al 4 gennaio. Il **24 e il 31 dicembre e il 5 gennaio** le luci si accendono, ma senza spettacolo.
+- **Spettacoli con musica:** 18:30, 20:30 e 22:00, ogni giorno dal 27 novembre al 4 gennaio. Il **24 e il 31 dicembre** le luci si accendono, ma senza spettacolo.
 - **Orario dell'illuminazione:** dalle 18:30 alle 24:00 dalla domenica al mercoledì; fino alle 2:00 dal giovedì al sabato e nei prefestivi; il 24 e il 31, fino alle 6:00.
-- **Mapping della Cattedrale:** «El pescador de sueños», di 8-9 minuti, alle 19:00, 20:30 e 22:00. Si può concatenare con lo spettacolo di Larios delle 20:30 se esci in fretta, ma è più comodo fare quello delle 18:30 a Larios e quello delle 19:00 alla Cattedrale.
+- **Mapping della Cattedrale:** «El cielo desciende», nuovo quest'anno, sulla torre sud: una fiaba di Natale di circa 10 minuti con una bambina, la fauna e la flora di Malaga, alle 19:00, 20:30 e 22:00 (niente repliche il 24 e il 31). Si può concatenare con lo spettacolo di Larios delle 20:30 se esci in fretta, ma è più comodo fare quello delle 18:30 a Larios e quello delle 19:00 alla Cattedrale.
 - **Il «bosco» della Alameda:** la Alameda Principal si illumina simulando un bosco sotto i ficus, e il **Paseo del Parque** aggiunge 14 archi e 36 alberi di luce accanto al mercatino.
 
 ## Un pomeriggio di dicembre ben sfruttato
@@ -93,7 +93,7 @@ Per non dover scegliere il bar, il **tour di vino e tapas** tocca quattro locali
 
 ## Con i bambini
 
-- **Alice Christmas**, nel Jardín Botánico-Histórico La Concepción, in periferia: un percorso illuminato dalle 18:30 alle 22:30. I biglietti si vendono su lucesdelaconcepcion.es.
+- **«Navidad en el Jardín de Oz»**, nel Jardín Botánico-Histórico La Concepción, in periferia: un percorso di luci e musica ispirato al *Mago di Oz*, dal 27 novembre al 6 gennaio. I biglietti si vendono su lucesdelaconcepcion.es.
 - **Presepe comunale** nel cortile del Comune e una **guida a 73 presepi** in città su belenes.malaga.eu.
 - **Re Magi giganti:** nel 2025 Melchiorre era in calle Alcazabilla, Gaspare in Plaza Félix Sáenz e Baldassarre in calle Compañía.
 - **Festa per bambini con burattini** e cantastorie a dicembre, all'interno del programma comunale.

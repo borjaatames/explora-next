@@ -1,11 +1,11 @@
 ---
 titulo: "Natale a Barcellona 2026: luci, mercatino di Santa Llúcia, Capodanno e Re Magi"
-descripcion: "Natale a Barcellona 2026: mercatino di Santa Llúcia, luci su 130 km di strade, presepe, caga tió, Capodanno a Montjuïc, Cabalgata e orari dei giorni festivi."
+descripcion: "Natale a Barcellona 2026: mercatino di Santa Llúcia, luci su 140 km di strade, presepe, caga tió, Capodanno a Montjuïc, Cabalgata e orari dei giorni festivi."
 categoria: "barcelona"
 slug: "natale-a-barcellona"
 fecha: "2026-10-01"
-fecha_actualizacion: "2026-11-15"
-datosComprobados: "2026-11-01"
+fecha_actualizacion: "2026-12-03"
+datosComprobados: "2026-12-03"
 autor: Borja
 publicada: true
 destacada: false
@@ -28,10 +28,10 @@ slugs:
   it: natale-a-barcellona
   pt: natal-em-barcelona
 reservasArriba: true
-respuestaCorta: "Barcellona è **Capitale Europea del Natale 2026** ed estende le sue luci su **130 km di strade**. L'essenziale: il **mercatino di Natale di Santa Llúcia** accanto alla cattedrale (dal 28 novembre al 23 dicembre nel 2025), lo spettacolo di luci in **Plaça Sant Jaume**, lo **spettacolo gratuito di Capodanno alla Fontana Magica del Montjuïc** e la **Cabalgata dei Re Magi il 5 gennaio** dalle 18:00. Attenzione: **anche il 26 dicembre (Sant Esteve) è festivo** in Catalogna."
+respuestaCorta: "Barcellona è **Capitale Europea del Natale 2026** ed estende le sue luci su **140 km di strade**. L'essenziale: il **mercatino di Natale di Santa Llúcia** accanto alla cattedrale (dal 28 novembre al 23 dicembre), lo spettacolo di luci in **Plaça Sant Jaume**, lo **spettacolo gratuito di Capodanno alla Fontana Magica del Montjuïc** e la **Cabalgata dei Re Magi il 5 gennaio** dalle 18:00. Attenzione: **anche il 26 dicembre (Sant Esteve) è festivo** in Catalogna."
 faq:
   - pregunta: "Quando si accendono le luci di Natale a Barcellona nel 2026?"
-    respuesta: "Giovedì 26 novembre 2026, con uno spettacolo di danza aerea tra le 18:00 e le 18:30 sul Passeig de Gràcia (tra Rosselló e la Diagonal). Restano accese fino al 6 gennaio, ogni giorno dalle 17:30 all'1:00, e fino alle 2:00 il venerdì, il sabato, il 24, 25 e 31 dicembre e il 5 gennaio. Nel 2026, anno in cui Barcellona è Capitale Europea del Natale, le luci coprono 130 km di strade."
+    respuesta: "Giovedì 26 novembre 2026, con uno spettacolo di danza aerea tra le 18:00 e le 18:30 sul Passeig de Gràcia (tra Rosselló e la Diagonal). Restano accese fino al 6 gennaio, ogni giorno dalle 17:30 all'1:00, e fino alle 2:00 il venerdì, il sabato, il 24, 25 e 31 dicembre e il 5 gennaio. Nel 2026, anno in cui Barcellona è Capitale Europea del Natale, le luci coprono 140 km di strade."
   - pregunta: "C'è un presepe in Plaça Sant Jaume?"
     respuesta: "Non nel 2024 né nel 2025: al suo posto, ogni sera dalle 18:30 è stato proiettato uno spettacolo di luci sulle facciate del Municipio e della Generalitat. Il presepe tradizionale si è spostato all'interno del Municipio, nel Pati dels Carruatges, con ingresso gratuito da Carrer de la Ciutat, dal 13 dicembre al 5 gennaio."
   - pregunta: "La Sagrada Família è aperta a Natale?"
@@ -52,11 +52,11 @@ actividades:
 ---
 ## La stagione in breve
 
-| Cosa | Dove | Quando (edizione 2025) | Prezzo |
+| Cosa | Dove | Quando | Prezzo |
 | --- | --- | --- | --- |
-| Accensione delle luci | Passeig de Gràcia | 26 novembre 2026, 18:00 | Gratis |
+| Accensione delle luci | Passeig de Gràcia | 26 novembre 2026, 18:00 (già avvenuta) | Gratis |
 | Mercatino di Santa Llúcia | Avinguda de la Catedral | 28 novembre – 23 dicembre, dalle 10:00 alle 21:00 | Gratis |
-| Fiera di Natale della Sagrada Família | Accanto alla basilica | 22 novembre – 23 dicembre | Gratis |
+| Fiera di Natale della Sagrada Família | Accanto alla basilica | 21 novembre – 23 dicembre | Gratis |
 | Nadal a Sant Jaume (spettacolo di luci) | Plaça Sant Jaume | 22 novembre – 5 gennaio, dalle 18:30 | Gratis |
 | Presepe tradizionale | Pati dels Carruatges, Municipio (Carrer de la Ciutat) | 13 dicembre – 5 gennaio | Gratis |
 | Nadal al Port | Moll de la Fusta | 28 novembre – 6 gennaio, dalle 11:00 alle 23:00 | Gratis (giostre a parte) |
@@ -65,11 +65,11 @@ actividades:
 | Spettacolo di Capodanno | Av. Reina Maria Cristina (Montjuïc) | 31 dicembre, dalle 22:00 | Gratis |
 | Cabalgata dei Re Magi | Ciutadella – Montjuïc | 5 gennaio, 18:00 | Gratis |
 
-Tranne l'accensione (confermata per il 26 novembre 2026), queste sono le date del 2025: il programma del 2026 esce a novembre su barcelona.cat/nadal e aggiorneremo questa guida in quel momento. Nel 2026 Barcellona è **Capitale Europea del Natale**, quindi aspettati più eventi del solito.
+Accensione, mercatino di Santa Llúcia e fiera della Sagrada Família hanno le date del 2026. Il resto della tabella riporta le date del 2025, finché il Comune non completa il programma 2026-27 su barcelona.cat/nadal. Nel 2026 Barcellona è **Capitale Europea del Natale**, quindi aspettati più eventi del solito.
 
 ## Le luci e il mercatino di Santa Llúcia
 
-Le luci del 2026 coprono **130 km di strade**, con 255 archi e 272 figure luminose, più nuove installazioni d'autore sul Passeig de Maragall (una poesia scritta con le luci) e sulla Rambla de Prim. Il percorso classico resta **Passeig de Gràcia, Rambla de Catalunya e Portal de l'Àngel**.
+Le luci del 2026 coprono **140 km di strade**, con 255 archi e 272 figure luminose, più nuove installazioni d'autore sul Passeig de Maragall (una poesia scritta con le luci) e sulla Rambla de Prim. Il percorso classico resta **Passeig de Gràcia, Rambla de Catalunya e Portal de l'Àngel**.
 
 La **Fira de Santa Llúcia** è il mercatino di Natale più antico della città: oltre 160 bancarelle di statuine del presepe, muschio, alberi e tions, più una trentina di banchi di artigianato, proprio ai piedi della cattedrale. Rende di più con la luce del giorno; dopo il tramonto si riempie.
 

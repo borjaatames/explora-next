@@ -4,8 +4,8 @@ descripcion: "Natale a Granada 2026: luminarie di Plaza del Carmen, mercatini, A
 categoria: "granada"
 slug: "natale-a-granada"
 fecha: "2026-10-03"
-fecha_actualizacion: "2026-11-07"
-datosComprobados: "2026-11-01"
+fecha_actualizacion: "2026-12-03"
+datosComprobados: "2026-12-03"
 autor: Borja
 publicada: true
 destacada: false
@@ -28,10 +28,10 @@ slugs:
   it: natale-a-granada
   pt: natal-em-granada
 reservasArriba: true
-respuestaCorta: 'Le luminarie si accendono a **fine novembre** (il 29 nel 2025) e restano fino al 7 gennaio, con uno **spettacolo di luci e canti natalizi in Plaza del Carmen alle 19:00, 20:00 e 21:00**. L''**Alhambra** in inverno apre dalle 8:30 alle 18:00 e **chiude solo il 25 dicembre e il 1° gennaio**; i suoi biglietti di Natale volano. Inoltre: la **Sierra Nevada** a circa 30 km (aperta il 29 novembre nel 2025), la **Cabalgata** del 5 gennaio alle 17:00 e il **2 gennaio**, Día de la Toma, con l''**Alcazaba gratis** per suonare la campana della Torre de la Vela (chiusa dai terremoti di agosto 2026: verifica se apre).'
+respuestaCorta: 'Le luminarie si sono accese il **2 dicembre 2026** a Puerta Real e restano fino al 6 gennaio, dalle 18:30 all''1:00 in centro; nel 2025 **Plaza del Carmen** ha avuto anche uno spettacolo di luci e canti natalizi alle 19:00, 20:00 e 21:00. L''**Alhambra** in inverno apre dalle 8:30 alle 18:00 e **chiude solo il 25 dicembre e il 1° gennaio**; i suoi biglietti di Natale volano. Inoltre: la **Sierra Nevada** a circa 30 km (aperta il 29 novembre nel 2025), la **Cabalgata** del 5 gennaio alle 17:00 e il **2 gennaio**, Día de la Toma, con l''**Alcazaba gratis** per suonare la campana della Torre de la Vela (chiusa dai terremoti di agosto 2026: verifica se apre).'
 faq:
   - pregunta: "Quando si accendono le luminarie di Natale a Granada nel 2026?"
-    respuesta: "La data del 2026 non è ancora ufficiale. Nel 2025 l'accensione è stata sabato 29 novembre in Plaza del Carmen, con uno spettacolo alle 20:00 e l'accensione alle 20:30. Le luci del centro si accendono alle 18:30 e si spengono all'1:00, alle 3:00 il venerdì, il sabato e i prefestivi, e alle 5:00 la Vigilia di Natale e Capodanno."
+    respuesta: "Si sono accese mercoledì 2 dicembre 2026 alle 19:30 a Puerta Real, dopo una sfilata partita da Plaza del Carmen. Sono oltre 2,7 milioni di punti LED, accesi ogni giorno dalle 18:30 all'1:00 in centro (mezzanotte nei quartieri), con orario prolungato il venerdì, il sabato e i prefestivi, fino al 6 gennaio."
   - pregunta: "L'Alhambra è aperta a Natale?"
     respuesta: "Sì, tutti i giorni tranne il 25 dicembre e il 1° gennaio. In inverno apre dalle 8:30 alle 18:00, e la visita notturna ai Palazzi Nasridi è il venerdì e il sabato dalle 20:00 alle 21:30. I biglietti escono fino a un anno prima e quelli dei ponti di dicembre e di Natale si esauriscono presto: se non ce ne sono, una visita guidata con ingresso, che spesso ha ancora posti, è l'alternativa."
   - pregunta: "Cosa si celebra a Granada il 2 gennaio?"
@@ -52,9 +52,9 @@ actividades:
 ---
 ## Il calendario in sintesi
 
-| Cosa | Dove | Quando (edizione 2025-26) | Prezzo |
+| Cosa | Dove | Quando | Prezzo |
 | --- | --- | --- | --- |
-| Accensione delle luminarie | Plaza del Carmen | 29 novembre, 20:00 | Gratis |
+| Accensione delle luminarie | Puerta Real | 2 dicembre 2026, 19:30 (già avvenuta); luci fino al 6 gennaio | Gratis |
 | Spettacolo di luci e canti natalizi | Plaza del Carmen | Ogni giorno, 19:00, 20:00 e 21:00 | Gratis |
 | Mercato dell'artigianato | Puerta Real | Dicembre | Gratis |
 | Mercato dei presepi e dei dolci conventuali | Plaza Bib-Rambla | Dicembre | Gratis |
@@ -66,11 +66,11 @@ actividades:
 | Día de la Toma | Comune, Cappella Reale, Alcazaba | 2 gennaio | Gratis |
 | Cabalgata dei Re Magi | Constitución – Gran Vía – Comune | 5 gennaio, 17:00 | Gratis |
 
-Sono le date dell'edizione 2025-26. Il Comune presenta il programma a fine novembre; aggiorneremo la guida quando uscirà.
+L'accensione è del 2026; le altre date sono dell'edizione 2025-26 finché il Comune non dettaglia il programma di quest'anno. Controllale prima di andare.
 
 ## Luminarie, mercatini e lo spettacolo di Plaza del Carmen
 
-Nel 2025 l'illuminazione è stata accesa **sabato 29 novembre**: spettacolo di ballo e canti natalizi granadini alle 20:00 e accensione alle 20:30, con cori sparsi tra Bib-Rambla, Puerta Real, Zacatín e la Fuente de las Batallas. Le luci sono rimaste fino al 7 gennaio.
+Nel 2026 l'illuminazione è stata accesa **mercoledì 2 dicembre alle 19:30 a Puerta Real**, con una sfilata da Plaza del Carmen, oltre 2,7 milioni di punti LED e grandi nuovi elementi luminosi; resta fino al 6 gennaio. Nel 2025 la cerimonia si era svolta in Plaza del Carmen, con balli, canti natalizi granadini e cori tra Bib-Rambla, Zacatín e la Fuente de las Batallas.
 
 - **Spettacolo di luci e canti natalizi:** ogni giorno alle 19:00, 20:00 e 21:00 in Plaza del Carmen, davanti al Comune.
 - **Orario delle luci in centro:** dalle 18:30 all'1:00; fino alle 3:00 il venerdì, il sabato e i prefestivi; fino alle 5:00 il 24 e il 31.
