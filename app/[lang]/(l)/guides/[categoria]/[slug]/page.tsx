@@ -310,6 +310,12 @@ export default async function GuiaPage({ params }: Props) {
   // Carrusel final: todas las fichas de la guía (`actividades:`), en su
   // orden, aunque alguna ya salga arriba. Nunca fichas ajenas a la guía.
   const actividadesCarrusel = actividadesRecomendadas;
+  // El botón solo tiene sentido si no hay ya reservas bajo la respuesta corta.
+  const mostrarBotonReservas =
+    actividadesCarrusel.length > 0 &&
+    reservasArriba.length === 0 &&
+    opcionesGuia.length === 0 &&
+    privadasGuia.length === 0;
   const actividadSticky =
     opcionesGuia[0]?.actividad ??
     reservasArriba[0] ??
@@ -358,7 +364,7 @@ export default async function GuiaPage({ params }: Props) {
 
       <RespuestaCorta texto={guia.respuestaCorta} idioma={lang} comprobado={guia.datosComprobados} />
 
-      {actividadesCarrusel.length > 0 && <BotonVerReservasGuia idioma={lang} />}
+      {mostrarBotonReservas && <BotonVerReservasGuia idioma={lang} />}
       <OpcionesGuia opciones={opcionesGuia} idioma={lang} />
       <ReservasGuia actividades={reservasArriba} idioma={lang} />
       <PrivadasGuia actividades={privadasGuia} idioma={lang} />
