@@ -44,7 +44,7 @@ imagen_alt: "Frigiliana, a white village in the Axarquía"
 
 | Activity | Rating | From |
 | --- | --- | --- |
-| [Caminito del Rey guided tour](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga) | 4.9★ (19,083) | €72 |
+| [Caminito del Rey guided tour](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga) | 4.9★ (19,083) | €54 |
 | [Ronda and Setenil de las Bodegas](/en/cities/malaga/activities/ronda-setenil-day-trip-from-malaga) | 4.7★ (8,742) | €34 |
 | [Nerja Caves, Nerja and Frigiliana](/en/cities/malaga/activities/nerja-caves-frigiliana-from-malaga) | 4.6★ (3,192) | €69 |
 | [Gibraltar](/en/cities/malaga/activities/gibraltar-day-trip-from-malaga) | 4.6★ (5,510) | €35 |

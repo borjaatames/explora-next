@@ -1,7 +1,7 @@
 ---
 titulo: "Málaga en dos días: ruta con criterio entre museos y mar"
 descripcion: "Qué ver en Málaga en dos días: Alcazaba, Catedral, Museo Picasso, Caminito del Rey y playas. Ruta hora a hora, dónde comer, dónde dormir y qué evitar."
-respuestaCorta: 'Dedica el **primer día al casco histórico**: Alcazaba y Gibralfaro (10 € la entrada conjunta), la Catedral, el Museo Picasso y un espeto al atardecer en la Malagueta. El **segundo, al Caminito del Rey**, que **se agota con semanas de antelación**, o a Nerja, Ronda o Antequera. El tour guiado al Caminito desde Málaga sale desde 72 €.'
+respuestaCorta: 'Dedica el **primer día al casco histórico**: Alcazaba y Gibralfaro (10 € la entrada conjunta), la Catedral, el Museo Picasso y un espeto al atardecer en la Malagueta. El **segundo, al Caminito del Rey**, que **se agota con semanas de antelación**, o a Nerja, Ronda o Antequera. El tour guiado al Caminito desde Málaga sale desde 54 €.'
 categoria: "malaga"
 slug: "malaga-en-dos-dias"
 fecha: "2026-06-26"
@@ -54,7 +54,7 @@ imagen_alt: "Vista de Málaga desde la Alcazaba"
 | [Catedral, Alcazaba y Teatro con entradas](/ciudades/malaga/actividades/malaga-esencial-catedral-alcazaba-teatro) | 4,6★ (1.134) | 32,76 € |
 | [Catamarán por la bahía al atardecer](/ciudades/malaga/actividades/catamaran-malaga-atardecer) | 4,4★ (10.537) | 13 € |
 | [Baños árabes Hammam Al Ándalus](/ciudades/malaga/actividades/hammam-al-andalus-malaga) | 4,7★ (2.909) | 60 € |
-| [Caminito del Rey guiado desde Málaga](/ciudades/malaga/actividades/caminito-del-rey-guiado-desde-malaga) | 4,9★ (19.083) | 72 € |
+| [Caminito del Rey guiado desde Málaga](/ciudades/malaga/actividades/caminito-del-rey-guiado-desde-malaga) | 4,9★ (19.083) | 54 € |
 
 ## Cuándo ir y cómo llegar
 

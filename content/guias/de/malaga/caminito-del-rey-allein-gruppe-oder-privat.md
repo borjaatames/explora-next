@@ -1,6 +1,6 @@
 ---
 titulo: "Caminito del Rey allein, in der Gruppe oder privat: was sich lohnt, je nachdem wie viele ihr seid"
-descripcion: "Caminito del Rey allein ab 12,50 € (Ticket und Shuttle), in der Gruppe ab Málaga für 72 € oder privat von 156 bis 396 € pro Person. Welche Option wählen."
+descripcion: "Caminito del Rey allein ab 12,50 € (Ticket und Shuttle), in der Gruppe ab Málaga für 54 € oder privat von 156 bis 396 € pro Person. Welche Option wählen."
 categoria: "malaga"
 slug: "caminito-del-rey-allein-gruppe-oder-privat"
 fecha: "2026-06-29"
@@ -27,14 +27,14 @@ slugs:
   it: caminito-del-rey-da-soli-in-gruppo-o-privato
   pt: caminito-del-rey-por-conta-propria-grupo-ou-privado
 reservasArriba: true
-respuestaCorta: 'Hast du **Auto und bekommst ein Ticket**, geh **allein**: **10 €** das allgemeine Ticket (oder **18 €** mit offiziellem Guide) plus **2,50 €** Shuttle. Ohne Auto ist der **Gruppenausflug ab Málaga** für **72 €** (Bus, Ticket und offizieller Guide) das beste Preis-Leistungs-Verhältnis und löst zudem das Ticket. Der **private** kostet **396 € pro Person zu zweit** und sinkt auf **156 € zu sechst**: er erreicht nie die Gruppe, lohnt sich aber für Familien von 4-6, die Hotelabholung und einen Guide nur für sich wollen.'
+respuestaCorta: 'Hast du **Auto und bekommst ein Ticket**, geh **allein**: **10 €** das allgemeine Ticket (oder **18 €** mit offiziellem Guide) plus **2,50 €** Shuttle. Ohne Auto ist der **Gruppenausflug ab Málaga** für **54 €** (Bus, Ticket und offizieller Guide) das beste Preis-Leistungs-Verhältnis und löst zudem das Ticket. Der **private** kostet **396 € pro Person zu zweit** und sinkt auf **156 € zu sechst**: er erreicht nie die Gruppe, lohnt sich aber für Familien von 4-6, die Hotelabholung und einen Guide nur für sich wollen.'
 faq:
   - pregunta: "Was kostet der Caminito del Rey auf eigene Faust?"
     respuesta: "Das allgemeine Ticket kostet 10 € und der Besuch mit offiziellem Guide 18 €, auf der offiziellen Website. Der Shuttlebus zwischen den beiden Zugängen kostet 2,50 € und der Parkplatz am Empfangszentrum 2 € pro Tag. Dazu kommen Auto oder Zug ab Málaga."
   - pregunta: "Was kostet eine private Tour zum Caminito del Rey ab Málaga?"
     respuesta: "Mit Privatguide im Caminito: 792 € für 2 Personen, 856 € für 4 und 936 € für 6 (396, 214 und 156 € pro Person). Mit Privattransport, aber Gruppen-Guide: 610 € für 1 oder 2, 960 € für 4 und 1.080 € für 6. Beide enthalten die Tickets."
   - pregunta: "Ab wie vielen Personen lohnt sich der private Caminito del Rey?"
-    respuesta: "Vom Preis her nie gegenüber dem Gruppenausflug für 72 €: zu sechst kommt der günstigste private auf 156 € pro Kopf. Allerdings ist ab 4 Personen die Option mit Privatguide günstiger als die mit nur Privattransport (214 € gegenüber 240 € pro Person)."
+    respuesta: "Vom Preis her nie gegenüber dem Gruppenausflug für 54 €: zu sechst kommt der günstigste private auf 156 € pro Kopf. Allerdings ist ab 4 Personen die Option mit Privatguide günstiger als die mit nur Privattransport (214 € gegenüber 240 € pro Person)."
   - pregunta: "Was ist, wenn die offiziellen Caminito-Tickets ausverkauft sind?"
     respuesta: "Die Ausflüge mit Transport haben das Ticket inklusive, daher ist dort oft noch Platz, wenn die offizielle Website nichts mehr hat. Das ist der Hauptgrund, einen Tour zu wählen, auch wenn du ein Auto hast."
   - pregunta: "Kann man mit dem Zug von Málaga zum Caminito del Rey?"
@@ -48,19 +48,19 @@ opciones:
   - ficha: caminito-del-rey-entrada-guia-oficial
     etiqueta: "Mit Auto: Ticket mit offiziellem Guide"
   - ficha: caminito-del-rey-guiado-desde-malaga
-    etiqueta: "Paar oder erstes Mal ohne Auto: 72 €"
+    etiqueta: "Paar oder erstes Mal ohne Auto: 54 €"
   - ficha: caminito-del-rey-guia-privado-desde-malaga
     etiqueta: "Familie von 4-6: Privatguide ab 156 €"
   - ficha: caminito-del-rey-transporte-privado-desde-malaga
     etiqueta: "Paar mit Hotelabholung"
 ---
 
-**Der Caminito del Rey kostet 12,50 € pro Person auf eigene Faust (allgemeines Ticket und Shuttle), 72 € in der Gruppe ab Málaga mit Transport, Ticket und offiziellem Guide, und zwischen 156 und 396 € pro Person privat.** Die Strecke ist in allen drei Fällen dieselbe: 7,7 km linear durch die Schlucht Desfiladero de los Gaitanes, montags geschlossen und für Kinder unter 8 Jahren verboten. Was sich ändert, ist, wie du hinkommst, wer dich führt und vor allem, wer das Ticket bekommt. Wie die Strecke ist und was mitzunehmen, steht in [wie man den Caminito del Rey besichtigt](/de/guides/malaga/caminito-del-rey-besichtigen); hier vergleichen wir nur die Arten hinzukommen.
+**Der Caminito del Rey kostet 12,50 € pro Person auf eigene Faust (allgemeines Ticket und Shuttle), 54 € in der Gruppe ab Málaga mit Transport, Ticket und offiziellem Guide, und zwischen 156 und 396 € pro Person privat.** Die Strecke ist in allen drei Fällen dieselbe: 7,7 km linear durch die Schlucht Desfiladero de los Gaitanes, montags geschlossen und für Kinder unter 8 Jahren verboten. Was sich ändert, ist, wie du hinkommst, wer dich führt und vor allem, wer das Ticket bekommt. Wie die Strecke ist und was mitzunehmen, steht in [wie man den Caminito del Rey besichtigt](/de/guides/malaga/caminito-del-rey-besichtigen); hier vergleichen wir nur die Arten hinzukommen.
 
 ## Schnelle Antwort je nach Reisenden
 
 - **Paar mit Auto:** auf eigene Faust, mit dem [Ticket mit offiziellem Guide](/de/cities/malaga/activities/caminito-del-rey-ticket-offizieller-guide) oder dem allgemeinen für 10 €, wenn ihr es auf der offiziellen Website findet.
-- **Paar ohne Auto oder erstes Mal:** der [Gruppenausflug ab Málaga](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga) (nur auf Spanisch und Englisch), 72 €. Über 19.000 Bewertungen mit 4,9.
+- **Paar ohne Auto oder erstes Mal:** der [Gruppenausflug ab Málaga](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga) (nur auf Spanisch und Englisch), 54 €. Über 19.000 Bewertungen mit 4,9.
 - **Familie von 4:** Gruppe (288 € gesamt) oder privat mit Guide (856 €, 214 € pro Person). Der private holt euch an der Unterkunft ab und der Guide geht in eurem Tempo, was sich mit Kindern von 8-12 Jahren bemerkbar macht.
 - **Gruppe von 6:** privat mit Guide, 156 € pro Person. Immer noch das Doppelte der Gruppe, aber ohne Busfahrpläne und andere Reisende auf dem Weg.
 - **Knappes Budget:** auf eigene Faust mit Zug oder Auto, 12,50 € pro Person für Ticket und Shuttle.
@@ -72,7 +72,7 @@ opciones:
 | Auf eigene Faust, allgemeines Ticket | Ticket + Shuttle (ohne Guide, ohne Transport) | 12,50 € | 12,50 € | 12,50 € |
 | Auf eigene Faust, offizielle Führung | Ticket mit offiziellem Guide (Gruppen bis 30) + Shuttle | 20,50 € | 20,50 € | 20,50 € |
 | [Ticket mit offiziellem Guide](/de/cities/malaga/activities/caminito-del-rey-ticket-offizieller-guide) (Buchung auf unserer Website) | Ticket, Guide und Helm; ohne Transport | 30 € | 30 € | 30 € |
-| [Gruppe ab Málaga](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga) | Bus, Ticket und offizieller Guide | 72 € | 72 € | 72 € |
+| [Gruppe ab Málaga](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga) | Bus, Ticket und offizieller Guide | 54 € | 54 € | 54 € |
 | [Privat: Privattransport](/en/cities/malaga/activities/caminito-del-rey-private-transport-from-malaga) | Abholung, Tickets, Gruppen-Guide | 305 € (610 €) | 240 € (960 €) | 180 € (1.080 €) |
 | [Privat: Privatguide](/en/cities/malaga/activities/caminito-del-rey-private-guide-from-malaga) | Transfer, Tickets und Guide nur für euch | 396 € (792 €) | 214 € (856 €) | 156 € (936 €) |
 
@@ -82,7 +82,7 @@ _Außer dem Ticket mit offiziellem Guide (auch auf Deutsch) werden die Touren au
 
 ## Ab wie vielen Personen lohnt sich der private?
 
-**Gegenüber der Gruppe für 72 € nie.** Der Aufpreis pro Person des günstigsten privaten beträgt 233 € zu zweit (305 € mit Privattransport), 142 € zu viert und 84 € zu sechst.
+**Gegenüber der Gruppe für 54 € nie.** Der Aufpreis pro Person des günstigsten privaten beträgt 251 € zu zweit (305 € mit Privattransport), 160 € zu viert und 102 € zu sechst.
 
 Interessant wird es **innerhalb des privaten**:
 

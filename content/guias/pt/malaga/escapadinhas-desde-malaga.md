@@ -44,7 +44,7 @@ imagen_alt: "Frigiliana, aldeia branca da Axarquía"
 
 | Atividade | Avaliação | Desde |
 | --- | --- | --- |
-| [Caminito del Rey guiado](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga) | 4,9★ (19.083) | 72 € |
+| [Caminito del Rey guiado](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga) | 4,9★ (19.083) | 54 € |
 | [Ronda e Setenil de las Bodegas](/en/cities/malaga/activities/ronda-setenil-day-trip-from-malaga) | 4,7★ (8.742) | 34 € |
 | [Grutas de Nerja, Nerja e Frigiliana](/en/cities/malaga/activities/nerja-caves-frigiliana-from-malaga) | 4,6★ (3.192) | 69 € |
 | [Gibraltar](/en/cities/malaga/activities/gibraltar-day-trip-from-malaga) | 4,6★ (5.510) | 35 € |

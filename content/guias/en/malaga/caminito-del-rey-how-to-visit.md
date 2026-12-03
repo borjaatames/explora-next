@@ -2,7 +2,7 @@
 titulo: 'Caminito del Rey: tickets, how to get there and tips'
 descripcion: 'Caminito del Rey: tickets from €10 (book weeks ahead), how to get there by train from Málaga or by car, the 7.7 km route in 3-4 hours and what to bring.'
 metaTitle: 'Caminito del Rey: tickets, how to get there'
-respuestaCorta: '**Book the ticket weeks or months ahead**: it isn''t sold at the gate in season. The route is linear, about **7.7 km and 3-4 hours** including the shuttle bus between the two entrances; it''s physically easy but **under-8s aren''t allowed**. From Málaga, the train to El Chorro–Caminito del Rey takes 40-50 minutes; a guided tour with transport costs from €72.'
+respuestaCorta: '**Book the ticket weeks or months ahead**: it isn''t sold at the gate in season. The route is linear, about **7.7 km and 3-4 hours** including the shuttle bus between the two entrances; it''s physically easy but **under-8s aren''t allowed**. From Málaga, the train to El Chorro–Caminito del Rey takes 40-50 minutes; a guided tour with transport costs from €54.'
 categoria: "malaga"
 slug: "caminito-del-rey-how-to-visit"
 fecha: "2026-05-13"
@@ -51,7 +51,7 @@ imagen_alt: "The Caminito del Rey walkway clinging to the gorge"
 
 | Activity | Rating | From |
 | --- | --- | --- |
-| [Guided tour with transport and ticket](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga) | 4.9★ (19,083) | €72 |
+| [Guided tour with transport and ticket](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga) | 4.9★ (19,083) | €54 |
 
 The golden rule: **no ticket, no entry**, and it sells out weeks or months ahead. If your Málaga trip revolves around the Caminito, book it before even your accommodation.
 

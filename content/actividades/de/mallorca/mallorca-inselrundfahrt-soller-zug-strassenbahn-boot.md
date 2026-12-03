@@ -11,7 +11,7 @@ slugs:
   it: giro-maiorca-treno-soller-tram-barca
 duracion: 8 Stunden
 duracionMinutos: 480
-precioDesde: 88
+precioDesde: 103
 moneda: EUR
 idiomas:
 - en

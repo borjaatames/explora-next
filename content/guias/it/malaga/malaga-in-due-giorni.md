@@ -24,7 +24,7 @@ slugs:
   it: malaga-in-due-giorni
   pt: malaga-em-2-dias
 reservasArriba: true
-respuestaCorta: 'Dedica **il primo giorno al centro storico**: Alcazaba e Gibralfaro (10 € combinato), la Cattedrale, il Museo Picasso e il tramonto con uno spiedo di sardine alla Malagueta. Dedica **il secondo giorno al Caminito del Rey**, che **si esaurisce con settimane di anticipo**, oppure a Nerja, Ronda o Antequera. Un tour guidato al Caminito da Malaga parte da 72 €.'
+respuestaCorta: 'Dedica **il primo giorno al centro storico**: Alcazaba e Gibralfaro (10 € combinato), la Cattedrale, il Museo Picasso e il tramonto con uno spiedo di sardine alla Malagueta. Dedica **il secondo giorno al Caminito del Rey**, che **si esaurisce con settimane di anticipo**, oppure a Nerja, Ronda o Antequera. Un tour guidato al Caminito da Malaga parte da 54 €.'
 actividades:
   - alcazaba-teatro-romano-malaga-visita-guiada
   - museo-picasso-malaga-entrada
@@ -54,7 +54,7 @@ imagen_alt: "Veduta di Malaga dall'Alcazaba"
 | [Cattedrale, Alcazaba e Teatro con biglietti](/en/cities/malaga/activities/malaga-essentials-cathedral-alcazaba-theatre) | 4,6★ (1.134) | 32,76 € |
 | [Catamarano al tramonto nella baia](/en/cities/malaga/activities/malaga-catamaran-sunset-cruise) | 4,4★ (10.537) | 13 € |
 | [Bagni arabi Hammam Al Ándalus](/en/cities/malaga/activities/hammam-al-andalus-malaga-ticket) | 4,7★ (2.909) | 60 € |
-| [Tour guidato al Caminito del Rey da Malaga](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga) | 4,9★ (19.083) | 72 € |
+| [Tour guidato al Caminito del Rey da Malaga](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga) | 4,9★ (19.083) | 54 € |
 
 ## Quando andare
 

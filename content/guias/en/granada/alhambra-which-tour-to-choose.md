@@ -58,7 +58,7 @@ These six listings describe the same route — Alcazaba, Nasrid Palaces and Gene
 | Tour | Price from | Real note |
 |---|---|---|
 | [Entry and guided tour](/en/cities/granada/activities/alhambra-entry-and-guided-tour) | €50 | One of the two cheapest of the six. No extra padding, free time at the end |
-| [Alhambra small group tour](/en/cities/granada/activities/alhambra-small-group-tour) | €65 | Spends more time at the Generalife (close to 1 hour, more than the rest) |
+| [Alhambra small group tour](/en/cities/granada/activities/alhambra-small-group-tour) | €55 | Spends more time at the Generalife (close to 1 hour, more than the rest) |
 | [Generalife guided tour](/en/cities/granada/activities/alhambra-generalife-guided-tour) | €49 | The cheapest of the six. Standard split across the three areas |
 | [Nasrid Palaces skip the line](/en/cities/granada/activities/alhambra-nasrid-palaces-skip-the-line) | €53 | Same route, mid-high price |
 | [Guided tour with tickets](/en/cities/granada/activities/alhambra-guided-tour-with-tickets) | €99 | Same route, the highest price in the group |

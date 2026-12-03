@@ -25,7 +25,7 @@ slugs:
   it: caminito-del-rey-biglietti-esauriti
   pt: caminito-del-rey-bilhetes-esgotados
 reservasArriba: true
-respuestaCorta: 'Si la web oficial sale agotada, mira las **dos modalidades** (general, 10 €, y visita guiada oficial, 18 €) en todas las horas del día, y ten en cuenta que la **taquilla del acceso norte** vende según disponibilidad, sin garantía. Lo más seguro es una **entrada con guía de reventa** (desde 30 €) o el **tour con transporte desde Málaga** (desde 72 €), que ya incluyen la entrada.'
+respuestaCorta: 'Si la web oficial sale agotada, mira las **dos modalidades** (general, 10 €, y visita guiada oficial, 18 €) en todas las horas del día, y ten en cuenta que la **taquilla del acceso norte** vende según disponibilidad, sin garantía. Lo más seguro es una **entrada con guía de reventa** (desde 30 €) o el **tour con transporte desde Málaga** (desde 54 €), que ya incluyen la entrada.'
 webOficial:
   url: https://www.caminitodelrey.info/
   precio: "Entrada general, 10 € (visita guiada oficial, 18 €)"
@@ -53,7 +53,7 @@ El Caminito del Rey tiene **aforo diario limitado** y entre 2016 y 2025 vendió 
 | Si buscas… | Opción | Desde |
 | --- | --- | --- |
 | Entrada con guía, si vas por tu cuenta | [Caminito del Rey: entrada con guía oficial](/ciudades/malaga/actividades/caminito-del-rey-entrada-guia-oficial), 4,6★ (16.892) | 30 € |
-| Con transporte desde Málaga | [Tour guiado con transporte y entrada](/ciudades/malaga/actividades/caminito-del-rey-guiado-desde-malaga), 4,9★ (19.083) | 72 € |
+| Con transporte desde Málaga | [Tour guiado con transporte y entrada](/ciudades/malaga/actividades/caminito-del-rey-guiado-desde-malaga), 4,9★ (19.083) | 54 € |
 | Plan B de naturaleza | [Dólmenes de Antequera y El Torcal](/ciudades/malaga/actividades/antequera-dolmenes-torcal-excursion-desde-malaga), 4,7★ (102) | 65 € |
 | Plan B de pueblos | [Ronda y Setenil de las Bodegas](/ciudades/malaga/actividades/ronda-setenil-desde-malaga), 4,7★ (8.742) | 34 € |
 
@@ -76,7 +76,7 @@ La web oficial dice que también se puede comprar en la **taquilla del acceso no
 Es la opción más segura cuando la web oficial no tiene nada: los operadores reservan sus plazas con antelación y te venden la visita con la entrada ya incluida. Pagas más que en la web oficial, pero entras.
 
 - **Entrada con guía oficial, sin transporte (desde 30 €):** la eliges si vas en coche o en tren hasta El Chorro.
-- **Tour con transporte desde Málaga (desde 72 €):** autobús de ida y vuelta, entrada y guía. Es la opción cómoda si no tienes coche.
+- **Tour con transporte desde Málaga (desde 54 €):** autobús de ida y vuelta, entrada y guía. Es la opción cómoda si no tienes coche.
 
 Antes de pagar, comprueba que la ficha diga claramente que **incluye la entrada al Caminito**, y cómprala en una plataforma conocida: la web oficial avisa de que no garantiza las entradas compradas fuera de los puntos de venta autorizados.
 

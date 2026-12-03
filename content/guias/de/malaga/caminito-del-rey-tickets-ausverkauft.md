@@ -25,7 +25,7 @@ slugs:
   it: caminito-del-rey-biglietti-esauriti
   pt: caminito-del-rey-bilhetes-esgotados
 reservasArriba: true
-respuestaCorta: "Wenn die offizielle Website ausverkauft ist, schau dir **beide Varianten** (reguläres Ticket, 10 €, und offizielle Führung, 18 €) zu allen Uhrzeiten des Tages an, und denk daran, dass die **Kasse am Nordeingang** je nach Verfügbarkeit verkauft, ohne Garantie. Am sichersten ist ein **Ticket mit Guide über einen Wiederverkäufer** (ab 30 €) oder die **Tour mit Transfer ab Málaga** (ab 72 €), bei denen das Ticket schon inbegriffen ist."
+respuestaCorta: "Wenn die offizielle Website ausverkauft ist, schau dir **beide Varianten** (reguläres Ticket, 10 €, und offizielle Führung, 18 €) zu allen Uhrzeiten des Tages an, und denk daran, dass die **Kasse am Nordeingang** je nach Verfügbarkeit verkauft, ohne Garantie. Am sichersten ist ein **Ticket mit Guide über einen Wiederverkäufer** (ab 30 €) oder die **Tour mit Transfer ab Málaga** (ab 54 €), bei denen das Ticket schon inbegriffen ist."
 webOficial:
   url: https://www.caminitodelrey.info/
   precio: "Normales Ticket 10 € (offizielle Führung 18 €)"
@@ -53,7 +53,7 @@ Der Caminito del Rey hat eine **begrenzte Tageskapazität** und hat zwischen 201
 | Wenn du … suchst | Option | Ab |
 | --- | --- | --- |
 | Ticket mit Guide, wenn du auf eigene Faust anreist | [Caminito del Rey: Ticket mit offiziellem Guide](/en/cities/malaga/activities/caminito-del-rey-ticket-official-guide), 4,6★ (16.892) | 30 € |
-| Mit Transfer ab Málaga | [Geführte Tour mit Transfer und Ticket](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga), 4,9★ (19.083) | 72 € |
+| Mit Transfer ab Málaga | [Geführte Tour mit Transfer und Ticket](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga), 4,9★ (19.083) | 54 € |
 | Plan B in der Natur | [Dolmen von Antequera und El Torcal](/en/cities/malaga/activities/antequera-dolmens-el-torcal-day-trip-from-malaga), 4,7★ (102) | 65 € |
 | Plan B mit Dörfern | [Ronda und Setenil de las Bodegas](/en/cities/malaga/activities/ronda-setenil-day-trip-from-malaga), 4,7★ (8.742) | 34 € |
 
@@ -76,7 +76,7 @@ Laut offizieller Website kannst du auch an der **Kasse am Nordeingang** kaufen, 
 Das ist die sicherste Option, wenn die offizielle Website nichts mehr hat: Die Anbieter reservieren ihre Plätze im Voraus und verkaufen dir den Besuch mit bereits inbegriffenem Ticket. Du zahlst mehr als auf der offiziellen Website, aber du kommst hinein.
 
 - **Ticket mit offiziellem Guide, ohne Transfer (ab 30 €):** die richtige Wahl, wenn du mit dem Auto oder Zug nach El Chorro fährst.
-- **Tour mit Transfer ab Málaga (ab 72 €):** Hin- und Rückfahrt im Bus, Ticket und Guide. Die bequeme Option, wenn du kein Auto hast.
+- **Tour mit Transfer ab Málaga (ab 54 €):** Hin- und Rückfahrt im Bus, Ticket und Guide. Die bequeme Option, wenn du kein Auto hast.
 
 Prüf vor dem Bezahlen, dass in der Beschreibung klar steht, dass **der Eintritt zum Caminito inbegriffen** ist, und kauf auf einer bekannten Plattform: Die offizielle Website warnt, dass sie außerhalb der autorisierten Verkaufsstellen gekaufte Tickets nicht garantiert.
 

@@ -2,7 +2,7 @@
 titulo: 'Caminito del Rey : billets, comment y aller et conseils'
 descripcion: 'Caminito del Rey : billet officiel à 10 € (18 € avec guide), 7,7 km en 3 à 4 heures, fermé le lundi. Comment y aller depuis Malaga en train ou en voiture.'
 metaTitle: 'Caminito del Rey : billets, accès et conseils'
-respuestaCorta: '**Achetez votre billet sur le site officiel des semaines ou des mois à l''avance** (10 € en autonomie, 18 € avec guide officiel, plus 2,50 € de navette) : sans lui, on n''entre pas. Le parcours fait **7,7 km en ligne en 3-4 heures**, du nord au sud, presque sans dénivelé mais déconseillé à ceux qui ont le vertige ; **il est fermé le lundi** et interdit aux moins de 8 ans. Avec transport depuis Malaga, à partir de 72 €.'
+respuestaCorta: '**Achetez votre billet sur le site officiel des semaines ou des mois à l''avance** (10 € en autonomie, 18 € avec guide officiel, plus 2,50 € de navette) : sans lui, on n''entre pas. Le parcours fait **7,7 km en ligne en 3-4 heures**, du nord au sud, presque sans dénivelé mais déconseillé à ceux qui ont le vertige ; **il est fermé le lundi** et interdit aux moins de 8 ans. Avec transport depuis Malaga, à partir de 54 €.'
 categoria: "malaga"
 slug: "caminito-del-rey-comment-le-visiter"
 fecha: "2026-05-13"
@@ -51,7 +51,7 @@ imagen_alt: "La passerelle du Caminito del Rey suspendue dans le défilé"
 
 | Activité | Note | À partir de |
 | --- | --- | --- |
-| [Visite guidée avec transport et billet](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga) | 4,9★ (19 083) | 72 € |
+| [Visite guidée avec transport et billet](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga) | 4,9★ (19 083) | 54 € |
 
 La règle d'or : **sans billet, on n'entre pas**, et il s'épuise des semaines ou des mois à l'avance. Si votre voyage à Malaga tourne autour du Caminito, réservez-le avant même l'hébergement.
 

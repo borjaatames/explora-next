@@ -46,7 +46,7 @@ imagen_alt: "Lemuren im Bioparc Fuengirola"
 | [Katamaranfahrt durch die Bucht](/en/cities/malaga/activities/malaga-catamaran-sunset-cruise) | 4,4★ (10.537) | 13 € |
 | [Höhlen von Nerja und Frigiliana](/en/cities/malaga/activities/nerja-caves-frigiliana-from-malaga) | 4,6★ (3.192) | 69 € |
 | [Alcazaba und Römisches Theater mit Guide](/en/cities/malaga/activities/alcazaba-roman-theatre-malaga-guided-tour) | 4,7★ (7.412) | 13 € |
-| [Caminito del Rey (ab 8 Jahren)](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga) | 4,9★ (19.083) | 72 € |
+| [Caminito del Rey (ab 8 Jahren)](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga) | 4,9★ (19.083) | 54 € |
 
 Das Geheimnis ist der Wechsel: ein Vormittag in der Burg oder in der Altstadt in kurzen Portionen und ein Nachmittag am Strand oder bei den Tieren. So holst du viel aus Málaga heraus, ohne Stress.
 

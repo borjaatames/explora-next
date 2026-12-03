@@ -24,7 +24,7 @@ slugs:
   it: malaga-in-due-giorni
   pt: malaga-em-2-dias
 reservasArriba: true
-respuestaCorta: 'Spend **day one in the old town**: the Alcazaba and Gibralfaro (€10 combined), the Cathedral, the Picasso Museum and sunset with a sardine espeto at La Malagueta. Give **day two to the Caminito del Rey**, which **sells out weeks ahead**, or to Nerja, Ronda or Antequera. A guided Caminito tour from Málaga starts at €72.'
+respuestaCorta: 'Spend **day one in the old town**: the Alcazaba and Gibralfaro (€10 combined), the Cathedral, the Picasso Museum and sunset with a sardine espeto at La Malagueta. Give **day two to the Caminito del Rey**, which **sells out weeks ahead**, or to Nerja, Ronda or Antequera. A guided Caminito tour from Málaga starts at €54.'
 actividades:
   - alcazaba-teatro-romano-malaga-visita-guiada
   - museo-picasso-malaga-entrada
@@ -54,7 +54,7 @@ imagen_alt: "View of Málaga from the Alcazaba"
 | [Cathedral, Alcazaba and Theatre with tickets](/en/cities/malaga/activities/malaga-essentials-cathedral-alcazaba-theatre) | 4.6★ (1,134) | €32.76 |
 | [Sunset catamaran in the bay](/en/cities/malaga/activities/malaga-catamaran-sunset-cruise) | 4.4★ (10,537) | €13 |
 | [Hammam Al Ándalus Arab baths](/en/cities/malaga/activities/hammam-al-andalus-malaga-ticket) | 4.7★ (2,909) | €60 |
-| [Caminito del Rey guided tour from Málaga](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga) | 4.9★ (19,083) | €72 |
+| [Caminito del Rey guided tour from Málaga](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga) | 4.9★ (19,083) | €54 |
 
 ## When to visit
 

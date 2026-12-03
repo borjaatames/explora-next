@@ -25,7 +25,7 @@ slugs:
   it: caminito-del-rey-biglietti-esauriti
   pt: caminito-del-rey-bilhetes-esgotados
 reservasArriba: true
-respuestaCorta: 'If the official site is sold out, check **both ticket types** (general, €10, and the official guided visit, €18) at every time slot, and bear in mind that the **north entrance box office** sells subject to availability, with no guarantee. The safest options are a **resold ticket with a guide** (from €30) or the **tour with transport from Málaga** (from €72), which already include entry.'
+respuestaCorta: 'If the official site is sold out, check **both ticket types** (general, €10, and the official guided visit, €18) at every time slot, and bear in mind that the **north entrance box office** sells subject to availability, with no guarantee. The safest options are a **resold ticket with a guide** (from €30) or the **tour with transport from Málaga** (from €54), which already include entry.'
 webOficial:
   url: https://www.caminitodelrey.info/
   precio: "General ticket €10 (official guided visit €18)"
@@ -53,7 +53,7 @@ The Caminito del Rey has a **limited daily capacity**, and between 2016 and 2025
 | If you want… | Option | From |
 | --- | --- | --- |
 | Entry with a guide, getting there yourself | [Caminito del Rey ticket with official guide](/en/cities/malaga/activities/caminito-del-rey-ticket-official-guide), 4.6★ (16,892) | €30 |
-| Transport from Málaga | [Guided tour with transport and ticket](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga), 4.9★ (19,083) | €72 |
+| Transport from Málaga | [Guided tour with transport and ticket](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga), 4.9★ (19,083) | €54 |
 | A nature backup plan | [Antequera dolmens and El Torcal](/en/cities/malaga/activities/antequera-dolmens-el-torcal-day-trip-from-malaga), 4.7★ (102) | €65 |
 | A white-village backup plan | [Ronda and Setenil de las Bodegas](/en/cities/malaga/activities/ronda-setenil-day-trip-from-malaga), 4.7★ (8,742) | €34 |
 
@@ -76,7 +76,7 @@ The official site says you can also buy at the **north entrance box office**, "s
 This is the safest option when the official site has nothing: operators book their places in advance and sell you the visit with entry already included. You pay more than on the official site, but you get in.
 
 - **Ticket with official guide, no transport (from €30):** for when you're driving or taking the train to El Chorro.
-- **Tour with transport from Málaga (from €72):** return coach, entry and guide. The easy option if you don't have a car.
+- **Tour with transport from Málaga (from €54):** return coach, entry and guide. The easy option if you don't have a car.
 
 Before paying, check that the listing clearly says it **includes Caminito entry**, and buy on a well-known platform: the official site warns that it can't guarantee tickets bought outside authorised sales points.
 

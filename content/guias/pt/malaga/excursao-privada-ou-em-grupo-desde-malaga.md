@@ -51,7 +51,7 @@ De Málaga saem todos os dias autocarros para Ronda, Nerja, Gibraltar ou Córdov
 | [Nerja e Frigiliana](/en/cities/malaga/activities/nerja-frigiliana-private-day-trip-from-malaga) | 69 € ([em grupo](/en/cities/malaga/activities/nerja-caves-frigiliana-from-malaga)) | 350 € por pessoa | 220 € por pessoa |
 | [Gibraltar](/en/cities/malaga/activities/gibraltar-private-day-trip-from-malaga) | 35 € ([em grupo](/en/cities/malaga/activities/gibraltar-day-trip-from-malaga)) | 380 € por pessoa | 240 € por pessoa |
 | [Córdova](/en/cities/malaga/activities/cordoba-private-day-trip-from-malaga) | 76 € ([em grupo](/en/cities/malaga/activities/cordoba-mosque-day-trip-from-malaga)) | 375 € por pessoa | 230 € por pessoa |
-| [Caminito del Rey](/en/cities/malaga/activities/caminito-del-rey-private-transport-from-malaga) | 72 € ([guiado em grupo](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga)) | 305 € por pessoa | 240 € por pessoa |
+| [Caminito del Rey](/en/cities/malaga/activities/caminito-del-rey-private-transport-from-malaga) | 54 € ([guiado em grupo](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga)) | 305 € por pessoa | 240 € por pessoa |
 | [Cádis](/en/cities/malaga/activities/cadiz-private-day-trip-from-malaga) | — | 366 € por pessoa | 250 € por pessoa |
 | [Granada e a Alhambra](/en/cities/malaga/activities/granada-alhambra-private-day-trip-from-malaga) | — | 397 € por pessoa | 397 € por pessoa |
 

@@ -2,7 +2,7 @@
 titulo: 'Caminito del Rey: biglietti, come arrivare e consigli per la visita'
 descripcion: 'Caminito del Rey: biglietti da 10 € (18 € con guida) da prenotare settimane prima, come arrivare in treno o in auto, 7,7 km in 3-4 ore. Chiuso il lunedì.'
 metaTitle: 'Caminito del Rey: biglietti e come arrivare'
-respuestaCorta: '**Compra il biglietto sul sito ufficiale con settimane o mesi di anticipo** (10 € per conto proprio, 18 € con guida ufficiale, più 2,50 € di bus navetta): senza non si entra. Sono **7,7 km lineari in 3-4 ore**, da nord a sud, quasi senza dislivello ma non adatti a chi soffre di vertigini; **chiude il lunedì** e non ammette minori di 8 anni. Con trasporto da Malaga, da 72 €.'
+respuestaCorta: '**Compra il biglietto sul sito ufficiale con settimane o mesi di anticipo** (10 € per conto proprio, 18 € con guida ufficiale, più 2,50 € di bus navetta): senza non si entra. Sono **7,7 km lineari in 3-4 ore**, da nord a sud, quasi senza dislivello ma non adatti a chi soffre di vertigini; **chiude il lunedì** e non ammette minori di 8 anni. Con trasporto da Malaga, da 54 €.'
 categoria: "malaga"
 slug: "caminito-del-rey-come-visitarlo"
 fecha: "2026-05-13"
@@ -50,7 +50,7 @@ imagen_alt: "La passerella del Caminito del Rey sospesa nella gola"
 
 | Attività | Valutazione | Da |
 | --- | --- | --- |
-| [Tour guidato con trasporto e biglietto](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga) | 4,9★ (19.083) | 72 € |
+| [Tour guidato con trasporto e biglietto](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga) | 4,9★ (19.083) | 54 € |
 
 La regola d'oro: **senza biglietto non si entra**, e si esaurisce con settimane o mesi di anticipo. Se il tuo viaggio a Malaga ruota intorno al Caminito, prenotalo prima ancora dell'alloggio.
 

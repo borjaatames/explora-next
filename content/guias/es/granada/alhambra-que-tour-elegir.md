@@ -59,7 +59,7 @@ Estas seis fichas describen el mismo recorrido — Alcazaba, Palacios Nazaríes 
 | Tour | Precio desde | Nota real |
 |---|---|---|
 | [Entrada y tour guiado](/ciudades/granada/actividades/entrada-y-tour-guiado-alhambra) | 50€ | De las dos más baratas de las seis. Sin extras de más, tiempo libre al final |
-| [Alhambra en grupo reducido](/ciudades/granada/actividades/alhambra-grupo-reducido) | 65€ | Dedica más tiempo al Generalife (cerca de 1 hora, más que el resto) |
+| [Alhambra en grupo reducido](/ciudades/granada/actividades/alhambra-grupo-reducido) | 55€ | Dedica más tiempo al Generalife (cerca de 1 hora, más que el resto) |
 | [Visita guiada Alhambra y Generalife](/ciudades/granada/actividades/visita-guiada-alhambra-generalife) | 49€ | La más barata de las seis. Reparto estándar de las tres zonas |
 | [Palacios Nazaríes sin colas](/ciudades/granada/actividades/alhambra-palacios-nazaries-sin-colas) | 53€ | Mismo recorrido, precio intermedio-alto |
 | [Tour guiado con entradas](/ciudades/granada/actividades/alhambra-tour-guiado-con-entradas) | 99€ | Mismo recorrido, el precio más alto del grupo |

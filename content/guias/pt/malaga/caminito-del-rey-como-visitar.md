@@ -2,7 +2,7 @@
 titulo: 'Caminito del Rey: bilhetes, como chegar e conselhos'
 descripcion: 'Caminito del Rey: bilhete oficial de 10 € (18 € com guia), como chegar de Málaga de comboio ou de carro, 7,7 km em 3-4 horas, dificuldade e o que levar.'
 metaTitle: 'Caminito del Rey: bilhetes e como chegar'
-respuestaCorta: '**Compre o bilhete no site oficial com semanas ou meses de antecedência** (10 € por conta própria, 18 € com guia oficial, mais 2,50 € de autocarro de ligação): sem ele não se entra. São **7,7 km lineares em 3-4 horas**, de norte para sul, quase sem desnível mas não aptos para quem sofre de vertigens; **fecha às segundas** e não admite menores de 8 anos. Com transporte a partir de Málaga, desde 72 €.'
+respuestaCorta: '**Compre o bilhete no site oficial com semanas ou meses de antecedência** (10 € por conta própria, 18 € com guia oficial, mais 2,50 € de autocarro de ligação): sem ele não se entra. São **7,7 km lineares em 3-4 horas**, de norte para sul, quase sem desnível mas não aptos para quem sofre de vertigens; **fecha às segundas** e não admite menores de 8 anos. Com transporte a partir de Málaga, desde 54 €.'
 categoria: "malaga"
 slug: "caminito-del-rey-como-visitar"
 fecha: "2026-05-13"
@@ -51,7 +51,7 @@ imagen_alt: "Passadiço do Caminito del Rey suspenso no desfiladeiro"
 
 | Atividade | Avaliação | Desde |
 | --- | --- | --- |
-| [Tour guiado com transporte e bilhete](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga) | 4,9★ (19.083) | 72 € |
+| [Tour guiado com transporte e bilhete](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga) | 4,9★ (19.083) | 54 € |
 
 A regra de ouro: **sem bilhete não se entra**, e esgota com semanas ou meses de antecedência. Se a sua viagem a Málaga gira à volta do Caminito, reserve antes até do alojamento.
 

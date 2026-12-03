@@ -2,7 +2,7 @@
 titulo: 'Caminito del Rey: entradas, cómo llegar y consejos'
 descripcion: 'Caminito del Rey: entradas desde 10 € en la web oficial, cómo llegar desde Málaga en tren o en coche, 7,7 km en 3-4 horas, cierre de los lunes y qué llevar.'
 metaTitle: 'Caminito del Rey: entradas y cómo llegar'
-respuestaCorta: '**Compra la entrada en la web oficial con semanas o meses de antelación** (10 € por libre, 18 € con guía oficial, más 2,50 € de bus lanzadera): sin ella no se entra. Son **7,7 km lineales en 3-4 horas**, de norte a sur, sin apenas desnivel pero no aptos para el vértigo; **cierra los lunes** y no admite menores de 8 años. Con transporte desde Málaga, desde 72 €.'
+respuestaCorta: '**Compra la entrada en la web oficial con semanas o meses de antelación** (10 € por libre, 18 € con guía oficial, más 2,50 € de bus lanzadera): sin ella no se entra. Son **7,7 km lineales en 3-4 horas**, de norte a sur, sin apenas desnivel pero no aptos para el vértigo; **cierra los lunes** y no admite menores de 8 años. Con transporte desde Málaga, desde 54 €.'
 categoria: "malaga"
 slug: "caminito-del-rey-como-visitar"
 fecha: "2026-05-13"
@@ -51,7 +51,7 @@ imagen_alt: "Pasarela del Caminito del Rey colgada en el desfiladero"
 
 | Actividad | Valoración | Desde |
 | --- | --- | --- |
-| [Tour guiado con transporte y entrada](/ciudades/malaga/actividades/caminito-del-rey-guiado-desde-malaga) | 4,9★ (19.083) | 72 € |
+| [Tour guiado con transporte y entrada](/ciudades/malaga/actividades/caminito-del-rey-guiado-desde-malaga) | 4,9★ (19.083) | 54 € |
 
 La regla de oro: **sin entrada no se entra**, y se agota con semanas o meses de antelación. Si tu viaje a Málaga gira en torno al Caminito, reserva antes incluso que el alojamiento.
 

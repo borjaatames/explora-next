@@ -10,7 +10,7 @@ slugs:
   fr: caminito-del-rey-visite-guidee-depuis-malaga
 duracion: 7 Stunden
 duracionMinutos: 420
-precioDesde: 60
+precioDesde: 54
 moneda: EUR
 idiomas:
 - en

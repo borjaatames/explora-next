@@ -1,6 +1,6 @@
 ---
 titulo: "Caminito del Rey por conta própria, em grupo ou em privado: o que compensa conforme quantos forem"
-descripcion: "Caminito del Rey por conta própria desde 12,50 € (bilhete e autocarro de ligação), em grupo a partir de Málaga por 72 € ou em privado de 156 a 396 € por pessoa. Qual escolher."
+descripcion: "Caminito del Rey por conta própria desde 12,50 € (bilhete e autocarro de ligação), em grupo a partir de Málaga por 54 € ou em privado de 156 a 396 € por pessoa. Qual escolher."
 categoria: "malaga"
 slug: "caminito-del-rey-por-conta-propria-grupo-ou-privado"
 fecha: "2026-06-29"
@@ -27,14 +27,14 @@ slugs:
   it: caminito-del-rey-da-soli-in-gruppo-o-privato
   pt: caminito-del-rey-por-conta-propria-grupo-ou-privado
 reservasArriba: true
-respuestaCorta: 'Se tiver **carro e conseguir bilhete**, vá **por conta própria**: **10 €** o bilhete geral (ou **18 €** com guia oficial) mais **2,50 €** de autocarro de ligação. Sem carro, o **tour em grupo a partir de Málaga** por **72 €** (autocarro, bilhete e guia oficial) é a melhor relação qualidade-preço e ainda lhe resolve o bilhete. O **privado** custa **396 € por pessoa sendo 2** e desce para **156 € sendo 6**: nunca chega ao grupo, mas compensa em famílias de 4-6 que querem recolha no hotel e guia só para elas.'
+respuestaCorta: 'Se tiver **carro e conseguir bilhete**, vá **por conta própria**: **10 €** o bilhete geral (ou **18 €** com guia oficial) mais **2,50 €** de autocarro de ligação. Sem carro, o **tour em grupo a partir de Málaga** por **54 €** (autocarro, bilhete e guia oficial) é a melhor relação qualidade-preço e ainda lhe resolve o bilhete. O **privado** custa **396 € por pessoa sendo 2** e desce para **156 € sendo 6**: nunca chega ao grupo, mas compensa em famílias de 4-6 que querem recolha no hotel e guia só para elas.'
 faq:
   - pregunta: "Quanto custa o Caminito del Rey por conta própria?"
     respuesta: "O bilhete geral custa 10 € e a visita com guia oficial 18 €, no site oficial. O autocarro de ligação entre os dois acessos custa 2,50 € e o estacionamento do centro de receção 2 € por dia. A isso junte o carro ou o comboio a partir de Málaga."
   - pregunta: "Quanto custa uma excursão privada ao Caminito del Rey a partir de Málaga?"
     respuesta: "Com guia privado dentro do Caminito: 792 € para 2 pessoas, 856 € para 4 e 936 € para 6 (396, 214 e 156 € por pessoa). Com transporte privado mas guia em grupo: 610 € para 1 ou 2, 960 € para 4 e 1.080 € para 6. Ambas incluem bilhetes."
   - pregunta: "A partir de quantas pessoas compensa o Caminito del Rey privado?"
-    respuesta: "Pelo preço, nunca face ao tour em grupo de 72 €: com 6 pessoas o privado mais barato fica a 156 € por cabeça. O que acontece é que, a partir de 4, a opção com guia privado é mais barata do que a de só transporte privado (214 € contra 240 € por pessoa)."
+    respuesta: "Pelo preço, nunca face ao tour em grupo de 54 €: com 6 pessoas o privado mais barato fica a 156 € por cabeça. O que acontece é que, a partir de 4, a opção com guia privado é mais barata do que a de só transporte privado (214 € contra 240 € por pessoa)."
   - pregunta: "O que acontece se os bilhetes oficiais do Caminito estiverem esgotados?"
     respuesta: "As excursões com transporte têm o bilhete incluído, por isso muitas vezes há lugar nelas quando o site oficial já não tem. É a principal razão para escolher um tour mesmo tendo carro."
   - pregunta: "É possível ir ao Caminito del Rey de comboio a partir de Málaga?"
@@ -48,19 +48,19 @@ opciones:
   - ficha: caminito-del-rey-entrada-guia-oficial
     etiqueta: "Vai de carro: bilhete com guia oficial"
   - ficha: caminito-del-rey-guiado-desde-malaga
-    etiqueta: "Casal ou primeira vez sem carro: 72 €"
+    etiqueta: "Casal ou primeira vez sem carro: 54 €"
   - ficha: caminito-del-rey-guia-privado-desde-malaga
     etiqueta: "Família de 4-6: guia privado desde 156 €"
   - ficha: caminito-del-rey-transporte-privado-desde-malaga
     etiqueta: "Casal que quer recolha no hotel"
 ---
 
-**O Caminito del Rey custa 12,50 € por pessoa por conta própria (bilhete geral e autocarro de ligação), 72 € em grupo a partir de Málaga com transporte, bilhete e guia oficial, e entre 156 e 396 € por pessoa em privado.** O percurso é o mesmo nos três casos: 7,7 km lineares pelo desfiladeiro de los Gaitanes, fechado às segundas e proibido a menores de 8 anos. O que muda é como chega, quem o guia e, sobretudo, quem consegue o bilhete. Como é o percurso e o que levar contamos em [como visitar o Caminito del Rey](/pt/guides/malaga/caminito-del-rey-como-visitar); aqui só comparamos formas de ir.
+**O Caminito del Rey custa 12,50 € por pessoa por conta própria (bilhete geral e autocarro de ligação), 54 € em grupo a partir de Málaga com transporte, bilhete e guia oficial, e entre 156 e 396 € por pessoa em privado.** O percurso é o mesmo nos três casos: 7,7 km lineares pelo desfiladeiro de los Gaitanes, fechado às segundas e proibido a menores de 8 anos. O que muda é como chega, quem o guia e, sobretudo, quem consegue o bilhete. Como é o percurso e o que levar contamos em [como visitar o Caminito del Rey](/pt/guides/malaga/caminito-del-rey-como-visitar); aqui só comparamos formas de ir.
 
 ## Resposta rápida conforme quem viaja
 
 - **Casal com carro:** por conta própria, com o [bilhete com guia oficial](/pt/cities/malaga/activities/caminito-del-rey-bilhete-guia-oficial-sem-transporte) ou o geral de 10 € se o encontrarem no site oficial.
-- **Casal sem carro ou primeira vez:** o [tour em grupo a partir de Málaga](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga), 72 €. Tem mais de 19.000 opiniões com 4,9.
+- **Casal sem carro ou primeira vez:** o [tour em grupo a partir de Málaga](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga), 54 €. Tem mais de 19.000 opiniões com 4,9.
 - **Família de 4:** grupo (288 € no total) ou privado com guia (856 €, 214 € por pessoa). O privado recolhe-vos no alojamento e o guia vai ao vosso ritmo, algo que se nota com crianças dos 8 aos 12 anos.
 - **Grupo de 6:** privado com guia, 156 € por pessoa. Continua a ser o dobro do grupo, mas sem horários de autocarro nem outros viajantes no trilho.
 - **Orçamento apertado:** por conta própria de comboio ou carro, 12,50 € por pessoa entre bilhete e autocarro de ligação.
@@ -72,7 +72,7 @@ opciones:
 | Por conta própria, bilhete geral | Bilhete + autocarro de ligação (sem guia, sem transporte) | 12,50 € | 12,50 € | 12,50 € |
 | Por conta própria, visita guiada oficial | Bilhete com guia oficial (grupos de até 30) + autocarro de ligação | 20,50 € | 20,50 € | 20,50 € |
 | [Bilhete com guia oficial](/pt/cities/malaga/activities/caminito-del-rey-bilhete-guia-oficial-sem-transporte) (reserva no nosso site) | Bilhete, guia e capacete; sem transporte | 30 € | 30 € | 30 € |
-| [Grupo a partir de Málaga](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga) | Autocarro, bilhete e guia oficial | 72 € | 72 € | 72 € |
+| [Grupo a partir de Málaga](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga) | Autocarro, bilhete e guia oficial | 54 € | 54 € | 54 € |
 | [Privado: transporte privado](/en/cities/malaga/activities/caminito-del-rey-private-transport-from-malaga) | Recolha, bilhetes, guia em grupo | 305 € (610 €) | 240 € (960 €) | 180 € (1.080 €) |
 | [Privado: guia privado](/en/cities/malaga/activities/caminito-del-rey-private-guide-from-malaga) | Transfer, bilhetes e guia só para vocês | 396 € (792 €) | 214 € (856 €) | 156 € (936 €) |
 
@@ -82,7 +82,7 @@ Bilhete geral (10 €), visita guiada oficial (18 €) e autocarro de ligação 
 
 ## A partir de quantas pessoas compensa o privado?
 
-**Face ao grupo de 72 €, nunca.** O custo extra por pessoa do privado mais barato é de 233 € em casal (305 € com transporte privado), 142 € com 4 e 84 € com 6.
+**Face ao grupo de 54 €, nunca.** O custo extra por pessoa do privado mais barato é de 251 € em casal (305 € com transporte privado), 160 € com 4 e 102 € com 6.
 
 O interessante está **dentro do privado**:
 

@@ -1,7 +1,7 @@
 ---
 titulo: "Malaga en deux jours : un itinéraire réfléchi entre musées et mer"
 descripcion: "Que voir à Malaga en deux jours : Alcazaba, cathédrale, musée Picasso, Caminito del Rey et plages. Itinéraire heure par heure, où manger, où dormir et ce qu'il faut éviter."
-respuestaCorta: 'Consacrez la **première journée au centre historique** : Alcazaba et Gibralfaro (10 € le billet combiné), la cathédrale, le musée Picasso et un espeto au coucher du soleil à la Malagueta. La **seconde, au Caminito del Rey**, qui **est complet des semaines à l''avance**, ou à Nerja, Ronda ou Antequera. La visite guidée du Caminito au départ de Malaga commence à 72 €.'
+respuestaCorta: 'Consacrez la **première journée au centre historique** : Alcazaba et Gibralfaro (10 € le billet combiné), la cathédrale, le musée Picasso et un espeto au coucher du soleil à la Malagueta. La **seconde, au Caminito del Rey**, qui **est complet des semaines à l''avance**, ou à Nerja, Ronda ou Antequera. La visite guidée du Caminito au départ de Malaga commence à 54 €.'
 categoria: "malaga"
 slug: "malaga-en-deux-jours"
 fecha: "2026-06-26"
@@ -55,7 +55,7 @@ imagen_alt: "Vue de Malaga depuis l'Alcazaba"
 | [Cathédrale, Alcazaba et théâtre avec entrées](/en/cities/malaga/activities/malaga-essentials-cathedral-alcazaba-theatre) | 4,6★ (1 134) | 32,76 € |
 | [Catamaran dans la baie au coucher du soleil](/fr/cities/malaga/activities/malaga-balade-catamaran-baie-coucher-soleil) | 4,4★ (10 537) | 13 € |
 | [Bains arabes Hammam Al Ándalus](/en/cities/malaga/activities/hammam-al-andalus-malaga-ticket) | 4,7★ (2 909) | 60 € |
-| [Caminito del Rey guidé depuis Malaga](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga) | 4,9★ (19 083) | 72 € |
+| [Caminito del Rey guidé depuis Malaga](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga) | 4,9★ (19 083) | 54 € |
 
 ## Quand y aller et comment s'y rendre
 

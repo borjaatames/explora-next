@@ -8,7 +8,7 @@ slugs:
   en: sagrada-familia-tour-with-tower-access
 duracion: 1h 30min - 2h
 duracionMinutos: 90
-precioDesde: 66
+precioDesde: 47
 moneda: EUR
 idiomas:
 - es

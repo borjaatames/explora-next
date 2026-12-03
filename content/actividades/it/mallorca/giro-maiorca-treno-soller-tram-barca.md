@@ -11,7 +11,7 @@ slugs:
   fr: majorque-tour-ile-train-soller-tramway-bateau
 duracion: 8 ore
 duracionMinutos: 480
-precioDesde: 88
+precioDesde: 103
 moneda: EUR
 idiomas:
 - en
