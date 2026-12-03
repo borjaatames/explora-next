@@ -25,6 +25,7 @@ slugs:
   it: cadice-in-un-giorno
   pt: cadis-num-dia
 reservasArriba: true
+respuestaCorta: "Die Altstadt von Cádiz schaffst du an einem Tag zu Fuß: um 9:30 Uhr **Kathedrale und Uhrturm**, El Pópulo und das kostenlose römische Theater, die **Camera obscura der Torre Tavira** und die Markthalle. Mittags Frittiertes in **La Viña**, zum Sonnenuntergang an den **Strand La Caleta**. Der Zug ab Sevilla braucht 1 Std. 40 Min.; eine Altstadtführung kostet ab 20 €."
 actividades:
   - tour-guiado-cadiz-centro
   - torre-tavira-catedral-cadiz-visita-guiada

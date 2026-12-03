@@ -23,6 +23,7 @@ slugs:
   it: cosa-vedere-a-tenerife
   pt: o-que-ver-em-tenerife
 reservasArriba: true
+respuestaCorta: "Mit **fünf oder sechs Tagen** siehst du das Wichtigste auf Teneriffa: einen Tag für den [**Teide**](/en/cities/tenerife/activities/teide-cable-car-tour-transfer) (Seilbahn bis auf 3.555 m), einen für den Norden (La Orotava, Puerto de la Cruz und Garachico), einen für La Laguna und Anaga, einen für Masca und Los Gigantes und Zeit am Meer im Süden. **Miete ein Auto** für die Berge und buch eine Walbeobachtung: Die [Öko-Jacht ab Los Cristianos](/en/cities/tenerife/activities/eco-yacht-whale-dolphin-watching-tenerife) kostet **ab 30 €**."
 actividades:
   - teide-teleferico-traslado
   - tour-teide-masca-icod-garachico

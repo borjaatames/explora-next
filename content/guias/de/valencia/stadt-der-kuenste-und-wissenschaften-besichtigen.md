@@ -22,6 +22,7 @@ slugs:
   fr: cite-des-arts-et-des-sciences-comment-la-visiter
   it: citta-delle-arti-e-delle-scienze-come-visitarla
   pt: cidade-das-artes-e-das-ciencias-como-visitar
+respuestaCorta: "Du musst nicht überall hinein: Den Calatrava-Komplex genießt du **von außen kostenlos**, und drinnen ist das **Oceanogràfic** Pflicht (3 bis 4 Stunden, gleich morgens hingehen; Tickets ab 37 €). Das **Wissenschaftsmuseum** (2 bis 3 Stunden) lohnt sich mit Kindern, das Hemisfèric kannst du am ehesten weglassen; **Kombitickets** sind günstiger als Einzeltickets und in der Hochsaison schnell ausverkauft."
 actividades:
   - ciudad-artes-3-en-1-oceanografic-hemisferic-museu
   - hemisferic-museu-ciencies-entrada

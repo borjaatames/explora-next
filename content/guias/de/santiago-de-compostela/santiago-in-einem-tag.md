@@ -25,6 +25,7 @@ slugs:
   it: santiago-di-compostela-in-un-giorno
   pt: santiago-de-compostela-num-dia
 reservasArriba: true
+respuestaCorta: "Um 9:30 Uhr auf der **Plaza del Obradoiro** und in der **Kathedrale** mit dem Pórtico de la Gloria von Meister Mateo beginnen, dann die vier Plätze und die Laubengänge der Rúa do Franco und Rúa do Vilar. Vor dem Mittagessen in den **Mercado de Abastos** und zum Schluss in den **Park Alameda**, mit dem schönsten Blick auf die Türme bei Sonnenuntergang. Ein Altstadtrundgang mit offiziellem Guide kostet ab 10 €."
 actividades:
   - santiago-portico-gloria-catedral-tour
   - tour-a-pie-casco-antiguo-santiago

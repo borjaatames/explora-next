@@ -26,6 +26,7 @@ slugs:
   it: granada-in-2-giorni
   pt: granada-em-2-dias
 reservasArriba: true
+respuestaCorta: "Zwei Tage reichen, wenn du die **Alhambra 3 bis 4 Wochen vorher buchst** (22,27 € auf der offiziellen Website) und die Stadt aufteilst: Tag 1 morgens die Alhambra, zum Sonnenuntergang der Albaicín und abends eine **Zambra im Sacromonte**; Tag 2 Capilla Real, Kathedrale und das **barocke Kloster La Cartuja**. Sind die Tagestickets weg, gibt es für den Nachtbesuch der Nasridenpaläste (12,73 €) oft noch Plätze."
 actividades:
   - alhambra-entrada-general
   - visita-guiada-alhambra-generalife

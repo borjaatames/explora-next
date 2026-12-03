@@ -24,6 +24,7 @@ slugs:
   fr: universite-de-salamanque-comment-la-visiter
   it: universita-di-salamanca-come-visitarla
   pt: universidade-de-salamanca-como-visitar
+respuestaCorta: "Der Eintritt ins **Edificio Histórico kostet 10 €** (ermäßigt 5 €) und ist **montagnachmittags kostenlos**, allerdings mit langer Schlange und ohne Garantie. Die platereske Fassade mit dem Frosch und der **Cielo de Salamanca** sind gratis. Plane **2,5 Stunden** ein; die historische Bibliothek sieht man nur durch eine Glasscheibe. Eine Führung mit Ticket gibt es ab 12 €."
 actividades:
   - universidad-salamanca-visita-guiada
   - tour-a-pie-salamanca-guia-local

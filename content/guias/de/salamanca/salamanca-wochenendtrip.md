@@ -25,6 +25,7 @@ slugs:
   it: salamanca-in-un-fine-settimana
   pt: salamanca-num-fim-de-semana
 reservasArriba: true
+respuestaCorta: "Zwei Tage sind genau richtig für Salamanca. **Samstags die großen Sehenswürdigkeiten** (Plaza Mayor, Clerecía, Universität, beide Kathedralen), die Römerbrücke bei Sonnenuntergang und der **Samstagabend**, wenn die Stadt beleuchtet ist; der Sonntag bleibt für Casa Lis, das Haus von Unamuno oder **einen** Ausflug in die Umgebung. Ein Rundgang mit lokalem Guide kostet ab 17 €."
 actividades:
   - tour-a-pie-salamanca-guia-local
   - salamanca-leyendas-al-anochecer

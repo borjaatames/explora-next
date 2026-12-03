@@ -23,6 +23,7 @@ slugs:
   it: avvistamento-balene-tenerife
   pt: observacao-de-baleias-em-tenerife
 reservasArriba: true
+respuestaCorta: "**Grindwale und Große Tümmler siehst du das ganze Jahr**, denn sie leben zwischen Teneriffa und La Gomera. Die Boote fahren ab **Los Cristianos, Puerto Colón und Los Gigantes**; wähl eines mit der gelben **Barco-Azul**-Flagge eines zugelassenen Anbieters. Die 1,5-stündige Fahrt mit der Öko-Jacht ab Los Cristianos kostet ab 30 €."
 actividades:
   - ballenas-los-gigantes-tenerife
   - catamaran-avistamiento-ballenas-costa-adeje

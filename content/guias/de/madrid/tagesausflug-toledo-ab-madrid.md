@@ -27,6 +27,7 @@ slugs:
   it: toledo-da-madrid-in-un-giorno
   pt: toledo-desde-madrid-num-dia
 reservasArriba: true
+respuestaCorta: "Nimm den **Avant ab Atocha (33 Minuten, 22 bis 26 € hin und zurück)** oder fahr eine Stunde über die A-42, und sei um 10 Uhr da. Vormittags **Kathedrale (12 €)**, Santo Tomé und Santa María la Blanca, nachmittags das jüdische Viertel, zum Schluss der **Mirador del Valle**. Das [**Armband für 14 €**](/en/cities/madrid/activities/toledo-tourist-bracelet-7-monuments) umfasst sieben kleinere Sehenswürdigkeiten."
 actividades:
   - excursion-toledo-dia-completo
   - toledo-pulsera-turistica-7-monumentos

@@ -25,6 +25,7 @@ slugs:
   fr: mosquee-cathedrale-cordoue-comment-la-visiter
   it: moschea-cattedrale-cordova-come-visitarla
   pt: mesquita-catedral-de-cordova-como-visitar
+respuestaCorta: "Die Mezquita-Kathedrale kostet **15 €** (unter 10 Jahren frei) und ist **montags bis samstags von 8:30 bis 9:30 Uhr kostenlos**, nur für Einzelbesucher. Geh gleich morgens, plane **1 bis 1,5 Stunden** ein und bedecke Schultern und Knie. Sonntags ist sie wegen der Messe von 11:30 bis 15:00 Uhr geschlossen. Eine Führung ohne Anstehen mit Glockenturm kostet ab 32 €."
 actividades:
   - mezquita-catedral-tour-guiado-sin-colas
   - mezquita-catedral-entrada-audioguia

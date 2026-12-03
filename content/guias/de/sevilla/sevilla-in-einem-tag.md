@@ -25,6 +25,7 @@ slugs:
   it: siviglia-in-1-giorno
   pt: sevilha-num-dia-a-partir-de-madrid
 reservasArriba: true
+respuestaCorta: "Ja: Nimm den **ersten AVE ab Madrid (gegen 7 Uhr, um 9:30 Uhr in Sevilla)** und lauf die vier Klassiker ab: den **Real Alcázar um 10 Uhr** mit Online-Ticket, Kathedrale und Giralda, nachmittags die Plaza de España und **Triana zum Sonnenuntergang**, zurück mit dem Zug um 21:30 Uhr. Früh gebucht kosten Hin- und Rückfahrt ab 55 bis 60 €; Alcázar-Tickets mit Uhrzeit ab 20 €."
 actividades:
   - real-alcazar-sevilla-entrada
   - catedral-sevilla-giralda-entrada-skip-line

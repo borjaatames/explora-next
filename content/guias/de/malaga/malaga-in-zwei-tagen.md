@@ -24,6 +24,7 @@ slugs:
   it: malaga-in-due-giorni
   pt: malaga-em-2-dias
 reservasArriba: true
+respuestaCorta: "**Tag 1 in der Altstadt**: Alcazaba und Gibralfaro (10 € Kombiticket), Kathedrale, Picasso-Museum und zum Sonnenuntergang ein Sardinen-Espeto an der Malagueta. **Tag 2 für den Caminito del Rey**, der **Wochen vorher ausverkauft ist**, oder für Nerja, Ronda oder Antequera. Eine geführte Caminito-Tour ab Málaga gibt es ab 54 €."
 actividades:
   - alcazaba-teatro-romano-malaga-visita-guiada
   - museo-picasso-malaga-entrada

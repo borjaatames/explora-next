@@ -24,6 +24,7 @@ slugs:
   fr: cathedrale-de-saint-jacques-comment-la-visiter
   it: cattedrale-di-santiago-come-visitarla
   pt: catedral-de-santiago-como-visitar
+respuestaCorta: "Der Eintritt in die Kathedrale von Santiago ist **kostenlos, täglich von 7 bis 21 Uhr**, durch die Puerta de Platerías. Bezahlen musst du die Besuche mit Uhrzeit: den **Pórtico de la Gloria**, die **Dächer** und das Museum, die im Sommer ausverkauft sind (Führungen ab 25 €). Seit dem 16. Oktober 2026 finden die **Pilgermessen in der nahen Kirche San Agustín** statt, weil die Hauptkapelle renoviert wird."
 actividades:
   - santiago-portico-gloria-catedral-tour
   - catedral-santiago-museo-tour-guiado

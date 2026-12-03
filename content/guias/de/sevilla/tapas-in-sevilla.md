@@ -26,6 +26,7 @@ slugs:
   it: tapas-a-siviglia-dove-mangiare
   pt: tapas-em-sevilha-onde-comer
 reservasArriba: true
+respuestaCorta: "Meide die Bars rund um die Kathedrale und iss in drei Gegenden: **Arenal** (Bodeguita Casablanca, Arenal Ventura, Antonio Romero), **Triana** (Casa Diego, Trianilla, Blanca Paloma) und das Zentrum (Casa Morales, Manolo Cateca). Eine Tapa kostet **2,50 bis 4 €**, ein Abendessen mit fünf Tapas und drei Getränken 18 bis 25 € pro Person. Geh **von 13:30 bis 15:30 oder von 20:30 bis 23 Uhr** und bestell in Runden."
 actividades:
   - sevilla-tapas-tour-triana-cruzando-rio
 ---

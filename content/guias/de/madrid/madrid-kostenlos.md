@@ -25,6 +25,7 @@ slugs:
   it: madrid-gratis-cosa-fare-senza-spendere
   pt: madrid-gratis
 reservasArriba: true
+respuestaCorta: "Der **Prado ist montags bis samstags von 18 bis 20 Uhr kostenlos** (sonntags 17 bis 19 Uhr), das **Reina Sofía an den meisten Abenden von 19 bis 21 Uhr** und das Thyssen montagnachmittags. Templo de Debod, Faro de Moncloa, Retiro, Madrid Río und El Capricho kosten nichts. Wenn du für eine Sache zahlst, dann für den **Prado um 10 Uhr (15 €)**, wenn das Museum fast leer ist."
 actividades:
   - museo-prado-entrada
   - reina-sofia-entrada

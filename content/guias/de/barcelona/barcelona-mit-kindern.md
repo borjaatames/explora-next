@@ -25,6 +25,7 @@ slugs:
   it: barcellona-con-bambini
   pt: barcelona-com-criancas
 reservasArriba: true
+respuestaCorta: "Mit Kindern **höchstens zwei große Programmpunkte am Tag** planen und die Reise um das **CosmoCaixa** (8 €, unter 16 Jahren frei) und den **Tibidabo** (35 € Erwachsene, 14 € für Kinder von 90 bis 120 cm) bauen, dazu Aquarium und Strand. Die Sagrada Família nur mit Kindern ab 7 Jahren, U-Bahn statt Taxi, und die Ramblas meiden."
 actividades:
   - entrada-sagrada-familia-audioguia
   - park-guell-entrada-zona-monumental

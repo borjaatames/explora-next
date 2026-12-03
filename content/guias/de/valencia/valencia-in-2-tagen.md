@@ -23,6 +23,7 @@ slugs:
   it: valencia-in-2-giorni
   pt: valencia-em-2-dias
 reservasArriba: true
+respuestaCorta: "**Tag 1 in der Altstadt** (Zentralmarkt, Seidenbörse, Kathedrale und Miguelete, El Carmen) und nachmittags die **Stadt der Künste und Wissenschaften**; **Tag 2 in der Albufera** mit Bootsfahrt und echter Paella mittags in El Palmar, danach der Strand Malvarrosa. Tickets fürs Oceanogràfic gibt es ab 37 €; in der Hochsaison vorher buchen."
 actividades:
   - tour-catedral-lonja-san-nicolas-valencia
   - tour-tuk-tuk-valencia-centro-playas

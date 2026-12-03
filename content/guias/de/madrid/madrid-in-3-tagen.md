@@ -25,6 +25,7 @@ slugs:
   it: madrid-in-3-giorni
   pt: madrid-em-3-dias
 reservasArriba: true
+respuestaCorta: "**Tag 1 im Prado** (15 €, um 10 Uhr hingehen), im Barrio de las Letras und zum Sonnenuntergang am Templo de Debod; **Tag 2 El Escorial und das Tal von Cuelgamuros** (Cercanías C-3, montags geschlossen); **Tag 3 Retiro und Chamberí**, mit dem Reina Sofía, wenn du noch Energie hast. Den Prado online buchen, dann sparst du dir die Schlange."
 actividades:
   - museo-prado-entrada
   - palacio-real-tour-premium-skip-line

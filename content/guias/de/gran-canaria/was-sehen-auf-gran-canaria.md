@@ -23,6 +23,7 @@ slugs:
   it: cosa-vedere-a-gran-canaria
   pt: o-que-ver-em-gran-canaria
 reservasArriba: true
+respuestaCorta: "Plane **vier oder fünf Tage** ein: einen für **Las Palmas** (Altstadt Vegueta und Strand Las Canteras), einen für die **Gipfel** (Roque Nublo, Tejeda und Pico de las Nieves, 1.949 m), einen für die Orte im Norden und den Rest für die Dünen von Maspalomas und Puerto de Mogán. Fürs Inselinnere einen **Mietwagen** nehmen; ein Kamelritt durch die Dünen kostet ab 18 €."
 actividades:
   - destileria-ron-arehucas-tour-cata
   - roque-nublo-pico-nieves-desde-las-palmas

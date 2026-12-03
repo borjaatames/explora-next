@@ -22,6 +22,7 @@ slugs:
   fr: dunes-de-maspalomas-comment-les-visiter
   it: dune-di-maspalomas
   pt: dunas-de-maspalomas-como-visitar
+respuestaCorta: "Die Dünen sind **kostenlos und den ganzen Tag zugänglich**, aber ein besonderes Naturschutzgebiet: Du darfst nur auf den **markierten Wegen** und am Ufer laufen. Komm **zum Sonnenaufgang oder in den letzten zwei Stunden vor Sonnenuntergang**, nimm Wasser mit und geh vom Aussichtspunkt in Playa del Inglés oder vom Leuchtturm aus hinein. Der [30-minütige Kamelritt](/en/cities/gran-canaria/activities/maspalomas-dunes-camel-ride) kostet ab 18 €."
 actividades:
   - paseo-camello-dunas-maspalomas
   - tour-gran-canaria-1-dia-desde-las-palmas

@@ -26,6 +26,7 @@ slugs:
   fr: meilleures-tapas-de-madrid-plat-par-plat
   it: tapas-madrid-piatto-per-piatto
   pt: tapas-madrid-prato-a-prato
+respuestaCorta: "Die Kurzliste: **Patatas bravas** im Las Bravas, **Calamari-Bocadillo** im El Brillante, **Tortilla** bei Casa Dani, **Torreznos** im El Pedrusco de Aldealcorvo, **Callos** im Malacatín, **Schinken** bei Lhardy und **Croquetas** bei Casa Julio. Eine Runde durch vier oder fünf Bars kostet **25 bis 35 € pro Person**; voll wird es von 13:30 bis 15:30 und von 21:00 bis 23:00 Uhr."
 actividades:
   - tour-privado-tabernas-centenarias-madrid
   - ruta-tapas-nocturna-madrid

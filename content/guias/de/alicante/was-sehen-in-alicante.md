@@ -25,6 +25,7 @@ slugs:
   it: cosa-vedere-ad-alicante
   pt: o-que-ver-em-alicante
 reservasArriba: true
+respuestaCorta: "Ein Tag reicht für die Stadt: Start um 9:30 Uhr am **Castillo de Santa Bárbara** (Aufzug gegenüber dem Postiguet-Strand), dann hinunter durch das **Viertel Santa Cruz** und die Altstadt, über die Explanada bis zum Baden am Postiguet. Mit einem zweiten Tag lohnt sich die **Insel Tabarca**, ein Meeresschutzgebiet, das man per Boot vom Hafen erreicht; Hin- und Rückfahrt **ab 25 €**."
 actividades:
   - tour-a-pie-alicante-imprescindibles
   - tour-tuk-tuk-alicante-castillos-playas

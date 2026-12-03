@@ -25,6 +25,7 @@ slugs:
   it: bilbao-in-un-giorno
   pt: bilbau-num-dia
 reservasArriba: true
+respuestaCorta: "Um 9:30 Uhr im **Guggenheim** starten (2 bis 2,5 Stunden einplanen), am Nervión entlang und über die Zubizuri-Brücke, dann in die **Altstadt mit ihren Sieben Straßen**. Ab 14 Uhr Pintxos rund um die **Plaza Nueva**, ein Blick in die Markthalle La Ribera und zum Schluss mit der **Standseilbahn auf den Artxanda** zum Sonnenuntergang. Eine Guggenheim-Führung mit Ticket (auf Spanisch) gibt es ab 49 €."
 actividades:
   - tour-a-pie-casco-viejo-bilbao
   - guggenheim-bilbao-visita-guiada-entrada

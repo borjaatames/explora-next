@@ -25,6 +25,7 @@ slugs:
   it: siviglia-in-3-giorni
   pt: sevilha-em-3-dias
 reservasArriba: true
+respuestaCorta: "Drei Tage reichen, um Sevilla ohne Hektik zu sehen: **Tag 1 Real Alcázar** (online 15,50 €, Tage vorher buchen), Kathedrale und Giralda und Sonnenuntergang an der Plaza de España; **Tag 2 Triana** und der Fluss am Abend; Tag 3 ein ruhiger Tag in der Stadt oder die **römischen Ruinen von Itálica**, 9 km entfernt. Die besten Monate sind März bis Mai und Oktober bis November."
 actividades:
   - real-alcazar-sevilla-entrada
   - catedral-sevilla-giralda-entrada-skip-line

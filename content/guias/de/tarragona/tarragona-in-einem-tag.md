@@ -25,6 +25,7 @@ slugs:
   it: tarragona-in-un-giorno
   pt: tarragona-num-dia
 reservasArriba: true
+respuestaCorta: "Tarragona siehst du an einem Tag zu Fuß: Start um 9:30 Uhr am **Amphitheater am Meer**, dann Circus und Prätoriumsturm, Kathedrale und Part Alta, Stadtmauer und Balcó del Mediterrani, mittags **Fisch und Meeresfrüchte im Serrallo**. Der Regionalzug ab Barcelona braucht **1 Std. bis 1 Std. 15 Min.**; ein geführter Rundgang durch das römische Tarraco kostet ab 15 €."
 actividades:
   - tour-tarraco-romana-a-pie
   - catedral-tarragona-entrada-audioguia

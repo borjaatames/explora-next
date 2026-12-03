@@ -24,6 +24,7 @@ slugs:
   fr: ou-manger-a-majorque
   it: dove-mangiare-a-maiorca
   pt: comer-em-maiorca
+respuestaCorta: "Für echte mallorquinische Küche fahr ins Inselinnere, zu den **Cellers von Inca, Sineu oder Algaida**, wo ein Mittagsmenü etwa **15 bis 20 €** kostet. Bestell Pa amb oli, Tumbet, Frit oder Arròs brut, probier **Sobrasada mit Honig** und kauf die Ensaïmada in einer bekannten Bäckerei in Palma. Die Strandmenüs von Magaluf und s'Arenal lässt du aus."
 actividades:
   - palma-tour-gastronomico-casco-antiguo
   - palma-ruta-gourmet-vino-tapas-autoguiada

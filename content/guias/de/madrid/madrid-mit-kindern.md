@@ -26,6 +26,7 @@ slugs:
   it: madrid-con-bambini
   pt: madrid-com-criancas
 reservasArriba: true
+respuestaCorta: "Der verlässlichste Familientag in Madrid ist der **Zoo Aquarium** in der Casa de Campo (online ab 20 €); mit Kindern ab 8 Jahren ist der **Parque de Atracciones** nebenan (ab 24 €) meist das Highlight. Dazu die Dinosaurier im **Naturkundemuseum** (7 €) und Bootfahren im **Retiro**, und nur eine große Aktivität pro Tag planen."
 opciones:
   - ficha: zoo-aquarium-madrid-entrada
     etiqueta: Zoo Aquarium

@@ -26,6 +26,7 @@ slugs:
   it: barcellona-in-3-giorni
   pt: barcelona-em-3-dias
 reservasArriba: true
+respuestaCorta: "Drei Tage sind ideal für den ersten Besuch: **Tag 1 Sagrada Família und Casa Batlló**, Tag 2 Park Güell, Gràcia und Sonnenuntergang an den **Bunkers del Carmel**, Tag 3 Gotisches Viertel, El Born und Montjuïc. Sagrada Família (ab 26 €) und Park Güell (18 €) **Wochen vorher buchen**: In der Hochsaison sind beide bis zu 60 Tage im Voraus ausverkauft."
 actividades:
   - entrada-sagrada-familia-audioguia
   - casa-batllo-entrada-con-audioguia

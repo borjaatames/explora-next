@@ -32,6 +32,7 @@ opciones:
     etiqueta: Formentor
   - ficha: barco-soller-sa-calobra
     etiqueta: Sa Calobra
+respuestaCorta: "Die schönsten Buchten Mallorcas sind **Es Trenc** (naturbelassen, karibisch), **Cala Mondragó** (Naturpark, ideal für Familien), **Caló des Moro** (winzig und fotogen) und **Sa Calobra** in der Tramuntana. Im Juli und August **vor 9 oder nach 18 Uhr** kommen oder per Boot: Die Fahrt Sóller–Sa Calobra gibt es **ab 35 €**."
 actividades:
   - formentor-minibus-barco-mirador-playa
   - barco-soller-sa-calobra

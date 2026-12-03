@@ -27,6 +27,7 @@ slugs:
   it: sagrada-familia-come-visitarla
   pt: sagrada-familia-como-visitar
 reservasArriba: true
+respuestaCorta: "Nur auf **sagradafamilia.org** buchen, **4 bis 6 Wochen vorher** (im Juli und August sobald der Verkauf startet, etwa zwei Monate vorher): Eine Ticketkasse gibt es nicht. Das **Basisticket mit Audioguide kostet 26 €** und reicht für den ersten Besuch; die Türme kosten 10 € mehr. Nimm den **Slot um 9 Uhr** und plane 1,5 bis 2 Stunden ein."
 actividades:
   - sagrada-familia-visita-privada-guia-entradas
   - entrada-sagrada-familia-audioguia

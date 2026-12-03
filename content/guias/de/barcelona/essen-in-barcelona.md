@@ -25,6 +25,7 @@ slugs:
   fr: ou-manger-a-barcelone-tapas-vermouth
   it: dove-mangiare-a-barcellona
   pt: onde-comer-em-barcelona
+respuestaCorta: "Iss dort, wo die Einheimischen essen: **Sant Antoni, El Born, Gràcia und Poble Sec**, nie an den Ramblas. Am Wochenende mittags **Wermut vom Fass** bestellen, dazu Bombas, Pa amb tomàquet und Fideuà statt Paella oder Sangria; Bar Cañete, Cal Pep und Bar del Pla Tage vorher reservieren. Abendessen gibt es ab **20:30 Uhr**."
 actividades:
   - tour-gastronomico-mediodia-boqueria-vinos
   - tour-tapas-y-vino-noche

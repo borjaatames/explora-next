@@ -23,6 +23,7 @@ slugs:
   it: cosa-vedere-a-ibiza
   pt: o-que-ver-em-ibiza
 reservasArriba: true
+respuestaCorta: "Abseits der Partys passt das Wichtigste auf Ibiza in zwei oder drei Tage: ein Vormittag in **Dalt Vila**, der ummauerten Altstadt (Welterbe), ein Nachmittag in den Buchten im Südwesten mit **Sonnenuntergang vor Es Vedrà** und ein ganzer Tag auf **Formentera**, eine halbe Stunde mit der Fähre (Hin- und Rückfahrt ab 55 €). **Miete ein Auto oder einen Roller**: Die schönsten Buchten erreicht der Bus schlecht."
 actividades:
   - crucero-es-vedra-sant-antoni
   - ferry-ida-vuelta-ibiza-formentera

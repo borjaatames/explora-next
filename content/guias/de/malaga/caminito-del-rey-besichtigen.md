@@ -25,6 +25,7 @@ slugs:
   fr: caminito-del-rey-comment-le-visiter
   it: caminito-del-rey-come-visitarlo
   pt: caminito-del-rey-como-visitar
+respuestaCorta: "**Buch das Ticket Wochen oder Monate vorher**: In der Saison wird am Eingang nichts verkauft. Die Strecke ist linear, etwa **7,7 km und 3 bis 4 Stunden** inklusive Shuttlebus zwischen den beiden Eingängen; körperlich leicht, aber **Kinder unter 8 Jahren dürfen nicht hinein**. Ab Málaga fährt der Zug nach El Chorro–Caminito del Rey 40 bis 50 Minuten; eine Führung mit Transfer kostet ab 54 €."
 actividades:
   - caminito-del-rey-entrada-guia-oficial
   - caminito-del-rey-guiado-desde-malaga

@@ -25,6 +25,7 @@ slugs:
   it: salamanca-in-1-giorno
   pt: salamanca-num-dia
 reservasArriba: true
+respuestaCorta: "Ja, Salamanca **funktioniert an einem Tag**: Die großen Sehenswürdigkeiten liegen 5 bis 10 Minuten zu Fuß auseinander. **Plaza Mayor, die Türme der Clerecía, die Universität, beide Kathedralen und die Römerbrücke bei Sonnenuntergang**; iss in der Calle Van Dyck statt an der Plaza und bleib bis 21 Uhr, um den beleuchteten Stein zu sehen. Ein Rundgang mit lokalem Guide kostet ab 17 €."
 actividades:
   - tour-a-pie-salamanca-guia-local
   - universidad-salamanca-visita-guiada

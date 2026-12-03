@@ -25,6 +25,7 @@ slugs:
   it: prado-reina-sofia-o-thyssen-quale-scegliere
   pt: prado-reina-sofia-ou-thyssen-qual-escolher
 reservasArriba: true
+respuestaCorta: "Wenn du nur Zeit für eines hast, **geh in den Prado** (15 €, 2 bis 3 Stunden; um 10 Uhr hinein). Mit Zeit für zwei **kommt das Thyssen dazu** (14 €), mit seiner Spanne von der Gotik bis zur Pop-Art und seinen Impressionisten. Das **Reina Sofía** (12 €) ist etwas für Fans des 20. Jahrhunderts oder für einen kurzen Besuch bei Guernica."
 actividades:
   - art-walk-pass-prado-reina-sofia-thyssen
   - museo-prado-entrada

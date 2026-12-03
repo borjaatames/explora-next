@@ -26,6 +26,7 @@ slugs:
   it: barcellona-in-1-giorno
   pt: barcelona-num-dia
 reservasArriba: true
+respuestaCorta: "Ja, mit Disziplin: Der **AVE braucht etwa 3 Stunden** (Adif behält die Tempolimits bis Ende 2026), mit dem Zug gegen 6:15 Uhr hast du rund 10 Stunden in der Stadt. **Sagrada Família** (ab 26 €) und **Park Güell** (18 €) Tage vorher online buchen, das Gotische Viertel sehen, in El Born essen, nachmittags zu den **Bunkers del Carmel** (im Winter bis 17:30 Uhr) und hinunter zum Park Güell vor dem Zug um 19:30 Uhr."
 opciones:
   - ficha: entrada-sagrada-familia-audioguia
     etiqueta: Pflicht
