@@ -109,7 +109,7 @@ The handiest base is the **Part Alta** or around the Rambla Nova: everything on 
 
 Tarragona cooking is sea and garden. The essentials: the **fish and seafood of the Serrallo** (the fishing quarter by the port), the **suquet de peix** (fish stew), the rice dishes and, as star sauces, the **romesco** and the **xató**. In winter, **calçots** (grilled spring onions) with romesco are a ritual in the surrounding area. To drink, wines from the **Priorat** and **Montsant**, among the best in Spain.
 
-> **⚠️ Warning:** avoid the more touristy Rambla Nova terraces at peak time. Head down to the Serrallo or into the Part Alta and you'll eat better for less.
+> **Warning:** avoid the more touristy Rambla Nova terraces at peak time. Head down to the Serrallo or into the Part Alta and you'll eat better for less.
 
 ## What we don't recommend
 
@@ -120,7 +120,7 @@ Tarragona cooking is sea and garden. The essentials: the **fish and seafood of t
 
 ## Common visitor mistakes
 
-> **⚠️ Warning:** the slip-ups we see most.
+> **Warning:** the slip-ups we see most.
 
 1. **Not buying the combined ticket to the Roman monuments.** It's far better value than paying one by one.
 2. **Confusing Tarragona with Salou.** They're different experiences; give each its place.

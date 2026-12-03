@@ -93,7 +93,7 @@ Die **Pintxos** in der Altstadt sind perfekt, um ohne Wartezeit etwas zu essen; 
 
 ## Typische Fehler
 
-> **⚠️ Hinweis:** die Fehler, die wir bei Familien am häufigsten sehen.
+> **Hinweis:** die Fehler, die wir bei Familien am häufigsten sehen.
 
 1. **Die Metro nicht für den Strand nutzen.** So verbindest du Stadt und Küste am bequemsten.
 2. **Die Regenjacke vergessen.** Es regnet das ganze Jahr über oft.

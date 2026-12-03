@@ -46,7 +46,7 @@ La regola numero uno: **la paella valenciana non è la paella di frutti di mare*
 
 La **paella valenciana** originale contiene **pollo, coniglio, garrofó (un fagiolo piatto), fagiolini (ferraúra) e, a seconda della casa, lumache**. Niente frutti di mare, niente chorizo, niente piselli, niente cipolla. Si prepara con riso bomba, soffritto, zafferano e il tocco del *socarrat* (lo strato tostato sul fondo). È un piatto da **pranzo** e da condividere.
 
-> **⚠️ Attenzione:** se vedi una "paella" con gamberi, cozze, chorizo e limone come decorazione, in un dehors con foto plastificate davanti alla Cattedrale, non è paella valenciana: è un piatto per turisti. Cammina due strade e cambia tutto.
+> **Attenzione:** se vedi una "paella" con gamberi, cozze, chorizo e limone come decorazione, in un dehors con foto plastificate davanti alla Cattedrale, non è paella valenciana: è un piatto per turisti. Cammina due strade e cambia tutto.
 
 ## Gli altri risi (altrettanto valenciani)
 

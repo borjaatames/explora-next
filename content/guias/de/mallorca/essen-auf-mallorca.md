@@ -71,7 +71,7 @@ Neben der Ensaïmada gibt es den **Gató** (Mandelkuchen, der mit Eis serviert w
 
 ## Typische Fehler
 
-> **⚠️ Hinweis:** die Fehler, die wir am häufigsten sehen.
+> **Hinweis:** die Fehler, die wir am häufigsten sehen.
 
 1. **Zum Essen nur an der touristischen Küste bleiben.** Im Landesinneren wird alles besser.
 2. **Die Sobrasada nicht mit Honig probieren.** Eine überraschende Kombination.

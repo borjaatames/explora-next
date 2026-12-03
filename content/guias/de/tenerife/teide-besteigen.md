@@ -60,7 +60,7 @@ Sie startet an der **Talstation (2.356 m)** an der Straße TF-21 und fährt in *
 - **Aussichtspunkt Pico Viejo:** der Nachbarkrater und in der Ferne La Gomera, La Palma und El Hierro.
 - **Telesforo Bravo:** der Weg zum Gipfel, nur mit Genehmigung.
 
-> **⚠️ Achtung:** Bei starkem Wind oder Eis schließt die Seilbahn, vor allem im Winter. Reserviere ein Zeitfenster und nimm Jacke und feste Schuhe mit: Mit Sandalen oder Absätzen darf man nicht hinauf.
+> **Achtung:** Bei starkem Wind oder Eis schließt die Seilbahn, vor allem im Winter. Reserviere ein Zeitfenster und nimm Jacke und feste Schuhe mit: Mit Sandalen oder Absätzen darf man nicht hinauf.
 
 ## Die Gipfelgenehmigung
 

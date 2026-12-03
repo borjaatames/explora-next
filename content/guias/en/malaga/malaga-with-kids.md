@@ -102,7 +102,7 @@ The **beach bars** of Pedregalejo and El Palo are ideal: space, sardine espetos 
 
 ## Common mistakes
 
-> **⚠️ Warning:** the slip-ups we see most with families.
+> **Warning:** the slip-ups we see most with families.
 
 1. **Not booking the Bioparc on holidays and in summer.** It fills up.
 2. **Forgetting hats, water and sunscreen.** The Costa del Sol sun is unforgiving.

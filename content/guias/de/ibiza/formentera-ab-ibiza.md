@@ -99,7 +99,7 @@ Formentera ist etwa 19 km lang, und der öffentliche Verkehr ist begrenzt. Am be
 
 ## Typische Fehler
 
-> **⚠️ Hinweis:** die Fehler, die wir am häufigsten sehen.
+> **Hinweis:** die Fehler, die wir am häufigsten sehen.
 
 1. **Den Seegang nicht prüfen.** Bei Wellengang hat die Fähre Verspätung.
 2. **Zu spät nach Ses Illetes kommen.** Der Strand füllt sich, und der Parkplatz ist begrenzt (im Sommer mit Gebühr).

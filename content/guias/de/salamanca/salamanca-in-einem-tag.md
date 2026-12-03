@@ -53,7 +53,7 @@ Das verändert die Zeitökonomie. **In 8–10 Stunden schaffst du die großen Hi
 | Avanza-Bus ab Estación Sur | 2 Std. 30 Min. | 15–20 € | Die günstige Option |
 | Flug nach Matacán | — | — | Sehr eingeschränkte Verbindungen. Keine praktikable Option |
 
-> **⚠️ Hinweis:** Die Avant/Alvia-Verbindungen sind deutlich seltener als beim AVE Madrid–Sevilla. Buch im Voraus, besonders am Wochenende und an Feiertagen.
+> **Hinweis:** Die Avant/Alvia-Verbindungen sind deutlich seltener als beim AVE Madrid–Sevilla. Buch im Voraus, besonders am Wochenende und an Feiertagen.
 
 ## Der Tagesplan mit Plan
 
@@ -83,7 +83,7 @@ Das deckt die fünf Highlights ab, dazu die Abendatmosphäre und die Magie des F
 
 Nimm dir 30–45 Minuten Zeit: Frühstücke auf einer Terrasse mit Ausblick (Kaffee und geröstetes Brot mit Tomate und Öl, während die Stadt erwacht — teuer, 4–6 €, aber es lohnt sich), such die **Medaillons der Plaza** (Cervantes, Fray Luis de León, Karl V., Philipp V. — ein kleines Beobachtungsspiel) und mach ein Foto zum Vergleich mit dem abendlichen Besuch, denn der beleuchtete Platz ist **etwas ganz anderes**.
 
-> **⚠️ Hinweis:** Iss nicht auf der Plaza Mayor. Der Platz ist für Ausblick und Kaffee gedacht, nicht für ein richtiges Essen. Restaurants mit Touristenmenü bieten ein schlechtes Preis-Leistungs-Verhältnis.
+> **Hinweis:** Iss nicht auf der Plaza Mayor. Der Platz ist für Ausblick und Kaffee gedacht, nicht für ein richtiges Essen. Restaurants mit Touristenmenü bieten ein schlechtes Preis-Leistungs-Verhältnis.
 
 ### 2. Casa de las Conchas und La Clerecía (10:45–12:00)
 
@@ -122,7 +122,7 @@ Die **Alte Kathedrale** (romanisch, 12. Jahrhundert) ist **viel interessanter, a
 
 **Kombiticket: 10 €** (beinhaltet beide Kathedralen, Kreuzgang, Kapellen und das Kathedralmuseum). Audioguide inklusive.
 
-> **⚠️ Hinweis:** Lass die Alte Kathedrale nicht aus. Viele zahlen, sehen nur die Neue und gehen wieder. Das ist ein Fehler.
+> **Hinweis:** Lass die Alte Kathedrale nicht aus. Viele zahlen, sehen nur die Neue und gehen wieder. Das ist ein Fehler.
 
 ### 5. Casa Lis oder Kloster San Esteban (16:00–17:30)
 
@@ -133,7 +133,7 @@ Wähle nach dem Mittagessen je nach Interesse eine der beiden Optionen:
 | Casa Lis (Jugendstil- und Art-déco-Museum) | 4 € | Modernismus, Jugendstil, Dekoration |
 | Kloster San Esteban | 4 € | Monumentale Architektur, Plateresk-Kreuzgang |
 
-> **⚠️ Hinweis:** Mach nicht beide. An einem Tag reicht die Zeit nicht für beide in guter Qualität. Wähle nach Interesse. Casa Lis ist **donnerstags von 11:00 bis 14:00 Uhr kostenlos** — nützlich, falls dein Besuch damit zusammenfällt.
+> **Hinweis:** Mach nicht beide. An einem Tag reicht die Zeit nicht für beide in guter Qualität. Wähle nach Interesse. Casa Lis ist **donnerstags von 11:00 bis 14:00 Uhr kostenlos** — nützlich, falls dein Besuch damit zusammenfällt.
 
 ### 6. Sonnenuntergang an der Römischen Brücke (18:30–19:30)
 
@@ -172,7 +172,7 @@ Du hast 1,5 Stunden zum Essen. Wichtig, gut auszuwählen.
 
 ## Typische Fehler des Kurzbesuchers
 
-> **⚠️ Hinweis:** Das sind die Fehler, die wir jede Woche beobachten. Lies sie, bevor du nach Salamanca aufbrichst.
+> **Hinweis:** Das sind die Fehler, die wir jede Woche beobachten. Lies sie, bevor du nach Salamanca aufbrichst.
 
 **1. Nur auf der Plaza Mayor bleiben.** Der Platz ist wunderschön, aber nur der Anfang. Universität, Kathedralen und La Clerecía sind mindestens genauso wichtig.
 
@@ -204,4 +204,4 @@ Salamanca bei Nacht sollte man mindestens einmal erleben: beleuchtete Plaza Mayo
 Salamanca an einem Tag funktioniert, wenn du darauf verzichtest, alles zu sehen, und sich auf die großen Highlights konzentrieren (Plaza Mayor plus Universität plus Kathedralen plus La Clerecía plus Römische Brücke bei Sonnenuntergang). Viel zu Fuß gehen, außerhalb der Plaza Mayor essen und auf die Türme steigen — das sind die drei Regeln, die ein gutes von einem mittelmäßigen Erlebnis trennen.
 
 Und ein letzter Tipp: **such den Frosch**. Wenn du ihn nicht selbst findest, zeigt ihn dir bestimmt jemand. Es ist die kleine Tradition, die den Geist der Stadt am besten beschreibt.
-</content>
+

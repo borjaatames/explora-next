@@ -104,7 +104,7 @@ The best area is the **old town**, within the monumental zone: everything on foo
 
 Galician cooking is pure produce. The essentials: **pulpo á feira** (octopus with paprika and oil), **seafood** (goose barnacles, razor clams, scallops), **Galician empanada**, **Padrón peppers**, **lacón con grelos** (pork with turnip tops) and, for dessert, the **tarta de Santiago** (almond cake with the apostle's cross). To drink, **Albariño** from the Rías Baixas or **Ribeiro**, with an orujo or a queimada as a digestif.
 
-> **⚠️ Warning:** avoid the more touristy taverns on the Rúa do Franco with touts at the door. The Mercado de Abastos and the back streets of the old town are far better for quality and price.
+> **Warning:** avoid the more touristy taverns on the Rúa do Franco with touts at the door. The Mercado de Abastos and the back streets of the old town are far better for quality and price.
 
 ## What we don't recommend
 
@@ -115,7 +115,7 @@ Galician cooking is pure produce. The essentials: **pulpo á feira** (octopus wi
 
 ## Common visitor mistakes
 
-> **⚠️ Warning:** the slip-ups we see most.
+> **Warning:** the slip-ups we see most.
 
 1. **Not booking the cathedral rooftop tour.** It's a different, highly recommended visit.
 2. **Just passing through between the Rías Baixas and A Coruña.** Santiago deserves at least a full day.

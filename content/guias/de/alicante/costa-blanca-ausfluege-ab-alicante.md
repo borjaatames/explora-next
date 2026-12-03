@@ -100,7 +100,7 @@ Die **TRAM-Linie 1** verbindet Alicante mit der Nordküste (El Campello, Villajo
 
 ## Typische Fehler
 
-> **⚠️ Hinweis:** die Fehler, die wir am häufigsten sehen.
+> **Hinweis:** die Fehler, die wir am häufigsten sehen.
 
 1. **Die TRAM nicht nutzen.** Damit sparst du dir Auto und Parkplatzsuche an der Nordküste.
 2. **Calpe ohne Altea besuchen.** Beide liegen direkt nebeneinander und sind zusammen der bessere Plan.

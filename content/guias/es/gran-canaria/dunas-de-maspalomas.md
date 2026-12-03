@@ -70,7 +70,7 @@ Las guaguas desde Las Palmas y el resto del sur paran en Playa del Inglés y en 
 
 Solo puedes caminar por los **senderos señalizados** y por la orilla. Está prohibido salirse de ellos, levantar **corralitos** o muros de arena, molestar a la fauna y dejar basura. Una parte de la playa es **naturista**: si no lo sabes, que no te sorprenda.
 
-> **⚠️ Aviso:** no hay sombra ni agua en las dunas. Lleva al menos un litro por persona, gorra, protector solar y calzado que puedas quitarte en la orilla. La arena alcanza temperaturas muy altas en verano.
+> **Aviso:** no hay sombra ni agua en las dunas. Lleva al menos un litro por persona, gorra, protector solar y calzado que puedas quitarte en la orilla. La arena alcanza temperaturas muy altas en verano.
 
 ## Lo práctico: acceso, tiempos y normas
 

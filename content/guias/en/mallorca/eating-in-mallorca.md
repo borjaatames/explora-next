@@ -125,7 +125,7 @@ Besides the ensaïmada, the **gató** (almond sponge served with ice cream), and
 
 ## Common mistakes
 
-> **⚠️ Warning:** the slip-ups we see most.
+> **Warning:** the slip-ups we see most.
 
 1. **Staying only on the tourist coast to eat.** Inland improves everything.
 2. **Not trying sobrasada with honey.** A surprising combination.

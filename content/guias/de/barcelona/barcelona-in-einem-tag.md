@@ -54,7 +54,7 @@ Der AVE Madrid-Barcelona braucht 2026 **rund 3 Stunden** (Adif behält die Gesch
 
 Aber drei ehrliche Hinweise vorab. **Barcelona ist NICHT Sevilla**: Die Altstadt beherbergt nicht die großen Sehenswürdigkeiten. Die Sagrada Familia liegt im Eixample, der Park Güell in Gràcia/Carmel, Casa Batlló am Passeig de Gràcia, das Gotische Viertel in Ciutat Vella. **Du brauchst Metro oder Taxi zwischen den Punkten.** **Online-Reservierungen sind unerlässlich**: Sagrada Familia, Park Güell, Casa Batlló (falls du hineingehst). Ohne Reservierung bleibst du draußen oder verlierst 2 Stunden in der Schlange. Und **Verzicht ist die Regel**: An einem Tag passen Sagrada Familia, Casa Batlló, Casa Milà, Park Güell, Gotisches Viertel, Boquería, Born und Barceloneta nicht zusammen. **Vier gute Stopps sind mehr wert als acht mittelmäßige.**
 
-> **⚠️ Hinweis:** **2026 ist das Gaudí-Jahr**, das Zentenarium seines Todes. Der Turm Jesu (172,5 m) wurde am 10. Juni 2026 eingeweiht und macht die Sagrada Familia zur höchsten Kirche der Welt. Es herrscht mehr Andrang als sonst. Reserviere mit sehr viel Vorlauf.
+> **Hinweis:** **2026 ist das Gaudí-Jahr**, das Zentenarium seines Todes. Der Turm Jesu (172,5 m) wurde am 10. Juni 2026 eingeweiht und macht die Sagrada Familia zur höchsten Kirche der Welt. Es herrscht mehr Andrang als sonst. Reserviere mit sehr viel Vorlauf.
 
 ## Wie man den Tag mit dem AVE organisiert
 
@@ -66,7 +66,7 @@ Aber drei ehrliche Hinweise vorab. **Barcelona ist NICHT Sevilla**: Die Altstadt
 | Preis mit Vorlauf | 70-100 € Hin- und Rückfahrt bei 2-3 Wochen Vorlauf |
 | Preis kurzfristig | leicht 150-200 € |
 
-> **⚠️ Hinweis:** Der Bahnhof Sants liegt 3 km vom Zentrum und der Altstadt entfernt. Nimm die Metro (L3 grün oder L5 blau, Einzelticket 2,90 €) oder ein Taxi (10-12 €). Geh nicht mit großem Gepäck auf Sightseeing-Tour: Am Bahnhof selbst gibt es Gepäckaufbewahrung.
+> **Hinweis:** Der Bahnhof Sants liegt 3 km vom Zentrum und der Altstadt entfernt. Nimm die Metro (L3 grün oder L5 blau, Einzelticket 2,90 €) oder ein Taxi (10-12 €). Geh nicht mit großem Gepäck auf Sightseeing-Tour: Am Bahnhof selbst gibt es Gepäckaufbewahrung.
 
 ### Der Tagesplan
 
@@ -133,7 +133,7 @@ Schlendere ziellos durch **Carrer del Bisbe, Carrer del Call** (das alte jüdisc
 
 Hier hebt sich dieser Guide vom Rest ab.
 
-> **⚠️ Hinweis:** Iss NICHT in der Boquería. Geh durch, fotografiere sie, schau dir die Produkte an — aber iss dort nicht. Es ist sehr teuer und touristisch inszeniert. Die Einheimischen essen dort nicht. Einzige Ausnahme: El Quim de la Boquería, an der Theke im Markt, aber man muss sehr früh dort sein. Die Bar Pinotxo ist 2023 in den Mercat de Sant Antoni umgezogen.
+> **Hinweis:** Iss NICHT in der Boquería. Geh durch, fotografiere sie, schau dir die Produkte an — aber iss dort nicht. Es ist sehr teuer und touristisch inszeniert. Die Einheimischen essen dort nicht. Einzige Ausnahme: El Quim de la Boquería, an der Theke im Markt, aber man muss sehr früh dort sein. Die Bar Pinotxo ist 2023 in den Mercat de Sant Antoni umgezogen.
 
 Lauf nach **El Born** (15 Minuten zu Fuß vom Gotischen Viertel). Es ist ein Viertel direkt neben dem Gotischen Viertel, aber weniger touristisch. Drei Optionen je nach Vorliebe:
 
@@ -153,7 +153,7 @@ Von den Búnkers etwa **20 Minuten zu Fuß bergab** bis zum Eingang Carretera de
 
 Sehenswert im Inneren: die **Plaza de la Naturaleza** mit der geschwungenen Mosaikbank, der **Säulensaal** (86 geneigte Säulen), das **Eidechsen-Mosaik** (das Pflichtfoto) und die **Waschfrauen-Kolonnade** (das Viadukt).
 
-> **⚠️ Hinweis:** Informiere dich vorher über Instandhaltungsarbeiten. Die Plaça de la Natura und der Säulensaal können während Restaurierungen teilweise geschlossen sein. Die offizielle Website weist darauf hin — prüfe das vor dem Kauf.
+> **Hinweis:** Informiere dich vorher über Instandhaltungsarbeiten. Die Plaça de la Natura und der Säulensaal können während Restaurierungen teilweise geschlossen sein. Die offizielle Website weist darauf hin — prüfe das vor dem Kauf.
 
 Der Park Güell ist **nicht nur die Zona Monumental**. Der größte Teil des Parks drumherum ist frei zugänglich und kostenlos. Aber die Postkartenansicht und die Mosaike befinden sich in der Zona Monumental, die kostenpflichtig ist. Zeit: 1 Std. 30 Min., um es richtig zu erleben.
 
@@ -167,7 +167,7 @@ Von El Born nimmst du ein Taxi (15-20 Minuten) oder Metro und Bus (etwa 40 Minut
 
 > **⭐ Tipp:** das Gelände wird im Sommer um 19:30 Uhr und im Winter um 17:30 Uhr abgesperrt, der Sonnenuntergang fällt also fast immer heraus; deshalb stehen sie vor dem Park Güell. Bring Wasser, ein Bier und ein Sandwich mit: Oben gibt es weder Bar noch Toiletten. Es weht Wind, besonders im Herbst und Winter: eine zusätzliche Schicht einpacken.
 
-> **⚠️ Hinweis:** die Anwohner der Gegend bitten darum, dass Besucher kein Botellón veranstalten und keinen Müll hinterlassen. Ohne Aufsehen. Das Gebiet ist Wohngegend. Und wer eingeschränkte Mobilität hat: Das ist nichts für dich, der Aufstieg ist steil.
+> **Hinweis:** die Anwohner der Gegend bitten darum, dass Besucher kein Botellón veranstalten und keinen Müll hinterlassen. Ohne Aufsehen. Das Gebiet ist Wohngegend. Und wer eingeschränkte Mobilität hat: Das ist nichts für dich, der Aufstieg ist steil.
 
 ## Was man beim Kurzbesuch auslassen kann
 

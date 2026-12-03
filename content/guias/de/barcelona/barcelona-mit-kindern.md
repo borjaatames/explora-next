@@ -50,7 +50,7 @@ Barcelona ist **eine große Stadt mit langen Entfernungen**, gepflasterten Stra�
 | 8-12 Jahre | Sagrada Familia, Park Güell, Tibidabo, Camp Nou | Menschenmassen auf Las Ramblas, lange Spaziergänge durchs Eixample im Sommer |
 | 13+ Jahre | Vollständiger Erwachsenenplan | Keine besonderen Einschränkungen |
 
-> **⚠️ Hinweis:** **Taschendiebe sind ein reales Problem** in der Metro, auf Las Ramblas, an der Sagrada Familia und im Park Güell. Mit Kindern trägst du mehr Sachen (Kinderwagen, Tasche, Essen) und bist ein leichteres Ziel. Rucksack vorne in der Metro, Geldbeutel in verschlossener Tasche, Handy nie in der Gesäßtasche.
+> **Hinweis:** **Taschendiebe sind ein reales Problem** in der Metro, auf Las Ramblas, an der Sagrada Familia und im Park Güell. Mit Kindern trägst du mehr Sachen (Kinderwagen, Tasche, Essen) und bist ein leichteres Ziel. Rucksack vorne in der Metro, Geldbeutel in verschlossener Tasche, Handy nie in der Gesäßtasche.
 
 ## Tag 1 — CosmoCaixa: das Museum, das die Reise verändert
 
@@ -100,7 +100,7 @@ Der Eintritt beinhaltet **unbegrenzten Zugang** zu allen Attraktionen und Shows 
 
 **Öffnungszeiten**: der Park **öffnet nicht jeden Tag**. Im Frühling und Herbst öffnet er an Wochenenden und Feiertagen; im Juli und August Mittwoch bis Sonntag (montags und dienstags geschlossen); im Winter an vielen Tagen geschlossen. **Prüfe den Kalender**, bevor du planst.
 
-> **⚠️ Hinweis:** meide den Tibidabo im Juli und August nachmittags bei Hitzewellen. Es ist kühler als im Zentrum, aber die Sonne brennt stark. **Geh gleich morgens hin** (Öffnung um 11:00 Uhr) und nutze die ersten 3 Stunden, die am leersten sind.
+> **Hinweis:** meide den Tibidabo im Juli und August nachmittags bei Hitzewellen. Es ist kühler als im Zentrum, aber die Sonne brennt stark. **Geh gleich morgens hin** (Öffnung um 11:00 Uhr) und nutze die ersten 3 Stunden, die am leersten sind.
 
 **Anreise**: klassisch mit der **FGC L7** bis Av. Tibidabo, früher fuhr von dort die **Tramvia Blau** hinauf, die aber vorübergehend außer Betrieb ist. Jetzt geht es mit **Bus 196** oder dem **TibiBus** (im Eintritt inbegriffen) bis zur **Standseilbahn Cuca de Llum**, die die letzten 200 Meter hinaufführt.
 
@@ -158,7 +158,7 @@ Drei Viertel, die für Familien funktionieren:
 
 **Sant Antoni**: Viertelgastronomie, lokale Atmosphäre, etwas angemessenere Preise.
 
-> **⚠️ Hinweis:** **meide Las Ramblas oder die Plaça Catalunya als Basis mit Kindern**: nächtlicher Lärm, Taschendiebe, dichte touristische Atmosphäre. Und **meide Barceloneta** als Familienbasis: überstrapazierte Ferienwohnungen und ein durch die Übertourismus-Belastung angespanntes Viertel.
+> **Hinweis:** **meide Las Ramblas oder die Plaça Catalunya als Basis mit Kindern**: nächtlicher Lärm, Taschendiebe, dichte touristische Atmosphäre. Und **meide Barceloneta** als Familienbasis: überstrapazierte Ferienwohnungen und ein durch die Übertourismus-Belastung angespanntes Viertel.
 
 ## Typische Fehler von Eltern
 

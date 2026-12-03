@@ -46,7 +46,7 @@ La regla número uno: **la paella valenciana no es la paella de marisco**. La or
 
 La **paella valenciana** original lleva **pollo, conejo, garrofó (una alubia plana), judía verde (ferraúra) y, según la casa, caracoles**. Ni marisco, ni chorizo, ni guisantes, ni cebolla. Se hace con arroz bomba, sofrito, azafrán y el toque del *socarrat* (la capa tostada del fondo). Es plato de **mediodía** y para compartir.
 
-> **⚠️ Aviso:** si ves "paella" con gambas, mejillón, chorizo y limón decorando, en una terraza con fotos plastificadas frente a la Catedral, no es paella valenciana: es un plato para turistas. Camina dos calles y cambia todo.
+> **Aviso:** si ves "paella" con gambas, mejillón, chorizo y limón decorando, en una terraza con fotos plastificadas frente a la Catedral, no es paella valenciana: es un plato para turistas. Camina dos calles y cambia todo.
 
 ## Los otros arroces (igual de valencianos)
 

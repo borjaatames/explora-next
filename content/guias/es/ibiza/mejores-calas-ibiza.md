@@ -99,7 +99,7 @@ La isla es pequeña: el **suroeste** concentra las calas más fotogénicas y los
 
 ## Errores típicos
 
-> **⚠️ Aviso:** los fallos que más vemos.
+> **Aviso:** los fallos que más vemos.
 
 1. **No madrugar.** Es la única forma de aparcar en las calas de moda.
 2. **No reservar en los beach clubs** de Cala Jondal o Ses Salines: consumo mínimo alto.

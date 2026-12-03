@@ -104,7 +104,7 @@ In einer Stunde und einer Viertelstunde bist du am **Felsen von Gibraltar** (bri
 
 ## Typische Fehler
 
-> **⚠️ Hinweis:** die Fehler, die wir am häufigsten sehen.
+> **Hinweis:** die Fehler, die wir am häufigsten sehen.
 
 1. **Die Straße nach Ronda unterschätzen.** Eine Stunde und drei Viertel pro Strecke; fahr früh los.
 2. **Gibraltar in Eile machen.** Zwischen Grenze, Felsen und Affen solltest du den ganzen Tag einplanen.

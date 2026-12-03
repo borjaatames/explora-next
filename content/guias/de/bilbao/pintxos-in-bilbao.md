@@ -77,7 +77,7 @@ Regel Nummer eins: **Bleib in Bewegung.** Der Reiz liegt darin, die Spezialität
 3. **Zahl pro Runde**; vielerorts wird angeschrieben und am Ende kassiert.
 4. **Stoßzeiten**: der Aperitif mittags (13:00–15:00 Uhr) und abends (20:00–22:00 Uhr).
 
-> **⚠️ Hinweis:** Den ganzen Abend in einer einzigen Bar an der Plaza Nueva zu verbringen, ist typisch Tourist. Die Einheimischen ziehen durch drei oder vier Lokale; mach es genauso, dann isst du viel besser.
+> **Hinweis:** Den ganzen Abend in einer einzigen Bar an der Plaza Nueva zu verbringen, ist typisch Tourist. Die Einheimischen ziehen durch drei oder vier Lokale; mach es genauso, dann isst du viel besser.
 
 ## Praktisches: Preise, Zeiten und Gepflogenheiten
 

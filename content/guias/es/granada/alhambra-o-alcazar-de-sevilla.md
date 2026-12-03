@@ -65,7 +65,7 @@ Si vas a estar en Granada y en Sevilla y solo te da para un gran monumento, **ve
 La Alhambra no es un palacio: es una ciudad amurallada sobre una colina, con tres piezas que en cualquier otro sitio serían una visita por sí solas.
 
 - **Los Palacios Nazaríes:** el Mexuar, el Palacio de Comares con el Patio de los Arrayanes y el Patio de los Leones. Son los interiores islámicos medievales mejor conservados de Europa occidental, y en persona el detalle de las yeserías y las cúpulas de mocárabes no tiene comparación.
-- **La Alcazaba:** la parte militar, con la Torre de la Vela (cerrada temporalmente desde los terremotos de agosto de 2026) y la mejor vista sobre el Albaicín y, en invierno, Sierra Nevada nevada.
+- **La Alcazaba:** la parte militar, con la Torre de la Vela (cerrada temporalmente desde los terremotos de agosto de 2026) y la mejor vista sobre el Albaicín y, en invierno, Sierra Nevada con nieve.
 - **El Generalife:** la finca de recreo de los sultanes, con el Patio de la Acequia.
 
 El precio de esa grandeza es la logística. La entrada te da **una hora fija para los Palacios Nazaríes** con solo 30 minutos de margen, la visita completa lleva **unas 4 horas** y hay bastante cuesta. Las entradas salen hasta un año antes y las mañanas de primavera desaparecen con semanas de antelación. Si te vas a organizar con tiempo, todo esto da igual; si vas a última hora, pesa.

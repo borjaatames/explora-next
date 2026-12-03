@@ -59,7 +59,7 @@ Der **süße Wein aus Málaga** (Moscatel oder Pedro Ximénez) ist das Markenzei
 | Calle Carretería / Soho | Tavernen und Marktküche |
 | Zentrum (abseits der Larios) | Historische Bodegas mit süßem Wein |
 
-> **⚠️ Hinweis:** Misstraue Terrassen mit laminierter Speisekarte in mehreren Sprachen und Anwerbern direkt vor der Kathedrale oder in der Calle Larios: Touristenpreise und mittelmäßige Qualität. Geh zwei oder drei Straßen weiter Richtung Carretería, Soho oder Markt, und alles ändert sich.
+> **Hinweis:** Misstraue Terrassen mit laminierter Speisekarte in mehreren Sprachen und Anwerbern direkt vor der Kathedrale oder in der Calle Larios: Touristenpreise und mittelmäßige Qualität. Geh zwei oder drei Straßen weiter Richtung Carretería, Soho oder Markt, und alles ändert sich.
 
 ## Praktisches: Zeiten, Preise und Anfahrt
 

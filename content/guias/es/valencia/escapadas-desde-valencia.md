@@ -94,7 +94,7 @@ A una hora, **Requena** es tierra de vino y cava, con un casco medieval (la Vill
 
 ## Errores típicos
 
-> **⚠️ Aviso:** los fallos que más vemos.
+> **Aviso:** los fallos que más vemos.
 
 1. **No reservar mesa en El Palmar** los fines de semana, o ir a la barca del atardecer sin reservar (es la que primero se llena).
 2. **Olvidar que muchos castillos cierran a mediodía o lunes.** Comprueba horarios.

@@ -79,7 +79,7 @@ La regla local: con **poniente**, playa perfecta; con **levante** fuerte, mejor 
 
 ## El factor levante
 
-> **⚠️ Aviso:** el **levante** (viento de tierra) puede hacer imposible un día de playa abierta como Bolonia o Los Lances en cualquier estación. Si sopla fuerte, vete a una cala protegida o cambia el plan al casco antiguo. En Tarifa, en cambio, el viento es el atractivo (para deportes).
+> **Aviso:** el **levante** (viento de tierra) puede hacer imposible un día de playa abierta como Bolonia o Los Lances en cualquier estación. Si sopla fuerte, vete a una cala protegida o cambia el plan al casco antiguo. En Tarifa, en cambio, el viento es el atractivo (para deportes).
 
 ## Cuándo ir
 
@@ -96,7 +96,7 @@ De **mayo a octubre** para baño (el Atlántico está más fresco que el Mediter
 
 ## Errores típicos
 
-> **⚠️ Aviso:** los fallos que más vemos.
+> **Aviso:** los fallos que más vemos.
 
 1. **Confundir las playas urbanas con las vírgenes.** Son experiencias muy distintas.
 2. **No reservar en Zahara o Los Caños** en agosto: pueblos pequeños que se llenan.

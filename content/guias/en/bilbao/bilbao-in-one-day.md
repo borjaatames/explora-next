@@ -104,7 +104,7 @@ The handiest base is the **Old Town** (atmosphere and pintxos at street level) o
 
 Bilbao is one of Europe's gastronomic capitals: arrive hungry. The star is the **pintxo**, eaten bar-hopping (txikiteo) around the **Plaza Nueva**, the Old Town and the Ensanche. Don't miss the **Gilda** (the pintxo of guindilla pepper, olive and anchovy), the **bacalao al pil-pil** or **a la vizcaína** (cod), the **txuleta** (grilled rib steak), the **marmitako** (tuna stew) and the **kokotxas**. To drink, **txakoli** (poured from a height) or a Rioja Alavesa from next door.
 
-> **⚠️ Warning:** the best pintxos aren't always on display at the bar; many are ordered hot and made to order. Ask for the day's board and move between several bars rather than staying in one.
+> **Warning:** the best pintxos aren't always on display at the bar; many are ordered hot and made to order. Ask for the day's board and move between several bars rather than staying in one.
 
 ## What we don't recommend
 
@@ -115,7 +115,7 @@ Bilbao is one of Europe's gastronomic capitals: arrive hungry. The star is the *
 
 ## Common visitor mistakes
 
-> **⚠️ Warning:** the slip-ups we see most.
+> **Warning:** the slip-ups we see most.
 
 1. **Not booking the Guggenheim ticket in season.** Queues can be long.
 2. **Treating Bilbao as a museum-only destination.** The food is every bit its equal.

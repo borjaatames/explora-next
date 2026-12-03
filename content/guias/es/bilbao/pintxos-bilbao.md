@@ -75,7 +75,7 @@ La regla número uno: **muévete**. La gracia es probar la especialidad de cada 
 3. **Paga por rondas**; en muchos sitios se fía y se cobra al final.
 4. **Hora punta**: el aperitivo de mediodía (13:00-15:00) y el de la tarde-noche (20:00-22:00).
 
-> **⚠️ Aviso:** quedarte toda la noche en un solo bar de la Plaza Nueva es de turista. Los locales encadenan tres o cuatro; haz lo mismo y comerás mucho mejor.
+> **Aviso:** quedarte toda la noche en un solo bar de la Plaza Nueva es de turista. Los locales encadenan tres o cuatro; haz lo mismo y comerás mucho mejor.
 
 ## Lo práctico: precios, horarios y costumbres
 

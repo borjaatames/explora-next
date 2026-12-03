@@ -106,7 +106,7 @@ Mountain cooking: **frit, tumbet, arròs brut** and, from Sóller, the **oranges
 
 ## Common mistakes
 
-> **⚠️ Warning:** the slip-ups we see most.
+> **Warning:** the slip-ups we see most.
 
 1. **Booking the car late in summer.** Essential for the sierra; it sells out.
 2. **Misjudging the timings.** You go slowly in the Tramuntana; don't pack in too many stops.

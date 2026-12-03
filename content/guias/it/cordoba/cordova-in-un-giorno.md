@@ -119,7 +119,7 @@ Se ti fermi a dormire, la zona migliore è **attorno alla Moschea e al quartiere
 
 La cucina cordovese è sostanziosa e molto buona. Oltre a salmorejo e coda di toro, prova il **flamenquín** (involtino di maiale impanato), la **mazamorra** (un salmorejo bianco di mandorle) e, come dolce, il **pastel cordobés**. Da bere, i vini di **Montilla-Moriles**, simili al fino di Jerez.
 
-> **⚠️ Attenzione:** stai alla larga dai ristoranti con menù plastificati in più lingue e procacciatori alla porta proprio di fronte alla Moschea: prezzi turistici e qualità media. Spostati di due o tre strade verso il quartiere ebraico o San Basilio e tutto migliora.
+> **Attenzione:** stai alla larga dai ristoranti con menù plastificati in più lingue e procacciatori alla porta proprio di fronte alla Moschea: prezzi turistici e qualità media. Spostati di due o tre strade verso il quartiere ebraico o San Basilio e tutto migliora.
 
 ## Cosa non ti consigliamo
 
@@ -130,7 +130,7 @@ La cucina cordovese è sostanziosa e molto buona. Oltre a salmorejo e coda di to
 
 ## Errori comuni dei visitatori
 
-> **⚠️ Attenzione:** le sviste che vediamo più spesso.
+> **Attenzione:** le sviste che vediamo più spesso.
 
 1. **Non prenotare il biglietto della Moschea.** In alta stagione le code sono lunghe; l'ingresso prioritario fa risparmiare molto tempo.
 2. **Lasciare la Moschea al pomeriggio.** Caldo, folla e fretta.

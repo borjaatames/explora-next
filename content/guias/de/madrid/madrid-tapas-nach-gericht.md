@@ -58,7 +58,7 @@ Bei **Las Bravas** (Pasaje Matheu, 5 und Callejón del Gato, 3, beide direkt bei
 
 **Kriterium**: Es gibt zwei Lokale, keine 200 Meter voneinander entfernt, beide gleich authentisch (gleicher Besitzer, gleiches Rezept). Wenn bei einem Schlange steht, geh zum anderen. Keines der beiden hat bequeme Tische für ein langes Essen: Hier wird im Stehen getapt, rein und raus.
 
-> **⚠️ Hinweis:** In ganz Madrid gibt es Nachahmer, die den Namen "Bravas" verwenden, ohne das Originallokal zu sein. Wenn die Bar nicht im Pasaje Matheu oder im Callejón del Gato liegt, ist es nicht Las Bravas, auch wenn das Schild ähnlich aussieht.
+> **Hinweis:** In ganz Madrid gibt es Nachahmer, die den Namen "Bravas" verwenden, ohne das Originallokal zu sein. Wenn die Bar nicht im Pasaje Matheu oder im Callejón del Gato liegt, ist es nicht Las Bravas, auch wenn das Schild ähnlich aussieht.
 
 ## Wo isst man in Madrid das beste Bocadillo de Calamares?
 
@@ -158,13 +158,13 @@ Teurer als die anderen Viertel dieser Liste, aber mit ernsthaftem Niveau, wenn d
 
 ## Was wir NICHT empfehlen würden
 
-❌ **Bars mit einem laminierten Foto der Bravas oder Calamares im Schaufenster.** Dasselbe Warnsignal wie in jeder anderen spanischen Stadt: Je mehr sich eine Bar bemüht, dir das Bild zu verkaufen, desto schlechter ist meist das tatsächliche Gericht.
+**Bars mit einem laminierten Foto der Bravas oder Calamares im Schaufenster.** Dasselbe Warnsignal wie in jeder anderen spanischen Stadt: Je mehr sich eine Bar bemüht, dir das Bild zu verkaufen, desto schlechter ist meist das tatsächliche Gericht.
 
-❌ **In irgendeiner Bar im Zentrum "Tortilla zum Mitnehmen" bestellen, ohne zu fragen, wann sie gemacht wurde.** Im Zentrum Madrids gibt es viele Durchgangsbars, in deren Vitrine noch die Mittags-Tortilla vom Vortag steht. Wenn du nicht siehst, dass sie regelmäßig frisch gemacht wird, frag lieber nach.
+**In irgendeiner Bar im Zentrum "Tortilla zum Mitnehmen" bestellen, ohne zu fragen, wann sie gemacht wurde.** Im Zentrum Madrids gibt es viele Durchgangsbars, in deren Vitrine noch die Mittags-Tortilla vom Vortag steht. Wenn du nicht siehst, dass sie regelmäßig frisch gemacht wird, frag lieber nach.
 
-❌ **Die unmittelbare Umgebung von Sol an einem Samstag um 14:00 Uhr ohne Reservierung oder Geduld.** Las Bravas, Casa Labra und El Brillante sind kleine Lokale in einer sehr belebten Gegend; zu dieser Zeit gibt es bei allen dreien eine Schlange. Geh um 12:30 Uhr oder nach 16:00 Uhr, wenn du sie vermeiden willst.
+**Die unmittelbare Umgebung von Sol an einem Samstag um 14:00 Uhr ohne Reservierung oder Geduld.** Las Bravas, Casa Labra und El Brillante sind kleine Lokale in einer sehr belebten Gegend; zu dieser Zeit gibt es bei allen dreien eine Schlange. Geh um 12:30 Uhr oder nach 16:00 Uhr, wenn du sie vermeiden willst.
 
-❌ **Bars, die "Callos a la Madrileña" auf einer laminierten Touristenmenükarte zum Festpreis anbieten.** Callos brauchen Stunden zum Garen; ein Ort, der sie an jedem Tisch zu jeder Stunde serviert, wärmt sie wahrscheinlich aus einer großen, Tage zuvor zubereiteten Charge auf.
+**Bars, die "Callos a la Madrileña" auf einer laminierten Touristenmenükarte zum Festpreis anbieten.** Callos brauchen Stunden zum Garen; ein Ort, der sie an jedem Tisch zu jeder Stunde serviert, wärmt sie wahrscheinlich aus einer großen, Tage zuvor zubereiteten Charge auf.
 
 ## Typische Fehler von Besuchern
 

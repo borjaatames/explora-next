@@ -95,7 +95,7 @@ The **pintxos** of the Old Town are good for a bite without waits; many bars hav
 
 ## Common mistakes
 
-> **⚠️ Warning:** the slip-ups we see most with families.
+> **Warning:** the slip-ups we see most with families.
 
 1. **Not using the metro for the beach.** It's the easiest way to combine city and coast.
 2. **Forgetting the raincoat.** It rains often all year.

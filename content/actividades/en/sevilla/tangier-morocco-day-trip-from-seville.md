@@ -160,7 +160,7 @@ The **only INTERNATIONAL excursion from Seville** — you cross to Africa in 1 d
 
 **Book your date** providing **full name and passport number of ALL passengers** (mandatory for ferry tickets).
 
-**🛂 PASSPORT MANDATORY** — Spanish DNI does NOT work. Verify your passport has at least 6 months validity.
+**PASSPORT MANDATORY** — Spanish DNI does NOT work. Verify your passport has at least 6 months validity.
 
 **Arrive 15 min early** at pickup (3 central points Seville or hotel pickup). Bus departs VERY EARLY (5:30-6 AM).
 

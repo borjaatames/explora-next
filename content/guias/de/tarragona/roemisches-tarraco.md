@@ -93,7 +93,7 @@ Im **Frühling und Herbst**, bei gutem Wetter und ohne die Sommerhitze an den sc
 
 ## Typische Fehler
 
-> **⚠️ Hinweis:** die Fehler, die wir am häufigsten sehen.
+> **Hinweis:** die Fehler, die wir am häufigsten sehen.
 
 1. **Kein Kombiticket kaufen.** Viele zahlen zu viel, ohne es zu merken.
 2. **Zu wenig Zeit einplanen.** Das Ensemble füllt einen halben Tag oder mehr.

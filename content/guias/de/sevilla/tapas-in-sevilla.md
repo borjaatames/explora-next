@@ -63,7 +63,7 @@ Ein 1850 gegründeter Bodegón. Ursprünglich ein Weinkeller, der Fasswein verka
 
 **Konzept**: die Theke am Eingang ist für schnelles Tapas-Essen und kalte Gerichte. Für die Löffelgerichte geh in den hinteren Raum mit den Tongefäßen. Der Unterschied im Erlebnis ist deutlich.
 
-> **⚠️ Zeit-Hinweis:** um 14:00 Uhr ist es schon voll. Entweder du kommst um 12:30 Uhr, oder du wartest an der Tür. Reservierungen sind nicht möglich.
+> **Zeit-Hinweis:** um 14:00 Uhr ist es schon voll. Entweder du kommst um 12:30 Uhr, oder du wartest an der Tür. Reservierungen sind nicht möglich.
 
 ### Taberna Manolo Cateca
 
@@ -75,7 +75,7 @@ Das ist nicht wirklich ein Ort zum "Essen". Es ist ein Tempel des Jerez-Weins mi
 
 **Konzept**: das Lokal ist extrem schmal. Eine Theke, ein Gang, Platz zum Anlehnen und nicht viel mehr. Es gibt keine richtigen Tische. Wenn du sitzen willst, ist das nicht dein Ort. Wenn du zwei eiskalte Manzanillas mit einem Montadito im Stehen in einer der stimmungsvollsten Tavernen des Zentrums willst, gibt es keine Konkurrenz.
 
-> **⚠️ Ehrlicher Hinweis:** der Besitzer hat den Ruf, einen starken Charakter zu haben. Er ist nicht unhöflich, er ist direkt. Manche Touristen sind davon überrascht. Wenn dir Authentizität wichtiger ist als ein professionelles Lächeln, ist das genau dein Ort.
+> **Ehrlicher Hinweis:** der Besitzer hat den Ruf, einen starken Charakter zu haben. Er ist nicht unhöflich, er ist direkt. Manche Touristen sind davon überrascht. Wenn dir Authentizität wichtiger ist als ein professionelles Lächeln, ist das genau dein Ort.
 
 ## Triana: drei Bars mit eigenem Charakter
 
@@ -125,7 +125,7 @@ Drei Generationen der Familie Casablanca, seit 2005 in diesem Lokal. Es ist eine
 
 **Konzept**: es ist klein, füllt sich schnell, es gibt eine Terrasse, aber die Theke ist eng. Der Rat ist, direkt bei Öffnung (12:30 Uhr) zu kommen oder bis spät am Abend zu warten.
 
-> **⚠️ Nützlicher Hinweis:** es gibt einen wichtigen Unterschied zwischen Tapas an der Theke und Raciones am Tisch, und der Preis ändert sich entsprechend. Frag vorher nach, um Überraschungen auf der Rechnung zu vermeiden. Tapas etwa 2,50 €, Raciones zwischen 12 und 20 €.
+> **Nützlicher Hinweis:** es gibt einen wichtigen Unterschied zwischen Tapas an der Theke und Raciones am Tisch, und der Preis ändert sich entsprechend. Frag vorher nach, um Überraschungen auf der Rechnung zu vermeiden. Tapas etwa 2,50 €, Raciones zwischen 12 und 20 €.
 
 ### Bar Arenal Ventura
 
@@ -147,19 +147,19 @@ Familienbetrieb in zweiter Generation, seit 1994 geöffnet. Überall Bruderschaf
 
 > **⭐ Konzept:** sie haben vier Lokale in der Gegend, und sie sind nicht gleich. Das **Original (Antonia Díaz 19)** ist das authentischste. Die anderen drei sind Erweiterungen, nicht schlecht, aber die Dekoration und der Geist des ersten wiederholen sich dort nicht. Wenn du zu einem gehst, geh zu Antonia Díaz 19.
 
-> **⚠️ Warteschlangen-Hinweis:** an Wochenenden gibt es Wartezeit. Man trägt dich in eine Liste ein. Wenn du nach 30 Minuten nicht aufgerufen wirst, geh zu einem anderen Ort im Viertel (Casablanca oder Ventura liegen drei Straßen weiter): es lohnt sich nicht, eine Stunde auf einen Piripi zu warten, wenn es gleichwertige Optionen nebenan gibt.
+> **Warteschlangen-Hinweis:** an Wochenenden gibt es Wartezeit. Man trägt dich in eine Liste ein. Wenn du nach 30 Minuten nicht aufgerufen wirst, geh zu einem anderen Ort im Viertel (Casablanca oder Ventura liegen drei Straßen weiter): es lohnt sich nicht, eine Stunde auf einen Piripi zu warten, wenn es gleichwertige Optionen nebenan gibt.
 
 ## Was wir NICHT empfehlen würden
 
-❌ **Jede Bar mit laminiertem Foto des Gerichts an der Tür.** Ein untrügliches Zeichen. In Sevilla brauchen seriöse Bars das nicht. Wenn sie es haben, liegt es daran, dass ihre Zielkundschaft der Besucher ist, den man über das Bild überzeugen will. Die Qualität sinkt rapide.
+**Jede Bar mit laminiertem Foto des Gerichts an der Tür.** Ein untrügliches Zeichen. In Sevilla brauchen seriöse Bars das nicht. Wenn sie es haben, liegt es daran, dass ihre Zielkundschaft der Besucher ist, den man über das Bild überzeugen will. Die Qualität sinkt rapide.
 
-❌ **Der Quadrant Kathedrale-Avenida de la Constitución-Plaza Virgen de los Reyes.** Die Terrassen direkt an der Kathedrale verlangen 30-40 % mehr für schlechtere Qualität. Es gibt eine Ausnahme — Casablanca liegt in der Zone, aber in einer Seitenstraße —, aber als Regel gilt: je näher an der Giralda, desto vorsichtiger.
+**Der Quadrant Kathedrale-Avenida de la Constitución-Plaza Virgen de los Reyes.** Die Terrassen direkt an der Kathedrale verlangen 30-40 % mehr für schlechtere Qualität. Es gibt eine Ausnahme — Casablanca liegt in der Zone, aber in einer Seitenstraße —, aber als Regel gilt: je näher an der Giralda, desto vorsichtiger.
 
-❌ **Die "touristischen Menüs für 12,90 €"** rund um den Alcázar. Das ist kein Tapas-Essen, das ist tiefgefrorene Füllware. Eine anständige sevillanische Mahlzeit kostet in einem guten Lokal nicht weniger als 18-25 € pro Person.
+**Die "touristischen Menüs für 12,90 €"** rund um den Alcázar. Das ist kein Tapas-Essen, das ist tiefgefrorene Füllware. Eine anständige sevillanische Mahlzeit kostet in einem guten Lokal nicht weniger als 18-25 € pro Person.
 
-❌ **Bar El Rinconcillo zu Stoßzeiten.** Es ist eine der ältesten Bars Spaniens (1670), deshalb steht sie auf jeder Liste, aber um zwei Uhr nachmittags ist es touristisches Chaos. Wenn du hingehst, geh **um 12:30 oder um 19:30 Uhr.** Der Spinat mit Kichererbsen und die pavía de bacalao sind gut, aber zur Stoßzeit hinzugehen bedeutet, sich einem touristischen Erlebnis statt einer Taverne auszusetzen.
+**Bar El Rinconcillo zu Stoßzeiten.** Es ist eine der ältesten Bars Spaniens (1670), deshalb steht sie auf jeder Liste, aber um zwei Uhr nachmittags ist es touristisches Chaos. Wenn du hingehst, geh **um 12:30 oder um 19:30 Uhr.** Der Spinat mit Kichererbsen und die pavía de bacalao sind gut, aber zur Stoßzeit hinzugehen bedeutet, sich einem touristischen Erlebnis statt einer Taverne auszusetzen.
 
-❌ **Orte mit "authentischem Flamenco-Erlebnis inklusive Abendessen".** Guter Flamenco und gutes Abendessen koexistieren selten. Besser einerseits richtig dinieren und andererseits seriösen Flamenco sehen (in einer **Peña** in Triana zum Beispiel).
+**Orte mit "authentischem Flamenco-Erlebnis inklusive Abendessen".** Guter Flamenco und gutes Abendessen koexistieren selten. Besser einerseits richtig dinieren und andererseits seriösen Flamenco sehen (in einer **Peña** in Triana zum Beispiel).
 
 ## Typische Fehler des Besuchers
 

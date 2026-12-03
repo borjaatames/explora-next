@@ -55,7 +55,7 @@ La chiave: scegli bene il punto di partenza in base al percorso, porta la **cred
 | Cammino Portoghese | Tui | ~118 km |
 | Cammino Inglese | Ferrol | ~118 km |
 
-> **⚠️ Attenzione:** per la Compostela bisogna percorrere **almeno 100 km** a piedi (o 200 km in bici). Per questo **Sarria** è la partenza più popolare del Cammino Francese: supera di poco il minimo. Occhio: A Coruña non basta (75 km) per il Cammino Inglese; bisogna partire da Ferrol.
+> **Attenzione:** per la Compostela bisogna percorrere **almeno 100 km** a piedi (o 200 km in bici). Per questo **Sarria** è la partenza più popolare del Cammino Francese: supera di poco il minimo. Occhio: A Coruña non basta (75 km) per il Cammino Inglese; bisogna partire da Ferrol.
 
 ## Le tappe da Sarria (Cammino Francese)
 
@@ -114,7 +114,7 @@ Cinque tappe comode (puoi dividere la terza). Il **Monte do Gozo**, a 5 km da Sa
 
 ## Errori tipici
 
-> **⚠️ Attenzione:** le sviste che vediamo più spesso.
+> **Attenzione:** le sviste che vediamo più spesso.
 
 1. **Sovraccaricare lo zaino.** Ogni grammo si fa sentire dopo qualche giorno.
 2. **Non prenotare in alta stagione.** Resti senza letto nelle tappe piccole.

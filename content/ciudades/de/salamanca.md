@@ -60,4 +60,4 @@ Sie liegt auf **800 Metern Höhe** an den Ufern des Flusses Tormes, mitten in de
 Die Stadt atmet Studentenleben: **30.000 Eingeschriebene**, die sie das ganze Studienjahr über lebendig halten, mit Tapas-Bars in der Calle Compañía, der Calle Bordadores und der Plaza Mayor selbst. Als Heimat des iberischen Schinkens aus Guijuelo ist sie zudem ein Paradies für gutes, günstiges Tapas-Essen.
 
 Ein bis zwei Tage reichen für Salamanca. Die beste Reisezeit sind **Frühling und Herbst**: Der Winter ist typisch kastilisch hart (es kann frieren), und der Sommer ist heiß, aber erträglich. Besuchen Sie die Stadt mindestens einmal bei Sonnenuntergang, um den Beinamen zu verstehen.
-</content>
+

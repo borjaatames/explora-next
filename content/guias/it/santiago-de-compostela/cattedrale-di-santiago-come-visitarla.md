@@ -107,7 +107,7 @@ Il **botafumeiro** è il gigantesco incensiere (oltre 50 kg) che otto *tirabolei
 
 ## Errori tipici
 
-> **⚠️ Attenzione:** le sviste che vediamo più spesso.
+> **Attenzione:** le sviste che vediamo più spesso.
 
 1. **Non prenotare Pórtico e tetti** in alta stagione: vanno esauriti.
 2. **Confondere la chiesa gratuita con le visite a pagamento.** Sono cose diverse.

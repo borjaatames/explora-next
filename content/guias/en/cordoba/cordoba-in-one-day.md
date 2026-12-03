@@ -121,7 +121,7 @@ If you stay overnight, the best area is **around the Mosque and the Jewish Quart
 
 Córdoba cooking is hearty and very good. Beyond salmorejo and oxtail, try the **flamenquín** (rolled, breaded pork), the **mazamorra** (a white almond salmorejo) and, for dessert, the **pastel cordobés**. To drink, the wines of **Montilla-Moriles**, similar to Jerez fino.
 
-> **⚠️ Warning:** steer clear of restaurants with laminated menus in several languages and touts at the door right opposite the Mosque: tourist prices and average quality. Walk two or three streets towards the Jewish Quarter or San Basilio and everything improves.
+> **Warning:** steer clear of restaurants with laminated menus in several languages and touts at the door right opposite the Mosque: tourist prices and average quality. Walk two or three streets towards the Jewish Quarter or San Basilio and everything improves.
 
 ## What we don't recommend
 
@@ -132,7 +132,7 @@ Córdoba cooking is hearty and very good. Beyond salmorejo and oxtail, try the *
 
 ## Common visitor mistakes
 
-> **⚠️ Warning:** the slip-ups we see most.
+> **Warning:** the slip-ups we see most.
 
 1. **Not booking your Mosque ticket.** In high season the queues are long; priority entry saves a lot of time.
 2. **Leaving the Mosque for the afternoon.** Heat, crowds and a rush.

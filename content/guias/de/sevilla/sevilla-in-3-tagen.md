@@ -246,7 +246,7 @@ Für eine durchdachte Tapas-Route Bar für Bar haben wir einen [eigenen Guide zu
 
 ### Touristenfallen, die man vermeiden sollte
 
-> **⚠️ Hinweis:** Je näher an der Kathedrale, desto schlechter das Preis-Leistungs-Verhältnis. Die Zentrumsregel: geh 5 Minuten weiter, und alles ändert sich.
+> **Hinweis:** Je näher an der Kathedrale, desto schlechter das Preis-Leistungs-Verhältnis. Die Zentrumsregel: geh 5 Minuten weiter, und alles ändert sich.
 
 - **Restaurants an der Plaza Virgen de los Reyes und Mateos Gago**: Zone direkt an der Kathedrale, mittelmäßige Qualität, überhöhte Preise.
 - **"Tapas gemischt + Sangria + Paella"** als Menü: keines der drei Gerichte wird gut sein. Tapas sind individuell, keine vorgefertigten Sortimente.
@@ -286,7 +286,7 @@ Paella ist valencianisch, nicht andalusisch. Die Restaurants, die sie in Sevilla
 
 ## Typische Fehler des Besuchers in Sevilla
 
-**1. Keine Online-Tickets für den Alcázar kaufen**: in der Hochsaison bleibst du draußen oder verlierst 30-45 Minuten in der Schlange. ⚠️ **Unverzichtbar**, tageweise im Voraus online zu kaufen.
+**1. Keine Online-Tickets für den Alcázar kaufen**: in der Hochsaison bleibst du draußen oder verlierst 30-45 Minuten in der Schlange. **Unverzichtbar**, tageweise im Voraus online zu kaufen.
 
 **2. Die Plaza de España mittags im Sommer besuchen**: 42 °C in der prallen Sonne ohne Schatten. Geh **bei Sonnenuntergang**, außerdem ist das Licht für Fotos viel besser.
 

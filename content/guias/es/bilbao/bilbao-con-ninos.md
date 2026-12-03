@@ -91,7 +91,7 @@ Los **pintxos** del Casco Viejo van bien para picar sin esperas; muchos bares ti
 
 ## Errores típicos
 
-> **⚠️ Aviso:** los fallos que más vemos en familia.
+> **Aviso:** los fallos que más vemos en familia.
 
 1. **No usar el metro para la playa.** Es la forma más cómoda de combinar ciudad y costa.
 2. **Olvidar el chubasquero.** Llueve a menudo todo el año.

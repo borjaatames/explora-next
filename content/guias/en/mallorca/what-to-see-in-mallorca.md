@@ -101,7 +101,7 @@ To the north, the **walled town of Alcúdia** (with Roman Pollentia beside it), 
 
 Mallorcan cooking is country and sea. The essentials: the **ensaïmada** (the spiral pastry, also savoury with sobrasada), the **sobrasada** (cured pork and paprika sausage), the **pa amb oli**, the **tumbet** (baked vegetables), the **frit mallorquí** and the **arròs brut**. To drink, **Binissalem** wines and Mallorcan herb liqueur as a digestif.
 
-> **⚠️ Warning:** the seafronts of the bay's tourist zones are full of international-menu restaurants. Look for *cellers* and village restaurants inland (Sineu, Algaida) to eat genuine Mallorcan food.
+> **Warning:** the seafronts of the bay's tourist zones are full of international-menu restaurants. Look for *cellers* and village restaurants inland (Sineu, Algaida) to eat genuine Mallorcan food.
 
 ## What we don't recommend
 
@@ -112,7 +112,7 @@ Mallorcan cooking is country and sea. The essentials: the **ensaïmada** (the sp
 
 ## Common visitor mistakes
 
-> **⚠️ Warning:** the slip-ups we see most.
+> **Warning:** the slip-ups we see most.
 
 1. **Booking the car late in summer.** It sells out and prices soar.
 2. **Trying to see everything in two days.** The island is large; pick areas.

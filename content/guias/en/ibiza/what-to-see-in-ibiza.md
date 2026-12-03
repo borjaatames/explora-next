@@ -91,7 +91,7 @@ If the night is your plan, Ibiza has the most famous clubs in the world —**Pac
 
 Ibizan cooking is sea and country. Try the **bullit de peix** (fish stew served with arroz a banda), the **guisat de peix**, the **sofrit pagès** and, for dessert, the **flaó** (fresh-cheese and mint tart) or the **greixonera**. As a digestif, the **hierbas ibicencas** liqueur. Look for village restaurants and cove shacks with local produce, away from the promenade's international menus.
 
-> **⚠️ Warning:** many fashionable beach clubs require a booking and a high minimum spend. If you just want a swim, head for public coves (Salada, Comte) and bring water and shade: in summer there's no room.
+> **Warning:** many fashionable beach clubs require a booking and a high minimum spend. If you just want a swim, head for public coves (Salada, Comte) and bring water and shade: in summer there's no room.
 
 ## What we don't recommend
 
@@ -102,7 +102,7 @@ Ibizan cooking is sea and country. Try the **bullit de peix** (fish stew served 
 
 ## Common visitor mistakes
 
-> **⚠️ Warning:** the slip-ups we see most.
+> **Warning:** the slip-ups we see most.
 
 1. **Not booking car, ferry or tickets in summer.** Everything sells out and prices soar.
 2. **Staying only in Playa d'en Bossa.** It's the most touristy face; the authentic island is elsewhere.

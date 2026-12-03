@@ -50,7 +50,7 @@ Dieser Guide hilft dir, sie mit Anspruch zu besichtigen. Ticketarten und welche 
 
 Gaudí starb am 10. Juni 1926, überfahren von einer Straßenbahn in der Nähe der Sagrada Familia auf dem Weg zur Messe. **2026 ist das Zentenarium**, und die Basilika feiert es mit dem ehrgeizigsten Projekt seit seinem Tod: **dem Turm Jesu**, **172,5 Meter hoch**, der die Sagrada Familia zur **höchsten Kirche der Welt** macht. Das sechsarmige Kreuz, das ihn krönt, wurde im **Februar 2026** angebracht, und am **10. Juni 2026**, genau zum Zentenarium, wurde der Turm eingeweiht.
 
-> **⚠️ Hinweis:** die Sagrada Familia hat dieses Jahr **deutlich mehr Andrang** wegen des Jubiläums und der Einweihung. Reserviere mit mehr Vorlauf als sonst und stell dich besonders in den Monaten Juni, Juli und August auf dichtere Schlangen ein.
+> **Hinweis:** die Sagrada Familia hat dieses Jahr **deutlich mehr Andrang** wegen des Jubiläums und der Einweihung. Reserviere mit mehr Vorlauf als sonst und stell dich besonders in den Monaten Juni, Juli und August auf dichtere Schlangen ein.
 
 Der Basilika stehen bis etwa 2035 noch abschließende Arbeiten bevor (einschließlich der Fassade der Herrlichkeit), aber die charakteristische Silhouette ist mit dem 2026 eingeweihten Turm Jesu praktisch vollständig.
 
@@ -67,7 +67,7 @@ Der Basilika stehen bis etwa 2035 noch abschließende Arbeiten bevor (einschlie�
 
 **Verfügbare Ermäßigungen**: Rentner (21 €), unter 30-Jährige mit Jugendausweis (24 €) und Studierende (24 €). **Kinder unter 11 Jahren haben freien Eintritt** (maximal zwei pro Erwachsenem), brauchen aber ein **personalisiertes Ticket**, das beim selben Kauf mit ausgestellt wird. Menschen mit einer Behinderung von ≥ 65 % kostenlos mit einer Begleitperson.
 
-> **⚠️ Hinweis:** **Einwohner von Barcelona können die Sagrada Familia während des gesamten Jahres 2026 mit 50 % Ermäßigung besuchen**, sofern sie ihren Wohnsitz nachweisen. Die Aktion ist eine Ausnahme aufgrund des Gaudí-Jahres. Wer in der Stadt lebt, schreibt an `residents@ext.sagradafamilia.org` mit einer Kopie des Personalausweises oder eines aktuellen Meldenachweises.
+> **Hinweis:** **Einwohner von Barcelona können die Sagrada Familia während des gesamten Jahres 2026 mit 50 % Ermäßigung besuchen**, sofern sie ihren Wohnsitz nachweisen. Die Aktion ist eine Ausnahme aufgrund des Gaudí-Jahres. Wer in der Stadt lebt, schreibt an `residents@ext.sagradafamilia.org` mit einer Kopie des Personalausweises oder eines aktuellen Meldenachweises.
 
 [actividad: entrada-sagrada-familia-audioguia]
 
@@ -111,7 +111,7 @@ Die Sagrada Familia empfängt 4,5 Millionen Besucher im Jahr und arbeitet mit **
 | Vortag | Glückssache. Unwahrscheinlich in der Hochsaison |
 | Selber Tag | Fast unmöglich. Nur Stornierungen |
 
-> **⚠️ Hinweis:** während **2026 (Gaudí-Jahr), der Karwoche, Brückentagen und der sommerlichen Hochsaison** reservierst du am besten, sobald die Tickets in den Verkauf gehen, etwa zwei Monate im Voraus.
+> **Hinweis:** während **2026 (Gaudí-Jahr), der Karwoche, Brückentagen und der sommerlichen Hochsaison** reservierst du am besten, sobald die Tickets in den Verkauf gehen, etwa zwei Monate im Voraus.
 
 **Nur auf der offiziellen Website kaufen**: `sagradafamilia.org`. Jede andere Website berechnet eine Provision und verkauft im schlimmsten Fall gefälschte Tickets. Ist die offizielle Website ausverkauft, haben geführte Touren (Civitatis, GetYourGuide, lokale Agenturen) reservierte Kontingente.
 
@@ -138,7 +138,7 @@ Die Sagrada Familia ist eine **aktive katholische Kirche** und hält an einer Kl
 - **Nicht barfuß.**
 - **Keine Mützen oder Hüte** im Kirchenschiff oder im Museum (außer aus religiösen oder gesundheitlichen Gründen).
 
-> **⚠️ Hinweis:** im Hochsommer kommen Menschen in Badekleidung und Trägertops an und wird ihnen der Zutritt verweigert. In der Nähe der Basilika gibt es Läden, in denen man Notfallkleidung kaufen kann, aber das kostet 30 Minuten. **Komm gekleidet, wie du es für eine europäische Kirche tun würdest**: lange Hose oder knielanger Rock, T-Shirt mit Ärmeln.
+> **Hinweis:** im Hochsommer kommen Menschen in Badekleidung und Trägertops an und wird ihnen der Zutritt verweigert. In der Nähe der Basilika gibt es Läden, in denen man Notfallkleidung kaufen kann, aber das kostet 30 Minuten. **Komm gekleidet, wie du es für eine europäische Kirche tun würdest**: lange Hose oder knielanger Rock, T-Shirt mit Ärmeln.
 
 ## Empfohlener Besuchsplan
 

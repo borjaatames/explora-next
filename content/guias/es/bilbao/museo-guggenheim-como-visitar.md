@@ -88,7 +88,7 @@ El Guggenheim queda en el Ensanche, junto a la ría, a un paseo del Casco Viejo.
 
 ## Errores típicos
 
-> **⚠️ Aviso:** los fallos que más vemos.
+> **Aviso:** los fallos que más vemos.
 
 1. **No mirar la exposición temporal.** Puede ser lo mejor de la visita o no interesarte; infórmate antes.
 2. **Saltarte el Bellas Artes por falta de tiempo.** Está al lado y compensa mucho.

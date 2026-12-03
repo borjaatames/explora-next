@@ -97,7 +97,7 @@ El **TRAM línea 1** une Alicante con la costa norte (El Campello, Villajoyosa, 
 
 ## Errores típicos
 
-> **⚠️ Aviso:** los fallos que más vemos.
+> **Aviso:** los fallos que más vemos.
 
 1. **No aprovechar el TRAM.** Evita el coche y el aparcamiento en la costa norte.
 2. **Ver Calpe sin Altea.** Están al lado y juntas son mejor plan.

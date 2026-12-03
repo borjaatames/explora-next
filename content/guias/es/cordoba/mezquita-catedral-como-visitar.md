@@ -89,7 +89,7 @@ Calcula **1h-1h 30min**. Una **visita guiada** ayuda a entender el porqué de lo
 
 ## Errores típicos
 
-> **⚠️ Aviso:** los fallos que más vemos.
+> **Aviso:** los fallos que más vemos.
 
 1. **No mirar la franja gratuita** de primera hora si encaja en tus planes.
 2. **Ir un domingo por la mañana** sin saber que el culto limita la visita.

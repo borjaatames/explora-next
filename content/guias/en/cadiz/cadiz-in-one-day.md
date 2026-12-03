@@ -99,7 +99,7 @@ If you stay overnight, the best area is the **old town** (around the Cathedral, 
 
 Cádiz cooking is seafaring and fried. The essentials: **pescaíto frito** (fried fish), **tortillitas de camarones** (shrimp fritters), **cazón en adobo** (marinated dogfish) and, in season, the **almadraba bluefin tuna** from Barbate and Zahara. The best place for all this is the **La Viña** quarter (the cradle of Carnival) and the **Central Market**, where you buy the fish and they fry it for you on the spot. To drink, a well-chilled **manzanilla** from Sanlúcar or a **fino** from Jerez.
 
-> **⚠️ Warning:** avoid the tourist terraces right opposite the Cathedral. Walk towards La Viña or step into a fry shop in the market and you'll eat twice as well for half the price.
+> **Warning:** avoid the tourist terraces right opposite the Cathedral. Walk towards La Viña or step into a fry shop in the market and you'll eat twice as well for half the price.
 
 ## What we don't recommend
 
@@ -110,7 +110,7 @@ Cádiz cooking is seafaring and fried. The essentials: **pescaíto frito** (frie
 
 ## Common visitor mistakes
 
-> **⚠️ Warning:** the slip-ups we see most.
+> **Warning:** the slip-ups we see most.
 
 1. **Staying only in the new town and La Victoria beach.** The soul of Cádiz is in the old town.
 2. **Not climbing any tower.** Tavira's camera obscura changes how you see the city.

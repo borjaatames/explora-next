@@ -101,7 +101,7 @@ Twenty minutes away, **Elche** holds the UNESCO **palm grove** and the Misteri. 
 
 ## Common mistakes
 
-> **⚠️ Warning:** the slip-ups we see most.
+> **Warning:** the slip-ups we see most.
 
 1. **Not making the most of the TRAM.** It avoids the car and parking on the northern coast.
 2. **Seeing Calpe without Altea.** They're next to each other and better together.

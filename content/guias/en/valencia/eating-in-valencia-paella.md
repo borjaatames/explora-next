@@ -48,7 +48,7 @@ Rule number one: **Valencian paella is not seafood paella**. The original is far
 
 The original **Valencian paella** has **chicken, rabbit, garrofó (a flat butter bean), green beans (ferraúra) and, depending on the house, snails**. No seafood, no chorizo, no peas, no onion. It's made with bomba rice, sofrito, saffron and the touch of *socarrat* (the toasted layer at the bottom). It's a **lunchtime** dish, made to share.
 
-> **⚠️ Warning:** if you see "paella" with prawns, mussels, chorizo and a lemon garnish, on a terrace with laminated photos opposite the Cathedral, it isn't Valencian paella: it's a dish for tourists. Walk two streets and everything changes.
+> **Warning:** if you see "paella" with prawns, mussels, chorizo and a lemon garnish, on a terrace with laminated photos opposite the Cathedral, it isn't Valencian paella: it's a dish for tourists. Walk two streets and everything changes.
 
 ## The other rice dishes (just as Valencian)
 

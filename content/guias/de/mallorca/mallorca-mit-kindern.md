@@ -101,7 +101,7 @@ Die **Strandbars** der familienfreundlichen Strände und die Dorfrestaurants (Ce
 
 ## Typische Fehler
 
-> **⚠️ Hinweis:** die Fehler, die wir bei Familien am häufigsten sehen.
+> **Hinweis:** die Fehler, die wir bei Familien am häufigsten sehen.
 
 1. **Das Auto im Sommer nicht rechtzeitig reservieren.** Es wird knapp und teurer.
 2. **Die Drachenhöhlen nicht reservieren.** Die Tickets mit Konzert sind schnell ausverkauft.

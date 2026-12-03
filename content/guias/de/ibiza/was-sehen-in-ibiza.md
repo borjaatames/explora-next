@@ -83,7 +83,7 @@ Wenn die Nacht dein Plan ist: Ibiza hat die berühmtesten Diskotheken der Welt �
 
 Die ibizenkische Küche ist von Meer und Land geprägt. Probiere den **bullit de peix** (Fischeintopf, serviert mit arroz a banda), den **guisat de peix**, den **sofrit pagès** und zum Nachtisch den **flaó** (Kuchen aus Frischkäse und Minze) oder die **greixonera**. Als Digestif die **hierbas ibicencas**. Suche Dorfrestaurants und Buchtenkioske mit lokalen Produkten, fernab der internationalen Speisekarten an der Promenade.
 
-> **⚠️ Hinweis:** Viele angesagte Beach-Clubs verlangen eine Reservierung und einen hohen Mindestverzehr. Wenn du nur schwimmen möchtest, suche öffentliche Buchten (Salada, Comte) auf und bring Wasser und Sonnenschutz mit: Im Sommer ist dort kein Platz frei.
+> **Hinweis:** Viele angesagte Beach-Clubs verlangen eine Reservierung und einen hohen Mindestverzehr. Wenn du nur schwimmen möchtest, suche öffentliche Buchten (Salada, Comte) auf und bring Wasser und Sonnenschutz mit: Im Sommer ist dort kein Platz frei.
 
 ## Was wir NICHT empfehlen
 
@@ -94,7 +94,7 @@ Die ibizenkische Küche ist von Meer und Land geprägt. Probiere den **bullit de
 
 ## Typische Fehler der Besucher
 
-> **⚠️ Hinweis:** Die Fehler, die wir am häufigsten sehen.
+> **Hinweis:** Die Fehler, die wir am häufigsten sehen.
 
 1. **Auto, Fähre oder Tickets im Sommer nicht im Voraus buchen.** Alles ist schnell ausgebucht und die Preise steigen rasant.
 2. **Nur in Playa d'en Bossa bleiben.** Das ist die touristischste Seite; die authentische Insel liegt woanders.

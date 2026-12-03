@@ -97,7 +97,7 @@ The key with kids in Valencia is not trying to see everything. The old town is b
 
 Valencia is very family-friendly: almost all the rice and tapas works with little ones. To eat rice without endless waits, **book** and go early (2 PM). On the beach, the rice restaurants of La Malvarrosa have space. For an afternoon snack, **horchata with fartons** goes down a treat.
 
-> **⚠️ Warning:** rice is a lunchtime dish and takes time to make (30-40 min). With hungry kids, order some tapas to start while the paella arrives, or book ahead.
+> **Warning:** rice is a lunchtime dish and takes time to make (30-40 min). With hungry kids, order some tapas to start while the paella arrives, or book ahead.
 
 ## What we don't recommend with kids
 
@@ -108,7 +108,7 @@ Valencia is very family-friendly: almost all the rice and tapas works with littl
 
 ## Common mistakes
 
-> **⚠️ Warning:** the slip-ups we see most with families.
+> **Warning:** the slip-ups we see most with families.
 
 1. **Not booking the Oceanogràfic in season.** It sells out and the queues are long.
 2. **Going to the Turia without a bike.** It's the easiest, most fun way to link the centre, the City of Arts and the beach.

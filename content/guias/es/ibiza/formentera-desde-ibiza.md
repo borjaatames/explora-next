@@ -97,7 +97,7 @@ Formentera mide unos 19 km y el transporte público es limitado, así que lo mej
 
 ## Errores típicos
 
-> **⚠️ Aviso:** los fallos que más vemos.
+> **Aviso:** los fallos que más vemos.
 
 1. **No mirar el estado del mar.** Con oleaje el ferry se retrasa.
 2. **Llegar tarde a Ses Illetes.** Se llena y el aparcamiento es limitado (con tasa en verano).

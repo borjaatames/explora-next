@@ -90,7 +90,7 @@ Am praktischsten ist die **Altstadt** (Atmosphäre und Pintxos direkt vor der T�
 
 Bilbao zählt zu den gastronomischen Hauptstädten Europas: komm hungrig. Der Star ist der **Pintxo**, den man hier von Theke zu Theke (Txikiteo) rund um die **Plaza Nueva**, die Altstadt und den Ensanche isst. Verpass nicht die **Gilda** (den Pintxo aus Peperoni, Olive und Sardelle), den **Bacalao al pil-pil** oder **a la vizcaína** (Kabeljau), die **Txuleta** (gegrilltes Rib-Steak), den **Marmitako** (Thunfischeintopf) und die **Kokotxas**. Zum Trinken **Txakoli** (aus großer Höhe eingeschenkt) oder ein Rioja Alavesa von nebenan.
 
-> **⚠️ Hinweis:** Die besten Pintxos liegen nicht immer sichtbar auf der Theke; viele werden warm und auf Bestellung zubereitet. Frag nach der Tafel des Tages und wechsle zwischen mehreren Bars, statt in einer zu bleiben.
+> **Hinweis:** Die besten Pintxos liegen nicht immer sichtbar auf der Theke; viele werden warm und auf Bestellung zubereitet. Frag nach der Tafel des Tages und wechsle zwischen mehreren Bars, statt in einer zu bleiben.
 
 ## Was wir NICHT empfehlen
 
@@ -101,7 +101,7 @@ Bilbao zählt zu den gastronomischen Hauptstädten Europas: komm hungrig. Der St
 
 ## Typische Fehler von Besuchern
 
-> **⚠️ Hinweis:** die Fehler, die wir am häufigsten sehen.
+> **Hinweis:** die Fehler, die wir am häufigsten sehen.
 
 1. **Das Guggenheim-Ticket in der Hochsaison nicht im Voraus buchen.** Die Schlangen können lang sein.
 2. **Bilbao als reines Museumsziel betrachten.** Die Küche ist mindestens ebenbürtig.

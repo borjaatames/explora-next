@@ -70,7 +70,7 @@ Hier liegt das Geheimnis, das viele Touristen nicht gut nutzen:
 | Reina Sofía | Montag und Mittwoch–Samstag 19:00–21:00 Uhr / Sonntags 12:30–14:30 Uhr |
 | Thyssen-Bornemisza | Montags 12:00–16:00 Uhr (Dauerausstellung, Sponsoring durch MasterCard) |
 
-> **⚠️ Hinweis:** Auch wenn du 15–20 € sparst, findest du überfüllte Museen, Warteschlangen am Eingang und übersättigte Säle vor. Wenn dein einziger verfügbarer Tag für den Prado unter der Woche liegt, lohnt es sich, 15 € zu zahlen und um 10:00 Uhr einzutreten, wenn das Museum fast leer ist. Die Ersparnis wiegt es nicht auf, *Las Meninas* hinter sechs Köpfen zu sehen. Wir gehen darauf im [Vergleich der drei Museen](/de/guides/madrid/prado-reina-sofia-thyssen-vergleich) genauer ein.
+> **Hinweis:** Auch wenn du 15–20 € sparst, findest du überfüllte Museen, Warteschlangen am Eingang und übersättigte Säle vor. Wenn dein einziger verfügbarer Tag für den Prado unter der Woche liegt, lohnt es sich, 15 € zu zahlen und um 10:00 Uhr einzutreten, wenn das Museum fast leer ist. Die Ersparnis wiegt es nicht auf, *Las Meninas* hinter sechs Köpfen zu sehen. Wir gehen darauf im [Vergleich der drei Museen](/de/guides/madrid/prado-reina-sofia-thyssen-vergleich) genauer ein.
 
 Wenn du mit Nullbudget reist und keine andere Wahl hast, komm 30 Minuten vor der kostenlosen Stunde, um einen Platz in der Schlange zu bekommen.
 
@@ -175,7 +175,7 @@ Mit Anspruch spazieren zu gehen ist die kostenlose Aktivität schlechthin. Was s
 
 ## Typische Fehler beim kostenlosen Madrid-Besuch
 
-> **⚠️ Hinweis:** Das sind die Fehler, die sich jede Woche unter denen wiederholen, die mit kostenlosem Plan kommen. Lest sie, bevor ihr euer Programm zusammenstellt.
+> **Hinweis:** Das sind die Fehler, die sich jede Woche unter denen wiederholen, die mit kostenlosem Plan kommen. Lest sie, bevor ihr euer Programm zusammenstellt.
 
 **1. In den Prado nur zur kostenlosen Uhrzeit gehen, ohne zu wissen, was einen erwartet.** Schon oben erwähnt. Der Prado um 18:30 Uhr mit Schulklassen ist eine andere Erfahrung als der Prado um 10:00 Uhr. Wenn du nur einmal im Leben herkommst, überlege dir zu zahlen.
 

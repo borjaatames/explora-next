@@ -99,7 +99,7 @@ Se resti a dormire, la zona migliore è il **centro storico** (intorno alla Catt
 
 La cucina gaditana è marinara e fritta. L'essenziale: **pescaíto frito** (pesce fritto), **tortillitas de camarones** (frittelle di gamberetti), **cazón en adobo** (palombo marinato) e, in stagione, il **tonno rosso di almadraba** di Barbate e Zahara. Il posto migliore per tutto questo è il quartiere della **Viña** (la culla del Carnevale) e il **Mercato Centrale**, dove compri il pesce e te lo friggono sul momento. Da bere, una **manzanilla** di Sanlúcar ben fredda o un **fino** di Jerez.
 
-> **⚠️ Attenzione:** evita i dehors turistici proprio di fronte alla Cattedrale. Cammina verso la Viña o entra in una friggitoria del mercato e mangerai il doppio meglio a metà prezzo.
+> **Attenzione:** evita i dehors turistici proprio di fronte alla Cattedrale. Cammina verso la Viña o entra in una friggitoria del mercato e mangerai il doppio meglio a metà prezzo.
 
 ## Cosa non ti consigliamo
 
@@ -110,7 +110,7 @@ La cucina gaditana è marinara e fritta. L'essenziale: **pescaíto frito** (pesc
 
 ## Errori comuni dei visitatori
 
-> **⚠️ Attenzione:** gli scivoloni che vediamo più spesso.
+> **Attenzione:** gli scivoloni che vediamo più spesso.
 
 1. **Restare solo nella parte nuova e alla spiaggia della Victoria.** L'anima di Cadice è nel centro storico.
 2. **Non salire su nessuna torre.** La camera oscura della Tavira cambia il modo di vedere la città.

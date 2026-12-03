@@ -146,7 +146,7 @@ Mindestens 1,5 Stunden für einen schnellen Rundgang. Angemessen sind 2–3 Stun
 - Kostenlos: montags 12:00–16:00 Uhr (Dauerausstellung, Sponsoring durch MasterCard) und samstags 21:00–23:00 Uhr (Noches Thyssen mit Uber)
 - **Montags geschlossen, außer während der kostenlosen Uhrzeit**
 
-> **⚠️ Hinweis:** Viele verwechseln die Schließtage. Der Prado öffnet täglich, der Thyssen hat montags eingeschränkte Öffnungszeiten. Prüfe das immer vor der Planung.
+> **Hinweis:** Viele verwechseln die Schließtage. Der Prado öffnet täglich, der Thyssen hat montags eingeschränkte Öffnungszeiten. Prüfe das immer vor der Planung.
 
 ### Für wen es ist
 
@@ -213,7 +213,7 @@ Tag 1: Prado (3 Std., Vormittag) und am Nachmittag etwas ohne Museum. Tag 2: Thy
 
 ## Typische Fehler bei der Museumsplanung in Madrid
 
-> **⚠️ Hinweis:** Diese Fehler machen aus einem kulturellen Tag einen erschöpfenden und frustrierenden. Lies sie, bevor du Tickets kaufst.
+> **Hinweis:** Diese Fehler machen aus einem kulturellen Tag einen erschöpfenden und frustrierenden. Lies sie, bevor du Tickets kaufst.
 
 **1. Den Abono Paseo del Arte ohne Nachzudenken kaufen.** Der Kombi-Pass bündelt alle 3 Museen für **32,80 €** (20 % Rabatt gegenüber Einzeltickets). Klingt gut, aber wenn du eigentlich nicht in den Reina Sofía gehen wolltest, sparst du nicht viel und zwingst dich nur hinein, um den Pass auszunutzen. Lohnt sich nur, wenn du **wirklich** alle drei sehen wirst.
 

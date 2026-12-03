@@ -99,7 +99,7 @@ Ehrliche Hinweise zum kostenlosen Zeitfenster:
 
 ### Online-Reservierung — unverzichtbar
 
-> **⚠️ Hinweis:** Kauf das Ticket im Voraus online. Die Schlange an der Kasse kann in der Hochsaison (März-Oktober) **über 2 Stunden** dauern. Offizielle Website: `alcazarsevilla.org`. Vorsicht bei Seiten, die offiziell wirken, aber Wiederverkäufer mit Aufschlag sind.
+> **Hinweis:** Kauf das Ticket im Voraus online. Die Schlange an der Kasse kann in der Hochsaison (März-Oktober) **über 2 Stunden** dauern. Offizielle Website: `alcazarsevilla.org`. Vorsicht bei Seiten, die offiziell wirken, aber Wiederverkäufer mit Aufschlag sind.
 
 **Maximales Kontingent**: 750 Personen zur regulären Öffnungszeit. **Buche 1-2 Wochen im Voraus**, wenn du im Frühling oder Sommer reist.
 
@@ -185,7 +185,7 @@ María de Padilla war **die Geliebte (manche sagen heimliche Ehefrau)** von Pedr
 
 **Pabellón de Carlos V** (1543): manieristisches Juwel am Rand der Gärten. **Frei umherlaufende Pfauen** im Sommer.
 
-> **⚠️ Hinweis:** Wenn du die Gärten auslässt, hast du die Hälfte des Alcázars verpasst. Reserviere mindestens 45 Minuten dafür.
+> **Hinweis:** Wenn du die Gärten auslässt, hast du die Hälfte des Alcázars verpasst. Reserviere mindestens 45 Minuten dafür.
 
 ## Lohnt sich der Cuarto Real Alto?
 
@@ -195,15 +195,15 @@ María de Padilla war **die Geliebte (manche sagen heimliche Ehefrau)** von Pedr
 
 **Dafür:**
 
-- ✅ Du betrittst Räume, **die die Königsfamilie bei ihren Sevilla-Besuchen weiterhin nutzt**
-- ✅ Geführter Besuch mit Erklärung
-- ✅ Dekoration aus dem 19. Jahrhundert, Mobiliar, königliche Schlafzimmer
+- Du betrittst Räume, **die die Königsfamilie bei ihren Sevilla-Besuchen weiterhin nutzt**
+- Geführter Besuch mit Erklärung
+- Dekoration aus dem 19. Jahrhundert, Mobiliar, königliche Schlafzimmer
 
 **Dagegen:**
 
-- ❌ Nur **25 Minuten**
-- ❌ In geschlossenen Gruppen mit festem Zeitplan
-- ❌ **Du siehst nicht den ganzen Alcázar**: es kommen 25 Minuten zum Rundgang hinzu, aber ohne zusätzliche Zeit für die Gärten
+- Nur **25 Minuten**
+- In geschlossenen Gruppen mit festem Zeitplan
+- **Du siehst nicht den ganzen Alcázar**: es kommen 25 Minuten zum Rundgang hinzu, aber ohne zusätzliche Zeit für die Gärten
 
 ⭐ **Meine ehrliche Empfehlung**:
 
@@ -253,7 +253,7 @@ Der Alcázar diente als Drehort für **Game of Thrones** (die Wassergärten von 
 
 **Geführte Tour mit offiziellem Guide**: sehr empfehlenswert, weil der historische Kontext den Besuch komplett verändert. Es gibt Touren ab 36 € (in manchen Fällen inklusive Eintritt + Kathedrale + Giralda).
 
-> **⚠️ Hinweis:** Verwechsle sie nicht mit Free Tours. Free Tours betreten das Monument nicht, sie drehen nur Runden auf der Plaza del Triunfo davor.
+> **Hinweis:** Verwechsle sie nicht mit Free Tours. Free Tours betreten das Monument nicht, sie drehen nur Runden auf der Plaza del Triunfo davor.
 
 ## Wie viel Zeit einplanen?
 

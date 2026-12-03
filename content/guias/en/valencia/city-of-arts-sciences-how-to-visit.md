@@ -109,7 +109,7 @@ The golden rule: **you don't need to go into everything**. The architectural ens
 
 ## Common mistakes
 
-> **⚠️ Warning:** the slip-ups we see most.
+> **Warning:** the slip-ups we see most.
 
 1. **Not booking the Oceanogràfic in high season.** It sells out; the box-office queues are long.
 2. **Allowing too little time.** Many people book two hours and leave feeling they didn't really see it.

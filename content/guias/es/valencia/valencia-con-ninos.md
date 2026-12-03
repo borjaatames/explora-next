@@ -106,7 +106,7 @@ La clave con niños en Valencia es no intentar verlo todo. El casco histórico s
 
 Valencia es muy *family-friendly*: casi todo el arroz y el tapeo va bien con peques. Para comer arroz sin esperas eternas, **reserva** y ve pronto (14:00). En la playa, los restaurantes de arroces de la Malvarrosa tienen espacio. Para merendar, **horchata con fartons**, que entra sola.
 
-> **⚠️ Aviso:** el arroz es plato de mediodía y tarda en hacerse (30-40 min). Con niños con hambre, pide unas tapas para empezar mientras llega la paella, o reserva con antelación.
+> **Aviso:** el arroz es plato de mediodía y tarda en hacerse (30-40 min). Con niños con hambre, pide unas tapas para empezar mientras llega la paella, o reserva con antelación.
 
 ## Lo que NO recomendamos con niños
 
@@ -117,7 +117,7 @@ Valencia es muy *family-friendly*: casi todo el arroz y el tapeo va bien con peq
 
 ## Errores típicos
 
-> **⚠️ Aviso:** los fallos que más vemos en familia.
+> **Aviso:** los fallos que más vemos en familia.
 
 1. **No reservar el Oceanogràfic en temporada.** Se agota y se hacen colas largas.
 2. **Ir sin bici al Turia.** Es la forma más cómoda y divertida de unir centro, Ciudad de las Artes y playa.

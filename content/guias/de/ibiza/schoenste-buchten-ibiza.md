@@ -103,7 +103,7 @@ Die Insel ist klein: Im **Südwesten** liegen die fotogensten Buchten und die So
 
 ## Typische Fehler
 
-> **⚠️ Hinweis:** die Fehler, die wir am häufigsten sehen.
+> **Hinweis:** die Fehler, die wir am häufigsten sehen.
 
 1. **Nicht früh aufstehen.** Nur so findest du an den angesagten Buchten einen Parkplatz.
 2. **In den Beach Clubs der Cala Jondal oder von Ses Salines nicht reservieren**: hoher Mindestverzehr.

@@ -94,7 +94,7 @@ A una hora, los viñedos de la **Rioja Alavesa**: pueblos medievales amurallados
 
 ## Errores típicos
 
-> **⚠️ Aviso:** los fallos que más vemos.
+> **Aviso:** los fallos que más vemos.
 
 1. **No reservar la visita a bodegas** en la Rioja Alavesa.
 2. **Ver Mundaka sin Bermeo ni Gernika.** Están cerca y juntos son mejor plan.

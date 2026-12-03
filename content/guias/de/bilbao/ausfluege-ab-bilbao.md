@@ -97,7 +97,7 @@ Eine Stunde entfernt liegen die Weinberge der **Rioja Alavesa**: ummauerte mitte
 
 ## Typische Fehler
 
-> **⚠️ Hinweis:** die Fehler, die wir am häufigsten sehen.
+> **Hinweis:** die Fehler, die wir am häufigsten sehen.
 
 1. **Den Besuch im Weingut nicht reservieren**, vor allem in der Rioja Alavesa.
 2. **Mundaka ohne Bermeo und Gernika besuchen.** Sie liegen nah beieinander und sind zusammen der bessere Plan.

@@ -101,7 +101,7 @@ Es sind 25-30 Minuten zu Fuß vom Zentrum durch den **Turia-Garten** (ein wunder
 
 ## Typische Fehler
 
-> **⚠️ Hinweis:** Die Fehler, die wir am häufigsten sehen.
+> **Hinweis:** Die Fehler, die wir am häufigsten sehen.
 
 1. **Das Oceanogràfic in der Hochsaison nicht reservieren.** Es ist schnell ausverkauft; die Schlangen an der Kasse sind lang.
 2. **Zu wenig Zeit einplanen.** Viele reservieren zwei Stunden und gehen mit dem Gefühl, nichts richtig gesehen zu haben.

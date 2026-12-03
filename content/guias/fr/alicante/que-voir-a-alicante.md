@@ -113,7 +113,7 @@ La base la plus pratique est le **centre** (autour de l'Explanada, de la vieille
 
 Alicante est une terre de riz, et pas seulement de paella : goûtez l'**arroz a banda** (au fumet de poisson), l'**arroz del senyoret** (tout déjà décortiqué), le **caldoso** bien juteux et le riz sec avec sa croûte. Ajoutez les **salazones** (poissons salés et séchés comme la mojama et les œufs de poisson), la **coca** (une galette) et, tout près, le **turrón de Jijona**, le nougat local. Côté boissons, des vins locaux et de l'horchata en été.
 
-> **⚠️ Attention :** évitez les restaurants de riz du front de port avec des photos sur la carte. Avancez d'une ou deux rues vers la vieille ville ou demandez les adresses de toujours, et vous mangerez un vrai riz.
+> **Attention :** évitez les restaurants de riz du front de port avec des photos sur la carte. Avancez d'une ou deux rues vers la vieille ville ou demandez les adresses de toujours, et vous mangerez un vrai riz.
 
 ## Ce que nous ne recommandons pas
 
@@ -124,7 +124,7 @@ Alicante est une terre de riz, et pas seulement de paella : goûtez l'**arroz a 
 
 ## Erreurs fréquentes des visiteurs
 
-> **⚠️ Attention :** les faux pas que nous voyons le plus.
+> **Attention :** les faux pas que nous voyons le plus.
 
 1. **Faire l'impasse sur Tabarca.** C'est ce qui distingue Alicante des autres villes balnéaires.
 2. **Ne pas utiliser le TRAM.** Il relie le centre, les plages et la Costa Blanca sans voiture.

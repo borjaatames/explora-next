@@ -100,7 +100,7 @@ Non vanno tutte bene per la stessa cosa: alcune sono lunghe e adatte alle famigl
 
 ## Errori tipici
 
-> **⚠️ Attenzione:** le sviste che vediamo più spesso.
+> **Attenzione:** le sviste che vediamo più spesso.
 
 1. **Non alzarsi presto.** È l'unico modo per parcheggiare nelle calette alla moda.
 2. **Dimenticare le scarpette da scoglio.** Alcune calette hanno rocce o ciottoli.

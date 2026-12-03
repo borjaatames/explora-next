@@ -97,7 +97,7 @@ Am praktischsten ist die **Part Alta** oder die Gegend um die Rambla Nova: alles
 
 Die Küche Tarragonas verbindet Meer und Feld. Unverzichtbar: **Fisch und Meeresfrüchte aus dem Serrallo** (dem Fischerviertel am Hafen), der **Suquet de peix** (Fischeintopf), die Reisgerichte und, als Star-Saucen, der **Romesco** und der **Xató**. Im Winter sind **Calçots** mit Romesco ein Ritual in der Umgebung. Zum Trinken: Weine aus dem **Priorat** und dem **Montsant**, zu den besten Spaniens zählend.
 
-> **⚠️ Hinweis:** Vermeide die touristischsten Terrassen der Rambla Nova zur Stoßzeit. Geh hinunter zum Serrallo oder in die Part Alta, dort isst du besser für weniger Geld.
+> **Hinweis:** Vermeide die touristischsten Terrassen der Rambla Nova zur Stoßzeit. Geh hinunter zum Serrallo oder in die Part Alta, dort isst du besser für weniger Geld.
 
 ## Was wir NICHT empfehlen
 
@@ -108,7 +108,7 @@ Die Küche Tarragonas verbindet Meer und Feld. Unverzichtbar: **Fisch und Meeres
 
 ## Typische Fehler der Besucher
 
-> **⚠️ Hinweis:** die Fehler, die wir am häufigsten sehen.
+> **Hinweis:** die Fehler, die wir am häufigsten sehen.
 
 1. **Das Kombiticket für die römischen Monumente nicht kaufen.** Es ist deutlich günstiger, als einzeln zu bezahlen.
 2. **Tarragona mit Salou verwechseln.** Es sind unterschiedliche Erlebnisse; gib jedem seinen Platz.

@@ -106,7 +106,7 @@ Cuisine de montagne : **frit, tumbet, arròs brut** et, côté Sóller, les **or
 
 ## Erreurs fréquentes
 
-> **⚠️ Attention :** les faux pas que nous voyons le plus souvent.
+> **Attention :** les faux pas que nous voyons le plus souvent.
 
 1. **Réserver la voiture tard en été.** Indispensable pour la sierra ; les voitures s'épuisent.
 2. **Mal calculer les temps.** On avance lentement dans la Tramuntana ; ne prévoyez pas trop d'arrêts.

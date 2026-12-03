@@ -113,7 +113,7 @@ The handiest base is the **centre** (around the Explanada, the old town and the 
 
 Alicante is rice country, and not just paella: try the **arroz a banda** (with fish stock), the **arroz del senyoret** (everything pre-peeled), the soupy **caldoso** and the dry one with a crust. Add the **salazones** (cured fish like mojama and roe), the **coca** flatbread and, from nearby, the **turrón de Jijona** nougat. To drink, local wines and horchata in summer.
 
-> **⚠️ Warning:** avoid the rice restaurants on the port front with photos on the menu. Step one or two streets towards the old town or ask for the long-standing ones, and you'll get real rice.
+> **Warning:** avoid the rice restaurants on the port front with photos on the menu. Step one or two streets towards the old town or ask for the long-standing ones, and you'll get real rice.
 
 ## What we don't recommend
 
@@ -124,7 +124,7 @@ Alicante is rice country, and not just paella: try the **arroz a banda** (with f
 
 ## Common visitor mistakes
 
-> **⚠️ Warning:** the slip-ups we see most.
+> **Warning:** the slip-ups we see most.
 
 1. **Skipping Tabarca.** It's what sets Alicante apart from other beach cities.
 2. **Not using the TRAM.** It links the centre, the beaches and the Costa Blanca without a car.

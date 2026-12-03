@@ -101,7 +101,7 @@ Au nord, la **ville fortifiée d'Alcúdia** (avec la romaine Pollentia juste à 
 
 La cuisine majorquine est à la fois paysanne et marine. L'essentiel : l'**ensaïmada** (la viennoiserie en spirale, aussi en version salée à la sobrasada), la **sobrasada** (saucisse de porc séchée au paprika), le **pa amb oli**, le **tumbet** (légumes au four), le **frit mallorquí** et l'**arròs brut**. Côté boissons, les vins de **Binissalem** et la liqueur d'herbes majorquine en digestif.
 
-> **⚠️ Attention :** les fronts de mer des zones touristiques de la baie sont remplis de restaurants à la carte internationale. Cherchez les *cellers* et les restaurants de village dans l'intérieur (Sineu, Algaida) pour manger une vraie cuisine majorquine.
+> **Attention :** les fronts de mer des zones touristiques de la baie sont remplis de restaurants à la carte internationale. Cherchez les *cellers* et les restaurants de village dans l'intérieur (Sineu, Algaida) pour manger une vraie cuisine majorquine.
 
 ## Ce que nous ne recommandons pas
 
@@ -112,7 +112,7 @@ La cuisine majorquine est à la fois paysanne et marine. L'essentiel : l'**ensa�
 
 ## Erreurs fréquentes des visiteurs
 
-> **⚠️ Attention :** les faux pas que nous voyons le plus.
+> **Attention :** les faux pas que nous voyons le plus.
 
 1. **Réserver la voiture tard en été.** Il n'y en a plus et les prix s'envolent.
 2. **Vouloir tout voir en deux jours.** L'île est grande ; choisissez des zones.

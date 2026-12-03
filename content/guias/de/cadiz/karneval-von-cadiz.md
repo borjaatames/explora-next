@@ -42,7 +42,7 @@ Das Wichtigste: Es gibt **zwei Karnevale**, die du verstehen solltest. Den **off
 
 Der Karneval findet im **Februar oder Anfang März** statt und dauert etwa zwei Wochen; **2027 geht er von Donnerstag, 4., bis Sonntag, 14. Februar**, mit dem **Finale des Falla-Wettbewerbs am Freitag, 5. Februar**. Er hat **zwei große Wochenenden**. Das erste ist meist das vollste. Vorher, im Januar und Februar, läuft der Wettbewerb im Theater.
 
-> **⚠️ Hinweis:** Die Unterkünfte sind **Monate im Voraus** ausgebucht, und die Preise vervielfachen sich. Wenn du den Karneval erleben willst, buche, sobald die Termine feststehen; viele pendeln wegen des Bettenmangels von Jerez oder El Puerto aus.
+> **Hinweis:** Die Unterkünfte sind **Monate im Voraus** ausgebucht, und die Preise vervielfachen sich. Wenn du den Karneval erleben willst, buche, sobald die Termine feststehen; viele pendeln wegen des Bettenmangels von Jerez oder El Puerto aus.
 
 ## Der Falla-Wettbewerb (der offizielle Karneval)
 

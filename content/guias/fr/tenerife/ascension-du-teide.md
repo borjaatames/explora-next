@@ -84,7 +84,7 @@ En haut, votre billet de téléphérique donne accès à deux courts sentiers :
 - **Belvédère de La Fortaleza** (664 m, environ 25 minutes) : vue sur le nord de l'île et la vallée de La Orotava.
 - **Belvédère du Pico Viejo** (781 m, environ 30 minutes) : le cratère voisin et, au loin, La Gomera, La Palma et El Hierro.
 
-> **⚠️ Attention :** le téléphérique ferme en cas de vent fort ou de verglas, surtout en hiver. Les chaussures fermées sont obligatoires : ni sandales ni talons.
+> **Attention :** le téléphérique ferme en cas de vent fort ou de verglas, surtout en hiver. Les chaussures fermées sont obligatoires : ni sandales ni talons.
 
 [actividad: teide-cable-car-tour-transfer]
 

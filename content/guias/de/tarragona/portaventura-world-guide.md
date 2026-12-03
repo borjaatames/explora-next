@@ -95,7 +95,7 @@ Der Bereich **SésamoAventura** ist für die Kleinsten gedacht, mit sanften Fahr
 
 ## Typische Fehler
 
-> **⚠️ Hinweis:** die Fehler, die wir am häufigsten sehen.
+> **Hinweis:** die Fehler, die wir am häufigsten sehen.
 
 1. **An der Kasse kaufen.** Online umgehst du die Schlange am Eingang und sicherst dir das Datum.
 2. **Zu spät kommen.** Die erste Stunde hat die kürzesten Schlangen.

@@ -95,7 +95,7 @@ Les **pintxos** de la vieille ville sont pratiques pour grignoter sans attendre 
 
 ## Erreurs fréquentes
 
-> **⚠️ Attention :** les faux pas que nous voyons le plus chez les familles.
+> **Attention :** les faux pas que nous voyons le plus chez les familles.
 
 1. **Ne pas prendre le métro pour aller à la plage.** C'est le moyen le plus simple de combiner ville et côte.
 2. **Oublier l'imperméable.** Il pleut souvent toute l'année.

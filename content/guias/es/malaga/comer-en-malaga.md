@@ -57,7 +57,7 @@ El **vino dulce de Málaga** (moscatel o Pedro Ximénez) es la seña de identida
 | Calle Carretería / Soho | Tabernas y cocina de mercado |
 | Centro (lejos de Larios) | Bodegas históricas de vino dulce |
 
-> **⚠️ Aviso:** desconfía de las terrazas con menú plastificado en varios idiomas y captadores justo frente a la Catedral o en calle Larios: precios turísticos y calidad media. Camina dos o tres calles hacia Carretería, el Soho o el mercado y cambia todo.
+> **Aviso:** desconfía de las terrazas con menú plastificado en varios idiomas y captadores justo frente a la Catedral o en calle Larios: precios turísticos y calidad media. Camina dos o tres calles hacia Carretería, el Soho o el mercado y cambia todo.
 
 ## Lo práctico: horarios, precios y cómo llegar
 

@@ -79,7 +79,7 @@ Das sind die Preise des Patronato de la Alhambra gemäß der Verordnung vom 17. 
 | Dobla de Oro General | 30,48 € | Komplette Alhambra + andalusische Monumente im Albaicín |
 | Dobla de Oro Nacht | 23,06 € | Nachtbesichtigung Nasriden + andalusische Monumente |
 
-> **⚠️ Hinweis:** Die überwiegende Mehrheit sollte das **Alhambra General (22,27 €)** kaufen. Die anderen Optionen ergeben in konkreten Fällen Sinn: die Nachtbesichtigung Nasriden, wenn die Tagesbesichtigung ausgebucht ist oder wenn du im Sommer reist und der Hitze entgehen willst; die Dobla de Oro, wenn du mehrere Tage bleibst und auch die arabischen Häuser im Albaicín sehen willst (Bañuelo, Casa Horno de Oro, Dar al-Horra, Corral del Carbón).
+> **Hinweis:** Die überwiegende Mehrheit sollte das **Alhambra General (22,27 €)** kaufen. Die anderen Optionen ergeben in konkreten Fällen Sinn: die Nachtbesichtigung Nasriden, wenn die Tagesbesichtigung ausgebucht ist oder wenn du im Sommer reist und der Hitze entgehen willst; die Dobla de Oro, wenn du mehrere Tage bleibst und auch die arabischen Häuser im Albaicín sehen willst (Bañuelo, Casa Horno de Oro, Dar al-Horra, Corral del Carbón).
 
 **Verfügbare Ermäßigungen**, die den Preis senken: EU-Rentner über 65 Jahre, Jugendausweis und Behinderung ≥ 33 % (Nachweis an der Kasse Pflicht). Kinder unter 12 Jahren zahlen nichts, brauchen aber **ein personalisiertes Ticket** — dieses wird beim gleichen Kauf ausgestellt. Kommt ein Kind ohne Ticket an, kommt es nicht hinein, auch wenn der Eintritt kostenlos wäre.
 
@@ -94,7 +94,7 @@ Die Alhambra **hat keinen kostenlosen Eintrittstag** wie andere Monumente. Die e
 - **Akkreditiertes Lehrpersonal**.
 - **Vereinzelte kostenlose Tage**: Das Patronato gibt jährlich einige Tage frei (Internationaler Tag der Denkmäler etc.). Sehr begrenzte Kapazität, man muss aufmerksam bleiben.
 
-> **⚠️ Hinweis:** Webseiten, die "kostenlosen Eintritt zur Alhambra mittwochs" oder Ähnliches versprechen, sind falsch oder veraltet. **Es gibt keinen wiederkehrenden kostenlosen Tag.**
+> **Hinweis:** Webseiten, die "kostenlosen Eintritt zur Alhambra mittwochs" oder Ähnliches versprechen, sind falsch oder veraltet. **Es gibt keinen wiederkehrenden kostenlosen Tag.**
 
 ## Wann man buchen sollte
 
@@ -109,7 +109,7 @@ Das ist der wichtigste Teil dieses gesamten Guides, und hier scheitern die meist
 | Gleiche Woche | Fast unmöglich. Nur Stornierungen |
 | Am Tag selbst an der Kasse | Nur in der Nebensaison: Die Kasse verkauft zeitgleich mit der Website und hat kein eigenes Kontingent |
 
-> **⚠️ Hinweis:** In der Karwoche, an den Maifeiertagen, im Juli–August und zu Weihnachten sind die Tickets **Wochen bis Monate vorher** ausverkauft. Reist du an diesen Terminen, buche 2–3 Monate vorher oder sobald deine Daten feststehen.
+> **Hinweis:** In der Karwoche, an den Maifeiertagen, im Juli–August und zu Weihnachten sind die Tickets **Wochen bis Monate vorher** ausverkauft. Reist du an diesen Terminen, buche 2–3 Monate vorher oder sobald deine Daten feststehen.
 
 **Kaufe nur auf der offiziellen Seite:** `tickets.alhambra-patronato.es`. Punkt. Jede andere Seite berechnet Kommission und verkauft in vielen Fällen falsche oder doppelt vergebene Tickets. Die offizielle Seite läuft nicht perfekt (sie ist langsam, manchmal gibt es Fehler beim Bezahlen), aber sie ist die einzige sichere. Schlägt der Kauf fehl, versuche es einige Minuten später erneut, statt bei Google anderswo zu suchen.
 
@@ -123,7 +123,7 @@ Das passiert jede Woche. Hier sind die **3 echten Alternativen**, in Reihenfolge
 
 **3. An der Kasse fragen.** Die Kasse verkauft zeitgleich mit der Website und hat **kein eigenes Kontingent**: Ist online alles weg, ist es auch dort weg. In der Nebensaison gibt es oft an beiden noch Tickets.
 
-> **⚠️ Hinweis:** Was du **NICHT** tun solltest, ist von nicht-offiziellen Seiten zu kaufen, die "Last-Minute-Tickets Alhambra 22,27 €" versprechen. Zeigt die offizielle Seite "ausgebucht" und eine andere bietet dasselbe Ticket zum selben Preis an, handelt es sich um einen Wiederverkäufer oder Betrug.
+> **Hinweis:** Was du **NICHT** tun solltest, ist von nicht-offiziellen Seiten zu kaufen, die "Last-Minute-Tickets Alhambra 22,27 €" versprechen. Zeigt die offizielle Seite "ausgebucht" und eine andere bietet dasselbe Ticket zum selben Preis an, handelt es sich um einen Wiederverkäufer oder Betrug.
 
 [actividad: alhambra-entrada-general]
 
@@ -157,7 +157,7 @@ Auf deinem Ticket steht eine **konkrete Uhrzeit für die Nasridenpaläste** — 
 - **Nach dieser halben Stunde kommst du nicht mehr hinein.** Keine Rückerstattung, keine Diskussion, keine zweite Chance.
 - **Für die anderen Bereiche** (Alcazaba, Generalife, Karl V.) kannst du jederzeit innerhalb der allgemeinen Öffnungszeiten hinein.
 
-> **⚠️ Hinweis:** Plane **30–45 Minuten** vom Haupteingang bis zu den Nasridenpalästen ein. Es ist ein langer Fußweg, besonders wenn du durch das Haupttor statt über den Generalife hineingehst. Ist dein Zeitfenster 10 Uhr, betritt das Gelände spätestens um 9 Uhr.
+> **Hinweis:** Plane **30–45 Minuten** vom Haupteingang bis zu den Nasridenpalästen ein. Es ist ein langer Fußweg, besonders wenn du durch das Haupttor statt über den Generalife hineingehst. Ist dein Zeitfenster 10 Uhr, betritt das Gelände spätestens um 9 Uhr.
 
 ## Empfohlener Besichtigungsplan
 

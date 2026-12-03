@@ -101,7 +101,7 @@ A hora y cuarto, el **Peñón de Gibraltar** (territorio británico) ofrece la s
 
 ## Errores típicos
 
-> **⚠️ Aviso:** los fallos que más vemos.
+> **Aviso:** los fallos que más vemos.
 
 1. **Subestimar la carretera de Ronda.** Hora y tres cuartos cada trayecto; sal pronto.
 2. **Hacer Gibraltar con prisa.** Entre frontera, Roca y monos, cuenta el día.

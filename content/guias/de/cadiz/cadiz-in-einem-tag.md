@@ -88,7 +88,7 @@ Wenn du übernachtest, ist die **Altstadt** die beste Wahl (rund um die Kathedra
 
 Die Küche von Cádiz ist maritim und frittiert. Unverzichtbar: der **pescaíto frito** (frittierter Fisch), die **tortillitas de camarones** (Garnelenküchlein), der **cazón en adobo** (marinierter Hundshai) und, in der Saison, der **Roter Thunfisch aus der Almadraba** von Barbate und Zahara. Der beste Ort dafür ist das Viertel **La Viña** (die Wiege des Karnevals) und der **Zentralmarkt**, wo man den Fisch kauft und ihn direkt vor Ort frittieren lässt. Zum Trinken eine gut gekühlte **Manzanilla** aus Sanlúcar oder ein **Fino** aus Jerez.
 
-> **⚠️ Hinweis:** meide die touristischen Terrassen direkt gegenüber der Kathedrale. Geh Richtung La Viña oder in eine Frittierbude auf dem Markt und du isst doppelt so gut für die Hälfte des Preises.
+> **Hinweis:** meide die touristischen Terrassen direkt gegenüber der Kathedrale. Geh Richtung La Viña oder in eine Frittierbude auf dem Markt und du isst doppelt so gut für die Hälfte des Preises.
 
 ## Was wir NICHT empfehlen
 
@@ -99,7 +99,7 @@ Die Küche von Cádiz ist maritim und frittiert. Unverzichtbar: der **pescaíto 
 
 ## Typische Besucherfehler
 
-> **⚠️ Hinweis:** die Fehler, die wir am häufigsten sehen.
+> **Hinweis:** die Fehler, die wir am häufigsten sehen.
 
 1. **Nur in der Neustadt und am Strand La Victoria bleiben.** Die Seele von Cádiz liegt in der Altstadt.
 2. **Auf keinen Turm steigen.** Die Camera obscura der Torre Tavira verändert die Sicht auf die Stadt.

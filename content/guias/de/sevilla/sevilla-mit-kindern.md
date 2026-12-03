@@ -68,9 +68,9 @@ Aber es gibt drei Realitäten, die du akzeptieren musst, bevor du den Koffer pac
 | Oktober-November | Empfehlenswert | Milde Temperaturen, weniger Tourismus, niedrigere Preise |
 | Dezember-Februar | Für einiges gut | Relativ kühl (10-15 °C), aber **Isla Mágica von November bis März geschlossen** |
 
-> **⚠️ Hinweis:** In der Semana Santa und der Feria de Abril ist Sevilla spektakulär, aber mit kleinen Kindern kann es stressig werden. Viele Menschen, gesperrte Straßen, doppelt so teure Hotels, eingeschränkter Zugang zu wichtigen Zonen. Wenn es nicht aus familiären Gründen ist, meide es mit Kindern unter 8 Jahren.
+> **Hinweis:** In der Semana Santa und der Feria de Abril ist Sevilla spektakulär, aber mit kleinen Kindern kann es stressig werden. Viele Menschen, gesperrte Straßen, doppelt so teure Hotels, eingeschränkter Zugang zu wichtigen Zonen. Wenn es nicht aus familiären Gründen ist, meide es mit Kindern unter 8 Jahren.
 
-> **⚠️ Hinweis:** Wenn du im August mit Kindern kommst, geh davon aus, dass der Plan **Wasser, Wasser und noch mehr Wasser** heißt. Agua Mágica geöffnet, Aquarium geöffnet, Hotel mit Pool ein Muss. Der Rest ist optional.
+> **Hinweis:** Wenn du im August mit Kindern kommst, geh davon aus, dass der Plan **Wasser, Wasser und noch mehr Wasser** heißt. Agua Mágica geöffnet, Aquarium geöffnet, Hotel mit Pool ein Muss. Der Rest ist optional.
 
 ## Das ehrliche Ranking: was sich mit Kindern lohnt
 
@@ -109,7 +109,7 @@ Warum es begeistert:
 - **Der Kinohaken**: der Patio de las Doncellas und die Bäder der Doña María de Padilla erscheinen als **Palast von Dorne in Game of Thrones** (Staffeln 5 und 6). Kinder ab 10 Jahren flippen aus.
 - **Die Galería de los Grutescos** (die erhöhte Mauer der Gärten) ist ideal für Kinder: man kann darüber wie auf einer Festungsmauer laufen.
 
-> **⚠️ Hinweis:** Kauf unbedingt online. Die Schlange an der Kasse kann in der Saison bis zu 90 Minuten dauern. Die offizielle Website ist **alcazarsevilla.org** (Vorsicht vor Nachahmerseiten, die eine Provision berechnen).
+> **Hinweis:** Kauf unbedingt online. Die Schlange an der Kasse kann in der Saison bis zu 90 Minuten dauern. Die offizielle Website ist **alcazarsevilla.org** (Vorsicht vor Nachahmerseiten, die eine Provision berechnen).
 
 > **Tipp mit kleinen Kindern (4-6):** gib ihnen den Plan und mach eine Schatzsuche daraus. "Finde den Teich mit dem goldenen Gott", "finde das Labyrinth", "zähl die Pfauen".
 
@@ -163,7 +163,7 @@ Der Plan mit Kindern:
 - **Mercado de Triana**: überdacht, kühl im Sommer, voller Stände. Gut, um Kindern lebende Meeresfrüchte, aufgehängten Schinken, Gewürze zu zeigen. Kostenloser Eintritt.
 - **Centro Cerámica Triana** (Calle Callao, 16): kleines Museum mit sichtbaren alten Öfen. 2,10 € Erwachsene, **kostenlos unter 16 Jahren**. Genau eine halbe Stunde. Gute Dosis für neugierige Kinder.
 
-> **⚠️ Hinweis:** Iss nicht in der Calle Betis nur wegen der Aussicht. Es gibt 3-4 gute Orte und 15 Touristenfallen mit Sangria im Krug und laminiertem Foto. Weiter unten sage ich dir, wo es sich lohnt.
+> **Hinweis:** Iss nicht in der Calle Betis nur wegen der Aussicht. Es gibt 3-4 gute Orte und 15 Touristenfallen mit Sangria im Krug und laminiertem Foto. Weiter unten sage ich dir, wo es sich lohnt.
 
 ### 6. Las Setas (Setas de la Encarnación) — optional, besser ab 10 Jahren
 
@@ -224,27 +224,27 @@ Das ist, was dir andere Guides nicht sagen. Sevilla hat viel zu sehen, und mit K
 
 ### Die gesamte Kathedrale (mit Kindern unter 10)
 
-❌ Die Giralda ja, die gesamte Kathedrale nein. Sie ist riesig, kalt, dunkel, voller barocker Kapellen und ein Kolumbusgrab, das **Kindern nichts sagt**, weil sie weder wissen, wer das ist, noch weil es hoch angebracht ist. **45 Minuten drinnen, und alle wollen raus.** Wenn die Älteren hineinwollen, teilt euch auf: einer mit den Kleinen draußen (im Patio de los Naranjos gibt es Schatten und Hühner) und einer 30 Minuten drinnen.
+Die Giralda ja, die gesamte Kathedrale nein. Sie ist riesig, kalt, dunkel, voller barocker Kapellen und ein Kolumbusgrab, das **Kindern nichts sagt**, weil sie weder wissen, wer das ist, noch weil es hoch angebracht ist. **45 Minuten drinnen, und alle wollen raus.** Wenn die Älteren hineinwollen, teilt euch auf: einer mit den Kleinen draußen (im Patio de los Naranjos gibt es Schatten und Hühner) und einer 30 Minuten drinnen.
 
 ### Das Archivo de Indias
 
-❌ Es ist wichtig, es ist Weltkulturerbe, es ist kostenlos. Und Kindern ist es **hoffnungslos langweilig**. Dokumente in Vitrinen und alte Landkarten. Ohne schlechtes Gewissen verzichtbar.
+Es ist wichtig, es ist Weltkulturerbe, es ist kostenlos. Und Kindern ist es **hoffnungslos langweilig**. Dokumente in Vitrinen und alte Landkarten. Ohne schlechtes Gewissen verzichtbar.
 
 ### Das Hospital de los Venerables und die Casa de Pilatos
 
-❌ Beide sind für Erwachsene mit Interesse an Kunst und Architektur wunderschön. Für Kinder: null. **Wenn du 3 Tage mit Kindern in Sevilla hast, geh nicht hinein.**
+Beide sind für Erwachsene mit Interesse an Kunst und Architektur wunderschön. Für Kinder: null. **Wenn du 3 Tage mit Kindern in Sevilla hast, geh nicht hinein.**
 
 ### Die "Ramblas von Sevilla" (Avenida de la Constitución zum Essen)
 
-❌ So heißt es nicht offiziell, aber es kommt aufs Gleiche heraus. Die ganze Straße gegenüber der Kathedrale ist voller Restaurants mit **Speisekarte in 6 Sprachen, laminiertem Foto und tiefgefrorener Paella für 18 €**. Nicht einmal einen Kaffee dort trinken. Die Qualität ist schlecht, und die Preise sind doppelt so hoch. Weiter unten sage ich dir, wo es sich lohnt.
+So heißt es nicht offiziell, aber es kommt aufs Gleiche heraus. Die ganze Straße gegenüber der Kathedrale ist voller Restaurants mit **Speisekarte in 6 Sprachen, laminiertem Foto und tiefgefrorener Paella für 18 €**. Nicht einmal einen Kaffee dort trinken. Die Qualität ist schlecht, und die Preise sind doppelt so hoch. Weiter unten sage ich dir, wo es sich lohnt.
 
 ### Flamenco-Tablaos im Zentrum für 40 € pro Person
 
-❌ Shows für Touristen mit Sangria im Krug. Wenn du mit größeren Kindern (10+) Flamenco willst, such **Casa de la Memoria** (Calle Cuna, 6) oder **La Carbonería** (Calle Levíes, 18, informellere Atmosphäre und kostenloser Eintritt gegen einen Verzehr) auf. Die touristischen Tablaos im Zentrum sind verzichtbar.
+Shows für Touristen mit Sangria im Krug. Wenn du mit größeren Kindern (10+) Flamenco willst, such **Casa de la Memoria** (Calle Cuna, 6) oder **La Carbonería** (Calle Levíes, 18, informellere Atmosphäre und kostenloser Eintritt gegen einen Verzehr) auf. Die touristischen Tablaos im Zentrum sind verzichtbar.
 
 ### Das Barrio de Santa Cruz um 14:00 Uhr mit Kindern
 
-❌ Das Viertel ist um 9:00 oder um 20:00 Uhr wunderschön. Um 14:00 Uhr mit senkrechter Sonne, engen Straßen und 200 Touristen pro Minute **hassen es die Kinder, und du auch**. Ersetze es durch einen frühen Besuch und leg mittags einen Pool oder das Aquarium ein.
+Das Viertel ist um 9:00 oder um 20:00 Uhr wunderschön. Um 14:00 Uhr mit senkrechter Sonne, engen Straßen und 200 Touristen pro Minute **hassen es die Kinder, und du auch**. Ersetze es durch einen frühen Besuch und leg mittags einen Pool oder das Aquarium ein.
 
 ## Wo man mit Kindern isst, ohne in Fallen zu tappen
 
@@ -274,7 +274,7 @@ Sevilla hat **Tapas-Bars, die Kinder problemlos akzeptieren**, und Restaurants, 
 
 - ⭐ **La Fiorentina** (Calle Zaragoza, 16, neben der Plaza Nueva). Das beste Eis im Zentrum. Eine Kugel ~3 €.
 - **Heladería Rayas** (mehrere Standorte, das Original in der Calle Almirante Apodaca). Historisch, traditionelleres Eis.
-- ⚠️ **Jede Eisdiele mit dem Schild "Italian gelato" und neonfarbenen Kugeln an der Avenida de la Constitución**: industrielles Eis zu Premium-Preisen. Verzichtbar.
+- **Jede Eisdiele mit dem Schild "Italian gelato" und neonfarbenen Kugeln an der Avenida de la Constitución**: industrielles Eis zu Premium-Preisen. Verzichtbar.
 
 ## Typische Fehler des Besuchers mit Kindern
 
@@ -322,7 +322,7 @@ Drei Viertel machen Sinn. Der Rest nicht.
 - **Arenal**: weniger touristisches Viertel, 5 Minuten zu Fuß vom Zentrum. Bestes Preis-Leistungs-Verhältnis für Familien. Nah am Fluss.
 - **Triana**: charmant, authentischer, 10 Minuten zu Fuß ins Zentrum. Für Aufenthalte von 3+ Nächten mit größeren Kindern.
 
-> **⚠️ Hinweis:** Meide die Zone Cartuja zum Übernachten, außer der Plan ist, mehrere Tage hintereinander Isla Mágica zu besuchen. Sie ist vom Zentrum abgeschnitten.
+> **Hinweis:** Meide die Zone Cartuja zum Übernachten, außer der Plan ist, mehrere Tage hintereinander Isla Mágica zu besuchen. Sie ist vom Zentrum abgeschnitten.
 
 ## In einem Satz
 

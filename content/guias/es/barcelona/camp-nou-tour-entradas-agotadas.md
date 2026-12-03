@@ -65,7 +65,7 @@ El estadio del Barça sigue en obras, y eso cambia lo que ves en el tour. Desde 
 ## 1. Qué incluye cada entrada
 
 - **Barça Immersive Tour (desde 28 €):** el museo interactivo, con audioguía en 14 idiomas; el **mirador de las obras**; la sala inmersiva 360º «Spotify Camp Nou Live»; y la exposición del proyecto Espai Barça. No incluye césped, vestuarios, sala de prensa ni túnel.
-- **Spotify Camp Nou Experience (desde 69 €):** visita guiada con vista panorámica del estadio y acceso a la primera grada, normalmente cerrada por las obras. Incluye el museo. Hay pases en catalán, castellano e inglés a las 10:00, 12:00 y 14:00, y el resto son en inglés. Hay que estar en el Acceso 15 15 minutos antes; si llegas tarde, pierdes la visita guiada pero puedes entrar al museo.
+- **Spotify Camp Nou Experience (desde 69 €):** visita guiada con vista panorámica del estadio y acceso a la primera grada, normalmente cerrada por las obras. Incluye el museo. Hay pases en catalán, castellano e inglés a las 10:00, 12:00 y 14:00, y el resto son en inglés. Hay que estar en el Acceso 15 con 15 minutos de antelación; si llegas tarde, pierdes la visita guiada pero puedes entrar al museo.
 - **Match Day Tour (desde 149 €):** solo los días de partido, unas horas antes. Pasas por el césped, las zonas de competición y el palco. **No incluye la entrada al partido** y no está adaptado a sillas de ruedas.
 
 **Tarifas del museo:** general (de 11 a 64 años) desde 28 €; mayores de 65, estudiantes y niños de 4 a 10 años, desde 21 €; de 0 a 3 años, gratis.

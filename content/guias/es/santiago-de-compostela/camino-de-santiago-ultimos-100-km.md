@@ -55,7 +55,7 @@ La clave: elige bien el punto de salida según la ruta, lleva la **credencial** 
 | Camino Portugués | Tui | ~118 km |
 | Camino Inglés | Ferrol | ~118 km |
 
-> **⚠️ Aviso:** para la Compostela hay que caminar **al menos 100 km** (o 200 km en bici). Por eso **Sarria** es el inicio más popular del Camino Francés: justo supera el mínimo. Ojo: A Coruña se queda corta (75 km) para el Inglés; hay que salir de Ferrol.
+> **Aviso:** para la Compostela hay que caminar **al menos 100 km** (o 200 km en bici). Por eso **Sarria** es el inicio más popular del Camino Francés: justo supera el mínimo. Ojo: A Coruña se queda corta (75 km) para el Inglés; hay que salir de Ferrol.
 
 ## Las etapas desde Sarria (Camino Francés)
 
@@ -114,7 +114,7 @@ Cinco etapas cómodas (puedes dividir la tercera). El **Monte do Gozo**, a 5 km 
 
 ## Errores típicos
 
-> **⚠️ Aviso:** los fallos que más vemos.
+> **Aviso:** los fallos que más vemos.
 
 1. **Sobrecargar la mochila.** Cada gramo se nota a los días.
 2. **No reservar en temporada.** Te quedas sin cama en las etapas pequeñas.

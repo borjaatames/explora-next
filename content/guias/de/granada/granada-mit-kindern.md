@@ -49,7 +49,7 @@ Granada hat Steigungen, Kopfsteinpflaster, im Sommer viel Sonne, viel Tourismus.
 | 8–12 Jahre | Komplette Alhambra in Ruhe, Sacromonte am Tag, Albaicín | Mittagshitze im Juli–August |
 | 13+ Jahre | Der komplette Erwachsenenplan funktioniert | Keine besonderen Einschränkungen |
 
-> **⚠️ Hinweis:** Granada **ist nicht Sevilla**, was die familiäre Mobilität angeht. Die Steigungen im Albaicín und der Aufstieg zur Alhambra sind mit einem Kinderwagen hart. Und in die Nasridenpaläste **kommen Kinderwagen nicht hinein**: Es gibt eine kostenlose Aufbewahrung, aber man muss ihn dort lassen.
+> **Hinweis:** Granada **ist nicht Sevilla**, was die familiäre Mobilität angeht. Die Steigungen im Albaicín und der Aufstieg zur Alhambra sind mit einem Kinderwagen hart. Und in die Nasridenpaläste **kommen Kinderwagen nicht hinein**: Es gibt eine kostenlose Aufbewahrung, aber man muss ihn dort lassen.
 
 ## Tag 1 — Angepasste Alhambra mit Kindern
 
@@ -118,7 +118,7 @@ Sacromonte ist das Roma-Viertel Granadas, berühmt für seine bewohnten **Höhle
 - **Flamenco-Dinner-Shows in Höhlen** mit Kindern unter 8 Jahren: Sie beginnen um 22:00 Uhr, dauern 90 Minuten, die Luft ist stickig, die Kinder schlafen ein oder langweilen sich.
 - **Nachts mit kleinen Kindern nach Sacromonte hinabsteigen**: Die Gassen sind eng, schlecht beleuchtet und ohne Absperrungen zur Schlucht.
 
-> **⚠️ Hinweis:** Willst du Flamenco mit Kindern erleben, suche nach **Tagesvorstellungen oder frühem Abend** (18:00–19:00 Uhr). Manche Höhlen bieten am Wochenende spezielle Familienvorstellungen für Kinder an. Frag im Fremdenverkehrsbüro an der Plaza Carmen.
+> **Hinweis:** Willst du Flamenco mit Kindern erleben, suche nach **Tagesvorstellungen oder frühem Abend** (18:00–19:00 Uhr). Manche Höhlen bieten am Wochenende spezielle Familienvorstellungen für Kinder an. Frag im Fremdenverkehrsbüro an der Plaza Carmen.
 
 ## Albaicín mit Kindern
 
@@ -160,7 +160,7 @@ Granada bietet **zwei vernünftige Optionen** für Familien:
 
 **Realejo**: jüdisches Viertel neben dem Zentrum, ruhiger, Fußgängerzonen, hübsch. Gute Wahl, wenn die Kinder früh schlafen und euch der nächtliche Lärm des Zentrums stört.
 
-> **⚠️ Hinweis:** Meide den **Albaicín als Basis mit kleinen Kindern**: die täglichen Steigungen mit Kinderwagen oder müdem Kind sind erschöpfend. Schön zum Besuchen, nicht zum Übernachten mit Familie.
+> **Hinweis:** Meide den **Albaicín als Basis mit kleinen Kindern**: die täglichen Steigungen mit Kinderwagen oder müdem Kind sind erschöpfend. Schön zum Besuchen, nicht zum Übernachten mit Familie.
 
 ## Typische Fehler von Eltern
 

@@ -94,7 +94,7 @@ A un'ora, **Requena** è terra di vino e cava, con un borgo medievale (la Villa)
 
 ## Errori tipici
 
-> **⚠️ Attenzione:** le sviste che vediamo più spesso.
+> **Attenzione:** le sviste che vediamo più spesso.
 
 1. **Non prenotare il tavolo a El Palmar** nel fine settimana, o andare al giro in barca del tramonto senza prenotare (è il primo a riempirsi).
 2. **Dimenticare che molti castelli chiudono a mezzogiorno o il lunedì.** Controlla gli orari.

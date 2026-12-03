@@ -119,7 +119,7 @@ Si vous restez dormir, le meilleur secteur est **autour de la Mosquée et du qua
 
 La cuisine cordouane est copieuse et excellente. Outre le salmorejo et la queue de taureau, goûtez le **flamenquín** (porc roulé et pané), la **mazamorra** (un salmorejo blanc aux amandes) et, en dessert, le **pastel cordobés**. Côté boissons, les vins de **Montilla-Moriles**, proches du fino de Jerez.
 
-> **⚠️ Attention :** fuyez les restaurants aux menus plastifiés en plusieurs langues et aux rabatteurs sur le pas de la porte, juste en face de la Mosquée : prix touristiques et qualité moyenne. Marchez deux ou trois rues vers le quartier juif ou San Basilio et tout s'améliore.
+> **Attention :** fuyez les restaurants aux menus plastifiés en plusieurs langues et aux rabatteurs sur le pas de la porte, juste en face de la Mosquée : prix touristiques et qualité moyenne. Marchez deux ou trois rues vers le quartier juif ou San Basilio et tout s'améliore.
 
 ## Ce que nous ne recommandons pas
 
@@ -130,7 +130,7 @@ La cuisine cordouane est copieuse et excellente. Outre le salmorejo et la queue 
 
 ## Erreurs fréquentes des visiteurs
 
-> **⚠️ Attention :** les faux pas que nous voyons le plus.
+> **Attention :** les faux pas que nous voyons le plus.
 
 1. **Ne pas réserver son billet pour la Mosquée.** En haute saison, les files sont longues ; l'entrée prioritaire fait gagner beaucoup de temps.
 2. **Garder la Mosquée pour l'après-midi.** Chaleur, foule et précipitation.

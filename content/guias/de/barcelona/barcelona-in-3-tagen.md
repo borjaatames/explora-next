@@ -54,7 +54,7 @@ Zwei Tage in Barcelona sind machbar, aber die Entscheidung ist brutal: Entweder 
 
 Drei Tage sind das erste Format, in dem alles Wichtige Platz hat, mit Spielraum, um zum Essen anzuhalten, eine halbe Stunde die Orientierung zu verlieren und wieder loszulaufen. Und vor allem: mit Platz für das, was fast niemand einplant — **einen Sonnenuntergang auf dem Montjuïc** oder am Bunker del Carmel, einer der Momente, die die Reise rechtfertigen. Wer nur einen einzigen Tag hat, sollte den eigenen Guide für [Barcelona in einem Tag](/de/guides/barcelona/barcelona-in-einem-tag) lesen.
 
-> **⚠️ Hinweis:** **2026 ist das Gaudí-Jahr**, das Zentenarium seines Todes. Der Turm Jesu der Sagrada Familia (172,5 m) wurde am 10. Juni 2026 eingeweiht und macht sie zur höchsten Kirche der Welt. Es herrscht mehr Andrang als sonst, und die Tickets sind früher ausverkauft als in den Vorjahren.
+> **Hinweis:** **2026 ist das Gaudí-Jahr**, das Zentenarium seines Todes. Der Turm Jesu der Sagrada Familia (172,5 m) wurde am 10. Juni 2026 eingeweiht und macht sie zur höchsten Kirche der Welt. Es herrscht mehr Andrang als sonst, und die Tickets sind früher ausverkauft als in den Vorjahren.
 
 ## Wann man reisen sollte
 
@@ -86,7 +86,7 @@ Drei Tage sind das erste Format, in dem alles Wichtige Platz hat, mit Spielraum,
 | Las Ramblas / Plaça Catalunya | Meiden | Sehr teuer, nächtlicher Lärm, Taschendiebe |
 | Barceloneta | Meiden | Überstrapazierte Ferienwohnungen, Spannungen mit den Nachbarn |
 
-> **⚠️ Hinweis:** Meide den nördlichen Raval als Basis, besonders bei später Ankunft. Der südliche Raval (nahe MACBA und Sant Antoni) ist in Ordnung; der Norden ist nachts eine schlechtere Gegend.
+> **Hinweis:** Meide den nördlichen Raval als Basis, besonders bei später Ankunft. Der südliche Raval (nahe MACBA und Sant Antoni) ist in Ordnung; der Norden ist nachts eine schlechtere Gegend.
 
 ## Tag 1 — Sagrada Familia, Eixample und Casa Batlló
 
@@ -123,7 +123,7 @@ Angemessene Zeit: 1 Std. 30 Min. - 2 Std. in der Zona Monumental, plus 30 Minute
 
 > **⭐ Tipp:** kostenloser alternativer Aussichtspunkt: der **Turó de les Tres Creus** oben im Park liegt außerhalb der kostenpflichtigen Zone und bietet ein 360°-Panorama mit Sagrada Familia, Tibidabo und Meer. Wer knapp bei Kasse ist, findet hier die beste Option.
 
-> **⚠️ Hinweis:** Informiere dich vorher über Instandhaltungsarbeiten. Die Plaça de la Natura und der Säulensaal können während Restaurierungen teilweise geschlossen sein. Die offizielle Website aktualisiert den Hinweis.
+> **Hinweis:** Informiere dich vorher über Instandhaltungsarbeiten. Die Plaça de la Natura und der Säulensaal können während Restaurierungen teilweise geschlossen sein. Die offizielle Website aktualisiert den Hinweis.
 
 Eine ehrliche Anmerkung: Park Güell ist den Eintritt für Erstbesucher wert. Aber der regulierte Bereich lässt sich in weniger als zwei Stunden erkunden, und das Gefühl ist etwas "ausstellungshaft", weil die Besucherführung auf einen gleichmäßigen Fluss ausgelegt ist. Wer bereits Sagrada Familia und Casa Batlló gesehen hat und knapp bei Zeit ist, könnte hier weniger Priorität setzen.
 
@@ -135,7 +135,7 @@ Eine ehrliche Anmerkung: Park Güell ist den Eintritt für Erstbesucher wert. Ab
 
 **19:00 Uhr — Sonnenuntergang am Bunker del Carmel** (Turó de la Rovira). Das ist es, was fast kein Standard-Guide einplant und was wir unbedingt empfehlen: ein Aussichtspunkt oben, kostenlos, mit dem besten Panoramablick auf Barcelona. Ehemalige Flugabwehrstellungen aus dem Bürgerkrieg. Anreise: 20-25 Minuten bergauf ab der Metrostation L5 El Carmel, oder Bus V17.
 
-> **⚠️ Hinweis:** Komm 30 Minuten vor Sonnenuntergang. Im Sommer wartet man eher bis 21:00-21:30 Uhr. Die Anwohner bitten darum, kein Botellón zu veranstalten und keinen Müll zu hinterlassen. Ohne Aufsehen. Das Gebiet ist Wohngegend.
+> **Hinweis:** Komm 30 Minuten vor Sonnenuntergang. Im Sommer wartet man eher bis 21:00-21:30 Uhr. Die Anwohner bitten darum, kein Botellón zu veranstalten und keinen Müll zu hinterlassen. Ohne Aufsehen. Das Gebiet ist Wohngegend.
 
 **21:30 Uhr — Abstieg nach Gràcia zum späten Abendessen oder Tapas-Bummel.** Ein rundum gelungener Tag.
 
@@ -145,7 +145,7 @@ Der dritte Tag steht im Zeichen des **alten, maritimen Barcelonas und des Montju
 
 **9:30 Uhr — Gòtic-Viertel.** Du kommst früh an, bevor die Menschenmassen eintreffen. Schneller, gezielter Plan: die **Kathedrale von Barcelona** (nicht die Sagrada Familia: die andere, an der Plaça Nova). Die kostenpflichtige touristische Eintrittskarte umfasst Chor, Kreuzgang, Dachterrasse, Audioguide und das Diözesanmuseum; den aktuellen Preis prüfst du auf der offiziellen Website. Die **Plaça del Rei**, einer der wenigen authentischen mittelalterlichen Plätze, fünfzehn Minuten. Und die **Plaça Sant Felip Neri**, klein, mit Granatsplittern aus dem Bürgerkrieg in den Wänden. Der Umweg lohnt sich.
 
-> **⚠️ Hinweis:** Was man auslassen kann, ist die berühmte **neugotische Brücke in der Calle del Bisbe**. Sie stammt von 1928, ist nicht mittelalterlich, und für die Fotoschlange lohnt sich wenig.
+> **Hinweis:** Was man auslassen kann, ist die berühmte **neugotische Brücke in der Calle del Bisbe**. Sie stammt von 1928, ist nicht mittelalterlich, und für die Fotoschlange lohnt sich wenig.
 
 **11:30 Uhr — Übergang nach El Born über die Via Laietana.** El Born ist das, was das Gòtic-Viertel fast nicht mehr ist: ein Viertel, in dem noch gelebt wird, mit kleinen Läden und Kiezbars. **Mercat del Born** (Kulturzentrum): Gebäude aus dem 19. Jahrhundert mit römischen und mittelalterlichen archäologischen Überresten darunter. Zugang zum Hauptraum kostenlos, Ausstellungen kostenpflichtig. **Santa Maria del Mar**: die reinste katalanisch-gotische Kirche. Unbedingt hineingehen (und hier ist das Wort richtig gewählt). 5 € mit geführter Besichtigung der Fensterrose und der Krypta. Ohne Führung kostenlos zu den Gottesdienstzeiten. **Passeig del Born**: die Promenade mit Bars und Terrassen.
 
@@ -182,7 +182,7 @@ Der dritte Tag steht im Zeichen des **alten, maritimen Barcelonas und des Montju
 
 ## Typische Fehler von Besuchern
 
-> **⚠️ Hinweis:** die acht Fehler, die wir jede Woche beobachten. Lies sie, bevor du losgehst.
+> **Hinweis:** die acht Fehler, die wir jede Woche beobachten. Lies sie, bevor du losgehst.
 
 **1. Sagrada Familia und Park Güell nicht im Voraus reservieren.** In der Hochsaison sind sie 60 Tage vorher ausverkauft. Das ist kein Ratschlag, sondern der Unterschied, ob du sie siehst oder nicht.
 

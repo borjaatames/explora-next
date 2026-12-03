@@ -103,7 +103,7 @@ Si la web oficial ya sale agotada, en [qué hacer si las entradas del Caminito d
 
 **En coche.** Unos 50 minutos hasta la zona de Ardales/El Chorro. Aparca en el **parking de la entrada norte** y, al terminar en el sur, vuelve al coche en el bus lanzadera (el recorrido es lineal, no circular).
 
-> **⚠️ Aviso:** como el recorrido es lineal, planifica el regreso: el bus lanzadera entre las dos entradas es imprescindible. Cómpralo junto a la entrada o ten suelto para el billete.
+> **Aviso:** como el recorrido es lineal, planifica el regreso: el bus lanzadera entre las dos entradas es imprescindible. Cómpralo junto a la entrada o ten suelto para el billete.
 
 ## Dificultad y quién puede ir
 
@@ -129,7 +129,7 @@ Es un **plan de día completo** dentro de una escapada a Málaga de dos o tres d
 
 ## Errores típicos
 
-> **⚠️ Aviso:** los fallos que más vemos.
+> **Aviso:** los fallos que más vemos.
 
 1. **Reservar el viaje y luego buscar entrada.** Hazlo al revés: primero la fecha del Caminito.
 2. **No mirar el parte del viento.** Con viento fuerte se cierra; ten un plan B.

@@ -106,7 +106,7 @@ La chiave con i bambini a Valencia è non cercare di vedere tutto. Il centro sto
 
 Valencia è molto *family-friendly*: quasi tutti i risi e le tapas vanno bene con i più piccoli. Per mangiare il riso senza attese infinite, **prenota** e vai presto (14:00). In spiaggia, i ristoranti di risi della Malvarrosa hanno spazio. Per merenda, **horchata con fartons**, che va giù da sola.
 
-> **⚠️ Attenzione:** il riso è un piatto da pranzo e richiede tempo (30-40 min). Con bambini affamati, ordina qualche tapa per iniziare mentre arriva la paella, oppure prenota in anticipo.
+> **Attenzione:** il riso è un piatto da pranzo e richiede tempo (30-40 min). Con bambini affamati, ordina qualche tapa per iniziare mentre arriva la paella, oppure prenota in anticipo.
 
 ## Cosa NON consigliamo con i bambini
 
@@ -117,7 +117,7 @@ Valencia è molto *family-friendly*: quasi tutti i risi e le tapas vanno bene co
 
 ## Errori tipici
 
-> **⚠️ Attenzione:** le sviste che vediamo più spesso nelle famiglie.
+> **Attenzione:** le sviste che vediamo più spesso nelle famiglie.
 
 1. **Non prenotare l'Oceanogràfic in alta stagione.** Si esaurisce e si formano lunghe code.
 2. **Andare al Turia senza bici.** È il modo più comodo e divertente per collegare centro, Città delle Arti e spiaggia.

@@ -92,7 +92,7 @@ En 2026, **Halloween** va del 19 de septiembre al 15 de noviembre y **Navidad**,
 
 ## Errores típicos
 
-> **⚠️ Aviso:** los fallos que más vemos.
+> **Aviso:** los fallos que más vemos.
 
 1. **Comprar en taquilla.** Online evitas la cola de entrada y aseguras la fecha.
 2. **Llegar tarde.** La primera hora es la de menos cola.

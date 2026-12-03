@@ -100,7 +100,7 @@ No todas valen para lo mismo: unas son largas y familiares, otras pequeñas y fo
 
 ## Errores típicos
 
-> **⚠️ Aviso:** los fallos que más vemos.
+> **Aviso:** los fallos que más vemos.
 
 1. **No madrugar.** Es la única forma de aparcar en las calas de moda.
 2. **Olvidar calzado de agua.** Algunas calas tienen rocas o cantos.

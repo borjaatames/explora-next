@@ -67,7 +67,7 @@ Sácala en `tickets.alhambra-patronato.es`: **22,27 €**, con hora fija para lo
 
 | Época | Veredicto |
 | --- | --- |
-| Marzo a junio | Ideal: Sierra Nevada nevada, Generalife en flor |
+| Marzo a junio | Ideal: Sierra Nevada con nieve, Generalife en flor |
 | Septiembre y octubre | Ideal: temperaturas amables |
 | Noviembre | El mes secreto: 10-18 °C, poca gente, hoteles baratos |
 | Diciembre y enero | Frío seco, mañanas cristalinas, sierra blanca |

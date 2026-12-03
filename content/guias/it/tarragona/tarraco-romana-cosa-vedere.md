@@ -91,7 +91,7 @@ In **primavera e autunno**, con un buon clima e senza il caldo estivo nei monume
 
 ## Errori tipici
 
-> **⚠️ Attenzione:** le sviste che vediamo più spesso.
+> **Attenzione:** le sviste che vediamo più spesso.
 
 1. **Non comprare il biglietto cumulativo.** Molti pagano di più senza saperlo.
 2. **Calcolare poco tempo.** Il complesso richiede mezza giornata o più.

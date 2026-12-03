@@ -107,7 +107,7 @@ Es la misa en la que culmina el Camino, todos los días a las **12:00** y a las 
 
 ## Errores típicos
 
-> **⚠️ Aviso:** los fallos que más vemos.
+> **Aviso:** los fallos que más vemos.
 
 1. **No reservar Pórtico ni cubiertas** en temporada: se agotan.
 2. **Confundir el templo gratuito con las visitas de pago.** Son cosas distintas.

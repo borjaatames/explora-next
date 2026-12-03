@@ -102,7 +102,7 @@ Am praktischsten ist das **Zentrum** (rund um die Explanada, die Altstadt und de
 
 Alicante ist Reisland, und nicht nur wegen der Paella: probiere den **arroz a banda** (mit Fischsud), den **arroz del senyoret** (alles bereits geschält), den suppigen **caldoso** und den trockenen mit Kruste. Dazu die **salazones** (Trockenfisch wie Mojama und Fischrogen), die **Coca**-Fladen und, aus der Region, den **Turrón de Jijona**. Zum Trinken lokale Weine und im Sommer Horchata.
 
-> **⚠️ Hinweis:** meide die Reisrestaurants direkt an der Hafenpromenade mit Fotos auf der Karte. Geh ein bis zwei Straßen weiter in Richtung Altstadt oder frag nach den alteingesessenen Lokalen, dann bekommst du einen echten Reis.
+> **Hinweis:** meide die Reisrestaurants direkt an der Hafenpromenade mit Fotos auf der Karte. Geh ein bis zwei Straßen weiter in Richtung Altstadt oder frag nach den alteingesessenen Lokalen, dann bekommst du einen echten Reis.
 
 ## Was wir NICHT empfehlen
 
@@ -113,7 +113,7 @@ Alicante ist Reisland, und nicht nur wegen der Paella: probiere den **arroz a ba
 
 ## Typische Fehler von Besuchern
 
-> **⚠️ Hinweis:** die Fehler, die wir am häufigsten sehen.
+> **Hinweis:** die Fehler, die wir am häufigsten sehen.
 
 1. **Tabarca auslassen.** Das macht Alicante gegenüber anderen Strandstädten einzigartig.
 2. **Die TRAM nicht nutzen.** Sie verbindet Zentrum, Strände und Costa Blanca ohne Auto.

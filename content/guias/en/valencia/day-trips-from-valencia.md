@@ -104,7 +104,7 @@ Sagunto, Xàtiva and Gandía work well **by local train**, and La Albufera by bu
 
 ## Common mistakes
 
-> **⚠️ Warning:** the slip-ups we see most.
+> **Warning:** the slip-ups we see most.
 
 1. **Not booking a table in El Palmar** at weekends, or turning up for the sunset boat without a booking (it's the first to fill up).
 2. **Forgetting that many castles close at midday or on Mondays.** Check the hours.

@@ -57,7 +57,7 @@ Das Wichtigste: Wähle den Startpunkt passend zur Route, lass deinen **Pilgeraus
 | Camino Portugués | Tui | ca. 118 km |
 | Camino Inglés | Ferrol | ca. 118 km |
 
-> **⚠️ Hinweis:** Für die Compostela musst du **mindestens 100 km** zu Fuß gehen (oder 200 km mit dem Fahrrad). Deshalb ist **Sarria** der beliebteste Startpunkt auf dem Camino Francés: Es liegt knapp über dem Minimum. Achtung: A Coruña reicht für den Camino Inglés nicht (75 km); du musst in Ferrol starten.
+> **Hinweis:** Für die Compostela musst du **mindestens 100 km** zu Fuß gehen (oder 200 km mit dem Fahrrad). Deshalb ist **Sarria** der beliebteste Startpunkt auf dem Camino Francés: Es liegt knapp über dem Minimum. Achtung: A Coruña reicht für den Camino Inglés nicht (75 km); du musst in Ferrol starten.
 
 ## Die Etappen ab Sarria (Camino Francés)
 
@@ -116,7 +116,7 @@ Fünf angenehme Etappen (die dritte kannst du teilen). Vom **Monte do Gozo**, 5 
 
 ## Typische Fehler
 
-> **⚠️ Hinweis:** die Fehler, die wir am häufigsten sehen.
+> **Hinweis:** die Fehler, die wir am häufigsten sehen.
 
 1. **Den Rucksack überladen.** Nach ein paar Tagen spürst du jedes Gramm.
 2. **In der Saison nicht reservieren.** In den kleinen Etappenorten stehst du ohne Bett da.

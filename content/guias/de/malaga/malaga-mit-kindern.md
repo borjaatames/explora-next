@@ -100,7 +100,7 @@ Die **Strandbars** in Pedregalejo und El Palo sind ideal: Platz, Sardinen-Espeto
 
 ## Typische Fehler
 
-> **⚠️ Hinweis:** die Fehler, die wir bei Familien am häufigsten sehen.
+> **Hinweis:** die Fehler, die wir bei Familien am häufigsten sehen.
 
 1. **Den Bioparc an langen Wochenenden und im Sommer nicht reservieren.** Er ist schnell voll.
 2. **Kappe, Wasser und Sonnencreme vergessen.** Die Sonne der Costa del Sol verzeiht nichts.

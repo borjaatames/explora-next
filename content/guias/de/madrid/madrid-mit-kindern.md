@@ -69,7 +69,7 @@ Die Kleinen (4–7) sind fasziniert von Seelöwen, Tigern und den Pandas. Die Mi
 
 Die Shows mit Greifvögeln und Seelöwen haben **feste Uhrzeiten**. Schau dir beim Eingang den Zeitplan an und organisiere den Besuch danach: So funktioniert der Tag deutlich besser.
 
-> **⚠️ Hinweis:** Die Restaurants im Zoo sind teuer. Der Zoo erlaubt eigenes Essen, und neben dem ehemaligen Delfinarium gibt es Picknickbereiche. Nehmt ein Picknick mit.
+> **Hinweis:** Die Restaurants im Zoo sind teuer. Der Zoo erlaubt eigenes Essen, und neben dem ehemaligen Delfinarium gibt es Picknickbereiche. Nehmt ein Picknick mit.
 
 **Anreise:** Metro Linie 10 oder 5 bis Casa de Campo (15 Minuten zu Fuß bis zum Eingang) oder EMT-Bus Linie 33. Mit dem Auto gibt es kostenlose Parkplätze, die mit dem Freizeitpark geteilt werden. Empfohlene Zeit: 5–7 Stunden. Es ist ein ganzer Tag.
 
@@ -81,7 +81,7 @@ Ab 8 Jahren können Kinder anfangen, die mittleren Attraktionen zu fahren. **Ihr
 
 **Preise und Öffnungszeiten:** Online-Eintritt ab 24 €. Online zu buchen ist der Schlüssel. Die Öffnungszeiten variieren je nach Saison, und ein Teil des Winters ist geschlossen.
 
-> **⚠️ Hinweis:** Zoo und Freizeitpark am selben Tag zu kombinieren ergibt keinen Sinn. Sie liegen nebeneinander, aber die Erschöpfung ist brutal, und ihr verliert bei beidem an Qualität. Besser an getrennten Tagen.
+> **Hinweis:** Zoo und Freizeitpark am selben Tag zu kombinieren ergibt keinen Sinn. Sie liegen nebeneinander, aber die Erschöpfung ist brutal, und ihr verliert bei beidem an Qualität. Besser an getrennten Tagen.
 
 Kauft Tickets online mit Vorlauf, besonders an schönen Wochenenden. Wenn möglich, geht unter der Woche: An Frühlingssamstagen gibt es 45-minütige Warteschlangen bei den Top-Attraktionen. Plant einen ganzen Tag ein, 6–8 Stunden. Nehmt Wasser und Sonnencreme mit.
 
@@ -103,7 +103,7 @@ Etwa 25 km südlich von Madrid (San Martín de la Vega). Erreichbar mit dem Auto
 
 Für 8- bis 16-Jährige ist er wahrscheinlich der eindrucksvollste Plan der Reise. Er hat ernsthafte Achterbahnen (Superman, ARRJ, Stunt Fall), die Teenager begeistern, und einen großen Kinderbereich für die Kleinen. Es ist ein ganzer Tag mit frühem Aufbruch aus Madrid und Rückkehr bei Sonnenuntergang.
 
-> **⚠️ Hinweis:** Der Parque Warner ist unabhängig vom Parque de Atracciones Madrid. Verwechselt sie nicht. Und er ist teurer: online ab 33 € pro Person. Ein Teil des Winters ist geschlossen (etwa von Anfang Januar bis Ende Februar); im November und Dezember öffnet er an ausgewählten Tagen mit dem Weihnachtsprogramm.
+> **Hinweis:** Der Parque Warner ist unabhängig vom Parque de Atracciones Madrid. Verwechselt sie nicht. Und er ist teurer: online ab 33 € pro Person. Ein Teil des Winters ist geschlossen (etwa von Anfang Januar bis Ende Februar); im November und Dezember öffnet er an ausgewählten Tagen mit dem Weihnachtsprogramm.
 
 Ehrliche Empfehlung: Wenn ihr 4–5 Tage in Madrid seid, passt Warner gut hinein. Wenn ihr 2–3 Tage bleibt, gebt dem Parque de Atracciones Madrid den Vorzug (zentraler, gleiche Begeisterung, kein verlorener Logistiktag).
 
@@ -159,7 +159,7 @@ Der geheime Park Madrids. Öffnet nur an Wochenenden und Feiertagen, kostenlos. 
 
 ## Typische Fehler von Eltern in Madrid
 
-> **⚠️ Hinweis:** Das sind die Fehler, die wir immer wieder sehen. Wenn ihr sie euch spart, verändert das die Reise deutlich.
+> **Hinweis:** Das sind die Fehler, die wir immer wieder sehen. Wenn ihr sie euch spart, verändert das die Reise deutlich.
 
 **1. Vier Aktivitäten an einem Tag planen.** Mit Kindern ändert sich das Tempo. Eine Hauptaktivität plus etwas Leichtes ist, was sie durchhalten. Mehr bedeutet Übersättigung.
 

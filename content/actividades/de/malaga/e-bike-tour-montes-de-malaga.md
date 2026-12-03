@@ -73,8 +73,6 @@ galeria:
   alt: "Waldweg im Naturpark Montes de Málaga"
 - src: "/images/actividades/malaga/montes-de-malaga/montes-de-malaga-wikimedia-04.webp"
   alt: "Kiefern und Berge im Naturpark Montes de Málaga"
-- src: "/images/actividades/malaga/montes-de-malaga/montes-de-malaga-wikimedia-06.webp"
-  alt: "Blick über die Täler der Montes de Málaga"
 - src: "/images/actividades/malaga/montes-de-malaga/montes-de-malaga-wikimedia-01.webp"
   alt: "Altes Wasserbecken in den Montes de Málaga"
 - src: "/images/actividades/malaga/montes-de-malaga/montes-de-malaga-wikimedia-02-b15.webp"

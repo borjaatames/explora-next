@@ -57,7 +57,7 @@ La clave: es un plan de **medio día o día completo**, y depende del barco. Eli
 | Desde Santa Pola | ~25 min | Más rápido y barato; el puerto más cercano |
 | Desde Benidorm / Guardamar | Estacional | Solo en temporada alta |
 
-> **⚠️ Aviso:** los barcos dependen del mar. Con marejada se cancelan; comprueba el parte y la web de la naviera antes de ir, sobre todo fuera de verano.
+> **Aviso:** los barcos dependen del mar. Con marejada se cancelan; comprueba el parte y la web de la naviera antes de ir, sobre todo fuera de verano.
 
 ## Qué ver y hacer
 
@@ -101,7 +101,7 @@ El plato típico es el **caldero** (arroz caldoso con pescado de roca y all i ol
 
 ## Errores típicos
 
-> **⚠️ Aviso:** los fallos que más vemos.
+> **Aviso:** los fallos que más vemos.
 
 1. **Reservar solo medio día en verano.** Con las colas del barco, el día completo cunde más.
 2. **No llevar efectivo.** Algunos sitios no aceptan tarjeta.

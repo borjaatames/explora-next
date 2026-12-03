@@ -109,7 +109,7 @@ La regla de oro: **no hace falta entrar a todo**. El conjunto arquitectónico, c
 
 ## Errores típicos
 
-> **⚠️ Aviso:** los fallos que más vemos.
+> **Aviso:** los fallos que más vemos.
 
 1. **No reservar el Oceanogràfic en temporada alta.** Se agota; las colas en taquilla son largas.
 2. **Calcular poco tiempo.** Mucha gente reserva dos horas y se va con la sensación de no haberlo visto.

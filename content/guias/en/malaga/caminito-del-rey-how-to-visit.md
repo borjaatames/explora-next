@@ -103,7 +103,7 @@ If the official site is already sold out, [what to do when Caminito del Rey tick
 
 **By car.** About 50 minutes to the Ardales/El Chorro area. Park at the **north entrance car park** and, when you finish in the south, return to the car on the shuttle bus (the route is linear, not circular).
 
-> **⚠️ Warning:** since the route is linear, plan your return: the shuttle bus between the two entrances is essential. Buy it with your ticket or have change for the fare.
+> **Warning:** since the route is linear, plan your return: the shuttle bus between the two entrances is essential. Buy it with your ticket or have change for the fare.
 
 ## Difficulty and who can go
 
@@ -129,7 +129,7 @@ It's a **full-day plan** within a two- or three-day Málaga break. We link it as
 
 ## Common mistakes
 
-> **⚠️ Warning:** the slip-ups we see most.
+> **Warning:** the slip-ups we see most.
 
 1. **Booking the trip and then looking for a ticket.** Do it the other way: the Caminito date first.
 2. **Not checking the wind forecast.** It closes in strong wind; have a plan B.

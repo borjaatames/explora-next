@@ -109,7 +109,7 @@ La base la plus pratique est la **Part Alta** ou les alentours de la Rambla Nova
 
 La cuisine de Tarragone, c'est la mer et le potager. Les incontournables : les **poissons et fruits de mer du Serrallo** (le quartier des pêcheurs, près du port), le **suquet de peix** (ragoût de poisson), les plats de riz et, en sauces vedettes, le **romesco** et le **xató**. En hiver, les **calçots** (oignons nouveaux grillés) au romesco sont un rituel dans les environs. Côté vins, ceux du **Priorat** et du **Montsant**, parmi les meilleurs d'Espagne.
 
-> **⚠️ Attention :** évitez les terrasses les plus touristiques de la Rambla Nova aux heures de pointe. Descendez au Serrallo ou entrez dans la Part Alta : vous mangerez mieux pour moins cher.
+> **Attention :** évitez les terrasses les plus touristiques de la Rambla Nova aux heures de pointe. Descendez au Serrallo ou entrez dans la Part Alta : vous mangerez mieux pour moins cher.
 
 ## Ce que nous ne recommandons pas
 
@@ -120,7 +120,7 @@ La cuisine de Tarragone, c'est la mer et le potager. Les incontournables : les *
 
 ## Erreurs fréquentes des visiteurs
 
-> **⚠️ Attention :** les faux pas que nous voyons le plus souvent.
+> **Attention :** les faux pas que nous voyons le plus souvent.
 
 1. **Ne pas acheter le billet combiné des monuments romains.** Il est bien plus avantageux que de payer chaque site séparément.
 2. **Confondre Tarragone et Salou.** Ce sont des expériences différentes ; donnez à chacune sa place.

@@ -80,7 +80,7 @@ Además de la ensaïmada, el **gató** (bizcocho de almendra que se sirve con he
 
 ## Errores típicos
 
-> **⚠️ Aviso:** los fallos que más vemos.
+> **Aviso:** los fallos que más vemos.
 
 1. **Quedarte solo en la costa turística para comer.** Tierra adentro mejora todo.
 2. **No probar la sobrasada con miel.** Una combinación que sorprende.

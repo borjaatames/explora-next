@@ -109,7 +109,7 @@ A base mais prática é a **Part Alta** ou a zona da Rambla Nova: tudo a pé e b
 
 A cozinha de Tarragona é mar e horta. O essencial: o **peixe e marisco do Serrallo** (o bairro de pescadores junto ao porto), o **suquet de peix** (guisado de peixe), os arrozes e, como molhos estrela, o **romesco** e o **xató**. No inverno, os **calçots** (cebolas tenras grelhadas) com romesco são um ritual nos arredores. Para beber, vinhos do **Priorat** e de **Montsant**, dos melhores de Espanha.
 
-> **⚠️ Atenção:** evite as esplanadas mais turísticas da Rambla Nova à hora de ponta. Desça ao Serrallo ou entre na Part Alta e comerá melhor por menos.
+> **Atenção:** evite as esplanadas mais turísticas da Rambla Nova à hora de ponta. Desça ao Serrallo ou entre na Part Alta e comerá melhor por menos.
 
 ## O que não recomendamos
 
@@ -120,7 +120,7 @@ A cozinha de Tarragona é mar e horta. O essencial: o **peixe e marisco do Serra
 
 ## Erros comuns dos visitantes
 
-> **⚠️ Atenção:** os deslizes que mais vemos.
+> **Atenção:** os deslizes que mais vemos.
 
 1. **Não comprar o bilhete combinado dos monumentos romanos.** Compensa muito mais do que pagar um a um.
 2. **Confundir Tarragona com Salou.** São experiências diferentes; dê a cada uma o seu lugar.

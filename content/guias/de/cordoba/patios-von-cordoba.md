@@ -89,7 +89,7 @@ Wenn du nicht im Mai kommst, musst du trotzdem nicht auf Patios verzichten. Der 
 
 ## Typische Fehler
 
-> **⚠️ Hinweis:** die Fehler, die wir am häufigsten sehen.
+> **Hinweis:** die Fehler, die wir am häufigsten sehen.
 
 1. **Nicht weit im Voraus buchen**, wenn du zum Patio-Fest reist.
 2. **Versuchen, alle zu sehen.** Es gibt Dutzende; wähle zwei oder drei Viertel.

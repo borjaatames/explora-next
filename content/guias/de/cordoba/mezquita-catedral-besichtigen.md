@@ -93,7 +93,7 @@ Rechne mit **1-1,5 Stunden**. Eine **geführte Tour** hilft zu verstehen, warum 
 
 ## Typische Fehler
 
-> **⚠️ Hinweis:** die Fehler, die wir am häufigsten sehen.
+> **Hinweis:** die Fehler, die wir am häufigsten sehen.
 
 1. **Den kostenlosen Zeitraum am frühen Morgen nicht beachten**, falls er in deine Pläne passt.
 2. **Sonntagvormittags hingehen**, ohne zu wissen, dass der Gottesdienst den Besuch einschränkt.

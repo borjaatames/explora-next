@@ -115,7 +115,7 @@ Das **Centro Histórico** ist am praktischsten: alles zu Fuß erreichbar, Fußg�
 
 Die Küche Málagas ist einfach und vom Meer geprägt. Das Wahrzeichen ist der **Espeto de sardinas**, Sardinen, aufgespießt auf einem Schilfrohr und über Glut im Sand der Strandbars gegrillt. Probiere auch die **Fritura malagueña** (gemischter frittierter Fisch), die **Boquerones** (Sardellen, frittiert oder in Essig), die **Porra antequerana** (ein dickflüssigerer Salmorejo) und, als Dessert oder Aperitif, den **süßen Málaga-Wein** (Moscatel oder Pedro Ximénez). Der **Mercado de Atarazanas** und die Bodega **El Pimpi** sind klassische Anlaufstellen.
 
-> **⚠️ Hinweis:** Meide die Terrassen mit laminierter Speisekarte und Anwerbern direkt gegenüber der Kathedrale oder in der Calle Larios. Geh zwei Straßen in Richtung Carretería, Soho oder den Markt, und das Preis-Leistungs-Verhältnis verbessert sich deutlich.
+> **Hinweis:** Meide die Terrassen mit laminierter Speisekarte und Anwerbern direkt gegenüber der Kathedrale oder in der Calle Larios. Geh zwei Straßen in Richtung Carretería, Soho oder den Markt, und das Preis-Leistungs-Verhältnis verbessert sich deutlich.
 
 ## Was wir NICHT empfehlen
 
@@ -126,7 +126,7 @@ Die Küche Málagas ist einfach und vom Meer geprägt. Das Wahrzeichen ist der *
 
 ## Typische Fehler von Besuchern
 
-> **⚠️ Hinweis:** Die Fehler, die wir am häufigsten sehen.
+> **Hinweis:** Die Fehler, die wir am häufigsten sehen.
 
 1. **Málaga nur als Durchgangsflughafen behandeln.** Die Stadt verdient zwei eigenständige Tage, nicht nur einen Zwischenstopp auf dem Weg nach Marbella oder Granada.
 2. **Den Caminito nicht buchen.** Er ist der Star-Ausflug und der Erste, der ausverkauft ist.

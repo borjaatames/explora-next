@@ -102,7 +102,7 @@ As of 2026, in ordinary bars:
 5. **Standing is normal.** Tables, where there are any, are for eating from the menu. If you want to sit down with pintxos, ask first; many places charge a little more.
 6. **Tipping isn't expected.** At most, leave the small change.
 
-> **⚠️ Warning:** staying all night in a single Plaza Nueva bar is a tourist move. Locals chain three or four; do the same and you'll eat much better.
+> **Warning:** staying all night in a single Plaza Nueva bar is a tourist move. Locals chain three or four; do the same and you'll eat much better.
 
 If you'd rather learn to make them than hunt for them, the cooking class is the rainy-day option.
 

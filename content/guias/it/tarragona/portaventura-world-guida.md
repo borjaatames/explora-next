@@ -92,7 +92,7 @@ Nel 2026 **Halloween** va dal 19 settembre al 15 novembre e il **Natale** dal 20
 
 ## Errori tipici
 
-> **⚠️ Attenzione:** le sviste che vediamo più spesso.
+> **Attenzione:** le sviste che vediamo più spesso.
 
 1. **Comprare in biglietteria.** Online eviti la coda all'ingresso e ti assicuri la data.
 2. **Arrivare tardi.** La prima ora è quella con meno coda.

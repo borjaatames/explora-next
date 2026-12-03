@@ -161,7 +161,7 @@ La **única excursión INTERNACIONAL desde Sevilla** — cruzas a África en 1 d
 
 **Reserva tu fecha** indicando **nombre completo y número de pasaporte de TODOS los pasajeros** (obligatorio para los billetes de ferry).
 
-**🛂 PASAPORTE OBLIGATORIO** — el DNI español NO sirve. Verifica que tu pasaporte tiene al menos 6 meses de validez.
+**PASAPORTE OBLIGATORIO** — el DNI español NO sirve. Verifica que tu pasaporte tiene al menos 6 meses de validez.
 
 **Llega 15 min antes** al pickup (3 puntos céntricos Sevilla o recogida en hotel). El autobús sale MUY TEMPRANO (5:30-6:00 AM).
 

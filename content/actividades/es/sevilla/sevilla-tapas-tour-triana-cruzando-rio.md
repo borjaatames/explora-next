@@ -18,7 +18,7 @@ urlReserva: https://www.getyourguide.es/seville-l48/3-hour-tapas-tour-in-sevilla
 cancelacionGratuita: true
 horasCancelacion: 24
 highlights:
-- Tapas tour de 3,5 horas en TRIANA — el barrio MÁS autentico de Sevilla, al otro lado del río
+- Tapas tour de 3,5 horas en TRIANA — el barrio más auténtico de Sevilla, al otro lado del río
 - Grupo reducido (máx. 8 personas) — experiencia personal, no «turismo de masas»
 - Guía oficial titulado en ESPAÑOL, inglés o francés (uno de los pocos tapas tours con opción ES en GetYourGuide)
 - Visita a 3-4 bares LOCALES tradicionales — NO tourist traps de la calle Sierpes
@@ -62,7 +62,7 @@ informacionImportante:
   - Veganos estrictos o intolerantes celíacos severos (avisar al reservar, adaptaciones limitadas)
   - Niños menores de 12 años (el tour incluye paradas en bares de noche)
   - Visitantes con prisa que solo quieran 'comer rápido' — el tour es lento, conversación, contexto cultural
-  - Quien busque tour de cocteles/bebidas alcohólicas — el foco es comida, las bebidas son acompañamiento
+  - Quien busque tour de cócteles/bebidas alcohólicas — el foco es comida, las bebidas son acompañamiento
   aTenerEnCuenta:
   - 'Pase preferido: por la TARDE (19:00-22:30) — coincide con horario tapeo local'
   - Triana es el barrio MÁS auténtico de Sevilla — separado del centro turístico por el río
@@ -170,4 +170,4 @@ Un **tapas tour de 3,5 horas en Triana** — el barrio más auténtico de Sevill
 - Familias con **niños menores de 12** años (edad mínima 12).
 - Presupuestos **muy ajustados** (con 30 € se come bien por libre en Triana).
 - Visitantes en **silla de ruedas** (Triana tiene calles empedradas con barreras).
-- Quien busque **tour de cocteles o bebidas** (el foco es comida, no alcohol).
+- Quien busque **tour de cócteles o bebidas** (el foco es comida, no alcohol).

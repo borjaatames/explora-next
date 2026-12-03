@@ -109,7 +109,7 @@ For **Nerja, Marbella, Antequera or Ronda** there are comfortable direct buses; 
 
 ## Common mistakes
 
-> **⚠️ Warning:** the slip-ups we see most.
+> **Warning:** the slip-ups we see most.
 
 1. **Underestimating the road to Ronda.** An hour and three quarters each way by car, about two by bus; leave early.
 2. **Doing Gibraltar in a rush.** Between the border, the Rock and the monkeys, count the day.

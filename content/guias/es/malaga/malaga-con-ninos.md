@@ -98,7 +98,7 @@ Los **chiringuitos** de Pedregalejo y El Palo son ideales: espacio, espetos de s
 
 ## Errores típicos
 
-> **⚠️ Aviso:** los fallos que más vemos en familia.
+> **Aviso:** los fallos que más vemos en familia.
 
 1. **No reservar el Bioparc en puentes y verano.** Se llena.
 2. **Olvidar gorra, agua y crema.** El sol de la Costa del Sol no perdona.

@@ -80,7 +80,7 @@ Vom Prado aus, dieselbe Straße hinauf, erreichst du in 5 Minuten zu Fuß eines 
 
 Geh über die **Plaza de Santa Ana**, die angrenzende **Plaza del Ángel**, die **Plaza de Jacinto Benavente** und die **Spiegel von Valle-Inclán** in der Callejón del Gato. Danach kannst du durch das Viertel **Huertas** schlendern, ideal zum Essen.
 
-> **⚠️ Hinweis:** Meide die Straße Huertas selbst und such dir die Seitengassen. Dort isst du mit weniger Touristen und besser.
+> **Hinweis:** Meide die Straße Huertas selbst und such dir die Seitengassen. Dort isst du mit weniger Touristen und besser.
 
 ### Nachmittag: Plaza Mayor, Königspalast und Templo de Debod bei Sonnenuntergang
 
@@ -96,7 +96,7 @@ Der **Templo de Debod**, im oberen Teil des Parque del Oeste, ist ein ägyptisch
 
 Zum Essen und für einen Drink bieten sich je nach Vorlieben zwei Viertel an. **La Latina** ist traditioneller, mit Terrassen und klassischen Tapas — perfekt für alle, die neugierig auf das traditionelle Madrid sind. **Malasaña** ist alternativer, mit geschichtsträchtigen Bars, Design und jungem Publikum.
 
-> **⚠️ Hinweis:** In Madrid geht vor 21:00 Uhr wenig los. Wenn deine europäischen Gäste es gewohnt sind, um 19:00 Uhr zu essen, sag ihnen Bescheid. Betreten sie um 20:00 Uhr ein Restaurant, ist es fast leer, und sie könnten denken, der Laden sei schlecht. Ist er nicht — es ist einfach noch zu früh.
+> **Hinweis:** In Madrid geht vor 21:00 Uhr wenig los. Wenn deine europäischen Gäste es gewohnt sind, um 19:00 Uhr zu essen, sag ihnen Bescheid. Betreten sie um 20:00 Uhr ein Restaurant, ist es fast leer, und sie könnten denken, der Laden sei schlecht. Ist er nicht — es ist einfach noch zu früh.
 
 ## Tag 2: El Escorial und Valle de Cuelgamuros
 

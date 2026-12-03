@@ -98,7 +98,7 @@ Wenn du übernachtest, ist der **Barri Vell** (Altstadt) die beste Wahl: alles z
 
 Girona ist eine der gastronomischen Hauptstädte Europas: Hier befindet sich **El Celler de Can Roca**, mehrfach zum besten Restaurant der Welt gekürt (Reservierung Monate im Voraus, praktisch unmöglich). Auch ohne so weit zu gehen, bieten der **Barri Vell** und die Arkaden der **Rambla de la Llibertat** hervorragende Tavernen mit Küche aus dem **Empordà**: gute Reisgerichte, Surf & Turf, Wurstwaren. Verpasse nicht, einen **Xuixo** zu probieren, das für die Stadt typische frittierte Gebäck mit Cremefüllung, oder ein Eis bei **Rocambolesc** (der Eisdiele von Jordi Roca).
 
-> **⚠️ Hinweis:** Die Terrassen an der Rambla sind angenehm, aber teuer. Geh eine Straße weiter in den Barri Vell hinein und du isst besser für weniger Geld.
+> **Hinweis:** Die Terrassen an der Rambla sind angenehm, aber teuer. Geh eine Straße weiter in den Barri Vell hinein und du isst besser für weniger Geld.
 
 ## Was wir NICHT empfehlen
 
@@ -109,7 +109,7 @@ Girona ist eine der gastronomischen Hauptstädte Europas: Hier befindet sich **E
 
 ## Typische Besucherfehler
 
-> **⚠️ Hinweis:** die Fehler, die wir am häufigsten sehen.
+> **Hinweis:** die Fehler, die wir am häufigsten sehen.
 
 1. **Girona als halbstündigen Zwischenstopp behandeln.** Es füllt einen ganzen Tag, nicht nur einen Kaffee zwischen Barcelona und der Costa Brava.
 2. **Die Kathedrale nicht von innen besichtigen.** Das Kirchenschiff und der Schöpfungsteppich rechtfertigen den Eintritt.

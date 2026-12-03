@@ -48,7 +48,7 @@ Regel Nummer eins: **Die Paella valenciana ist keine Meeresfrüchte-Paella.** Da
 
 Die originale **Paella valenciana** enthält **Huhn, Kaninchen, Garrofó (eine breite weiße Bohne), grüne Bohnen (Ferraúra) und, je nach Haus, Schnecken**. Keine Meeresfrüchte, keine Chorizo, keine Erbsen, keine Zwiebeln. Sie wird mit Bomba-Reis, Sofrito, Safran und dem *Socarrat* (der angerösteten Schicht am Pfannenboden) zubereitet. Sie ist ein Gericht für **mittags** und zum Teilen.
 
-> **⚠️ Hinweis:** Wenn du eine „Paella“ mit Garnelen, Miesmuscheln, Chorizo und Zitronendeko auf einer Terrasse mit laminierten Fotos vor der Kathedrale siehst, ist das keine Paella valenciana, sondern ein Gericht für Touristen. Geh zwei Straßen weiter, und alles ändert sich.
+> **Hinweis:** Wenn du eine „Paella“ mit Garnelen, Miesmuscheln, Chorizo und Zitronendeko auf einer Terrasse mit laminierten Fotos vor der Kathedrale siehst, ist das keine Paella valenciana, sondern ein Gericht für Touristen. Geh zwei Straßen weiter, und alles ändert sich.
 
 ## Die anderen Reisgerichte (genauso valencianisch)
 

@@ -89,7 +89,7 @@ Nicht alle eignen sich für dasselbe: manche sind lang und familienfreundlich, a
 
 ## Typische Fehler
 
-> **⚠️ Hinweis:** die Fehler, die wir am häufigsten sehen.
+> **Hinweis:** die Fehler, die wir am häufigsten sehen.
 
 1. **Nicht früh aufstehen.** Es ist die einzige Möglichkeit, an den angesagten Buchten zu parken.
 2. **Wasserschuhe vergessen.** Manche Buchten haben Felsen oder Kiesel.

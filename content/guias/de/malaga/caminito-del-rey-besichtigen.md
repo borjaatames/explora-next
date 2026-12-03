@@ -75,7 +75,7 @@ Der Caminito ist eine **lineare** Route von rund 7,7 km (3 km Stege, die an den 
 
 **Mit dem Auto.** Etwa 50 Minuten bis in die Gegend von Ardales/El Chorro. Parke am **Parkplatz des Nordeingangs** und fahre nach dem Ende der Route im Süden mit dem Shuttlebus zum Auto zurück (die Route ist linear, kein Rundweg).
 
-> **⚠️ Hinweis:** Da die Route linear ist, plane die Rückfahrt ein: Der Shuttlebus zwischen den beiden Eingängen ist unverzichtbar. Kauf ihn zusammen mit dem Ticket oder halte Kleingeld für die Fahrt bereit.
+> **Hinweis:** Da die Route linear ist, plane die Rückfahrt ein: Der Shuttlebus zwischen den beiden Eingängen ist unverzichtbar. Kauf ihn zusammen mit dem Ticket oder halte Kleingeld für die Fahrt bereit.
 
 ## Schwierigkeitsgrad und wer teilnehmen kann
 
@@ -101,7 +101,7 @@ Das ist ein **Plan für einen ganzen Tag** innerhalb eines zwei- oder dreitägig
 
 ## Typische Fehler
 
-> **⚠️ Hinweis:** Die Fehler, die wir am häufigsten sehen.
+> **Hinweis:** Die Fehler, die wir am häufigsten sehen.
 
 1. **Erst die Reise buchen und dann ein Ticket suchen.** Mach es umgekehrt: zuerst das Datum für den Caminito.
 2. **Den Windbericht nicht prüfen.** Bei starkem Wind wird geschlossen; halte einen Plan B bereit.

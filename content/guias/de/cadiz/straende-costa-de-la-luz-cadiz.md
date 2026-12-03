@@ -81,7 +81,7 @@ Die Regel der Einheimischen: Bei **Poniente** (Westwind) ist Strandwetter perfek
 
 ## Der Faktor Levante
 
-> **⚠️ Hinweis:** Der **Levante** (ablandiger Ostwind) kann einen Tag an offenen Stränden wie Bolonia oder Los Lances zu jeder Jahreszeit unmöglich machen. Wenn er stark weht, fahr in eine geschützte Bucht oder verleg den Plan in die Altstadt. In Tarifa dagegen ist der Wind die Attraktion (für Wassersport).
+> **Hinweis:** Der **Levante** (ablandiger Ostwind) kann einen Tag an offenen Stränden wie Bolonia oder Los Lances zu jeder Jahreszeit unmöglich machen. Wenn er stark weht, fahr in eine geschützte Bucht oder verleg den Plan in die Altstadt. In Tarifa dagegen ist der Wind die Attraktion (für Wassersport).
 
 ## Wann du fahren solltest
 
@@ -98,7 +98,7 @@ Von **Mai bis Oktober** zum Baden (der Atlantik ist kühler als das Mittelmeer).
 
 ## Typische Fehler
 
-> **⚠️ Hinweis:** die Fehler, die wir am häufigsten sehen.
+> **Hinweis:** die Fehler, die wir am häufigsten sehen.
 
 1. **Stadtstrände und Naturstrände verwechseln.** Das sind sehr unterschiedliche Erlebnisse.
 2. **In Zahara oder Los Caños im August nicht reservieren**: kleine Dörfer, die schnell voll sind.

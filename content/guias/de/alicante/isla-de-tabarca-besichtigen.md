@@ -59,7 +59,7 @@ Das Wichtigste vorab: Tabarca ist ein Plan für **einen halben oder ganzen Tag**
 | Ab Santa Pola | ca. 25 Min. | Schneller und günstiger; der nächstgelegene Hafen |
 | Ab Benidorm / Guardamar | Saisonal | Nur in der Hochsaison |
 
-> **⚠️ Hinweis:** Die Boote fahren nur, wenn das Meer es zulässt. Bei Wellengang werden sie gestrichen; prüfe den Wetterbericht und die Website der Reederei, bevor du losfährst, vor allem außerhalb des Sommers.
+> **Hinweis:** Die Boote fahren nur, wenn das Meer es zulässt. Bei Wellengang werden sie gestrichen; prüfe den Wetterbericht und die Website der Reederei, bevor du losfährst, vor allem außerhalb des Sommers.
 
 ## Was du sehen und tun kannst
 
@@ -103,7 +103,7 @@ Das typische Gericht ist der **Caldero** (ein saftiger Reis mit Felsenfisch und 
 
 ## Typische Fehler
 
-> **⚠️ Hinweis:** die Fehler, die wir am häufigsten sehen.
+> **Hinweis:** die Fehler, die wir am häufigsten sehen.
 
 1. **Im Sommer nur einen halben Tag einplanen.** Mit den Warteschlangen am Boot bringt dir der ganze Tag mehr.
 2. **Kein Bargeld dabeihaben.** Manche Lokale nehmen keine Karte.

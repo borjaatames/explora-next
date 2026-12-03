@@ -124,7 +124,7 @@ Falls du keinen Tisch bekommst: **Tapas 3.0** (Calle Sánchez Barbero, 9) ist di
 - **The Doctor Cocktail** (Calle Dr. Piñuela, 5) — kreative, theatralische Cocktailbar direkt bei der Plaza Mayor. Ideal, um die Nacht in der Gruppe zu eröffnen.
 - **Vintage Cocktail Bar** (Calle del Prior, 19) — intimer und lokaler, am Wochenende bis 4:00 Uhr geöffnet. Perfekt, um die Nacht zu verlängern.
 
-> **⚠️ Hinweis:** Wenn du nur zum "Ausgehen" gekommen bist, hat Salamanca auch Diskotheken und studentische Ausgehviertel (Calle Bordadores, Van Dyck, Pío XII). Wenn du aber Qualität möchtest, bleib bei den Cocktailbars und überlass die Diskotheken den Studierenden.
+> **Hinweis:** Wenn du nur zum "Ausgehen" gekommen bist, hat Salamanca auch Diskotheken und studentische Ausgehviertel (Calle Bordadores, Van Dyck, Pío XII). Wenn du aber Qualität möchtest, bleib bei den Cocktailbars und überlass die Diskotheken den Studierenden.
 
 ### Tag 2 (Sonntag): was dem normalen Besucher entgeht
 
@@ -165,7 +165,7 @@ Tag 2 ist dazu da, das zu entdecken, was der Tagesbesucher verpasst. Zwei Option
 
 ## Typische Fehler des Wochenendbesuchers
 
-> **⚠️ Hinweis:** Die Fehler, die wir jedes Wochenende beobachten. Vermeide sie, und die Reise verändert sich.
+> **Hinweis:** Die Fehler, die wir jedes Wochenende beobachten. Vermeide sie, und die Reise verändert sich.
 
 **1. Erst Samstagnachmittag ankommen.** Du verlierst die Hälfte von Tag 1. Wenn möglich, **reise Freitagabend** oder **Samstag früh morgens** an. Die Avant-Züge von Madrid am Freitagabend sind eine gute Option.
 
@@ -195,4 +195,4 @@ Tag 2 ist dazu da, das zu entdecken, was der Tagesbesucher verpasst. Zwei Option
 Salamanca an einem Wochenende funktioniert, wenn du verstehst, dass man die Stadt **genauso in der Nacht wie am Tag erlebt**. Wenn du dir beide vollen Tage nimmst, Bambú rechtzeitig reservieren, einen Cocktail bei Niebla mit Blick auf den goldenen Stein trinken und einen Tag für einen Dorfausflug einplanst, nimmst du eines der besten Wochenenderlebnisse Spaniens mit nach Hause.
 
 Und ein letzter Rat: **hetz nicht durch die Stadt**. Salamanca belohnt diejenigen, die sich 30 Minuten auf die Plaza Mayor setzen und nichts tun, viel mehr als diejenigen, die die Liste in 4 Stunden abhaken.
-</content>
+

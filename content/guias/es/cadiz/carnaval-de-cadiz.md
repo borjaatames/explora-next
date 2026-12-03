@@ -40,7 +40,7 @@ La clave: hay **dos carnavales** que conviene entender. El **oficial** (el concu
 
 El Carnaval se celebra en **febrero o principios de marzo** y dura unas dos semanas; en **2027 es del jueves 4 al domingo 14 de febrero**, con la **final del concurso del Falla el viernes 5**. Tiene **dos fines de semana** grandes. El primero suele ser el más multitudinario. Antes, en enero-febrero, transcurre el concurso en el teatro.
 
-> **⚠️ Aviso:** el alojamiento se agota con **meses de antelación** y los precios se multiplican. Si quieres vivir el Carnaval, reserva en cuanto sepas las fechas; muchos van y vienen desde Jerez o El Puerto por la falta de camas.
+> **Aviso:** el alojamiento se agota con **meses de antelación** y los precios se multiplican. Si quieres vivir el Carnaval, reserva en cuanto sepas las fechas; muchos van y vienen desde Jerez o El Puerto por la falta de camas.
 
 ## El concurso del Falla (el carnaval oficial)
 

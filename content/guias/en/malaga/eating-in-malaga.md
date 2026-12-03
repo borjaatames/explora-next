@@ -88,7 +88,7 @@ Also look for wines from the **Axarquía** and the Montes de Málaga.
 | Calle Carretería / Soho | Taverns and market cuisine |
 | Centre (away from Larios) | Historic sweet-wine bodegas |
 
-> **⚠️ Warning:** be wary of terraces with laminated menus in several languages and touts right opposite the Cathedral or on Calle Larios: tourist prices and average quality. Walk two or three streets towards Carretería, Soho or the market and everything changes.
+> **Warning:** be wary of terraces with laminated menus in several languages and touts right opposite the Cathedral or on Calle Larios: tourist prices and average quality. Walk two or three streets towards Carretería, Soho or the market and everything changes.
 
 ## Times, transport and booking
 

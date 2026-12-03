@@ -58,7 +58,7 @@ Und noch ein Vorteil: der AVE Madrid-Sevilla braucht **2,5 Stunden**. Wenn du um
 
 **Anbieter**: AVE (Renfe), Iryo und Ouigo bedienen die Strecke mit ähnlichen Frequenzen. Iryo und Ouigo sind meist günstiger, AVE zuverlässiger. Vor dem Kauf vergleichen.
 
-> **⚠️ Hinweis:** der Bahnhof **Sevilla Santa Justa liegt 1,5 km vom Zentrum entfernt**. Du gehst in 20 Minuten zu Fuß oder nimmst ein Taxi (5 €). Nimm keinen großen Koffer mit, wenn du am selben Tag besichtigen willst — gib ihn direkt im Bahnhof in die Gepäckaufbewahrung.
+> **Hinweis:** der Bahnhof **Sevilla Santa Justa liegt 1,5 km vom Zentrum entfernt**. Du gehst in 20 Minuten zu Fuß oder nimmst ein Taxi (5 €). Nimm keinen großen Koffer mit, wenn du am selben Tag besichtigen willst — gib ihn direkt im Bahnhof in die Gepäckaufbewahrung.
 
 ### Der durchdachte Tagesplan
 
@@ -88,7 +88,7 @@ Das deckt **die vier Highlights ab, die du selbst wählen würdest** (Alcázar, 
 
 **Das erste Ziel des Tages**, keine Frage. Gründe:
 
-- ⚠️ **Online-Ticket unverzichtbar**: **15,50 €** regulär (Preis 2026, offiziell auf alcazarsevilla.org). Ohne Reservierung riskierst du 30-45 Minuten Schlange und verlierst einen halben Vormittag.
+- **Online-Ticket unverzichtbar**: **15,50 €** regulär (Preis 2026, offiziell auf alcazarsevilla.org). Ohne Reservierung riskierst du 30-45 Minuten Schlange und verlierst einen halben Vormittag.
 - **Slot um 10:00 Uhr**: der Alcázar bei Öffnung ist deutlich weniger überlaufen als mittags.
 - **Es ist Sevillas Aushängeschild.** Der älteste noch genutzte Königspalast Europas.
 
@@ -113,7 +113,7 @@ Wenn du dich vor dem Besuch tiefer einlesen willst, haben wir einen [vollständi
 
 **Zeit**: 1,5 bis 2 Stunden. **Kombiticket Kathedrale + Giralda + Iglesia del Salvador (Preis 2026)**: 20 € online oder 21 € an der Kasse; kostenlos für unter 13-Jährige in Begleitung eines Erwachsenen.
 
-> **⚠️ Hinweis:** Kaufe auch dieses Ticket online, wenn möglich. Die Schlange an der Kasse kann mittags 30 Minuten dauern.
+> **Hinweis:** Kaufe auch dieses Ticket online, wenn möglich. Die Schlange an der Kasse kann mittags 30 Minuten dauern.
 
 ### 3. Plaza de España (15:30-17:00 Uhr)
 
@@ -177,9 +177,9 @@ Du hast 1,5 Stunden zum Mittagessen. **Wichtig, gut zu wählen**, denn schlechte
 
 ### Fallen, die du unbedingt vermeiden solltest
 
-- ❌ **Restaurants mit Speisekarte in 8 Sprachen auf der Plaza Virgen de los Reyes**: überhöhte Preise, schwache Qualität. Kein Sevillaner isst dort.
-- ❌ **"Tapas gemischt + Sangria + Paella"**: Tapas sind individuell, Sangria ist schlechter Wein mit Limonade, und Paella ist valencianisch, nicht andalusisch. **Keines der drei Gerichte wird gut sein.**
-- ❌ **Jeder Ort mit einem Mann an der Tür, der dich ruft**: wenn sie dich so anlocken müssen, brauchen sie keine Qualität.
+- **Restaurants mit Speisekarte in 8 Sprachen auf der Plaza Virgen de los Reyes**: überhöhte Preise, schwache Qualität. Kein Sevillaner isst dort.
+- **"Tapas gemischt + Sangria + Paella"**: Tapas sind individuell, Sangria ist schlechter Wein mit Limonade, und Paella ist valencianisch, nicht andalusisch. **Keines der drei Gerichte wird gut sein.**
+- **Jeder Ort mit einem Mann an der Tür, der dich ruft**: wenn sie dich so anlocken müssen, brauchen sie keine Qualität.
 
 ### Wenn du sehr schnelles Essen willst (maximal 45 Minuten sitzen)
 
@@ -212,7 +212,7 @@ Wenn du den letzten AVE (etwa 21:30-21:45 Uhr) verpasst, sind das deine Optionen
 - **Nachtbus**: es gibt Alsa-Busse Sevilla-Madrid, die etwa um 23:00 Uhr abfahren und gegen 6 Uhr morgens in Madrid ankommen. Unbequem, aber eine Option.
 - **Einweg-Mietwagen**: 100-150 € mit Rückgabe in Madrid. Nur, wenn du 6 Stunden Nachtfahrt gut wegsteckst.
 
-> **⚠️ Hinweis:** Wenn dein Tag knapp wird, ziele auf den AVE um 19:30 Uhr (mit Marge) statt auf den um 21:30 Uhr (letzter Zug). Das sind 2 Stunden weniger in Sevilla, aber 0 % Risiko, hängenzubleiben.
+> **Hinweis:** Wenn dein Tag knapp wird, ziele auf den AVE um 19:30 Uhr (mit Marge) statt auf den um 21:30 Uhr (letzter Zug). Das sind 2 Stunden weniger in Sevilla, aber 0 % Risiko, hängenzubleiben.
 
 ## In einem Satz
 

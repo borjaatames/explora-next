@@ -91,7 +91,7 @@ Das Guggenheim liegt im Ensanche direkt an der Ría, nur einen Spaziergang von d
 
 ## Typische Fehler
 
-> **⚠️ Hinweis:** die Fehler, die wir am häufigsten sehen.
+> **Hinweis:** die Fehler, die wir am häufigsten sehen.
 
 1. **Sich die Wechselausstellung nicht vorher ansehen.** Sie kann das Beste am Besuch sein oder dich gar nicht interessieren; informiere dich vorher.
 2. **Das Bellas Artes aus Zeitmangel auslassen.** Es liegt gleich nebenan und lohnt sich sehr.

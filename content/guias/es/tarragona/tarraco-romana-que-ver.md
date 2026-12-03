@@ -91,7 +91,7 @@ En **primavera y otoño**, con buen clima y sin el calor del verano en los monum
 
 ## Errores típicos
 
-> **⚠️ Aviso:** los fallos que más vemos.
+> **Aviso:** los fallos que más vemos.
 
 1. **No comprar la entrada conjunta.** Mucha gente paga de más sin saberlo.
 2. **Calcular poco tiempo.** El conjunto da para medio día o más.

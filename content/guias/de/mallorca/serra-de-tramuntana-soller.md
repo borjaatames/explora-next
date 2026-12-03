@@ -96,7 +96,7 @@ Bergküche: **Frit, Tumbet, Arròs brut** und, aus Sóller, die **Orangen** und 
 
 ## Typische Fehler
 
-> **⚠️ Hinweis:** die Fehler, die wir am häufigsten sehen.
+> **Hinweis:** die Fehler, die wir am häufigsten sehen.
 
 1. **Das Auto im Sommer zu spät reservieren.** Für die Bergkette unverzichtbar; es wird schnell knapp.
 2. **Die Zeiten falsch einschätzen.** In der Tramuntana geht es langsam voran; plane nicht zu viele Stopps ein.

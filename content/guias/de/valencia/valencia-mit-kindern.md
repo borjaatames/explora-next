@@ -108,7 +108,7 @@ Das Wichtigste mit Kindern in Valencia: Versuch nicht, alles zu sehen. Die Altst
 
 Valencia ist sehr familienfreundlich: Fast alle Reisgerichte und Tapas passen gut zu Kindern. Um Reis ohne endlose Wartezeit zu essen, **reserviere** und geh früh hin (14:00 Uhr). Am Strand haben die Reisrestaurants an der Malvarrosa viel Platz. Als Nachmittagssnack **Horchata mit Fartons**, die schmecken immer.
 
-> **⚠️ Hinweis:** Reis ist ein Mittagsgericht und braucht Zeit (30–40 Min.). Mit hungrigen Kindern bestellst du zuerst ein paar Tapas, während die Paella zubereitet wird, oder du reservierst vorher.
+> **Hinweis:** Reis ist ein Mittagsgericht und braucht Zeit (30–40 Min.). Mit hungrigen Kindern bestellst du zuerst ein paar Tapas, während die Paella zubereitet wird, oder du reservierst vorher.
 
 ## Was wir mit Kindern NICHT empfehlen
 
@@ -119,7 +119,7 @@ Valencia ist sehr familienfreundlich: Fast alle Reisgerichte und Tapas passen gu
 
 ## Typische Fehler
 
-> **⚠️ Hinweis:** die Fehler, die wir bei Familien am häufigsten sehen.
+> **Hinweis:** die Fehler, die wir bei Familien am häufigsten sehen.
 
 1. **Das Oceanogràfic in der Saison nicht reservieren.** Es ist schnell ausverkauft, und es gibt lange Schlangen.
 2. **Ohne Fahrrad in den Turia gehen.** Das Rad ist die bequemste und lustigste Art, Zentrum, Stadt der Künste und Strand zu verbinden.

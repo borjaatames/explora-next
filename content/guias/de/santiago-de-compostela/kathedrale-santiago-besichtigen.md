@@ -98,7 +98,7 @@ Es handelt sich um die tägliche Messe (üblicherweise um **12:00 Uhr**, mit ein
 
 ## Typische Fehler
 
-> **⚠️ Hinweis:** die Fehler, die wir am häufigsten sehen.
+> **Hinweis:** die Fehler, die wir am häufigsten sehen.
 
 1. **Pórtico oder Dächer in der Saison nicht buchen:** Sie sind schnell ausverkauft.
 2. **Das kostenlose Gotteshaus mit den kostenpflichtigen Besichtigungen verwechseln.** Das sind unterschiedliche Dinge.

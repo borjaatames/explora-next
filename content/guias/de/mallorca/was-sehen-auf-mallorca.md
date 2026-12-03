@@ -101,7 +101,7 @@ Im Norden die **ummauerte Stadt Alcúdia** (mit dem römischen Pollentia daneben
 
 Die mallorquinische Küche ist bäuerlich und maritim geprägt. Unverzichtbar: die **Ensaïmada** (das Spiralgebäck, auch herzhaft mit Sobrasada), die **Sobrasada** (Wurst aus Schweinefleisch und Paprika), das **Pa amb oli**, der **Tumbet** (Ofengemüse), das **Frit mallorquí** und der **Arròs brut**. Zum Trinken Weine aus **Binissalem** und mallorquinischen Kräuterlikör als Digestif.
 
-> **⚠️ Hinweis:** an der ersten Reihe der touristischen Zonen an der Bucht dominieren Restaurants mit internationaler Speisekarte. Suche **Cellers** und Dorfrestaurants im Landesinneren (Sineu, Algaida), um echte mallorquinische Küche zu essen.
+> **Hinweis:** an der ersten Reihe der touristischen Zonen an der Bucht dominieren Restaurants mit internationaler Speisekarte. Suche **Cellers** und Dorfrestaurants im Landesinneren (Sineu, Algaida), um echte mallorquinische Küche zu essen.
 
 ## Was wir NICHT empfehlen
 
@@ -112,7 +112,7 @@ Die mallorquinische Küche ist bäuerlich und maritim geprägt. Unverzichtbar: d
 
 ## Typische Fehler der Besucher
 
-> **⚠️ Hinweis:** die Fehler, die wir am häufigsten sehen.
+> **Hinweis:** die Fehler, die wir am häufigsten sehen.
 
 1. **Das Auto im Sommer zu spät reservieren.** Es wird knapp und der Preis schießt in die Höhe.
 2. **Versuchen, alles in zwei Tagen zu sehen.** Die Insel ist groß; wähle Zonen.

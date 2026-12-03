@@ -111,7 +111,7 @@ Das **Ciutat Vella (Carmen, Kathedrale, Markt)** ist am praktischsten: alles zu 
 3. **Die gute Paella gibt es in der Albufera/El Palmar**, nicht auf der Plaza de la Reina.
 4. **Horchata mit Fartons** als Nachmittagssnack und **Agua de Valencia** als Aperitif.
 
-> **⚠️ Hinweis:** Sei misstrauisch gegenüber Restaurants mit laminierten Paella-Fotos, Anwerbern an der Tür und Speisekarten in fünf Sprachen gegenüber den Sehenswürdigkeiten. Geh zwei Straßen weiter, und alles wird besser.
+> **Hinweis:** Sei misstrauisch gegenüber Restaurants mit laminierten Paella-Fotos, Anwerbern an der Tür und Speisekarten in fünf Sprachen gegenüber den Sehenswürdigkeiten. Geh zwei Straßen weiter, und alles wird besser.
 
 ## Was wir NICHT empfehlen
 
@@ -122,7 +122,7 @@ Das **Ciutat Vella (Carmen, Kathedrale, Markt)** ist am praktischsten: alles zu 
 
 ## Typische Fehler der Besucher
 
-> **⚠️ Hinweis:** Die Fehler, die wir am häufigsten sehen.
+> **Hinweis:** Die Fehler, die wir am häufigsten sehen.
 
 1. **Das Oceanogràfic in der Hochsaison nicht reservieren:** Es ist schnell ausverkauft.
 2. **Paella zum Abendessen bestellen:** Du kommst zu einer unpassenden Uhrzeit oder bekommst eine aufgewärmte Version.

@@ -104,7 +104,7 @@ A melhor zona é o **centro histórico**, dentro da zona monumental: tudo a pé 
 
 A cozinha galega é puro produto. O essencial: **polvo á feira** (polvo com pimentão e azeite), **marisco** (percebes, lingueirão, vieiras), **empanada galega**, **pimentos de Padrón**, **lacón con grelos** (pá de porco com grelos) e, de sobremesa, a **tarta de Santiago** (bolo de amêndoa com a cruz do apóstolo). Para beber, **Albariño** das Rías Baixas ou **Ribeiro**, com uma aguardente ou uma queimada como digestivo.
 
-> **⚠️ Atenção:** evite as tascas mais turísticas da Rúa do Franco com angariadores à porta. O Mercado de Abastos e as ruas de trás do centro histórico são muito melhores em qualidade e preço.
+> **Atenção:** evite as tascas mais turísticas da Rúa do Franco com angariadores à porta. O Mercado de Abastos e as ruas de trás do centro histórico são muito melhores em qualidade e preço.
 
 ## O que não recomendamos
 
@@ -115,7 +115,7 @@ A cozinha galega é puro produto. O essencial: **polvo á feira** (polvo com pim
 
 ## Erros comuns dos visitantes
 
-> **⚠️ Atenção:** os deslizes que mais vemos.
+> **Atenção:** os deslizes que mais vemos.
 
 1. **Não reservar a visita às coberturas da catedral.** É uma visita diferente e muito recomendável.
 2. **Ficar-se por uma passagem rápida entre as Rías Baixas e a Corunha.** Santiago merece pelo menos um dia inteiro.

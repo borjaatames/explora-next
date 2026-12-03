@@ -96,7 +96,7 @@ Eine Stunde entfernt ist **Requena** Wein- und Cava-Land, mit einer mittelalterl
 
 ## Typische Fehler
 
-> **⚠️ Hinweis:** die Fehler, die wir am häufigsten sehen.
+> **Hinweis:** die Fehler, die wir am häufigsten sehen.
 
 1. **In El Palmar am Wochenende keinen Tisch reservieren** oder ohne Reservierung zur Sonnenuntergangsfahrt kommen (die ist als erste ausgebucht).
 2. **Vergessen, dass viele Burgen mittags oder montags geschlossen sind.** Prüfe die Öffnungszeiten.

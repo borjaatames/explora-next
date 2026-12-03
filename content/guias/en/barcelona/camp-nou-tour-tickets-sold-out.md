@@ -65,7 +65,7 @@ Barça's stadium is still under construction, and that changes what you see on t
 ## 1. What each ticket includes
 
 - **Barça Immersive Tour (from €28):** the interactive museum, with an audio guide in 14 languages; the **viewpoint over the works**; the "Spotify Camp Nou Live" 360º immersive room; and the Espai Barça project exhibition. It does not include the pitch, dressing rooms, press room or tunnel.
-- **Spotify Camp Nou Experience (from €69):** a guided visit with a panoramic view of the stadium and access to the lower tier, normally closed because of the works. Includes the museum. There are tours in Catalan, Spanish and English at 10:00, 12:00 and 14:00, and the rest are in English. You need to be at Access 15 15 minutes beforehand; if you're late, you miss the guided visit but can still enter the museum.
+- **Spotify Camp Nou Experience (from €69):** a guided visit with a panoramic view of the stadium and access to the lower tier, normally closed because of the works. Includes the museum. There are tours in Catalan, Spanish and English at 10:00, 12:00 and 14:00, and the rest are in English. You need to be at Access 15 fifteen minutes beforehand; if you're late, you miss the guided visit but can still enter the museum.
 - **Match Day Tour (from €149):** match days only, a few hours before kick-off. You go onto the pitch, through the competition areas and into the directors' box. **It does not include a match ticket** and it is not wheelchair accessible.
 
 **Museum prices:** general (ages 11 to 64) from €28; over-65s, students and children aged 4 to 10, from €21; ages 0 to 3, free.

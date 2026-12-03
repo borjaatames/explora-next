@@ -72,7 +72,7 @@ Drei Tage wären ideal — dann würden ein Vormittag in der Sierra Nevada oder 
 
 **Mit dem Auto.** Die Anreise ist einfach; im Zentrum zu parken, ein Albtraum. Ein großer Teil des Zentrums ist Umweltzone mit Kameras und automatischem Bußgeld, öffentliche Parkhäuser kosten 25–30 €/Tag.
 
-> **⚠️ Hinweis:** Lass das Auto im Hotelparkplatz oder in Parkhäusern am Stadtrand wie San Agustín oder Puerta Real und bewege dich zu Fuß. Versuche nicht, mit dem Auto in den Albaicín zu fahren. Die Umweltzone ist nicht optional: Die Kameras lesen das Kennzeichen, und das Bußgeld kommt per Post nach Hause.
+> **Hinweis:** Lass das Auto im Hotelparkplatz oder in Parkhäusern am Stadtrand wie San Agustín oder Puerta Real und bewege dich zu Fuß. Versuche nicht, mit dem Auto in den Albaicín zu fahren. Die Umweltzone ist nicht optional: Die Kameras lesen das Kennzeichen, und das Bußgeld kommt per Post nach Hause.
 
 **Mit dem Bus.** Alsa verbindet Granada mit praktisch ganz Spanien. Der Busbahnhof liegt 20 Gehminuten entfernt (Linie 33, 1,40 €). Besonders nützlich ab Málaga (1 Std. 30 Min.) und Sevilla (3 Std.).
 
@@ -80,11 +80,11 @@ Drei Tage wären ideal — dann würden ein Vormittag in der Sierra Nevada oder 
 
 Der Aufbau ist nicht verhandelbar: die Alhambra am ersten Tag, der Albaicín am Ende des ersten Tages, Zentrum und Cartuja am zweiten Tag. Umgekehrt zu machen verschärft die Erschöpfung, denn die Alhambra ist die längste und anstrengendste Besichtigung.
 
-> **⚠️ Hinweis:** Bevor du weiterliest, buche das Alhambra-Ticket. Offizielle Seite *tickets.alhambra-patronato.es*, Generaleintritt **22,27 €** (Nasridenpaläste, Alcazaba und Generalife, inkl. Servicegebühr). Sie sind drei bis vier Wochen im Voraus ausgebucht, vor allem im Frühling und Herbst. Die zugewiesene Uhrzeit für die Nasridenpaläste ist verbindlich: Kommst du zu spät, kommst du nicht hinein.
+> **Hinweis:** Bevor du weiterliest, buche das Alhambra-Ticket. Offizielle Seite *tickets.alhambra-patronato.es*, Generaleintritt **22,27 €** (Nasridenpaläste, Alcazaba und Generalife, inkl. Servicegebühr). Sie sind drei bis vier Wochen im Voraus ausgebucht, vor allem im Frühling und Herbst. Die zugewiesene Uhrzeit für die Nasridenpaläste ist verbindlich: Kommst du zu spät, kommst du nicht hinein.
 
 **Und wenn schon alles ausgebucht ist?** Passiert jede Woche. Es gibt ehrliche Alternativen: eine **Nachtbesichtigung der Nasridenpaläste** (12 €), separat verkauft und oft verfügbar, wenn die Tagesbesichtigung ausgebucht ist; oder eine **geführte Kleingruppenbesichtigung** mit einem autorisierten Anbieter, der manchmal noch Plätze hat (teurer, 45–65 €, dafür verstehst du, was du siehst).
 
-> **⚠️ Hinweis:** Was du NICHT tun solltest, ist auf anonymen Wiederverkaufsseiten zu kaufen. Meist handelt es sich um gefälschte oder doppelt vergebene Tickets — das Patronato verlangt am Eingang einen Ausweis, und stimmt der Name nicht überein, kommst du nicht hinein.
+> **Hinweis:** Was du NICHT tun solltest, ist auf anonymen Wiederverkaufsseiten zu kaufen. Meist handelt es sich um gefälschte oder doppelt vergebene Tickets — das Patronato verlangt am Eingang einen Ausweis, und stimmt der Name nicht überein, kommst du nicht hinein.
 
 ### Tag 1: Alhambra, Albaicín und Sacromonte
 
@@ -121,7 +121,7 @@ Um in den Albaicín hinaufzugehen, hast du zwei Optionen: **zu Fuß** über die 
 
 Der **Mirador de San Nicolás** ist die Standard-Postkarte: die gesamte Alhambra mit der Sierra Nevada dahinter. Der Bill Clinton zugeschriebene Satz vom "schönsten Sonnenuntergang der Welt" ist längst Klischee, aber der Ort ist es wert. Komm 30–45 Minuten vor Sonnenuntergang.
 
-> **⚠️ Hinweis:** Aufdringliche Straßenverkäufer, Musiker auf Trinkgeldsuche, Touristen mit Drohnen (lästig und über der Alhambra verboten). Nimmt dir das die Magie, geh 10 Minuten weiter zum **Mirador de San Cristóbal**: Du siehst mehr vom Norden Granadas und den Dächern des Albaicín, mit deutlich weniger Menschen.
+> **Hinweis:** Aufdringliche Straßenverkäufer, Musiker auf Trinkgeldsuche, Touristen mit Drohnen (lästig und über der Alhambra verboten). Nimmt dir das die Magie, geh 10 Minuten weiter zum **Mirador de San Cristóbal**: Du siehst mehr vom Norden Granadas und den Dächern des Albaicín, mit deutlich weniger Menschen.
 
 **21:30 – 23:30 Uhr | Sacromonte und Zambra**
 
@@ -189,7 +189,7 @@ Drei Grundsätze, die vor Ärger schützen:
 2. **Echte Öffnungszeiten:** Mittagessen 14:00–16:00 Uhr, Abendessen 21:00–23:00 Uhr. Vor 13:30 Uhr sind die Lokale leer.
 3. **Der Bierpreis verrät den Ort.** Ehrliche Taberna aus Granada: 1,80–2,50 €. Verlangt man dir 3,50 € ab, ist es touristisch.
 
-> **⚠️ Hinweis:** Fallen, die du meiden solltest — Restaurants mit laminierter Speisekarte in fünf Sprachen gegenüber der Alhambra oder an der Plaza Nueva, Restaurants mit Anwerbern an der Tür, Orte, die "authentische Tapas, jede anders" bewerben (die Tapa wählt das Haus, das ist gerade der Witz daran).
+> **Hinweis:** Fallen, die du meiden solltest — Restaurants mit laminierter Speisekarte in fünf Sprachen gegenüber der Alhambra oder an der Plaza Nueva, Restaurants mit Anwerbern an der Tür, Orte, die "authentische Tapas, jede anders" bewerben (die Tapa wählt das Haus, das ist gerade der Witz daran).
 
 ## Was wir NICHT empfehlen
 
@@ -209,7 +209,7 @@ Drei Grundsätze, die vor Ärger schützen:
 
 ## Typische Fehler von Besuchern
 
-> **⚠️ Hinweis:** Das sind die Fehler, die wir jede Woche beobachten. Vermeidest du sie, verändert sich die Reise.
+> **Hinweis:** Das sind die Fehler, die wir jede Woche beobachten. Vermeidest du sie, verändert sich die Reise.
 
 **1. Das Alhambra-Ticket nicht im Voraus buchen.** Der häufigste Fehler, wöchentlich wiederholt. Ohne die Nasridenpaläste bleibt Granada unvollständig.
 

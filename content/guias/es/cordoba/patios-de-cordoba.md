@@ -87,7 +87,7 @@ Si no vienes en mayo, no te quedas sin patios. El **Palacio de Viana** reúne **
 
 ## Errores típicos
 
-> **⚠️ Aviso:** los fallos que más vemos.
+> **Aviso:** los fallos que más vemos.
 
 1. **No reservar con mucha antelación** si viajas para la Fiesta de los Patios.
 2. **Intentar verlos todos.** Hay decenas; elige dos o tres barrios.

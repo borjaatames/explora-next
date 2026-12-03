@@ -62,7 +62,7 @@ Und das Wichtigste: Die Altstadt ist praktisch seit dem Mittelalter unversehrt. 
 | Juli–August | Wenn möglich vermeiden | 35–40 °C, brutale Anstiege in der prallen Sonne |
 | Karwoche | Nur für Prozessionen | Volle Stadt, teure Unterkünfte, überfüllte Sehenswürdigkeiten |
 
-> **⚠️ Hinweis:** Wenn du keine andere Wahl hast als Juli oder August, verlass Madrid um 8:00 Uhr und nutze die vier Vormittagsstunden vor der extremen Hitze. Am Nachmittag klimatisierte Museen oder schattige Terrassen.
+> **Hinweis:** Wenn du keine andere Wahl hast als Juli oder August, verlass Madrid um 8:00 Uhr und nutze die vier Vormittagsstunden vor der extremen Hitze. Am Nachmittag klimatisierte Museen oder schattige Terrassen.
 
 > **⭐ Tipp:** November ist der unterschätzte Monat. Die Nebelsaison beginnt, und die Stadt beim Erwachen aus den Wolken vom Mirador del Valle aus zu sehen, gehört zu den schönsten Bildern Spaniens.
 
@@ -82,7 +82,7 @@ Empfohlen, wenn du im Zentrum Madrids wohnst und Zeit sparen willst.
 
 Wichtige Parkplätze: **Safont** (0,40 € pro Stunde für Besucher ohne Wohnsitz in Toledo, laut Stadtverwaltung der günstigste Tarif der Parkzonen; direkt bei den Rolltreppen, die zur Altstadt hochführen), **Cardenal** (bei der Puerta de Bisagra) und der Parkplatz am **Bahnhof** (wenn du Auto und Gehen kombinierst).
 
-> **⚠️ Hinweis:** Versuch nicht, mit dem Auto in die Altstadt zu fahren. Die Straßen sind mittelalterlich, es gibt eine Zufahrtskontrolle per Kennzeichen, und das Bußgeld ist erheblich. Parke unten und geh mit der Rolltreppe oder zu Fuß hinauf.
+> **Hinweis:** Versuch nicht, mit dem Auto in die Altstadt zu fahren. Die Straßen sind mittelalterlich, es gibt eine Zufahrtskontrolle per Kennzeichen, und das Bußgeld ist erheblich. Parke unten und geh mit der Rolltreppe oder zu Fuß hinauf.
 
 ### 3. Bus (die günstigste)
 
@@ -181,7 +181,7 @@ Mit dem Auto 1 Stunde. Mit dem AVE letzter Zug gegen 21:30 Uhr — vorher prüfe
 
 ## Typische Fehler von Besuchern in Toledo
 
-> **⚠️ Hinweis:** Das sind die Fehler, die wir jedes Wochenende beobachten. Lies sie, bevor du Madrid verlässt.
+> **Hinweis:** Das sind die Fehler, die wir jedes Wochenende beobachten. Lies sie, bevor du Madrid verlässt.
 
 **1. Um 11:00 Uhr ankommen.** Du verlierst den Vormittag. Verlass Madrid früh (8:00–9:00 Uhr). Der erste AVE oder eine frühe Autofahrt geben dir den ganzen Vormittag in Toledo. Der Unterschied ist enorm.
 

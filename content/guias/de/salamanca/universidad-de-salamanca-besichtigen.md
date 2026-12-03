@@ -64,7 +64,7 @@ Viele kommen nach Salamanca und denken, "die Universität" sei ein einziges Geb�
 
 **Montagnachmittags** (ab 14:00 Uhr im Sommer, im Winter früher) ist der Eintritt ins Historische Gebäude kostenlos.
 
-> **⚠️ Hinweis:** Der kostenlose Zeitraum hat einen Haken. Es bildet sich schon 30–45 Minuten vor Öffnung eine Schlange, die Kapazität ist begrenzt (in der Hochsaison wird der Einlass nicht garantiert), und wenn du nur montags Zeit hast, geh mit Puffer vor 14:00 Uhr hin. Wenn du flexibel bist, zahl lieber die 10 € an einem anderen Tag und genieß den Besuch ohne Stress.
+> **Hinweis:** Der kostenlose Zeitraum hat einen Haken. Es bildet sich schon 30–45 Minuten vor Öffnung eine Schlange, die Kapazität ist begrenzt (in der Hochsaison wird der Einlass nicht garantiert), und wenn du nur montags Zeit hast, geh mit Puffer vor 14:00 Uhr hin. Wenn du flexibel bist, zahl lieber die 10 € an einem anderen Tag und genieß den Besuch ohne Stress.
 
 ### Öffnungszeiten
 
@@ -88,7 +88,7 @@ Und dann gibt es noch **den berühmten Frosch auf einem Totenschädel**. Die lok
 
 > **⭐ Tipp:** Wo genau er sich befindet, verraten wir nicht. Das würde einen Teil des Reizes zerstören. Aber hier ein Hinweis: Er sitzt höher, als du denkst, und ist kleiner. Betrachte die Fassade geduldig, geh mit der Nase nah heran, geh jedes Relief durch.
 
-> **⚠️ Hinweis:** Es ist nicht einfach. Viele Besucher suchen 20 Minuten und geben auf. Empfehlung: Such die ersten 15 Minuten selbst, und wenn du ihn nicht findest, frag jemanden, der schon einmal stehen geblieben ist, um zu suchen. Touristen teilen das Geheimnis problemlos.
+> **Hinweis:** Es ist nicht einfach. Viele Besucher suchen 20 Minuten und geben auf. Empfehlung: Such die ersten 15 Minuten selbst, und wenn du ihn nicht findest, frag jemanden, der schon einmal stehen geblieben ist, um zu suchen. Touristen teilen das Geheimnis problemlos.
 
 ## Was man im Historischen Gebäude sieht
 
@@ -122,7 +122,7 @@ Kapelle aus dem 18. Jahrhundert (sie ersetzt ein früheres Oratorium aus dem 15.
 
 Für viele **der Höhepunkt des Besuchs**. Es ist die älteste Universitätsbibliothek Europas (1254), gegründet von Alfons X. dem Weisen. Sie besitzt Manuskripte und Inkunabeln, die Weltschätze sind: mittelalterliche Texte, Bücher der Renaissance, einzigartige Exemplare der frühen spanischen Druckkunst.
 
-> **⚠️ Hinweis:** Die Bibliothek **kann nicht von innen besichtigt werden**. Man sieht sie nur von einer verglasten Treppe aus, die einen Blick hinein erlaubt, ohne einzutreten. Achtung: Viele Besucher erwarten, den Raum betreten zu können, und sind enttäuscht, wenn sie merken, dass es "nur von außen" möglich ist.
+> **Hinweis:** Die Bibliothek **kann nicht von innen besichtigt werden**. Man sieht sie nur von einer verglasten Treppe aus, die einen Blick hinein erlaubt, ohne einzutreten. Achtung: Viele Besucher erwarten, den Raum betreten zu können, und sind enttäuscht, wenn sie merken, dass es "nur von außen" möglich ist.
 
 Trotzdem beeindruckt der Anblick: jahrhundertealte Holzregale voller antiker Bücher, Lesepulte, eine Atmosphäre, die sich in 300 Jahren nicht verändert hat.
 
@@ -160,7 +160,7 @@ Die ausgewogene Empfehlung sind **2,5 Stunden**: genug Zeit für das vollständi
 
 **Geführte Tour mit offiziellem Guide:** sehr empfehlenswert, wenn du nichts über die Geschichte der Universität weißt, mit älteren Kindern oder Jugendlichen unterwegs bist (Guides machen den Inhalt zugänglicher) oder Anekdoten und Legenden hören möchtest, die nicht auf den Schildern stehen. Es gibt offizielle geführte Touren, die direkt an der Kasse oder online gebucht werden können. Dauer: 1–1,5 Stunden.
 
-> **⚠️ Hinweis:** Verwechsle sie nicht mit Free Tours. Die nächtlichen Free Tours durch Salamanca **betreten das Gebäude nicht**. Sie gehen nur um die Fassade herum. Wenn du hinein möchtest, zahl den Eintritt oder buch eine offizielle Tour.
+> **Hinweis:** Verwechsle sie nicht mit Free Tours. Die nächtlichen Free Tours durch Salamanca **betreten das Gebäude nicht**. Sie gehen nur um die Fassade herum. Wenn du hinein möchtest, zahl den Eintritt oder buch eine offizielle Tour.
 
 [actividad: tour-a-pie-salamanca-guia-local]
 
@@ -189,4 +189,4 @@ Die acht häufigsten Fehler, die wir bei jedem Besuch beobachten. Wenn du sie ve
 Die Universität von Salamanca ist kein Denkmal wie jedes andere: Sie ist die älteste noch lebende Institution Spaniens, mit Hörsälen, die noch nach der Zeit riechen. Wenn du sie geduldig besuchst (die 10 € bezahlst, nicht auf kostenlosen Eintritt hoffst), dir vorher etwas Geschichte aneignest und dir 2,5 Stunden Zeit nimmst, nimmst du eines der dichtesten kulturellen Erlebnisse jeder Spanienreise mit nach Hause.
 
 Und der Frosch... wartet auf dich. Wenn du ihn beim ersten Versuch findest, sagt man, du kehrst nach Salamanca zurück. **Und du wirst zurückkehren** — nicht wegen des Frosches, sondern weil die Stadt einen einfängt.
-</content>
+

@@ -90,7 +90,7 @@ Am besten ist die **Altstadt**, innerhalb der monumentalen Zone: alles zu Fuß e
 
 Die galicische Küche ist pures Produkt. Unverzichtbar: **Pulpo á feira** (Oktopus mit Paprikapulver und Öl), **Meeresfrüchte** (Entenmuscheln, Schwertmuscheln, Jakobsmuscheln), die **galicische Empanada**, **Pimientos de Padrón**, **Lacón con grelos** (Schweinefleisch mit Rübengrün) und zum Nachtisch die **Tarta de Santiago** (Mandelkuchen mit dem Kreuz des Apostels). Zum Trinken **Albariño** aus den Rías Baixas oder **Ribeiro**, und als Digestif ein Orujo oder eine Queimada.
 
-> **⚠️ Hinweis:** Meide die touristischeren Tabernas der Rúa do Franco mit Anwerbern an der Tür. Der Mercado de Abastos und die Gassen hinter der Altstadt bieten deutlich mehr Qualität und ein besseres Preis-Leistungs-Verhältnis.
+> **Hinweis:** Meide die touristischeren Tabernas der Rúa do Franco mit Anwerbern an der Tür. Der Mercado de Abastos und die Gassen hinter der Altstadt bieten deutlich mehr Qualität und ein besseres Preis-Leistungs-Verhältnis.
 
 ## Was wir NICHT empfehlen
 
@@ -101,7 +101,7 @@ Die galicische Küche ist pures Produkt. Unverzichtbar: **Pulpo á feira** (Okto
 
 ## Typische Fehler der Besucher
 
-> **⚠️ Hinweis:** die Fehler, die wir am häufigsten sehen.
+> **Hinweis:** die Fehler, die wir am häufigsten sehen.
 
 1. **Den Aufstieg auf die Dächer der Kathedrale nicht buchen.** Es ist eine andere, sehr empfehlenswerte Besichtigung.
 2. **Nur auf der Durchreise zwischen den Rías Baixas und A Coruña.** Santiago verdient mindestens einen vollen Tag.

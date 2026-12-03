@@ -61,7 +61,7 @@ Busse aus Las Palmas und dem übrigen Süden halten in Playa del Inglés und am 
 
 Du darfst nur auf den **markierten Wegen** und am Ufer gehen. Verboten ist es, sie zu verlassen, **Windschutzmauern** aus Sand zu bauen, Tiere zu stören oder Müll zu hinterlassen. Ein Teil des Strandes ist **FKK-Bereich**: Lass dich nicht überraschen.
 
-> **⚠️ Achtung:** In den Dünen gibt es weder Schatten noch Wasser. Nimm mindestens einen Liter pro Person mit, dazu Kappe, Sonnenschutz und Schuhe, die du am Ufer ausziehen kannst. Der Sand wird im Sommer extrem heiß.
+> **Achtung:** In den Dünen gibt es weder Schatten noch Wasser. Nimm mindestens einen Liter pro Person mit, dazu Kappe, Sonnenschutz und Schuhe, die du am Ufer ausziehen kannst. Der Sand wird im Sommer extrem heiß.
 
 ## Der Kamelritt
 

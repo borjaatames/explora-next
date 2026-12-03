@@ -97,7 +97,7 @@ Wenn du übernachtest, ist die beste Gegend das **Umfeld der Mezquita und der Ju
 
 Die Küche Córdobas ist herzhaft und sehr gut. Über Salmorejo und Rabo de toro hinaus, probiere den **Flamenquín** (gerolltes und paniertes Schweinefleisch), die **Mazamorra** (ein weißer Mandel-Salmorejo) und zum Nachtisch den **Pastel cordobés**. Zum Trinken die Weine aus **Montilla-Moriles**, ähnlich dem Fino aus Jerez.
 
-> **⚠️ Hinweis:** Meide Restaurants mit laminierter Speisekarte in mehreren Sprachen und Anwerbern an der Tür direkt gegenüber der Mezquita: Touristenpreise und mittelmäßige Qualität. Geh zwei oder drei Straßen weiter Richtung Judería oder San Basilio, und alles wird besser.
+> **Hinweis:** Meide Restaurants mit laminierter Speisekarte in mehreren Sprachen und Anwerbern an der Tür direkt gegenüber der Mezquita: Touristenpreise und mittelmäßige Qualität. Geh zwei oder drei Straßen weiter Richtung Judería oder San Basilio, und alles wird besser.
 
 ## Was wir NICHT empfehlen
 
@@ -108,7 +108,7 @@ Die Küche Córdobas ist herzhaft und sehr gut. Über Salmorejo und Rabo de toro
 
 ## Typische Fehler der Besucher
 
-> **⚠️ Hinweis:** die Fehler, die wir am häufigsten sehen.
+> **Hinweis:** die Fehler, die wir am häufigsten sehen.
 
 1. **Das Ticket für die Mezquita nicht reservieren.** In der Hochsaison sind die Schlangen lang; der Prioritätseinlass spart viel Zeit.
 2. **Die Mezquita für den Nachmittag aufheben.** Hitze, Menschenmassen und Eile.

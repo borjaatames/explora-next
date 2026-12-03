@@ -93,7 +93,7 @@ La ville romaine se trouve sur la plage même de Bolonia. L'entrée est gratuite
 
 ## Le facteur levante
 
-> **⚠️ Attention :** le **levante** (vent de terre d'est) peut rendre impraticable une plage ouverte comme Bolonia ou Los Lances en toute saison. S'il souffle fort, partez vers une crique abritée ou remplacez le programme par la vieille ville. À Tarifa, au contraire, le vent est l'attraction (pour les sports).
+> **Attention :** le **levante** (vent de terre d'est) peut rendre impraticable une plage ouverte comme Bolonia ou Los Lances en toute saison. S'il souffle fort, partez vers une crique abritée ou remplacez le programme par la vieille ville. À Tarifa, au contraire, le vent est l'attraction (pour les sports).
 
 ## Quand y aller
 

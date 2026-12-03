@@ -53,7 +53,7 @@ Die echte katalanische Küche ist **mediterran, marktorientiert**, basierend auf
 | Merienda (Nachmittagssnack) | 17:30-19:30 Uhr | Granjas, Konditoreien |
 | Abendessen | 20:30-23:00 Uhr | Früher als in Madrid oder Sevilla |
 
-> **⚠️ Hinweis:** die authentischen Lokale haben nicht den ganzen Tag geöffnet. Wer um 17:00 Uhr essen will, landet in einer Touristenbar. Passe deine Zeiten an.
+> **Hinweis:** die authentischen Lokale haben nicht den ganzen Tag geöffnet. Wer um 17:00 Uhr essen will, landet in einer Touristenbar. Passe deine Zeiten an.
 
 ## Tapas, Theke und Vermut
 
@@ -81,7 +81,7 @@ Vier Orte, an denen man **wirklich katalanisch** isst, keine merkwürdige Fusion
 
 **Cal Pep** (Plaça de les Olles 8, Born). Legendäre Fischtheke. **Keine Tische**: man isst an der Theke, im Moment, was der Koch vorsetzt. Teuer (60-80 € pro Person), aber ein Erlebnis. Reservierung unerlässlich, oder du kommst um 13:00 Uhr zur Öffnung.
 
-> **⚠️ Hinweis:** Cal Pep ist nicht für jedes Budget. Aber wer ein besonderes Abendessen möchte, findet hier eines der Highlights.
+> **Hinweis:** Cal Pep ist nicht für jedes Budget. Aber wer ein besonderes Abendessen möchte, findet hier eines der Highlights.
 
 ## Brunch und Frühstück
 
@@ -95,7 +95,7 @@ Barcelona hat eine **erstklassige Brunch-Kultur**, eine Mischung aus katalanisch
 
 **Federal Café** (Carrer Parlament 39, Sant Antoni). Der Urvater des Barcelona-Brunchs. Australier eröffneten diesen Ort vor einem Jahrzehnt und schufen die Szene. Avocado-Toast, Eier Benedict, Spezialitätenkaffee. Sehr modern, aber gut gemacht.
 
-> **⚠️ Hinweis:** samstags und sonntags gibt es beim Federal Café 30-45 Minuten Wartezeit. Geh unter der Woche oder sehr früh.
+> **Hinweis:** samstags und sonntags gibt es beim Federal Café 30-45 Minuten Wartezeit. Geh unter der Woche oder sehr früh.
 
 ## Schnell, aber gut
 
@@ -124,7 +124,7 @@ Müsste man 4 Viertel zum Essen in Barcelona auswählen, wären es diese:
 
 ## Die 4 Fallen, die man vermeiden sollte
 
-> **⚠️ Hinweis:** das sind die vier universellen Fallen Barcelonas am Tisch. Präge sie dir ein, bevor du das Hotel verlässt.
+> **Hinweis:** das sind die vier universellen Fallen Barcelonas am Tisch. Präge sie dir ein, bevor du das Hotel verlässt.
 
 **1. Die gesamten Las Ramblas — ISS DORT NICHT MAL EINEN KAFFEE.** Das ist der häufigste Fehler Nr. 1 der Barcelona-Besucher. Las Ramblas sind komplett touristisiert. Jede Bar, Terrasse oder jedes Restaurant ist eine sichere Falle: überhöhte Preise, mittelmäßige Qualität. Überquere Las Ramblas, fotografiere sie, iss dort nicht. Nicht mal einen Kaffee.
 
@@ -138,7 +138,7 @@ Müsste man 4 Viertel zum Essen in Barcelona auswählen, wären es diese:
 
 **1. Pa amb tomàquet.** Der König des katalanischen Tisches. Brot, **mit reifer Tomate eingerieben**, natives Olivenöl extra, Salz. Scheinbar simpel, aber gut gemacht außergewöhnlich.
 
-> **⚠️ Hinweis:** Echtheitstest für Pa amb tomàquet — wenn man es dir mit geschnittener Tomate obendrauf serviert (in Scheiben oder Würfeln), ist es nicht authentisch. Die Tomate wird **eingerieben**, nicht als Zutat aufgelegt. Wenn du das so siehst, ist es ein schlechtes Zeichen.
+> **Hinweis:** Echtheitstest für Pa amb tomàquet — wenn man es dir mit geschnittener Tomate obendrauf serviert (in Scheiben oder Würfeln), ist es nicht authentisch. Die Tomate wird **eingerieben**, nicht als Zutat aufgelegt. Wenn du das so siehst, ist es ein schlechtes Zeichen.
 
 **2. Bomba de la Barceloneta.** Riesige Kartoffelkrokette gefüllt mit Hackfleisch, frittiert, mit Brava-Sauce und Alioli obenauf. Erfunden in La Cova Fumada während der Nachkriegszeit. Heute wird sie in vielen Bars zubereitet, aber der beste Ort ist der Ursprungsort.
 
@@ -160,7 +160,7 @@ Orte für authentischen Vermut: **Bormuth** (Born), **Bar Calders** (Sant Antoni
 
 ## Typische Fehler von Besuchern am Tisch
 
-> **⚠️ Hinweis:** die acht Fehler, die wir bei jedem Besuch sehen. Vermeide sie, und du isst wie ein Local.
+> **Hinweis:** die acht Fehler, die wir bei jedem Besuch sehen. Vermeide sie, und du isst wie ein Local.
 
 **1. Auf Las Ramblas essen.** Schon gesagt. Nicht mal einen Kaffee.
 

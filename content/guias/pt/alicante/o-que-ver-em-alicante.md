@@ -113,7 +113,7 @@ A base mais prática é o **centro** (à volta da Explanada, do centro históric
 
 Alicante é terra de arroz, e não só de paelha: prove o **arroz a banda** (com caldo de peixe), o **arroz del senyoret** (tudo já descascado), o **caldoso** e o seco com crosta. Acrescente as **salazones** (peixe curado como a mojama e as ovas), a **coca** e, ali perto, o **turrón de Jijona**. Para beber, vinhos locais e horchata no verão.
 
-> **⚠️ Atenção:** evite os restaurantes de arroz da frente do porto com fotografias no menu. Afaste-se uma ou duas ruas em direção ao centro histórico ou pergunte pelos de sempre, e comerá arroz a sério.
+> **Atenção:** evite os restaurantes de arroz da frente do porto com fotografias no menu. Afaste-se uma ou duas ruas em direção ao centro histórico ou pergunte pelos de sempre, e comerá arroz a sério.
 
 ## O que não recomendamos
 
@@ -124,7 +124,7 @@ Alicante é terra de arroz, e não só de paelha: prove o **arroz a banda** (com
 
 ## Erros comuns dos visitantes
 
-> **⚠️ Atenção:** os deslizes que mais vemos.
+> **Atenção:** os deslizes que mais vemos.
 
 1. **Deixar Tabarca de fora.** É o que distingue Alicante de outras cidades de praia.
 2. **Não usar o TRAM.** Liga o centro, as praias e a Costa Blanca sem carro.

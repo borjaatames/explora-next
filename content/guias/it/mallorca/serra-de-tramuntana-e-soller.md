@@ -106,7 +106,7 @@ Cucina di montagna: **frit, tumbet, arròs brut** e, da Sóller, le **arance** e
 
 ## Errori tipici
 
-> **⚠️ Attenzione:** le sviste che vediamo più spesso.
+> **Attenzione:** le sviste che vediamo più spesso.
 
 1. **Prenotare l'auto tardi in estate.** Indispensabile per la Serra; vanno a ruba.
 2. **Calcolare male i tempi.** Nella Tramuntana si va piano; non mettere troppe tappe.

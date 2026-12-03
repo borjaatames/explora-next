@@ -63,7 +63,7 @@ preguntasFrecuentes:
 - pregunta: ¿Qué hizo Gaudí en la catedral de Palma?
   respuesta: 'Gaudí restauró y reformó el interior entre 1904 y 1914: trasladó el coro al presbiterio, instaló el baldaquino de hierro forjado y cerámica sobre el altar, y abrió nuevas claraboyas para mejorar la iluminación. Una de sus obras menos conocidas pero muy significativa.'
 - pregunta: ¿Es el rosetón más grande del mundo?
-  respuesta: 'Es uno de los más grandes del mundo en gótico: mide 12,5 metros de diámetro y tiene 1.236 piezas de vidrio de colores. El fenómeno óptico del 2 de febrero (Candelaria) es famoso entre los fotografos.'
+  respuesta: 'Es uno de los más grandes del mundo en gótico: mide 12,5 metros de diámetro y tiene 1.236 piezas de vidrio de colores. El fenómeno óptico del 2 de febrero (Candelaria) es famoso entre los fotógrafos.'
 - pregunta: ¿Cuándo es mejor visitarla?
   respuesta: A primera hora de la mañana (cuando abre) para evitar grupos turísticos. La luz entra mejor desde el este por las mañanas.
 - pregunta: '¿Cuál es la política de cancelación?'

@@ -107,7 +107,7 @@ La regola d'oro: **non serve entrare ovunque**. Il complesso architettonico, con
 
 ## Errori tipici
 
-> **⚠️ Attenzione:** le sviste che vediamo più spesso.
+> **Attenzione:** le sviste che vediamo più spesso.
 
 1. **Non prenotare l'Oceanogràfic in alta stagione.** Si esaurisce; le code in biglietteria sono lunghe.
 2. **Calcolare poco tempo.** Molti prenotano due ore e se ne vanno con la sensazione di non averlo visto.

@@ -68,7 +68,7 @@ Sale de la **estación base (2.356 m)** junto a la carretera TF-21 y sube en **m
 - **Mirador de Pico Viejo:** el cráter vecino y, al fondo, La Gomera, La Palma y El Hierro.
 - **Telesforo Bravo:** el camino a la cima, solo con permiso.
 
-> **⚠️ Aviso:** el teleférico cierra con viento fuerte o hielo, sobre todo en invierno. Reserva hora, lleva abrigo y calzado cerrado: no se puede subir con sandalias ni tacones.
+> **Aviso:** el teleférico cierra con viento fuerte o hielo, sobre todo en invierno. Reserva hora, lleva abrigo y calzado cerrado: no se puede subir con sandalias ni tacones.
 
 ## El permiso para la cima
 

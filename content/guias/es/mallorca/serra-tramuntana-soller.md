@@ -106,7 +106,7 @@ Cocina de montaña: **frit, tumbet, arròs brut** y, de Sóller, las **naranjas*
 
 ## Errores típicos
 
-> **⚠️ Aviso:** los fallos que más vemos.
+> **Aviso:** los fallos que más vemos.
 
 1. **Reservar el coche tarde en verano.** Imprescindible para la sierra; vuela.
 2. **Calcular mal los tiempos.** En la Tramuntana se va lento; no metas demasiadas paradas.

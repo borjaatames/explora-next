@@ -102,7 +102,7 @@ La base più comoda è il **Casco Viejo** (atmosfera e pintxos sotto casa) o l'*
 
 Bilbao è una delle capitali gastronomiche d'Europa: arriva affamato. La star è il **pintxo**, che si mangia andando di bar in bar (txikiteo) intorno a **Plaza Nueva**, nel Casco Viejo e nell'Ensanche. Non perderti la **Gilda** (il pintxo di peperoncino guindilla, oliva e acciuga), il **bacalao al pil-pil** o **a la vizcaína** (baccalà), la **txuleta** (costata alla griglia), il **marmitako** (stufato di tonno) e le **kokotxas**. Da bere, **txakoli** (versato dall'alto) o un Rioja Alavesa della zona accanto.
 
-> **⚠️ Attenzione:** i pintxos migliori non sono sempre esposti sul bancone; molti si ordinano caldi e preparati al momento. Chiedi la lavagna del giorno e spostati tra più bar invece di restare in uno solo.
+> **Attenzione:** i pintxos migliori non sono sempre esposti sul bancone; molti si ordinano caldi e preparati al momento. Chiedi la lavagna del giorno e spostati tra più bar invece di restare in uno solo.
 
 ## Cosa non ti consigliamo
 
@@ -113,7 +113,7 @@ Bilbao è una delle capitali gastronomiche d'Europa: arriva affamato. La star è
 
 ## Errori comuni dei visitatori
 
-> **⚠️ Attenzione:** gli scivoloni che vediamo più spesso.
+> **Attenzione:** gli scivoloni che vediamo più spesso.
 
 1. **Non prenotare il biglietto del Guggenheim in alta stagione.** Le code possono essere lunghe.
 2. **Considerare Bilbao una meta solo per musei.** La cucina vale altrettanto.
