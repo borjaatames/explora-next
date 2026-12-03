@@ -53,7 +53,7 @@ informacionImportante:
   - Large luggage or bulky backpacks
   aTenerEnCuenta:
   - 'Small group: maximum 6 people — fills up fast, book in advance'
-  - Flagged as «Likely to sell out» by the operator — high demand
+  - Flagged as Often sells out by the operator — high demand
   - Flash, selfie sticks and tripods are forbidden in the museum
   - Touching the works and bringing food/drinks is not allowed
   - Some halls (including the Guernica's) don't allow photography
@@ -78,7 +78,7 @@ opinionEditorial: 'The best Reina Sofía option on GetYourGuide for quality-expe
   The difference vs the standard Reina Sofía tour is noticeable: max 6 here (vs 15-25 in the standard), duration is 90 minutes (vs 75), gratuities are included and there''s a hotel-pickup option. Price is €50 vs €38 for the standard — the difference is justified if you value the depth of the storytelling and individual attention.
 
 
-  What''s worth knowing: it''s flagged «Likely to sell out», so book in advance if your dates are fixed. And as on any Reina Sofía tour, there are strict rules — no flash, selfie sticks, tripods, food/drinks or touching the works. If you''re travelling in a group of 4-5 people, you''ll practically have the tour almost private at a fraction of the price of a real private tour.
+  What''s worth knowing: it''s flagged Often sells out, so book in advance if your dates are fixed. And as on any Reina Sofía tour, there are strict rules — no flash, selfie sticks, tripods, food/drinks or touching the works. If you''re travelling in a group of 4-5 people, you''ll practically have the tour almost private at a fraction of the price of a real private tour.
 
   '
 atraccionesRelacionadas:
@@ -150,5 +150,5 @@ Strict museum rules:
 
 - Anyone after the cheapest Reina Sofía option: the standard tour at €38 is €12 less.
 - Anyone needing simultaneous bilingual tour: here you pick one language at booking.
-- Anyone who can't plan ahead: «Likely to sell out» means it fills up.
+- Anyone who can't plan ahead: Often sells out means it fills up.
 - Anyone after self-guided audio: there's a ticket + audio guide option for €13.

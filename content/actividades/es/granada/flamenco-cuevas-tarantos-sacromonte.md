@@ -59,7 +59,7 @@ preguntasFrecuentes:
 - pregunta: ¿En qué se diferencia de la Cueva Los Amayas o La Faraona?
   respuesta: Cuevas Los Tarantos lleva funcionando desde 1972 — es la más veterana del Sacromonte. El aforo es mayor que en Los Amayas (60 personas) o La Faraona (25 personas), lo cual permite tener bebida incluida y un elenco artístico amplio. La Faraona es más íntima; Los Amayas tiene mejores vistas a la Alhambra. Los Tarantos es la más estable y reseñada (2.093 valoraciones) — es "la apuesta segura" del Sacromonte si nunca has visto flamenco en cueva.
 - pregunta: ¿Está incluida la cena?
-  respuesta: No. La entrada incluye solo 1 bebida (cerveza, vino o refresco) y el espectáculo. Hay cocina tradicional andaluza disponible si quieres cenar antes del show, pero se paga aparte. Si te apetece flamenco + cena en el mismo local, hay otras opciones del comparador donde la cena viene incluida (Jardines de Zoraya con cena, por ejemplo).
+  respuesta: No. La entrada incluye solo 1 bebida (cerveza, vino o refresco) y el espectáculo. Hay cocina tradicional andaluza disponible si quieres cenar antes del show, pero se paga aparte. Si te apetece flamenco + cena en el mismo local, hay otras opciones de nuestra selección donde la cena viene incluida (Jardines de Zoraya con cena, por ejemplo).
 - pregunta: ¿Cómo llego al Sacromonte?
   respuesta: 'A pie desde Plaza Nueva por la Cuesta del Chapiz (30-35 minutos en cuesta). En autobús C2 (microbús del Albayzín-Sacromonte) subes directamente en 15 minutos. En taxi son 5-7 € desde el centro. De noche, taxi para volver es lo más cómodo: los callejones del Sacromonte son empinados y poco iluminados.'
 - pregunta: ¿Cuánto antes hay que llegar?

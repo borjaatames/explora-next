@@ -68,13 +68,13 @@ informacionImportante:
   - 'Languages: English, Spanish (pick at booking — monolingual)'
   - Total experience ~1.5 hours including the cava at the end
   - Free 24-hour cancellation — flexible if plans change
-  - «Likely to sell out» — book at least 1 week ahead in summer (May-September)
+  - Often sells out — book at least 1 week ahead in summer (May-September)
   - The roof terrace MAY close in case of heavy rain — operator reschedules or refunds in that case
 accesibilidad: Casa Milà is wheelchair accessible — the lifts and the rooftop area are accessible. The semi-guided format with stops at each level can accommodate wheelchair users; advise the operator when booking. Some areas of the rooftop's trencadís floor are uneven — full mobility may be limited.
 politicaCancelacion: Free cancellation up to 24 hours before for a full refund. «Reserve now & pay later» option also available. In case of heavy rain that forces the rooftop to close, the operator reschedules or refunds.
 preguntasFrecuentes:
 - pregunta: Is this similar to Casa Batlló's Night Visit with Live Music?
-  respuesta: 'Different format. Casa Batlló''s Night Visit with Live Music (t168768, €64) features a 1-hour rooftop CONCERT with a band. THIS Casa Milà Night Experience features an AUDIOVISUAL SHOW projected on the rooftop chimneys — light + video mapping, no live musicians. The vibe is also different: Casa Batlló is concert-like (you sit at a table, drink cava, watch a performance), Casa Milà is immersive walk-through (you move through the building, watching projections at each level). Both end with cava. Casa Milà is cheaper (~€39,50 vs €64) and more about Gaudí''s architecture; Casa Batlló is more about the music+atmosphere combo.'
+  respuesta: 'Different format. Casa Batlló''s Night Visit with Live Music features a 1-hour rooftop CONCERT with a band. THIS Casa Milà Night Experience features an AUDIOVISUAL SHOW projected on the rooftop chimneys — light + video mapping, no live musicians. The vibe is also different: Casa Batlló is concert-like (you sit at a table, drink cava, watch a performance), Casa Milà is immersive walk-through (you move through the building, watching projections at each level). Both end with cava. Casa Milà is cheaper (~€39,50 vs €64) and more about Gaudí''s architecture; Casa Batlló is more about the music+atmosphere combo.'
 - pregunta: Is the «semi-guided» format good value vs the daytime audio ticket?
   respuesta: Different products entirely. Daytime audio ticket (~€25, 18,195 reviews at 4.7) = self-paced, audio narration, full building, daytime light. Night Experience (~€39,50, 4,913 reviews at 4.4) = guided intros + multimedia shows + cava, dramatic evening lighting. The 0.3-point rating gap (4.4 vs 4.7) tells you that some Night Experience visitors expected something different than what they got — typically «I wanted a deeper guided tour» or «the multimedia felt rushed». Read the description carefully before booking. For most visitors, doing the audio ticket once during the day is enough; the Night Experience is a second visit for committed Gaudí fans or couples wanting atmospheric romance.
 - pregunta: What does the rooftop audiovisual show actually look like?
@@ -88,10 +88,10 @@ variantes:
 opinionEditorial: 'Casa Milà''s signature night experience — 4,913 reviews at 4.4/5, vendida directly by GetYourGuide (with the «Official ticket» badge because Casa Milà / Fundació Catalunya La Pedrera is the underlying operator). The pitch is clean: 1.5-hour semi-guided night visit + light/sound projections in the courtyards + audiovisual mapping show on the rooftop + cava at the end, at €39,50 (official) or ~€42 on GetYourGuide. The rating 4.4/5 is solid but visibly lower than the daytime audio ticket''s 4.7 — the gap is driven by expectation mismatch (visitors expecting a fully live-guided tour get short intros + multimedia, which can disappoint if you didn''t read the listing).
 
 
-  Two operational notes: **(1)** the semi-guided format is honestly described as «guide gives short intro on each level before the projection starts» — NOT a deep guided tour. If you want narrative depth, the Early-Morning Access Guided Tour (t913306, ~€40, 220 reviews at 4.8) is the better choice — same price band, full live guide, no multimedia. **(2)** the rooftop is open-air and can close in heavy rain — the operator reschedules or refunds in that case, which is fairer than the daytime audio ticket policy (no refund for rain).
+  Two operational notes: **(1)** the semi-guided format is honestly described as «guide gives short intro on each level before the projection starts» — NOT a deep guided tour. If you want narrative depth, the Early-Morning Access Guided Tour is the better choice — same price band, full live guide, no multimedia. **(2)** the rooftop is open-air and can close in heavy rain — the operator reschedules or refunds in that case, which is fairer than the daytime audio ticket policy (no refund for rain).
 
 
-  Who it''s for: couples wanting an atmospheric date night, photographers (dramatic night lighting + rooftop projections = exceptional photos), Gaudí enthusiasts doing a second Casa Milà visit (after the daytime audio), and travellers comparing Casa Milà and Casa Batlló night experiences (this one is cheaper and more architectural than Casa Batlló''s live-music format). Who it''s NOT for: travellers expecting full live narration (book t913306 Early-Morning), music-sensitive visitors (audio shows are amplified), anyone wanting dinner (only cava), and kids under 8 (operator''s minimum age guidance).
+  Who it''s for: couples wanting an atmospheric date night, photographers (dramatic night lighting + rooftop projections = exceptional photos), Gaudí enthusiasts doing a second Casa Milà visit (after the daytime audio), and travellers comparing Casa Milà and Casa Batlló night experiences (this one is cheaper and more architectural than Casa Batlló''s live-music format). Who it''s NOT for: travellers expecting full live narration (book Early-Morning), music-sensitive visitors (audio shows are amplified), anyone wanting dinner (only cava), and kids under 8 (operator''s minimum age guidance).
 
   '
 atraccionesRelacionadas:
@@ -164,7 +164,7 @@ fecha_actualizacion: '2026-05-17'
 
 ## Who I would NOT recommend it to
 
-- Travellers expecting full live-guided tour (book t913306 Early-Morning Access).
+- Travellers expecting full live-guided tour (book the early-morning guided tour).
 - Music-sensitive visitors (audiovisual shows are amplified).
 - Anyone wanting dinner (only cava is included).
 - Kids under 8 (operator's recommended minimum age).

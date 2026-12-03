@@ -26,16 +26,16 @@ highlights:
 - Desde 16,5 € — a opção mais acessível dos cruzeiros guiados
 - Cruzeiro panorâmico de 1 hora num barco ecológico
 - Guia ao vivo em espanhol, inglês ou francês (3 idiomas, face aos 2 do Top Rated)
-- Acessível em cadeira de rodas (ao contrário do River Boat Tour t521326)
+- Acessível em cadeira de rodas (ao contrário do River Boat Tour Guadalquivir River Boat Tour — cruzeiro guiado pelo rio)
 - Opção de grupo privado disponível
-- «Likely to sell out» — grande procura
+- costuma esgotar — grande procura
 - Cancelamento gratuito até 24 h antes
 incluye:
 - Cruzeiro panorâmico de 1 hora
 - Guia ao vivo (espanhol, inglês ou francês)
 - Acesso ao barco ecológico
 noIncluye:
-- Bebidas (podem ser compradas a bordo — ao contrário do River Boat Tour t521326, que inclui 1 bebida)
+- Bebidas (podem ser compradas a bordo — ao contrário do River Boat Tour Guadalquivir River Boat Tour — cruzeiro guiado pelo rio, que inclui 1 bebida)
 - Comida e snacks
 - Transporte até ao cais de embarque
 - Gorjetas (opcionais)
@@ -61,7 +61,7 @@ informacionImportante:
   - Chapéu/boné e protetor solar no verão
   noAptoPara:
   - Visitantes que esperam uma experiência intimista/premium (este é um cruzeiro turístico de grande lotação — 50-100+ pessoas)
-  - Quem precisa de bebida incluída no preço (ver River Boat Tour t521326, que a inclui)
+  - Quem precisa de bebida incluída no preço (ver River Boat Tour Guadalquivir River Boat Tour — cruzeiro guiado pelo rio, que a inclui)
   - Quem tem vertigens extremas ou medo da água
   aTenerEnCuenta:
   - '**11.157 avaliações com 4,2/5** — o cruzeiro mais reservado de Sevilha em volume. A pontuação de 4,2 é ligeiramente inferior à do Top Rated (4,7 do River Boat Tour) — reflete que é um cruzeiro turístico de grande lotação'
@@ -69,15 +69,15 @@ informacionImportante:
   - 'Idiomas: espanhol, inglês, francês (face a apenas ES+EN do River Boat Tour)'
   - Acessível em cadeira de rodas (ao contrário do River Boat Tour)
   - Bebidas não incluídas — compram-se a bordo a preço razoável (~3-4 €)
-  - «Likely to sell out» — reserve com antecedência em julho-agosto e aos fins de semana
+  - costuma esgotar — reserve com antecedência em julho-agosto e aos fins de semana
   - O barco é definido consoante o número de passageiros e a disponibilidade
-accesibilidad: Acessível em cadeira de rodas — este cruzeiro está assinalado como acessível (ao contrário do River Boat Tour t521326). O barco ecológico costuma ter acesso adaptado. Confirme ao reservar se precisar de assistência específica.
+accesibilidad: Acessível em cadeira de rodas — este cruzeiro está assinalado como acessível (ao contrário do River Boat Tour Guadalquivir River Boat Tour — cruzeiro guiado pelo rio). O barco ecológico costuma ter acesso adaptado. Confirme ao reservar se precisar de assistência específica.
 politicaCancelacion: 'Cancelamento gratuito até 24 h antes do início — reembolso total. Nas 24 h anteriores: sem reembolso. O cruzeiro realiza-se com chuva ou sol (com chuva forte pode ser cancelado — confirme ao embarcar). Alterações de data sujeitas a disponibilidade.'
 preguntasFrecuentes:
 - pregunta: Porque é o cruzeiro mais reservado de Sevilha, com tanta diferença?
-  respuesta: '**11.157 avaliações com 4,2/5** fazem dele o cruzeiro pelo Guadalquivir com mais volume de Sevilha — 6 vezes mais avaliações do que o segundo (River Boat Tour com 1.746). A fórmula: (1) **Preço baixo** — desde 16,5 € é a opção mais acessível. (2) **3 idiomas** (ES/EN/FR) cobrem mais mercado do que as opções só ES+EN. (3) **Lotação ampla** do barco ecológico permite mais reservas por saída. (4) **Marca City Sightseeing** (operador do autocarro hop-on hop-off) reconhecida internacionalmente. A pontuação de 4,2/5 é inferior à do Top Rated (4,7) — reflete o efeito do cruzeiro de grande lotação: menos atenção individual, nenhuma bebida incluída. Se a sua prioridade é preço e disponibilidade, este é o vencedor; se quer uma experiência premium, o River Boat Tour t521326 é melhor.'
-- pregunta: Qual é a diferença em relação ao `sevilla-guadalquivir-river-boat-tour` (t521326)?
-  respuesta: '**Este (Eco Cruise, t418722):** 11.157 avaliações com 4,2/5, desde 16,5 €, 3 idiomas (ES/EN/FR), acessível em cadeira de rodas, sem bebida incluída. Recomendado se quer o mais barato, o mais reservado, idiomas extra (francês) e acessibilidade. **River Boat Tour (t521326):** 1.746 avaliações com 4,7/5 (Top Rated), desde 26 €, 2 idiomas (ES/EN), 1 bebida incluída, não acessível em cadeira de rodas. Recomendado se valoriza a pontuação, a bebida e uma experiência mais intimista. **Diferença de preço:** os 9 € a mais do River Boat Tour compram 0,5 pontos de avaliação + 1 bebida + experiência mais intimista.'
+  respuesta: '**11.157 avaliações com 4,2/5** fazem dele o cruzeiro pelo Guadalquivir com mais volume de Sevilha — 6 vezes mais avaliações do que o segundo (River Boat Tour com 1.746). A fórmula: (1) **Preço baixo** — desde 16,5 € é a opção mais acessível. (2) **3 idiomas** (ES/EN/FR) cobrem mais mercado do que as opções só ES+EN. (3) **Lotação ampla** do barco ecológico permite mais reservas por saída. (4) **Marca City Sightseeing** (operador do autocarro hop-on hop-off) reconhecida internacionalmente. A pontuação de 4,2/5 é inferior à do Top Rated (4,7) — reflete o efeito do cruzeiro de grande lotação: menos atenção individual, nenhuma bebida incluída. Se a sua prioridade é preço e disponibilidade, este é o vencedor; se quer uma experiência premium, o River Boat Tour Guadalquivir River Boat Tour — cruzeiro guiado pelo rio é melhor.'
+- pregunta: Qual é a diferença em relação ao `sevilla-guadalquivir-river-boat-tour` (Guadalquivir River Boat Tour — cruzeiro guiado pelo rio)?
+  respuesta: '**Este (Eco Cruise, cruzeiro ecológico de 1 hora pelo Guadalquivir):** 11.157 avaliações com 4,2/5, desde 16,5 €, 3 idiomas (ES/EN/FR), acessível em cadeira de rodas, sem bebida incluída. Recomendado se quer o mais barato, o mais reservado, idiomas extra (francês) e acessibilidade. **River Boat Tour (Guadalquivir River Boat Tour — cruzeiro guiado pelo rio):** 1.746 avaliações com 4,7/5, desde 26 €, 2 idiomas (ES/EN), 1 bebida incluída, não acessível em cadeira de rodas. Recomendado se valoriza a pontuação, a bebida e uma experiência mais intimista. **Diferença de preço:** os 9 € a mais do River Boat Tour compram 0,5 pontos de avaliação + 1 bebida + experiência mais intimista.'
 - pregunta: É o mesmo operador do autocarro hop-on hop-off (t3673)?
   respuesta: 'Provavelmente sim — o operador ''City Sightseeing'' opera tanto o autocarro hop-on hop-off como cruzeiros panorâmicos em muitas cidades. Isto é uma vantagem se combinar: a City Sightseeing tem em alguns casos um bilhete unificado que inclui autocarro + cruzeiro + walking tours por um só preço. Confirme ao reservar se lhe interessa o combinado. O autocarro hop-on (t3673) em Sevilha com o ''Ultimate ticket'' inclui o cruzeiro do Guadalquivir.'
 - pregunta: Vale a pena a opção privada?
@@ -94,7 +94,7 @@ variantes:
 opinionEditorial: 'O **cruzeiro pelo Guadalquivir mais reservado de Sevilha** — 11.157 avaliações, 6 vezes mais do que o segundo. A fórmula é clara: preço baixo (desde 16,5 €) + 3 idiomas (ES/EN/FR) + acessibilidade em cadeira de rodas + marca internacional City Sightseeing + lotação ampla. É a opção que mais viajantes escolhem quando querem ver Sevilha a partir do rio sem gastar muito.
 
 
-  **Ponto importante, com honestidade:** a pontuação de 4,2/5 é inferior à do Top Rated (4,7/5 do River Boat Tour t521326). A diferença reflete o efeito do cruzeiro de grande lotação — barco maior, menos atenção individual, nenhuma bebida incluída no preço. Se a sua prioridade é preço + acessibilidade + francês, este é o vencedor. Se valoriza uma experiência mais intimista + bebida + melhor pontuação, pague os 9 € a mais do River Boat Tour.
+  **Ponto importante, com honestidade:** a pontuação de 4,2/5 é inferior à do Top Rated (4,7/5 do River Boat Tour Guadalquivir River Boat Tour — cruzeiro guiado pelo rio). A diferença reflete o efeito do cruzeiro de grande lotação — barco maior, menos atenção individual, nenhuma bebida incluída no preço. Se a sua prioridade é preço + acessibilidade + francês, este é o vencedor. Se valoriza uma experiência mais intimista + bebida + melhor pontuação, pague os 9 € a mais do River Boat Tour.
 
 
   **Vantagem específica face ao River Boat Tour:** este é acessível em cadeira de rodas (o River Boat Tour não). Para utilizadores de cadeira de rodas, é a única opção real entre os dois melhores.
@@ -172,7 +172,7 @@ Um **cruzeiro panorâmico de 1 hora** num barco ecológico pelo Guadalquivir. 11
 
 ## A quem não recomendo
 
-- Casais que valorizam uma **experiência premium com bebida** (ver River Boat Tour t521326).
+- Casais que valorizam uma **experiência premium com bebida** (ver River Boat Tour [Guadalquivir River Boat Tour — cruzeiro guiado pelo rio](/pt/cities/sevilla/activities/sevilha-passeio-barco-guadalquivir-guiado)).
 - Quem procura a **pontuação máxima** (River Boat Tour 4,7 face a 4,2 deste).
 - Quem quer um **barco intimista** (este é de grande lotação, 50-100+ pessoas).
 - Visitantes que esperam **bebidas premium incluídas** (este é só o cruzeiro).

@@ -22,19 +22,19 @@ highlights:
 - 'Live guide in 4 languages: English, French, Italian, Spanish'
 - Skip-the-line entry — separate group entrance, no queue
 - Wheelchair accessible — fully adapted
-- Tours For Today — proven local operator (also runs Cathedral t949030 / t638978)
+- Tours For Today — proven local operator (also runs Cathedral Private Tour with Rooftop Access (Skip the Line) / Guided Tour with VR Experience on the Rooftop)
 incluye:
 - Skip-the-Line entry to the Picasso Museum
 - Live tour guide (English, French, Italian or Spanish)
 - Headsets to hear the guide clearly
 - Small group format
 noIncluye:
-- Hotel pickup (book t381019 if pickup matters to you)
+- Hotel pickup (book Skip-the-Line Guided Tour if pickup matters to you)
 - Food and drinks
 - Gratuities (optional)
 puntoEncuentro:
   texto: Meeting point near the Picasso Museum entrance on Carrer de Montcada 15-23, 08003 Barcelona, in the El Born quarter. Specific location is shown in the booking confirmation — the Tours For Today guide meets the group with a sign 10-15 min before start.
-  descripcionGuia: 'In the El Born neighborhood, 5 min walk from the Cathedral of Barcelona. Metro: Jaume I (L4, 5 min walk) or Barceloneta (L4, 8 min walk). Bus: 17, 39, 45, 51 stop nearby. The museum entrance is on Carrer de Montcada — a narrow medieval palace street, easy to miss. Arrive 10-15 min early. NOTE: this product does NOT include hotel pickup — if you need that, book t381019 (ICONO Barcelona, ~€40 with pickup) instead.'
+  descripcionGuia: 'In the El Born neighborhood, 5 min walk from the Cathedral of Barcelona. Metro: Jaume I (L4, 5 min walk) or Barceloneta (L4, 8 min walk). Bus: 17, 39, 45, 51 stop nearby. The museum entrance is on Carrer de Montcada — a narrow medieval palace street, easy to miss. Arrive 10-15 min early. NOTE: this product does NOT include hotel pickup — if you need that, book Skip-the-Line Guided Tour (ICONO Barcelona, ~€40 with pickup) instead.'
   latitud: 41.3851
   longitud: 2.1808
   zoom: 17
@@ -51,39 +51,39 @@ informacionImportante:
   - Camera (no flash inside the galleries)
   - Water bottle
   noAptoPara:
-  - Travelers wanting hotel pickup (book t381019 instead)
+  - Travelers wanting hotel pickup (book Skip-the-Line Guided Tour instead)
   - Visitors needing groups larger than the small-group cap
   - Strict self-paced visitors (this is a guided group)
   aTenerEnCuenta:
   - Picasso Museum CLOSED on Mondays — book any other day
-  - Small group format means more guide interaction than t381019 (3,552-review competitor)
+  - Small group format means more guide interaction than Skip-the-Line Guided Tour (3,552-review competitor)
   - Guide rating is 4.8/5 (vs. 4.5/5 overall) — the guides are the standout strength of this product
-  - Tours For Today also operates the Cathedral t949030 and t638978 — consistent reviewer satisfaction across products
+  - Tours For Today also operates the Cathedral Private Tour with Rooftop Access (Skip the Line) and Guided Tour with VR Experience on the Rooftop — consistent reviewer satisfaction across products
   - Free cancellation up to 24 hours before
-  - '**Official Picasso Museum entry: €12 online. GYG bundles entry + guide + headsets at ~€40** (~$43)'
+  - '**Official Picasso Museum entry: €12 online. GetYourGuide bundles entry + guide + headsets at ~€40** (~$43)'
 accesibilidad: Wheelchair accessible — confirmed by GetYourGuide. The Picasso Museum itself has lifts and ramps throughout the 5 connected palaces. Headsets work for visitors with hearing aids too (compatible with most modern hearing aid systems). Assistance dogs allowed.
 politicaCancelacion: 'FREE cancellation up to 24 hours before the start time — full refund. Within 24 hours: no refunds. Late arrivals: considered no-shows and non-refundable.'
 preguntasFrecuentes:
-- pregunta: What's the difference vs. t381019 (the 3,552-review version)?
-  respuesta: 'Three differences: (1) GROUP SIZE — t808734 is small-group only (typically 8-12 people max); t381019 has both private and standard group options. (2) HOTEL PICKUP — t381019 includes it; t808734 does NOT. (3) OPERATOR — t808734 is Tours For Today (also runs Cathedral t949030/t638978 with strong reviews); t381019 is ICONO Barcelona (volume leader). Same ~€40 price, same museum, same skip-the-line. Choose t808734 for smaller groups + better guide rating (4.8/5 vs 4.5/5 overall); choose t381019 for hotel pickup + bigger language menu (Japanese, German added).'
+- pregunta: What's the difference vs. Skip-the-Line Guided Tour (the 3,552-review version)?
+  respuesta: 'Three differences: (1) GROUP SIZE — Skip-the-Line Guided Tour by Tours For Today is small-group only (typically 8-12 people max); Skip-the-Line Guided Tour has both private and standard group options. (2) HOTEL PICKUP — Skip-the-Line Guided Tour includes it; Skip-the-Line Guided Tour by Tours For Today does NOT. (3) OPERATOR — Skip-the-Line Guided Tour by Tours For Today is Tours For Today (also runs Cathedral Private Tour with Rooftop Access (Skip the Line)/t638978 with strong reviews); Skip-the-Line Guided Tour is ICONO Barcelona (volume leader). Same ~€40 price, same museum, same skip-the-line. Choose Skip-the-Line Guided Tour by Tours For Today for smaller groups + better guide rating (4.8/5 vs 4.5/5 overall); choose Skip-the-Line Guided Tour for hotel pickup + bigger language menu (Japanese, German added).'
 - pregunta: Is the small-group format worth it?
-  respuesta: 'Yes if you value interaction with the guide. The recurring positive sentiment for t808734 specifically mentions the guide quality (''Christel'', ''Val'' named in 5-star reviews from March-May 2026): more time per question, better visibility of details in the galleries, less competition with other tour groups in the same rooms. The trade-off is fewer departures per day (small groups fill up faster) — book ahead during May-September.'
+  respuesta: 'Yes if you value interaction with the guide. The what reviewers praise most for Skip-the-Line Guided Tour by Tours For Today specifically mentions the guide quality (''Christel'', ''Val'' named in 5-star reviews from March-May 2026): more time per question, better visibility of details in the galleries, less competition with other tour groups in the same rooms. The trade-off is fewer departures per day (small groups fill up faster) — book ahead during May-September.'
 - pregunta: What languages can I book?
-  respuesta: 'Live guide in English, French, Italian or Spanish. Note: German and Japanese are NOT available on this product — for those, book t381019 instead. Headsets are provided in all 4 languages so groups don''t get separated in busy rooms.'
+  respuesta: 'Live guide in English, French, Italian or Spanish. Note: German and Japanese are NOT available on this product — for those, book Skip-the-Line Guided Tour instead. Headsets are provided in all 4 languages so groups don''t get separated in busy rooms.'
 - pregunta: Who's the operator Tours For Today?
-  respuesta: Tours For Today is a local Barcelona-based operator that also runs two Cathedral products (t949030 Private Cathedral Tour with Rooftop, t638978 Cathedral Guided + VR) — both at 4.5/5 with several hundred reviews each. The consistent reviewer feedback across their products is the guide quality (history depth, English/Spanish fluency). They're a reliable choice if you want a proven operator rather than the absolute volume leader.
+  respuesta: Tours For Today is a local Barcelona-based operator that also runs two Cathedral products (Private Tour with Rooftop Access (Skip the Line) Private Cathedral Tour with Rooftop, Guided Tour with VR Experience on the Rooftop Cathedral Guided + VR) — both at 4.5/5 with several hundred reviews each. The consistent reviewer feedback across their products is the guide quality (history depth, English/Spanish fluency). They're a reliable choice if you want a proven operator rather than the absolute volume leader.
 variantes:
 - picasso-museum-skip-the-line-guided-tour
-opinionEditorial: 'The alternative guided product for Picasso Museum on GetYourGuide — 158 reviews at 4.6/5, operated by Tours For Today (the same local operator that runs Cathedral t949030 and t638978, both at 4.5/5 with several hundred reviews each). What sets t808734 apart from the volume leader t381019 is the small-group format (more guide interaction, less crowd competition in galleries) and a higher Guide rating (4.8/5 vs 4.5/5 overall in t381019). The recurring positive sentiment names individual guides (Christel, Val) — a sign that consistency is high. The trade-off vs. t381019: no hotel pickup, fewer languages (4 vs 6), and much lower review volume (158 vs 3,552).
+opinionEditorial: 'The alternative guided product for Picasso Museum on GetYourGuide — 158 reviews at 4.6/5, operated by Tours For Today (the same local operator that runs Cathedral Private Tour with Rooftop Access (Skip the Line) and Guided Tour with VR Experience on the Rooftop, both at 4.5/5 with several hundred reviews each). What sets Skip-the-Line Guided Tour by Tours For Today apart from the volume leader Skip-the-Line Guided Tour is the small-group format (more guide interaction, less crowd competition in galleries) and a higher Guide rating (4.8/5 vs 4.5/5 overall in Skip-the-Line Guided Tour). The what reviewers praise most names individual guides (Christel, Val) — a sign that consistency is high. The trade-off vs. Skip-the-Line Guided Tour: no hotel pickup, fewer languages (4 vs 6), and much lower review volume (158 vs 3,552).
 
 
-  **Price comparison:** the official Picasso Museum website (`museupicasso.bcn.cat`) sells the general entry at **€12 online (€13 at ticket office)**. GetYourGuide bundles entry + small-group guide + headsets at ~€40 (~$43) — similar to t381019 even though hotel pickup isn''t included. The premium over direct entry is justified if you value the small-group format and the named-guide quality (4.8/5).
+  **Price comparison:** the official Picasso Museum website (`museupicasso.bcn.cat`) sells the general entry at **€12 online (€13 at ticket office)**. GetYourGuide bundles entry + small-group guide + headsets at ~€40 (~$43) — similar to Skip-the-Line Guided Tour even though hotel pickup isn''t included. The premium over direct entry is justified if you value the small-group format and the named-guide quality (4.8/5).
 
 
-  Two operational notes: **(1)** the Picasso Museum is CLOSED on Mondays — book any other day. **(2)** if you need hotel pickup, book t381019 (~€40, ICONO Barcelona) instead — t808734 does NOT include pickup despite the same price.
+  Two operational notes: **(1)** the Picasso Museum is CLOSED on Mondays — book any other day. **(2)** if you need hotel pickup, book Skip-the-Line Guided Tour (~€40, ICONO Barcelona) instead — Skip-the-Line Guided Tour by Tours For Today does NOT include pickup despite the same price.
 
 
-  Who it''s for: travelers who value small-group interaction with the guide, anyone who prefers a proven operator with consistent reviews (Tours For Today reputation across multiple Barcelona products), visitors wanting Italian or French guide (covered here), and Spanish-speaking visitors (Spanish is supported, unlike some other Picasso products on GYG). Who it''s NOT for: travelers needing hotel pickup (book t381019), Japanese or German speakers (those languages are only on t381019), and budget travelers near the museum (buy direct at €12).
+  Who it''s for: travelers who value small-group interaction with the guide, anyone who prefers a proven operator with consistent reviews (Tours For Today reputation across multiple Barcelona products), visitors wanting Italian or French guide (covered here), and Spanish-speaking visitors (Spanish is supported, unlike some other Picasso products on GetYourGuide). Who it''s NOT for: travelers needing hotel pickup (book Skip-the-Line Guided Tour), Japanese or German speakers (those languages are only on Skip-the-Line Guided Tour), and budget travelers near the museum (buy direct at €12).
 
   '
 atraccionesRelacionadas:
@@ -123,7 +123,7 @@ fecha_actualizacion: '2026-05-17'
 
 ## What you'll see
 
-A small-group guided tour of the Museu Picasso de Barcelona by Tours For Today — the alternative to the volume leader t381019, with a higher Guide rating (4.8/5) and a more intimate format.
+A small-group guided tour of the Museu Picasso de Barcelona by Tours For Today — the alternative to the volume leader [Skip-the-Line Guided Tour](/en/cities/barcelona/activities/picasso-museum-skip-the-line-guided-tour), with a higher Guide rating (4.8/5) and a more intimate format.
 
 - **The 5 connected Gothic palaces:** Palau Aguilar, Palau del Baró de Castellet, Palau Meca, Casa Mauri and Palau Finestres — a medieval setting that's half the visit's appeal.
 - **Blue Period (1901-1904):** the strongest collection in the museum, with the celebrated "Science and Charity" and the muted Barcelona-Paris years.
@@ -153,7 +153,7 @@ A small-group guided tour of the Museu Picasso de Barcelona by Tours For Today �
 
 ## Who I would NOT recommend it to
 
-- Travelers needing hotel pickup (book t381019, ICONO Barcelona, instead).
-- Japanese or German speakers (only on t381019).
+- Travelers needing hotel pickup (book [Skip-the-Line Guided Tour](/en/cities/barcelona/activities/picasso-museum-skip-the-line-guided-tour), ICONO Barcelona, instead).
+- Japanese or German speakers (only on [Skip-the-Line Guided Tour](/en/cities/barcelona/activities/picasso-museum-skip-the-line-guided-tour)).
 - Budget travelers near the museum (buy direct at €12).
-- Anyone wanting a tour at 100% volume of social proof — t381019 has 22× more reviews.
+- Anyone wanting a tour at 100% volume of social proof — [Skip-the-Line Guided Tour](/en/cities/barcelona/activities/picasso-museum-skip-the-line-guided-tour) has 22× more reviews.

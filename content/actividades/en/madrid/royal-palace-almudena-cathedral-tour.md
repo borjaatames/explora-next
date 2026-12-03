@@ -69,7 +69,7 @@ preguntasFrecuentes:
 - pregunta: Why does it have so few reviews?
   respuesta: 9 reviews is a low volume on GetYourGuide. It may be because it's a recent product or less visible in the Royal Palace listing (where the standard option has over 4,000). The rating is 4.5/5 with 78% top scores, which is decent, but there's one 1-star review without explanation. If review volume matters to you as a filter, options with 1,000+ reviews are more conservative.
 - pregunta: Are gratuities included?
-  respuesta: Yes. The operator specifies «Gratuities» in what's included — unusual on GYG. You don't have to add a tip for the guide at the end.
+  respuesta: Yes. The operator specifies «Gratuities» in what's included — unusual on GetYourGuide. You don't have to add a tip for the guide at the end.
 - pregunta: Is it wheelchair accessible?
   respuesta: Yes, the operator confirms it. The Royal Palace has ramps and lifts in the main rooms. The old-town walk crosses cobblestone areas; let the guide know about any need at the start.
 variantes:

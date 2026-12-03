@@ -37,7 +37,7 @@ incluye:
 noIncluye:
 - Transport to the meeting point
 - €100 cash deposit per quad (refundable)
-- Photos and videos (the GYG listing contradicts itself; check)
+- Photos and videos (the GetYourGuide listing contradicts itself; check)
 puntoEncuentro:
   texto: Quad Riders Tenerife, next to the DISA petrol station in Chío (Guía de Isora).
   descripcionGuia: 'Search for "Quad Riders Tenerife" on your GPS. There''s no transfer: you need to make your own way there. If you add the jet ski, that part is at San Miguel marina, about 35 km away, 30 minutes before your booked time.'

@@ -24,7 +24,7 @@ highlights:
 - Guía cualificado y certificado por el gobierno como guía de montaña
 - Teleférico de subida a la cima del Parque Nacional de Montserrat (incluido)
 - Caminata fácil por los senderos del parque con explicación de flora, fauna y geología
-- 4,9 ★ con más de 1.000 reseñas verificadas — uno de los mejores ratings del comparador
+- 4,9 ★ con más de 1.000 reseñas verificadas — uno de los mejores ratings de nuestra selección
 incluye:
 - Tour en grupo reducido (máximo 8 personas)
 - Guía cualificado y certificado por el gobierno
@@ -76,10 +76,10 @@ preguntasFrecuentes:
 variantes:
 - montserrat-funicular-caminata-panoramica
 - montserrat-tour-privado-recogida-hotel
-opinionEditorial: 'Si tu prioridad es la naturaleza de Montserrat (no solo el monasterio), esta es la mejor opción del comparador en relación calidad-precio. 4,9 estrellas no son casualidad: el formato de furgoneta de 8 personas con guía de montaña titulado es muy distinto del autobús de 50 personas, y se nota en cómo se vive el día.
+opinionEditorial: 'Si tu prioridad es la naturaleza de Montserrat (no solo el monasterio), esta es la mejor opción de nuestra selección en relación calidad-precio. 4,9 estrellas no son casualidad: el formato de furgoneta de 8 personas con guía de montaña titulado es muy distinto del autobús de 50 personas, y se nota en cómo se vive el día.
 
 
-  Lo que pagas: 74 €, casi el doble que la opción más barata del comparador (41 €). A cambio te llevas grupo reducido, guía titulado de verdad (no solo guía turístico), teleférico incluido, caminata real por el parque nacional y un seguro de actividad. Si vas a Montserrat por su paisaje y no por el aspecto religioso, es la elección correcta. Si vas por la Moreneta, esta no es la variante.
+  Lo que pagas: 74 €, casi el doble que la opción más barata de nuestra selección (41 €). A cambio te llevas grupo reducido, guía titulado de verdad (no solo guía turístico), teleférico incluido, caminata real por el parque nacional y un seguro de actividad. Si vas a Montserrat por su paisaje y no por el aspecto religioso, es la elección correcta. Si vas por la Moreneta, esta no es la variante.
 
   '
 categoria: excursionesDia

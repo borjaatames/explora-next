@@ -2,7 +2,7 @@
 titulo: 'Sevilha: Casa de la Memoria — espetáculo de flamenco intimista (Top Rated 4,8 · 13.526 avaliações)'
 slug: casa-de-la-memoria-espetaculo-flamenco-intimo-sevilha
 ciudad: sevilla
-descripcion: Espetáculo de flamenco de 1 hora na Casa de la Memoria de Sevilha — pátio andaluz tradicional com apenas 2 filas de lugares para uma experiência o mais intimista possível. 13.526 avaliações com 4,8/5. «Likely to sell out». Sessões às 19:30 e 21:00. Desde 24 €. Artistas diferentes todas as noites, qualidade artística reconhecida internacionalmente.
+descripcion: Espetáculo de flamenco de 1 hora na Casa de la Memoria de Sevilha — pátio andaluz tradicional com apenas 2 filas de lugares para uma experiência o mais intimista possível. 13.526 avaliações com 4,8/5. costuma esgotar. Sessões às 19:30 e 21:00. Desde 24 €. Artistas diferentes todas as noites, qualidade artística reconhecida internacionalmente.
 slugs:
   es: casa-de-la-memoria-flamenco-show-intimo-sevilla
   en: seville-casa-de-la-memoria-flamenco-show-intimate
@@ -28,7 +28,7 @@ highlights:
 - Artistas aclamados internacionalmente — o elenco muda todas as noites (3 bailaores + 2 cantaores + guitarrista)
 - Sessões diárias às 19:30 e 21:00 (1 hora cada)
 - Calle Cuna 6 — em pleno centro histórico de Sevilha
-- «Likely to sell out» — reserve com antecedência (sobretudo em julho-agosto e aos fins de semana)
+- costuma esgotar — reserve com antecedência (sobretudo em julho-agosto e aos fins de semana)
 - Cancelamento gratuito até 24 h antes
 incluye:
 - Espetáculo de flamenco ao vivo de 1 hora
@@ -64,7 +64,7 @@ informacionImportante:
   - '**Capacidade limitada a ~30-50 lugares** em 2 filas à volta do palco — é essa a sua diferença principal face aos grandes teatros'
   - Os lugares não são numerados — quem chega primeiro escolhe (a primeira fila oferece a experiência mais intimista, vale a pena chegar 20 min antes)
   - 'Sessões diárias: 19:30 e 21:00 (1 hora cada) — confirme a disponibilidade ao reservar'
-  - '**«Likely to sell out»** — reserve com antecedência, sobretudo em julho-agosto e aos fins de semana'
+  - '**costuma esgotar** — reserve com antecedência, sobretudo em julho-agosto e aos fins de semana'
   - Fotografia e vídeo permitidos em muitos casos (sem flash) — confirme as regras no início do espetáculo
   - Edifício histórico do séc. XVI — o pátio andaluz faz parte da experiência
   - 'Os artistas mudam todas as noites — o elenco habitual: 3 bailaores + 2 cantaores + 1 guitarrista'

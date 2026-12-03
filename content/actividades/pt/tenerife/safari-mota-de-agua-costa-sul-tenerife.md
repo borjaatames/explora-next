@@ -2,7 +2,7 @@
 titulo: 'Tenerife: safari de mota de água de 40 minutos ou 1 hora'
 slug: safari-mota-de-agua-costa-sul-tenerife
 ciudad: tenerife
-descripcion: 'Safari guiado de mota de água a partir da Marina San Miguel pela costa sul: Montaña Amarilla, Costa del Silencio e Montaña Roja. Sem carta de navegador. 4,5/5 no GYG.'
+descripcion: 'Safari guiado de mota de água a partir da Marina San Miguel pela costa sul: Montaña Amarilla, Costa del Silencio e Montaña Roja. Sem carta de navegador. 4,5/5 no GetYourGuide.'
 slugs:
   es: moto-de-agua-safari-costa-sur
   en: jet-ski-safari-south-tenerife
@@ -69,7 +69,7 @@ preguntasFrecuentes:
 - pregunta: Preciso de carta de navegador?
   respuesta: Não. Basta a explicação de segurança do monitor e estar em boa forma física.
 - pregunta: O preço é por pessoa ou por mota?
-  respuesta: O GYG apresenta-o por pessoa. Em cada mota cabem duas pessoas, com um máximo de 200 kg.
+  respuesta: O GetYourGuide apresenta-o por pessoa. Em cada mota cabem duas pessoas, com um máximo de 200 kg.
 - pregunta: Posso levar o telemóvel para tirar fotografias?
   respuesta: Não, não são permitidos telemóveis na mota. O operador tira fotografias e faz vídeos, que se pagam à parte.
 - pregunta: É preciso deixar caução?

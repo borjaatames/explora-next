@@ -1,8 +1,8 @@
 ---
-titulo: Pueblos de la Alpujarra desde Granada — Tour Originals by GYG
+titulo: Pueblos de la Alpujarra desde Granada — Tour Originals by GetYourGuide
 slug: alpujarra-originals-pueblos-curados
 ciudad: granada
-descripcion: Tour guiado de 7 horas a los pueblos de la Alpujarra desde Granada, distinción Originals by GYG. Operado por Discovering Spain con grupo reducido y opción de privado disponible.
+descripcion: Tour guiado de 7 horas a los pueblos de la Alpujarra desde Granada, distinción Originals by GetYourGuide. Operado por Discovering Spain con grupo reducido y opción de privado disponible.
 slugs:
   en: alpujarra-originals-curated-villages-day-trip
   es: alpujarra-originals-pueblos-curados
@@ -51,7 +51,7 @@ informacionImportante:
   - Personas con problemas de movilidad
   - Usuarios de silla de ruedas
   aTenerEnCuenta:
-  - Es la versión Originals by GYG — más curada que el tour estándar
+  - Es la versión Originals by GetYourGuide — más curada que el tour estándar
   - Grupo reducido frente a la versión estándar (algunas reseñas mencionan tours de solo 4 personas)
   - Duración 7 horas — algo más corta que la versión estándar (8-10 horas)
   - Opción de tour privado disponible al reservar
@@ -63,7 +63,7 @@ preguntasFrecuentes:
 - pregunta: ¿De verdad son grupos de 4 personas?
   respuesta: Algunas reseñas lo mencionan. El operador (Discovering Spain) responde activamente a las reseñas y parece priorizar grupos pequeños. No está garantizado por contrato, pero la tendencia es a aforos reducidos.
 - pregunta: ¿Hay recogida en hotel?
-  respuesta: Sí, disponible al reservar (consulta las opciones en GYG). Algunos clientes mencionan que les dejaron de vuelta al hotel incluso sin esperarlo.
+  respuesta: Sí, disponible al reservar (consulta las opciones en GetYourGuide). Algunos clientes mencionan que les dejaron de vuelta al hotel incluso sin esperarlo.
 - pregunta: '¿Cuál es la política de cancelación?'
   respuesta: 'Cancelación gratuita hasta 24 horas antes con reembolso íntegro.'
 - pregunta: '¿Dónde es el punto de encuentro?'
@@ -116,6 +116,6 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-05-16'
 ---
 
-# Pueblos de la Alpujarra desde Granada — Tour Originals by GYG
+# Pueblos de la Alpujarra desde Granada — Tour Originals by GetYourGuide
 
 La versión premium del tour de la Alpujarra. 7 horas con grupo reducido, operada por Discovering Spain con distinción Originals by GetYourGuide. Opción de tour privado disponible.

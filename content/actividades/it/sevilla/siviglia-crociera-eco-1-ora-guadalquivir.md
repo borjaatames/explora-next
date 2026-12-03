@@ -26,7 +26,7 @@ highlights:
 - Da 16,5 €, l'opzione più economica tra le crociere guidate
 - Crociera panoramica di 1 ora a bordo di un'imbarcazione ecosostenibile
 - Guida dal vivo in spagnolo, inglese o francese (3 lingue contro le 2 della più votata)
-- Accessibile in sedia a rotelle (a differenza del River Boat Tour t521326)
+- Accessibile in sedia a rotelle (a differenza del River Boat Tour Guadalquivir River Boat Tour, crociera guidata sul fiume (la più votata, 4,7/5))
 - Opzione per gruppo privato disponibile
 - Probabile tutto esaurito, alta domanda
 - Cancellazione gratuita fino a 24 ore prima
@@ -35,7 +35,7 @@ incluye:
 - Guida dal vivo (spagnolo, inglese o francese)
 - Accesso all'imbarcazione ecosostenibile
 noIncluye:
-- Bevande (si possono acquistare a bordo, a differenza del River Boat Tour t521326 che include 1 bevanda)
+- Bevande (si possono acquistare a bordo, a differenza del River Boat Tour Guadalquivir River Boat Tour, crociera guidata sul fiume (la più votata, 4,7/5) che include 1 bevanda)
 - Cibo e snack
 - Trasporto fino all'imbarcadero
 - Mance (facoltative)
@@ -61,7 +61,7 @@ informacionImportante:
   - Cappello o cappellino e crema solare in estate
   noAptoPara:
   - Visitatori che si aspettano un'esperienza intima o premium (è una crociera turistica di massa, 50-100+ persone)
-  - Chi vuole la bevanda inclusa nel prezzo (vedi il River Boat Tour t521326, che la include)
+  - Chi vuole la bevanda inclusa nel prezzo (vedi il River Boat Tour Guadalquivir River Boat Tour, crociera guidata sul fiume (la più votata, 4,7/5), che la include)
   - Chi soffre di vertigini estreme o ha paura dell'acqua
   aTenerEnCuenta:
   - '**11.157 recensioni con 4,2/5**: la crociera più prenotata di Siviglia per volume. Il punteggio di 4,2 è leggermente inferiore a quello della più votata (4,7 del River Boat Tour) e riflette il fatto che è una crociera turistica di massa'
@@ -71,13 +71,13 @@ informacionImportante:
   - Bevande non incluse, si acquistano a bordo a un prezzo ragionevole (circa 3-4 €)
   - Probabile tutto esaurito, prenota con anticipo a luglio-agosto e nei fine settimana
   - L'imbarcazione viene assegnata in base al numero di passeggeri e alla disponibilità
-accesibilidad: Accessibile in sedia a rotelle, questa crociera è indicata come accessibile (a differenza del River Boat Tour t521326). L'imbarcazione ecosostenibile di solito ha un accesso adattato. Conferma al momento della prenotazione se hai bisogno di un'assistenza specifica.
+accesibilidad: Accessibile in sedia a rotelle, questa crociera è indicata come accessibile (a differenza del River Boat Tour Guadalquivir River Boat Tour, crociera guidata sul fiume (la più votata, 4,7/5)). L'imbarcazione ecosostenibile di solito ha un accesso adattato. Conferma al momento della prenotazione se hai bisogno di un'assistenza specifica.
 politicaCancelacion: 'Cancellazione gratuita fino a 24 ore prima dell''inizio, con rimborso completo. Nelle 24 ore precedenti: nessun rimborso. La crociera si svolge con la pioggia o con il sole (con pioggia forte potrebbe essere cancellata, verifica all''imbarco). Cambi di data soggetti a disponibilità.'
 preguntasFrecuentes:
 - pregunta: Perché è di gran lunga la crociera più prenotata di Siviglia?
-  respuesta: '**11.157 recensioni con 4,2/5** ne fanno la crociera sul Guadalquivir con il maggior volume di Siviglia, con 6 volte più recensioni della seconda (il River Boat Tour, con 1.746). La formula: (1) **Prezzo basso**: da 16,5 € è l''opzione più economica. (2) **3 lingue** (spagnolo, inglese, francese) coprono più mercati delle opzioni solo in spagnolo e inglese. (3) **Ampia capienza** dell''imbarcazione ecosostenibile, che permette più prenotazioni per corsa. (4) **Marchio City Sightseeing** (l''operatore del bus hop-on hop-off), riconosciuto a livello internazionale. Il punteggio di 4,2/5 è inferiore a quello della più votata (4,7) e riflette l''effetto della crociera di massa: meno attenzione individuale, nessuna bevanda inclusa. Se la tua priorità sono prezzo e disponibilità, questa è la vincitrice; se vuoi un''esperienza premium, il River Boat Tour t521326 è migliore.'
-- pregunta: Qual è la differenza rispetto al River Boat Tour sul Guadalquivir (t521326)?
-  respuesta: '**Questa (Eco Cruise, t418722):** 11.157 recensioni con 4,2/5, da 16,5 €, 3 lingue (spagnolo, inglese, francese), accessibile in sedia a rotelle, senza bevanda inclusa. Consigliata se vuoi la più economica, la più prenotata, una lingua in più (francese) e l''accessibilità. **River Boat Tour (t521326):** 1.746 recensioni con 4,7/5 (la più votata), da 26 €, 2 lingue (spagnolo, inglese), 1 bevanda inclusa, non accessibile in sedia a rotelle. Consigliato se apprezzi il punteggio, la bevanda e un''esperienza più intima. **Differenza economica:** i 9 € in più del River Boat Tour ti danno 0,5 punti di valutazione in più, 1 bevanda e un''esperienza più intima.'
+  respuesta: '**11.157 recensioni con 4,2/5** ne fanno la crociera sul Guadalquivir con il maggior volume di Siviglia, con 6 volte più recensioni della seconda (il River Boat Tour, con 1.746). La formula: (1) **Prezzo basso**: da 16,5 € è l''opzione più economica. (2) **3 lingue** (spagnolo, inglese, francese) coprono più mercati delle opzioni solo in spagnolo e inglese. (3) **Ampia capienza** dell''imbarcazione ecosostenibile, che permette più prenotazioni per corsa. (4) **Marchio City Sightseeing** (l''operatore del bus hop-on hop-off), riconosciuto a livello internazionale. Il punteggio di 4,2/5 è inferiore a quello della più votata (4,7) e riflette l''effetto della crociera di massa: meno attenzione individuale, nessuna bevanda inclusa. Se la tua priorità sono prezzo e disponibilità, questa è la vincitrice; se vuoi un''esperienza premium, il River Boat Tour Guadalquivir River Boat Tour, crociera guidata sul fiume (la più votata, 4,7/5) è migliore.'
+- pregunta: Qual è la differenza rispetto al River Boat Tour sul Guadalquivir (Guadalquivir River Boat Tour, crociera guidata sul fiume (la più votata, 4,7/5))?
+  respuesta: '**Questa (Eco Cruise, crociera eco di 1 ora sul Guadalquivir (la più scelta, 11.157 recensioni)):** 11.157 recensioni con 4,2/5, da 16,5 €, 3 lingue (spagnolo, inglese, francese), accessibile in sedia a rotelle, senza bevanda inclusa. Consigliata se vuoi la più economica, la più prenotata, una lingua in più (francese) e l''accessibilità. **River Boat Tour (Guadalquivir River Boat Tour, crociera guidata sul fiume (la più votata, 4,7/5)):** 1.746 recensioni con 4,7/5 (la più votata), da 26 €, 2 lingue (spagnolo, inglese), 1 bevanda inclusa, non accessibile in sedia a rotelle. Consigliato se apprezzi il punteggio, la bevanda e un''esperienza più intima. **Differenza economica:** i 9 € in più del River Boat Tour ti danno 0,5 punti di valutazione in più, 1 bevanda e un''esperienza più intima.'
 - pregunta: È lo stesso operatore del bus hop-on hop-off (t3673)?
   respuesta: 'Probabilmente sì: l''operatore City Sightseeing gestisce sia il bus hop-on hop-off sia le crociere panoramiche in molte città. È un vantaggio se li abbini: in alcuni casi City Sightseeing ha un biglietto unico che include bus, crociera e tour a piedi a un solo prezzo. Verifica al momento della prenotazione se ti interessa il pacchetto. Il bus hop-on (t3673) di Siviglia con l''«Ultimate ticket» include la crociera sul Guadalquivir.'
 - pregunta: Vale la pena l'opzione privata?
@@ -94,7 +94,7 @@ variantes:
 opinionEditorial: 'La **crociera sul Guadalquivir più prenotata di Siviglia**: 11.157 recensioni, 6 volte più della seconda. La formula è chiara: prezzo basso (da 16,5 €) + 3 lingue (spagnolo, inglese, francese) + accessibilità in sedia a rotelle + il marchio internazionale City Sightseeing + ampia capienza. È l''opzione scelta dal maggior numero di viaggiatori quando vogliono vedere Siviglia dal fiume senza spendere molto.
 
 
-  **Una nota di onestà fondamentale:** il punteggio di 4,2/5 è inferiore a quello della più votata (4,7/5 del River Boat Tour t521326). La differenza riflette l''effetto della crociera di massa: imbarcazione più grande, meno attenzione individuale, nessuna bevanda inclusa nel prezzo. Se le tue priorità sono prezzo, accessibilità e francese, questa è la vincitrice. Se apprezzi un''esperienza più intima, la bevanda e un punteggio migliore, paga i 9 € in più del River Boat Tour.
+  **Una nota di onestà fondamentale:** il punteggio di 4,2/5 è inferiore a quello della più votata (4,7/5 del River Boat Tour Guadalquivir River Boat Tour, crociera guidata sul fiume (la più votata, 4,7/5)). La differenza riflette l''effetto della crociera di massa: imbarcazione più grande, meno attenzione individuale, nessuna bevanda inclusa nel prezzo. Se le tue priorità sono prezzo, accessibilità e francese, questa è la vincitrice. Se apprezzi un''esperienza più intima, la bevanda e un punteggio migliore, paga i 9 € in più del River Boat Tour.
 
 
   **Vantaggio specifico rispetto al River Boat Tour:** questa crociera è accessibile in sedia a rotelle (il River Boat Tour no). Per chi usa la sedia a rotelle, è l''unica vera opzione tra le due migliori.
@@ -172,7 +172,7 @@ Una **crociera panoramica di 1 ora** a bordo di un'imbarcazione ecosostenibile s
 
 ## A chi non lo consiglio
 
-- Alle coppie che cercano un'**esperienza premium con bevanda** (vedi il River Boat Tour t521326).
+- Alle coppie che cercano un'**esperienza premium con bevanda** (vedi il River Boat Tour [Guadalquivir River Boat Tour, crociera guidata sul fiume (la più votata, 4,7/5)](/it/cities/sevilla/activities/siviglia-crociera-guidata-guadalquivir-con-bevanda)).
 - A chi cerca il **punteggio più alto** (River Boat Tour 4,7 contro il 4,2 di questa).
 - A chi vuole un'**imbarcazione intima** (questa è di massa, 50-100+ persone).
 - Ai visitatori che si aspettano **bevande premium incluse** (qui c'è solo la crociera).

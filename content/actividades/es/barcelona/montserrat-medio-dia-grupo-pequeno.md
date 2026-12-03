@@ -21,7 +21,7 @@ highlights:
 - Acceso anticipado al monasterio antes de la llegada de los grupos grandes
 - 4 opciones de reserva a elegir según tu interés
 - Visita guiada en grupo pequeño (máximo 22 personas) con guía local
-- 4,9 ★ con 6.300+ reseñas — uno de los operadores mejor valorados de Viator
+- 4,9 ★ con 6.300+ reseñas — uno de los operadores de Montserrat mejor valorados
 incluye:
 - Visita guiada al monasterio (45 minutos)
 - 2 horas de tiempo libre
@@ -68,8 +68,8 @@ preguntasFrecuentes:
   respuesta: La Escolanía actúa de lunes a viernes durante el periodo escolar sobre las 13:00. La opción con coro sale del centro de Barcelona a las 9:30 y te lleva a tiempo para la actuación. NO disponible en verano ni durante giras del coro.
 - pregunta: ¿Está incluido el cremallera?
   respuesta: No. Este tour usa autobús directo al monasterio (no incluye tren cremallera). Si quieres cremallera, mira [Julia Travel](/ciudades/barcelona/actividades/montserrat-cremallera-virgen-negra) o cualquier variante de Castlexperience.
-- pregunta: ¿Diferencias con EXB-25 (mismo operador)?
-  respuesta: Esta variante es medio día (5 h 30 min, desde 59 €). EXB-25 es día completo con masía del Bages y bodega (9 h, ~109 €). Mismo operador (Barcelona Local Experiences) pero distinto formato.
+- pregunta: ¿En qué se diferencia del día completo con masía del Bages?
+  respuesta: Esta variante es medio día (5 h 30 min, desde 59 €). La versión de día completo va con masía del Bages y bodega (9 h, ~109 €). Mismo operador (Barcelona Local Experiences) pero distinto formato.
 variantes:
 - montserrat-cremallera-virgen-negra
 - montserrat-basilica-y-traslados

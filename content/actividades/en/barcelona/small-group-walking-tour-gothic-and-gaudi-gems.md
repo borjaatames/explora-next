@@ -58,7 +58,7 @@ informacionImportante:
   - Strict self-paced visitors (this is a guided small group)
   - Travellers wanting iconic-only highlights (this tour focuses on HIDDEN gems)
   aTenerEnCuenta:
-  - '**LANGUAGE: ENGLISH ONLY**. Spanish-speaking visitors should book t61664 (`tour-casco-antiguo-barri-gotico-a-pie`) instead'
+  - '**LANGUAGE: ENGLISH ONLY**. Spanish-speaking visitors should book Old Town and Gothic Quarter Walking Tour (`tour-casco-antiguo-barri-gotico-a-pie`) instead'
   - Max 9 participants per group — books out faster in May-September
   - Side Routes is a niche operator (smaller volume than In Out Barcelona Tours but higher rating)
   - Free cancellation up to 24 hours before
@@ -67,29 +67,29 @@ accesibilidad: NOT recommended for wheelchair users — the 15+ hidden gems rout
 politicaCancelacion: 'FREE cancellation up to 24 hours before the start time — full refund. Within 24 hours: no refunds. Late arrivals: considered no-shows. The tour runs rain or shine (bring an umbrella in autumn/winter).'
 preguntasFrecuentes:
 - pregunta: Why is this product English-only?
-  respuesta: 'Side Routes (the operator) configures this small-group format with English-only guide — likely because their target audience is the English-speaking traveler segment who values the niche-storyteller approach. For Spanish-speaking travellers, two strong alternatives exist on this site: (1) `tour-casco-antiguo-barri-gotico-a-pie` (GYG t61664, In Out Barcelona Tours, English + Spanish, 1,582 reviews at 4.8/5, €20 — Gothic Quarter only), or (2) `catedral-de-barcelona-tour-privado-con-acceso-terrazas` (a private guided experience that includes rooftop, ~€32, ES+EN+FR).'
+  respuesta: 'Side Routes (the operator) configures this small-group format with English-only guide — likely because their target audience is the English-speaking traveler segment who values the niche-storyteller approach. For Spanish-speaking travellers, two strong alternatives exist on this site: (1) `tour-casco-antiguo-barri-gotico-a-pie` (GetYourGuide Old Town and Gothic Quarter Walking Tour, In Out Barcelona Tours, English + Spanish, 1,582 reviews at 4.8/5, €20 — Gothic Quarter only), or (2) `catedral-de-barcelona-tour-privado-con-acceso-terrazas` (a private guided experience that includes rooftop, ~€32, ES+EN+FR).'
 - pregunta: What does «15+ hidden gems» actually mean?
-  respuesta: 'Side Routes focuses on lesser-known stops that the volume-leader tours (t61664, t448358) skip. Recurring 5-star reviews from May 2026 mention: small medieval chapels off the main streets, the Roman walls fragment behind the Cathedral, hidden inner courtyards of medieval palaces, Picasso''s actual youth streets in El Born, the Born market history pre-1714, the Plaça del Pi backstory. The route prioritizes storytelling over postcard photos — best for travellers on a SECOND visit to Barcelona, or first-timers who want depth over checkbox tourism.'
-- pregunta: Is this better than the volume-leader t61664?
-  respuesta: 'Not «better» — different. **t61664** (1,582 reviews, 4.8/5, English + Spanish, €20): top volume of social proof, covers the canonical Gothic Quarter highlights, larger groups (15 max). **t1014836** (this tour: 117 reviews, 4.9/5 «top rated», English only, €20): smaller sample but higher rating, focuses on hidden gems most tourists miss, smaller groups (9 max). Choose t61664 if you want the canonical Gothic Quarter experience or you need Spanish; choose t1014836 if you want depth/intimacy or you''re a repeat Barcelona visitor.'
+  respuesta: 'Side Routes focuses on lesser-known stops that the volume-leader tours (Old Town and Gothic Quarter Walking Tour) skip. Recurring 5-star reviews from May 2026 mention: small medieval chapels off the main streets, the Roman walls fragment behind the Cathedral, hidden inner courtyards of medieval palaces, Picasso''s actual youth streets in El Born, the Born market history pre-1714, the Plaça del Pi backstory. The route prioritizes storytelling over postcard photos — best for travellers on a SECOND visit to Barcelona, or first-timers who want depth over checkbox tourism.'
+- pregunta: Is this better than the volume-leader Old Town and Gothic Quarter Walking Tour?
+  respuesta: 'Not «better» — different. **Old Town and Gothic Quarter Walking Tour** (1,582 reviews, 4.8/5, English + Spanish, €20): top volume of social proof, covers the canonical Gothic Quarter highlights, larger groups (15 max). **Small Group Walking Tour Gothic & Gaudí Gems** (this tour: 117 reviews, 4.9/5 «top rated», English only, €20): smaller sample but higher rating, focuses on hidden gems most tourists miss, smaller groups (9 max). Choose Old Town and Gothic Quarter Walking Tour if you want the canonical Gothic Quarter experience or you need Spanish; choose Small Group Walking Tour Gothic & Gaudí Gems if you want depth/intimacy or you''re a repeat Barcelona visitor.'
 - pregunta: How small is «max 9»?
-  respuesta: 'Side Routes caps each tour at 9 participants. Compare: t61664 caps at 15, t448358 typically has 12-18 in groups. Max 9 means: you can hear the guide without a headset, you can ask questions and get a real answer (not the rushed «we have 17 people, let''s move on»), and you don''t lose sight of the group in narrow alleys. The trade-off: fewer departures per day, so books out faster especially in May-September peak season.'
+  respuesta: 'Side Routes caps each tour at 9 participants. Compare: Old Town and Gothic Quarter Walking Tour caps at 15, Ramblas, Old Town & Gaudí Houses Walking Tour typically has 12-18 in groups. Max 9 means: you can hear the guide without a headset, you can ask questions and get a real answer (not the rushed «we have 17 people, let''s move on»), and you don''t lose sight of the group in narrow alleys. The trade-off: fewer departures per day, so books out faster especially in May-September peak season.'
 variantes:
 - old-town-and-gothic-quarter-walking-tour
 - ramblas-old-town-and-gaudi-houses-walking-tour
 opinionEditorial: 'The «niche depth» walking tour for Barcelona''s Old Town — 117 reviews at 4.9/5 with a perfect 5/5 Guide rating and 98 % of English-speaking travellers giving five stars. Operated by Side Routes, a smaller-volume but higher-rated alternative to the volume leaders. The format combines the Gothic Quarter and El Born (Picasso''s youth neighborhood) into a 2-2.5 hour walk focused on 15+ HIDDEN GEMS most tourists miss — small medieval chapels, Roman wall fragments, palace courtyards, Picasso''s actual youth streets. Recurring 5-star reviews from April-May 2026 praise guides who blend history with anecdotes and point out details bigger tours skip.
 
 
-  **Language note: this product is ENGLISH ONLY** — no Spanish-speaking guide is available. For Spanish-speaking visitors, book `tour-casco-antiguo-barri-gotico-a-pie` (GYG t61664, In Out Barcelona Tours, English + Spanish, €20) instead — same price, Spanish covered, larger sample (1,582 reviews) though slightly less depth.
+  **Language note: this product is ENGLISH ONLY** — no Spanish-speaking guide is available. For Spanish-speaking visitors, book `tour-casco-antiguo-barri-gotico-a-pie` (GetYourGuide Old Town and Gothic Quarter Walking Tour, In Out Barcelona Tours, English + Spanish, €20) instead — same price, Spanish covered, larger sample (1,582 reviews) though slightly less depth.
 
 
-  **Price comparison:** there is no «official price» for a walking tour of the Gothic Quarter / El Born (public urban area). At ~€20, this product is priced equally to the volume leader t61664 despite the smaller group format — excellent value if you want max 9 vs. max 15 group size at the same price point.
+  **Price comparison:** there is no «official price» for a walking tour of the Gothic Quarter / El Born (public urban area). At ~€20, this product is priced equally to the volume leader Old Town and Gothic Quarter Walking Tour despite the smaller group format — excellent value if you want max 9 vs. max 15 group size at the same price point.
 
 
-  Two operational notes: **(1)** the small-group cap of 9 means it books out faster in May-September — reserve ahead. **(2)** the focus on hidden gems means this is NOT the right tour for first-timers wanting iconic-only photos (those want t448358 with Gaudí houses included). It IS the right tour for second-time Barcelona visitors or first-timers wanting depth over postcards.
+  Two operational notes: **(1)** the small-group cap of 9 means it books out faster in May-September — reserve ahead. **(2)** the focus on hidden gems means this is NOT the right tour for first-timers wanting iconic-only photos (those want Ramblas, Old Town & Gaudí Houses Walking Tour with Gaudí houses included). It IS the right tour for second-time Barcelona visitors or first-timers wanting depth over postcards.
 
 
-  Who it''s for: repeat Barcelona visitors wanting depth, first-timers willing to skip postcards for storytelling, English-speaking small-group preferrers (max 9), travellers who appreciate hidden-corner storytelling over highlight bingo, and anyone wanting «top rated» 4.9/5 status with Guide 5/5. Who it''s NOT for: Spanish-speaking visitors (book t61664), wheelchair users (cobblestones + narrow alleys), travellers wanting Gaudí houses in the tour (book t448358), and first-timers needing iconic-only highlights.
+  Who it''s for: repeat Barcelona visitors wanting depth, first-timers willing to skip postcards for storytelling, English-speaking small-group preferrers (max 9), travellers who appreciate hidden-corner storytelling over highlight bingo, and anyone wanting «top rated» 4.9/5 status with Guide 5/5. Who it''s NOT for: Spanish-speaking visitors (book Old Town and Gothic Quarter Walking Tour), wheelchair users (cobblestones + narrow alleys), travellers wanting Gaudí houses in the tour (book Ramblas, Old Town & Gaudí Houses Walking Tour), and first-timers needing iconic-only highlights.
 
   '
 atraccionesRelacionadas:
@@ -164,7 +164,7 @@ A «Top Rated» small-group (max 9) walking tour that combines the Gothic Quarte
 
 ## Who I would NOT recommend it to
 
-- Spanish-speaking visitors (book `tour-casco-antiguo-barri-gotico-a-pie` — t61664 — instead).
+- Spanish-speaking visitors (book `tour-casco-antiguo-barri-gotico-a-pie` — [Old Town and Gothic Quarter Walking Tour](/en/cities/barcelona/activities/old-town-and-gothic-quarter-walking-tour) — instead).
 - Wheelchair users (cobblestones + narrow alleys).
 - Travellers wanting Gaudí houses included (book `ramblas-old-town-and-gaudi-houses-walking-tour` instead).
 - First-timers needing iconic-only highlights (this tour focuses on hidden gems).

@@ -54,7 +54,7 @@ informacionImportante:
   - Auscultadores (o dispositivo funciona, mas os seus são mais confortáveis)
   - Calçado confortável (há escadas e o chão do terraço é irregular)
   noAptoPara:
-  - Quem prefere um guia ao vivo (considere a visita guiada de manhã cedo t913306 ou a experiência noturna)
+  - Quem prefere um guia ao vivo (considere a visita guiada de manhã cedo ou a experiência noturna)
   - Quem leva carrinho de bebé (há onde o deixar; a visita completa tem escadas)
   aTenerEnCuenta:
   - 'Idiomas da audioguia: inglês, espanhol, catalão, francês, alemão, italiano, japonês, coreano, chinês, português, russo, basco e galego'
@@ -81,7 +81,7 @@ opinionEditorial: |
 
   Duas notas práticas: **(1)** o terraço fecha com chuva por segurança, e o bilhete NÃO é reembolsado se o seu horário coincidir com mau tempo. Se a previsão for incerta, o cancelamento gratuito até 24 horas antes dá-lhe margem. **(2)** a audioguia tem 13 idiomas, incluindo o português e outros pouco habituais (coreano, russo, basco, galego), uma vantagem real face a audioguias com 5 ou 6 idiomas.
 
-  Para quem é: a maioria dos visitantes da Casa Milà, quem gosta de audioguias, quem faz a Casa Batlló e a Casa Milà no mesmo passeio pelo Passeig de Gràcia, fotógrafos e amantes do modernismo. Para quem não é: quem quer um guia ao vivo (a visita guiada de manhã cedo t913306, a 43 €, tem 4,8/5), quem vai num dia de chuva garantida e quem só quer a experiência noturna.
+  Para quem é: a maioria dos visitantes da Casa Milà, quem gosta de audioguias, quem faz a Casa Batlló e a Casa Milà no mesmo passeio pelo Passeig de Gràcia, fotógrafos e amantes do modernismo. Para quem não é: quem quer um guia ao vivo (a visita guiada de manhã cedo, a 43 €, tem 4,8/5), quem vai num dia de chuva garantida e quem só quer a experiência noturna.
 atraccionesRelacionadas:
 - casa-batllo-pedrera
 - casa-batllo
@@ -153,7 +153,7 @@ Uma visita livre à Casa Milà / La Pedrera com audioguia em 13 idiomas, incluin
 
 ## A quem NÃO a recomendo
 
-- Quem quer um guia ao vivo: reserve a visita guiada de manhã cedo t913306 (4,8/5), um pouco mais cara.
+- Quem quer um guia ao vivo: reserve a visita guiada de manhã cedo (4,8/5), um pouco mais cara.
 - Quem vai num dia de chuva garantida: o fecho do terraço é uma perda real e não há reembolso.
 - Quem só quer a experiência noturna: reserve-a à parte.
 - Quem procura o efeito «uau» da realidade aumentada da Casa Batlló (a Casa Milà é mais arquitetónica e menos sensorial).

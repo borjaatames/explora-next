@@ -65,7 +65,7 @@ variantes:
 - sagrada-familia-visita-guiada-sin-colas
 - sagrada-familia-tour-guiado-tiempo-libre
 - entrada-sagrada-familia-audioguia
-opinionEditorial: 'Es la opción para quien quiere la Sagrada Familia con un guía oficial para él solo: dos horas, a tu ritmo, sin compartir la atención con un grupo de desconocidos. La narración —construida alrededor de la visión y las técnicas de Gaudí— está pensada para amantes de la arquitectura, parejas o viajeros que quieren profundizar de verdad. Y, a diferencia de varias guiadas del comparador, esta declara acceso en silla de ruedas.
+opinionEditorial: 'Es la opción para quien quiere la Sagrada Familia con un guía oficial para él solo: dos horas, a tu ritmo, sin compartir la atención con un grupo de desconocidos. La narración —construida alrededor de la visión y las técnicas de Gaudí— está pensada para amantes de la arquitectura, parejas o viajeros que quieren profundizar de verdad. Y, a diferencia de varias guiadas de nuestra selección, esta declara acceso en silla de ruedas.
 
 
   Pero hay un detalle que cambia toda la decisión: **la entrada a la basílica NO está incluida**. El precio, desde 160 € por persona, paga solo al guía. La entrada la compras tú por separado y con antelación —y tienes que hacerlo antes de reservar este tour, porque dentro de las 24 horas previas no hay reembolso—. Es decir: el coste real es 160 € más el ticket oficial. Con ese cálculo claro, es un privado honesto y bien valorado; sin tenerlo claro, te llevas una sorpresa en la puerta. Si lo que quieres es atención cercana sin llegar a este precio, la visita guiada en grupo reducido es el escalón intermedio.

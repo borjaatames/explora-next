@@ -53,7 +53,7 @@ informacionImportante:
   - Equipaje grande o mochilas voluminosas
   aTenerEnCuenta:
   - 'Grupo reducido: máximo 6 personas — se llena rápido, reserva con antelación'
-  - Marca «Likely to sell out» del operador — alta demanda
+  - Marca suele agotarse del operador — alta demanda
   - Las flash, palos de selfie y trípodes están prohibidos en el museo
   - No se puede tocar las obras ni meter comida/bebida
   - Algunas salas (incluida la del Guernica) no permiten fotografía
@@ -78,7 +78,7 @@ opinionEditorial: 'La mejor opción del Reina Sofía en GetYourGuide en relació
   La diferencia con el tour estándar del Reina Sofía es notable: aquí el grupo es máximo 6 (frente a 15-25 en el estándar), la duración es 90 minutos (vs 75), las propinas van incluidas y hay opción de recogida en hotel. El precio es 50 euros frente a 38 del estándar — la diferencia se justifica si valoras la profundidad del relato y la atención individual.
 
 
-  Lo que conviene saber: marca «Likely to sell out», así que conviene reservar con antelación si tienes fechas cerradas. Y como en cualquier tour del Reina Sofía, hay normas estrictas — nada de flash, palos de selfie, trípodes, comida/bebida ni tocar las obras. Si viajas en grupo de 4-5 personas, prácticamente tendrás el tour casi en privado a una fracción del precio de un tour privado.
+  Lo que conviene saber: marca suele agotarse, así que conviene reservar con antelación si tienes fechas cerradas. Y como en cualquier tour del Reina Sofía, hay normas estrictas — nada de flash, palos de selfie, trípodes, comida/bebida ni tocar las obras. Si viajas en grupo de 4-5 personas, prácticamente tendrás el tour casi en privado a una fracción del precio de un tour privado.
 
   '
 atraccionesRelacionadas:
@@ -151,5 +151,5 @@ Normas estrictas del museo:
 
 - A quien busque la opción más barata del Reina Sofía: el tour estándar a 38 euros es 12 euros menos.
 - A quien necesite tour bilingüe simultáneo: aquí elige un idioma al reservar.
-- A quien no pueda planificar con antelación: «Likely to sell out» significa que se llena.
+- A quien no pueda planificar con antelación: suele agotarse significa que se llena.
 - A quien busque visita autoguiada con audio: hay opción de ticket + audio guía por 13 euros.

@@ -2,7 +2,7 @@
 titulo: Montserrat with Transfers and Basilica Entry from Barcelona
 slug: montserrat-basilica-and-transfers
 ciudad: barcelona
-descripcion: 6-hour excursion with round-trip coach from Barcelona, guided monastery tour and basilica entry + 3 hours of free time. The most affordable option in the comparator.
+descripcion: 6-hour excursion with round-trip coach from Barcelona, guided monastery tour and basilica entry + 3 hours of free time. The most affordable option in our selection.
 slugs:
   en: montserrat-basilica-and-transfers
   es: montserrat-basilica-y-traslados
@@ -23,7 +23,7 @@ highlights:
 - Guided tour of the monastery level (1 hour) with a professional local guide
 - Included entry to the basilica of Montserrat
 - 3 hours of free time for hiking, museum or the buffet with views
-- Most affordable option in the comparator at €41
+- Most affordable option in our selection at €41
 incluye:
 - Round-trip coach or minibus transport
 - Professional local guide
@@ -77,7 +77,7 @@ variantes:
 - montserrat-full-day-with-audio-guide
 - montserrat-half-day-small-group
 - montserrat-cable-car-and-easy-hike-small-group
-opinionEditorial: 'The cheapest option in the comparator (€41 with offer) and the cleanest: no extras, no rack railway, just coach + monastery + basilica + 3 hours for you. For someone who wants to see Montserrat on a budget and use the free time their own way, it''s hard to beat at this price.
+opinionEditorial: 'The cheapest option in our selection (€41 with offer) and the cleanest: no extras, no rack railway, just coach + monastery + basilica + 3 hours for you. For someone who wants to see Montserrat on a budget and use the free time their own way, it''s hard to beat at this price.
 
 
   Worth knowing: it does NOT include the Moreneta (the Black Madonna), which is what many people expect. If you want to touch her, book a variant that includes it explicitly or buy the ticket separately on site (usually sells out). And the 3 free hours are a double-edged sword: if you go with a clear plan (specific trail, funicular, museum) it''s ideal; if you''ll improvise, you may not know what to do.
@@ -113,7 +113,7 @@ fecha_actualizacion: '2026-10-25'
 
 ## What you'll see
 
-This excursion covers Montserrat in the simplest format of the comparator: coach from Barcelona, guided monastery tour, basilica entry and 3 hours for you to decide what to do. No rack railway, no winery, no optional extras — just the monastery and lots of free time for €41.
+This excursion covers Montserrat in the simplest format in our selection: coach from Barcelona, guided monastery tour, basilica entry and 3 hours for you to decide what to do. No rack railway, no winery, no optional extras — just the monastery and lots of free time for €41.
 
 - **Guided tour of the monastery level (1 hour):** the official guide takes you through the complex, tells you the history and ends with the basilica.
 - **Basilica of Montserrat (entry included):** the church interior, with its Gothic and Renaissance architecture, stained glass and sacred art.

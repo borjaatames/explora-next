@@ -1,8 +1,8 @@
 ---
-titulo: 'Tenerife : safari en jet-ski de 40 minutes ou d''une heure'
+titulo: 'Tenerife: safari en jet-ski de 40 minutes ou d''une heure'
 slug: tenerife-safari-jet-ski-cote-sud
 ciudad: tenerife
-descripcion: "Safari guidé en jet-ski depuis la Marina San Miguel le long de la côte sud : Montaña Amarilla, Costa del Silencio et Montaña Roja. Sans permis. 4,5/5 sur GYG."
+descripcion: "Safari guidé en jet-ski depuis la Marina San Miguel le long de la côte sud: Montaña Amarilla, Costa del Silencio et Montaña Roja. Sans permis. 4,5/5 sur GetYourGuide."
 slugs:
   es: moto-de-agua-safari-costa-sur
   en: jet-ski-safari-south-tenerife
@@ -22,7 +22,7 @@ urlReserva: https://www.getyourguide.com/en-us/activity-t317607/?partner_id=C71N
 cancelacionGratuita: true
 reservaSinPagar: true
 horasCancelacion: 24
-avisoReserva: "Le moniteur donne les consignes en anglais et en espagnol : il n'y a pas d'explications en français."
+avisoReserva: "Le moniteur donne les consignes en anglais et en espagnol: il n'y a pas d'explications en français."
 highlights:
 - Sans permis ni expérience préalable
 - Parcours guidé le long de la côte sud jusqu'à Montaña Roja
@@ -32,7 +32,7 @@ highlights:
 incluye:
 - Moniteur guide sur son propre engin
 - Gilet de sauvetage et lunettes
-- "Boissons : café, thé, sodas et jus"
+- "Boissons: café, thé, sodas et jus"
 - Douche, toilettes et casiers
 noIncluye:
 - Caution de 50 € en espèces par jet-ski (remboursable)
@@ -60,8 +60,8 @@ informacionImportante:
   - Les personnes qui ne savent pas nager
   - Les personnes de plus de 118 kg ou souffrant de problèmes de dos
   aTenerEnCuenta:
-  - Pilotes à partir de 16 ans ; les 16-17 ans doivent avoir l'autorisation écrite d'un parent ou tuteur
-  - 2 personnes et 200 kg maximum par jet-ski ; âge maximum 70 ans
+  - Pilotes à partir de 16 ans; les 16-17 ans doivent avoir l'autorisation écrite d'un parent ou tuteur
+  - 2 personnes et 200 kg maximum par jet-ski; âge maximum 70 ans
   - Les téléphones sont interdits sur le jet-ski
   - Le parcours dépend de l'état de la mer et de la durée choisie
 accesibilidad: Ne convient pas aux personnes à mobilité réduite.
@@ -70,12 +70,12 @@ preguntasFrecuentes:
 - pregunta: Faut-il un permis bateau ?
   respuesta: Non. Le briefing de sécurité du moniteur et une condition physique correcte suffisent.
 - pregunta: Le prix est-il par personne ou par jet-ski ?
-  respuesta: GYG l'affiche par personne. Chaque jet-ski accueille deux personnes jusqu'à 200 kg.
+  respuesta: GetYourGuide l'affiche par personne. Chaque jet-ski accueille deux personnes jusqu'à 200 kg.
 - pregunta: Peut-on emporter son téléphone pour les photos ?
   respuesta: Non, les téléphones sont interdits sur le jet-ski. L'opérateur prend des photos et des vidéos, en supplément.
 - pregunta: Y a-t-il une caution ?
   respuesta: Oui, 50 € en espèces par jet-ski, pour s'assurer que vous gardez une distance de sécurité avec le groupe.
-opinionEditorial: "C'est une façon simple d'essayer le jet-ski sans permis et avec un guide, sur un joli tronçon de côte volcanique peu fréquenté. Prenez l'heure complète : en 40 minutes, une fois retirés le briefing et le retour, cela paraît court. Pas pour les non-nageurs ni pour ceux qui veulent piloter en totale autonomie."
+opinionEditorial: "C'est une façon simple d'essayer le jet-ski sans permis et avec un guide, sur un joli tronçon de côte volcanique peu fréquenté. Prenez l'heure complète: en 40 minutes, une fois retirés le briefing et le retour, cela paraît court. Pas pour les non-nageurs ni pour ceux qui veulent piloter en totale autonomie."
 guiasRelacionadas:
 - que-voir-a-tenerife
 categoria: agua
@@ -130,15 +130,15 @@ Un safari guidé en jet-ski le long de la **côte sud de Tenerife**, entre la Ma
 - La **Montaña Amarilla**, un ancien volcan de tuf jaune à Costa del Silencio.
 - La baie de **Costa del Silencio** et le village de pêcheurs de **Las Galletas**.
 - La **Montaña Roja**, à côté d'El Médano, si la mer et la météo le permettent.
-- Avec de la chance, des **dauphins, des tortues** ou une baleine en chemin ; rien n'est garanti.
+- Avec de la chance, des **dauphins, des tortues** ou une baleine en chemin; rien n'est garanti.
 
 ## Comment ça se passe
 
 Le rendez-vous est au **ponton H de la Marina San Miguel**, au fond de la marina d'Amarilla Golf. Il y a un parking gratuit à l'entrée de la marina. Arrivez **30 minutes en avance** pour les formalités et le briefing de sécurité.
 
-**Aucun permis ni expérience n'est nécessaire** : le moniteur explique comment piloter en sécurité, puis ouvre la route sur son propre engin en donnant le rythme. Les groupes comptent **8 personnes maximum**. Chaque jet-ski accueille **une ou deux personnes**, jusqu'à 200 kg. Les pilotes doivent avoir 16 ans (les 16-17 ans avec une autorisation parentale écrite) et les passagers au moins 8 ans et assez de force pour se tenir.
+**Aucun permis ni expérience n'est nécessaire**: le moniteur explique comment piloter en sécurité, puis ouvre la route sur son propre engin en donnant le rythme. Les groupes comptent **8 personnes maximum**. Chaque jet-ski accueille **une ou deux personnes**, jusqu'à 200 kg. Les pilotes doivent avoir 16 ans (les 16-17 ans avec une autorisation parentale écrite) et les passagers au moins 8 ans et assez de force pour se tenir.
 
-Avant le départ, vous laissez une **caution de 50 € en espèces par jet-ski**, qui garantit que vous gardez vos distances avec le reste du groupe. **Les téléphones sont interdits** : l'opérateur prend des photos et des vidéos pendant la sortie, vendues à part.
+Avant le départ, vous laissez une **caution de 50 € en espèces par jet-ski**, qui garantit que vous gardez vos distances avec le reste du groupe. **Les téléphones sont interdits**: l'opérateur prend des photos et des vidéos pendant la sortie, vendues à part.
 
 Le parcours exact dépend de la mer et de la durée choisie, **40 minutes ou une heure**. De retour à la base, vous trouverez douche, toilettes, casiers et café, thé, sodas ou jus.
 
@@ -152,4 +152,4 @@ Le parcours exact dépend de la mer et de la durée choisie, **40 minutes ou une
 
 - Aux **non-nageurs** et aux personnes souffrant de problèmes de dos.
 - À ceux qui veulent **emporter leur téléphone** pour filmer.
-- Aux familles avec des **enfants de moins de 8 ans** : une sortie en bateau d'observation des baleines leur convient mieux.
+- Aux familles avec des **enfants de moins de 8 ans**: une sortie en bateau d'observation des baleines leur convient mieux.

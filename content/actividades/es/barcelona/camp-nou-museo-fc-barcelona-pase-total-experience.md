@@ -68,12 +68,12 @@ informacionImportante:
   - 'Memoria Digital: 1 foto personalizada de tu visita, entregada digitalmente'
   - Niños menores de 4 entran gratis pero requieren ticket (recoger en taquilla)
   - No reembolsable — una vez reservado, sin cancelación
-  - '**Precio oficial en `fcbarcelona.com`: 49 €. En GYG: ~54 €** (~$59)'
+  - '**Precio oficial en `fcbarcelona.com`: 49 €. En GetYourGuide: ~54 €** (~$59)'
 accesibilidad: Visita totalmente accesible en silla de ruedas — FC Barcelona afirma explícitamente que está adaptada para personas con movilidad reducida. Ascensores y rampas por todo el museo, mirador, zona Robokeeper y zona VR. Perros de asistencia permitidos. Niños menores de 4 gratis.
 politicaCancelacion: NO reembolsable. Una vez reservado, el ticket no se puede cancelar, reembolsar ni reprogramar. El ticket es válido 1 día desde la fecha reservada — sin reprogramación dentro de la ventana de validez.
 preguntasFrecuentes:
 - pregunta: ¿La prima de 21 € sobre el ticket básico vale la pena?
-  respuesta: Depende del grupo. **Vale la pena si:** llevas niños de 6-14 (Robokeeper + VR les engancha mucho — añade 30-45 min de diversión), eres fan incondicional del Barça queriendo la experiencia completa, o visitas como regalo para un amigo/pareja futbolero. **NO vale la pena si:** eres adulto casual (el contenido del museo es lo que justifica la visita, no los extras gamificados), tienes preocupaciones por epilepsia (VR + sala 360° tienen luces parpadeantes), o vas justo de tiempo (el Total Experience necesita 30-45 min extra vs el básico). El ticket básico t449261 a 28 € es la compra más inteligente para la mayoría de visitantes adultos casuales.
+  respuesta: Depende del grupo. **Vale la pena si:** llevas niños de 6-14 (Robokeeper + VR les engancha mucho — añade 30-45 min de diversión), eres fan incondicional del Barça queriendo la experiencia completa, o visitas como regalo para un amigo/pareja futbolero. **NO vale la pena si:** eres adulto casual (el contenido del museo es lo que justifica la visita, no los extras gamificados), tienes preocupaciones por epilepsia (VR + sala 360° tienen luces parpadeantes), o vas justo de tiempo (el Total Experience necesita 30-45 min extra vs el básico). El ticket básico Museo FC Barcelona Barça Immersive Tour (Ticket Oficial) a 28 € es la compra más inteligente para la mayoría de visitantes adultos casuales.
 - pregunta: ¿Qué hay realmente en el Barça Virtual Dream VR?
   respuesta: VR completo con gafas — típicamente experiencia de 5-7 minutos colocándote en el campo desde la perspectiva del jugador, con ambiente de día de partido (afición, banquillo, caminando por el túnel). Las reseñas la llaman «corta pero memorable». Niños 6+ la adoran; adultos que nunca han probado VR de calidad la encuentran impresionante; entusiastas de VR la encuentran competente pero no rompedora.
 - pregunta: ¿Cuánto necesito para el Total Experience completo?
@@ -91,7 +91,7 @@ opinionEditorial: 'El «Total Experience Pass» premium del FC Barcelona — 979
   Dos notas operativas: **(1)** la VR + sala 360° tienen luces parpadeantes — NO recomendado para epilepsia ni fotosensibilidad. **(2)** en horas pico (fines de semana, festivos), el Robokeeper puede tener colas de 15-20 min — visita temprano o última hora de la tarde para minimizar la espera. La Memoria Digital es una sola foto, útil como recuerdo pero no un gran atractivo.
 
 
-  Para quién es: familias con niños 6-14 (Robokeeper + VR añaden diversión significativa para ellos), fans incondicionales del Barça queriendo la experiencia completa, compradores de regalos (esta es una experiencia más «especial» que el ticket básico) y visitantes que quieran VR + extras interactivos al margen de la afiliación de marca. Para quién NO: visitantes adultos casuales (el ticket básico t449261 a 28 € cubre lo que quieren la mayoría de adultos), afectados por epilepsia/fotosensibilidad (VR + 360° son intensos), viajeros con prisa (los extras añaden 30-45 min mínimo) y viajeros con presupuesto justo (49 € es significativo y el ticket básico entrega el 80% del valor).
+  Para quién es: familias con niños 6-14 (Robokeeper + VR añaden diversión significativa para ellos), fans incondicionales del Barça queriendo la experiencia completa, compradores de regalos (esta es una experiencia más «especial» que el ticket básico) y visitantes que quieran VR + extras interactivos al margen de la afiliación de marca. Para quién NO: visitantes adultos casuales (el ticket básico Museo FC Barcelona Barça Immersive Tour (Ticket Oficial) a 28 € cubre lo que quieren la mayoría de adultos), afectados por epilepsia/fotosensibilidad (VR + 360° son intensos), viajeros con prisa (los extras añaden 30-45 min mínimo) y viajeros con presupuesto justo (49 € es significativo y el ticket básico entrega el 80% del valor).
 
   '
 atraccionesRelacionadas:
@@ -182,7 +182,7 @@ Experiencia oficial premium FC Barcelona — todo lo incluido en el Barça Immer
 
 ## A quién NO se lo recomiendo
 
-- Visitantes adultos casuales (el ticket básico t449261 a 28 € cubre lo que la mayoría de adultos quieren).
+- Visitantes adultos casuales (el ticket básico [Museo FC Barcelona Barça Immersive Tour (Ticket Oficial)](/ciudades/barcelona/actividades/camp-nou-museo-fc-barcelona-tour-inmersivo) a 28 € cubre lo que la mayoría de adultos quieren).
 - Visitantes con epilepsia o fotosensibilidad (VR + sala 360° son intensos).
 - Viajeros con prisa (los extras añaden 30-45 min mínimo).
 - Viajeros con presupuesto justo (la prima de 21 € es significativa para muchos).

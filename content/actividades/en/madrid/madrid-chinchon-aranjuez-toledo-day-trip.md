@@ -2,7 +2,7 @@
 titulo: 'Day Trip from Madrid: Chinchón, Aranjuez and Toledo'
 slug: madrid-chinchon-aranjuez-toledo-day-trip
 ciudad: madrid
-descripcion: Full-day guided tour (9-10 h) to Chinchón, Aranjuez (with entry to the Royal Palace) and Toledo. Round-trip bus, ES/EN guides. 4.4/5 across 158 reviews. «Likely to sell out».
+descripcion: Full-day guided tour (9-10 h) to Chinchón, Aranjuez (with entry to the Royal Palace) and Toledo. Round-trip bus, ES/EN guides. 4.4/5 across 158 reviews. Often sells out.
 slugs:
   es: excursion-chinchon-aranjuez-toledo
   en: madrid-chinchon-aranjuez-toledo-day-trip

@@ -2,7 +2,7 @@
 titulo: 'Tenerife: safari in moto d''acqua di 40 minuti o 1 ora'
 slug: safari-moto-acqua-costa-sud-tenerife
 ciudad: tenerife
-descripcion: 'Safari guidato in moto d''acqua da Marina San Miguel lungo la costa sud: Montaña Amarilla, Costa del Silencio e Montaña Roja. Non serve la patente. 4,5/5 su GYG.'
+descripcion: 'Safari guidato in moto d''acqua da Marina San Miguel lungo la costa sud: Montaña Amarilla, Costa del Silencio e Montaña Roja. Non serve la patente. 4,5/5 su GetYourGuide.'
 slugs:
   es: moto-de-agua-safari-costa-sur
   en: jet-ski-safari-south-tenerife
@@ -69,7 +69,7 @@ preguntasFrecuentes:
 - pregunta: Serve una patente nautica?
   respuesta: No. Bastano le istruzioni di sicurezza dell'istruttore e una forma fisica ragionevole.
 - pregunta: Il prezzo è a persona o per moto d'acqua?
-  respuesta: GYG lo indica a persona. Ogni moto d'acqua porta due persone fino a 200 kg.
+  respuesta: GetYourGuide lo indica a persona. Ogni moto d'acqua porta due persone fino a 200 kg.
 - pregunta: Posso portare il cellulare per le foto?
   respuesta: No, il cellulare non è ammesso sulla moto d'acqua. L'operatore fa foto e video, che si pagano a parte.
 - pregunta: C'è una cauzione?

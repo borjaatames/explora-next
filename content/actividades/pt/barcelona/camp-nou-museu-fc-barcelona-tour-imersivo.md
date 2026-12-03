@@ -65,7 +65,7 @@ informacionImportante:
   - A visita está totalmente adaptada a pessoas com mobilidade reduzida e em cadeira de rodas
   - As crianças com menos de 4 anos entram grátis, mas precisam de bilhete (levanta-se na bilheteira)
   - Não reembolsável; depois de reservado, não se pode cancelar
-  - O Robokeeper, o Barça Virtual Dream e a recordação digital são extras pagos; só vêm incluídos no passe Total Experience (t700918, cerca de 49 €)
+  - O Robokeeper, o Barça Virtual Dream e a recordação digital são extras pagos; só vêm incluídos no passe Total Experience (passe Total Experience do Museu do FC Barcelona (com RV e Robokeeper))
   - 'Preço oficial em `fcbarcelona.com`: 28 €. Na GetYourGuide: cerca de 32 €'
 accesibilidad: A visita é totalmente acessível em cadeira de rodas; o FC Barcelona indica que está adaptada a pessoas com mobilidade reduzida. Há elevadores e rampas no museu e no miradouro. São permitidos cães de assistência; outros animais não. Crianças com menos de 4 anos grátis.
 politicaCancelacion: 'NÃO reembolsável. Depois de reservado, o bilhete não pode ser cancelado, reembolsado nem mudado de data. Nota: o bilhete é válido entre 1 dia e 4 meses desde a compra, por isso tem margem para decidir quando o usa, mas a data reservada não se pode alterar.'
@@ -76,8 +76,8 @@ preguntasFrecuentes:
   respuesta: 'O objetivo anunciado pelo FC Barcelona é o final de 2027 ou o início de 2028. Atualmente o estádio recebe jogos com 62.652 lugares (o objetivo são 105.000), desde a licença da fase 1C de março de 2026. As visitas ao recinto voltarão aos poucos, à medida que terminem as fases das obras. Até lá, o «Barça Immersive Tour» é a única experiência do FC Barcelona disponível no local.'
 - pregunta: Vale a pena se não gosto de futebol?
   respuesta: 'Segundo as avaliações, sim, com reservas. Muitos visitantes que não seguem futebol dizem que o museu é impressionante e emocionante. A sala Camp Nou Live 360° (com o som do público, projeções e elementos táteis) é o que mais agrada a quem não é adepto. Os adeptos dão-lhe notas ainda mais altas. Se só tem 1 dia em Barcelona e pouco interesse por futebol, salte-o; com 3 dias ou mais, é uma experiência cultural que vale a pena.'
-- pregunta: Escolho este bilhete ou o passe Total Experience (t700918)?
-  respuesta: 'Este bilhete básico (cerca de 28 €) inclui o museu, a audioguia, a sala 360° e o miradouro das obras. O passe Total Experience (t700918, cerca de 49 €) acrescenta o desafio Robokeeper (3 remates), a realidade virtual Barça Virtual Dream e uma fotografia digital. A diferença de 21 € compensa se viaja com crianças dos 6 aos 14 anos ou é muito adepto do Barça. Para a maioria dos adultos, o bilhete básico chega: o que justifica a visita é o museu, não os extras.'
+- pregunta: Escolho este bilhete ou o passe Total Experience (passe Total Experience do Museu do FC Barcelona (com RV e Robokeeper))?
+  respuesta: 'Este bilhete básico (cerca de 28 €) inclui o museu, a audioguia, a sala 360° e o miradouro das obras. O passe Total Experience (passe Total Experience do Museu do FC Barcelona (com RV e Robokeeper)) acrescenta o desafio Robokeeper (3 remates), a realidade virtual Barça Virtual Dream e uma fotografia digital. A diferença de 21 € compensa se viaja com crianças dos 6 aos 14 anos ou é muito adepto do Barça. Para a maioria dos adultos, o bilhete básico chega: o que justifica a visita é o museu, não os extras.'
 variantes:
 - camp-nou-museu-fc-barcelona-passe-total-experience
 opinionEditorial: |
@@ -85,7 +85,7 @@ opinionEditorial: |
 
   **Comparação de preços:** o site oficial do FC Barcelona (`fcbarcelona.com`) vende o bilhete básico a **28 €**. Na GetYourGuide custa cerca de 32 €, mais 4 € pelo serviço da plataforma. Se não tiver preferência pela GetYourGuide, reserve no site oficial e poupe 4 €.
 
-  Duas notas práticas: **(1)** a visita é totalmente acessível em cadeira de rodas. **(2)** a sala imersiva 360° tem luzes intermitentes e NÃO é recomendada a quem tem epilepsia ou fotossensibilidade. O Barça Virtual Dream, o Robokeeper e a recordação digital são extras pagos que NÃO vêm no bilhete básico; se os quiser, reserve o passe Total Experience (t700918), que os inclui por cerca de 49 €.
+  Duas notas práticas: **(1)** a visita é totalmente acessível em cadeira de rodas. **(2)** a sala imersiva 360° tem luzes intermitentes e NÃO é recomendada a quem tem epilepsia ou fotossensibilidade. O Barça Virtual Dream, o Robokeeper e a recordação digital são extras pagos que NÃO vêm no bilhete básico; se os quiser, reserve o passe Total Experience (passe Total Experience do Museu do FC Barcelona (com RV e Robokeeper)), que os inclui por cerca de 49 €.
 
   Para quem é: adeptos do FC Barcelona (imprescindível durante as obras), amantes de futebol em geral, visitantes com 3 dias ou mais em Barcelona, famílias com crianças a partir dos 8 anos e quem quer algo diferente de Gaudí. Para quem não é: quem espera uma visita clássica ao estádio (o recinto está fechado), pessoas com epilepsia e quem tem pressa (a visita precisa de pelo menos 1,5-2 horas para valer o preço).
 atraccionesRelacionadas:
@@ -179,4 +179,4 @@ A visita oficial ao Museu do FC Barcelona no formato «Barça Immersive Tour»: 
 - Quem espera uma visita clássica ao estádio (o recinto está fechado).
 - Pessoas com epilepsia (a sala 360° tem luzes intermitentes).
 - Quem tem pressa (a visita precisa de pelo menos 1,5-2 horas).
-- Adeptos fervorosos que querem a experiência completa: melhor o passe Total Experience (t700918) por 49 €.
+- Adeptos fervorosos que querem a experiência completa: melhor o passe Total Experience ([passe Total Experience do Museu do FC Barcelona (com RV e Robokeeper)](/pt/cities/barcelona/activities/camp-nou-museu-fc-barcelona-passe-total-experience)) por 49 €.

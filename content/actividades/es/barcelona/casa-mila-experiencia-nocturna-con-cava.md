@@ -70,12 +70,12 @@ informacionImportante:
   - Cancelación gratuita 24h — flexible si cambian los planes
   - «Suele agotarse» — reserva con al menos 1 semana de antelación en verano (mayo-septiembre)
   - La terraza PUEDE cerrar en caso de lluvia fuerte — el operador reprograma o reembolsa en ese caso
-  - '**Precio en `lapedrera.com` oficial: 39,50 €. GYG: ~40 €**'
+  - '**Precio en `lapedrera.com` oficial: 39,50 €. GetYourGuide: ~40 €**'
 accesibilidad: Casa Milà es accesible en silla de ruedas — los ascensores y la zona de la terraza son accesibles. El formato semi-guiado con paradas en cada planta puede acomodar usuarios de silla de ruedas; avisa al operador al reservar. Algunas zonas del suelo de trencadís de la terraza son irregulares — la movilidad completa puede estar limitada.
 politicaCancelacion: Cancelación gratuita hasta 24 horas antes para reembolso completo. Opción «Reserva ahora, paga después» también disponible. En caso de lluvia fuerte que fuerce el cierre de la terraza, el operador reprograma o reembolsa.
 preguntasFrecuentes:
 - pregunta: ¿Es similar a la visita nocturna con música en vivo de Casa Batlló?
-  respuesta: 'Formato distinto. La visita nocturna con música en vivo de Casa Batlló (t168768, 64 €) ofrece un CONCIERTO de 1 hora en la terraza con una banda. ESTA experiencia nocturna de Casa Milà ofrece un ESPECTÁCULO AUDIOVISUAL proyectado en las chimeneas de la terraza — luz + video mapping, sin músicos en directo. El ambiente también es distinto: Casa Batlló es como un concierto (te sientas en una mesa, bebes cava, ves una actuación), Casa Milà es un recorrido inmersivo (te mueves por el edificio, viendo proyecciones en cada planta). Ambos terminan con cava. Casa Milà es más barata (~39,50 € vs 64 €) y va más sobre arquitectura de Gaudí; Casa Batlló va más sobre la combinación música + ambiente.'
+  respuesta: 'Formato distinto. La visita nocturna con música en vivo de Casa Batlló ofrece un CONCIERTO de 1 hora en la terraza con una banda. ESTA experiencia nocturna de Casa Milà ofrece un ESPECTÁCULO AUDIOVISUAL proyectado en las chimeneas de la terraza — luz + video mapping, sin músicos en directo. El ambiente también es distinto: Casa Batlló es como un concierto (te sientas en una mesa, bebes cava, ves una actuación), Casa Milà es un recorrido inmersivo (te mueves por el edificio, viendo proyecciones en cada planta). Ambos terminan con cava. Casa Milà es más barata (~39,50 € vs 64 €) y va más sobre arquitectura de Gaudí; Casa Batlló va más sobre la combinación música + ambiente.'
 - pregunta: ¿El formato «semi-guiado» es buen valor frente al ticket audio diurno?
   respuesta: Productos totalmente distintos. Ticket audio diurno (~25 €, 18.195 reseñas con 4,7) = a tu ritmo, narración por audio, edificio completo, luz diurna. Experiencia nocturna (~39,50 €, 4.913 reseñas con 4,4) = introducciones guiadas + espectáculos multimedia + cava, iluminación dramática nocturna. La diferencia de 0,3 puntos de valoración (4,4 vs 4,7) te dice que algunos visitantes de la experiencia nocturna esperaban algo distinto de lo que recibieron — típicamente «quería un tour guiado más profundo» o «el multimedia se sintió apresurado». Lee la descripción atentamente antes de reservar. Para la mayoría, hacer el ticket audio una vez de día es suficiente; la experiencia nocturna es una segunda visita para fans incondicionales de Gaudí o parejas buscando romance atmosférico.
 - pregunta: ¿Cómo es el espectáculo audiovisual de la terraza?
@@ -89,10 +89,10 @@ variantes:
 opinionEditorial: 'La experiencia nocturna estrella de Casa Milà — 4.913 reseñas con 4,4/5, vendida directamente por GetYourGuide (con la insignia «Ticket oficial» porque Casa Milà / Fundació Catalunya La Pedrera es el operador subyacente). La propuesta es limpia: visita semi-guiada nocturna de 1,5 horas + proyecciones de luz/sonido en los patios + espectáculo audiovisual de mapping en la terraza + cava al final, a 39,50 € (oficial) o ~42 € en GetYourGuide. La nota 4,4/5 es sólida pero visiblemente más baja que el 4,7 del ticket audio diurno — el desfase lo impulsa el desajuste de expectativas (visitantes esperando un tour totalmente guiado reciben introducciones cortas + multimedia, lo que puede decepcionar si no leyeron la descripción).
 
 
-  Dos notas operativas: **(1)** el formato semi-guiado está descrito honestamente como «el guía da una introducción breve en cada planta antes de la proyección» — NO un tour guiado profundo. Si quieres profundidad narrativa, el Acceso Temprano Guiado (t913306, ~40 €, 220 reseñas con 4,8) es mejor opción — banda de precio similar, guía en directo completo, sin multimedia. **(2)** la terraza es al aire libre y puede cerrar con lluvia fuerte — el operador reprograma o reembolsa en ese caso, lo que es más justo que la política del ticket audio diurno (sin reembolso por lluvia).
+  Dos notas operativas: **(1)** el formato semi-guiado está descrito honestamente como «el guía da una introducción breve en cada planta antes de la proyección» — NO un tour guiado profundo. Si quieres profundidad narrativa, el Acceso Temprano Guiado es mejor opción — banda de precio similar, guía en directo completo, sin multimedia. **(2)** la terraza es al aire libre y puede cerrar con lluvia fuerte — el operador reprograma o reembolsa en ese caso, lo que es más justo que la política del ticket audio diurno (sin reembolso por lluvia).
 
 
-  Para quién es: parejas que quieran una cita atmosférica, fotógrafos (iluminación nocturna dramática + proyecciones en terraza = fotos excepcionales), entusiastas de Gaudí haciendo una segunda visita a Casa Milà (tras el audio diurno) y viajeros comparando experiencias nocturnas Casa Milà y Casa Batlló (esta es más barata y más arquitectónica que el formato música-en-vivo de Casa Batlló). Para quién NO: viajeros esperando narración completa en directo (reserva t913306 Acceso Temprano), visitantes sensibles a la música (los shows audio están amplificados), cualquiera que quiera cena (solo cava) y niños menores de 8 (recomendación de edad mínima del operador).
+  Para quién es: parejas que quieran una cita atmosférica, fotógrafos (iluminación nocturna dramática + proyecciones en terraza = fotos excepcionales), entusiastas de Gaudí haciendo una segunda visita a Casa Milà (tras el audio diurno) y viajeros comparando experiencias nocturnas Casa Milà y Casa Batlló (esta es más barata y más arquitectónica que el formato música-en-vivo de Casa Batlló). Para quién NO: viajeros esperando narración completa en directo (reserva la visita guiada de primera hora), visitantes sensibles a la música (los shows audio están amplificados), cualquiera que quiera cena (solo cava) y niños menores de 8 (recomendación de edad mínima del operador).
 
   '
 atraccionesRelacionadas:
@@ -165,7 +165,7 @@ Experiencia nocturna semi-guiada de 1,5 horas en Casa Milà, terminando con copa
 
 ## A quién NO se lo recomiendo
 
-- Viajeros esperando tour completo con guía en directo (reserva t913306 Acceso Temprano).
+- Viajeros esperando tour completo con guía en directo (reserva la visita guiada de primera hora).
 - Visitantes sensibles a la música (los shows audiovisuales están amplificados).
 - Cualquiera que quiera cena (solo cava incluido).
 - Niños menores de 8 (edad mínima recomendada del operador).

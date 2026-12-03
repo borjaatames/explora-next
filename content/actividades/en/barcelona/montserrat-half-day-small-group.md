@@ -21,7 +21,7 @@ highlights:
 - Early access to the monastery before the big tour groups arrive
 - 4 booking options to choose based on your interest
 - Small-group guided visit (max 22 people) with local guide
-- 4.9 ★ with 6,300+ reviews — one of Viator's top-rated Montserrat operators
+- 4.9 ★ with 6,300+ reviews — one of the best-rated Montserrat operators
 incluye:
 - Guided monastery tour (45 minutes)
 - 2 hours of free time
@@ -68,8 +68,8 @@ preguntasFrecuentes:
   respuesta: The Escolanía is the oldest boys' choir in Europe (14th century). Performs Mon-Fri during school term around 13:00. The choir option leaves central Barcelona at 9:30 to be there in time. NOT available in summer or during choir tours.
 - pregunta: Is the rack railway included?
   respuesta: No. This tour uses direct bus to the monastery (no rack railway). If you want rack railway, see [Julià Travel](/en/cities/barcelona/activities/montserrat-rack-railway-black-madonna) or any Castlexperience variant.
-- pregunta: Differences vs EXB-25 (same operator)?
-  respuesta: This variant is half day (5 h 30 min, from €59). EXB-25 is full day with Bages farmhouse and winery (9h, ~€109). Same operator (Barcelona Local Experiences) but different format.
+- pregunta: How is it different from the full-day tour with the Bages farmhouse?
+  respuesta: This variant is half day (5 h 30 min, from €59). The full-day version is with Bages farmhouse and winery (9h, ~€109). Same operator (Barcelona Local Experiences) but different format.
 variantes:
 - montserrat-rack-railway-black-madonna
 - montserrat-basilica-and-transfers

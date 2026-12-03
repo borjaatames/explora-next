@@ -22,7 +22,7 @@ highlights:
 - 'Professional guide in 4 languages: Spanish, English, French and Italian'
 - 2 hours — faster version of the 3-hour tour covering the same route
 - 4.7 / 5 from 312 verified reviews
-- «Likely to sell out» distinction — high demand
+- Often sells out distinction — high demand
 incluye:
 - Skip-the-line access to Granada Cathedral
 - Skip-the-line access to the Royal Chapel
@@ -72,7 +72,7 @@ variantes:
 opinionEditorial: 'The fast version of Granada''s Christian tour: 2 hours, skip-the-line, in 4 languages. If you only have half a day in the city and want to see the Royal Chapel (the tombs of the Catholic Monarchs) and the Cathedral with professional commentary, this is the plan. The €36 price matches the 3-hour tour from the same operator — the real difference is the time you invest, not the money.
 
 
-  With 4.7 / 5 from 312 reviews, it''s a tried-and-tested product, and the 4-language offer makes it unusually flexible for international visitors. The «Likely to sell out» distinction signals high demand — worth booking a few days ahead, especially around Easter Week or in summer.
+  With 4.7 / 5 from 312 reviews, it''s a tried-and-tested product, and the 4-language offer makes it unusually flexible for international visitors. The Often sells out distinction signals high demand — worth booking a few days ahead, especially around Easter Week or in summer.
 
 
   When to choose this version and when to go for the 3-hour one: if you''re only interested in the Cathedral and Royal Chapel, this one is enough. If you want to understand the history of the Moorish centre and see La Madraza (the first university of Granada) and the Alcaicería (the old souk), choose the 3-hour version — it adds context but also an extra hour. For visitors arriving by cruise at the Port of Motril and spending a day in Granada, this 2-hour version pairs well with a quick visit to the Alhambra on the same day.

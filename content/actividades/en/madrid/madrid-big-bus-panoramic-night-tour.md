@@ -56,7 +56,7 @@ informacionImportante:
   - The bus is noisy due to traffic — some reviews complain it's hard to hear the guide
   - Pick the left side of the bus if you want better visibility
   - Some buses have bars on the roof that ruin photos from the top — depends on which bus you get
-  - «Likely to sell out» — book in advance in peak season
+  - Often sells out — book in advance in peak season
 accesibilidad: The operator marks the product as wheelchair accessible. Confirm at boarding — not all buses have the same configuration.
 politicaCancelacion: Free cancellation up to 24 hours before with full refund. «Reserve now and pay later» option also available.
 preguntasFrecuentes:
@@ -73,7 +73,7 @@ preguntasFrecuentes:
 variantes:
 - madrid-big-bus-hop-on-hop-off-tour
 - madrid-spanish-inquisition-ghost-tour
-opinionEditorial: 'This is the Big Bus night tour in Madrid: 4.2/5 across 977 reviews. Continuous 70-minute trip (NOT hop-on hop-off), single daily departure at 20:30 from Neptune Fountain. Covers the main central landmarks illuminated at night: Royal Palace, Cibeles, Almudena, Metropolis Building. Audio guide in 10 languages and live bilingual ES/EN guide. «Likely to sell out» product — book in advance in peak season.
+opinionEditorial: 'This is the Big Bus night tour in Madrid: 4.2/5 across 977 reviews. Continuous 70-minute trip (NOT hop-on hop-off), single daily departure at 20:30 from Neptune Fountain. Covers the main central landmarks illuminated at night: Royal Palace, Cibeles, Almudena, Metropolis Building. Audio guide in 10 languages and live bilingual ES/EN guide. Often sells out product — book in advance in peak season.
 
 
   What''s worth knowing. First, it''s not hop-on hop-off — if you expect to get off and take photos, you''ll be disappointed. It''s a continuous trip. Second, traffic and wind noise make it hard to hear the guide per several reviews; if your English or Spanish aren''t fluent, expect to understand half. Third, some buses have bars on the roof that ruin photos from above; there''s no way to know which bus you''ll get, so accept that photos may not turn out perfect. And sit on the left side (driver side) — that''s where most landmarks are.

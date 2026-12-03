@@ -74,7 +74,7 @@ accesibilidad: A Casa Milà é acessível em cadeira de rodas; os elevadores e a
 politicaCancelacion: Cancelamento gratuito até 24 horas antes, com reembolso total. Também há a opção «reserve agora e pague depois». Se a chuva forte obrigar a fechar o terraço, o operador muda a data ou reembolsa.
 preguntasFrecuentes:
 - pregunta: É parecida com a visita noturna com música ao vivo da Casa Batlló?
-  respuesta: 'O formato é diferente. A visita noturna com música da Casa Batlló (t168768, 64 €) tem um CONCERTO de 1 hora no terraço com uma banda. Esta experiência da Casa Milà tem um ESPETÁCULO AUDIOVISUAL projetado nas chaminés do terraço (luz e video mapping, sem músicos ao vivo). O ambiente também muda: na Casa Batlló senta-se a uma mesa, bebe cava e vê um concerto; na Casa Milà percorre o edifício e vê projeções em cada andar. As duas terminam com cava. A Casa Milà é mais barata (cerca de 39,50 € contra 64 €) e mais centrada na arquitetura de Gaudí.'
+  respuesta: 'O formato é diferente. A visita noturna com música da Casa Batlló tem um CONCERTO de 1 hora no terraço com uma banda. Esta experiência da Casa Milà tem um ESPETÁCULO AUDIOVISUAL projetado nas chaminés do terraço (luz e video mapping, sem músicos ao vivo). O ambiente também muda: na Casa Batlló senta-se a uma mesa, bebe cava e vê um concerto; na Casa Milà percorre o edifício e vê projeções em cada andar. As duas terminam com cava. A Casa Milà é mais barata (cerca de 39,50 € contra 64 €) e mais centrada na arquitetura de Gaudí.'
 - pregunta: O formato semiguiado compensa em relação ao bilhete de dia com audioguia?
   respuesta: 'São produtos diferentes. O bilhete de dia com audioguia (cerca de 25 €, 4,7/5 com 18.195 avaliações) é ao seu ritmo, com áudio, todo o edifício e luz do dia. A experiência noturna (cerca de 39,50 €, 4,4/5 com 4.913 avaliações) tem introduções do guia, espetáculos multimédia e cava, com iluminação noturna. A diferença de nota indica que alguns visitantes esperavam outra coisa, normalmente uma visita guiada mais aprofundada. Leia bem a descrição. Para a maioria, uma visita de dia com audioguia chega; a noturna é uma segunda visita para fãs de Gaudí ou casais que procuram ambiente.'
 - pregunta: Como é o espetáculo audiovisual do terraço?
@@ -87,7 +87,7 @@ variantes:
 opinionEditorial: |
   A experiência noturna emblemática da Casa Milà, com 4.913 avaliações e nota 4,4/5, vendida na GetYourGuide com o selo de bilhete oficial (o operador é a Fundació Catalunya La Pedrera). A proposta: visita noturna semiguiada de 1,5 horas, projeções de luz e som nos pátios, espetáculo de video mapping no terraço e um copo de cava no fim, por 39,50 € (preço oficial) ou cerca de 42 € na GetYourGuide. A nota 4,4/5 é sólida, mas abaixo do 4,7 do bilhete de dia; a diferença vem de expectativas desajustadas (quem espera uma visita totalmente guiada encontra introduções curtas e multimédia).
 
-  Duas notas práticas: **(1)** o formato semiguiado está descrito com honestidade: o guia faz uma breve introdução em cada andar antes da projeção, NÃO é uma visita guiada aprofundada. Se quer explicações completas, a visita guiada de manhã cedo (t913306, cerca de 40 €, 4,8/5 com 220 avaliações) é melhor escolha: preço parecido, guia ao vivo e sem multimédia. **(2)** o terraço é ao ar livre e pode fechar com chuva forte; nesse caso, o operador muda a data ou reembolsa.
+  Duas notas práticas: **(1)** o formato semiguiado está descrito com honestidade: o guia faz uma breve introdução em cada andar antes da projeção, NÃO é uma visita guiada aprofundada. Se quer explicações completas, a visita guiada de manhã cedo (, cerca de 40 €, 4,8/5 com 220 avaliações) é melhor escolha: preço parecido, guia ao vivo e sem multimédia. **(2)** o terraço é ao ar livre e pode fechar com chuva forte; nesse caso, o operador muda a data ou reembolsa.
 
   Para quem é: casais que procuram uma noite com ambiente, fotógrafos (luz noturna e projeções no terraço dão fotografias excecionais), fãs de Gaudí que fazem uma segunda visita à Casa Milà e quem compara as experiências noturnas da Casa Milà e da Casa Batlló (esta é mais barata e mais arquitetónica). Para quem não é: quem quer explicações completas de um guia, pessoas sensíveis ao som, quem quer jantar e crianças com menos de 8 anos.
 atraccionesRelacionadas:
@@ -160,7 +160,7 @@ Uma experiência noturna semiguiada de 1,5 horas na Casa Milà, que termina com 
 
 ## A quem NÃO a recomendo
 
-- Quem quer uma visita guiada completa (reserve a visita de manhã cedo t913306).
+- Quem quer uma visita guiada completa (reserve a visita de manhã cedo).
 - Pessoas sensíveis ao som (os espetáculos têm som amplificado).
 - Quem quer jantar (só inclui cava).
 - Crianças com menos de 8 anos (idade mínima recomendada pelo operador).

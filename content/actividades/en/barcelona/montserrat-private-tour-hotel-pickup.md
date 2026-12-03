@@ -20,7 +20,7 @@ horasCancelacion: 24
 highlights:
 - 'PRIVATE tour: vehicle and guide only for your group (family, couple, friends)'
 - Pickup and drop-off at your Barcelona hotel
-- 5.0 ★ with 658 reviews — the best rating in the comparator
+- 5.0 ★ with 658 reviews — the best rating in our selection
 - 'Flexible itinerary: stop where you want (Holy Cave, San Miguel Cross, viewpoints)'
 - Other languages on request (Spanish, English, German, French, Italian and more)
 incluye:
@@ -65,8 +65,8 @@ preguntasFrecuentes:
   respuesta: Yes. Exclusive vehicle and guide for your group (family, couple, friends). You don't share with other travelers. That's why the price (from €838 for the whole group) is higher than shared options (€41–149 per person in our catalogue).
 - pregunta: Why so expensive?
   respuesta: 'It''s PRIVATE and priced per group: from €838 for 1 person, rising to about €876–895 for 4–6 people. For a couple that''s much more than the shared group of 8 (from €68 per person, €136 for two), but for 6 people it works out at around €150 each.'
-- pregunta: What's the difference vs the group of 8 (EXB-26)?
-  respuesta: 'EXB-26 is a small group SHARED with up to 8 travelers (different families or couples). This is PRIVATE only for your group. EXB-27 gives maximum flexibility: stop where you want, set the pace, guide adapts to you.'
+- pregunta: What's the difference vs the group of 8?
+  respuesta: 'The group tour is a small group SHARED with up to 8 travelers (different families or couples). This is PRIVATE only for your group. The private tour gives maximum flexibility: stop where you want, set the pace, guide adapts to you.'
 - pregunta: What does the flexible itinerary include?
   respuesta: 'Standard: Passeig de Gracia (start) → Montserrat (monastery, basilica, natural park visit). Optional you can request: Holy Cave of Montserrat (30-min hike from monastery), San Miguel Cross (viewpoint), Sant Jeroni peak if funicular is operational. Flexibility lets you stop for photos wherever.'
 - pregunta: Is the Moreneta included?
@@ -75,7 +75,7 @@ variantes:
 - montserrat-funicular-scenic-hike
 - montserrat-cable-car-and-easy-hike-small-group
 - montserrat-bages-farmhouse-lunch-and-wine
-opinionEditorial: 'The premium option of the comparator and the only truly private. 5.0 stars with 658 reviews aren''t built without delivering a lot — and the difference shows when you go: vehicle just for you, exclusive guide, your-pace rhythm, stops wherever you want.
+opinionEditorial: 'The premium option in our selection and the only truly private. 5.0 stars with 658 reviews aren''t built without delivering a lot — and the difference shows when you go: vehicle just for you, exclusive guide, your-pace rhythm, stops wherever you want.
 
 
   The price calculation: it''s charged per group, from €838 (about €876 for 4 people and €895 for 6). Compared with the shared 8-person group (from €68/person = €272 for 4 people), 4 people pay about €600 more. For that difference you buy: total exclusivity, stop flexibility and adaptable itinerary.

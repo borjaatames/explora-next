@@ -2,7 +2,7 @@
 titulo: 'Tenerife: 40-minute or 1-hour jet ski safari'
 slug: jet-ski-safari-south-tenerife
 ciudad: tenerife
-descripcion: 'Guided jet ski safari from Marina San Miguel along the south coast: Montaña Amarilla, Costa del Silencio and Montaña Roja. No licence needed. 4.5/5 on GYG.'
+descripcion: 'Guided jet ski safari from Marina San Miguel along the south coast: Montaña Amarilla, Costa del Silencio and Montaña Roja. No licence needed. 4.5/5 on GetYourGuide.'
 slugs:
   es: moto-de-agua-safari-costa-sur
   en: jet-ski-safari-south-tenerife
@@ -69,7 +69,7 @@ preguntasFrecuentes:
 - pregunta: Do I need a boating licence?
   respuesta: No. The instructor's safety briefing and reasonable fitness are all you need.
 - pregunta: Is the price per person or per jet ski?
-  respuesta: GYG shows it per person. Each jet ski carries two people up to 200 kg.
+  respuesta: GetYourGuide shows it per person. Each jet ski carries two people up to 200 kg.
 - pregunta: Can I bring my phone for photos?
   respuesta: No, phones aren't allowed on the jet ski. The operator takes photos and videos, which cost extra.
 - pregunta: Is there a deposit?

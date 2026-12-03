@@ -132,7 +132,7 @@ El Reina Sofía es el museo nacional de arte español del siglo XX y XXI. La vis
 
 El tour dura **75 minutos exactos** con guía oficial profesional y entrada sin colas. Es **bilingüe simultáneo**: el guía explica en **español e inglés a la vez** en el mismo recorrido.
 
-Las **propinas están incluidas** en el precio (poco habitual en GYG).
+Las **propinas están incluidas** en el precio (poco habitual en GetYourGuide).
 
 Importante sobre las fotos: en algunas salas (incluida la del Guernica) **no se permite fotografía**. En las que sí, las fotos van **sin flash, sin palos de selfie y sin trípodes**.
 

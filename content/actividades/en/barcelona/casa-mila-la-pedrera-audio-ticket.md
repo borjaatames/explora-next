@@ -54,7 +54,7 @@ informacionImportante:
   - Headphones (the on-site audio device works but personal headphones are more comfortable)
   - Comfortable shoes (visit involves stairs and the rooftop has uneven floor)
   noAptoPara:
-  - Travellers prioritising a live guide (consider t913306 Early-Morning Guided Tour or t913305 Night Experience)
+  - Travellers prioritising a live guide (consider the early-morning guided tour or the night experience)
   - Visitors with stroller (storage available; full visit requires stairs)
   aTenerEnCuenta:
   - 'Audio guide languages: English, Spanish, Catalan, French, German, Italian, Japanese, Korean, Chinese, Portuguese, Russian, Basque, Galician'
@@ -69,7 +69,7 @@ preguntasFrecuentes:
   respuesta: Both are flagship Gaudí audio-guided tickets on Passeig de Gràcia. Casa Milà (~€25-29, 18,195 reviews at 4.7) vs Casa Batlló (~€31, 27,982 reviews at 4.7). Casa Batlló is more sensory (AR, Gaudí Cube, more spectacular interior), Casa Milà more architectural-historical (cleaner lines, larger floor plan, Espai Gaudí exhibition adds depth). Most Gaudí completists do both — they're 3 blocks apart, ~2 hours each = 4-5 hour combined visit. Casa Milà is the more «honest» building (less restored, less polished); Casa Batlló is more «wow factor».
 - pregunta: Is the rooftop the highlight?
   respuesta: It's a tie between the rooftop (Gaudí's warrior-chimney sculptures, panoramic views) and the attic (catenary arches, Espai Gaudí exhibition with scale models of all his work). Many reviewers cite the rooftop, but those who slow down praise the attic more. Plan to spend at least 20-30 min on each. The noble-floor apartment is more transactional — interesting but not memorable.
-- pregunta: Should I add the night experience (t913305)?
+- pregunta: Should I add the night experience?
   respuesta: Different format entirely. The night experience (~€42) is a 1.5-hour semi-guided tour with light projections in the courtyard and on the rooftop, ending with cava. It's a separate ticket, not an upgrade — you can do BOTH the day audio visit and the night experience on different days. If you only have one visit, the daytime audio ticket gives you the full architectural visit; the night experience emphasises atmosphere and multimedia.
 - pregunta: What about the 13-language audio guide?
   respuesta: Audio is professional (not auto-translated). Pick your language at the entrance when collecting the device. Quality is consistent across languages — the script is identical, only the voice narration changes. If your native language is uncommon (Korean, Russian, Basque, Galician), this is a meaningful feature — most competing audio tours offer 5-6 languages max.
@@ -77,13 +77,13 @@ variantes:
 - casa-mila-early-morning-access-guided-tour
 - casa-mila-night-experience-cava
 - casa-batllo-entry-with-audioguide
-opinionEditorial: 'The #1 selling Casa Milà / La Pedrera ticket on GetYourGuide — 18,195 reviews at 4.7/5, by far the most reviewed product for this attraction. The pitch is clean: skip-the-line entrance + audio guide in 13 languages, ~€25 (official) - €29 (GYG), free 24-hour cancellation. The rating breakdown is exceptional (75% 5-star, 19% 4-star, 4% 3-star, 1% 2-star, 1% 1-star); the recurring praise centres on the audio guide quality and the attic/Espai Gaudí exhibition. Reviewers consistently say «less impressive interior than Casa Batlló but the attic and rooftop are the highlights» — a fair assessment.
+opinionEditorial: 'The #1 selling Casa Milà / La Pedrera ticket on GetYourGuide — 18,195 reviews at 4.7/5, by far the most reviewed product for this attraction. The pitch is clean: skip-the-line entrance + audio guide in 13 languages, ~€25 (official) - €29 (GetYourGuide), free 24-hour cancellation. The rating breakdown is exceptional (75% 5-star, 19% 4-star, 4% 3-star, 1% 2-star, 1% 1-star); the recurring praise centres on the audio guide quality and the attic/Espai Gaudí exhibition. Reviewers consistently say «less impressive interior than Casa Batlló but the attic and rooftop are the highlights» — a fair assessment.
 
 
   Two operational notes: **(1)** the roof terrace closes during rain for safety — and the ticket is NOT refunded if your slot coincides with bad weather. This is the operator''s standard policy. If you''re booking for a date with uncertain weather, the free 24-hour cancellation gives you a buffer. **(2)** the audio guide includes 13 languages including uncommon ones (Korean, Russian, Basque, Galician) — meaningful for non-anglophone, non-hispanophone travellers and a real differentiator vs competing 5-language audio tours.
 
 
-  Who it''s for: most Casa Milà visitors, audio-guide-comfortable travellers, Gaudí completists doing Casa Batlló + Casa Milà as a Passeig de Gràcia walk, photographers (rooftop has panoramic views), Modernisme enthusiasts (Espai Gaudí exhibition has scale models of every Gaudí project). Who it''s NOT for: travellers wanting live guide narration (book t913306 Early-Morning Guided Tour at €43 — top rated 4.8/5), travellers visiting on a guaranteed rainy day (the rooftop closure is a real loss), and anyone interested only in the night experience (book t913305 separately).
+  Who it''s for: most Casa Milà visitors, audio-guide-comfortable travellers, Gaudí completists doing Casa Batlló + Casa Milà as a Passeig de Gràcia walk, photographers (rooftop has panoramic views), Modernisme enthusiasts (Espai Gaudí exhibition has scale models of every Gaudí project). Who it''s NOT for: travellers wanting live guide narration (book the early-morning guided tour at €43 — top rated 4.8/5), travellers visiting on a guaranteed rainy day (the rooftop closure is a real loss), and anyone interested only in the night experience (book separately).
 
   '
 atraccionesRelacionadas:
@@ -157,7 +157,7 @@ Self-guided visit to Casa Milà / La Pedrera with audio narration in 13 language
 
 ## Who I would NOT recommend it to
 
-- Travellers wanting live guide narration — book t913306 Early-Morning Guided Tour (top rated 4.8/5) at slightly higher price.
+- Travellers wanting live guide narration — book the early-morning guided tour (top rated 4.8/5) at slightly higher price.
 - Visitors on a guaranteed rainy day — the rooftop closure is a real loss and no refund.
-- Travellers interested only in the night experience — book t913305 separately.
+- Travellers interested only in the night experience — book it separately.
 - Anyone wanting the «wow factor» of Casa Batlló's AR features (Casa Milà is more architectural-historical, less sensory).

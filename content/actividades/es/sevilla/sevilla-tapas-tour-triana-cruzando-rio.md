@@ -20,7 +20,7 @@ horasCancelacion: 24
 highlights:
 - Tapas tour de 3,5 horas en TRIANA — el barrio MÁS autentico de Sevilla, al otro lado del río
 - Grupo reducido (máx. 8 personas) — experiencia personal, no «turismo de masas»
-- Guía oficial titulado en ESPAÑOL, inglés o francés (uno de los pocos tapas tours con opción ES en GYG)
+- Guía oficial titulado en ESPAÑOL, inglés o francés (uno de los pocos tapas tours con opción ES en GetYourGuide)
 - Visita a 3-4 bares LOCALES tradicionales — NO tourist traps de la calle Sierpes
 - Visita al MERCADO DE TRIANA — el mercado más antiguo de Sevilla (s. XIII, antiguo castillo San Jorge)
 - Recogida en hotel incluida (zona centro y barrio Santa Cruz)
@@ -81,13 +81,13 @@ preguntasFrecuentes:
 - pregunta: ¿Cómo combinar el tour con otras actividades?
   respuesta: '**Día perfecto Sevilla = monumentos por la mañana + tapas tour por la tarde + flamenco por la noche.** Ejemplo: 10:00 **Catedral + Giralda** (`catedral-sevilla-giralda-entrada-skip-line`, 1,5 h) → 11:30 **Real Alcázar** (`real-alcazar-sevilla-tour-guiado-skip-line`, 2 h) → 14:00 comida ligera en El Arenal → 16:00 siesta o paseo → 19:00 **este tapas tour** (3,5 h) → 22:30 **flamenco en Triana** (`teatro-flamenco-triana-show-en-directo`) a 3 min andando del final del tapas tour. Día completo Sevilla por ~150 € persona, incluyendo todos los monumentos, comidas y entretenimiento nocturno. El tapas tour es la TRANSICIÓN ideal entre tarde y noche.'
 variantes: []
-opinionEditorial: 'El **único tapas tour de Sevilla con guía oficial en ESPAÑOL en GYG** (los demás top tapas tours son EN-only) — operado por Not Just a Tourist, equipo local sevillano especializado en Triana. Por **129 €** accedes a 3,5 horas con grupo reducido (máx. 8), recogida en hotel, visita a 3-4 bares tradicionales, mercado de Triana, 8-10 tapas y 3-4 bebidas. La ventaja diferencial vs. comer por libre: el guía elige los MEJORES bares (frecuentados por locales, no tourist traps), explica cada tapa con contexto histórico, y te enseña a ordenar como un sevillano.
+opinionEditorial: 'El **único tapas tour de Sevilla con guía oficial en ESPAÑOL en GetYourGuide** (los demás top tapas tours son EN-only) — operado por Not Just a Tourist, equipo local sevillano especializado en Triana. Por **129 €** accedes a 3,5 horas con grupo reducido (máx. 8), recogida en hotel, visita a 3-4 bares tradicionales, mercado de Triana, 8-10 tapas y 3-4 bebidas. La ventaja diferencial vs. comer por libre: el guía elige los MEJORES bares (frecuentados por locales, no tourist traps), explica cada tapa con contexto histórico, y te enseña a ordenar como un sevillano.
 
 
   **Triana es el barrio MÁS auténtico de Sevilla** — separado del centro turístico por el río Guadalquivir, mantiene tradición alfarera, gitana y marinera. Los bares son más baratos que en el centro, las tapas más auténticas, y la atmósfera es de barrio vivo, no escenario turístico. El Mercado de Triana añade contexto histórico (construido sobre el antiguo castillo de San Jorge, sede de la Inquisición en s. XVI-XVIII).
 
 
-  **Para quién es:** visitantes hispanohablantes que quieran un tapas tour de calidad (la mayoría de tours en GYG son EN-only), parejas y grupos pequeños que prioricen experiencia personal, foodies que busquen autenticidad sobre cantidad, viajeros con interés en Triana como barrio (no solo como «zona cerca del centro»). **Para quién NO:** veganos/celíacos severos (las adaptaciones son limitadas), familias con niños menores de 12 (edad mínima 12), presupuestos muy ajustados (con 30 € se come bien por libre en Triana), visitantes en silla de ruedas (Triana tiene calles empedradas con barreras).
+  **Para quién es:** visitantes hispanohablantes que quieran un tapas tour de calidad (la mayoría de tours en GetYourGuide son EN-only), parejas y grupos pequeños que prioricen experiencia personal, foodies que busquen autenticidad sobre cantidad, viajeros con interés en Triana como barrio (no solo como «zona cerca del centro»). **Para quién NO:** veganos/celíacos severos (las adaptaciones son limitadas), familias con niños menores de 12 (edad mínima 12), presupuestos muy ajustados (con 30 € se come bien por libre en Triana), visitantes en silla de ruedas (Triana tiene calles empedradas con barreras).
 
   '
 atraccionesRelacionadas:
@@ -162,7 +162,7 @@ Un **tapas tour de 3,5 horas en Triana** — el barrio más auténtico de Sevill
 - **Parejas y grupos pequeños** (max 8) que prioricen experiencia personal.
 - **Foodies** que busquen autenticidad sobre cantidad.
 - Viajeros con interés en **Triana como barrio** (no solo zona cerca del centro).
-- **Visitantes franceses** (este tour ofrece guía oficial en francés, opción rara en GYG).
+- **Visitantes franceses** (este tour ofrece guía oficial en francés, opción rara en GetYourGuide).
 
 ## A quién NO se lo recomiendo
 

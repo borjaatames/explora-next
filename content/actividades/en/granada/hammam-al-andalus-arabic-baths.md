@@ -57,7 +57,7 @@ informacionImportante:
   - 'Instructor in 4 languages: Spanish, English, French and Italian'
   - Unlimited mint tea and water throughout the session
   - Some reviews suggest fewer people per session would improve the experience
-  - Likely to sell out — book in advance
+  - Often sells out — book in advance
 accesibilidad: NOT adapted for wheelchairs. If you need accessibility, Hammam Palacio Nazarí is fully accessible (with optional massage from €45).
 politicaCancelacion: Free cancellation up to 24 hours in advance for a full refund.
 preguntasFrecuentes:
@@ -77,7 +77,7 @@ opinionEditorial: 'The high end of Granada''s hammam catalogue: Hammam Al Ándal
   The €70 is justified: separately, a 90-minute session at a premium hammam costs €50-60 and a 30-min massage another €30-40. The 4-language option and the small groups round out the premium feel. For visitors who want a perfect end to a day at the Alhambra (which is literally next door), or for couples celebrating something special, this is the most cinematic plan in Granada.
 
 
-  Catch: not wheelchair accessible (Palacio Nazarí is), and not recommended for pregnant women or people with high blood pressure. It also sells out quickly — the «Likely to sell out» distinction and the 6-person limit mean that in high season you need to book days or weeks ahead.
+  Catch: not wheelchair accessible (Palacio Nazarí is), and not recommended for pregnant women or people with high blood pressure. It also sells out quickly — the Often sells out distinction and the 6-person limit mean that in high season you need to book days or weeks ahead.
 
   '
 atraccionesRelacionadas:

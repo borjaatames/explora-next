@@ -56,20 +56,20 @@ informacionImportante:
   noAptoPara:
   - Anyone who can't handle the motion of a fast boat
   aTenerEnCuenta:
-  - 'The GYG listing contradicts itself on snorkelling gear and pickup: check with the operator'
+  - 'The GetYourGuide listing contradicts itself on snorkelling gear and pickup: check with the operator'
   - No smoking (including vaping), alcohol, drugs or speakers
   - The route can change depending on the sea
 accesibilidad: GetYourGuide lists it as wheelchair accessible; as it's a speedboat, check with the operator before booking.
 politicaCancelacion: Free cancellation up to 24 hours before, with a full refund.
 preguntasFrecuentes:
 - pregunta: How long do you spend with the whales?
-  respuesta: GYG's itinerary shows about 15 minutes of watching after a 30-minute ride; the rest is cruising the cliffs and the Masca stop.
+  respuesta: GetYourGuide's itinerary shows about 15 minutes of watching after a 30-minute ride; the rest is cruising the cliffs and the Masca stop.
 - pregunta: Can I swim?
   respuesta: Yes, there's a stop of about 15 minutes in Masca bay to swim or snorkel, with one drink included.
 - pregunta: Should I bring snorkelling gear?
   respuesta: The description asks you to bring your own, although the included list mentions it. Bring it if you can.
 - pregunta: Is pickup included?
-  respuesta: GYG lists it as included but gives no pickup points or times. Plan to make your own way to Los Gigantes harbour.
+  respuesta: GetYourGuide lists it as included but gives no pickup points or times. Plan to make your own way to Los Gigantes harbour.
 opinionEditorial: 'If you''re staying in Los Gigantes, Puerto de Santiago or Playa de la Arena, this is the most direct way to see cetaceans and, along the way, the cliffs from below, which is where they really impress. The speedboat is fast and bumpy: it isn''t for anyone prone to seasickness or anyone after the slow-paced watching of a big boat.'
 guiasRelacionadas:
 - whale-watching-tenerife

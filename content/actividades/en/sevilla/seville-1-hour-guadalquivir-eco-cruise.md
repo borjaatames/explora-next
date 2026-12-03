@@ -26,16 +26,16 @@ highlights:
 - From €16.5 — the MOST AFFORDABLE guided cruise option
 - 1-hour panoramic cruise on eco-sustainable boat
 - LIVE guide in English, Spanish or French (3 languages vs. 2 of Top Rated)
-- Wheelchair accessible (unlike the River Boat Tour t521326)
+- Wheelchair accessible (unlike the Guadalquivir River Boat Tour — Guided Cruise on the River)
 - PRIVATE group option available
-- «Likely to sell out» — high demand
+- Often sells out — high demand
 - FREE cancellation up to 24h before
 incluye:
 - 1-hour panoramic cruise
 - Live guide (Spanish, English or French)
 - Access to eco-sustainable boat
 noIncluye:
-- Drinks (can be purchased on board — unlike the River Boat Tour t521326 which DOES include 1 drink)
+- Drinks (can be purchased on board — unlike the Guadalquivir River Boat Tour — Guided Cruise on the River which DOES include 1 drink)
 - Food and snacks
 - Transport to the pier
 - Gratuities (optional)
@@ -61,7 +61,7 @@ informacionImportante:
   - Hat/cap and sunscreen in summer
   noAptoPara:
   - Visitors expecting intimate/premium experience (this is a mass tourist cruise — 50-100+ people)
-  - Anyone needing drink included in price (see River Boat Tour t521326 which DOES include it)
+  - Anyone needing drink included in price (see Guadalquivir River Boat Tour — Guided Cruise on the River which DOES include it)
   - Anyone with extreme vertigo or fear of water
   aTenerEnCuenta:
   - '**11,157 reviews at 4.2/5** — Seville''s MOST BOOKED cruise by volume. The 4.2 rating is slightly lower than Top Rated (4.7 of River Boat Tour) — reflects mass tourist cruise'
@@ -69,15 +69,15 @@ informacionImportante:
   - 'Languages: Spanish, English, French (vs. only ES+EN of River Boat Tour)'
   - WHEELCHAIR ACCESSIBLE (unlike River Boat Tour)
   - Drinks NOT included — purchased on board at reasonable price (~€3-4)
-  - «Likely to sell out» — book in advance in July-August and weekends
+  - Often sells out — book in advance in July-August and weekends
   - Boat determined based on number of passengers and availability
-accesibilidad: Wheelchair accessible — this cruise is marked as accessible (unlike River Boat Tour t521326). The eco-sustainable boat usually has adapted access. Confirm when booking if you need specific assistance.
+accesibilidad: Wheelchair accessible — this cruise is marked as accessible (unlike Guadalquivir River Boat Tour — Guided Cruise on the River). The eco-sustainable boat usually has adapted access. Confirm when booking if you need specific assistance.
 politicaCancelacion: 'FREE cancellation up to 24 hours before the start time — full refund. Within 24 hours: no refunds. Cruise runs rain or shine (in heavy rain could be cancelled — verify when boarding). Date changes subject to availability.'
 preguntasFrecuentes:
 - pregunta: Why is it Seville's most booked cruise by such a wide margin?
-  respuesta: '**11,157 reviews at 4.2/5** make it the Guadalquivir cruise with MORE volume in Seville — 6× more reviews than the second (River Boat Tour with 1,746). The formula: (1) **Low price** — from €16.5 is the most affordable option. (2) **3 languages** (ES/EN/FR) cover more market than only ES+EN options. (3) **Large boat capacity** allows more bookings per session. (4) **City Sightseeing brand** (hop-on hop-off bus operator) internationally recognized. The 4.2/5 rating is lower than Top Rated (4.7) — reflects mass cruise effect: less individual attention, no drink included. If your priority is price and availability, this is the winner; if you want premium experience, River Boat Tour t521326 is better.'
-- pregunta: What's the difference vs. `seville-guadalquivir-river-boat-tour` (t521326)?
-  respuesta: '**This (Eco Cruise, t418722):** 11,157 reviews 4.2/5, from €16.5, 3 languages (ES/EN/FR), wheelchair accessible, NO drink included. RECOMMENDED if you want the cheapest + most booked + extra language (French) + accessible. **River Boat Tour (t521326):** 1,746 reviews 4.7/5 (Top Rated), from €26, 2 languages (ES/EN), 1 DRINK INCLUDED, NOT wheelchair accessible. RECOMMENDED if you value rating + drink + more intimate experience. **Economic difference:** €9 premium of River Boat Tour buys 0.5 rating points + 1 drink + more intimate experience.'
+  respuesta: '**11,157 reviews at 4.2/5** make it the Guadalquivir cruise with MORE volume in Seville — 6× more reviews than the second (River Boat Tour with 1,746). The formula: (1) **Low price** — from €16.5 is the most affordable option. (2) **3 languages** (ES/EN/FR) cover more market than only ES+EN options. (3) **Large boat capacity** allows more bookings per session. (4) **City Sightseeing brand** (hop-on hop-off bus operator) internationally recognized. The 4.2/5 rating is lower than Top Rated (4.7) — reflects mass cruise effect: less individual attention, no drink included. If your priority is price and availability, this is the winner; if you want premium experience, Guadalquivir River Boat Tour — Guided Cruise on the River is better.'
+- pregunta: What's the difference vs. `seville-guadalquivir-river-boat-tour` (Guadalquivir River Boat Tour — Guided Cruise on the River)?
+  respuesta: '**This (Eco Cruise, 1-Hour Guadalquivir Eco Sightseeing Cruise):** 11,157 reviews 4.2/5, from €16.5, 3 languages (ES/EN/FR), wheelchair accessible, NO drink included. RECOMMENDED if you want the cheapest + most booked + extra language (French) + accessible. **River Boat Tour (Guadalquivir River Boat Tour — Guided Cruise on the River):** 1,746 reviews 4.7/5, from €26, 2 languages (ES/EN), 1 DRINK INCLUDED, NOT wheelchair accessible. RECOMMENDED if you value rating + drink + more intimate experience. **Economic difference:** €9 premium of River Boat Tour buys 0.5 rating points + 1 drink + more intimate experience.'
 - pregunta: Is it the same operator as the hop-on hop-off bus (t3673)?
   respuesta: 'Probably YES — the ''City Sightseeing'' operator runs both the hop-on hop-off bus and panoramic cruises in many cities. This is an advantage if you combine: City Sightseeing has UNIFIED ticket in some cases that includes bus + cruise + walking tours for a single price. Verify when booking if you''re interested in the combo. The hop-on bus (t3673) in Seville with ''Ultimate ticket'' includes the Guadalquivir cruise.'
 - pregunta: Is the private option worth it?
@@ -94,7 +94,7 @@ variantes:
 opinionEditorial: 'Seville''s **MOST BOOKED Guadalquivir cruise** — 11,157 reviews, 6× more than the second. The formula is clear: low price (from €16.5) + 3 languages (ES/EN/FR) + wheelchair accessibility + international City Sightseeing brand + large capacity. It''s the option most travellers choose when they want to see Seville from the river without spending much.
 
 
-  **Critical honesty point:** the 4.2/5 rating is lower than Top Rated (4.7/5 of River Boat Tour t521326). The difference reflects the mass cruise effect — bigger boat, less individual attention, no drink included in price. If your priority is price + accessibility + French, this is the winner. If you value more intimate experience + drink + better rating, pay the €9 extra of the River Boat Tour.
+  **Critical honesty point:** the 4.2/5 rating is lower than Top Rated (4.7/5 of Guadalquivir River Boat Tour — Guided Cruise on the River). The difference reflects the mass cruise effect — bigger boat, less individual attention, no drink included in price. If your priority is price + accessibility + French, this is the winner. If you value more intimate experience + drink + better rating, pay the €9 extra of the River Boat Tour.
 
 
   **Specific advantage vs. River Boat Tour:** this IS wheelchair accessible (River Boat Tour is not). For wheelchair users, this is the only real option between the two tops.
@@ -173,7 +173,7 @@ A **1-hour panoramic cruise** on an eco-sustainable boat on the Guadalquivir. 11
 
 ## Who I do NOT recommend it to
 
-- Couples valuing **premium experience with drink** (see River Boat Tour t521326).
+- Couples valuing **premium experience with drink** (see River Boat Tour [Guadalquivir River Boat Tour — Guided Cruise on the River](/en/cities/sevilla/activities/seville-guadalquivir-river-boat-tour)).
 - Those seeking **maximum rating** (River Boat Tour 4.7 vs. 4.2 of this).
 - Those wanting **intimate boat** (this is mass, 50-100+ people).
 - Visitors expecting **premium drinks included** (this is just the cruise).

@@ -2,7 +2,7 @@
 titulo: Montserrat avec crémaillère, Vierge noire et domaine viticole du Xe siècle
 slug: montserrat-cremaillere-domaine-viticole-castlexperience
 ciudad: barcelona
-descripcion: 'Excursion flexible de 6 à 10 heures : bus, train à crémaillère, monastère, Moreneta en option et domaine viticole du Xe siècle avec dégustation et tapas (en option). L''offre la plus complète de Castlexperience sur GetYourGuide.'
+descripcion: 'Excursion flexible de 6 à 10 heures: bus, train à crémaillère, monastère, Moreneta en option et domaine viticole du Xe siècle avec dégustation et tapas (en option). L''offre la plus complète de Castlexperience sur GetYourGuide.'
 slugs:
   es: montserrat-cremallera-bodega-castlexperience
   en: montserrat-rack-railway-winery-castlexperience
@@ -24,7 +24,7 @@ highlights:
 - Crémaillère + visite guidée du monastère + Moreneta (en option)
 - Domaine Oller del Mas (Xe siècle) avec dégustation de 3 vins et tapas ou déjeuner
 - Entrée coupe-file à la basilique de Montserrat
-- 'Opérateur expérimenté : 4,8 ★ sur plus de 6 150 avis'
+- 'Opérateur expérimenté: 4,8 ★ sur plus de 6 150 avis'
 incluye:
 - Billet de crémaillère (si vous choisissez l'option)
 - Guide local professionnel
@@ -60,21 +60,21 @@ informacionImportante:
   noAptoPara:
   - Personnes à mobilité réduite (contacter l'opérateur avant de réserver)
   aTenerEnCuenta:
-  - '4 options de réservation : demi-journée avec crémaillère, journée avec domaine viticole et tapas, journée avec déjeuner, journée avec Moreneta. Vous choisissez en réservant'
+  - '4 options de réservation: demi-journée avec crémaillère, journée avec domaine viticole et tapas, journée avec déjeuner, journée avec Moreneta. Vous choisissez en réservant'
   - Groupes de 20 personnes max. par guide (rarement 22)
   - À Montserrat, les températures sont souvent plus extrêmes qu'à Barcelone
   - Le dimanche ou lors de célébrations religieuses, la basilique peut être fermée
 accesibilidad: Visite non accessible en fauteuil roulant. En cas de mobilité réduite, contactez l'opérateur avant de réserver.
 politicaCancelacion: Annulation gratuite jusqu'à 24 heures avant, avec remboursement intégral.
 preguntasFrecuentes:
-- pregunta: Quelle différence avec l'option sans crémaillère (EXB-22) ?
-  respuesta: Celle-ci inclut la crémaillère, emblématique de Montserrat. Si elle ne vous intéresse pas et que vous voulez économiser, EXB-22 coûte aussi environ 47 €, mais sans crémaillère. Si l'image du train qui grimpe la montagne compte pour vous, c'est le bon choix.
+- pregunta: Quelle différence avec l'option sans crémaillère ?
+  respuesta: Celle-ci inclut la crémaillère, emblématique de Montserrat. Si elle ne vous intéresse pas et que vous voulez économiser, la version sans crémaillère coûte aussi environ 47 €. Si l'image du train qui grimpe la montagne compte pour vous, c'est le bon choix.
 - pregunta: Quelles options sont proposées à la réservation ?
-  respuesta: '4 : (1) crémaillère + monastère (demi-journée, env. 47 €) ; (2) avec domaine viticole et tapas (env. 57 €, 7 h) ; (3) avec déjeuner et domaine viticole (env. 70 €, 9 h) ; (4) avec la Moreneta (env. 5 € de plus). Chaque combinaison a son prix.'
+  respuesta: '4: (1) crémaillère + monastère (demi-journée, env. 47 €); (2) avec domaine viticole et tapas (env. 57 €, 7 h); (3) avec déjeuner et domaine viticole (env. 70 €, 9 h); (4) avec la Moreneta (env. 5 € de plus). Chaque combinaison a son prix.'
 - pregunta: Le déjeuner vaut-il la peine ?
   respuesta: Ça dépend. Les tapas (option de 7 heures) sont légères et conviviales. Le déjeuner (option de 9 heures) est servi à table, avec plusieurs plats et accords mets-vins. Si vous voulez vraiment manger et consacrer toute la journée, oui. Si vous voulez juste goûter les vins, les tapas suffisent.
 - pregunta: La crémaillère est-elle sûre pour les enfants ?
-  respuesta: Oui. La crémaillère est tout à fait sûre et convient à tous les âges ; les enfants l'adorent en général. Il n'y a pas d'âge minimum pour la visite ; les enfants entrent gratuitement au domaine, mais sans repas ni dégustation.
+  respuesta: Oui. La crémaillère est tout à fait sûre et convient à tous les âges; les enfants l'adorent en général. Il n'y a pas d'âge minimum pour la visite; les enfants entrent gratuitement au domaine, mais sans repas ni dégustation.
 - pregunta: Et s'il pleut ?
   respuesta: La visite a lieu même sous la pluie, sauf conditions extrêmes. Le bus et l'intérieur du monastère sont couverts, et une pluie légère n'affecte pas la crémaillère. Si l'opérateur annule pour cause de météo, vous êtes remboursé à 100 %.
 variantes:
@@ -82,7 +82,7 @@ variantes:
 opinionEditorial: 'La variante de Castlexperience sur GetYourGuide et la plus complète de son catalogue. 47 € pour l''option de base avec crémaillère, c''est compétitif, et avec l''option domaine viticole et tapas (env. 57 €) vous avez pratiquement une journée complète de culture et de vin à un prix raisonnable.
 
 
-  Bon à savoir : les groupes sont de 20 personnes et l''opérateur partage le bus avec d''autres groupes. Pour un format plus intime, regardez [l''excursion en petit groupe avec prise en charge à l''hôtel](/en/cities/barcelona/activities/barcelona-and-montserrat-small-group-hotel-pickup).
+  Bon à savoir: les groupes sont de 20 personnes et l''opérateur partage le bus avec d''autres groupes. Pour un format plus intime, regardez [l''excursion en petit groupe avec prise en charge à l''hôtel](/en/cities/barcelona/activities/barcelona-and-montserrat-small-group-hotel-pickup).
 
   '
 atraccionesRelacionadas:
@@ -144,36 +144,36 @@ galeria:
 
 ## Ce que vous verrez
 
-L'offre la plus complète de Castlexperience sur GetYourGuide : elle réunit les symboles de Montserrat (crémaillère + monastère + Moreneta) et l'expérience gourmande du domaine Oller del Mas, le tout selon l'option choisie à la réservation.
+L'offre la plus complète de Castlexperience sur GetYourGuide: elle réunit les symboles de Montserrat (crémaillère + monastère + Moreneta) et l'expérience gourmande du domaine Oller del Mas, le tout selon l'option choisie à la réservation.
 
-- **Crémaillère de Montserrat (incluse) :** le train historique qui monte de la vallée au monastère, avec vue panoramique.
-- **Monastère bénédictin et basilique :** visite à pied + entrée coupe-file à la basilique.
-- **Moreneta (en option) :** accès à la chambre de la Vierge noire si vous choisissez l'option.
-- **Domaine Oller del Mas (Xe siècle, en option) :** château médiéval devenu domaine viticole bio, avec dégustation de 3 vins et tapas ou déjeuner selon l'option.
+- **Crémaillère de Montserrat (incluse):** le train historique qui monte de la vallée au monastère, avec vue panoramique.
+- **Monastère bénédictin et basilique:** visite à pied + entrée coupe-file à la basilique.
+- **Moreneta (en option):** accès à la chambre de la Vierge noire si vous choisissez l'option.
+- **Domaine Oller del Mas (Xe siècle, en option):** château médiéval devenu domaine viticole bio, avec dégustation de 3 vins et tapas ou déjeuner selon l'option.
 - **1 à 2 heures de temps libre** à Montserrat selon l'option choisie.
 
 ## Comment ça se passe
 
 Rendez-vous à la **gare routière Estació del Nord** (Carrer de Nàpols, 68), bureau de Castlexperience en section B. Enregistrement obligatoire 20 minutes avant le départ.
 
-La journée propose **4 options de réservation** :
-- **Option 1 (env. 47 €, demi-journée) :** crémaillère + monastère + temps libre + retour.
-- **Option 2 (env. 57 €, 7 heures) :** tout ce qui précède + domaine viticole + tapas.
-- **Option 3 (env. 70 €, 9 heures) :** tout ce qui précède + déjeuner de plusieurs plats avec accords mets-vins.
-- **Option 4 (env. 5 € de plus) :** accès à la Moreneta en plus de n'importe quelle option.
+La journée propose **4 options de réservation**:
+- **Option 1 (env. 47 €, demi-journée):** crémaillère + monastère + temps libre + retour.
+- **Option 2 (env. 57 €, 7 heures):** tout ce qui précède + domaine viticole + tapas.
+- **Option 3 (env. 70 €, 9 heures):** tout ce qui précède + déjeuner de plusieurs plats avec accords mets-vins.
+- **Option 4 (env. 5 € de plus):** accès à la Moreneta en plus de n'importe quelle option.
 
 Barcelone–Montserrat (45 min) → crémaillère (12 min) → visite guidée du monastère (2 h 30 avec temps libre) → Oller del Mas le cas échéant (30 min de bus + 2 heures au domaine) → retour à Barcelone (1 heure). Entre 6 et 10 heures au total selon l'option.
 
 ## Pour qui je la recommande
 
-- Si vous voulez choisir librement : demi-journée, journée avec tapas ou journée avec déjeuner.
+- Si vous voulez choisir librement: demi-journée, journée avec tapas ou journée avec déjeuner.
 - Si la crémaillère, la Moreneta et le domaine viticole vous intéressent ensemble, en une seule excursion.
 - Si vous réservez sur GetYourGuide et voulez un opérateur éprouvé (plus de 6 150 avis à 4,8 ★).
 - Si votre budget se situe entre 47 et 70 € par personne.
 
 ## Pour qui je ne la recommande pas
 
-- Si vous préférez un format intime : ici, le groupe peut compter 20 personnes.
-- Si la nature et la randonnée sont votre priorité : cette variante ne comprend ni téléphérique ni randonnée.
-- Si vous voulez une visite privée avec prise en charge à l'hôtel : regardez [la visite privée d'In Out](/en/cities/barcelona/activities/montserrat-private-tour-hotel-pickup).
-- Si vous attendez un groupe dans une seule langue : selon la demande, il peut être bilingue.
+- Si vous préférez un format intime: ici, le groupe peut compter 20 personnes.
+- Si la nature et la randonnée sont votre priorité: cette variante ne comprend ni téléphérique ni randonnée.
+- Si vous voulez une visite privée avec prise en charge à l'hôtel: regardez [la visite privée d'In Out](/en/cities/barcelona/activities/montserrat-private-tour-hotel-pickup).
+- Si vous attendez un groupe dans une seule langue: selon la demande, il peut être bilingue.

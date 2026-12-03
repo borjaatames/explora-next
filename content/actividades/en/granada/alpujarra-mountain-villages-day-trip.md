@@ -64,8 +64,8 @@ preguntasFrecuentes:
   respuesta: No. The operator offers an optional traditional Alpujarra lunch at a local restaurant, but it's paid separately. Some reviews mention that information about price and menu could be clearer — ask the guide at the start of the tour if you're interested. As an alternative, you can bring a picnic and stop at a viewpoint.
 - pregunta: Is it worth it with children?
   respuesta: Yes, especially if they enjoy mountains and villages. That said, it's an 8-10 hour day with car travel between villages — for children under 5-6 it can be very long. From age 7-8 it works well.
-- pregunta: How does it differ from the 'Originals by GYG' version?
-  respuesta: The Originals version (4.7 · 224 reviews, 7 hours) is slightly shorter and curated by GYG. This version (4.7 · 358 reviews, 8-10 hours) has more reviews and the advantage of an optional private tour. Both cover the same territory, but this one is longer (more time for exploration or lunch).
+- pregunta: How does it differ from the 'Originals by GetYourGuide' version?
+  respuesta: The Originals version (4.7 · 224 reviews, 7 hours) is slightly shorter and curated by GetYourGuide. This version (4.7 · 358 reviews, 8-10 hours) has more reviews and the advantage of an optional private tour. Both cover the same territory, but this one is longer (more time for exploration or lunch).
 - pregunta: Is there a private option?
   respuesta: Yes. Available at booking for small groups. The private tour allows a custom pace, extra stops and time flexibility. Ideal for families or closed groups who want autonomy.
 variantes:

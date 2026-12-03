@@ -62,9 +62,9 @@ informacionImportante:
   - Formato de grupo reducido — el operador lo describe como «small group available»
   - 'Zonas restringidas incluidas: mezzanine, patio trasero, ascensor de época, partes no visitadas en tours estándar'
   - Cancelación gratuita 24h — flexible si cambian los planes
-  - '**Precio oficial `lapedrera.com`: 39,50 €. GYG: ~40 €** — diferencia mínima'
+  - '**Precio oficial `lapedrera.com`: 39,50 €. GetYourGuide: ~40 €** — diferencia mínima'
   - 'Ideal para: fans incondicionales de Gaudí, fotógrafos, madrugadores naturales o jet-lagged que ya despiertan temprano'
-accesibilidad: El operador marca este tour como NO específicamente accesible en silla de ruedas. Casa Milà tiene ascensores y es generalmente accesible, pero el formato madrugador con acceso a zonas restringidas puede incluir zonas con escaleras NO cubiertas por la ruta accesible estándar. Si la accesibilidad importa, reserva el ticket audio estándar (t913286 — accesibilidad en silla de ruedas confirmada) en su lugar.
+accesibilidad: El operador marca este tour como NO específicamente accesible en silla de ruedas. Casa Milà tiene ascensores y es generalmente accesible, pero el formato madrugador con acceso a zonas restringidas puede incluir zonas con escaleras NO cubiertas por la ruta accesible estándar. Si la accesibilidad importa, reserva el ticket audio estándar ( — accesibilidad en silla de ruedas confirmada) en su lugar.
 politicaCancelacion: Cancelación gratuita hasta 24 horas antes para reembolso completo. Opción «Reserva ahora, paga después» también disponible — reservas tu plaza sin pagar y liquidas en cualquier momento antes del plazo.
 preguntasFrecuentes:
 - pregunta: ¿Por qué pagar 39,50-40 € frente a 25 € del ticket audio estándar?
@@ -74,12 +74,12 @@ preguntasFrecuentes:
 - pregunta: ¿Qué tan «temprano» es?
   respuesta: Típicamente 8:30-9:00 de inicio, según temporada. El horario estándar de apertura de Casa Milà es 9:00 (a veces 10:00 en invierno), así que el tour acaba sobre las 10:00-10:30. Las reseñas citan consistentemente el factor «sin multitudes» como el diferencial. Si vienes con jet lag desde América, el tour encaja naturalmente con tu ciclo de sueño (estarías despierto a las 5-6 de todos modos).
 - pregunta: ¿Por qué solo en inglés y chino?
-  respuesta: GetYourGuide Originals — su línea de producto propio — destina guías a mercados específicos. La versión en inglés es la líder en volumen; el chino (mandarín) cubre el turismo asiático que es un segmento importante de Casa Milà. Español NO se ofrece aquí. Si necesitas español, el ticket audio estándar (t913286) tiene audioguía en español; narración en directo en español requiere otro operador (el combo 3 Casas Gaudí de The Touring Pandas, pero ese es un combo de 3 horas, no solo Casa Milà).
+  respuesta: GetYourGuide Originals — su línea de producto propio — destina guías a mercados específicos. La versión en inglés es la líder en volumen; el chino (mandarín) cubre el turismo asiático que es un segmento importante de Casa Milà. Español NO se ofrece aquí. Si necesitas español, el ticket audio estándar tiene audioguía en español; narración en directo en español requiere otro operador (el combo 3 Casas Gaudí de The Touring Pandas, pero ese es un combo de 3 horas, no solo Casa Milà).
 variantes:
 - casa-mila-la-pedrera-entrada-audioguia
 - casa-mila-experiencia-nocturna-con-cava
 - casa-batllo-entrada-con-audioguia
-opinionEditorial: 'Producto «Originals» de GetYourGuide para Casa Milà — tour guiado en grupo reducido con acceso pre-apertura. 220 reseñas con 4,8/5 (top rated) es una de las notas más altas del catálogo GYG de Casa Milà. La propuesta es enfocada y limpia: en vez de competir en precio (40 € vs 25 € audio estándar), este producto se dirige a la minoría comprometida que valora específicamente (a) sin multitudes en el edificio, (b) narración en directo con alguien al que preguntar, y (c) acceso a zonas restringidas. A ~40 € vs 25 € del ticket audio, la prima de ~15 € es razonable. GetYourGuide nota que el 90% de viajeros angloparlantes le dio puntuación perfecta — señal con sentido de que el producto cumple su promesa premium.
+opinionEditorial: 'Producto «Originals» de GetYourGuide para Casa Milà — tour guiado en grupo reducido con acceso pre-apertura. 220 reseñas con 4,8/5 (top rated) es una de las notas más altas del catálogo GetYourGuide de Casa Milà. La propuesta es enfocada y limpia: en vez de competir en precio (40 € vs 25 € audio estándar), este producto se dirige a la minoría comprometida que valora específicamente (a) sin multitudes en el edificio, (b) narración en directo con alguien al que preguntar, y (c) acceso a zonas restringidas. A ~40 € vs 25 € del ticket audio, la prima de ~15 € es razonable. GetYourGuide nota que el 90% de viajeros angloparlantes le dio puntuación perfecta — señal con sentido de que el producto cumple su promesa premium.
 
 
   Dos notas operativas: **(1)** el tour es inglés/chino solo — NO español. Si necesitas narración en español, este producto no es para ti. **(2)** la salida temprana (8:30-9:00) es justamente el atractivo — trasnochadores o quien llegue esa misma mañana de fuera no obtiene el valor. Las reseñas citan repetidamente a guías concretos por nombre (Uma, Una, Gemma, Julia) sugiriendo calidad consistente en la plantilla del operador. El «acceso exclusivo a zonas no visitadas en tours guiados estándar» es el diferencial más citado.
@@ -160,7 +160,7 @@ Tour guiado en grupo reducido por Casa Milà ANTES de que el edificio abra al p�
 
 ## A quién NO se lo recomiendo
 
-- Hispanohablantes solo (reserva ticket audio t913286 con narración en español).
+- Hispanohablantes solo (reserva ticket audio con narración en español).
 - Viajeros con presupuesto justo (el ticket audio estándar a 25 € es mucho mejor valor).
 - Usuarios de silla de ruedas (el operador no confirma accesibilidad para este formato).
 - Trasnochadores (el valor desaparece si no puedes llegar a las 8:30).

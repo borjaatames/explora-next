@@ -26,7 +26,7 @@ highlights:
 - 'Ab 16,50 €: die GÜNSTIGSTE Bootsfahrt mit Guide'
 - 1-stündige Panoramafahrt mit umweltfreundlichem Boot
 - Guide VOR ORT auf Englisch, Spanisch oder Französisch
-- Rollstuhlgerecht (anders als die River Boat Tour t521326)
+- Rollstuhlgerecht (anders als die River Boat Tour Bootsfahrt auf dem Guadalquivir mit Guide (Top bewertet 4,7/5))
 - PRIVATE Option für Gruppen verfügbar
 - 'Oft ausgebucht: hohe Nachfrage'
 - KOSTENLOSE Stornierung bis 24 Std. vorher
@@ -35,7 +35,7 @@ incluye:
 - Guide vor Ort (Spanisch, Englisch oder Französisch)
 - Fahrt mit umweltfreundlichem Boot
 noIncluye:
-- Getränke (an Bord erhältlich; anders als bei der River Boat Tour t521326, wo 1 Getränk inklusive ist)
+- Getränke (an Bord erhältlich; anders als bei der River Boat Tour Bootsfahrt auf dem Guadalquivir mit Guide (Top bewertet 4,7/5), wo 1 Getränk inklusive ist)
 - Essen und Snacks
 - Anfahrt zum Anleger
 - Trinkgelder (freiwillig)
@@ -61,7 +61,7 @@ informacionImportante:
   - Hut oder Kappe und Sonnencreme im Sommer
   noAptoPara:
   - Wer ein exklusives, persönliches Erlebnis erwartet (es ist eine Massenfahrt mit 50-100+ Personen)
-  - Wer ein Getränk im Preis braucht (bei der River Boat Tour t521326 ist eines inklusive)
+  - Wer ein Getränk im Preis braucht (bei der River Boat Tour Bootsfahrt auf dem Guadalquivir mit Guide (Top bewertet 4,7/5) ist eines inklusive)
   - Menschen mit starker Höhen- oder Wasserangst
   aTenerEnCuenta:
   - '**11.157 Bewertungen mit 4,2/5**: die MEISTGEBUCHTE Bootsfahrt Sevillas. Die 4,2 liegen etwas unter der River Boat Tour (4,7), weil es eine Massenfahrt ist'
@@ -71,13 +71,13 @@ informacionImportante:
   - Getränke NICHT inklusive, an Bord zu fairen Preisen erhältlich (ca. 3-4 €)
   - 'Oft ausgebucht: Buch im Juli und August und am Wochenende früh'
   - Das Boot hängt von der Zahl der Gäste und der Verfügbarkeit ab
-accesibilidad: 'Rollstuhlgerecht: Diese Fahrt ist als barrierefrei gekennzeichnet (anders als die River Boat Tour t521326). Das umweltfreundliche Boot hat meist einen angepassten Zugang. Bestätige es bei der Buchung, wenn du besondere Hilfe brauchst.'
+accesibilidad: 'Rollstuhlgerecht: Diese Fahrt ist als barrierefrei gekennzeichnet (anders als die River Boat Tour Bootsfahrt auf dem Guadalquivir mit Guide (Top bewertet 4,7/5)). Das umweltfreundliche Boot hat meist einen angepassten Zugang. Bestätige es bei der Buchung, wenn du besondere Hilfe brauchst.'
 politicaCancelacion: 'KOSTENLOSE Stornierung bis 24 Stunden vor Beginn, mit voller Rückerstattung. Innerhalb von 24 Stunden: keine Rückerstattung. Die Fahrt findet bei jedem Wetter statt (bei starkem Regen kann sie ausfallen). Datumsänderungen je nach Verfügbarkeit.'
 preguntasFrecuentes:
 - pregunta: Warum ist sie mit so großem Abstand die meistgebuchte Bootsfahrt Sevillas?
-  respuesta: '**11.157 Bewertungen mit 4,2/5** machen sie zur Fahrt auf dem Guadalquivir mit dem MEISTEN Volumen in Sevilla, mit 6-mal so vielen Bewertungen wie die zweite (River Boat Tour mit 1.746). Das Rezept: (1) **Niedriger Preis**: ab 16,50 € die günstigste Option. (2) **3 Sprachen** (ES/EN/FR). (3) **Große Boote** mit mehr Plätzen pro Fahrt. (4) Die international bekannte Marke **City Sightseeing** (Betreiber des Hop-on-Hop-off-Busses). Die 4,2/5 liegen unter der River Boat Tour (4,7): weniger persönliche Betreuung und kein Getränk inklusive. Wenn dir Preis und Verfügbarkeit wichtig sind, ist sie die beste Wahl; für ein hochwertigeres Erlebnis ist die River Boat Tour t521326 besser.'
-- pregunta: Was ist der Unterschied zur River Boat Tour (t521326)?
-  respuesta: '**Diese (Eco Cruise, t418722):** 11.157 Bewertungen mit 4,2/5, ab 16,50 €, 3 Sprachen (ES/EN/FR), rollstuhlgerecht, KEIN Getränk inklusive. EMPFEHLENSWERT, wenn du die günstigste, meistgebuchte und barrierefreie Option willst. **River Boat Tour (t521326):** 1.746 Bewertungen mit 4,7/5, ab 26 €, 2 Sprachen (ES/EN), 1 GETRÄNK INKLUSIVE, NICHT rollstuhlgerecht. EMPFEHLENSWERT, wenn dir Bewertung, Getränk und ein persönlicheres Erlebnis wichtig sind. **Preisunterschied:** Die 9 € mehr bei der River Boat Tour bringen 0,5 Bewertungspunkte, 1 Getränk und ein persönlicheres Erlebnis.'
+  respuesta: '**11.157 Bewertungen mit 4,2/5** machen sie zur Fahrt auf dem Guadalquivir mit dem MEISTEN Volumen in Sevilla, mit 6-mal so vielen Bewertungen wie die zweite (River Boat Tour mit 1.746). Das Rezept: (1) **Niedriger Preis**: ab 16,50 € die günstigste Option. (2) **3 Sprachen** (ES/EN/FR). (3) **Große Boote** mit mehr Plätzen pro Fahrt. (4) Die international bekannte Marke **City Sightseeing** (Betreiber des Hop-on-Hop-off-Busses). Die 4,2/5 liegen unter der River Boat Tour (4,7): weniger persönliche Betreuung und kein Getränk inklusive. Wenn dir Preis und Verfügbarkeit wichtig sind, ist sie die beste Wahl; für ein hochwertigeres Erlebnis ist die River Boat Tour Bootsfahrt auf dem Guadalquivir mit Guide (Top bewertet 4,7/5) besser.'
+- pregunta: Was ist der Unterschied zur River Boat Tour (Bootsfahrt auf dem Guadalquivir mit Guide (Top bewertet 4,7/5))?
+  respuesta: '**Diese (Eco Cruise, 1-stündige Öko-Bootsfahrt auf dem Guadalquivir (meistgebucht, 11.157 Bewertungen)):** 11.157 Bewertungen mit 4,2/5, ab 16,50 €, 3 Sprachen (ES/EN/FR), rollstuhlgerecht, KEIN Getränk inklusive. EMPFEHLENSWERT, wenn du die günstigste, meistgebuchte und barrierefreie Option willst. **River Boat Tour (Bootsfahrt auf dem Guadalquivir mit Guide (Top bewertet 4,7/5)):** 1.746 Bewertungen mit 4,7/5, ab 26 €, 2 Sprachen (ES/EN), 1 GETRÄNK INKLUSIVE, NICHT rollstuhlgerecht. EMPFEHLENSWERT, wenn dir Bewertung, Getränk und ein persönlicheres Erlebnis wichtig sind. **Preisunterschied:** Die 9 € mehr bei der River Boat Tour bringen 0,5 Bewertungspunkte, 1 Getränk und ein persönlicheres Erlebnis.'
 - pregunta: Ist es derselbe Anbieter wie der Hop-on-Hop-off-Bus (t3673)?
   respuesta: 'Wahrscheinlich JA: City Sightseeing betreibt in vielen Städten sowohl den Hop-on-Hop-off-Bus als auch Panoramafahrten auf dem Wasser. Das ist ein Vorteil, wenn du kombinierst: Teilweise gibt es ein GEMEINSAMES Ticket mit Bus, Bootsfahrt und Stadtführungen zu einem Preis. Prüf es bei der Buchung, wenn dich das Kombi interessiert. Der Hop-on-Bus (t3673) in Sevilla enthält mit dem «Ultimate Ticket» die Bootsfahrt auf dem Guadalquivir.'
 - pregunta: Lohnt sich die private Option?
@@ -94,7 +94,7 @@ variantes:
 opinionEditorial: 'Die **MEISTGEBUCHTE Bootsfahrt auf dem Guadalquivir** in Sevilla: 11.157 Bewertungen, 6-mal so viele wie die zweite. Das Rezept ist klar: niedriger Preis (ab 16,50 €), 3 Sprachen (ES/EN/FR), Barrierefreiheit, die internationale Marke City Sightseeing und große Boote. Die meisten Reisenden wählen sie, wenn sie Sevilla vom Fluss aus sehen wollen, ohne viel auszugeben.
 
 
-  **Ehrlich gesagt:** Die 4,2/5 liegen unter der River Boat Tour t521326 (4,7/5). Der Unterschied kommt vom Massenbetrieb: größeres Boot, weniger persönliche Betreuung, kein Getränk im Preis. Wenn dir Preis und Barrierefreiheit wichtig sind, ist sie die beste Wahl. Wenn du ein persönlicheres Erlebnis mit Getränk und besserer Bewertung willst, zahl die 9 € mehr für die River Boat Tour.
+  **Ehrlich gesagt:** Die 4,2/5 liegen unter der River Boat Tour Bootsfahrt auf dem Guadalquivir mit Guide (Top bewertet 4,7/5) (4,7/5). Der Unterschied kommt vom Massenbetrieb: größeres Boot, weniger persönliche Betreuung, kein Getränk im Preis. Wenn dir Preis und Barrierefreiheit wichtig sind, ist sie die beste Wahl. Wenn du ein persönlicheres Erlebnis mit Getränk und besserer Bewertung willst, zahl die 9 € mehr für die River Boat Tour.
 
 
   **Konkreter Vorteil gegenüber der River Boat Tour:** Diese Fahrt IST rollstuhlgerecht, die andere nicht. Für Rollstuhlfahrer ist sie die einzige echte Option der beiden.
@@ -173,7 +173,7 @@ Eine **1-stündige Panoramafahrt** mit einem umweltfreundlichen Boot auf dem Gua
 
 ## Für wen ich es NICHT empfehle
 
-- Paare, die ein **hochwertigeres Erlebnis mit Getränk** suchen (siehe River Boat Tour t521326).
+- Paare, die ein **hochwertigeres Erlebnis mit Getränk** suchen (siehe River Boat Tour [Bootsfahrt auf dem Guadalquivir mit Guide (Top bewertet 4,7/5)](/de/cities/sevilla/activities/sevilla-guadalquivir-bootsfahrt-guide-getraenk)).
 - Wer die **beste Bewertung** will (River Boat Tour 4,7 gegenüber 4,2).
 - Wer ein **kleines Boot** sucht (hier sind 50-100+ Personen an Bord).
 - Wer **Erklärungen auf Deutsch** braucht.

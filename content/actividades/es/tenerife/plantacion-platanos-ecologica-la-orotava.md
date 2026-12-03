@@ -2,7 +2,7 @@
 titulo: 'La Orotava: plantación ecológica de plátanos con cata'
 slug: plantacion-platanos-ecologica-la-orotava
 ciudad: tenerife
-descripcion: Visita guiada de 50 minutos a una finca ecológica de plátanos en La Orotava con sus dueños, cata de plátanos y chupito de licor de plátano. 4,7/5 en GYG.
+descripcion: Visita guiada de 50 minutos a una finca ecológica de plátanos en La Orotava con sus dueños, cata de plátanos y chupito de licor de plátano. 4,7/5 en GetYourGuide.
 slugs:
   es: plantacion-platanos-ecologica-la-orotava
   en: organic-banana-plantation-tour-la-orotava
@@ -52,7 +52,7 @@ informacionImportante:
   aTenerEnCuenta:
   - El licor solo se sirve a mayores de 18 años
   - Solo algunas zonas son accesibles en silla de ruedas y hace falta acompañante
-  - 'La ficha de GYG cita «transporte» entre lo incluido sin detallarlo: no cuentes con recogida'
+  - 'La ficha de GetYourGuide cita «transporte» entre lo incluido sin detallarlo: no cuentes con recogida'
 accesibilidad: 'Parcialmente accesible: algunas zonas admiten silla de ruedas, hay aseos adaptados y es necesario ir con acompañante.'
 politicaCancelacion: Cancelación gratuita hasta 24 horas antes, con reembolso íntegro.
 preguntasFrecuentes:

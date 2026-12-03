@@ -2,7 +2,7 @@
 titulo: 'Barcelona: Flamenco Show at the City Hall Theater (Top Pick — 12,657 Reviews)'
 slug: flamenco-show-at-the-theater-city-hall-top-pick
 ciudad: barcelona
-descripcion: 1-hour flamenco show at Barcelona's City Hall Theatre — the MOST BOOKED flamenco product in the city. 12,657 reviews at 4.6/5 (Top Pick on GetYourGuide). 4 daily sessions (5, 6:45, 8:30, 10 PM). From €25. Options with drink or bottle of cava/wine. Next to Plaça de Catalunya.
+descripcion: 1-hour flamenco show at Barcelona's City Hall Theatre — the MOST BOOKED flamenco product in the city. 12,657 reviews at 4.6/5. 4 daily sessions (5, 6:45, 8:30, 10 PM). From €25. Options with drink or bottle of cava/wine. Next to Plaça de Catalunya.
 slugs:
   es: flamenco-en-el-teatro-city-hall-mas-vendido
   en: flamenco-show-at-the-theater-city-hall-top-pick
@@ -58,7 +58,7 @@ informacionImportante:
   - ID document if you booked reduced fare
   - Smart casual attire (no strict code)
   noAptoPara:
-  - Wheelchair users (NOT accessible according to GYG official indication — venue has theater stairs)
+  - Wheelchair users (NOT accessible according to GetYourGuide official indication — venue has theater stairs)
   - Visitors seeking intimate tablao format (this is a LARGE THEATER, not a traditional tablao)
   - Anyone wanting dinner during or before the show (this product does NOT include dinner option)
   aTenerEnCuenta:

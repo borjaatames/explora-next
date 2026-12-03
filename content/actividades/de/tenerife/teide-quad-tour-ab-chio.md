@@ -37,7 +37,7 @@ incluye:
 noIncluye:
 - Anfahrt zum Treffpunkt
 - 100 € Kaution in bar pro Quad (wird erstattet)
-- Fotos und Videos (das GYG-Angebot widerspricht sich; prüf es)
+- Fotos und Videos (das GetYourGuide-Angebot widerspricht sich; prüf es)
 puntoEncuentro:
   texto: Quad Riders Tenerife, neben der DISA-Tankstelle in Chío (Guía de Isora).
   descripcionGuia: 'Such im Navi nach „Quad Riders Tenerife“. Es gibt keinen Transfer: Du musst selbst hinkommen. Wenn du den Jetski dazubuchst, findet dieser Teil im Hafen von San Miguel statt, etwa 35 km entfernt, 30 Minuten vor deiner gebuchten Zeit.'

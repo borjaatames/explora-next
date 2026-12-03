@@ -2,7 +2,7 @@
 titulo: "Parc national de Doñana et El Rocío en 4x4 depuis Séville"
 slug: parc-national-donana-el-rocio-en-4x4-depuis-seville
 ciudad: sevilla
-descripcion: "Excursion d'une journée en petit groupe (15 personnes maximum) depuis Séville : marais, forêts et dunes de Doñana en 4x4, village d'El Rocío, palais de l'Acebrón et plage de Matalascañas, avec prise en charge dans les hôtels du centre. 4,5/5 sur 275 avis. Dès 94 €."
+descripcion: "Excursion d'une journée en petit groupe (15 personnes maximum) depuis Séville: marais, forêts et dunes de Doñana en 4x4, village d'El Rocío, palais de l'Acebrón et plage de Matalascañas, avec prise en charge dans les hôtels du centre. 4,5/5 sur 275 avis. Dès 94 €."
 slugs:
   fr: parc-national-donana-el-rocio-en-4x4-depuis-seville
   it: parco-nazionale-donana-el-rocio-in-4x4-da-siviglia
@@ -34,7 +34,7 @@ incluye:
 noIncluye:
 - "Repas et boissons"
 puntoEncuentro:
-  texto: "Naturanda, calle Rastro 12A, Séville, ou prise en charge à votre hôtel du centre. L'heure de départ varie selon la saison : confirmez-la la veille auprès de Naturanda."
+  texto: "Naturanda, calle Rastro 12A, Séville, ou prise en charge à votre hôtel du centre. L'heure de départ varie selon la saison: confirmez-la la veille auprès de Naturanda."
   latitud: 37.3869
   longitud: -5.9866
   zoom: 16
@@ -47,10 +47,10 @@ informacionImportante:
   - "Prévoyez un repas ou de quoi déjeuner à El Rocío"
   - "Non accessible en fauteuil roulant"
 politicaCancelacion: "Annulation gratuite jusqu'à 24 heures avant, avec remboursement intégral."
-opinionEditorial: "La façon la plus simple de voir Doñana sans voiture depuis Séville, avec El Rocío en prime. La journée est longue et le repas n'est pas inclus ; si vous aimez surtout les oiseaux, visez l'hiver ou le printemps."
+opinionEditorial: "La façon la plus simple de voir Doñana sans voiture depuis Séville, avec El Rocío en prime. La journée est longue et le repas n'est pas inclus; si vous aimez surtout les oiseaux, visez l'hiver ou le printemps."
 preguntasFrecuentes:
 - pregunta: "Le guide parle-t-il français ?"
-  respuesta: "Viator indique le français parmi les langues proposées ; précisez-le à la réservation."
+  respuesta: "L'opérateur indique le français parmi les langues proposées; précisez-le à la réservation."
 - pregunta: "Le repas est-il inclus ?"
   respuesta: "Non, les repas et les boissons sont à votre charge."
 - pregunta: "D'où part l'excursion ?"
@@ -58,7 +58,7 @@ preguntasFrecuentes:
 - pregunta: 'Quelles sont les conditions d''annulation ?'
   respuesta: 'Annulation gratuite jusqu''à 24 heures avant, avec remboursement intégral.'
 - pregunta: 'Qu''est-ce qui est inclus ?'
-  respuesta: 'Le prix comprend : chauffeur-guide professionnel, prise en charge et retour dans la plupart des hôtels du centre, transport en 4x4 et excursion en petit groupe.'
+  respuesta: 'Le prix comprend: chauffeur-guide professionnel, prise en charge et retour dans la plupart des hôtels du centre, transport en 4x4 et excursion en petit groupe.'
 categoria: excursionesDia
 keywords:
 - "doñana depuis séville"

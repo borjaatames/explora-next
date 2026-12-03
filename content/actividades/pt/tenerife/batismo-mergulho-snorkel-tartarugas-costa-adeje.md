@@ -2,7 +2,7 @@
 titulo: 'Costa Adeje: batismo de mergulho e snorkel com tartarugas'
 slug: batismo-mergulho-snorkel-tartarugas-costa-adeje
 ciudad: tenerife
-descripcion: Primeiro mergulho até 12 m com um instrutor PADI por cada 2 pessoas e snorkel numa zona de tartarugas, saindo de lancha a partir de Puerto Colón. 4,7/5 no GYG.
+descripcion: Primeiro mergulho até 12 m com um instrutor PADI por cada 2 pessoas e snorkel numa zona de tartarugas, saindo de lancha a partir de Puerto Colón. 4,7/5 no GetYourGuide.
 slugs:
   es: buceo-esnorquel-tortugas-costa-adeje
   en: scuba-snorkel-turtles-costa-adeje

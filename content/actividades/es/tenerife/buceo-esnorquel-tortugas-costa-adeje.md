@@ -2,7 +2,7 @@
 titulo: 'Costa Adeje: bautismo de buceo y esnórquel con tortugas'
 slug: buceo-esnorquel-tortugas-costa-adeje
 ciudad: tenerife
-descripcion: Primera inmersión hasta 12 m con monitor PADI para cada 2 personas y esnórquel en una zona de tortugas, saliendo en lancha desde Puerto Colón. 4,7/5 en GYG.
+descripcion: Primera inmersión hasta 12 m con monitor PADI para cada 2 personas y esnórquel en una zona de tortugas, saliendo en lancha desde Puerto Colón. 4,7/5 en GetYourGuide.
 slugs:
   es: buceo-esnorquel-tortugas-costa-adeje
   en: scuba-snorkel-turtles-costa-adeje

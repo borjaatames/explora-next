@@ -169,5 +169,5 @@ Ten en cuenta que es una **visita de grupo**: según la opción, podéis ser una
 
 - Si quieres una visita íntima. Aquí el grupo puede ser de 30 personas; valora una opción de grupo reducido o un tour privado, disponibles en esta misma página.
 - Si necesitas accesibilidad garantizada en silla de ruedas. El operador no la detalla y el terreno de la Alhambra es irregular; confírmalo antes de reservar.
-- Si esperas cancelación gratuita. El reembolso es del 50 % por las reglas de la Alhambra, no por este operador; si necesitas flexibilidad total, revisa las pocas opciones con cancelación gratuita del comparador.
+- Si esperas cancelación gratuita. El reembolso es del 50 % por las reglas de la Alhambra, no por este operador; si necesitas flexibilidad total, revisa las pocas opciones con cancelación gratuita de nuestra selección.
 - Si quieres visitar la Alhambra de noche. Para eso está la visita nocturna a los Palacios Nazaríes, una experiencia distinta.

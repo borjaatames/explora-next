@@ -26,16 +26,16 @@ highlights:
 - Desde 16,5 € — la opción MÁS ASEQUIBLE de los cruceros guiados
 - Crucero panorámico de 1 hora en barco eco-sostenible
 - Guía en DIRECTO en español, inglés o francés (3 idiomas vs. 2 del Top Rated)
-- Accesible en silla de ruedas (a diferencia del River Boat Tour t521326)
+- Accesible en silla de ruedas (a diferencia del River Boat Tour Guadalquivir River Boat Tour — Crucero Guiado por el Río)
 - Opción de grupo PRIVADO disponible
-- «Likely to sell out» — alta demanda
+- suele agotarse — alta demanda
 - Cancelación GRATUITA hasta 24h antes
 incluye:
 - Crucero panorámico de 1 hora
 - Guía en directo (español, inglés o francés)
 - Acceso al barco eco-sostenible
 noIncluye:
-- Bebidas (se pueden comprar a bordo — a diferencia del River Boat Tour t521326 que sí incluye 1 bebida)
+- Bebidas (se pueden comprar a bordo — a diferencia del River Boat Tour Guadalquivir River Boat Tour — Crucero Guiado por el Río que sí incluye 1 bebida)
 - Comida y snacks
 - Transporte hasta el embarcadero
 - Propinas (opcionales)
@@ -61,7 +61,7 @@ informacionImportante:
   - Sombrero/gorra y crema solar en verano
   noAptoPara:
   - Visitantes que esperen experiencia íntima/premium (este es un crucero turístico masivo — 50-100+ personas)
-  - Quien necesite bebida incluida en el precio (ver River Boat Tour t521326 que sí la incluye)
+  - Quien necesite bebida incluida en el precio (ver River Boat Tour Guadalquivir River Boat Tour — Crucero Guiado por el Río que sí la incluye)
   - Quien tenga vértigo extremo o miedo al agua
   aTenerEnCuenta:
   - '**11.157 reseñas con 4,2/5** — el crucero MÁS RESERVADO de Sevilla por volumen. La puntuación 4,2 es ligeramente inferior al Top Rated (4,7 del River Boat Tour) — refleja que es un crucero turístico masivo'
@@ -69,15 +69,15 @@ informacionImportante:
   - 'Idiomas: español, inglés, francés (vs. solo ES+EN del River Boat Tour)'
   - ACCESIBLE en silla de ruedas (a diferencia del River Boat Tour)
   - Bebidas NO incluidas — se compran a bordo a precio razonable (~3-4 €)
-  - «Likely to sell out» — reserva con antelación en julio-agosto y fines de semana
+  - suele agotarse — reserva con antelación en julio-agosto y fines de semana
   - El barco se determina según el número de pasajeros y disponibilidad
-accesibilidad: Accesible en silla de ruedas — este crucero está marcado como accesible (a diferencia del River Boat Tour t521326). El barco eco-sostenible suele tener acceso adaptado. Confirma al reservar si necesitas asistencia específica.
+accesibilidad: Accesible en silla de ruedas — este crucero está marcado como accesible (a diferencia del River Boat Tour Guadalquivir River Boat Tour — Crucero Guiado por el Río). El barco eco-sostenible suele tener acceso adaptado. Confirma al reservar si necesitas asistencia específica.
 politicaCancelacion: 'Cancelación GRATUITA hasta 24 h antes del inicio — reembolso completo. Dentro de las 24 h: sin reembolsos. Crucero se realiza con lluvia o sol (en lluvia fuerte podría cancelarse — verificar al embarcar). Cambios de fecha sujetos a disponibilidad.'
 preguntasFrecuentes:
 - pregunta: ¿Por qué es el crucero más reservado de Sevilla con tanta diferencia?
-  respuesta: '**11.157 reseñas con 4,2/5** lo hacen el crucero por el Guadalquivir con MÁS volumen de Sevilla — 6× más reseñas que el segundo (River Boat Tour con 1.746). La fórmula: (1) **Precio bajo** — desde 16,5 € es la opción más asequible. (2) **3 idiomas** (ES/EN/FR) cubren más mercado que las opciones solo ES+EN. (3) **Aforo amplio** del barco eco-sostenible permite más reservas por pase. (4) **Marca City Sightseeing** (operador del bus hop-on hop-off) reconocida internacionalmente. La puntuación 4,2/5 es inferior al Top Rated (4,7) — refleja el efecto del crucero masivo: menos atención individual, menos bebidas incluidas. Si tu prioridad es precio y disponibilidad, este es el ganador; si quieres experiencia premium, el River Boat Tour t521326 es mejor.'
-- pregunta: ¿Cuál es la diferencia con el `sevilla-guadalquivir-river-boat-tour` (t521326)?
-  respuesta: '**Este (Eco Cruise, t418722):** 11.157 reseñas 4,2/5, desde 16,5 €, 3 idiomas (ES/EN/FR), accesible silla, SIN bebida incluida. RECOMENDADO si quieres el más barato + reservado + idiomas extra (francés) + accesible. **River Boat Tour (t521326):** 1.746 reseñas 4,7/5 (Top Rated), desde 26 €, 2 idiomas (ES/EN), 1 BEBIDA INCLUIDA, NO accesible silla. RECOMENDADO si valoras puntuación + bebida + experiencia más íntima. **Diferencia económica:** 9 € de plus del River Boat Tour compra 0,5 puntos de rating + 1 bebida + experiencia más íntima.'
+  respuesta: '**11.157 reseñas con 4,2/5** lo hacen el crucero por el Guadalquivir con MÁS volumen de Sevilla — 6× más reseñas que el segundo (River Boat Tour con 1.746). La fórmula: (1) **Precio bajo** — desde 16,5 € es la opción más asequible. (2) **3 idiomas** (ES/EN/FR) cubren más mercado que las opciones solo ES+EN. (3) **Aforo amplio** del barco eco-sostenible permite más reservas por pase. (4) **Marca City Sightseeing** (operador del bus hop-on hop-off) reconocida internacionalmente. La puntuación 4,2/5 es inferior al Top Rated (4,7) — refleja el efecto del crucero masivo: menos atención individual, menos bebidas incluidas. Si tu prioridad es precio y disponibilidad, este es el ganador; si quieres experiencia premium, el River Boat Tour Guadalquivir River Boat Tour — Crucero Guiado por el Río es mejor.'
+- pregunta: ¿Cuál es la diferencia con el `sevilla-guadalquivir-river-boat-tour` (Guadalquivir River Boat Tour — Crucero Guiado por el Río)?
+  respuesta: '**Este (Eco Cruise, Crucero Eco 1 Hora por el Guadalquivir):** 11.157 reseñas 4,2/5, desde 16,5 €, 3 idiomas (ES/EN/FR), accesible silla, SIN bebida incluida. RECOMENDADO si quieres el más barato + reservado + idiomas extra (francés) + accesible. **River Boat Tour (Guadalquivir River Boat Tour — Crucero Guiado por el Río):** 1.746 reseñas 4,7/5, desde 26 €, 2 idiomas (ES/EN), 1 BEBIDA INCLUIDA, NO accesible silla. RECOMENDADO si valoras puntuación + bebida + experiencia más íntima. **Diferencia económica:** 9 € de plus del River Boat Tour compra 0,5 puntos de rating + 1 bebida + experiencia más íntima.'
 - pregunta: ¿Es el mismo operador que el bus hop-on hop-off (t3673)?
   respuesta: 'Probablemente SÍ — el operador ''City Sightseeing'' opera tanto el bus hop-on hop-off como cruceros panorámicos en muchas ciudades. Esto es ventaja si combinas: City Sightseeing tiene billete UNIFICADO en algunos casos que incluye bus + crucero + walking tours por un solo precio. Verifica al reservar si te interesa el combo. El bus hop-on (t3673) en Sevilla con ''Ultimate ticket'' incluye el crucero del Guadalquivir.'
 - pregunta: ¿Vale la pena la opción privada?
@@ -94,7 +94,7 @@ variantes:
 opinionEditorial: 'El **crucero por el Guadalquivir MÁS RESERVADO de Sevilla** — 11.157 reseñas, 6× más que el segundo. La fórmula es clara: precio bajo (desde 16,5 €) + 3 idiomas (ES/EN/FR) + accesibilidad en silla de ruedas + marca City Sightseeing internacional + aforo amplio. Es la opción que más viajeros eligen cuando quieren ver Sevilla desde el río sin gastar mucho.
 
 
-  **Punto crítico de honestidad:** la puntuación 4,2/5 es inferior al Top Rated (4,7/5 del River Boat Tour t521326). La diferencia refleja el efecto del crucero masivo — barco más grande, menos atención individual, sin bebida incluida en el precio. Si tu prioridad es precio + accesibilidad + francés, este es el ganador. Si valoras experiencia más íntima + bebida + mejor puntuación, paga los 9 € extras del River Boat Tour.
+  **Punto crítico de honestidad:** la puntuación 4,2/5 es inferior al Top Rated (4,7/5 del River Boat Tour Guadalquivir River Boat Tour — Crucero Guiado por el Río). La diferencia refleja el efecto del crucero masivo — barco más grande, menos atención individual, sin bebida incluida en el precio. Si tu prioridad es precio + accesibilidad + francés, este es el ganador. Si valoras experiencia más íntima + bebida + mejor puntuación, paga los 9 € extras del River Boat Tour.
 
 
   **Ventaja específica vs. River Boat Tour:** este SÍ es accesible en silla de ruedas (el River Boat Tour no). Para usuarios de silla, este es la única opción real entre los dos top.
@@ -173,7 +173,7 @@ Un **crucero panorámico de 1 hora** en barco eco-sostenible por el Guadalquivir
 
 ## A quién NO se lo recomiendo
 
-- Parejas que valoren **experiencia premium con bebida** (ver River Boat Tour t521326).
+- Parejas que valoren **experiencia premium con bebida** (ver River Boat Tour [Guadalquivir River Boat Tour — Crucero Guiado por el Río](/ciudades/sevilla/actividades/sevilla-guadalquivir-river-boat-tour)).
 - Quien busque **puntuación máxima** (River Boat Tour 4,7 vs. 4,2 de este).
 - Quien quiera **barco íntimo** (este es masivo, 50-100+ pers).
 - Visitantes que esperen **bebidas premium incluidas** (este es solo el crucero).

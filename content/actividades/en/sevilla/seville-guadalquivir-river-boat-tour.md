@@ -79,8 +79,8 @@ preguntasFrecuentes:
   respuesta: '**4.7/5 with 1,746 reviews** positions it as Seville''s TOP RATED cruise (vs. 4.2/5 of the 1-Hour Eco Cruise with 11,157 reviews — more volume but lower rating). The factors: (1) **Live guide** (not recorded audio) — adapts commentary to group, answers questions, makes the trip entertaining. (2) **Reasonable group size** — more intimate boat than mass tourism cruises. (3) **Drink included** (not charged separately like others). (4) **Professional operator with well-trained guides** per reviews (Guide 4.8/5).'
 - pregunta: What do you see during the cruise?
   respuesta: 'The usual 1-1.5 hour route covers: (1) **Torre del Oro** (13th c., Almohad): we leave next to this defensive tower. (2) **Plaza de Toros de la Maestranza**: view from the river of the white and gold facade of Spain''s oldest bullring (1761). (3) **Triana** (Calle Betis): the historic flamenco neighborhood on the other side of the river — painted facades, tapas bars, ceramicist streets. (4) **Triana Bridge** and **San Telmo Bridge**: two of Seville''s 5 historic bridges. (5) **Isla de la Cartuja**: modern area where Expo 92 was held (Pavilion of Navigation, La Cartuja Monastery). (6) **Alamillo Bridge** (Calatrava, 1992). The guide contextualizes each element.'
-- pregunta: What's the difference vs. `seville-1-hour-guadalquivir-eco-cruise` (t418722)?
-  respuesta: '**This (River Boat Tour, t521326):** 1-1.5h, Top Rated 4.7/5 with 1,746 reviews, live guide, drink included, from €25. RECOMMENDED if you value guide quality + drink included. **1-Hour Eco Cruise (t418722):** 1h, TOP VOLUME with 11,157 reviews but 4.2/5, live guide (ES/EN/FR), from €17. RECOMMENDED if you want the cheapest + most booked. **Key rating difference:** half a point in rating (4.7 vs. 4.2) reflects that the Eco Cruise serves more people with less individual attention; this is more intimate with better per-person experience.'
+- pregunta: What's the difference vs. `seville-1-hour-guadalquivir-eco-cruise` (1-Hour Guadalquivir Eco Sightseeing Cruise)?
+  respuesta: '**This (River Boat Tour, Guadalquivir River Boat Tour — Guided Cruise on the River):** 1-1.5h, Top Rated 4.7/5 with 1,746 reviews, live guide, drink included, from €25. RECOMMENDED if you value guide quality + drink included. **1-Hour Eco Cruise (1-Hour Guadalquivir Eco Sightseeing Cruise):** 1h, TOP VOLUME with 11,157 reviews but 4.2/5, live guide (ES/EN/FR), from €17. RECOMMENDED if you want the cheapest + most booked. **Key rating difference:** half a point in rating (4.7 vs. 4.2) reflects that the Eco Cruise serves more people with less individual attention; this is more intimate with better per-person experience.'
 - pregunta: What drink can I choose?
   respuesta: 'One drink included between: soft drink (Coca-Cola, Sprite, Fanta), beer (Cruzcampo or similar), glass of wine (red, white, sangria) or water. Specify when boarding. Additional drinks can be purchased on board at reasonable price (~€3-4 per drink). NO food or snacks included.'
 - pregunta: When is the best time of day to do the cruise?
@@ -95,13 +95,13 @@ variantes:
 opinionEditorial: 'Seville''s **best-rated Guadalquivir cruise** — 4.7/5 with 1,746 reviews (Guide 4.8/5). The Guadalquivir is Spain''s only navigable river and the backbone of Seville''s history — from Roman Hispalis to capital of the Indies in the 16th century, the river has been the city''s spine. Seeing Seville from the water adds a perspective impossible to obtain walking.
 
 
-  **Comparison with TOP VOLUME (t418722 1-Hour Eco Cruise):** this product has LESS volume (1,746 vs. 11,157 reviews) but BETTER rating (4.7 vs. 4.2). Reason: smaller boat, more individual attention, consistent quality live guide, drink included. The Eco Cruise serves more people with less attention per person — for tight budget (from €17) it''s the option; for better experience (from €25), this.
+  **Comparison with TOP VOLUME (1-Hour Guadalquivir Eco Sightseeing Cruise):** this product has LESS volume (1,746 vs. 11,157 reviews) but BETTER rating (4.7 vs. 4.2). Reason: smaller boat, more individual attention, consistent quality live guide, drink included. The Eco Cruise serves more people with less attention per person — for tight budget (from €17) it''s the option; for better experience (from €25), this.
 
 
   **Three operational notes:** **(1)** NO high-heeled shoes allowed on deck — flat shoes mandatory. **(2)** Boarding by mobile gangway — NOT fully accessible for wheelchairs; notify when booking if you have reduced mobility. **(3)** SUNSET sessions are the most photogenic — golden light on Torre del Oro and Triana. Morning sessions are quieter and better temperature in summer.
 
 
-  **Who it''s for:** visitors wanting a unique perspective of Seville from the river, couples valuing the SUNSET option with drink included (romantic), travellers interested in the city''s fluvial history (Roman Hispalis → port of the Indies), families with children over 6 (the cruise is entertaining but requires some patience), amateur photographers (unique views of Triana + Torre del Oro). **Who it''s NOT for:** very tight budgets (Eco Cruise t418722 from €17), strict wheelchair users (boarding not adapted), visitors with very little time (1h+ is commitment), those wanting the cruise with MORE volume and not minding sacrificing 0.5 rating points (Eco Cruise).
+  **Who it''s for:** visitors wanting a unique perspective of Seville from the river, couples valuing the SUNSET option with drink included (romantic), travellers interested in the city''s fluvial history (Roman Hispalis → port of the Indies), families with children over 6 (the cruise is entertaining but requires some patience), amateur photographers (unique views of Triana + Torre del Oro). **Who it''s NOT for:** very tight budgets (Eco Cruise 1-Hour Guadalquivir Eco Sightseeing Cruise from €17), strict wheelchair users (boarding not adapted), visitors with very little time (1h+ is commitment), those wanting the cruise with MORE volume and not minding sacrificing 0.5 rating points (Eco Cruise).
 
   '
 atraccionesRelacionadas:
@@ -176,7 +176,7 @@ A **1-1.5 hour guided cruise** on the Guadalquivir, Spain's only navigable river
 
 ## Who I do NOT recommend it to
 
-- Very tight budgets (Eco Cruise t418722 from €17).
+- Very tight budgets (Eco Cruise [1-Hour Guadalquivir Eco Sightseeing Cruise](/en/cities/sevilla/activities/seville-1-hour-guadalquivir-eco-cruise) from €17).
 - **Strict wheelchair users** (boarding by mobile gangway not adapted).
 - Visitors with **very little time** (1h+ is commitment).
 - Those wanting the cruise with **MORE volume** and not minding sacrificing 0.5 rating points (Eco Cruise).

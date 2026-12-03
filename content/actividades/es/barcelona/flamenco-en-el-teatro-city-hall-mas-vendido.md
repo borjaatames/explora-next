@@ -2,7 +2,7 @@
 titulo: 'Barcelona: Flamenco en el Teatro City Hall (Top Pick — 12.657 Reseñas)'
 slug: flamenco-en-el-teatro-city-hall-mas-vendido
 ciudad: barcelona
-descripcion: Espectáculo de flamenco de 1 hora en el City Hall Theatre de Barcelona — el producto de flamenco MÁS RESERVADO de la ciudad. 12.657 reseñas con 4,6/5 (Top Pick en GetYourGuide). 4 pases diarios (17:00, 18:45, 20:30, 22:00). Desde 25 €. Opción con bebida o botella de cava/vino. Junto a Plaça de Catalunya.
+descripcion: Espectáculo de flamenco de 1 hora en el City Hall Theatre de Barcelona — el producto de flamenco MÁS RESERVADO de la ciudad. 12.657 reseñas con 4,6/5. 4 pases diarios (17:00, 18:45, 20:30, 22:00). Desde 25 €. Opción con bebida o botella de cava/vino. Junto a Plaça de Catalunya.
 slugs:
   es: flamenco-en-el-teatro-city-hall-mas-vendido
   en: flamenco-show-at-the-theater-city-hall-top-pick
@@ -58,7 +58,7 @@ informacionImportante:
   - Documento de identidad si reservaste tarifa reducida
   - Vestimenta smart casual (no hay código estricto)
   noAptoPara:
-  - Usuarios de silla de ruedas (NO accesible según indicación oficial GYG — el venue tiene escaleras de teatro)
+  - Usuarios de silla de ruedas (NO accesible según indicación oficial GetYourGuide — el venue tiene escaleras de teatro)
   - Visitantes que busquen formato íntimo de tablao (este es un TEATRO de aforo amplio, no un tablao tradicional)
   - Quien quiera cena durante o antes del show (este producto NO incluye opción de cena)
   aTenerEnCuenta:

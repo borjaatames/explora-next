@@ -63,7 +63,7 @@ preguntasFrecuentes:
 - pregunta: Em que se diferencia das grutas do Sacromonte?
   respuesta: Os Jardines de Zoraya são um tablao tradicional no Albaicín (outro bairro histórico, diferente do Sacromonte). Numa gruta, o flamenco é mais intimista e cru, sem palco nem amplificação. No Zoraya há um tablao convencional, mesas, opção de jantar antes num terraço com vistas para a Alhambra e uma formação mais ampla (2 bailaoras + cantaor + guitarrista, face aos formatos mais reduzidos das grutas). É o flamenco mais "de espetáculo" do Albaicín.
 - pregunta: Como funciona o formato com jantar?
-  respuesta: É um jantar à carta no terraço do espaço, com vistas para a Alhambra, antes do espetáculo. É preciso chegar 90 minutos antes. O jantar paga-se à parte (não está incluído no preço do espetáculo). Se quiser flamenco e jantar no mesmo sítio, esta é a opção. Existe também a opção «Jardines de Zoraya com jantar» como produto separado no comparador.
+  respuesta: É um jantar à carta no terraço do espaço, com vistas para a Alhambra, antes do espetáculo. É preciso chegar 90 minutos antes. O jantar paga-se à parte (não está incluído no preço do espetáculo). Se quiser flamenco e jantar no mesmo sítio, esta é a opção. Existe também a opção «Jardines de Zoraya com jantar» como produto separado en nuestra selección.
 - pregunta: Há mesas boas e más?
   respuesta: Sim. Os lugares são atribuídos ao reservar, por isso não é ao acaso. As mesas centrais têm vista direta para o palco; algumas avaliações referem que as mesas laterais podem ter a vista parcialmente tapada. Se quiser garantir uma boa vista, reserve cedo.
 - pregunta: Como subo a partir do centro?

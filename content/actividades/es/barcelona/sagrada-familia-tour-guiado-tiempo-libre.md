@@ -58,9 +58,9 @@ preguntasFrecuentes:
 - pregunta: ¿En qué se diferencia de las otras visitas guiadas?
   respuesta: En que no termina cuando acaba el guía. Aquí la parte guiada dura 1,5 h y, al terminar, puedes quedarte dentro de la basílica el tiempo que quieras y visitar el Museo de la Iglesia de la Sagrada Familia por tu cuenta. En las guiadas que terminan en la salida, ese tiempo extra no existe.
 - pregunta: ¿Es accesible para sillas de ruedas?
-  respuesta: No. El operador indica expresamente que el recorrido no está recomendado para personas con movilidad reducida o en silla de ruedas. Si necesitas accesibilidad, la visita guiada en grupo reducido del comparador sí la declara.
+  respuesta: No. El operador indica expresamente que el recorrido no está recomendado para personas con movilidad reducida o en silla de ruedas. Si necesitas accesibilidad, la visita guiada en grupo reducido de nuestra selección sí la declara.
 - pregunta: ¿Incluye subir a las torres?
-  respuesta: No. La subida a una torre no entra en este tour. Para subir, mira la opción «con torre» del comparador.
+  respuesta: No. La subida a una torre no entra en este tour. Para subir, mira la opción «con torre» de nuestra selección.
 - pregunta: ¿Cuánto dura realmente?
   respuesta: La parte guiada está anunciada en 1,5 h. Algunos viajeros comentan que a veces dura algo menos; lo bueno es que después tienes tiempo libre dentro de la basílica y el museo, así que la visita total se alarga lo que tú quieras.
 - pregunta: ¿En qué idiomas es la visita?

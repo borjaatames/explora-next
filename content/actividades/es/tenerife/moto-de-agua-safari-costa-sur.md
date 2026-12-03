@@ -2,7 +2,7 @@
 titulo: 'Tenerife: safari en moto de agua de 40 minutos o 1 hora'
 slug: moto-de-agua-safari-costa-sur
 ciudad: tenerife
-descripcion: 'Safari guiado en moto de agua desde la Marina San Miguel por la costa sur: Montaña Amarilla, Costa del Silencio y Montaña Roja. Sin carnet. 4,5/5 en GYG.'
+descripcion: 'Safari guiado en moto de agua desde la Marina San Miguel por la costa sur: Montaña Amarilla, Costa del Silencio y Montaña Roja. Sin carnet. 4,5/5 en GetYourGuide.'
 slugs:
   es: moto-de-agua-safari-costa-sur
   en: jet-ski-safari-south-tenerife
@@ -69,7 +69,7 @@ preguntasFrecuentes:
 - pregunta: ¿Necesito carnet de navegación?
   respuesta: No. Basta con la explicación de seguridad del monitor y estar en buena forma física.
 - pregunta: ¿El precio es por persona o por moto?
-  respuesta: GYG lo muestra por persona. En cada moto caben dos personas con un máximo de 200 kg.
+  respuesta: GetYourGuide lo muestra por persona. En cada moto caben dos personas con un máximo de 200 kg.
 - pregunta: ¿Puedo llevar el móvil para hacer fotos?
   respuesta: No, no se permiten móviles en la moto. El operador hace fotos y vídeos, que se pagan aparte.
 - pregunta: ¿Hay que dejar fianza?

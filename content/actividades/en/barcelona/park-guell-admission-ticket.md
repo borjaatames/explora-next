@@ -56,7 +56,7 @@ informacionImportante:
   - Cap and sunscreen in summer (the park is very exposed)
   noAptoPara:
   - Travellers needing a guided experience (this is self-guided)
-  - Visitors wanting Gaudí House Museum access (separate ticket — see t826796)
+  - Visitors wanting Gaudí House Museum access (separate ticket — see Park Güell & Gaudí House Museum – Combined Entry Ticket)
   aTenerEnCuenta:
   - 'Timed entry: you must enter within your booked time slot, but can stay as long as you like after'
   - If your chosen slot isn't available, you'll be reassigned to one within 30 minutes of your original choice
@@ -65,10 +65,10 @@ informacionImportante:
   - Plaça de la Natura (Greek Theater) and the Hypostyle Hall are PARTIALLY CLOSED for restoration — this affects parts of your visit
   - Ticket is non-refundable — once booked, no cancellation
 accesibilidad: The monumental zone has irregular paths and stairs that may make access difficult for visitors with reduced mobility. The upper viewpoints involve significant stair climbing; ask the park about the adapted route if you use a wheelchair. The operator marks the ticket itself as wheelchair accessible — but the layout is the constraint, not the ticket.
-politicaCancelacion: Non-refundable. Once you book, the ticket cannot be cancelled, refunded or rescheduled. Plan your day with this in mind — if you're not sure about timing, consider booking the GetYourGuide t597287 guided tour (free 24-hour cancellation) instead.
+politicaCancelacion: Non-refundable. Once you book, the ticket cannot be cancelled, refunded or rescheduled. Plan your day with this in mind — if you're not sure about timing, consider booking the GetYourGuide guided tour (free 24-hour cancellation) instead.
 preguntasFrecuentes:
 - pregunta: Why this ticket and not the combined Gaudí House Museum one?
-  respuesta: 'Volume: this is the #1 selling Park Güell ticket on GetYourGuide with 81,572 reviews (the combo with Gaudí House Museum has 7,565). It''s also cheaper (~€23 vs ~€30) and lets you skip the museum if you''re short on time or don''t want to add another stop. If the museum interests you, the combo ticket (t826796) is the smarter choice — only €7 extra for both.'
+  respuesta: 'Volume: this is the #1 selling Park Güell ticket on GetYourGuide with 81,572 reviews (the combo with Gaudí House Museum has 7,565). It''s also cheaper (~€23 vs ~€30) and lets you skip the museum if you''re short on time or don''t want to add another stop. If the museum interests you, the combo ticket (Park Güell & Gaudí House Museum – Combined Entry Ticket) is the smarter choice — only €7 extra for both.'
 - pregunta: Is the ticket «skip-the-line» in practice?
   respuesta: 'Yes, but with a nuance: the park controls entry by timed slots, so even without a ticket you''d need to wait for your slot. The «skip-the-line» here means you bypass the on-site box office queue (which on summer days adds 30-60 min) and go directly to the entrance gate. The internal flow is the same for everyone once inside.'
 - pregunta: Can I bring a stroller or a wheelchair?
@@ -85,7 +85,7 @@ opinionEditorial: 'The #1 selling Park Güell ticket on GetYourGuide by a wide m
   The two operational warnings that matter: **(1)** Park Güell has 4 entrances and ticket validity is general, but if you arrive at an entrance far from your intended route, expect a 10-15 min walk uphill to reach the monumental zone; **(2)** from the metro (Vallcarca or Lesseps, line 3) it is about a 20 min uphill walk; the easiest access is the Travessera de Dalt bus stop (H6 or D40) and the Av. del Santuari entrance, which has escalators.
 
 
-  Who it''s for: independent travellers who want flexibility, photographers who plan to stay 2-3 hours, anyone on a tight budget, and visitors who''ve already done their reading on Gaudí and don''t need a guide. Who it''s NOT for: first-timers who want context on Gaudí''s vision (consider the t419045 guided tour — 4.7/5 across 19,407 reviews, ~€29 — better value if you want narration), travellers with mobility constraints (the layout is the constraint, not the ticket), and anyone unsure about timing (this ticket is NON-refundable). The Gaudí House Museum combo (t826796) costs only €7 more and adds a meaningful stop; if the museum interests you at all, it''s the smarter buy.
+  Who it''s for: independent travellers who want flexibility, photographers who plan to stay 2-3 hours, anyone on a tight budget, and visitors who''ve already done their reading on Gaudí and don''t need a guide. Who it''s NOT for: first-timers who want context on Gaudí''s vision (consider the guided tour — 4.7/5 across 19,407 reviews, ~€29 — better value if you want narration), travellers with mobility constraints (the layout is the constraint, not the ticket), and anyone unsure about timing (this ticket is NON-refundable). The Gaudí House Museum combo (Park Güell & Gaudí House Museum – Combined Entry Ticket) costs only €7 more and adds a meaningful stop; if the museum interests you at all, it''s the smarter buy.
 
   '
 atraccionesRelacionadas:
@@ -157,7 +157,7 @@ Self-guided access to the monumental zone of Park Güell — the gated area desi
 
 ## Who I would NOT recommend it to
 
-- First-timers who want context on Gaudí's vision (consider the t419045 guided tour instead).
-- Travellers who also want the Gaudí House Museum (book the combo t826796 — only €7 extra).
+- First-timers who want context on Gaudí's vision (consider the guided tour instead).
+- Travellers who also want the Gaudí House Museum (book the combo [Park Güell & Gaudí House Museum – Combined Entry Ticket](/en/cities/barcelona/activities/park-guell-and-gaudi-house-museum-ticket) — only €7 extra).
 - Anyone unsure about timing — this ticket is **non-refundable**.
 - Visitors with mobility constraints — the upper viewpoints involve significant stair climbing.

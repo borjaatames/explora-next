@@ -53,7 +53,7 @@ informacionImportante:
   - El espectáculo es solo en español; los artistas no hablan inglés con el público
   - Aforo limitado a 25 personas — reservar online con antelación es lo más seguro
   - Algunas reseñas mencionan que llegar puede llevar hasta 40 minutos en hora punta por el tráfico de subida
-  - 'No incluye bebida: si quieres una copa con el espectáculo, hay otras opciones del comparador'
+  - 'No incluye bebida: si quieres una copa con el espectáculo, hay otras opciones de nuestra selección'
 accesibilidad: La cueva no tiene acceso adaptado para silla de ruedas. Si la accesibilidad es un requisito, mejor elegir un tablao en el centro de Granada (Casa Ana, La Alboreá) o el Teatro Flamenco.
 politicaCancelacion: Cancelación gratuita hasta 24 horas antes con reembolso íntegro. También se admite reservar ahora y pagar después.
 preguntasFrecuentes:

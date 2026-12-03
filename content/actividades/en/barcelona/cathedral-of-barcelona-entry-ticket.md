@@ -34,7 +34,7 @@ incluye:
 noIncluye:
 - Rooftop / terraces access (sold separately by the Cathedral — typically +€5-8)
 - Audio guide (not included — bring headphones if you want a third-party app)
-- Live guide (book t949030 or t638978 for guided versions)
+- Live guide (book Private Tour with Rooftop Access (Skip the Line) or Guided Tour with VR Experience on the Rooftop for guided versions)
 - Hotel pickup
 - Food and drinks
 puntoEncuentro:
@@ -56,7 +56,7 @@ informacionImportante:
   - Shoulders and knees covered (active place of worship)
   - Water bottle
   noAptoPara:
-  - Travelers expecting a guided visit — this is entry only (book t949030 for private guided or t638978 for guided + VR)
+  - Travelers expecting a guided visit — this is entry only (book Private Tour with Rooftop Access (Skip the Line) for private guided or Guided Tour with VR Experience on the Rooftop for guided + VR)
   - Travelers expecting rooftop access — terraces are sold separately by the Cathedral
   aTenerEnCuenta:
   - The Cathedral is an ACTIVE place of worship — masses take place daily, dress modestly (no hats inside, no see-through clothing)
@@ -64,14 +64,14 @@ informacionImportante:
   - Hats, pets (except assistance dogs), and loud noise are not allowed
   - Wheelchair access via Porta de Santa Eulàlia (Carrer del Bisbe) — the main entrance has steps
   - Non-refundable — once booked, no cancellation
-  - '**Official price on `catedralbcn.org`: €16 (cultural visit). GYG: ~€21** (~$23 — €5 platform service fee)'
+  - '**Official price on `catedralbcn.org`: €16 (cultural visit). GetYourGuide: ~€21** (~$23 — €5 platform service fee)'
 accesibilidad: Wheelchair access available via Porta de Santa Eulàlia (Carrer del Bisbe). The main entrance (Pla de la Seu) has steps. Once inside, the ground level of the cathedral is mostly accessible; the cloister has cobblestones. Crypt of Santa Eulalia is reached by a short staircase (not wheelchair accessible). Assistance dogs allowed; other pets not.
-politicaCancelacion: NON-refundable. Once booked, the ticket cannot be cancelled, refunded or rescheduled. If you need flexibility, choose t949030 (Private Tour with Rooftop) which offers free cancellation up to 24 hours before the visit.
+politicaCancelacion: NON-refundable. Once booked, the ticket cannot be cancelled, refunded or rescheduled. If you need flexibility, choose Private Tour with Rooftop Access (Skip the Line) (Private Tour with Rooftop) which offers free cancellation up to 24 hours before the visit.
 preguntasFrecuentes:
 - pregunta: Is the Barcelona Cathedral the same as the Sagrada Família?
   respuesta: NO — these are two different buildings, often confused. The Barcelona Cathedral (Catedral de Barcelona, Santa Esglèsia Catedral Basílica Metropolitana) is the medieval GOTHIC cathedral, built between the 13th and 15th centuries, located in the Barri Gòtic. The Sagrada Família is Antoni Gaudí's modernist temple, started in 1882 and still under construction, located in the Eixample district about 2 km north. Both are worth visiting, but they are completely separate experiences. This ticket is for the Gothic cathedral only.
 - pregunta: Does this ticket include rooftop / terraces access?
-  respuesta: NO — the terraces (rooftop) are sold separately by the Cathedral and typically cost an additional €5-8. If rooftop access matters to you, consider t949030 (Private Cathedral Tour with Rooftop Access, ~€32) which bundles both, or t638978 (Cathedral Guided Tour + VR Experience, ~€32) which includes the rooftop with a VR overlay over the city views.
+  respuesta: NO — the terraces (rooftop) are sold separately by the Cathedral and typically cost an additional €5-8. If rooftop access matters to you, consider Private Tour with Rooftop Access (Skip the Line) (Private Cathedral Tour with Rooftop Access, ~€32) which bundles both, or Guided Tour with VR Experience on the Rooftop (Cathedral Guided Tour + VR Experience, ~€32) which includes the rooftop with a VR overlay over the city views.
 - pregunta: When can I visit?
   respuesta: Cultural and tourist visiting hours are typically 14:00-17:00 (last access 16:30) on weekdays, with adjusted Saturday and Sunday hours due to religious services. Outside of these tourist hours, the Cathedral remains open for free religious visit (you can enter and pray, but not tour as a tourist with a paid ticket). Always check current hours on `catedralbcn.org/es/visita-turistica/horarios-visita-turistica/` before booking — religious holidays can close the tourist visit entirely.
 - pregunta: Should I book online or buy at the door?
@@ -79,16 +79,16 @@ preguntasFrecuentes:
 variantes:
 - cathedral-of-barcelona-private-tour-with-rooftop
 - cathedral-of-barcelona-guided-tour-with-vr-experience
-opinionEditorial: 'The basic, highest-volume Barcelona Cathedral product on GetYourGuide — 1,916 reviews at 4.5/5, sold by GetYourGuide Tours & Tickets GmbH as a self-guided entry ticket. The recurring positive sentiment focuses on the Gothic architecture''s silent grandeur ("massive and stunning, especially the cloister with the geese"), the central Barri Gòtic location (5-10 min walk from anywhere in the Gothic Quarter), and the value-for-money rating (4.3/5 — one of the better ratios in Barcelona''s monument space). The recurring complaint is the limited cultural visit window (only ~14:00-17:00 most days), which surprises travelers expecting all-day access — read the listing carefully.
+opinionEditorial: 'The basic, highest-volume Barcelona Cathedral product on GetYourGuide — 1,916 reviews at 4.5/5, sold by GetYourGuide Tours & Tickets GmbH as a self-guided entry ticket. The what reviewers praise most focuses on the Gothic architecture''s silent grandeur ("massive and stunning, especially the cloister with the geese"), the central Barri Gòtic location (5-10 min walk from anywhere in the Gothic Quarter), and the value-for-money rating (4.3/5 — one of the better ratios in Barcelona''s monument space). The recurring complaint is the limited cultural visit window (only ~14:00-17:00 most days), which surprises travelers expecting all-day access — read the listing carefully.
 
 
-  **Price comparison:** the official Barcelona Cathedral website (`catedralbcn.org`) sells the standard cultural visit ticket at **€16** (VAT exempt). GetYourGuide sells it at ~€21 (~$23) — €5 platform service fee. If you don''t have a GYG loyalty preference and you''re flexible on dates, buying at the cathedral ticket office for €16 cash saves the markup. If you want to lock in a date and skip the queue, the GYG version is worth the €5 premium.
+  **Price comparison:** the official Barcelona Cathedral website (`catedralbcn.org`) sells the standard cultural visit ticket at **€16** (VAT exempt). GetYourGuide sells it at ~€21 (~$23) — €5 platform service fee. If you don''t have a GetYourGuide loyalty preference and you''re flexible on dates, buying at the cathedral ticket office for €16 cash saves the markup. If you want to lock in a date and skip the queue, the GetYourGuide version is worth the €5 premium.
 
 
   Two operational notes: **(1)** this is the GOTHIC cathedral of Barcelona, NOT the Sagrada Família — they are different buildings. Many travelers book this thinking it''s Gaudí''s masterpiece; it isn''t. **(2)** the visit is mostly wheelchair-accessible via the Porta de Santa Eulàlia (Carrer del Bisbe), but the crypt of Santa Eulalia requires a short staircase.
 
 
-  Who it''s for: independent travelers who want to set their own pace, budget-conscious visitors, travelers with strong prior interest in Gothic architecture (the cloister, the geese, the side chapels), and anyone with limited time in the Barri Gòtic who wants to tick this off in 60-90 minutes. Who it''s NOT for: travelers wanting rooftop views (terraces sold separately), those wanting a guided narrative (book t949030 or t638978), and visitors with a tight time window who need free cancellation (this one is non-refundable).
+  Who it''s for: independent travelers who want to set their own pace, budget-conscious visitors, travelers with strong prior interest in Gothic architecture (the cloister, the geese, the side chapels), and anyone with limited time in the Barri Gòtic who wants to tick this off in 60-90 minutes. Who it''s NOT for: travelers wanting rooftop views (terraces sold separately), those wanting a guided narrative (book Private Tour with Rooftop Access (Skip the Line) or Guided Tour with VR Experience on the Rooftop), and visitors with a tight time window who need free cancellation (this one is non-refundable).
 
   '
 atraccionesRelacionadas:
@@ -148,7 +148,7 @@ A self-paced visit to one of Europe's finest Gothic cathedrals, built between th
 
 **Walk through at your own pace.** Plan 60-90 minutes for the cathedral and cloister; add 15-20 min if you also visit the crypt and several side chapels.
 
-**The terraces (rooftop) are NOT included** — those are sold separately by the cathedral, or bundled into t949030 / t638978.
+**The terraces (rooftop) are NOT included** — those are sold separately by the cathedral, or bundled into [Private Tour with Rooftop Access (Skip the Line)](/en/cities/barcelona/activities/cathedral-of-barcelona-private-tour-with-rooftop) / [Guided Tour with VR Experience on the Rooftop](/en/cities/barcelona/activities/cathedral-of-barcelona-guided-tour-with-vr-experience).
 
 ## Who I'd recommend it to
 
@@ -159,7 +159,7 @@ A self-paced visit to one of Europe's finest Gothic cathedrals, built between th
 
 ## Who I would NOT recommend it to
 
-- Travellers expecting rooftop views (book t949030 or t638978 for that).
-- Visitors wanting a guided narrative (book t949030 for private or t638978 for group + VR).
+- Travellers expecting rooftop views (book [Private Tour with Rooftop Access (Skip the Line)](/en/cities/barcelona/activities/cathedral-of-barcelona-private-tour-with-rooftop) or [Guided Tour with VR Experience on the Rooftop](/en/cities/barcelona/activities/cathedral-of-barcelona-guided-tour-with-vr-experience) for that).
+- Visitors wanting a guided narrative (book [Private Tour with Rooftop Access (Skip the Line)](/en/cities/barcelona/activities/cathedral-of-barcelona-private-tour-with-rooftop) for private or [Guided Tour with VR Experience on the Rooftop](/en/cities/barcelona/activities/cathedral-of-barcelona-guided-tour-with-vr-experience) for group + VR).
 - People with mobility limitations who need full step-free access (the crypt requires stairs).
 - Anyone who needs flexible cancellation (this ticket is non-refundable).

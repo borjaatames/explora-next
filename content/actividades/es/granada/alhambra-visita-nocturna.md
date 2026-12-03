@@ -52,8 +52,8 @@ informacionImportante:
   - No se permiten maletas ni bolsas grandes, ni palos de selfi
   - No se permiten fotos con flash dentro de los Palacios Nazaríes
   - 'La duración (1,5 horas) es menor que la de las visitas diurnas: cubre menos recinto'
-accesibilidad: El acceso en silla de ruedas en esta visita nocturna es muy limitado, y no se permite la entrada con carritos de bebé. Si necesitas accesibilidad, esta no es la opción adecuada; consúltalo con el operador o revisa las visitas diurnas del comparador.
-politicaCancelacion: Cancelación hasta 24 horas antes con reembolso del 60 %. No es cancelación gratuita —la Alhambra no devuelve las entradas al operador—, pero el porcentaje de reembolso es algo mayor que el habitual del comparador.
+accesibilidad: El acceso en silla de ruedas en esta visita nocturna es muy limitado, y no se permite la entrada con carritos de bebé. Si necesitas accesibilidad, esta no es la opción adecuada; consúltalo con el operador o revisa las visitas diurnas de nuestra selección.
+politicaCancelacion: Cancelación hasta 24 horas antes con reembolso del 60 %. No es cancelación gratuita —la Alhambra no devuelve las entradas al operador—, pero el porcentaje de reembolso es algo mayor que el habitual de nuestra selección.
 preguntasFrecuentes:
 - pregunta: ¿La visita nocturna sustituye a la visita de día?
   respuesta: No, son experiencias distintas y complementarias. La nocturna recorre los Palacios Nazaríes iluminados y el Palacio de Carlos V en 1,5 horas; no incluye la Alcazaba ni el Generalife, que no abren de noche. Si solo vas a visitar la Alhambra una vez y quieres verla completa, elige una visita diurna; la nocturna es ideal como complemento o si buscas específicamente la atmósfera de noche.
@@ -70,7 +70,7 @@ variantes:
 - alhambra-tour-privado
 - alhambra-grupo-reducido
 avisoReserva: Las entradas de la Alhambra se agotan con semanas de antelación
-opinionEditorial: 'Esta es la única visita del comparador que cambia las reglas del juego: la Alhambra de noche. Los Palacios Nazaríes iluminados, sin las multitudes del día y con una atmósfera completamente distinta. Con 4,9 sobre 5 y la distinción «Originals by GetYourGuide», es de las experiencias mejor valoradas, y a 54 € el precio es razonable.
+opinionEditorial: 'Esta es la única visita de nuestra selección que cambia las reglas del juego: la Alhambra de noche. Los Palacios Nazaríes iluminados, sin las multitudes del día y con una atmósfera completamente distinta. Con 4,9 sobre 5 y la distinción «Originals by GetYourGuide», es de las experiencias mejor valoradas, y a 54 € el precio es razonable.
 
 
   Pero hay que entenderla bien antes de reservar: **no es una visita completa de la Alhambra**. De noche solo se entra a los Palacios Nazaríes y al Palacio de Carlos V; la Alcazaba y el Generalife están cerrados. Por eso dura 1,5 horas, la mitad que una visita diurna. Si solo vas a visitar la Alhambra una vez y quieres verla entera, esta no es tu opción: elige una visita de día.

@@ -56,7 +56,7 @@ informacionImportante:
   - No cameras or video recording allowed
   - No smoking and no glass objects
   - The palace and saddlery close on Saturdays and public holidays
-  - Likely to sell out, so book ahead
+  - Often sells out, so book ahead
 accesibilidad: Wheelchair accessible.
 politicaCancelacion: Free cancellation up to 24 hours before, with a full refund.
 preguntasFrecuentes:

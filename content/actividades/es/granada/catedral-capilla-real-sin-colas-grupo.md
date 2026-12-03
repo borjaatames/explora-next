@@ -22,7 +22,7 @@ highlights:
 - 'Guía profesional en 4 idiomas: español, inglés, francés e italiano'
 - 2 horas — versión más rápida que el tour de 3 horas del mismo recorrido
 - 4,7 / 5 con 312 reseñas verificadas
-- Distinción «Likely to sell out» — alta demanda
+- Distinción suele agotarse — alta demanda
 incluye:
 - Acceso sin colas a la Catedral de la Encarnación
 - Acceso sin colas a la Capilla Real
@@ -72,7 +72,7 @@ variantes:
 opinionEditorial: 'La versión rápida del tour cristiano de Granada: 2 horas, sin colas, en 4 idiomas. Si tienes solo medio día en la ciudad y quieres ver la Capilla Real (las tumbas de los Reyes Católicos) y la Catedral con explicación profesional, este es el plan. El precio (36 €) coincide con el tour de 3 horas del mismo operador — la diferencia real es el tiempo invertido, no el dinero.
 
 
-  Con 4,7 / 5 sobre 312 reseñas, es un producto rodado y la oferta de 4 idiomas lo hace inusualmente flexible para visitantes internacionales. La distinción «Likely to sell out» indica alta demanda — conviene reservar con días de antelación, especialmente en Semana Santa o verano.
+  Con 4,7 / 5 sobre 312 reseñas, es un producto rodado y la oferta de 4 idiomas lo hace inusualmente flexible para visitantes internacionales. La distinción suele agotarse indica alta demanda — conviene reservar con días de antelación, especialmente en Semana Santa o verano.
 
 
   Cuándo elegir esta versión y cuándo la de 3 horas: si solo te interesan Catedral y Capilla Real, esta basta. Si quieres entender la historia del centro morisco y ver La Madraza (primera universidad de Granada) y la Alcaicería (antiguo zoco), elige la de 3 horas — añade contexto pero también una hora extra. Para visitantes que llegan en crucero al puerto de Motril y van un día a Granada, esta versión de 2 horas se combina bien con visita rápida a la Alhambra el mismo día.

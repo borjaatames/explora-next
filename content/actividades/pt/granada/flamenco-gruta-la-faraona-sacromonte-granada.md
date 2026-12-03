@@ -53,7 +53,7 @@ informacionImportante:
   - O espetáculo é apenas em espanhol; os artistas não falam inglês com o público
   - Lotação limitada a 25 pessoas; reservar online com antecedência é o mais seguro
   - Algumas avaliações referem que a chegada pode demorar até 40 minutos na hora de ponta devido ao trânsito na subida
-  - 'Não inclui bebida: se quiser uma bebida durante o espetáculo, há outras opções no comparador'
+  - 'Não inclui bebida: se quiser uma bebida durante o espetáculo, há outras opções en nuestra selección'
 accesibilidad: A gruta não tem acesso adaptado para cadeira de rodas. Se a acessibilidade for um requisito, é melhor escolher um tablao no centro de Granada (Casa Ana, La Alboreá) ou o Teatro Flamenco.
 politicaCancelacion: Cancelamento gratuito até 24 horas antes, com reembolso total. Também é possível reservar agora e pagar depois.
 preguntasFrecuentes:

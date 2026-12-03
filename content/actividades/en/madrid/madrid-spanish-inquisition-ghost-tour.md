@@ -24,7 +24,7 @@ highlights:
 - Stories of the Spanish Inquisition, persecution and urban legends
 - Ghosts, superstitions and old beliefs of Los Madriles
 - 'Top rated: 4.7/5 across 1,482 reviews — guide rated 4.8/5'
-- «Likely to sell out» product — book in advance
+- Often sells out product — book in advance
 incluye:
 - Narrating guide with lantern
 - 110-minute walking tour

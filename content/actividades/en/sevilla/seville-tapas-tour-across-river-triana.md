@@ -20,7 +20,7 @@ horasCancelacion: 24
 highlights:
 - 3.5-hour tapas tour in TRIANA — Seville's MOST authentic neighbourhood, across the river
 - Small group (max. 8 people) — personal experience, not «mass tourism»
-- Official licensed guide in SPANISH, English or French (one of the few tapas tours with ES option on GYG)
+- Official licensed guide in SPANISH, English or French (one of the few tapas tours with ES option on GetYourGuide)
 - Visit to 3-4 LOCAL traditional bars — NO tourist traps from calle Sierpes
 - Visit to the TRIANA MARKET — Seville's oldest market (13th c., former Castle of San Jorge)
 - Hotel pickup included (centre and Barrio Santa Cruz)
@@ -81,13 +81,13 @@ preguntasFrecuentes:
 - pregunta: How do I combine the tour with other activities?
   respuesta: '**Perfect Seville day = monuments in the morning + tapas tour in the afternoon + flamenco at night.** Example: 10:00 **Cathedral + Giralda** (`seville-cathedral-giralda-entry-ticket`, 1.5 h) → 11:30 **Royal Alcázar** (`real-alcazar-sevilla-tour-guiado-skip-line`, 2 h) → 14:00 light lunch in El Arenal → 16:00 siesta or stroll → 19:00 **this tapas tour** (3.5 h) → 22:30 **flamenco in Triana** (`teatro-flamenco-triana-show-en-directo`) 3 min walk from the end of the tapas tour. Full Seville day for ~€150 per person, including all monuments, meals and evening entertainment. The tapas tour is the ideal transition between afternoon and night.'
 variantes: []
-opinionEditorial: 'The **only tapas tour in Seville with an official SPANISH-speaking guide on GYG** (the other top tapas tours are EN-only) — operated by Not Just a Tourist, a local Sevillian team specialising in Triana. For **€129** you get 3.5 hours with a small group (max. 8), hotel pickup, visits to 3-4 traditional bars, the Triana market, 8-10 tapas and 3-4 drinks. The key differentiator vs. eating on your own: the guide picks the BEST bars (frequented by locals, not tourist traps), explains each tapa with historical context, and teaches you to order like a Sevillian.
+opinionEditorial: 'The **only tapas tour in Seville with an official SPANISH-speaking guide on GetYourGuide** (the other top tapas tours are EN-only) — operated by Not Just a Tourist, a local Sevillian team specialising in Triana. For **€129** you get 3.5 hours with a small group (max. 8), hotel pickup, visits to 3-4 traditional bars, the Triana market, 8-10 tapas and 3-4 drinks. The key differentiator vs. eating on your own: the guide picks the BEST bars (frequented by locals, not tourist traps), explains each tapa with historical context, and teaches you to order like a Sevillian.
 
 
   **Triana is Seville''s MOST authentic neighbourhood** — separated from the tourist centre by the Guadalquivir river, preserving pottery, gypsy and sailor traditions. Bars are cheaper than in the centre, tapas more authentic, and the atmosphere feels like a living neighbourhood, not a tourist stage. The Triana Market adds historical context (built on the former Castle of San Jorge, site of the Inquisition headquarters in the 16th-18th centuries).
 
 
-  **Who it''s for:** Spanish-speaking visitors who want a quality tapas tour (most GYG tours are EN-only), couples and small groups prioritising personal experience, foodies seeking authenticity over quantity, travellers interested in Triana as a neighbourhood (not just «area near the centre»). **Who it''s NOT for:** strict vegans/celiacs (adaptations are limited), families with children under 12 (minimum age 12), very tight budgets (you can eat well on your own for €30 in Triana), wheelchair users (Triana has cobblestone streets with barriers).
+  **Who it''s for:** Spanish-speaking visitors who want a quality tapas tour (most GetYourGuide tours are EN-only), couples and small groups prioritising personal experience, foodies seeking authenticity over quantity, travellers interested in Triana as a neighbourhood (not just «area near the centre»). **Who it''s NOT for:** strict vegans/celiacs (adaptations are limited), families with children under 12 (minimum age 12), very tight budgets (you can eat well on your own for €30 in Triana), wheelchair users (Triana has cobblestone streets with barriers).
 
   '
 atraccionesRelacionadas:
@@ -161,7 +161,7 @@ A **3.5-hour tapas tour in Triana** — Seville's most authentic neighbourhood, 
 - **Couples and small groups** (max 8) prioritising personal experience.
 - **Foodies** seeking authenticity over quantity.
 - Travellers interested in **Triana as a neighbourhood** (not just an area near the centre).
-- **French speakers** (this tour offers an official French guide, a rare option on GYG).
+- **French speakers** (this tour offers an official French guide, a rare option on GetYourGuide).
 
 ## Who it's NOT for
 

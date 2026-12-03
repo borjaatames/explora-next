@@ -2,7 +2,7 @@
 titulo: 'Teide en quad desde Chío: de día o al atardecer'
 slug: quad-teide-desde-chio
 ciudad: tenerife
-descripcion: Ruta guiada en quad desde Chío (Guía de Isora) hasta el Parque Nacional del Teide, de día o al atardecer, con paradas en miradores de Pico Viejo. 4,7/5 en GYG.
+descripcion: Ruta guiada en quad desde Chío (Guía de Isora) hasta el Parque Nacional del Teide, de día o al atardecer, con paradas en miradores de Pico Viejo. 4,7/5 en GetYourGuide.
 slugs:
   es: quad-teide-desde-chio
   en: teide-quad-tour-from-chio
@@ -37,7 +37,7 @@ incluye:
 noIncluye:
 - Traslado al punto de encuentro
 - Fianza de 100 € por quad en efectivo (se devuelve)
-- Fotos y vídeos (la ficha de GYG se contradice; confírmalo)
+- Fotos y vídeos (la ficha de GetYourGuide se contradice; confírmalo)
 puntoEncuentro:
   texto: Quad Riders Tenerife, junto a la gasolinera DISA de Chío (Guía de Isora).
   descripcionGuia: 'En el GPS busca «Quad Riders Tenerife». No hay traslado: tienes que llegar por tu cuenta. Si añades la moto de agua, esa parte es en el puerto de San Miguel, a unos 35 km, 30 minutos antes de la hora reservada.'

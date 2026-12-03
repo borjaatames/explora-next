@@ -2,7 +2,7 @@
 titulo: 'Alhambra y Palacios Nazaríes: tour guiado con entradas'
 slug: alhambra-tour-guiado-con-entradas
 ciudad: granada
-descripcion: Tour guiado de 3 horas por la Alhambra, los Palacios Nazaríes, la Alcazaba y el Generalife con entradas incluidas. La visita mejor valorada del comparador.
+descripcion: Tour guiado de 3 horas por la Alhambra, los Palacios Nazaríes, la Alcazaba y el Generalife con entradas incluidas. La visita mejor valorada de nuestra selección.
 slugs:
   es: alhambra-tour-guiado-con-entradas
   en: alhambra-guided-tour-with-tickets
@@ -19,7 +19,7 @@ proveedor: getyourguide
 urlReserva: https://www.getyourguide.es/granada-l207/alhambra-y-palacios-nazaries-tour-guiado-con-entradas-t517606/?partner_id=C71NOAW
 cancelacionGratuita: false
 highlights:
-- 'La visita mejor valorada del comparador: 4,9 sobre 5'
+- 'La visita mejor valorada de nuestra selección: 4,9 sobre 5'
 - Entradas a la Alhambra incluidas, incluso cuando aparecen agotadas en la web oficial
 - 'Itinerario completo: Alcazaba, Palacios Nazaríes y Generalife'
 - Grupos reducidos o privados, con guía oficial
@@ -58,7 +58,7 @@ accesibilidad: El operador no detalla el acceso para sillas de ruedas. El recorr
 politicaCancelacion: 'Cancelación hasta 24 horas antes con reembolso del 50 %. No es cancelación gratuita: la Alhambra no devuelve las entradas al operador, así que el reembolso es parcial. Es lo habitual en las visitas a la Alhambra.'
 preguntasFrecuentes:
 - pregunta: ¿Por qué es la mejor valorada y a la vez de las más caras?
-  respuesta: 'Las dos cosas están relacionadas. Es un tour en grupo reducido o privado, con guía oficial, y eso se paga: 99 € frente a los 50-75 € de las opciones de grupo. A cambio, tiene la nota más alta del comparador (4,9 sobre 5) y un 95 % de los viajeros hispanohablantes le dieron puntuación perfecta. Estás pagando por un formato más cuidado, no solo por la entrada.'
+  respuesta: 'Las dos cosas están relacionadas. Es un tour en grupo reducido o privado, con guía oficial, y eso se paga: 99 € frente a los 50-75 € de las opciones de grupo. A cambio, tiene la nota más alta de nuestra selección (4,9 sobre 5) y un 95 % de los viajeros hispanohablantes le dieron puntuación perfecta. Estás pagando por un formato más cuidado, no solo por la entrada.'
 - pregunta: ¿Qué significa que consiguen entradas aunque estén agotadas?
   respuesta: El operador reserva cupos de entrada por adelantado, así que puede ofrecerte plaza incluso cuando la web oficial de la Alhambra marca «agotado» para esa fecha. Es una de las ventajas de reservar un tour con entradas incluidas en lugar de intentar la entrada suelta por tu cuenta.
 - pregunta: ¿Es buena opción para ir con niños?
@@ -72,7 +72,7 @@ variantes:
 - alhambra-tour-privado
 - visita-guiada-alhambra-generalife
 avisoReserva: Las entradas de la Alhambra se agotan con semanas de antelación
-opinionEditorial: 'Es la visita mejor valorada del comparador: 4,9 sobre 5, con un 95 % de viajeros hispanohablantes dándole la nota máxima. No es casualidad —funciona en grupo reducido o privado, con guía oficial y un itinerario que reparte bien las tres zonas de la Alhambra—, pero tampoco es gratis: a 99 € es de las opciones más caras de grupo del catálogo.
+opinionEditorial: 'Es la visita mejor valorada de nuestra selección: 4,9 sobre 5, con un 95 % de viajeros hispanohablantes dándole la nota máxima. No es casualidad —funciona en grupo reducido o privado, con guía oficial y un itinerario que reparte bien las tres zonas de la Alhambra—, pero tampoco es gratis: a 99 € es de las opciones más caras de grupo del catálogo.
 
 
   La pregunta honesta es si esa nota te compensa el precio. Si vienes buscando la mejor experiencia posible y el presupuesto no es el factor decisivo, esta es la apuesta más segura: el formato reducido y la valoración la respaldan. Si lo que quieres es ver la Alhambra bien explicada sin que el precio se dispare, hay opciones de grupo a la mitad de coste que cumplen de sobra.
@@ -155,7 +155,7 @@ Dentro de los Palacios Nazaríes hay normas del Patronato: nada de palos de self
 
 ## A quién se lo recomiendo
 
-- Si quieres la visita mejor valorada del comparador y el precio no es tu factor decisivo.
+- Si quieres la visita mejor valorada de nuestra selección y el precio no es tu factor decisivo.
 - Si prefieres un grupo reducido o privado en lugar de un grupo grande.
 - Si viajas con niños: es de las opciones más pensadas para familias.
 - Si reservas en temporada alta y te preocupa encontrar entradas: el operador las consigue aunque la web oficial marque «agotado».

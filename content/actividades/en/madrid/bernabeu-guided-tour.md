@@ -21,7 +21,7 @@ highlights:
 - Football-specialist guide on Real Madrid's history (radio guide included)
 - Real Madrid Museum, benches, dressing rooms and panoramic view
 - Optional photo with the Champions trophy and photo montage with players
-- «Likely to sell out» product in high demand
+- Often sells out product in high demand
 - Available in Spanish and English, with private or small-group options
 incluye:
 - Football-specialist guide

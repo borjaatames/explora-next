@@ -61,7 +61,7 @@ preguntasFrecuentes:
 - pregunta: Why go in with a guide rather than on my own?
   respuesta: For the Royal Chapel especially, the guide provides the historical context of the Catholic Monarchs, the iconographic symbolism of the tombs and the details of the Flemish altarpiece. On your own you'd see the monuments but miss layers of meaning. Individual tickets bought separately come to around €17-20, so adding a professional guide + Alcaicería + Madraza for €36 is a reasonable ratio.
 - pregunta: When is the best time to book?
-  respuesta: Several days in advance. The product has the "Likely to sell out" distinction on GYG and often fills up in high season. In winter and midweek there's more availability.
+  respuesta: Several days in advance. The product has the "Often sells out" distinction on GetYourGuide and often fills up in high season. In winter and midweek there's more availability.
 - pregunta: Is it good if I'm coming from a cruise or only spending a day in Granada?
   respuesta: 'Yes, it''s one of the most information-dense plans: 3 hours with two UNESCO monuments + two extra stops. For a morning or afternoon, it covers "Christian Granada" completely. Combined with the Alhambra (afternoon or next morning), you''d have the history of Granada well covered.'
 variantes:

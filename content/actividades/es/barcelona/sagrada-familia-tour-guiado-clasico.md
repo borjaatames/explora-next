@@ -2,7 +2,7 @@
 titulo: Tour guiado de la Sagrada Familia en español
 slug: sagrada-familia-tour-guiado-clasico
 ciudad: barcelona
-descripcion: Tour guiado de la Sagrada Familia con entrada sin colas y opción de grupo en español, bilingüe o reducido. El operador con más reseñas del comparador.
+descripcion: Tour guiado de la Sagrada Familia con entrada sin colas y opción de grupo en español, bilingüe o reducido. El operador con más reseñas de nuestra selección.
 slugs:
   es: sagrada-familia-tour-guiado-clasico
   en: sagrada-familia-guided-tour
@@ -18,7 +18,7 @@ urlReserva: https://www.getyourguide.es/barcelona-l45/sagrada-familia-saltate-la
 cancelacionGratuita: true
 horasCancelacion: 24
 highlights:
-- 'El operador con más volumen del comparador: más de 5.500 reseñas'
+- 'El operador con más volumen de nuestra selección: más de 5.500 reseñas'
 - 'Elige el formato del grupo: en español, bilingüe español-inglés o grupo reducido'
 - Entrada sin colas y guía local profesional
 - Incluye la basílica y el Museo Gaudí, con bocetos y maquetas originales
@@ -56,13 +56,13 @@ accesibilidad: El operador no indica accesibilidad en silla de ruedas para esta 
 politicaCancelacion: Cancelación gratuita con reembolso íntegro si cancelas con 24 horas de antelación.
 preguntasFrecuentes:
 - pregunta: ¿En qué se diferencia de las otras visitas guiadas?
-  respuesta: 'Es el operador con más recorrido del comparador —más de 5.500 reseñas— y el que más formatos de grupo ofrece: puedes elegir salida en español, bilingüe español-inglés o en grupo reducido. A cambio, su nota media (4,4) y la de relación calidad-precio (3,9) son algo más bajas que las de otras guiadas de la página.'
+  respuesta: 'Es el operador con más recorrido de nuestra selección —más de 5.500 reseñas— y el que más formatos de grupo ofrece: puedes elegir salida en español, bilingüe español-inglés o en grupo reducido. A cambio, su nota media (4,4) y la de relación calidad-precio (3,9) son algo más bajas que las de otras guiadas de la página.'
 - pregunta: ¿El grupo será solo en español?
   respuesta: Depende de la opción que reserves. Hay una salida específica en español, pero también una bilingüe español-inglés en la que el guía alterna idiomas en el mismo grupo. Si quieres garantía de grupo monolingüe, elige expresamente la opción en español al reservar.
 - pregunta: ¿Incluye subir a las torres?
-  respuesta: No. La subida a las torres no entra en este tour. Para subir, mira la opción «con torre» del comparador.
+  respuesta: No. La subida a las torres no entra en este tour. Para subir, mira la opción «con torre» de nuestra selección.
 - pregunta: ¿Es accesible para sillas de ruedas?
-  respuesta: El operador no lo indica para esta visita. Si necesitas accesibilidad, la visita guiada sin colas y el tour privado del comparador sí la declaran expresamente.
+  respuesta: El operador no lo indica para esta visita. Si necesitas accesibilidad, la visita guiada sin colas y el tour privado de nuestra selección sí la declaran expresamente.
 - pregunta: ¿Qué se ve en el recorrido?
   respuesta: La fachada del Nacimiento, el interior de la basílica, la fachada de la Pasión y la escuela de la Sagrada Familia. Al terminar puedes quedarte dentro y visitar el Museo Gaudí, con dibujos, maquetas y fotografías de la construcción.
 variantes:
@@ -70,10 +70,10 @@ variantes:
 - sagrada-familia-visita-guiada-grupo-reducido
 - sagrada-familia-tour-guiado-tiempo-libre
 - entrada-sagrada-familia-audioguia
-opinionEditorial: 'Es el operador veterano de la Sagrada Familia: más de 5.500 reseñas y, sobre todo, el catálogo de formatos más amplio del comparador. Si tienes claro que quieres un grupo en español y nada más —no bilingüe—, aquí lo eliges expresamente, y también está la opción de grupo reducido si prefieres pagar algo más por menos gente.
+opinionEditorial: 'Es el operador veterano de la Sagrada Familia: más de 5.500 reseñas y, sobre todo, el catálogo de formatos más amplio de nuestra selección. Si tienes claro que quieres un grupo en español y nada más —no bilingüe—, aquí lo eliges expresamente, y también está la opción de grupo reducido si prefieres pagar algo más por menos gente.
 
 
-  Ahora la parte honesta. Su nota media es de las más bajas de las guiadas (4,4) y la de relación calidad-precio se queda en 3,9 —el punto débil reconocido por los propios viajeros—. La queja recurrente es la salida bilingüe: cuando el guía alterna español e inglés en el mismo grupo, se pierde el hilo. Si reservas, elige la opción monolingüe. Y si lo que buscas es la mejor combinación de nota y precio sin más, la visita guiada sin colas del comparador rinde mejor por menos dinero.
+  Ahora la parte honesta. Su nota media es de las más bajas de las guiadas (4,4) y la de relación calidad-precio se queda en 3,9 —el punto débil reconocido por los propios viajeros—. La queja recurrente es la salida bilingüe: cuando el guía alterna español e inglés en el mismo grupo, se pierde el hilo. Si reservas, elige la opción monolingüe. Y si lo que buscas es la mejor combinación de nota y precio sin más, la visita guiada sin colas de nuestra selección rinde mejor por menos dinero.
 
   '
 categoria: visitasGuiadas

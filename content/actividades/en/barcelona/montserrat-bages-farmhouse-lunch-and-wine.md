@@ -54,7 +54,7 @@ informacionImportante:
   - If your group is more than 15 people, you need to make two separate bookings
   - Max 22 travelers on the tour
   - Wine pairing is sommelier-curated — high-end gastronomic experience
-  - Same operation as EXB-20 (Barcelona Local Experiences) but full-day format
+  - Same operator as the half-day small-group tour (Barcelona Local Experiences), in a full-day format
 accesibilidad: Limited accessibility. Not wheelchair accessible.
 politicaCancelacion: Free cancellation up to 24 hours before with full refund.
 preguntasFrecuentes:
@@ -71,10 +71,10 @@ preguntasFrecuentes:
 variantes:
 - montserrat-half-day-small-group
 - montserrat-private-tour-hotel-pickup
-opinionEditorial: 'The premium gastronomic product of the comparator. If your main reason for the excursion is quality Catalan oenology and gastronomy, this is the top option: 12th-century family-run farmhouse, sommelier curating pairing dish by dish, wine served with judgement.
+opinionEditorial: 'The premium gastronomic product in our selection. If your main reason for the excursion is quality Catalan oenology and gastronomy, this is the top option: 12th-century family-run farmhouse, sommelier curating pairing dish by dish, wine served with judgement.
 
 
-  What you pay: €109 is more than double the cheapest comparator option (€41). But it''s NOT the same — Castlexperience with Oller del Mas winery (€47-70) has good tasting, but the lunch is more standardized. Here you pay for the curated gastronomic experience.
+  What you pay: €109 is more than double the cheapest selection option (€41). But it''s NOT the same — Castlexperience with Oller del Mas winery (€47-70) has good tasting, but the lunch is more standardized. Here you pay for the curated gastronomic experience.
 
 
   Who it''s for: adult couples on weekend getaway, small groups of oenophile friends, travelers who value gastronomy as the day''s protagonist. NOT the right option if you just want to «see Montserrat and eat something». Nor if traveling with young children (the premium experience is wasted).

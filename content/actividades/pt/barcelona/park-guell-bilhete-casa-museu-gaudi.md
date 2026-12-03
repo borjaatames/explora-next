@@ -70,7 +70,7 @@ preguntasFrecuentes:
 - pregunta: A Casa-Museu Gaudí vale os 7 € a mais?
   respuesta: 'Sinceramente, sim, para a maioria. A casa é pequena (45 minutos, dois andares), mas é a residência de Gaudí entre 1906 e 1925, com os móveis que desenhou para si, objetos pessoais e maquetas que põem em contexto o resto da sua obra (Sagrada Família, Casa Batlló). Se já está no parque, são 7 € e 45 minutos a mais. Só o salte se tiver pouco tempo ou já tiver visto os grandes museus de Gaudí na cidade.'
 - pregunta: É o mesmo que a «Casa del Guarda»?
-  respuesta: 'NÃO; são edifícios diferentes e fáceis de confundir. A Casa del Guarda é o pavilhão da entrada principal e está incluída no bilhete simples (t53791). A Casa-Museu Gaudí é a residência de Gaudí, mais acima no parque, e precisa deste bilhete combinado ou de uma entrada própria. Se reservar o bilhete simples e quiser juntar o museu no local, paga o preço completo do museu à parte, mais caro do que este combinado.'
+  respuesta: 'NÃO; são edifícios diferentes e fáceis de confundir. A Casa del Guarda é o pavilhão da entrada principal e está incluída no bilhete simples (entrada sem filas na zona monumental). A Casa-Museu Gaudí é a residência de Gaudí, mais acima no parque, e precisa deste bilhete combinado ou de uma entrada própria. Se reservar o bilhete simples e quiser juntar o museu no local, paga o preço completo do museu à parte, mais caro do que este combinado.'
 - pregunta: Quanto tempo leva a visita completa?
   respuesta: 'Conte com 2-3 horas: 1,5-2 horas para o Park Güell (zona monumental, miradouros, fotografias) e 45 minutos para a Casa-Museu Gaudí. Junte 15-20 minutos para o caminho entre a zona monumental e o museu, que fica na parte de cima. Se é fã de Gaudí ou fotógrafo, facilmente 4 horas.'
 - pregunta: Porque tem 4,5/5 e o bilhete simples 4,4?
@@ -80,9 +80,9 @@ variantes:
 opinionEditorial: |
   A opção «intermédia» do Park Güell: bilhete combinado para a zona monumental e a Casa-Museu Gaudí, por cerca de 30 € (mais 7 € do que a entrada simples). Tem 7.565 avaliações e nota 4,5/5, um pouco acima do 4,4 do bilhete básico. Quem o compra costuma querer mais contexto sobre Gaudí, o que explica a nota mais alta. As críticas mais repetidas: «pensava que era guiado e não era» (é uma visita livre: leia a descrição) e «sem guia foi difícil orientar-me no parque», avisos razoáveis para quem visita Gaudí pela primeira vez.
 
-  A Casa-Museu Gaudí é um extra pequeno mas com significado: 45 minutos por dois andares da residência de Gaudí entre 1906 e 1925, com os móveis que desenhou, objetos pessoais e maquetas que ajudam a perceber o resto da sua obra em Barcelona (Sagrada Família, Casa Batlló, La Pedrera). Por 7 € a mais é difícil dizer que não, sobretudo porque a alternativa (bilhete simples e museu à parte no local) costuma sair mais cara. Se a biografia de Gaudí não lhe interessa, reserve o t53791.
+  A Casa-Museu Gaudí é um extra pequeno mas com significado: 45 minutos por dois andares da residência de Gaudí entre 1906 e 1925, com os móveis que desenhou, objetos pessoais e maquetas que ajudam a perceber o resto da sua obra em Barcelona (Sagrada Família, Casa Batlló, La Pedrera). Por 7 € a mais é difícil dizer que não, sobretudo porque a alternativa (bilhete simples e museu à parte no local) costuma sair mais cara. Se a biografia de Gaudí não lhe interessa, reserve o entrada sem filas na zona monumental.
 
-  Para quem é: quem gosta de cultura, fãs de Gaudí e quem vai visitar os outros edifícios modernistas e quer primeiro o contexto biográfico. Para quem não é: quem tem pressa (o museu soma 45 minutos e o caminho), crianças com menos de 8 anos (o conteúdo é denso e para adultos) e quem quer um guia para os dois espaços (a visita guiada t419045, com 4,7/5 e 19.407 avaliações, é melhor se a explicação importa, embora não inclua o museu).
+  Para quem é: quem gosta de cultura, fãs de Gaudí e quem vai visitar os outros edifícios modernistas e quer primeiro o contexto biográfico. Para quem não é: quem tem pressa (o museu soma 45 minutos e o caminho), crianças com menos de 8 anos (o conteúdo é denso e para adultos) e quem quer um guia para os dois espaços (a visita guiada, com 4,7/5 e 19.407 avaliações, é melhor se a explicação importa, embora não inclua o museu).
 atraccionesRelacionadas:
 - park-guell
 categoria: entradas
@@ -155,5 +155,5 @@ Visita livre combinada: a zona monumental do Park Güell e a Casa-Museu Gaudí, 
 
 - Quem tem pressa (o museu soma cerca de 45 minutos e o caminho).
 - Crianças com menos de 8 anos (o conteúdo é denso e para adultos).
-- Quem quer guia nos dois espaços (considere o t419045: melhor explicação, sem museu).
+- Quem quer guia nos dois espaços (considere uma visita guiada: melhor explicação, sem museu).
 - Pessoas com grandes limitações de mobilidade: o museu tem escadas.

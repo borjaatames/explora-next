@@ -56,20 +56,20 @@ informacionImportante:
   noAptoPara:
   - Personas que no toleran el movimiento de una lancha rápida
   aTenerEnCuenta:
-  - 'La ficha de GYG se contradice sobre el equipo de esnórquel y la recogida: confírmalos con el operador'
+  - 'La ficha de GetYourGuide se contradice sobre el equipo de esnórquel y la recogida: confírmalos con el operador'
   - Prohibido fumar (también vapear), alcohol o drogas y altavoces
   - El itinerario puede cambiar según el mar
 accesibilidad: GetYourGuide la marca como accesible en silla de ruedas; al ser una lancha, confírmalo con el operador antes de reservar.
 politicaCancelacion: Cancelación gratuita hasta 24 horas antes, con reembolso íntegro.
 preguntasFrecuentes:
 - pregunta: ¿Cuánto tiempo se pasa con los cetáceos?
-  respuesta: El itinerario de GYG marca unos 15 minutos de avistamiento tras 30 minutos de trayecto; el resto es navegación por los acantilados y la parada en Masca.
+  respuesta: El itinerario de GetYourGuide marca unos 15 minutos de avistamiento tras 30 minutos de trayecto; el resto es navegación por los acantilados y la parada en Masca.
 - pregunta: ¿Se puede nadar?
   respuesta: Sí, hay una parada de unos 15 minutos en la bahía de Masca para bañarse o hacer esnórquel, con una bebida incluida.
 - pregunta: ¿Hay que llevar equipo de esnórquel?
   respuesta: La descripción pide llevar el tuyo, aunque la lista de incluidos lo menciona. Llévalo si puedes.
 - pregunta: ¿Incluye recogida?
-  respuesta: GYG la menciona en la lista de incluidos, pero no da puntos ni horarios. Cuenta con llegar por tu cuenta al puerto de Los Gigantes.
+  respuesta: GetYourGuide la menciona en la lista de incluidos, pero no da puntos ni horarios. Cuenta con llegar por tu cuenta al puerto de Los Gigantes.
 opinionEditorial: 'Si te alojas en Los Gigantes, Puerto de Santiago o Playa de la Arena, es la forma más directa de ver cetáceos y, de paso, los acantilados desde abajo, que es como impresionan de verdad. La lancha es rápida y movida: no es la salida para quien se marea ni para quien busca el avistamiento pausado de un barco grande.'
 guiasRelacionadas:
 - avistamiento-ballenas-tenerife

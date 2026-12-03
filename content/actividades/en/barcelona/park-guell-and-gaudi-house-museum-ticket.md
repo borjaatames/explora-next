@@ -70,7 +70,7 @@ preguntasFrecuentes:
 - pregunta: Is the Gaudí House Museum worth the extra €7?
   respuesta: Honestly, yes — for most visitors. The house is small (45 min, two floors) but it's Gaudí's actual residence from 1906 to 1925, with original furniture he designed for himself, personal objects, and architectural models that put his other work (Sagrada Familia, Casa Batlló) in context. If you're already in the park, the marginal cost is €7 and 45 minutes. Skip it only if you're tight on time or you've already done the bigger Gaudí museums in the city.
 - pregunta: Is this the same as «Casa del Guarda»?
-  respuesta: NO — different buildings, easy to confuse. Casa del Guarda is the entrance pavilion (the «gatekeeper's house») visible right at the main entrance, and it's included in the simple admission ticket (t53791). The Gaudí House Museum (Casa-Museu Gaudí) is Gaudí's own residence higher up in the park — a separate building requiring this combo ticket or its own standalone admission. If you book the simple ticket and want to add the museum on-site, you'd pay full Gaudí House Museum price separately, which is more expensive than buying this combo upfront.
+  respuesta: NO — different buildings, easy to confuse. Casa del Guarda is the entrance pavilion (the «gatekeeper's house») visible right at the main entrance, and it's included in the simple admission ticket (Skip-the-Line Entry to the Monumental Zone). The Gaudí House Museum (Casa-Museu Gaudí) is Gaudí's own residence higher up in the park — a separate building requiring this combo ticket or its own standalone admission. If you book the simple ticket and want to add the museum on-site, you'd pay full Gaudí House Museum price separately, which is more expensive than buying this combo upfront.
 - pregunta: How long does the full visit take?
   respuesta: 'Plan 2-3 hours total: 1.5-2 hours for Park Güell (monumental zone, viewpoints, photo stops) + 45 min for the Gaudí House Museum. Add 15-20 min for the walk between the monumental zone and the museum (the museum is in the upper part of the park). If you''re a Gaudí enthusiast or a photographer, easily 4 hours.'
 - pregunta: Why is the rating 4.5/5 here vs 4.4 for the simple ticket?
@@ -82,10 +82,10 @@ variantes:
 opinionEditorial: 'The «middle» Park Güell option — combined ticket for the monumental zone + the Gaudí House Museum, at ~€30 (€7 more than the simple admission). 7,565 reviews at 4.5/5, a notch above the basic ticket''s 4.4. The combo visitor is typically more invested in Gaudí context, which explains both the higher rating and the more positive review sentiment. Recurring criticism: «I thought it was guided but it wasn''t» (this ticket is self-guided — read the listing) and «navigation inside the park was confusing without a guide» — both are reasonable warnings if you''re a first-time Gaudí visitor.
 
 
-  The Gaudí House Museum itself is a small but meaningful add-on: 45-minute visit through two floors of Gaudí''s actual residence from 1906-1925, with original furniture he designed, personal objects, and architectural models that contextualise his other Barcelona work (Sagrada Familia, Casa Batlló, La Pedrera). For €7 marginal cost it''s hard to argue against, especially since the alternative — booking the simple ticket and adding the museum standalone on-site — usually costs more. If you''re not interested in Gaudí biography at all, skip and book t53791 instead.
+  The Gaudí House Museum itself is a small but meaningful add-on: 45-minute visit through two floors of Gaudí''s actual residence from 1906-1925, with original furniture he designed, personal objects, and architectural models that contextualise his other Barcelona work (Sagrada Familia, Casa Batlló, La Pedrera). For €7 marginal cost it''s hard to argue against, especially since the alternative — booking the simple ticket and adding the museum standalone on-site — usually costs more. If you''re not interested in Gaudí biography at all, skip and book Skip-the-Line Entry to the Monumental Zone instead.
 
 
-  Who it''s for: cultural travellers, Gaudí enthusiasts, anyone planning to visit the other Modernista Barcelona sites (Sagrada Familia, Casa Batlló, La Pedrera) who wants the biographical context first. Who it''s NOT for: travellers in a rush (the museum adds 45 min + walking time), kids under 8 (the museum content is dense and adult-oriented), and anyone who wants a tour guide for both spaces — the GetYourGuide t419045 (4.7/5 across 19,407 reviews) is the better choice if narration matters, though it doesn''t include the museum.
+  Who it''s for: cultural travellers, Gaudí enthusiasts, anyone planning to visit the other Modernista Barcelona sites (Sagrada Familia, Casa Batlló, La Pedrera) who wants the biographical context first. Who it''s NOT for: travellers in a rush (the museum adds 45 min + walking time), kids under 8 (the museum content is dense and adult-oriented), and anyone who wants a tour guide for both spaces — the GetYourGuide (4.7/5 across 19,407 reviews) is the better choice if narration matters, though it doesn''t include the museum.
 
   '
 atraccionesRelacionadas:
@@ -160,5 +160,5 @@ Self-guided combined visit: Park Güell's monumental zone + the Gaudí House Mus
 
 - Travellers in a rush (museum adds ~45 min + walking).
 - Kids under 8 (museum content is dense, adult-oriented).
-- Anyone who wants a tour guide for both spaces (consider t419045 instead — better narration, no museum).
+- Anyone who wants a tour guide for both spaces (consider a guided tour instead — better narration, no museum).
 - Visitors with severe mobility constraints — the museum has stairs.

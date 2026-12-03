@@ -1,8 +1,8 @@
 ---
-titulo: Villages of the Alpujarra from Granada — Originals by GYG Tour
+titulo: Villages of the Alpujarra from Granada — Originals by GetYourGuide Tour
 slug: alpujarra-originals-curated-villages-day-trip
 ciudad: granada
-descripcion: 7-hour guided tour of the Alpujarra villages from Granada, with the Originals by GYG distinction. Run by Discovering Spain with a small group and a private option available.
+descripcion: 7-hour guided tour of the Alpujarra villages from Granada, with the Originals by GetYourGuide distinction. Run by Discovering Spain with a small group and a private option available.
 slugs:
   en: alpujarra-originals-curated-villages-day-trip
   es: alpujarra-originals-pueblos-curados
@@ -51,7 +51,7 @@ informacionImportante:
   - People with mobility problems
   - Wheelchair users
   aTenerEnCuenta:
-  - This is the Originals by GYG version — more curated than the standard tour
+  - This is the Originals by GetYourGuide version — more curated than the standard tour
   - Smaller group than the standard version (some reviews mention tours of just 4 people)
   - Duration is 7 hours — slightly shorter than the standard version (8-10 hours)
   - Private tour option available at booking
@@ -63,7 +63,7 @@ preguntasFrecuentes:
 - pregunta: Are the groups really 4 people?
   respuesta: Some reviews mention this. The operator (Discovering Spain) actively replies to reviews and seems to prioritise small groups. It's not guaranteed by contract, but the trend is towards small capacities.
 - pregunta: Is there hotel pickup?
-  respuesta: Yes, available at booking (check the options on GYG). Some customers mention being dropped back at their hotel even when they weren't expecting it.
+  respuesta: Yes, available at booking (check the options on GetYourGuide). Some customers mention being dropped back at their hotel even when they weren't expecting it.
 - pregunta: 'What is the cancellation policy?'
   respuesta: 'Free cancellation up to 24 hours in advance for a full refund.'
 - pregunta: 'Where is the meeting point?'
@@ -116,6 +116,6 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-05-16'
 ---
 
-# Villages of the Alpujarra from Granada — Originals by GYG Tour
+# Villages of the Alpujarra from Granada — Originals by GetYourGuide Tour
 
 The premium version of the Alpujarra tour. 7 hours with a small group, run by Discovering Spain with the Originals by GetYourGuide distinction. Private tour option available.

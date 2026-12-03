@@ -66,7 +66,7 @@ informacionImportante:
   aTenerEnCuenta:
   - 'EN DÍAS DE CORRIDA (Feria de Abril, Semana Santa, festivales en agosto/septiembre): el tour NO entra al ruedo, solo se ve desde los tendidos. Consulta calendario antes de reservar'
   - La Maestranza es propiedad de la Real Maestranza de Caballería (organización ecuestre del s. XVIII) — no del Ayuntamiento — eso explica el acceso restringido
-  - 'Operador: GYG verificado con tours diarios en ES y EN — punto de encuentro estable desde hace años'
+  - 'Operador: GetYourGuide verificado con tours diarios en ES y EN — punto de encuentro estable desde hace años'
   - Fotos permitidas SIN flash en interior del museo
   - El tour combina perfecto con Torre del Oro (a 100 m) — entrada Torre Oro standalone es ~3 € y dura 30 min
 accesibilidad: Plaza de toros accesible en silla de ruedas — entrada por la rampa lateral del museo, ascensor al interior, acceso al ruedo por puerta accesible. Algunos espacios del museo tienen umbrales bajos que se salvan con ayuda. La capilla y el patio de caballos son a nivel. Recomendado avisar al guía al inicio del tour para optimizar el itinerario.
@@ -83,7 +83,7 @@ preguntasFrecuentes:
 - pregunta: ¿Cómo combinar Maestranza con otros monumentos cercanos?
   respuesta: 'La Maestranza está a 100 m de la **Torre del Oro** y a 8 min andando de la Catedral. Ruta sugerida medio día (mañana): 10:00 **Catedral + Giralda** (`catedral-sevilla-giralda-entrada-skip-line`, 1.5 h) → 11:30 paseo por la Avenida de la Constitución → 12:00 **Maestranza tour** (1 h) → 13:00 **Torre del Oro standalone** (30 min, ~3 €) → 13:30 tapas en El Arenal (calle Adriano, Postigo del Aceite). Total: 3.5 h, 35-40 €. Excelente bloque «río + casco antiguo» para primer día en Sevilla. La Maestranza también combina con **Era de los Descubrimientos** (`sevilla-era-descubrimientos-archivo-indias-torre-oro`) — un tour que pasa frente a la Plaza de Toros hacia la Torre del Oro.'
 variantes: []
-opinionEditorial: 'El **mejor tour para entender la Real Maestranza de Sevilla en 1 hora** — la plaza de toros más antigua de España (1761), declarada Bien de Interés Cultural. Operado por GYG con guías oficiales titulados (español o inglés), incluye **acceso sin colas** (ahorro de 30-45 min en temporada alta), headsets para escuchar bien al guía, y un recorrido de 60-75 min por: museo taurino (trajes de Manolete, carteles s. XIX), capilla de los toreros, patio de caballos y la propia ARENA (excepto en días de corrida).
+opinionEditorial: 'El **mejor tour para entender la Real Maestranza de Sevilla en 1 hora** — la plaza de toros más antigua de España (1761), declarada Bien de Interés Cultural. Operado por GetYourGuide con guías oficiales titulados (español o inglés), incluye **acceso sin colas** (ahorro de 30-45 min en temporada alta), headsets para escuchar bien al guía, y un recorrido de 60-75 min por: museo taurino (trajes de Manolete, carteles s. XIX), capilla de los toreros, patio de caballos y la propia ARENA (excepto en días de corrida).
 
 
   **La Maestranza es más que tauromaquia.** Es propiedad de la **Real Maestranza de Caballería** (orden militar ecuestre del s. XVII), su arquitectura barroca tardía con óvalo irregular es única en España, y el museo expone piezas de arte y patrimonio del s. XVIII al XX. Por 18 € (vs. 10 € entrada general sin guía) ganas contexto histórico, acceso sin colas y la voz de un guía titulado — vale la pena si te interesa entender el sitio más allá del «mirar y fotografiar».

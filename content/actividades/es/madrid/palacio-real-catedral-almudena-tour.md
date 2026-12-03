@@ -69,7 +69,7 @@ preguntasFrecuentes:
 - pregunta: ¿Por qué tiene tan pocas reseñas?
   respuesta: 9 reseñas es un volumen bajo en GetYourGuide. Puede deberse a que es un producto reciente o menos visible en el listado del Palacio Real (donde la opción estándar tiene más de 4.000). El rating es 4,5/5 con 78% de notas máximas, lo que es decente, pero hay 1 reseña de 1 estrella sin explicación. Si valoras volumen de reseñas como filtro, las opciones con +1.000 reseñas son más conservadoras.
 - pregunta: ¿Las propinas están incluidas?
-  respuesta: Sí. El operador especifica «Gratuities» en lo que incluye el precio — algo poco habitual en GYG. No tienes que añadir propina al guía al terminar.
+  respuesta: Sí. El operador especifica «Gratuities» en lo que incluye el precio — algo poco habitual en GetYourGuide. No tienes que añadir propina al guía al terminar.
 - pregunta: ¿Es accesible en silla de ruedas?
   respuesta: Sí, el operador lo confirma. El Palacio Real tiene rampas y ascensores en las salas principales. El paseo por el casco histórico atraviesa zonas empedradas; comenta al guía cualquier necesidad al inicio.
 variantes:

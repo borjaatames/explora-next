@@ -55,7 +55,7 @@ informacionImportante:
   noAptoPara:
   - Usuarios de silla de ruedas y personas con movilidad reducida severa (las terrazas requieren escaleras)
   - Visitantes con vértigo (las terrazas son elevadas)
-  - Viajeros que solo quieran visita a su ritmo (reserva t428189 para eso)
+  - Viajeros que solo quieran visita a su ritmo (reserva Entrada (Visita Cultural, Libre) para eso)
   aTenerEnCuenta:
   - Lugar activo de culto — viste con respeto (sin sombreros dentro, sin ropa transparente)
   - Cancelación gratuita hasta 24 h antes — reembolso completo si cancelas a tiempo
@@ -63,13 +63,13 @@ informacionImportante:
   - Re-programación posible bajo petición (pueden aplicarse tasas adicionales)
   - El acceso a las terrazas requiere subir escaleras — no accesible en silla
   - El idioma del guía en directo debe elegirse al reservar (ES, EN o FR)
-accesibilidad: NO recomendado para usuarios de silla de ruedas — el acceso a las terrazas requiere subir escaleras. La planta baja de la catedral sí se puede visitar en silla por la Porta de Santa Eulàlia (Carrer del Bisbe), pero te perderías el plato fuerte de las terrazas que justifica el precio frente a t428189. Si la movilidad es una limitación, reserva t428189 (Entrada Catedral) para la visita de planta y prescinde del extra de las terrazas.
+accesibilidad: NO recomendado para usuarios de silla de ruedas — el acceso a las terrazas requiere subir escaleras. La planta baja de la catedral sí se puede visitar en silla por la Porta de Santa Eulàlia (Carrer del Bisbe), pero te perderías el plato fuerte de las terrazas que justifica el precio frente a Entrada (Visita Cultural, Libre). Si la movilidad es una limitación, reserva Entrada (Visita Cultural, Libre) (Entrada Catedral) para la visita de planta y prescinde del extra de las terrazas.
 politicaCancelacion: 'Cancelación GRATUITA hasta 24 h antes del inicio — reembolso completo. Dentro de las 24 h: sin reembolsos. Llegadas tarde: se consideran no-shows, no reembolsables. La re-programación puede ser posible bajo petición, sujeta a disponibilidad y tasas adicionales.'
 preguntasFrecuentes:
-- pregunta: ¿Cuál es la diferencia con la entrada básica (t428189)?
+- pregunta: ¿Cuál es la diferencia con la entrada básica (Entrada (Visita Cultural, Libre))?
   respuesta: 'Tres diferencias: (1) tienes GUÍA EN DIRECTO durante 75-90 minutos (vs. visita a tu ritmo), (2) ACCESO A LAS TERRAZAS incluido (la entrada básica NO las incluye — se venden aparte por la catedral por 5-8 € extra), (3) CANCELACIÓN GRATUITA hasta 24 h antes (la básica no es reembolsable). La diferencia de precio es de ~11 € (32 € vs 21 €). Vale la pena si quieres las terrazas, el guión histórico o flexibilidad horaria. NO vale la pena si solo quieres ticar la catedral rápidamente a tu ritmo.'
-- pregunta: ¿Cuál es la diferencia con el tour guiado + VR (t638978)?
-  respuesta: 'Formato: t949030 es PRIVADO o grupo reducido con guía en directo en ES/EN/FR; t638978 es tour GRUPAL regular con guía en directo Y experiencia de realidad virtual en la terraza. Mismo precio (~32 €). Elige t949030 si quieres intimidad/personalización o eres familia pequeña/pareja. Elige t638978 si te atrae la experiencia VR (a niños y adultos tecno-curiosos suele encantarles) y no te importa compartir el tour con desconocidos.'
+- pregunta: ¿Cuál es la diferencia con el tour guiado + VR (Tour Guiado con Realidad Virtual en la Terraza)?
+  respuesta: 'Formato: Tour Privado con Acceso a las Terrazas (Sin Colas) es PRIVADO o grupo reducido con guía en directo en ES/EN/FR; Tour Guiado con Realidad Virtual en la Terraza es tour GRUPAL regular con guía en directo Y experiencia de realidad virtual en la terraza. Mismo precio (~32 €). Elige Tour Privado con Acceso a las Terrazas (Sin Colas) si quieres intimidad/personalización o eres familia pequeña/pareja. Elige Tour Guiado con Realidad Virtual en la Terraza si te atrae la experiencia VR (a niños y adultos tecno-curiosos suele encantarles) y no te importa compartir el tour con desconocidos.'
 - pregunta: ¿Vale la pena la terraza?
   respuesta: 'Para la mayoría de viajeros, SÍ. Las terrazas ofrecen vistas panorámicas 360° del Barri Gòtic, la Sagrada Família (a lo lejos), Montjuïc y el Mediterráneo — a una fracción del precio de las torres de la Sagrada Família (18 €+). El contra: hay que subir escaleras (sin ascensor), y las terrazas son parcialmente al aire libre (con viento/lluvia en invierno). Si tienes vértigo o problemas de movilidad, sáltatelo; si no, es la mejor oportunidad de foto del Barri Gòtic.'
 - pregunta: ¿Puedo reservar como tour realmente privado solo para mi grupo?
@@ -77,16 +77,16 @@ preguntasFrecuentes:
 variantes:
 - catedral-de-barcelona-entrada
 - catedral-de-barcelona-tour-guiado-con-realidad-virtual
-opinionEditorial: 'La versión con cancelación flexible y guía + terrazas del producto Catedral de Barcelona — 176 reseñas con 4,5/5, vendida por GetYourGuide como experiencia con guía en directo en español, inglés o francés. El sentimiento positivo recurrente se centra en las vistas desde la terraza (panorámicas 180-360° a una fracción del precio de las torres de la Sagrada Família), la profundidad del guión del guía (historia de la catedral, las ocas del claustro, la historia de Santa Eulalia) y la flexibilidad de formato (privado o grupo reducido). La queja recurrente es la accesibilidad de la terraza — hay que subir escaleras, no apto para usuarios de silla ni movilidad reducida.
+opinionEditorial: 'La versión con cancelación flexible y guía + terrazas del producto Catedral de Barcelona — 176 reseñas con 4,5/5, vendida por GetYourGuide como experiencia con guía en directo en español, inglés o francés. Las reseñas destacan sobre todo las vistas desde la terraza (panorámicas 180-360° a una fracción del precio de las torres de la Sagrada Família), la profundidad del guión del guía (historia de la catedral, las ocas del claustro, la historia de Santa Eulalia) y la flexibilidad de formato (privado o grupo reducido). La queja recurrente es la accesibilidad de la terraza — hay que subir escaleras, no apto para usuarios de silla ni movilidad reducida.
 
 
   **Comparación de precios:** la web oficial de la Catedral (`catedralbcn.org`) vende la entrada cultural estándar a **16 €** pero NO ofrece un paquete combinado de terrazas + tour guiado — esos se venden por separado (terrazas 5-8 € extra; tours guiados no los ofrece la catedral directamente). GetYourGuide los combina los tres (entrada + terrazas + guía en directo) a ~32 € (~$34) — precio justo para un tour privado/grupo reducido con entrada sin cola. La comparación directa en la catedral no es posible porque ese formato de producto no existe ahí.
 
 
-  Dos notas operativas: **(1)** las terrazas NO son accesibles en silla (requieren subir escaleras). Si necesitas acceso sin escalones, reserva t428189 (Entrada Catedral) para la visita de planta solamente. **(2)** "Probable que se agote" — reserva con antelación entre mayo y septiembre, los meses más concurridos en Barcelona.
+  Dos notas operativas: **(1)** las terrazas NO son accesibles en silla (requieren subir escaleras). Si necesitas acceso sin escalones, reserva Entrada (Visita Cultural, Libre) (Entrada Catedral) para la visita de planta solamente. **(2)** "Probable que se agote" — reserva con antelación entre mayo y septiembre, los meses más concurridos en Barcelona.
 
 
-  Para quién es: viajeros que quieran las vistas desde la terraza (el mejor mirador del Barri Gòtic fuera de las torres de la Sagrada Família), parejas o familias pequeñas que quieran un guión personalizado, visitantes con tiempo limitado que quieran entrada sin cola + guía + terrazas en un solo paquete y cualquiera que necesite cancelación flexible (esta sí la permite hasta 24 h antes). Para quién NO: usuarios de silla de ruedas (las terrazas requieren escaleras), viajeros con presupuesto ajustado (la entrada básica t428189 a 21 € cubre la catedral de planta), y viajeros que prefieran visita a su ritmo sin guía."
+  Para quién es: viajeros que quieran las vistas desde la terraza (el mejor mirador del Barri Gòtic fuera de las torres de la Sagrada Família), parejas o familias pequeñas que quieran un guión personalizado, visitantes con tiempo limitado que quieran entrada sin cola + guía + terrazas en un solo paquete y cualquiera que necesite cancelación flexible (esta sí la permite hasta 24 h antes). Para quién NO: usuarios de silla de ruedas (las terrazas requieren escaleras), viajeros con presupuesto ajustado (la entrada básica Entrada (Visita Cultural, Libre) a 21 € cubre la catedral de planta), y viajeros que prefieran visita a su ritmo sin guía."
 
   '
 atraccionesRelacionadas:
@@ -161,6 +161,6 @@ Una visita con guía en directo (privada o en grupo reducido) por la catedral g�
 ## A quién NO se lo recomiendo
 
 - Usuarios de silla de ruedas y visitantes con movilidad reducida (las terrazas requieren escaleras).
-- Viajeros con presupuesto ajustado — t428189 (entrada básica) a 21 € cubre la catedral de planta.
+- Viajeros con presupuesto ajustado — [Entrada (Visita Cultural, Libre)](/ciudades/barcelona/actividades/catedral-de-barcelona-entrada) (entrada básica) a 21 € cubre la catedral de planta.
 - Viajeros que prefieran visita a su ritmo sin guía.
 - Visitantes con vértigo (las terrazas son elevadas y parcialmente al aire libre).

@@ -66,15 +66,15 @@ informacionImportante:
   aTenerEnCuenta:
   - '**La Mezquita-Catedral es ÚNICA en el mundo:** mezquita almohade del s. VIII-X reconvertida en catedral cristiana del s. XVI sin desmontar la estructura islámica. Único caso en Europa'
   - '**Córdoba en verano** alcanza 45-47 °C — los meses de julio y agosto son extremos; recomendamos abril-junio o septiembre-octubre'
-  - Opción AVE disponible (mira el producto premium `cordoba-excursion-premium-grupo-pequeno-ave-desde-sevilla` t979945) — 45 min en tren vs. 1h45min en autobús, formato premium small-group
+  - Opción AVE disponible (mira el producto premium `cordoba-excursion-premium-grupo-pequeno-ave-desde-sevilla`) — 45 min en tren vs. 1h45min en autobús, formato premium small-group
   - Pasarás por la **Calle de las Flores** (callejón del pañuelo) — el rincón fotografiado más famoso de Córdoba
   - La **subida a la torre del Alminar** es OPCIONAL y se paga aparte (~€3) — vistas espectaculares
   - Cancelación gratuita 24h con reembolso completo
 accesibilidad: Marcado como NO apto para personas con movilidad reducida. El tour incluye autobús largo (1h45min × 2) + caminata extensiva en la Judería (calles empedradas estrechas) + recorrido por la Mezquita (1h+). Personas con movilidad reducida pero que puedan caminar suelen poder manejarlo con paciencia; usuarios estrictos de silla de ruedas mejor optar por excursión privada con vehículo adaptado (contactar al operador) o ir por libre en tren AVE.
 politicaCancelacion: 'Cancelación GRATUITA hasta 24 h antes del inicio — reembolso completo. Dentro de las 24 h: sin reembolsos. Si no te presentas o llegas tarde a la salida del autobús, no hay reembolso. Cambios de fecha sujetos a disponibilidad.'
 preguntasFrecuentes:
-- pregunta: ¿Qué diferencia hay con la opción premium en AVE (t979945)?
-  respuesta: '**Este tour (estándar autobús):** 10h, transporte en autobús turístico, grupo grande estándar (15-30 personas), incluye desayuno y comida, desde 109 €. RECOMENDADO si quieres precio asequible + grupo grande. **Premium AVE (t979945):** ~8h, AVE Sevilla-Córdoba (45 min vs. 1h45min en autobús), grupo pequeño MAX 8 personas, formato más exclusivo, sin comida incluida (tomas el almuerzo por libre en Córdoba). RECOMENDADO si valoras transporte rápido + grupo reducido. Diferencia clave: el AVE ahorra 2 horas de viaje pero pierdes la comida incluida y subes ~50 € de precio.'
+- pregunta: ¿Qué diferencia hay con la opción premium en AVE?
+  respuesta: '**Este tour (estándar autobús):** 10h, transporte en autobús turístico, grupo grande estándar (15-30 personas), incluye desayuno y comida, desde 109 €. RECOMENDADO si quieres precio asequible + grupo grande. **Premium AVE:** ~8h, AVE Sevilla-Córdoba (45 min vs. 1h45min en autobús), grupo pequeño MAX 8 personas, formato más exclusivo, sin comida incluida (tomas el almuerzo por libre en Córdoba). RECOMENDADO si valoras transporte rápido + grupo reducido. Diferencia clave: el AVE ahorra 2 horas de viaje pero pierdes la comida incluida y subes ~50 € de precio.'
 - pregunta: ¿Por qué es importante la Mezquita-Catedral de Córdoba?
   respuesta: '**Es ÚNICA en el mundo.** Fue mezquita almohade desde el s. VIII (siglo de oro del Califato de Córdoba), con 856 columnas de mármol, jaspe y granito formando arcos bicolores rojo-blanco. En 1236 los castellanos la conquistan y deciden NO destruirla — la consagran como catedral cristiana manteniendo la estructura islámica intacta. En el s. XVI se construye una capilla mayor renacentista en el centro de la mezquita. Es el único monumento del mundo donde puedes ver, físicamente integrado, un templo islámico del s. VIII y una catedral cristiana del s. XVI conviviendo en el mismo espacio. UNESCO Patrimonio de la Humanidad desde 1984.'
 - pregunta: ¿Qué se ve en la Judería de Córdoba?
@@ -96,7 +96,7 @@ opinionEditorial: 'La **excursión clásica a Córdoba desde Sevilla** — opera
   **La Mezquita-Catedral de Córdoba** es el monumento que justifica el viaje — único en el mundo (mezquita almohade del s. VIII fusionada físicamente con catedral cristiana del s. XVI sin desmontar ninguna estructura). UNESCO Patrimonio de la Humanidad desde 1984. La visita guiada de 1h30min con guía oficial es muy superior a verlo por libre con audio.
 
 
-  **Comparación con tour premium AVE (t979945):** este (autobús) sale por 115 € incluyendo comida; el AVE premium sale por ~165 € sin comida pero ahorra 2h de viaje. Si tu prioridad es comodidad + comida tradicional incluida + precio, este es la opción. Si prefieres rapidez + grupo pequeño máx 8 personas, el AVE.
+  **Comparación con tour premium AVE:** este (autobús) sale por 115 € incluyendo comida; el AVE premium sale por ~165 € sin comida pero ahorra 2h de viaje. Si tu prioridad es comodidad + comida tradicional incluida + precio, este es la opción. Si prefieres rapidez + grupo pequeño máx 8 personas, el AVE.
 
 
   **Para quién es:** visitantes con 2-3+ días en Sevilla que quieran añadir Córdoba (la excursión más reservada), interesados en historia islámica de Al-Ándalus (Califato, ~750-1031), parejas que valoren todo incluido sin organizar logística, hablantes de español o inglés. **Para quién NO:** visitantes con 1 día en Sevilla (pierden tiempo con un viaje largo, mejor concentrarse en la ciudad), quienes prefieran ir por libre en AVE (más barato y rápido), usuarios estrictos de silla de ruedas (no apto según operador), vegetarianos/veganos sin avisar (la comida tradicional puede no tener opciones), visitantes en julio-agosto (calor extremo 45°C en Córdoba).

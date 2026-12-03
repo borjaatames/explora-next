@@ -66,7 +66,7 @@ informacionImportante:
   aTenerEnCuenta:
   - 'ON BULLFIGHT DAYS (Feria de Abril, Holy Week, August/September festivals): the tour does NOT enter the ring, you only view from the stands. Check the calendar before booking'
   - The Maestranza is owned by the Real Maestranza de Caballería (18th-century equestrian order) — NOT the city council — which explains the restricted access
-  - 'Operator: GYG-verified with daily ES and EN tours — stable meeting point for years'
+  - 'Operator: GetYourGuide-verified with daily ES and EN tours — stable meeting point for years'
   - Photos allowed WITHOUT flash inside the museum
   - The tour pairs perfectly with the Torre del Oro (100 m away) — Torre del Oro standalone entry is ~€3 and takes 30 min
 accesibilidad: Bullring is wheelchair accessible — entry via the side ramp of the museum, lift to the interior, access to the arena through an accessible gate. Some museum spaces have low thresholds that can be navigated with help. The chapel and horses' courtyard are level. We recommend telling the guide at the start of the tour to optimise the itinerary.
@@ -83,7 +83,7 @@ preguntasFrecuentes:
 - pregunta: How do I combine Maestranza with other nearby monuments?
   respuesta: 'The Maestranza is 100 m from the **Torre del Oro** and 8 min walk from the Cathedral. Half-day route (morning): 10:00 **Cathedral + Giralda** (`seville-cathedral-giralda-entry-ticket`, 1.5 h) → 11:30 stroll down Avenida de la Constitución → 12:00 **Maestranza tour** (1 h) → 13:00 **Torre del Oro standalone** (30 min, ~€3) → 13:30 tapas in El Arenal (calle Adriano, Postigo del Aceite). Total: 3.5 h, €35-40. Excellent «river + old town» block for your first day in Seville. The Maestranza also pairs with **Age of Discoveries** (`seville-age-discoveries-archivo-indias-torre-oro`) — a tour that passes the bullring on its way to the Torre del Oro.'
 variantes: []
-opinionEditorial: 'The **best tour for understanding the Real Maestranza in 1 hour** — Spain''s oldest bullring (1761), declared a Cultural Heritage Site. Operated by GYG with licensed official guides (Spanish or English), it includes **skip-the-line access** (saves 30-45 min in high season), headsets to hear the guide clearly, and a 60-75 min route covering: bullfighting museum (Manolete''s costume, 19th-century posters), chapel, horses'' courtyard and the ARENA itself (except on bullfight days).
+opinionEditorial: 'The **best tour for understanding the Real Maestranza in 1 hour** — Spain''s oldest bullring (1761), declared a Cultural Heritage Site. Operated by GetYourGuide with licensed official guides (Spanish or English), it includes **skip-the-line access** (saves 30-45 min in high season), headsets to hear the guide clearly, and a 60-75 min route covering: bullfighting museum (Manolete''s costume, 19th-century posters), chapel, horses'' courtyard and the ARENA itself (except on bullfight days).
 
 
   **The Maestranza is more than bullfighting.** It''s owned by the **Real Maestranza de Caballería** (17th-century equestrian military order), its late baroque architecture with an irregular oval is unique in Spain, and the museum displays 18th-to-20th century art and heritage. For €18 (vs. €10 general entry without guide) you gain historical context, queue-free access and a licensed guide''s voice — worth it if you want to understand the site beyond «looking and taking photos».

@@ -24,7 +24,7 @@ highlights:
 - Certified mountain guide credentialed by the government
 - Cable car ascent to the top of Montserrat Natural Park (included)
 - Easy hike on park trails with flora, fauna and geology commentary
-- 4.9 ★ with 1,000+ verified reviews — one of the best ratings in the comparator
+- 4.9 ★ with 1,000+ verified reviews — one of the best ratings in our selection
 incluye:
 - Small-group tour (max 8 people)
 - Qualified and government-certified guide
@@ -76,10 +76,10 @@ preguntasFrecuentes:
 variantes:
 - montserrat-funicular-scenic-hike
 - montserrat-private-tour-hotel-pickup
-opinionEditorial: 'If your priority is the nature side of Montserrat (not just the monastery), this is the best value option in the comparator. 4.9 stars are no coincidence: the 8-person van format with a properly certified mountain guide is very different from the 50-person coach, and it shows in how the day feels.
+opinionEditorial: 'If your priority is the nature side of Montserrat (not just the monastery), this is the best value option in our selection. 4.9 stars are no coincidence: the 8-person van format with a properly certified mountain guide is very different from the 50-person coach, and it shows in how the day feels.
 
 
-  What you pay: €74, nearly double the cheapest option in the comparator (€41). In exchange you get a small group, a properly certified guide (not just a tourism guide), included cable car, real hike through the national park and activity insurance. If you go to Montserrat for the landscape and not the religious side, it''s the right choice. If you go for the Moreneta, this is not the variant.
+  What you pay: €74, nearly double the cheapest option in our selection (€41). In exchange you get a small group, a properly certified guide (not just a tourism guide), included cable car, real hike through the national park and activity insurance. If you go to Montserrat for the landscape and not the religious side, it''s the right choice. If you go for the Moreneta, this is not the variant.
 
   '
 categoria: excursionesDia

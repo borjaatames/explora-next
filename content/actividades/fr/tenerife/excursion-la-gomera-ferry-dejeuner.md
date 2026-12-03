@@ -1,8 +1,8 @@
 ---
-titulo: 'Depuis Tenerife : excursion d''une journée à La Gomera avec ferry et déjeuner'
+titulo: 'Depuis Tenerife: excursion d''une journée à La Gomera avec ferry et déjeuner'
 slug: excursion-la-gomera-ferry-dejeuner
 ciudad: tenerife
-descripcion: Journée complète à La Gomera avec ferry depuis Los Cristianos, guide officiel, Garajonay, Hermigua, Roque de Agando, déjeuner canarien et démonstration de silbo. 4,3/5 sur GYG.
+descripcion: Journée complète à La Gomera avec ferry depuis Los Cristianos, guide officiel, Garajonay, Hermigua, Roque de Agando, déjeuner canarien et démonstration de silbo. 4,3/5 sur GetYourGuide.
 slugs:
   es: excursion-la-gomera-ferri-almuerzo
   en: la-gomera-day-trip-ferry-lunch
@@ -40,8 +40,8 @@ noIncluye:
 - Boissons en dehors du déjeuner
 - Dépenses pendant le temps libre à San Sebastián
 puntoEncuentro:
-  texto: Prise en charge dans les hôtels, appartements et arrêts de bus du sud de Tenerife ; le ferry part du port de Los Cristianos.
-  descripcionGuia: 'Lors de la réservation, choisissez l''un des quelque 40 points de prise en charge du sud (dont des arrêts du bus gratuit de Siam Park). Munissez-vous de votre pièce d''identité ou de votre passeport : sans eux, l''embarquement sur le ferry peut vous être refusé.'
+  texto: Prise en charge dans les hôtels, appartements et arrêts de bus du sud de Tenerife; le ferry part du port de Los Cristianos.
+  descripcionGuia: 'Lors de la réservation, choisissez l''un des quelque 40 points de prise en charge du sud (dont des arrêts du bus gratuit de Siam Park). Munissez-vous de votre pièce d''identité ou de votre passeport: sans eux, l''embarquement sur le ferry peut vous être refusé.'
   latitud: 28.0465
   longitud: -16.7175
   zoom: 12
@@ -69,12 +69,12 @@ preguntasFrecuentes:
 - pregunta: Le ferry est-il inclus ?
   respuesta: Oui, le billet aller-retour Fred. Olsen entre Los Cristianos et San Sebastián de La Gomera est inclus.
 - pregunta: Y a-t-il une prise en charge dans le nord de Tenerife ?
-  respuesta: Les points de prise en charge indiqués se trouvent dans le sud. Certains jours, il y a des départs depuis Puerto de la Cruz ; vérifiez les disponibilités.
+  respuesta: Les points de prise en charge indiqués se trouvent dans le sud. Certains jours, il y a des départs depuis Puerto de la Cruz; vérifiez les disponibilités.
 - pregunta: Dans quelles langues ?
   respuesta: Espagnol et anglais tous les jours. Français et allemand seulement certains jours, selon le point de départ.
 - pregunta: Quels documents me faut-il ?
   respuesta: Une carte d'identité ou un passeport pour embarquer sur le ferry. Sans eux, l'embarquement peut vous être refusé.
-opinionEditorial: 'C''est la façon la plus simple de voir La Gomera en une journée sans louer de voiture ni jongler avec les horaires des ferries : l''île est petite mais ses routes sont lentes, et le guide fait gagner beaucoup de temps. La contrepartie, ce sont dix heures avec beaucoup de trajets et des arrêts courts ; si vous voulez parcourir Garajonay à votre rythme, passez-y une nuit.'
+opinionEditorial: 'C''est la façon la plus simple de voir La Gomera en une journée sans louer de voiture ni jongler avec les horaires des ferries: l''île est petite mais ses routes sont lentes, et le guide fait gagner beaucoup de temps. La contrepartie, ce sont dix heures avec beaucoup de trajets et des arrêts courts; si vous voulez parcourir Garajonay à votre rythme, passez-y une nuit.'
 categoria: excursionesDia
 keywords:
 - excursion la gomera depuis tenerife
@@ -117,12 +117,12 @@ publicada: true
 destacada: false
 fecha: '2026-10-24'
 fecha_actualizacion: '2026-10-25'
-avisoReserva: "Le français n'est proposé que certains jours, selon le point de départ (sud ou Puerto de la Cruz) ; l'espagnol et l'anglais sont assurés tous les jours. Vérifiez la langue à votre date avant de réserver."
+avisoReserva: "Le français n'est proposé que certains jours, selon le point de départ (sud ou Puerto de la Cruz); l'espagnol et l'anglais sont assurés tous les jours. Vérifiez la langue à votre date avant de réserver."
 ---
 
 ## Ce que vous verrez
 
-La Gomera se trouve à moins d'une heure de ferry de Los Cristianos et c'est l'île la plus verte et la plus montagneuse de l'ouest des Canaries. Cette excursion d'une journée en couvre l'essentiel avec un guide officiel :
+La Gomera se trouve à moins d'une heure de ferry de Los Cristianos et c'est l'île la plus verte et la plus montagneuse de l'ouest des Canaries. Cette excursion d'une journée en couvre l'essentiel avec un guide officiel:
 
 - Le **parc national de Garajonay**, inscrit au patrimoine mondial, avec sa laurisylve et la **Laguna Grande**.
 - La **vallée d'Hermigua**, avec ses terrasses agricoles, et le village d'**Agulo**.
@@ -132,13 +132,13 @@ La Gomera se trouve à moins d'une heure de ferry de Los Cristianos et c'est l'�
 
 ## Comment ça se passe
 
-Vous êtes pris en charge dans l'un des **quelque 40 points du sud de Tenerife** (hôtels, appartements et arrêts de bus, dont ceux du bus gratuit de Siam Park) et conduit au **port de Los Cristianos**. Vous y embarquez sur le ferry **Fred. Olsen**, inclus dans le prix, à destination de San Sebastián de La Gomera. Il vous faut une **carte d'identité ou un passeport** : sans eux, l'embarquement peut vous être refusé.
+Vous êtes pris en charge dans l'un des **quelque 40 points du sud de Tenerife** (hôtels, appartements et arrêts de bus, dont ceux du bus gratuit de Siam Park) et conduit au **port de Los Cristianos**. Vous y embarquez sur le ferry **Fred. Olsen**, inclus dans le prix, à destination de San Sebastián de La Gomera. Il vous faut une **carte d'identité ou un passeport**: sans eux, l'embarquement peut vous être refusé.
 
-À La Gomera, un autocar climatisé vous attend. Il faut environ une heure de route jusqu'à la vallée d'Hermigua, en passant par La Palmita, puis un arrêt à **Agulo** pour le déjeuner : un repas canarien avec pain, mojo, eau et vin, avec option végétarienne. La **démonstration de silbo** a lieu pendant le déjeuner.
+À La Gomera, un autocar climatisé vous attend. Il faut environ une heure de route jusqu'à la vallée d'Hermigua, en passant par La Palmita, puis un arrêt à **Agulo** pour le déjeuner: un repas canarien avec pain, mojo, eau et vin, avec option végétarienne. La **démonstration de silbo** a lieu pendant le déjeuner.
 
 L'après-midi, vous montez à **Garajonay** et à la Laguna Grande, avec un arrêt photo au **Roque de Agando**, puis vous redescendez à San Sebastián pour un peu de temps libre avant le ferry du retour. L'ordre peut changer pour des raisons logistiques, météorologiques ou de fermeture de routes.
 
-Le guide parle **espagnol et anglais tous les jours** ; français et allemand seulement certains jours, selon le point de départ (sud ou Puerto de la Cruz).
+Le guide parle **espagnol et anglais tous les jours**; français et allemand seulement certains jours, selon le point de départ (sud ou Puerto de la Cruz).
 
 ## À qui je la recommande
 
@@ -148,6 +148,6 @@ Le guide parle **espagnol et anglais tous les jours** ; français et allemand se
 
 ## À qui je ne la recommande pas
 
-- Aux personnes à **mobilité réduite** : certains arrêts impliquent des montées raides.
+- Aux personnes à **mobilité réduite**: certains arrêts impliquent des montées raides.
 - À ceux qui ont le **mal de mer ou le mal des transports** sur les routes sinueuses.
-- À ceux qui veulent faire de la **vraie randonnée** à Garajonay : les arrêts sont courts.
+- À ceux qui veulent faire de la **vraie randonnée** à Garajonay: les arrêts sont courts.

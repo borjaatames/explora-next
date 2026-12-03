@@ -37,7 +37,7 @@ incluye:
 noIncluye:
 - Trasporto fino al punto d'incontro
 - Deposito di 100 € in contanti per quad (rimborsabile)
-- Foto e video (l'offerta su GYG è contraddittoria; verifica)
+- Foto e video (l'offerta su GetYourGuide è contraddittoria; verifica)
 puntoEncuentro:
   texto: Quad Riders Tenerife, accanto al distributore DISA di Chío (Guía de Isora).
   descripcionGuia: 'Cerca "Quad Riders Tenerife" sul navigatore. Non c''è trasferimento: devi arrivarci per conto tuo. Se aggiungi la moto d''acqua, quella parte si svolge al porto turistico di San Miguel, a circa 35 km, 30 minuti prima dell''orario prenotato.'

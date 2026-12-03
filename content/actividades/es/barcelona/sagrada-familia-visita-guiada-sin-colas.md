@@ -3,7 +3,7 @@ titulo: Visita guiada a la Sagrada Familia sin colas
 slug: sagrada-familia-visita-guiada-sin-colas
 ciudad: barcelona
 descripcion: Visita guiada de 1,5 h por el interior de la basílica de Gaudí con guía oficial y entrada sin colas. La opción
-  guiada mejor valorada del comparador.
+  guiada mejor valorada de nuestra selección.
 slugs:
   es: sagrada-familia-visita-guiada-sin-colas
   en: sagrada-familia-skip-the-line-guided-tour
@@ -19,7 +19,7 @@ urlReserva: https://www.getyourguide.es/barcelona-l45/barcelona-visita-y-ticket-
 cancelacionGratuita: true
 horasCancelacion: 24
 highlights:
-- 'La visita guiada mejor valorada del comparador: 4,8 sobre 5 con más de 13.500 reseñas'
+- 'La visita guiada mejor valorada de nuestra selección: 4,8 sobre 5 con más de 13.500 reseñas'
 - Guía oficial de turismo y entrada sin colas a la basílica
 - 'La opción guiada más asequible: desde 47 € por persona'
 - Recorrido de 1,5 h por las dos fachadas, el interior, la escuela y el museo
@@ -57,12 +57,12 @@ informacionImportante:
 accesibilidad: Accesible para personas en silla de ruedas.
 politicaCancelacion: Cancelación gratuita con reembolso íntegro si cancelas con 24 horas de antelación.
 preguntasFrecuentes:
-- pregunta: ¿Por qué es la visita guiada que sale por defecto en el comparador?
+- pregunta: ¿Por qué es la visita guiada que sale por defecto de nuestra selección?
   respuesta: 'Por la combinación de nota, volumen y precio: 4,8 sobre 5 con más de 13.500 reseñas, guía oficial de turismo
     y la tarifa guiada más baja de la página (desde 47 €). Es la opción equilibrada para una primera visita con explicación
     en directo.'
 - pregunta: ¿Incluye subir a las torres?
-  respuesta: No. La subida a una torre no entra en esta visita. Si quieres subir, revisa la opción «con torre» del comparador.
+  respuesta: No. La subida a una torre no entra en esta visita. Si quieres subir, revisa la opción «con torre» de nuestra selección.
 - pregunta: ¿En qué idiomas es la visita?
   respuesta: El guía oficial trabaja en varios idiomas, entre ellos español e inglés. Eliges el idioma al reservar; comprueba
     la disponibilidad en tu fecha.
@@ -85,7 +85,7 @@ opinionEditorial: 'Es la visita guiada que recomiendo por defecto. No por un arg
   La pega real es que es un grupo estándar, no reducido: en temporada alta puede ser numeroso, y el refuerzo de audio personal
   solo se reparte si sois más de 10. No incluye subir a las torres y el punto de encuentro —entre el Hard Rock y el KFC, en
   la parte de atrás de la basílica— es de los concurridos, así que llega con margen. Si quieres un grupo más pequeño o subir
-  a una torre, hay opciones específicas en el comparador; para todo lo demás, esta es la apuesta sólida.
+  a una torre, hay opciones específicas de nuestra selección; para todo lo demás, esta es la apuesta sólida.
 
   '
 categoria: visitasGuiadas

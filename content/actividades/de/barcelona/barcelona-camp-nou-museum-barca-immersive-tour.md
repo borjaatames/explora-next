@@ -66,7 +66,7 @@ informacionImportante:
   - Kinder unter 4 Jahren kommen kostenlos mit, brauchen aber ein Ticket (an der Kasse abholen)
   - 'Nicht erstattbar: Nach der Buchung keine Stornierung'
   - Robokeeper, Barça Virtual Dream und Digital Memory sind kostenpflichtige Extras, nur im Total Experience Pass (ca. 49 €) enthalten
-  - '**Offizieller Preis auf fcbarcelona.com: 28 €. Bei GYG: ca. 32 €**'
+  - '**Offizieller Preis auf fcbarcelona.com: 28 €. Bei GetYourGuide: ca. 32 €**'
 accesibilidad: 'Der Besuch ist vollständig rollstuhlgerecht: Der FC Barcelona gibt ausdrücklich an, dass er für Menschen mit eingeschränkter Mobilität angepasst ist. Aufzüge und Rampen im ganzen Museum und am Aussichtspunkt. Assistenzhunde erlaubt, andere Haustiere nicht. Kinder unter 4 Jahren frei.'
 politicaCancelacion: 'NICHT erstattbar. Nach der Buchung kann das Ticket weder storniert, erstattet noch umgebucht werden. Hinweis: Das Ticket gilt 1 Tag bis 4 Monate ab Kauf, du bist innerhalb dieses Zeitraums also flexibel, aber das konkrete Buchungsdatum kann nicht nachträglich verschoben werden.'
 preguntasFrecuentes:
@@ -83,7 +83,7 @@ variantes:
 opinionEditorial: 'Offizielles Ticket für das Museum des FC Barcelona während des Umbaus des Camp Nou (2022-2028): 12.092 Bewertungen mit 4,3/5, direkt vom FC Barcelona verkauft. Das Produkt ist ehrlich benannt: Es ist ein Museumsbesuch im Format «Barça Immersive Tour» (interaktive Ausstellungen, 360°-Raum, Aussichtspunkt auf die Baustelle), KEINE Stadiontour. Das wiederkehrende Lob gilt dem 360°-Raum Camp Nou Live (Nachbildung der Spieltagsstimmung mit Publikumsgeräuschen und Projektionen) und der emotionalen Wirkung des Museums, sogar auf Nicht-Fans. Die wiederkehrende Kritik ist erwartbar: «Ich dachte, ich sehe das Stadion von innen»; lies das Angebot vor der Buchung.
 
 
-  **Preisvergleich:** Die offizielle Website des FC Barcelona (fcbarcelona.com) verkauft das Basisticket für **28 €**. GetYourGuide verkauft es für ca. 32 € (ca. 35 $), 4 € mehr für den Plattformservice. Wenn du GYG nicht bevorzugst, buch direkt bei fcbarcelona.com und spar 4 €.
+  **Preisvergleich:** Die offizielle Website des FC Barcelona (fcbarcelona.com) verkauft das Basisticket für **28 €**. GetYourGuide verkauft es für ca. 32 € (ca. 35 $), 4 € mehr für den Plattformservice. Wenn du GetYourGuide nicht bevorzugst, buch direkt bei fcbarcelona.com und spar 4 €.
 
 
   Zwei praktische Hinweise: **(1)** Der Besuch ist vollständig rollstuhlgerecht (der FC Barcelona gibt das ausdrücklich an). **(2)** Der immersive 360°-Raum hat Lichtblitze und wird Besuchern mit Epilepsie oder Lichtempfindlichkeit NICHT empfohlen. Barça Virtual Dream, Robokeeper und Digital Memory sind kostenpflichtige Extras und NICHT im Basisticket enthalten; wenn du sie willst, buch den Total Experience Pass, der sie für ca. 49 € bündelt.

@@ -21,7 +21,7 @@ highlights:
 - Guía en directo en ES/EN/FR + audioguía opcional — 205 reseñas con 4,5/5 (5★ 72 %)
 - Entrada sin cola a la catedral gótica medieval
 - Terrazas con EXPERIENCIA VR — superposición de realidad virtual sobre el panorama de la ciudad
-- 'Operador: Tours For Today (también opera t949030 — operador local con reputación)'
+- 'Operador: Tours For Today (también opera Tour Privado con Acceso a las Terrazas (Sin Colas) — operador local con reputación)'
 - Cancelación gratuita hasta 24 h antes
 incluye:
 - Guía en directo (español, inglés o francés — se elige al reservar)
@@ -56,40 +56,40 @@ informacionImportante:
   noAptoPara:
   - Personas con movilidad reducida / usuarios de silla (las terrazas requieren escaleras)
   - Visitantes con epilepsia o fotosensibilidad (la VR implica transiciones visuales)
-  - Viajeros que quieran visita individual a su ritmo (reserva t428189 — esto es un tour GRUPAL)
+  - Viajeros que quieran visita individual a su ritmo (reserva Entrada (Visita Cultural, Libre) — esto es un tour GRUPAL)
   - Visitantes con mareo severo (la VR puede provocar molestias)
   aTenerEnCuenta:
   - Sin entrada individual — es un tour GRUPAL guiado, no puedes entrar solo
-  - 'Aviso: esto NO es la Sagrada Família (advertencia oficial de GYG — la confusión es habitual)'
+  - 'Aviso: esto NO es la Sagrada Família (advertencia oficial de GetYourGuide — la confusión es habitual)'
   - Alcohol, drogas y grupos de fiesta no están permitidos
   - Lugar activo de culto — viste con respeto, sin ruido
   - Cancelación gratuita hasta 24 h antes
   - La experiencia VR funciona mejor para adultos y niños 8+ (los más pequeños no la pillan)
   - Algunos reseñadores mencionan confusión con el punto de encuentro — lee el voucher con atención
-accesibilidad: NO apto para usuarios de silla de ruedas ni personas con movilidad reducida significativa — el acceso a la terraza requiere subir escaleras y la VR implica moverse por las terrazas con auriculares puestos. GetYourGuide lo afirma explícitamente. Si la movilidad es una limitación, reserva t428189 (Entrada Catedral) para la visita de planta solamente.
+accesibilidad: NO apto para usuarios de silla de ruedas ni personas con movilidad reducida significativa — el acceso a la terraza requiere subir escaleras y la VR implica moverse por las terrazas con auriculares puestos. GetYourGuide lo afirma explícitamente. Si la movilidad es una limitación, reserva Entrada (Visita Cultural, Libre) (Entrada Catedral) para la visita de planta solamente.
 politicaCancelacion: 'Cancelación GRATUITA hasta 24 h antes del inicio — reembolso completo. Dentro de las 24 h: sin reembolsos. Al ser tour grupal, el operador no puede mover fácilmente reservas individuales a grupos distintos — comprométete solo si estás seguro de la fecha.'
 preguntasFrecuentes:
 - pregunta: ¿En qué consiste exactamente la «Experiencia VR»?
   respuesta: 'En la terraza te ponen unos auriculares de realidad virtual que superponen escenas históricas y zonas medievales no accesibles sobre el panorama actual de la ciudad que estás viendo. El sentimiento recurrente en reseñas es positivo: «mejor de lo que esperaba», «la VR de la arquitectura de la catedral fue mucho mejor de lo que esperaba, y las vistas espectaculares». Duración de la VR ~5-10 minutos dentro del tour total de 75-90 min. NO recomendado para visitantes con epilepsia, fotosensibilidad o mareo severo — la VR puede provocar molestias.'
-- pregunta: ¿Cuál es la diferencia con el tour privado con terrazas (t949030)?
-  respuesta: 'Formato: t638978 es tour GRUPAL regular con guía en directo Y experiencia de realidad virtual en la terraza. t949030 es PRIVADO o grupo reducido con guía en directo pero SIN VR. Mismo precio (~32 €). Elige t638978 si te atrae la VR (a niños y adultos tecno-curiosos les suele encantar) y no te importa compartir el tour con desconocidos. Elige t949030 si quieres intimidad/personalización o eres familia pequeña/pareja.'
+- pregunta: ¿Cuál es la diferencia con el tour privado con terrazas (Tour Privado con Acceso a las Terrazas (Sin Colas))?
+  respuesta: 'Formato: Tour Guiado con Realidad Virtual en la Terraza es tour GRUPAL regular con guía en directo Y experiencia de realidad virtual en la terraza. Tour Privado con Acceso a las Terrazas (Sin Colas) es PRIVADO o grupo reducido con guía en directo pero SIN VR. Mismo precio (~32 €). Elige Tour Guiado con Realidad Virtual en la Terraza si te atrae la VR (a niños y adultos tecno-curiosos les suele encantar) y no te importa compartir el tour con desconocidos. Elige Tour Privado con Acceso a las Terrazas (Sin Colas) si quieres intimidad/personalización o eres familia pequeña/pareja.'
 - pregunta: ¿Puedo hacer este tour con niños?
-  respuesta: Sí — no hay edad mínima y el operador acepta menores. Dicho esto, la VR cuaja mejor con niños 8+ (los más pequeños no captan del todo la superposición histórica). La duración de 75-90 min también puede hacerse pesada para niños <6 — suelen perder el foco en el claustro y las capillas. Si llevas bebés, valora t428189 (entrada básica) para una visita más rápida a su ritmo. Si llevas niños 8-14, la VR suele convertirse en lo mejor de su viaje a Barcelona.
+  respuesta: Sí — no hay edad mínima y el operador acepta menores. Dicho esto, la VR cuaja mejor con niños 8+ (los más pequeños no captan del todo la superposición histórica). La duración de 75-90 min también puede hacerse pesada para niños <6 — suelen perder el foco en el claustro y las capillas. Si llevas bebés, valora Entrada (Visita Cultural, Libre) (entrada básica) para una visita más rápida a su ritmo. Si llevas niños 8-14, la VR suele convertirse en lo mejor de su viaje a Barcelona.
 - pregunta: ¿En qué idioma habla el guía?
-  respuesta: Español, inglés o francés — eliges al reservar. Las mismas opciones aplican a la audioguía opcional. NO hay guía en directo en otros idiomas en este producto. Si tu idioma no está cubierto, considera t949030 (Tour Privado con Terrazas) que también ofrece ES/EN/FR, O reserva t428189 (entrada básica) y usa una app de terceros en tu móvil para la narrativa en el idioma que prefieras.
+  respuesta: Español, inglés o francés — eliges al reservar. Las mismas opciones aplican a la audioguía opcional. NO hay guía en directo en otros idiomas en este producto. Si tu idioma no está cubierto, considera Tour Privado con Acceso a las Terrazas (Sin Colas) (Tour Privado con Terrazas) que también ofrece ES/EN/FR, O reserva Entrada (Visita Cultural, Libre) (entrada básica) y usa una app de terceros en tu móvil para la narrativa en el idioma que prefieras.
 variantes:
 - catedral-de-barcelona-entrada
 - catedral-de-barcelona-tour-privado-con-acceso-terrazas
-opinionEditorial: 'La versión «tecnológica» del producto Catedral de Barcelona — 205 reseñas con 4,5/5 (5★ 72 %), vendida por GetYourGuide y operada por Tours For Today (el mismo operador local detrás de t949030). Lo que la diferencia de t949030 es la experiencia de realidad virtual en la terraza, donde te pones unos auriculares que superponen escenas históricas sobre el panorama de la ciudad que estás viendo en directo. El sentimiento positivo recurrente se centra en la VR ("mejor de lo que esperaba", "mucho mejor de lo que esperaba"), el conocimiento del guía sobre arquitectura e historia de la catedral, y las vistas desde la terraza. La queja recurrente es la coordinación del punto de encuentro — "más claridad en el punto de encuentro evitaría empezar tarde y perder la entrada" — así que lee el voucher con atención.
+opinionEditorial: 'La versión «tecnológica» del producto Catedral de Barcelona — 205 reseñas con 4,5/5 (5★ 72 %), vendida por GetYourGuide y operada por Tours For Today (el mismo operador local detrás de Tour Privado con Acceso a las Terrazas (Sin Colas)). Lo que la diferencia de Tour Privado con Acceso a las Terrazas (Sin Colas) es la experiencia de realidad virtual en la terraza, donde te pones unos auriculares que superponen escenas históricas sobre el panorama de la ciudad que estás viendo en directo. Las reseñas destacan sobre todo la VR ("mejor de lo que esperaba", "mucho mejor de lo que esperaba"), el conocimiento del guía sobre arquitectura e historia de la catedral, y las vistas desde la terraza. La queja recurrente es la coordinación del punto de encuentro — "más claridad en el punto de encuentro evitaría empezar tarde y perder la entrada" — así que lee el voucher con atención.
 
 
   **Comparación de precios:** la web oficial de la Catedral (`catedralbcn.org`) vende la entrada cultural estándar a **16 €** pero NO ofrece VR, tours guiados ni terrazas como producto combinado. GetYourGuide combina los cuatro (entrada + terrazas + guía en directo + VR) a ~32 € (~$34) — la VR es valor añadido real sobre la entrada básica, y el precio es justo para el formato. La comparación directa en la catedral no es posible.
 
 
-  Dos notas operativas: **(1)** es un tour GRUPAL guiado — no se entregan entradas individuales. No puedes entrar solo ni separarte del grupo. Si quieres libertad, reserva t428189. **(2)** la VR NO se recomienda a visitantes con epilepsia, fotosensibilidad o mareo severo — GetYourGuide no lo lista en sus avisos, pero el formato implica transiciones visuales que pueden provocar molestias.
+  Dos notas operativas: **(1)** es un tour GRUPAL guiado — no se entregan entradas individuales. No puedes entrar solo ni separarte del grupo. Si quieres libertad, reserva Entrada (Visita Cultural, Libre). **(2)** la VR NO se recomienda a visitantes con epilepsia, fotosensibilidad o mareo severo — GetYourGuide no lo lista en sus avisos, pero el formato implica transiciones visuales que pueden provocar molestias.
 
 
-  Para quién es: familias con niños 8-14 (la VR suele ser lo mejor del viaje), adultos tecno-curiosos, viajeros que quieran «algo más que un tour» de la catedral, aficionados a la reconstrucción histórica (la VR muestra zonas medievales no accesibles) y cualquiera que quiera la terraza con contexto añadido. Para quién NO: usuarios de silla de ruedas (las terrazas requieren escaleras), viajeros que solo quieran visita libre a su ritmo (es un tour grupal), visitantes con epilepsia/fotosensibilidad (la VR puede provocarles molestias), y parejas que busquen intimidad (reserva t949030 para formato privado en su lugar)."
+  Para quién es: familias con niños 8-14 (la VR suele ser lo mejor del viaje), adultos tecno-curiosos, viajeros que quieran «algo más que un tour» de la catedral, aficionados a la reconstrucción histórica (la VR muestra zonas medievales no accesibles) y cualquiera que quiera la terraza con contexto añadido. Para quién NO: usuarios de silla de ruedas (las terrazas requieren escaleras), viajeros que solo quieran visita libre a su ritmo (es un tour grupal), visitantes con epilepsia/fotosensibilidad (la VR puede provocarles molestias), y parejas que busquen intimidad (reserva Tour Privado con Acceso a las Terrazas (Sin Colas) para formato privado en su lugar)."
 
   '
 atraccionesRelacionadas:
@@ -166,6 +166,6 @@ Un tour grupal con guía en directo por la catedral gótica de Barcelona combina
 
 - Usuarios de silla de ruedas y personas con movilidad reducida (las terrazas requieren escaleras).
 - Visitantes con epilepsia, fotosensibilidad o mareo severo (la VR puede provocarles molestias).
-- Viajeros que quieran visita libre a su ritmo (esto es tour grupal — reserva t428189).
-- Parejas que busquen intimidad (reserva t949030 para formato privado o grupo reducido).
+- Viajeros que quieran visita libre a su ritmo (esto es tour grupal — reserva [Entrada (Visita Cultural, Libre)](/ciudades/barcelona/actividades/catedral-de-barcelona-entrada)).
+- Parejas que busquen intimidad (reserva [Tour Privado con Acceso a las Terrazas (Sin Colas)](/ciudades/barcelona/actividades/catedral-de-barcelona-tour-privado-con-acceso-terrazas) para formato privado o grupo reducido).
 - Niños menores de 6 (el tour de 75-90 min y la VR pueden no engancharles).

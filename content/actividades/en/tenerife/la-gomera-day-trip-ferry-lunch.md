@@ -2,7 +2,7 @@
 titulo: 'From Tenerife: La Gomera day trip with ferry and lunch'
 slug: la-gomera-day-trip-ferry-lunch
 ciudad: tenerife
-descripcion: Full day on La Gomera with ferry from Los Cristianos, official guide, Garajonay, Hermigua, Roque de Agando, a Canarian lunch and silbo whistling. 4.3/5 on GYG.
+descripcion: Full day on La Gomera with ferry from Los Cristianos, official guide, Garajonay, Hermigua, Roque de Agando, a Canarian lunch and silbo whistling. 4.3/5 on GetYourGuide.
 slugs:
   es: excursion-la-gomera-ferri-almuerzo
   en: la-gomera-day-trip-ferry-lunch

@@ -2,7 +2,7 @@
 titulo: 'Desde Tenerife: excursión a La Gomera con ferri y almuerzo'
 slug: excursion-la-gomera-ferri-almuerzo
 ciudad: tenerife
-descripcion: Día completo en La Gomera con ferri desde Los Cristianos, guía oficial, Garajonay, Hermigua, Roque de Agando, almuerzo canario y silbo gomero. 4,3/5 en GYG.
+descripcion: Día completo en La Gomera con ferri desde Los Cristianos, guía oficial, Garajonay, Hermigua, Roque de Agando, almuerzo canario y silbo gomero. 4,3/5 en GetYourGuide.
 slugs:
   es: excursion-la-gomera-ferri-almuerzo
   en: la-gomera-day-trip-ferry-lunch

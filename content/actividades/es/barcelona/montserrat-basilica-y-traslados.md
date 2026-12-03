@@ -2,7 +2,7 @@
 titulo: Montserrat con traslados y entrada a la basílica desde Barcelona
 slug: montserrat-basilica-y-traslados
 ciudad: barcelona
-descripcion: Excursión de 6 horas con bus de ida y vuelta desde Barcelona, tour guiado del monasterio y entrada a la basílica + 3 horas de tiempo libre. La opción más asequible del comparador.
+descripcion: Excursión de 6 horas con bus de ida y vuelta desde Barcelona, tour guiado del monasterio y entrada a la basílica + 3 horas de tiempo libre. La opción más asequible de nuestra selección.
 slugs:
   es: montserrat-basilica-y-traslados
   en: montserrat-basilica-and-transfers
@@ -23,7 +23,7 @@ highlights:
 - Tour guiado del nivel del monasterio (1 hora) con guía local profesional
 - Entrada incluida a la basílica de Montserrat
 - 3 horas de tiempo libre para senderismo, museo o el bufé con vistas
-- Opción más asequible del comparador a 41 €
+- Opción más asequible de nuestra selección a 41 €
 incluye:
 - Transporte de ida y vuelta en autobús o minibús
 - Guía local profesional
@@ -77,7 +77,7 @@ variantes:
 - montserrat-dia-completo-con-audioguia
 - montserrat-medio-dia-grupo-pequeno
 - montserrat-teleferico-y-caminata-grupo-pequeno
-opinionEditorial: 'La opción más barata del comparador (41 € con oferta) y la más limpia: sin extras, sin cremallera, solo bus + monasterio + basílica + 3 horas para ti. Para quien quiere ver Montserrat con presupuesto ajustado y aprovechar el tiempo libre a su manera, es difícil hacer mejor por ese precio.
+opinionEditorial: 'La opción más barata de nuestra selección (41 € con oferta) y la más limpia: sin extras, sin cremallera, solo bus + monasterio + basílica + 3 horas para ti. Para quien quiere ver Montserrat con presupuesto ajustado y aprovechar el tiempo libre a su manera, es difícil hacer mejor por ese precio.
 
 
   Lo que conviene tener claro: NO incluye la Moreneta (la Virgen Negra), que es lo que mucha gente espera. Si quieres tocarla, reserva una variante que la incluya explícitamente o compra la entrada por separado en el sitio (suele agotarse). Y las 3 horas libres son un arma de doble filo: si vas con plan claro (ruta concreta, funicular, museo) es ideal; si vas a improvisar, puedes quedarte sin saber qué hacer.
@@ -113,7 +113,7 @@ fecha_actualizacion: '2026-10-25'
 
 ## Qué vas a ver
 
-Esta excursión cubre Montserrat con el formato más simple del comparador: bus desde Barcelona, tour guiado del nivel del monasterio, entrada a la basílica y 3 horas para que decidas tú qué hacer. Sin tren cremallera, sin bodega, sin extras opcionales — solo el monasterio y mucho tiempo libre por 41 €.
+Esta excursión cubre Montserrat con el formato más simple de nuestra selección: bus desde Barcelona, tour guiado del nivel del monasterio, entrada a la basílica y 3 horas para que decidas tú qué hacer. Sin tren cremallera, sin bodega, sin extras opcionales — solo el monasterio y mucho tiempo libre por 41 €.
 
 - **Tour guiado del nivel del monasterio (1 hora):** el guía oficial te lleva por el complejo, te cuenta la historia y termina entrando a la basílica.
 - **Basílica de Montserrat (entrada incluida):** el interior de la iglesia, con su arquitectura gótica y renacentista, vidrieras y arte sacro.

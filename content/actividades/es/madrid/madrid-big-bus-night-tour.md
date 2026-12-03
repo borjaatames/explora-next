@@ -56,7 +56,7 @@ informacionImportante:
   - El bus es ruidoso por el tráfico — algunas reseñas se quejan de que cuesta oír al guía
   - Pícate al lado izquierdo del bus si quieres mejor visibilidad
   - Algunos buses tienen barras en el techo que arruinan fotos desde arriba — depende del bus que te toque
-  - «Likely to sell out» — reserva con antelación en temporada alta
+  - suele agotarse — reserva con antelación en temporada alta
 accesibilidad: El operador marca el producto como accesible en silla de ruedas. Confirma al embarcar — no todos los buses tienen la misma configuración.
 politicaCancelacion: Cancelación gratuita hasta 24 horas antes con reembolso íntegro. También disponible la opción «Reserva ahora y paga después».
 preguntasFrecuentes:

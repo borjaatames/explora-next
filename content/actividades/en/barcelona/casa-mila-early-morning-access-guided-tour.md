@@ -63,7 +63,7 @@ informacionImportante:
   - 'Restricted areas included: mezzanine, rear courtyard, period lift, parts not visited on standard tours'
   - Free 24-hour cancellation — flexible if plans change
   - 'Best for: dedicated Gaudí fans, photographers, light-sleepers who already wake early'
-accesibilidad: The operator marks this tour as NOT specifically wheelchair-accessible. Casa Milà has lifts and is generally accessible, but the early-morning format with restricted-area access may include areas with stairs that are NOT covered by the standard accessibility route. If accessibility matters, book the standard audio ticket (t913286 — confirmed wheelchair accessible) instead.
+accesibilidad: The operator marks this tour as NOT specifically wheelchair-accessible. Casa Milà has lifts and is generally accessible, but the early-morning format with restricted-area access may include areas with stairs that are NOT covered by the standard accessibility route. If accessibility matters, book the standard audio ticket ( — confirmed wheelchair accessible) instead.
 politicaCancelacion: Free cancellation up to 24 hours before for a full refund. «Reserve now & pay later» option also available — book your slot without paying, settle anytime before the deadline.
 preguntasFrecuentes:
 - pregunta: Why pay €39,50-40 vs €25 for the standard audio ticket?
@@ -73,12 +73,12 @@ preguntasFrecuentes:
 - pregunta: How early is «early»?
   respuesta: Typically 8:30-9:00 AM start, depending on season. Casa Milà's standard opening is 9:00 AM (sometimes 10:00 in winter), so the tour finishes around 10:00-10:30 AM. Reviewers consistently cite the «no crowds» factor as the differentiator. If you have jet lag from the Americas, the tour fits naturally with your sleep cycle (you'd be awake at 5-6 AM anyway).
 - pregunta: Why is this only in English and Chinese?
-  respuesta: GetYourGuide Originals — their proprietary product line — staffs guides for specific markets. The English version is the volume leader; Chinese (Mandarin) covers East Asian tourists who form a major Casa Milà visitor segment. Spanish is NOT offered here. If you need Spanish, the standard audio ticket (t913286) has Spanish audio guide; live Spanish narration requires another operator (the 3 Casas Gaudí combo by The Touring Pandas, but that's a 3-hour combo, not Casa Milà-only).
+  respuesta: GetYourGuide Originals — their proprietary product line — staffs guides for specific markets. The English version is the volume leader; Chinese (Mandarin) covers East Asian tourists who form a major Casa Milà visitor segment. Spanish is NOT offered here. If you need Spanish, the standard audio ticket has Spanish audio guide; live Spanish narration requires another operator (the 3 Casas Gaudí combo by The Touring Pandas, but that's a 3-hour combo, not Casa Milà-only).
 variantes:
 - casa-mila-la-pedrera-audio-ticket
 - casa-mila-night-experience-cava
 - casa-batllo-entry-with-audioguide
-opinionEditorial: 'GetYourGuide''s «Originals» product line for Casa Milà — small-group guided tour with pre-opening access. 220 reviews at 4.8/5 (top rated) is one of the highest scores in the GYG Casa Milà catalogue. The pitch is targeted and clean: instead of competing on price (€43 vs €27 standard audio), this product targets the dedicated minority who specifically value (a) no crowds in the building, (b) live narration with someone they can ask questions, and (c) access to restricted areas. GetYourGuide notes that 90% of English-speaking travellers gave it a perfect score — a meaningful signal that the product delivers on its premium pitch.
+opinionEditorial: 'GetYourGuide''s «Originals» product line for Casa Milà — small-group guided tour with pre-opening access. 220 reviews at 4.8/5 (top rated) is one of the highest scores in the GetYourGuide Casa Milà catalogue. The pitch is targeted and clean: instead of competing on price (€43 vs €27 standard audio), this product targets the dedicated minority who specifically value (a) no crowds in the building, (b) live narration with someone they can ask questions, and (c) access to restricted areas. GetYourGuide notes that 90% of English-speaking travellers gave it a perfect score — a meaningful signal that the product delivers on its premium pitch.
 
 
   Two operational notes: **(1)** the tour is English/Chinese only — NOT Spanish. If you need Spanish narration, this product isn''t for you. **(2)** the early start (8:30-9:00 AM) is the entire point — late risers or anyone arriving same morning from out-of-town won''t get the value. Reviews repeatedly cite specific guides by name (Uma, Una, Gemma, Julia) suggesting consistent quality across the operator''s roster. The «exclusive access to areas not visited on standard guided tours» is the most-cited differentiator.
@@ -159,7 +159,7 @@ Small-group guided tour of Casa Milà BEFORE the building opens to the public. 1
 
 ## Who I would NOT recommend it to
 
-- Spanish-only speakers (book t913286 audio ticket with Spanish narration).
+- Spanish-only speakers (book audio ticket with Spanish narration).
 - Budget travellers (the standard audio ticket at €25 is much more value).
 - Wheelchair users (operator doesn't confirm accessibility for this format).
 - Late risers (the value vanishes if you can't make the 8:30 AM start).

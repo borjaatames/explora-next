@@ -2,7 +2,7 @@
 titulo: 'Ab Teneriffa: Tagesausflug nach La Gomera mit Fähre und Mittagessen'
 slug: la-gomera-tagesausflug-faehre-mittagessen
 ciudad: tenerife
-descripcion: Ganzer Tag auf La Gomera mit Fähre ab Los Cristianos, offiziellem Guide, Garajonay, Hermigua, Roque de Agando, kanarischem Mittagessen und Silbo-Pfeifsprache. 4,3/5 bei GYG.
+descripcion: Ganzer Tag auf La Gomera mit Fähre ab Los Cristianos, offiziellem Guide, Garajonay, Hermigua, Roque de Agando, kanarischem Mittagessen und Silbo-Pfeifsprache. 4,3/5 bei GetYourGuide.
 slugs:
   es: excursion-la-gomera-ferri-almuerzo
   en: la-gomera-day-trip-ferry-lunch

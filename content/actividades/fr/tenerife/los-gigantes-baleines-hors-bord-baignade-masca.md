@@ -1,5 +1,5 @@
 ---
-titulo: 'Los Gigantes : baleines en hors-bord et baignade à Masca'
+titulo: 'Los Gigantes: baleines en hors-bord et baignade à Masca'
 slug: los-gigantes-baleines-hors-bord-baignade-masca
 ciudad: tenerife
 descripcion: Deux heures en hors-bord depuis le port de Los Gigantes à la recherche de globicéphales et de dauphins, au pied des falaises, avec baignade dans la baie de Masca. Note de 4,7/5.
@@ -22,13 +22,13 @@ urlReserva: https://www.getyourguide.com/en-us/activity-t819446/?partner_id=C71N
 cancelacionGratuita: true
 reservaSinPagar: true
 horasCancelacion: 24
-avisoReserva: "Le guide parle anglais et espagnol : il n'y a pas d'explications en français."
+avisoReserva: "Le guide parle anglais et espagnol: il n'y a pas d'explications en français."
 highlights:
 - Globicéphales ou dauphins dans leur habitat
 - Navigation au ras des falaises de Los Gigantes
 - Arrêt baignade dans la baie de Masca
 - Une boisson fraîche pendant la baignade
-- "Bateau rapide : vous atteignez plus vite la zone d'observation"
+- "Bateau rapide: vous atteignez plus vite la zone d'observation"
 incluye:
 - Observation des baleines ou des dauphins
 - Arrêt baignade et snorkeling
@@ -57,21 +57,21 @@ informacionImportante:
   noAptoPara:
   - Ceux qui supportent mal les mouvements d'un bateau rapide
   aTenerEnCuenta:
-  - "La fiche GYG se contredit sur l'équipement de snorkeling et la prise en charge : vérifiez auprès de l'opérateur"
+  - "La fiche GetYourGuide se contredit sur l'équipement de snorkeling et la prise en charge: vérifiez auprès de l'opérateur"
   - Interdit de fumer (vapoter compris), alcool, drogues et enceintes interdits
   - L'itinéraire peut changer selon la mer
-accesibilidad: GetYourGuide l'indique comme accessible en fauteuil roulant ; comme il s'agit d'un hors-bord, vérifiez auprès de l'opérateur avant de réserver.
+accesibilidad: GetYourGuide l'indique comme accessible en fauteuil roulant; comme il s'agit d'un hors-bord, vérifiez auprès de l'opérateur avant de réserver.
 politicaCancelacion: Annulation gratuite jusqu'à 24 heures avant, avec remboursement intégral.
 preguntasFrecuentes:
 - pregunta: Combien de temps passe-t-on avec les baleines ?
-  respuesta: L'itinéraire de GYG indique environ 15 minutes d'observation après 30 minutes de trajet ; le reste, c'est la navigation le long des falaises et l'arrêt à Masca.
+  respuesta: L'itinéraire de GetYourGuide indique environ 15 minutes d'observation après 30 minutes de trajet; le reste, c'est la navigation le long des falaises et l'arrêt à Masca.
 - pregunta: Peut-on se baigner ?
   respuesta: Oui, il y a un arrêt d'environ 15 minutes dans la baie de Masca pour nager ou faire du snorkeling, avec une boisson incluse.
 - pregunta: Faut-il apporter son équipement de snorkeling ?
   respuesta: La description demande d'apporter le vôtre, même si la liste des inclusions le mentionne. Apportez-le si vous le pouvez.
 - pregunta: La prise en charge est-elle incluse ?
-  respuesta: GYG l'indique comme incluse mais ne donne ni points ni horaires de prise en charge. Prévoyez de vous rendre au port de Los Gigantes par vos propres moyens.
-opinionEditorial: "Si vous logez à Los Gigantes, Puerto de Santiago ou Playa de la Arena, c'est le moyen le plus direct de voir des cétacés et, au passage, les falaises vues d'en bas, là où elles impressionnent vraiment. Le hors-bord est rapide et secoue : il ne convient ni aux personnes sujettes au mal de mer ni à ceux qui recherchent l'observation tranquille d'un grand bateau."
+  respuesta: GetYourGuide l'indique comme incluse mais ne donne ni points ni horaires de prise en charge. Prévoyez de vous rendre au port de Los Gigantes par vos propres moyens.
+opinionEditorial: "Si vous logez à Los Gigantes, Puerto de Santiago ou Playa de la Arena, c'est le moyen le plus direct de voir des cétacés et, au passage, les falaises vues d'en bas, là où elles impressionnent vraiment. Le hors-bord est rapide et secoue: il ne convient ni aux personnes sujettes au mal de mer ni à ceux qui recherchent l'observation tranquille d'un grand bateau."
 guiasRelacionadas:
 - observation-des-baleines-a-tenerife
 - que-voir-a-tenerife
@@ -126,18 +126,18 @@ Vous vous enregistrez au bureau de **Marítima Acantilados** (ou Nashira Uno) au
 
 Il met ensuite le cap sur la **baie de Masca**, encore 30 minutes le long des falaises, et s'arrête environ 15 minutes pour la baignade, les photos ou le snorkeling. Pendant l'arrêt, vous recevez une **boisson fraîche** (eau, soda ou bière). Le retour au port longe la paroi de Los Gigantes, avec du temps pour les photos.
 
-Une remarque pratique : la fiche GetYourGuide indique que l'**équipement de snorkeling** et la **prise en charge** sont inclus, mais la description demande d'apporter votre matériel et ne donne aucun point de prise en charge. Apportez masque et tuba et prévoyez de vous rendre au port par vos propres moyens.
+Une remarque pratique: la fiche GetYourGuide indique que l'**équipement de snorkeling** et la **prise en charge** sont inclus, mais la description demande d'apporter votre matériel et ne donne aucun point de prise en charge. Apportez masque et tuba et prévoyez de vous rendre au port par vos propres moyens.
 
 À bord, il est interdit de fumer ou de vapoter, d'apporter son propre alcool et de mettre de la musique sur une enceinte.
 
 ## À qui je la recommande
 
-- À ceux qui logent à **Los Gigantes, Puerto de Santiago ou Playa de la Arena** : vous pouvez y aller à pied.
+- À ceux qui logent à **Los Gigantes, Puerto de Santiago ou Playa de la Arena**: vous pouvez y aller à pied.
 - À ceux qui veulent **baleines et baignade** en une seule sortie sans sacrifier une demi-journée.
 - À ceux qui veulent la **photo classique des falaises** depuis la mer.
 
 ## À qui je ne la recommande pas
 
-- À ceux qui ont **le mal de mer** : un hors-bord bouge bien plus qu'un catamaran.
-- À ceux qui veulent **beaucoup de temps avec les animaux** : c'est environ 15 minutes.
-- À ceux qui logent dans le **sud touristique** sans voiture : il existe des sorties depuis Los Cristianos et Puerto Colón.
+- À ceux qui ont **le mal de mer**: un hors-bord bouge bien plus qu'un catamaran.
+- À ceux qui veulent **beaucoup de temps avec les animaux**: c'est environ 15 minutes.
+- À ceux qui logent dans le **sud touristique** sans voiture: il existe des sorties depuis Los Cristianos et Puerto Colón.

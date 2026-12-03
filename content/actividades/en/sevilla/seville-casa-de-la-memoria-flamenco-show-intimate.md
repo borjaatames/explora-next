@@ -2,7 +2,7 @@
 titulo: 'Seville: Casa de la Memoria — Intimate Flamenco Show (Top Rated 4.8 · 13,526 Reviews)'
 slug: seville-casa-de-la-memoria-flamenco-show-intimate
 ciudad: sevilla
-descripcion: 1-hour flamenco show at Casa de la Memoria in Seville — traditional Andalusian patio with only 2 rows of seats for maximum INTIMATE experience. 13,526 reviews at 4.8/5. «Likely to sell out». Sessions at 7:30 and 9 PM. From €24. Different internationally acclaimed artists each night.
+descripcion: 1-hour flamenco show at Casa de la Memoria in Seville — traditional Andalusian patio with only 2 rows of seats for maximum INTIMATE experience. 13,526 reviews at 4.8/5. Often sells out. Sessions at 7:30 and 9 PM. From €24. Different internationally acclaimed artists each night.
 slugs:
   es: casa-de-la-memoria-flamenco-show-intimo-sevilla
   en: seville-casa-de-la-memoria-flamenco-show-intimate
@@ -28,7 +28,7 @@ highlights:
 - Internationally acclaimed artists — the ensemble changes every night (3 dancers + 2 singers + guitarist)
 - Daily sessions at 7:30 and 9 PM (1 hour each)
 - Calle Cuna 6 — heart of Seville's historic center
-- «Likely to sell out» — book in advance (especially July-August and weekends)
+- Often sells out — book in advance (especially July-August and weekends)
 - FREE cancellation up to 24h before
 incluye:
 - 1-hour live flamenco show
@@ -64,7 +64,7 @@ informacionImportante:
   - '**Capacity limited to ~30-50 seats** in 2 rows around the stage — that''s the key difference vs. large theaters'
   - Seats are NOT numbered — first come first chooses (the FRONT ROW offers the most intimate experience, worth arriving 20 min early)
   - 'Daily sessions: 7:30 and 9 PM (1 hour each) — verify availability when booking'
-  - '**«Likely to sell out»** — book in advance, especially July-August and weekends'
+  - '**Often sells out** — book in advance, especially July-August and weekends'
   - Photos and video allowed in many cases (no flash) — verify rules at the start of the show
   - 16th-century historic building — the Andalusian patio is part of the experience
   - 'Artists change every night — typical ensemble: 3 dancers + 2 singers + 1 guitarist'

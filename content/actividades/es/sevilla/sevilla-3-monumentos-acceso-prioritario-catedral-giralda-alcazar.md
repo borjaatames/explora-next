@@ -81,8 +81,8 @@ preguntasFrecuentes:
   respuesta: '**14.120 reseñas con 4,8/5** lo convierten en el producto turístico más booked de Sevilla en GetYourGuide. La fórmula del éxito: (1) cubre los 3 monumentos UNESCO en un solo tour — los visitantes con tiempo limitado (cruceristas, escapadas de 2 días) no tienen que organizar 3 reservas separadas. (2) Acceso prioritario en los 3 sitios (en alta temporada vale 60-90 min × 2 sitios = 2-3 horas ahorradas). (3) 5 idiomas (ES, EN, IT, FR, PT) cubren prácticamente todos los visitantes internacionales. (4) Cancelación 48h (más generosa que el 24h estándar). El precio €62 sale rentable: equivale a Catedral por libre (€15) + Alcázar guiado (€39) = €54 + el plus del combo coordinado.'
 - pregunta: ¿Cuánto tiempo se pasa en cada monumento?
   respuesta: 'Distribución típica del tour de 2,5-3 horas: **Catedral + Giralda:** ~75-90 min (45 min catedral guiada + 25-30 min subida y bajada de la Giralda + 10 min Patio de los Naranjos). **Traslado a pie Catedral → Alcázar:** ~5 min (están a 3 min andando vía Plaza del Triunfo). **Real Alcázar:** ~75-90 min (guía cubre Palacio Mudéjar + Patio Doncellas + Cuartos Reales + Palacio Gótico + parte de jardines). Total: ~165 min sin descansos largos. RITMO ÁGIL — no es un tour de detenerse 30 min frente a cada cuadro. Para profundidad detallada por separado, mejor reservar tours individuales.'
-- pregunta: ¿Cuál es la diferencia con el tour de 3,5h `sevilla-catedral-giralda-alcazar-tour-guiado-3-5h` (t89805)?
-  respuesta: '**Este (t800561, top vendido):** 2,5-3h, acceso prioritario, 5 idiomas (ES/EN/IT/FR/PT), 14.120 reseñas 4,8/5, cancelación 48h, €62. RITMO ÁGIL pero compacto. **El de 3,5h (t89805):** 3,5h, skip-the-line, 4 idiomas (ES/EN/IT/FR), 2.085 reseñas 4,5/5, cancelación 24h con 50% refund, €76. Incluye PHOTO STOP + tiempo libre en Alcázar de 1h al final. Ritmo más relajado. **Recomendación:** si quieres máxima eficiencia y cancelación flexible, t800561 (este). Si quieres tiempo libre estructurado en el Alcázar al final y portugués no te importa, t89805.'
+- pregunta: ¿Cuál es la diferencia con el tour de 3,5h `sevilla-catedral-giralda-alcazar-tour-guiado-3-5h` (Catedral, Giralda y Alcázar — Tour Guiado 3,5 Horas con Tiempo Libre en Jardines)?
+  respuesta: '**Este (3 Monumentos UNESCO con Acceso Prioritario (Catedral, Giralda y Alcázar) — Top Vendido):** 2,5-3h, acceso prioritario, 5 idiomas (ES/EN/IT/FR/PT), 14.120 reseñas 4,8/5, cancelación 48h, €62. RITMO ÁGIL pero compacto. **El de 3,5h (Catedral, Giralda y Alcázar — Tour Guiado 3,5 Horas con Tiempo Libre en Jardines):** 3,5h, skip-the-line, 4 idiomas (ES/EN/IT/FR), 2.085 reseñas 4,5/5, cancelación 24h con 50% refund, €76. Incluye PHOTO STOP + tiempo libre en Alcázar de 1h al final. Ritmo más relajado. **Recomendación:** si quieres máxima eficiencia y cancelación flexible, 3 Monumentos UNESCO con Acceso Prioritario (Catedral, Giralda y Alcázar) — Top Vendido (este). Si quieres tiempo libre estructurado en el Alcázar al final y portugués no te importa, Catedral, Giralda y Alcázar — Tour Guiado 3,5 Horas con Tiempo Libre en Jardines.'
 - pregunta: ¿Puedo cambiar el idioma una vez reservado?
   respuesta: Sí, pero sujeto a disponibilidad. Si reservaste en español y prefieres cambiar a inglés (o viceversa), contacta a Crown Tours via la app o email del operador con 48h+ de antelación. En el día, los grupos están organizados por idioma y no es flexible cambiar. Verifica el idioma al reservar para evitar este problema.
 - pregunta: ¿Por qué se llama «Crown Tours»? ¿Es un operador conocido?
@@ -121,7 +121,7 @@ keywords:
 - tour 3 monumentos sevilla
 - catedral alcazar giralda combo
 - sevilla acceso prioritario 3 sitios
-- tour top vendido sevilla
+- tour más vendido sevilla
 - sevilla mejor tour 1 dia
 imagen: /images/actividades/sevilla/wikimedia/sevilla-alcazar-jardines-01.webp
 imagenAlt: Galería del Grutesco en los jardines del Real Alcázar

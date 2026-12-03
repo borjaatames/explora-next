@@ -22,7 +22,7 @@ highlights:
 - Ride up to Montserrat on the historic rack railway (Cremallera de Montserrat)
 - Guided visit to the Royal Basilica with priority access to the Moreneta (Black Madonna)
 - Tasting of 4 typical local liqueurs and visit to the Audiovisual Space
-- 'Highest-volume GetYourGuide operator in the comparator: 4.6 ★ with 7,700+ reviews'
+- 'Highest-volume GetYourGuide operator in our selection: 4.6 ★ with 7,700+ reviews'
 incluye:
 - Air-conditioned coach transport from Barcelona
 - Rack railway ticket
@@ -62,7 +62,7 @@ accesibilidad: 'Tour not recommended for wheelchair users: includes walking arou
 politicaCancelacion: 'Free cancellation up to 24 hours before with full refund. Book now and pay later: flexible plan with no charge today.'
 preguntasFrecuentes:
 - pregunta: Is access to the Black Madonna included?
-  respuesta: Yes, this variant includes priority access to the basilica and the Moreneta. It's one of the few comparator tours that explicitly declares it — many only cover the basilica without the chamber.
+  respuesta: Yes, this variant includes priority access to the basilica and the Moreneta. It's one of the few selection tours that explicitly declares it — many only cover the basilica without the chamber.
 - pregunta: What is the rack railway and why does it matter?
   respuesta: It's the historic lift that climbs from the valley to the monastery in 12-15 minutes with spectacular views of the mountain. It has been operating since 1892 with a cog-and-rack system. It's one of the iconic images of visiting Montserrat.
 - pregunta: Can I hear the Escolanía (boys' choir)?

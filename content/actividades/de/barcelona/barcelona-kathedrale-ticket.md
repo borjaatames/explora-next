@@ -64,7 +64,7 @@ informacionImportante:
   - Hüte, Haustiere (außer Assistenzhunde) und Lärm sind nicht erlaubt
   - Rollstuhlzugang über die Porta de Santa Eulàlia (Carrer del Bisbe); der Haupteingang hat Stufen
   - 'Nicht erstattbar: Nach der Buchung keine Stornierung'
-  - '**Offizieller Preis auf catedralbcn.org: 16 € (Kulturbesuch). Bei GYG: ca. 21 €** (ca. 23 $; 5 € Servicegebühr der Plattform)'
+  - '**Offizieller Preis auf catedralbcn.org: 16 € (Kulturbesuch). Bei GetYourGuide: ca. 21 €** (ca. 23 $; 5 € Servicegebühr der Plattform)'
 accesibilidad: Rollstuhlzugang über die Porta de Santa Eulàlia (Carrer del Bisbe). Der Haupteingang (Pla de la Seu) hat Stufen. Drinnen ist das Erdgeschoss der Kathedrale größtenteils barrierefrei; der Kreuzgang hat Kopfsteinpflaster. Die Krypta der heiligen Eulalia erreichst du über eine kurze Treppe (nicht rollstuhlgerecht). Assistenzhunde erlaubt, andere Haustiere nicht.
 politicaCancelacion: NICHT erstattbar. Nach der Buchung kann das Ticket weder storniert, erstattet noch umgebucht werden. Wenn du Flexibilität brauchst, nimm die private Führung mit Dachzugang, die kostenlose Stornierung bis 24 Stunden vor dem Besuch bietet.
 preguntasFrecuentes:
@@ -79,7 +79,7 @@ preguntasFrecuentes:
 opinionEditorial: 'Das Basisprodukt für die Kathedrale von Barcelona mit den meisten Bewertungen bei GetYourGuide: 1.916 Bewertungen mit 4,5/5, verkauft von GetYourGuide Tours & Tickets GmbH als Eintrittskarte für den Besuch auf eigene Faust. Das wiederkehrende Lob gilt der stillen Größe der gotischen Architektur («gewaltig und beeindruckend, vor allem der Kreuzgang mit den Gänsen»), der zentralen Lage im Barri Gòtic (5-10 Minuten zu Fuß von überall im Gotischen Viertel) und dem Preis-Leistungs-Verhältnis (4,3/5, eines der besseren unter Barcelonas Monumenten). Die wiederkehrende Kritik ist das kurze Zeitfenster für den Kulturbesuch (an den meisten Tagen nur etwa 14:00-17:00 Uhr), das Reisende überrascht, die ganztägigen Zugang erwarten: Lies das Angebot genau.
 
 
-  **Preisvergleich:** Die offizielle Website der Kathedrale von Barcelona (catedralbcn.org) verkauft das Standardticket für den Kulturbesuch für **16 €** (mehrwertsteuerfrei). GetYourGuide verkauft es für ca. 21 € (ca. 23 $), mit 5 € Servicegebühr. Wenn du GYG nicht bevorzugst und bei den Daten flexibel bist, sparst du den Aufschlag, wenn du an der Kasse der Kathedrale für 16 € in bar kaufst. Wenn du ein Datum sichern und nicht anstehen willst, ist die GYG-Version die 5 € wert.
+  **Preisvergleich:** Die offizielle Website der Kathedrale von Barcelona (catedralbcn.org) verkauft das Standardticket für den Kulturbesuch für **16 €** (mehrwertsteuerfrei). GetYourGuide verkauft es für ca. 21 € (ca. 23 $), mit 5 € Servicegebühr. Wenn du GetYourGuide nicht bevorzugst und bei den Daten flexibel bist, sparst du den Aufschlag, wenn du an der Kasse der Kathedrale für 16 € in bar kaufst. Wenn du ein Datum sichern und nicht anstehen willst, ist die GetYourGuide-Version die 5 € wert.
 
 
   Zwei praktische Hinweise: **(1)** Das ist die GOTISCHE Kathedrale Barcelonas, NICHT die Sagrada Família: Es sind verschiedene Gebäude. Viele Reisende buchen dieses Ticket in der Annahme, es sei Gaudís Meisterwerk; ist es nicht. **(2)** Der Besuch ist über die Porta de Santa Eulàlia (Carrer del Bisbe) größtenteils rollstuhlgerecht, aber zur Krypta der heiligen Eulalia führt eine kurze Treppe.

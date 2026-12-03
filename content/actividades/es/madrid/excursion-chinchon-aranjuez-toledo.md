@@ -2,7 +2,7 @@
 titulo: 'Excursión de un Día desde Madrid: Chinchón, Aranjuez y Toledo'
 slug: excursion-chinchon-aranjuez-toledo
 ciudad: madrid
-descripcion: Excursión guiada de día completo (9-10 h) a Chinchón, Aranjuez (con entrada al Palacio Real) y Toledo. Bus de ida y vuelta, guías ES/EN. 4,4/5 con 158 reseñas. «Likely to sell out».
+descripcion: Excursión guiada de día completo (9-10 h) a Chinchón, Aranjuez (con entrada al Palacio Real) y Toledo. Bus de ida y vuelta, guías ES/EN. 4,4/5 con 158 reseñas. suele agotarse.
 slugs:
   es: excursion-chinchon-aranjuez-toledo
   en: madrid-chinchon-aranjuez-toledo-day-trip

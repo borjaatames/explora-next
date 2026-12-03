@@ -72,7 +72,7 @@ variantes:
 - flamenco-cueva-amayas-sacromonte
 - flamenco-cueva-faraona-sacromonte
 - flamenco-cuevas-tarantos-sacromonte
-opinionEditorial: 'La Cueva del Zincalé es una de las cuatro cuevas del Sacromonte del comparador junto con Los Amayas, La Faraona y Los Tarantos. Cada una tiene su matiz: Zincalé está gestionada directamente por artistas locales, lo que se nota en el trato cercano y en una propuesta artística personal. El formato zambra gitana — el estilo flamenco original del Sacromonte — está bien servido en esta cueva.
+opinionEditorial: 'La Cueva del Zincalé es una de las cuatro cuevas del Sacromonte de nuestra selección junto con Los Amayas, La Faraona y Los Tarantos. Cada una tiene su matiz: Zincalé está gestionada directamente por artistas locales, lo que se nota en el trato cercano y en una propuesta artística personal. El formato zambra gitana — el estilo flamenco original del Sacromonte — está bien servido en esta cueva.
 
 
   Con 4,6 sobre 5 y 1.286 reseñas, es un producto sólido. No tan reseñado como Los Amayas (1.111) ni Los Tarantos (2.093), pero más que La Faraona (503). La duración de 50 minutos en lugar de 1 hora es la pega más pequeña — algunos visitantes lo notan, otros no. El precio de 20 € sin bebida incluida lo deja en una zona media: ni el más caro ni el más barato del grupo.

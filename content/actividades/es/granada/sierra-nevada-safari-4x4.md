@@ -72,7 +72,7 @@ preguntasFrecuentes:
 - pregunta: ¿Vale la pena con niños?
   respuesta: Sí, especialmente si les gusta la montaña. Los paseos son cortos, el 4x4 es atractivo y las vistas son fotogénicas. Eso sí, son 6-7 horas en total — para niños muy pequeños puede ser largo. A partir de 5-6 años funciona bien.
 variantes: []
-opinionEditorial: 'La excursión natural mejor valorada de Granada con diferencia: 4,9 / 5 sobre 1.718 reseñas. Combina lo que pocas excursiones consiguen: alta montaña accesible para todos (sin trekking serio), 4x4 por pistas que no se hacen en coche normal, grupo reducido (máx 8 personas) y un refugio panorámico a 2.500 m con bebida incluida. La distinción «Likely to sell out» confirma la demanda — conviene reservar con antelación.
+opinionEditorial: 'La excursión natural mejor valorada de Granada con diferencia: 4,9 / 5 sobre 1.718 reseñas. Combina lo que pocas excursiones consiguen: alta montaña accesible para todos (sin trekking serio), 4x4 por pistas que no se hacen en coche normal, grupo reducido (máx 8 personas) y un refugio panorámico a 2.500 m con bebida incluida. La distinción suele agotarse confirma la demanda — conviene reservar con antelación.
 
 
   El precio (75 €) es alto frente a otras excursiones de Granada (Alpujarra 71 €, Costa Tropical 58 €), pero la calidad del producto lo justifica: vehículo 4x4 con guía de montaña, grupo limitado a 8 (lujo en una excursión grupal) y experiencia única en el segundo macizo más alto de la Península Ibérica. Los paseos durante la actividad son cortos — apto para padres con niños mayores, abuelos en forma o gente que no quiere senderismo serio.

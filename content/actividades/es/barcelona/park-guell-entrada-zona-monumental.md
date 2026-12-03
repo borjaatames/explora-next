@@ -56,7 +56,7 @@ informacionImportante:
   - Gorra y crema solar en verano (el parque está muy expuesto)
   noAptoPara:
   - Viajeros que necesiten experiencia guiada (es visita libre)
-  - Visitantes que quieran el Museo Casa Gaudí (ticket aparte — ver t826796)
+  - Visitantes que quieran el Museo Casa Gaudí (ticket aparte — ver Entrada Combinada)
   aTenerEnCuenta:
   - 'Hora concertada: tienes que entrar dentro de tu franja horaria, pero puedes quedarte el tiempo que quieras después'
   - Si tu hora elegida no está disponible, te reasignan a una franja dentro de los 30 min de tu elección original
@@ -65,10 +65,10 @@ informacionImportante:
   - La Plaça de la Natura (Teatro Griego) y la Sala Hipóstila están PARCIALMENTE CERRADAS por restauración — afecta a parte de tu visita
   - El ticket NO se reembolsa — una vez reservado, no se puede cancelar
 accesibilidad: La zona monumental tiene caminos irregulares y escaleras que pueden dificultar el acceso a visitantes con movilidad reducida. Los miradores altos requieren subir escaleras; consulta con el parque el itinerario adaptado si vas en silla de ruedas. El operador marca el ticket como accesible — pero la limitación es la distribución del parque, no el ticket en sí.
-politicaCancelacion: No reembolsable. Una vez reservado, el ticket no se puede cancelar, reembolsar ni reprogramar. Planifica tu día con eso en mente — si tienes dudas con la hora, plantéate el tour guiado t597287 de GetYourGuide (con cancelación gratuita 24h) en su lugar.
+politicaCancelacion: No reembolsable. Una vez reservado, el ticket no se puede cancelar, reembolsar ni reprogramar. Planifica tu día con eso en mente — si tienes dudas con la hora, plantéate el tour guiado de GetYourGuide (con cancelación gratuita 24h) en su lugar.
 preguntasFrecuentes:
 - pregunta: ¿Por qué este ticket y no el combinado con el Museo Casa Gaudí?
-  respuesta: 'Volumen: es el ticket más vendido del Park Güell en GetYourGuide con 81.572 reseñas (el combinado con el museo tiene 7.565). Es más barato (~23 € vs ~30 €) y te deja saltarte el museo si vas con prisa o no quieres añadir parada extra. Si te interesa el museo, el combo (t826796) es más inteligente — solo 7 € más por las dos cosas.'
+  respuesta: 'Volumen: es el ticket más vendido del Park Güell en GetYourGuide con 81.572 reseñas (el combinado con el museo tiene 7.565). Es más barato (~23 € vs ~30 €) y te deja saltarte el museo si vas con prisa o no quieres añadir parada extra. Si te interesa el museo, el combo (Entrada Combinada) es más inteligente — solo 7 € más por las dos cosas.'
 - pregunta: ¿Realmente es «sin colas»?
   respuesta: 'Sí, con un matiz: el parque controla la entrada por franjas horarias, así que incluso sin ticket tendrías que esperar a tu hora. El «sin colas» aquí significa que te saltas la cola de la taquilla in situ (que en verano puede ser de 30-60 min) y vas directamente a la puerta de acceso. Una vez dentro, el flujo es igual para todos.'
 - pregunta: ¿Puedo entrar con cochecito o silla de ruedas?
@@ -85,7 +85,7 @@ opinionEditorial: 'El ticket más vendido del Park Güell en GetYourGuide por am
   Los dos avisos operativos importantes: **(1)** el Park Güell tiene 4 entradas y el ticket vale para todas, pero si llegas a una entrada lejos de tu ruta prevista, cuenta 10-15 min de paseo cuesta arriba hasta la zona monumental; **(2)** desde el metro (Vallcarca o Lesseps, línea 3) son unos 20 min andando cuesta arriba; el acceso más cómodo es la parada de bus en Travessera de Dalt (H6 o D40) y la entrada de Av. del Santuari, que tiene escaleras mecánicas.
 
 
-  Para quién es: viajeros independientes que quieren flexibilidad, fotógrafos que planean quedarse 2-3 horas, gente con presupuesto ajustado y visitantes que ya han hecho su lectura previa de Gaudí y no necesitan guía. Para quién NO: primeras veces que quieren contexto sobre la visión de Gaudí (plantéate el tour guiado t419045 — 4,7/5 con 19.407 reseñas, ~29 € — mejor relación calidad-precio si quieres narración), viajeros con limitaciones de movilidad (la distribución es la limitación, no el ticket) y cualquiera con dudas en la hora (este ticket NO se reembolsa). El combo con Museo Casa Gaudí (t826796) cuesta solo 7 € más y añade una parada con sentido; si el museo te interesa mínimamente, es la compra más inteligente.
+  Para quién es: viajeros independientes que quieren flexibilidad, fotógrafos que planean quedarse 2-3 horas, gente con presupuesto ajustado y visitantes que ya han hecho su lectura previa de Gaudí y no necesitan guía. Para quién NO: primeras veces que quieren contexto sobre la visión de Gaudí (plantéate el tour guiado — 4,7/5 con 19.407 reseñas, ~29 € — mejor relación calidad-precio si quieres narración), viajeros con limitaciones de movilidad (la distribución es la limitación, no el ticket) y cualquiera con dudas en la hora (este ticket NO se reembolsa). El combo con Museo Casa Gaudí (Entrada Combinada) cuesta solo 7 € más y añade una parada con sentido; si el museo te interesa mínimamente, es la compra más inteligente.
 
   '
 atraccionesRelacionadas:
@@ -157,7 +157,7 @@ Acceso libre a la zona monumental del Park Güell — la zona vallada que Antoni
 
 ## A quién NO se lo recomiendo
 
-- Primeras veces que quieran contexto sobre la visión de Gaudí (plantéate el tour t419045 en su lugar).
-- Viajeros que también quieran el Museo Casa Gaudí (reserva el combo t826796 — solo 7 € más).
+- Primeras veces que quieran contexto sobre la visión de Gaudí (plantéate el tour en su lugar).
+- Viajeros que también quieran el Museo Casa Gaudí (reserva el combo [Entrada Combinada](/ciudades/barcelona/actividades/park-guell-entrada-museo-casa-gaudi) — solo 7 € más).
 - Cualquiera con dudas sobre la hora — este ticket **no se reembolsa**.
 - Visitantes con limitaciones de movilidad — los miradores altos requieren subir mucha escalera.

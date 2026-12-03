@@ -67,7 +67,7 @@ preguntasFrecuentes:
 - pregunta: Vale a pena chegar mais cedo?
   respuesta: Sim. Os lugares não são numerados e a gruta é estreita; os primeiros bancos ficam a 2-3 metros dos bailarinos e permitem ver o rosto e os pés, enquanto os do fundo veem pior, apesar da proximidade. O operador recomenda chegar 30 minutos antes; fora da época alta, 15 minutos costumam bastar.
 - pregunta: Inclui comida?
-  respuesta: Não, apenas uma bebida (cerveja, vinho, refrigerante ou sumo). Se quiser jantar antes, há vários restaurantes perto, no Camino del Sacromonte. Se preferir flamenco com jantar incluído, há outras opções no comparador (Jardines de Zoraya com jantar, por exemplo).
+  respuesta: Não, apenas uma bebida (cerveja, vinho, refrigerante ou sumo). Se quiser jantar antes, há vários restaurantes perto, no Camino del Sacromonte. Se preferir flamenco com jantar incluído, há outras opções en nuestra selección (Jardines de Zoraya com jantar, por exemplo).
 - pregunta: É indicado para crianças?
   respuesta: Sim, não há restrição de idade. Mas tenha em conta que dura uma hora às escuras, com palmas, sapateado e cante alto; crianças muito pequenas ou sensíveis ao ruído podem não gostar.
 variantes:

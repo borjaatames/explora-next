@@ -56,20 +56,20 @@ informacionImportante:
   noAptoPara:
   - Pessoas que não toleram o movimento de uma lancha rápida
   aTenerEnCuenta:
-  - 'A ficha do GYG contradiz-se quanto ao equipamento de snorkel e à recolha: confirme-os com o operador'
+  - 'A ficha do GetYourGuide contradiz-se quanto ao equipamento de snorkel e à recolha: confirme-os com o operador'
   - Proibido fumar (incluindo cigarros eletrónicos), álcool ou drogas e colunas de som
   - O itinerário pode mudar consoante o mar
 accesibilidad: O GetYourGuide assinala-a como acessível em cadeira de rodas; sendo uma lancha, confirme-o com o operador antes de reservar.
 politicaCancelacion: Cancelamento gratuito até 24 horas antes, com reembolso total.
 preguntasFrecuentes:
 - pregunta: Quanto tempo se passa com os cetáceos?
-  respuesta: O itinerário do GYG indica cerca de 15 minutos de observação após 30 minutos de trajeto; o resto é navegação junto às falésias e a paragem em Masca.
+  respuesta: O itinerário do GetYourGuide indica cerca de 15 minutos de observação após 30 minutos de trajeto; o resto é navegação junto às falésias e a paragem em Masca.
 - pregunta: Pode-se nadar?
   respuesta: Sim, há uma paragem de cerca de 15 minutos na baía de Masca para tomar banho ou fazer snorkel, com uma bebida incluída.
 - pregunta: É preciso levar equipamento de snorkel?
   respuesta: A descrição pede que leve o seu, embora a lista de incluídos o mencione. Leve-o se puder.
 - pregunta: Inclui recolha?
-  respuesta: O GYG menciona-a na lista de incluídos, mas não indica pontos nem horários. Conte com chegar por conta própria ao porto de Los Gigantes.
+  respuesta: O GetYourGuide menciona-a na lista de incluídos, mas não indica pontos nem horários. Conte com chegar por conta própria ao porto de Los Gigantes.
 opinionEditorial: 'Se está alojado em Los Gigantes, Puerto de Santiago ou Playa de la Arena, é a forma mais direta de ver cetáceos e, de caminho, as falésias vistas de baixo, que é como realmente impressionam. A lancha é rápida e agitada: não é a saída para quem enjoa nem para quem procura a observação calma de um barco grande.'
 guiasRelacionadas:
 - observacao-de-baleias-em-tenerife

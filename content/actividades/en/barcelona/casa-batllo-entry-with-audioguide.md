@@ -57,8 +57,8 @@ informacionImportante:
   - Headphones (some travellers prefer their own over the iPad/audio device)
   - Comfortable shoes (the visit involves stairs to upper floors)
   noAptoPara:
-  - Travellers wanting a live guide (this is audio-guided — see t613172 if guide matters)
-  - Anyone wanting to enter outside operating hours (see Night Visit tickets t168768 or t682388)
+  - Travellers wanting a live guide (this is audio-guided; if a guide matters, pick a guided tour)
+  - Anyone wanting to enter outside operating hours (see the Casa Batlló night visits)
   aTenerEnCuenta:
   - Average visit duration is approximately 1 hour 15 minutes
   - There's a stroller storage area at the entrance
@@ -67,7 +67,7 @@ informacionImportante:
   - The ticket is NON-refundable once booked
   - 'Multiple ticket tiers: Blue (basic ~€31), Silver (~€41), Gold (with Lord Batlló''s bedroom ~€48-52), Platinum (private with tablet, ~€60+)'
 accesibilidad: Casa Batlló is wheelchair accessible — the operator explicitly marks the ticket as such. A lift is available with priority for visitors with disabilities, reduced mobility, and pregnant women. Wheelchair users can take the full tour visiting all areas. Strollers are NOT allowed inside the house — there's a dedicated storage area at the entrance, and baby carriers are available on loan. Visitors with documented disabilities may have reduced rates — check on-site.
-politicaCancelacion: NON-refundable. Once booked, the ticket cannot be cancelled, refunded or rescheduled. If you're uncertain about your timing, consider the guided tour t613172 (free 24-hour cancellation) instead — though note its lower volume of reviews.
+politicaCancelacion: NON-refundable. Once booked, the ticket cannot be cancelled, refunded or rescheduled. If you're uncertain about your timing, consider the guided tour (free 24-hour cancellation) instead — though note its lower volume of reviews.
 preguntasFrecuentes:
 - pregunta: Which ticket tier should I pick — Blue, Silver, Gold or Platinum?
   respuesta: 'Blue (~€31) is the standard ticket and covers what 80% of visitors need: full interior + audio guide + Gaudí Cube. Silver (~€41) adds fast-track entry (skip the on-site queue). Gold (~€48-52) adds Lord Batlló''s bedroom — a fine extra if you''re a Modernista enthusiast but not essential. Platinum (~€60+) is private with personal tablet — only worth it if you''re prioritising no-crowds and have the budget. Recommendation: Blue for most travellers; Silver in July-August or weekends when queues are real; Gold/Platinum only for hard-core Gaudí fans.'
@@ -76,7 +76,7 @@ preguntasFrecuentes:
 - pregunta: How long should I plan for the visit?
   respuesta: 1h 15min is the average. The audio tour leads you through the main floor, the inner courtyard (the «true sea» of blue tiles), the attics (catenary arches), and the rooftop with the dragon-shaped chimneys. If you stop for photos at every spot, easily 1h 30min - 2h. Plan around opening hours — Casa Batlló typically opens 9:00 AM to 8:00-9:00 PM depending on season.
 - pregunta: What about the Be The First option I've seen elsewhere?
-  respuesta: '«Casa Batlló: Be The First Entry Ticket» (t431708) is a premium product (~€48, 1,215 reviews at 4.8/5) that gives you access at 8:30 AM before the public opens. It''s a different SKU on GetYourGuide. If you want zero crowds and have a clear morning, it''s worth the extra €15 over the standard Blue ticket. If you''re booking in the morning anyway and don''t mind a few other visitors, the standard ticket here is the better value.'
+  respuesta: '«Casa Batlló: Be The First Entry Ticket» is a premium product (~€48, 1,215 reviews at 4.8/5) that gives you access at 8:30 AM before the public opens. It''s a different SKU on GetYourGuide. If you want zero crowds and have a clear morning, it''s worth the extra €15 over the standard Blue ticket. If you''re booking in the morning anyway and don''t mind a few other visitors, the standard ticket here is the better value.'
 variantes:
 - casa-batllo-night-visit-live-music
 - casa-batllo-night-visit-welcome-drink
@@ -87,7 +87,7 @@ opinionEditorial: 'The flagship Casa Batlló ticket — official, sold directly 
   Two operational notes: **(1)** Casa Batlló operates a tiered ticket system (Blue/Silver/Gold/Platinum) and the GetYourGuide listing shows «from $34» which is the Silver. The Blue (~€31, ~$28) is the standard. Pick the tier matching your priorities — fast-track is the only meaningful upgrade in most cases, gold/platinum are for committed Gaudí fans. **(2)** the visit IS wheelchair accessible (Casa Batlló has a dedicated lift and policy) but strollers are NOT allowed inside — be prepared with a baby carrier instead. Casa Batlló is also the first cultural institution worldwide to employ neurodivergent staff as part of the visit (Specialisterne partnership), which is worth highlighting as a meaningful detail beyond the architecture.
 
 
-  Who it''s for: first-time Casa Batlló visitors, audio-guide-comfortable travellers, Gaudí completists doing Sagrada Familia + Park Güell + Casa Batlló + La Pedrera, anyone valuing the «official ticket» credential. Who it''s NOT for: travellers wanting live guide narration (t613172 has it but only 160 reviews at 3.8/5 — quality is uneven), anyone planning a night visit (book t168768 with live music or t682388 with welcome drink instead — different products), and visitors strict on budget (the basic ticket at €31 is significantly more than Park Güell''s €23 — Casa Batlló is genuinely more expensive).
+  Who it''s for: first-time Casa Batlló visitors, audio-guide-comfortable travellers, Gaudí completists doing Sagrada Familia + Park Güell + Casa Batlló + La Pedrera, anyone valuing the «official ticket» credential. Who it''s NOT for: travellers wanting live guide narration ( has it but only 160 reviews at 3.8/5 — quality is uneven), anyone planning a night visit (book with live music or with welcome drink instead — different products), and visitors strict on budget (the basic ticket at €31 is significantly more than Park Güell''s €23 — Casa Batlló is genuinely more expensive).
 
   '
 atraccionesRelacionadas:
@@ -160,7 +160,7 @@ Self-guided visit through Casa Batlló — the Gaudí masterpiece on Passeig de 
 
 ## Who I would NOT recommend it to
 
-- Travellers wanting live guide narration (consider the 3 Gaudí Houses tour t356790 — better quality at higher price).
-- Anyone planning a night visit (book t168768 with rooftop concert or t682388 with welcome drink instead).
+- Travellers wanting live guide narration (consider the 3 Gaudí Houses tour [Casa Vicens, Casa Milà & Casa Batlló — Guided Tour](/en/cities/barcelona/activities/casa-batllo-casa-mila-casa-vicens-3-gaudi-houses-tour) — better quality at higher price).
+- Anyone planning a night visit (book one of the Casa Batlló night visits instead).
 - Visitors on a strict budget — Casa Batlló is genuinely expensive (~€31 basic vs €23 Park Güell).
 - Travellers in a rush (the visit really does take 1 hour minimum).

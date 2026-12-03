@@ -34,7 +34,7 @@ incluye:
 noIncluye:
 - Acesso aos terraços (a Catedral vende-o à parte, normalmente mais 5-8 €)
 - Audioguia (não incluída)
-- Guia ao vivo (reserve o t949030 ou o t638978 para versões guiadas)
+- Guia ao vivo (reserve o Private Tour with Rooftop Access (Skip the Line) ou o Guided Tour with VR Experience on the Rooftop para versões guiadas)
 - Recolha no hotel
 - Comida e bebida
 puntoEncuentro:
@@ -56,7 +56,7 @@ informacionImportante:
   - Ombros e joelhos tapados (é um local de culto)
   - Garrafa de água
   noAptoPara:
-  - Quem espera uma visita guiada; é só a entrada (reserve o t949030 privado ou o t638978 guiado com realidade virtual)
+  - Quem espera uma visita guiada; é só a entrada (reserve o Private Tour with Rooftop Access (Skip the Line) privado ou o Guided Tour with VR Experience on the Rooftop guiado com realidade virtual)
   - Quem espera subir aos terraços; a Catedral vende-os à parte
   aTenerEnCuenta:
   - A Catedral é um local de culto ATIVO, com missas todos os dias; vista-se com recato (sem chapéu e sem roupa transparente)
@@ -66,12 +66,12 @@ informacionImportante:
   - Não reembolsável; depois de reservado, não se pode cancelar
   - 'Preço oficial em `catedralbcn.org`: 16 € (visita cultural). Na GetYourGuide: cerca de 21 € (5 € de serviço da plataforma)'
 accesibilidad: Acesso em cadeira de rodas pela Porta de Santa Eulàlia (Carrer del Bisbe). A entrada principal (Pla de la Seu) tem degraus. Lá dentro, o piso térreo da catedral é quase todo acessível; o claustro tem calçada. À cripta de Santa Eulália desce-se por uma pequena escada (não é acessível em cadeira de rodas). São permitidos cães de assistência; outros animais não.
-politicaCancelacion: NÃO reembolsável. Depois de reservado, o bilhete não pode ser cancelado, reembolsado nem mudado de data. Se precisa de flexibilidade, escolha o t949030 (visita privada com terraços), que tem cancelamento gratuito até 24 horas antes.
+politicaCancelacion: NÃO reembolsável. Depois de reservado, o bilhete não pode ser cancelado, reembolsado nem mudado de data. Se precisa de flexibilidade, escolha o Private Tour with Rooftop Access (Skip the Line) (visita privada com terraços), que tem cancelamento gratuito até 24 horas antes.
 preguntasFrecuentes:
 - pregunta: A Catedral de Barcelona é a Sagrada Família?
   respuesta: 'NÃO; são dois edifícios diferentes que muitas vezes se confundem. A Catedral de Barcelona é a catedral GÓTICA medieval, construída entre os séculos XIII e XV no Barri Gòtic. A Sagrada Família é o templo modernista de Antoni Gaudí, começado em 1882 e ainda em construção, no bairro do Eixample, a cerca de 2 km para norte. As duas merecem a visita, mas são experiências totalmente distintas. Este bilhete é só para a catedral gótica.'
 - pregunta: O bilhete inclui os terraços?
-  respuesta: 'NÃO. A Catedral vende os terraços à parte, normalmente por mais 5-8 €. Se os quer ver, considere o t949030 (visita privada com terraços, cerca de 32 €), que inclui ambos, ou o t638978 (visita guiada com realidade virtual, cerca de 32 €), que inclui o terraço com realidade virtual sobre as vistas.'
+  respuesta: 'NÃO. A Catedral vende os terraços à parte, normalmente por mais 5-8 €. Se os quer ver, considere o Private Tour with Rooftop Access (Skip the Line) (visita privada com terraços, cerca de 32 €), que inclui ambos, ou o Guided Tour with VR Experience on the Rooftop (visita guiada com realidade virtual, cerca de 32 €), que inclui o terraço com realidade virtual sobre as vistas.'
 - pregunta: Quando posso visitar?
   respuesta: 'O horário da visita cultural e turística costuma ser das 14:00 às 17:00 (último acesso às 16:30) nos dias úteis, com horários diferentes ao sábado e ao domingo por causa dos ofícios. Fora desse horário, a Catedral está aberta para visita religiosa gratuita (pode entrar e rezar, mas não fazer a visita turística). Confirme sempre o horário em `catedralbcn.org` antes de reservar: nas festas religiosas a visita turística pode fechar.'
 - pregunta: Reservo online ou compro à porta?
@@ -83,7 +83,7 @@ opinionEditorial: |
 
   Duas notas práticas: **(1)** esta é a catedral GÓTICA de Barcelona, NÃO a Sagrada Família; muita gente reserva este bilhete a pensar que é a obra de Gaudí. **(2)** a visita é quase toda acessível em cadeira de rodas pela Porta de Santa Eulàlia, mas a cripta de Santa Eulália tem uma pequena escada.
 
-  Para quem é: viajantes independentes que querem ir ao seu ritmo, quem quer poupar, amantes da arquitetura gótica e quem está no Barri Gòtic e tem 60-90 minutos livres. Para quem não é: quem quer as vistas dos terraços (vendidos à parte), quem quer uma visita guiada (t949030 ou t638978) e quem precisa de cancelamento flexível.
+  Para quem é: viajantes independentes que querem ir ao seu ritmo, quem quer poupar, amantes da arquitetura gótica e quem está no Barri Gòtic e tem 60-90 minutos livres. Para quem não é: quem quer as vistas dos terraços (vendidos à parte), quem quer uma visita guiada (Private Tour with Rooftop Access (Skip the Line)) e quem precisa de cancelamento flexível.
 atraccionesRelacionadas:
 - gotico
 - barrio-gotico
@@ -141,7 +141,7 @@ Uma visita ao seu ritmo a uma das melhores catedrais góticas da Europa, constru
 
 **Visite ao seu ritmo.** Conte com 60-90 minutos para a catedral e o claustro, mais 15-20 minutos se também quiser a cripta e várias capelas.
 
-**Os terraços NÃO estão incluídos:** a Catedral vende-os à parte, ou vêm incluídos no t949030 e no t638978.
+**Os terraços NÃO estão incluídos:** a Catedral vende-os à parte, ou vêm incluídos no [Private Tour with Rooftop Access (Skip the Line)](/en/cities/barcelona/activities/cathedral-of-barcelona-private-tour-with-rooftop) e no [Guided Tour with VR Experience on the Rooftop](/en/cities/barcelona/activities/cathedral-of-barcelona-guided-tour-with-vr-experience).
 
 ## A quem a recomendo
 
@@ -152,7 +152,7 @@ Uma visita ao seu ritmo a uma das melhores catedrais góticas da Europa, constru
 
 ## A quem NÃO a recomendo
 
-- Quem quer as vistas dos terraços (reserve o t949030 ou o t638978).
-- Quem quer explicações de um guia (t949030 privado ou t638978 em grupo com realidade virtual).
+- Quem quer as vistas dos terraços (reserve o [Private Tour with Rooftop Access (Skip the Line)](/en/cities/barcelona/activities/cathedral-of-barcelona-private-tour-with-rooftop) ou o [Guided Tour with VR Experience on the Rooftop](/en/cities/barcelona/activities/cathedral-of-barcelona-guided-tour-with-vr-experience)).
+- Quem quer explicações de um guia ([Private Tour with Rooftop Access (Skip the Line)](/en/cities/barcelona/activities/cathedral-of-barcelona-private-tour-with-rooftop) privado ou [Guided Tour with VR Experience on the Rooftop](/en/cities/barcelona/activities/cathedral-of-barcelona-guided-tour-with-vr-experience) em grupo com realidade virtual).
 - Pessoas com mobilidade reduzida que precisam de acesso sem degraus em todo o percurso (a cripta tem escada).
 - Quem precisa de cancelamento flexível (este bilhete não é reembolsável).

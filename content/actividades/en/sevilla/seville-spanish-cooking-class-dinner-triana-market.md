@@ -16,7 +16,7 @@ urlReserva: https://www.getyourguide.com/seville-l48/seville-3-hour-spanish-cook
 cancelacionGratuita: true
 horasCancelacion: 24
 highlights:
-- TOP-RATED cooking class in Seville on GYG — 4.9/5 with 975 reviews
+- TOP-RATED cooking class in Seville on GetYourGuide — 4.9/5 with 975 reviews
 - HANDS-ON 3-hour class — you actually cook the dishes (not just watch)
 - 'Prepare 3-4 traditional Andalusian dishes: gazpacho/salmorejo, Spanish tortilla, paella, dessert'
 - Located at the TRIANA MARKET — Seville's oldest market, in stalls 75-77 of Plaza del Altozano
@@ -62,7 +62,7 @@ informacionImportante:
   - Children under 14 — knife handling and hot pans require age 14+
   - Visitors with mobility limitations who can't stand for 2 h (cooking is mostly standing)
   aTenerEnCuenta:
-  - '**HANDS-ON CLASS** — explicit on GYG: «The class will be in English». You handle knives, pans, ingredients with chef supervision'
+  - '**HANDS-ON CLASS** — explicit on GetYourGuide: «The class will be in English». You handle knives, pans, ingredients with chef supervision'
   - Triana Market is AIR-CONDITIONED — comfortable even in 40°C summer
   - 'Vegetarian/vegan adaptations: AVAILABLE WITH PRIOR NOTICE — advise when booking'
   - Recipes can be adapted for any dietary restrictions — declare allergies at booking
@@ -73,20 +73,20 @@ politicaCancelacion: 'FREE cancellation up to 24 h before start time — full re
 preguntasFrecuentes:
 - pregunta: What exactly will I cook in this 3-hour class?
   respuesta: '**Typical menu (3-4 traditional Andalusian dishes):** (1) **Gazpacho** or **salmorejo** — Andalusian cold tomato soup, learn the technique and seasonal variations; (2) **Tortilla de patatas** — the iconic Spanish omelette with onion and potato; (3) **Paella** — your choice of seafood, chicken, vegetarian or mixed; (4) **Traditional dessert** — typically lemon sorbet with cava, or tocino de cielo, or pestiños. You CHOP, COOK and PLATE each dish under chef supervision. The dishes are sized so that the 4 together make a full dinner. At the end you sit down with the group and eat what you cooked, paired with sangria + 2 drinks.'
-- pregunta: What's the difference vs. the Paella Show-Cooking experience (t220767)?
-  respuesta: '**This class (Spanish Cooking with Dinner, t69843):** 3 h, €70, HANDS-ON (you cook), 3-4 dishes (gazpacho + tortilla + paella + dessert), 975 reviews 4.9/5, Triana Market location. **Paella Show-Cooking (`seville-paella-sangria-experience-showcooking`, t220767):** 2.5 h, €42, WATCH only (no cooking), 1 dish (paella), 58 reviews 4.9/5, central venue. Choose this class if: you want to LEARN cooking technique, prepare 3-4 dishes yourself, take recipes home (mental), enjoy market atmosphere. Choose show-cooking if: you don''t want to cook, just want to eat paella with chef storytelling, lower budget. **Both are equally rated (4.9/5) — quality difference is in format, not execution.**'
+- pregunta: What's the difference vs. the Paella Show-Cooking experience (Paella & Sangria Show-Cooking Experience (2.5h, Chef Demonstration + Full Meal))?
+  respuesta: '**This class (Spanish Cooking with Dinner, Hands-On Spanish Cooking Class with Dinner at Triana Market (3h)):** 3 h, €70, HANDS-ON (you cook), 3-4 dishes (gazpacho + tortilla + paella + dessert), 975 reviews 4.9/5, Triana Market location. **Paella Show-Cooking (`seville-paella-sangria-experience-showcooking`, Paella & Sangria Show-Cooking Experience (2.5h, Chef Demonstration + Full Meal)):** 2.5 h, €42, WATCH only (no cooking), 1 dish (paella), 58 reviews 4.9/5, central venue. Choose this class if: you want to LEARN cooking technique, prepare 3-4 dishes yourself, take recipes home (mental), enjoy market atmosphere. Choose show-cooking if: you don''t want to cook, just want to eat paella with chef storytelling, lower budget. **Both are equally rated (4.9/5) — quality difference is in format, not execution.**'
 - pregunta: Why is the class at the Triana Market specifically?
   respuesta: '**Triana Market is Seville''s OLDEST market** (built 1823 on the foundations of the medieval Castle of San Jorge, 13th c.) and offers 3 unique advantages: (1) **AIR-CONDITIONING** — in summer Seville exceeds 40°C, the market is a comfortable refuge; (2) **MARKET ATMOSPHERE** — fresh fish stalls, meat, produce, cheese vendors all around you while you cook — you smell and see the ingredients in their context; (3) **TRIANA NEIGHBOURHOOD** — across the river from the tourist centre, more authentic feel. Bonus: after the class you can explore the market (50+ stalls) and the Triana neighbourhood (flamenco tablaos, ceramics shops, tapas bars).'
 - pregunta: Can I adapt the menu for dietary restrictions?
-  respuesta: '**YES, with PRIOR NOTICE when booking** — GYG explicit: «All recipes can be adapted for any dietary restrictions. Please advise in advance if a change in the menu is required». Common adaptations: VEGETARIAN paella (with vegetables instead of seafood/chicken), VEGAN options (no eggs in tortilla — replaced with chickpea-flour version, no dairy in dessert), GLUTEN-FREE (rice-based dishes already gluten-free, dessert can substitute). HOWEVER: severe celiac disease may face cross-contamination risk in a working kitchen — proceed with caution. Declare ALL restrictions at booking, not on the day — ingredients are bought in advance.'
+  respuesta: '**YES, with PRIOR NOTICE when booking** — GetYourGuide explicit: «All recipes can be adapted for any dietary restrictions. Please advise in advance if a change in the menu is required». Common adaptations: VEGETARIAN paella (with vegetables instead of seafood/chicken), VEGAN options (no eggs in tortilla — replaced with chickpea-flour version, no dairy in dessert), GLUTEN-FREE (rice-based dishes already gluten-free, dessert can substitute). HOWEVER: severe celiac disease may face cross-contamination risk in a working kitchen — proceed with caution. Declare ALL restrictions at booking, not on the day — ingredients are bought in advance.'
 variantes: []
 opinionEditorial: 'The **#1 hands-on cooking class in Seville on GetYourGuide** — 4.9/5 with 975 reviews makes this the top-rated cooking experience in the city. For **€70** you get 3 hours of HANDS-ON cooking with a professional chef at the Triana Market, preparing 3-4 traditional Andalusian dishes (gazpacho, Spanish omelette, paella, dessert) and enjoying them as a full dinner with sangria and 2 drinks. The Triana Market location adds 2 unique advantages: air-conditioning (a relief in 40°C summer) and market atmosphere with fresh ingredients all around.
 
 
-  **vs. Paella Show-Cooking (t220767):** this is HANDS-ON (you cook) vs. that is SHOW-COOKING (you watch). Both rated 4.9/5 — choose by format preference. This class teaches you to make 3-4 dishes; show-cooking teaches you to recognise 1 dish. This class is €70; show-cooking is €42. If your goal is LEARNING to cook Spanish food, this is the obvious choice.
+  **vs. Paella Show-Cooking (Paella & Sangria Show-Cooking Experience (2.5h, Chef Demonstration + Full Meal)):** this is HANDS-ON (you cook) vs. that is SHOW-COOKING (you watch). Both rated 4.9/5 — choose by format preference. This class teaches you to make 3-4 dishes; show-cooking teaches you to recognise 1 dish. This class is €70; show-cooking is €42. If your goal is LEARNING to cook Spanish food, this is the obvious choice.
 
 
-  **Who it''s for:** foodies who want to LEARN cooking technique, not just eat, couples wanting an interactive evening, travellers staying in Seville for 4+ days (worth the time investment), summer visitors (air-conditioned market is a heat refuge), small groups celebrating special occasions. **Who it''s NOT for:** visitors who don''t want to cook on holiday (use show-cooking instead), severe celiacs (cross-contamination risk), children under 14 (knife/hot pan safety), anyone with mobility issues preventing 2 h standing. **EDITORIAL NOTE on EN-only:** this class is EN-only on GYG, consistent with the precedent that culinary tourism experiences in Spain target international travellers learning Spanish cuisine. Spanish-speaking visitors who want hands-on classes may find better value with local cooking schools booked directly (e.g., Espacio Eslava, Tres Bocados — €40-50, but Spanish-only).
+  **Who it''s for:** foodies who want to LEARN cooking technique, not just eat, couples wanting an interactive evening, travellers staying in Seville for 4+ days (worth the time investment), summer visitors (air-conditioned market is a heat refuge), small groups celebrating special occasions. **Who it''s NOT for:** visitors who don''t want to cook on holiday (use show-cooking instead), severe celiacs (cross-contamination risk), children under 14 (knife/hot pan safety), anyone with mobility issues preventing 2 h standing. **EDITORIAL NOTE on EN-only:** this class is EN-only on GetYourGuide, consistent with the precedent that culinary tourism experiences in Spain target international travellers learning Spanish cuisine. Spanish-speaking visitors who want hands-on classes may find better value with local cooking schools booked directly (e.g., Espacio Eslava, Tres Bocados — €40-50, but Spanish-only).
 
   '
 atraccionesRelacionadas:
@@ -126,7 +126,7 @@ fecha_actualizacion: '2026-05-17'
 
 ## What you'll see
 
-A **3-hour HANDS-ON Spanish cooking class** at the Triana Market — Seville's oldest market, built on the foundations of the medieval Castle of San Jorge. Top-rated cooking class on GYG with 975 reviews (4.9/5).
+A **3-hour HANDS-ON Spanish cooking class** at the Triana Market — Seville's oldest market, built on the foundations of the medieval Castle of San Jorge. Top-rated cooking class on GetYourGuide with 975 reviews (4.9/5).
 
 - **3-4 traditional Andalusian dishes** prepared by YOU under chef supervision:
   - Gazpacho or salmorejo (Andalusian cold tomato soup)

@@ -61,7 +61,7 @@ preguntasFrecuentes:
 - pregunta: ¿Por qué entrar con guía y no por mi cuenta?
   respuesta: Para la Capilla Real especialmente, el guía aporta el contexto histórico de los Reyes Católicos, la simbología iconográfica de las tumbas y los detalles del retablo flamenco. Por tu cuenta verías los monumentos pero te perderías capas de significado. Las entradas individuales por separado salen sobre 17-20 €, así que añadir guía profesional + Alcaicería + Madraza por 36 € es ratio razonable.
 - pregunta: ¿Cuándo es mejor reservar?
-  respuesta: Con varios días de antelación. El producto tiene la distinción "Likely to sell out" en GYG y con frecuencia se agotan las plazas en temporada alta. En invierno y entre semana hay más disponibilidad.
+  respuesta: Con varios días de antelación. El producto tiene la distinción suele agotarse en GetYourGuide y con frecuencia se agotan las plazas en temporada alta. En invierno y entre semana hay más disponibilidad.
 - pregunta: ¿Está bien si vengo desde un crucero o solo paso un día en Granada?
   respuesta: 'Sí, es de los planes más concentrados en información: 3 horas con dos monumentos UNESCO + dos paradas extra. Para una mañana o tarde, cubre la "Granada cristiana" completa. Combinado con la Alhambra (tarde o mañana siguiente) tendrías la historia de Granada bien servida.'
 variantes:

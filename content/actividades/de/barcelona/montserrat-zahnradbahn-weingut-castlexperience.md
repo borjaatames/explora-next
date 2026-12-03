@@ -67,8 +67,8 @@ informacionImportante:
 accesibilidad: Nicht rollstuhlgerecht. Bei eingeschränkter Mobilität vor der Buchung den Anbieter kontaktieren.
 politicaCancelacion: Kostenlose Stornierung bis 24 Stunden vorher mit voller Erstattung.
 preguntasFrecuentes:
-- pregunta: Was ist der Unterschied zur Option ohne Zahnradbahn (EXB-22)?
-  respuesta: Diese hier enthält die Zahnradbahn, das Wahrzeichen von Montserrat. Wenn sie dir egal ist und du sparen willst, kostet EXB-22 ebenfalls etwa 47 €, aber ohne Zahnradbahn. Wenn dir die typische Fahrt den Berg hinauf wichtig ist, ist das die richtige Wahl.
+- pregunta: Was ist der Unterschied zur Option ohne Zahnradbahn?
+  respuesta: Diese hier enthält die Zahnradbahn, das Wahrzeichen von Montserrat. Wenn sie dir egal ist und du sparen willst, kostet die Variante ohne Zahnradbahn ebenfalls etwa 47 €. Wenn dir die typische Fahrt den Berg hinauf wichtig ist, ist das die richtige Wahl.
 - pregunta: Welche Optionen gibt es bei der Buchung?
   respuesta: '4: (1) Zahnradbahn + Kloster (Halbtag, ca. 47 €); (2) mit Weingut und Tapas (ca. 57 €, 7 Std.); (3) mit Mittagessen und Weingut (ca. 70 €, 9 Std.); (4) mit Moreneta (ca. 5 € extra). Jede Kombination hat ihren eigenen Preis.'
 - pregunta: Lohnt sich das Mittagessen?

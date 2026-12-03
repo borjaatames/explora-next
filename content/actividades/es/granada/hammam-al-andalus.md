@@ -57,7 +57,7 @@ informacionImportante:
   - 'Instructor en 4 idiomas: español, inglés, francés e italiano'
   - Té de menta y agua ilimitados durante la sesión
   - Algunas reseñas comentan que menos personas por sesión mejoraría la experiencia
-  - Likely to sell out — reservar con antelación
+  - suele agotarse — reservar con antelación
 accesibilidad: NO adaptado para silla de ruedas. Si necesitas accesibilidad, el Hammam Palacio Nazarí es plenamente accesible (con masaje opcional a partir de 45 €).
 politicaCancelacion: Cancelación gratuita hasta 24 horas antes con reembolso íntegro.
 preguntasFrecuentes:
@@ -77,7 +77,7 @@ opinionEditorial: 'La gama alta del catálogo de hammams en Granada: el Hammam A
   Los 70 € se justifican: por separado, una sesión de 90 minutos en un hammam premium cuesta 50-60 € y un masaje de 30 min son otros 30-40 €. La opción de 4 idiomas y los grupos reducidos completan el premium. Para visitantes que quieren un final perfecto a un día de Alhambra (que está literalmente al lado) o para parejas que celebran algo especial, este es el plan más cinematográfico de Granada.
 
 
-  Pega: no es accesible para silla de ruedas (el Palacio Nazarí sí lo es), prohibido a embarazadas y a personas con hipertensión. Y se agota rápido — la distinción «Likely to sell out» y el grupo limitado a 6 hacen que en temporada alta haya que reservar con días/semanas de antelación.
+  Pega: no es accesible para silla de ruedas (el Palacio Nazarí sí lo es), prohibido a embarazadas y a personas con hipertensión. Y se agota rápido — la distinción suele agotarse y el grupo limitado a 6 hacen que en temporada alta haya que reservar con días/semanas de antelación.
 
   '
 atraccionesRelacionadas:

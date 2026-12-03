@@ -80,7 +80,7 @@ preguntasFrecuentes:
 - pregunta: Are children allowed?
   respuesta: Children from age 4 (NOT under 4). The show is family-appropriate, but be aware total duration can reach 2h 15min (with dinner) and the atmosphere is respectful to the artist — no photos during the show. Children must stay seated throughout the performance.
 - pregunta: Are El Duende and Tablao Cordobés the same?
-  respuesta: NO. **El Duende by Tablao Cordobes** is a more casual flamenco bar opened next door to the main tablao (La Rambla 33). The Tablao Cordobés is the traditional 1970 tablao with no-microphone show and formal dinner option. El Duende is a cocktail bar with flamenco performances — more relaxed nightlife atmosphere. If you want the classic tablao experience, book this product. If you prefer bar ambience, look for 'El Duende' separately on GYG (it's a different product).
+  respuesta: NO. **El Duende by Tablao Cordobes** is a more casual flamenco bar opened next door to the main tablao (La Rambla 33). The Tablao Cordobés is the traditional 1970 tablao with no-microphone show and formal dinner option. El Duende is a cocktail bar with flamenco performances — more relaxed nightlife atmosphere. If you want the classic tablao experience, book this product. If you prefer bar ambience, look for 'El Duende' separately on GetYourGuide (it's a different product).
 variantes:
 - nombre: Drink + Show
   descripcion: One drink during the 1h 20min show. Most affordable option.
@@ -94,7 +94,7 @@ variantes:
 - nombre: Restaurant Menu + Show
   descripcion: Premium selection of Spanish and Catalan tapas served at the table + dessert + coffee + unlimited drinks + show. High-quality local ingredients.
   precio: 89
-opinionEditorial: 'The **most historic flamenco tablao in Barcelona** — founded in 1970, with 55 years on Las Ramblas and the TripAdvisor Certificate of Excellence. 4,617 reviews at 4.6/5 make it one of the most established flamenco products in the city. Recurring positive sentiment centers on: (1) the WITHOUT MICROPHONES quality of the show — voice, guitar and footwork project acoustically, creating intimacy impossible in amplified venues; (2) the authentic Nasrid décor restored by the official Alhambra de Granada craftsmen (Morillas + Zubeldia); (3) the multilingual staff attention; (4) the gastronomic quality of the Spanish Tasting buffet (40+ tapas + unlimited drinks).
+opinionEditorial: 'The **most historic flamenco tablao in Barcelona** — founded in 1970, with 55 years on Las Ramblas and the TripAdvisor Certificate of Excellence. 4,617 reviews at 4.6/5 make it one of the most established flamenco products in the city. Reviews mostly highlight: (1) the WITHOUT MICROPHONES quality of the show — voice, guitar and footwork project acoustically, creating intimacy impossible in amplified venues; (2) the authentic Nasrid décor restored by the official Alhambra de Granada craftsmen (Morillas + Zubeldia); (3) the multilingual staff attention; (4) the gastronomic quality of the Spanish Tasting buffet (40+ tapas + unlimited drinks).
 
 
   **Price comparison:** the minimum price (€48 show + drink only) is the highest of the 4 major top tablaos in Barcelona — above Palau Dalmases (€30), Tablao de Carmen (includes dinner from ~€80) and Flamenco at the Theater (€25). The justification: historic, no microphones, premium décor, Las Ramblas. The Spanish Tasting Buffet (€84) probably offers the best value if you want show + complete dinner with unlimited drinks — Tablao de Carmen ends up more expensive for a standard menu.

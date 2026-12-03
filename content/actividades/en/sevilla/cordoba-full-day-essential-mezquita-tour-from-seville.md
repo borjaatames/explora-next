@@ -66,15 +66,15 @@ informacionImportante:
   aTenerEnCuenta:
   - '**The Mezquita-Cathedral is UNIQUE in the world:** Almohad mosque from 8th-10th c. reconverted into Christian cathedral in the 16th c. without dismantling the Islamic structure. Only such case in Europe'
   - '**Córdoba in summer** reaches 45-47°C — July and August are extreme; we recommend April-June or September-October'
-  - AVE option available (see premium product `cordoba-premium-small-group-tour-high-speed-train-from-seville` t979945) — 45 min by train vs. 1h45min by bus, premium small-group format
+  - AVE option available (see premium product `cordoba-premium-small-group-tour-high-speed-train-from-seville`) — 45 min by train vs. 1h45min by bus, premium small-group format
   - You'll pass by **Calle de las Flores** (Callejón del Pañuelo) — the most photographed corner of Córdoba
   - '**Climb to the Alminar Tower** is OPTIONAL and paid separately (~€3) — spectacular views'
   - 24h free cancellation with full refund
 accesibilidad: Marked as NOT suitable for people with reduced mobility. The tour includes long bus (1h45min × 2) + extensive walking in the Jewish Quarter (narrow cobbled streets) + Mezquita tour (1h+). People with reduced mobility who can walk usually manage with patience; strict wheelchair users better opt for private excursion with adapted vehicle (contact operator) or go independently by AVE train.
 politicaCancelacion: 'FREE cancellation up to 24 hours before the start time — full refund. Within 24 hours: no refunds. If you don''t show up or arrive late to the bus departure, no refund. Date changes subject to availability.'
 preguntasFrecuentes:
-- pregunta: What's the difference vs. the premium AVE option (t979945)?
-  respuesta: '**This tour (standard bus):** 10h, tourist bus transport, standard large group (15-30 people), includes breakfast and lunch, from €109. RECOMMENDED if you want affordable price + large group. **Premium AVE (t979945):** ~8h, AVE Seville-Córdoba (45 min vs. 1h45min by bus), small group MAX 8 people, more exclusive format, no included meal (you have lunch independently in Córdoba). RECOMMENDED if you value fast transport + small group. Key difference: AVE saves 2 hours of travel but you lose the included meal and the price goes up ~€50.'
+- pregunta: What's the difference vs. the premium AVE option?
+  respuesta: '**This tour (standard bus):** 10h, tourist bus transport, standard large group (15-30 people), includes breakfast and lunch, from €109. RECOMMENDED if you want affordable price + large group. **Premium AVE:** ~8h, AVE Seville-Córdoba (45 min vs. 1h45min by bus), small group MAX 8 people, more exclusive format, no included meal (you have lunch independently in Córdoba). RECOMMENDED if you value fast transport + small group. Key difference: AVE saves 2 hours of travel but you lose the included meal and the price goes up ~€50.'
 - pregunta: Why is the Mezquita-Cathedral of Córdoba important?
   respuesta: '**It''s UNIQUE in the world.** It was an Almohad mosque from the 8th c. (golden age of the Caliphate of Córdoba), with 856 columns of marble, jasper and granite forming bi-color red-white arches. In 1236 the Castilians conquer it and decide NOT to destroy it — they consecrate it as a Christian cathedral keeping the Islamic structure intact. In the 16th c. a Renaissance main chapel is built in the centre of the mosque. It''s the only monument in the world where you can see, physically integrated, an 8th-c. Islamic temple and a 16th-c. Christian cathedral coexisting in the same space. UNESCO World Heritage since 1984.'
 - pregunta: What do you see in the Jewish Quarter of Córdoba?
@@ -96,7 +96,7 @@ opinionEditorial: 'The **classic Córdoba excursion from Seville** — long-stan
   **The Mezquita-Cathedral of Córdoba** is the monument that justifies the trip — unique in the world (8th c. Almohad mosque physically fused with 16th c. Christian cathedral without dismantling any structure). UNESCO World Heritage since 1984. The 1h30min guided visit with official guide is much superior to seeing it independently with audio.
 
 
-  **Comparison with premium AVE tour (t979945):** this (bus) costs €115 including lunch; the premium AVE costs ~€165 without lunch but saves 2h of travel. If your priority is comfort + traditional meal included + price, this is the option. If you prefer speed + small group max 8 people, the AVE.
+  **Comparison with premium AVE tour:** this (bus) costs €115 including lunch; the premium AVE costs ~€165 without lunch but saves 2h of travel. If your priority is comfort + traditional meal included + price, this is the option. If you prefer speed + small group max 8 people, the AVE.
 
 
   **Who it''s for:** visitors with 2-3+ days in Seville who want to add Córdoba (the most booked excursion), those interested in Islamic history of Al-Andalus (Caliphate, ~750-1031), couples valuing all-included without organizing logistics, Spanish or English speakers. **Who it''s NOT for:** 1-day visitors in Seville (lose time on a long trip, better to focus on the city), those who prefer to go independently by AVE (cheaper and faster), strict wheelchair users (not suitable per operator), vegetarians/vegans without notice (traditional meal may not have options), visitors in July-August (extreme heat 45°C in Córdoba).

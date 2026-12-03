@@ -52,7 +52,7 @@ informacionImportante:
   aTenerEnCuenta:
   - Liqueur is only served to over-18s
   - Only some areas are wheelchair accessible and a companion is required
-  - 'The GYG listing mentions "transport" as included without details: don''t count on pickup'
+  - 'The GetYourGuide listing mentions "transport" as included without details: don''t count on pickup'
 accesibilidad: 'Partly accessible: some areas take wheelchairs, there are accessible toilets and a companion is required.'
 politicaCancelacion: Free cancellation up to 24 hours before, with a full refund.
 preguntasFrecuentes:

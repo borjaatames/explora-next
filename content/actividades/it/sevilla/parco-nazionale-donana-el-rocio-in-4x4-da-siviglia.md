@@ -50,7 +50,7 @@ politicaCancelacion: "Cancellazione gratuita fino a 24 ore prima, con rimborso c
 opinionEditorial: "Il modo più semplice per vedere Doñana senza auto da Siviglia, con El Rocío incluso. La giornata è lunga e il pranzo non è compreso; se ti interessano soprattutto gli uccelli, scegli l'inverno o la primavera."
 preguntasFrecuentes:
 - pregunta: "La guida parla italiano?"
-  respuesta: "Viator indica l'italiano tra le lingue offerte; segnalalo alla prenotazione."
+  respuesta: "L'operatore indica l'italiano tra le lingue offerte; segnalalo alla prenotazione."
 - pregunta: "Il pranzo è incluso?"
   respuesta: "No, cibo e bevande sono a tuo carico."
 - pregunta: "Da dove parte l'escursione?"

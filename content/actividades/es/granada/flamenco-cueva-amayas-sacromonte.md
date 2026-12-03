@@ -67,7 +67,7 @@ preguntasFrecuentes:
 - pregunta: ¿Vale la pena llegar antes?
   respuesta: Sí. Los asientos no están numerados y la cueva es estrecha — los primeros bancos están a 2-3 metros de los bailarines y permiten ver la cara y los pies; los del fondo ven peor pese a la cercanía. El operador recomienda llegar 30 minutos antes; con 15 minutos suele bastar fuera de temporada alta.
 - pregunta: ¿Incluye comida?
-  respuesta: No, solo una bebida (cerveza, vino, refresco o zumo). Si quieres cenar antes, hay varios restaurantes cerca en el Camino del Sacromonte. Si prefieres flamenco con cena incluida, hay otras opciones del comparador (Jardines de Zoraya con cena, por ejemplo).
+  respuesta: No, solo una bebida (cerveza, vino, refresco o zumo). Si quieres cenar antes, hay varios restaurantes cerca en el Camino del Sacromonte. Si prefieres flamenco con cena incluida, hay otras opciones de nuestra selección (Jardines de Zoraya con cena, por ejemplo).
 - pregunta: ¿Es apto para niños?
   respuesta: Sí, no hay restricción de edad. Pero ten en cuenta que dura una hora a oscuras, con palmas, taconeo y cante alto — niños muy pequeños o sensibles al ruido lo pueden pasar regular.
 variantes:

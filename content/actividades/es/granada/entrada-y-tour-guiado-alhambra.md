@@ -2,7 +2,7 @@
 titulo: Entrada a la Alhambra y tour guiado con Palacios Nazaríes
 slug: entrada-y-tour-guiado-alhambra
 ciudad: granada
-descripcion: Entrada a la Alhambra más tour guiado de 3 horas por los Palacios Nazaríes, la Alcazaba y el Generalife. La opción más económica del comparador.
+descripcion: Entrada a la Alhambra más tour guiado de 3 horas por los Palacios Nazaríes, la Alcazaba y el Generalife. La opción más económica de nuestra selección.
 slugs:
   es: entrada-y-tour-guiado-alhambra
   en: alhambra-entry-and-guided-tour
@@ -54,19 +54,19 @@ informacionImportante:
   - El ticket permite acceder una sola vez a los Palacios Nazaríes, el Generalife y la Alcazaba, y se hace con el guía
   - El recorrido incluye una pausa de 5-10 minutos
   - La cancelación tiene una ventana de 2 días, no de 24 horas como otras visitas
-accesibilidad: El operador indica expresamente que esta visita NO es apta para personas en silla de ruedas. Si necesitas accesibilidad, esta no es la opción; consúltalo en el comparador o directamente con otros operadores.
+accesibilidad: El operador indica expresamente que esta visita NO es apta para personas en silla de ruedas. Si necesitas accesibilidad, esta no es la opción; consúltalo de nuestra selección o directamente con otros operadores.
 politicaCancelacion: 'Cancelación hasta 2 días antes con reembolso del 60 %. Ojo: la ventana es de 48 horas, no de 24 como en la mayoría de visitas de esta página. A cambio, el porcentaje de reembolso es algo mayor.'
 preguntasFrecuentes:
 - pregunta: ¿Por qué es la más barata?
   respuesta: Por el formato. Es una entrada con tour guiado en grupo, sin extras de recogida ni servicios añadidos, de un operador con mucho volumen (más de 3.500 reseñas). El contenido —Palacios Nazaríes, Alcazaba y Generalife— es el mismo que en visitas más caras; lo que no incluye son los plus de grupo reducido o privado.
 - pregunta: ¿La calidad-precio es buena de verdad?
-  respuesta: 'Es su punto fuerte: en las reseñas, la valoración de relación calidad-precio es de las más altas del comparador, y la del guía aún más. Por 50 € es difícil pedir más en una visita guiada a la Alhambra. La etiqueta «Mejor valorados» de GetYourGuide va en la misma línea.'
+  respuesta: 'Es su punto fuerte: en las reseñas, la valoración de relación calidad-precio es de las más altas de nuestra selección, y la del guía aún más. Por 50 € es difícil pedir más en una visita guiada a la Alhambra. La etiqueta «Mejor valorados» de GetYourGuide va en la misma línea.'
 - pregunta: ¿Qué significa la ventana de cancelación de 2 días?
   respuesta: Que para cancelar y recibir el reembolso del 60 % tienes que hacerlo con 48 horas de antelación, no con 24 como en otras visitas de esta página. Si necesitas margen para decidir hasta el último día, tenlo en cuenta; a cambio, el porcentaje de reembolso aquí es algo mayor.
 - pregunta: ¿Es accesible para sillas de ruedas?
   respuesta: 'No. El operador lo indica expresamente: esta visita no es apta para personas en silla de ruedas. Si necesitas accesibilidad, descártala y busca otra opción.'
 - pregunta: ¿Qué idiomas tiene?
-  respuesta: Español e inglés, con guía oficial en directo. Es una oferta de idiomas básica; si necesitas francés, alemán o italiano, revisa otras visitas del comparador.
+  respuesta: Español e inglés, con guía oficial en directo. Es una oferta de idiomas básica; si necesitas francés, alemán o italiano, revisa otras visitas de nuestra selección.
 - pregunta: ¿Puedo quedarme después de la visita guiada?
   respuesta: Sí, en las zonas «sin entradas» del complejo. Tu ticket te permite acceder una sola vez a las zonas con cupo (Palacios Nazaríes, Generalife, Alcazaba) y eso se hace con el guía; el resto del recinto puedes recorrerlo por tu cuenta al terminar.
 variantes:
@@ -74,10 +74,10 @@ variantes:
 - alhambra-grupo-reducido
 - alhambra-tour-guiado-con-entradas
 avisoReserva: Las entradas de la Alhambra se agotan con semanas de antelación
-opinionEditorial: 'Es la opción más económica del comparador, y no porque recorte en lo importante: te lleva a las tres zonas que de verdad importan —Palacios Nazaríes, Alcazaba y Generalife— con guía oficial, por 50 €. Lo que no tiene son los extras: ni grupo reducido, ni recogida, ni servicios añadidos. Si tu prioridad es ver la Alhambra bien explicada al mejor precio, esta es la apuesta.
+opinionEditorial: 'Es la opción más económica de nuestra selección, y no porque recorte en lo importante: te lleva a las tres zonas que de verdad importan —Palacios Nazaríes, Alcazaba y Generalife— con guía oficial, por 50 €. Lo que no tiene son los extras: ni grupo reducido, ni recogida, ni servicios añadidos. Si tu prioridad es ver la Alhambra bien explicada al mejor precio, esta es la apuesta.
 
 
-  Y los números la respaldan: más de 3.500 reseñas, etiqueta de «Mejor valorados» y —lo más relevante— una de las mejores notas del comparador en relación calidad-precio. Es de los pocos casos en que «lo barato» y «lo bien valorado» coinciden.
+  Y los números la respaldan: más de 3.500 reseñas, etiqueta de «Mejor valorados» y —lo más relevante— una de las mejores notas de nuestra selección en relación calidad-precio. Es de los pocos casos en que «lo barato» y «lo bien valorado» coinciden.
 
 
   Dos salvedades honestas. La primera: el operador indica expresamente que **no es accesible en silla de ruedas**; si necesitas accesibilidad, descártala sin más. La segunda: la cancelación tiene una **ventana de 2 días**, no de 24 horas como casi todas las demás —el reembolso es algo mayor (60 %), pero tienes menos margen para decidir a última hora—. Con eso claro, es la opción de mejor relación calidad-precio para una primera visita a la Alhambra.
@@ -151,14 +151,14 @@ Tu ticket permite acceder **una sola vez** a las zonas con cupo (Palacios Nazar�
 
 ## A quién se lo recomiendo
 
-- Si quieres ver la Alhambra con guía oficial al mejor precio del comparador.
+- Si quieres ver la Alhambra con guía oficial al mejor precio de nuestra selección.
 - Si te vale un grupo estándar y no necesitas formato reducido ni privado.
 - Si valoras la relación calidad-precio: es de las mejor puntuadas en ese aspecto.
 - Si te basta con guía en español o inglés.
 
 ## A quién NO se lo recomiendo
 
-- Si necesitas accesibilidad en silla de ruedas: el operador indica expresamente que no es apta. Revisa otras opciones del comparador.
+- Si necesitas accesibilidad en silla de ruedas: el operador indica expresamente que no es apta. Revisa otras opciones de nuestra selección.
 - Si quieres poder cancelar hasta 24 horas antes. Aquí la ventana es de 2 días; si necesitas margen de última hora, mira la [visita guiada en grupo](/ciudades/granada/actividades/visita-guiada-alhambra-generalife).
 - Si quieres un grupo pequeño. Para eso está el [grupo reducido](/ciudades/granada/actividades/alhambra-grupo-reducido) o el [tour privado](/ciudades/granada/actividades/alhambra-tour-privado).
 - Si necesitas guía en francés, alemán o italiano: esta opción solo ofrece español e inglés.

@@ -69,7 +69,7 @@ preguntasFrecuentes:
 - pregunta: ¿Incluye recogida en el hotel?
   respuesta: No en el precio base, pero la recogida está disponible como opción en algunas modalidades. Si te interesa, consulta la disponibilidad al reservar; el punto de encuentro por defecto siempre está dentro del recinto de la Alhambra.
 - pregunta: ¿En cuántos idiomas está disponible?
-  respuesta: 'En cinco: español, inglés, alemán, francés e italiano. Es de las visitas con la oferta de idiomas más amplia del comparador, útil si viajas en un grupo de idiomas mixtos o necesitas alemán o italiano.'
+  respuesta: 'En cinco: español, inglés, alemán, francés e italiano. Es de las visitas con la oferta de idiomas más amplia de nuestra selección, útil si viajas en un grupo de idiomas mixtos o necesitas alemán o italiano.'
 - pregunta: ¿Es habitual que se cancele el tour?
   respuesta: Muy poco. El operador indica que, en casos raros (menos del 0,3 %), el tour puede cancelarse por falta de disponibilidad de entradas. La hora sí puede cambiar por motivos operativos, pero te avisan con antelación.
 variantes:
@@ -80,7 +80,7 @@ avisoReserva: Las entradas de la Alhambra se agotan con semanas de antelación
 opinionEditorial: 'Lo que distingue a esta visita es la flexibilidad. No es un único producto, son hasta siete modalidades distintas bajo el mismo paraguas: tour estándar, grupo reducido, privado, en cinco idiomas e incluso un taller sobre las fragancias de Al-Ándalus. Si tienes una necesidad concreta —un idioma poco común, un formato específico, una experiencia algo distinta—, aquí es probable que la encuentres.
 
 
-  Esa flexibilidad tiene su contrapartida en el precio: a 96 € es de las opciones más caras del comparador, y su histórico de reseñas (432) es más corto que el de los operadores con miles de valoraciones. Eso no es malo —su nota es de 4,8 y un 91 % de viajeros hispanohablantes le dan la máxima—, pero sí significa que tiene menos rodaje que las visitas más reservadas.
+  Esa flexibilidad tiene su contrapartida en el precio: a 96 € es de las opciones más caras de nuestra selección, y su histórico de reseñas (432) es más corto que el de los operadores con miles de valoraciones. Eso no es malo —su nota es de 4,8 y un 91 % de viajeros hispanohablantes le dan la máxima—, pero sí significa que tiene menos rodaje que las visitas más reservadas.
 
 
   Mi lectura: es la opción a considerar si vienes con un requisito que las visitas más estándar no cubren —el idioma, el formato, el taller temático— o si quieres recogida como añadido. Si lo que buscas es una visita guiada convencional al mejor precio, hay opciones más económicas y con más reseñas en este mismo comparador.
@@ -168,6 +168,6 @@ La entrada a la Alhambra es **nominativa** y limitada: hay que dar los datos del
 ## A quién NO se lo recomiendo
 
 - Si buscas la mejor relación calidad-precio. A 96 € es de las más caras; la [entrada con tour guiado](/ciudades/granada/actividades/entrada-y-tour-guiado-alhambra) cubre lo esencial por mucho menos.
-- Si te da seguridad un operador con mucho rodaje: aquí hay 432 reseñas, frente a los miles de otras visitas del comparador.
+- Si te da seguridad un operador con mucho rodaje: aquí hay 432 reseñas, frente a los miles de otras visitas de nuestra selección.
 - Si necesitas accesibilidad garantizada en silla de ruedas: el operador no la detalla.
 - Si quieres una visita corta y sencilla. La duración variable y las siete modalidades pueden ser más de lo que necesitas.

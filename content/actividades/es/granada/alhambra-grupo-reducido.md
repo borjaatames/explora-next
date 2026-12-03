@@ -56,16 +56,16 @@ informacionImportante:
   - Las sillas de bebé deben guardarse en las taquillas durante el acceso a los edificios
   - El acceso en silla de ruedas se hace por un recorrido alternativo; el guía lo explica en el punto de encuentro
 accesibilidad: 'El acceso en silla de ruedas se realiza por un recorrido alternativo dentro de la Alhambra; el guía lo explica en el punto de encuentro. Aun así, el terreno del recinto es irregular: si necesitas accesibilidad, confírmalo con el operador antes de reservar.'
-politicaCancelacion: Cancelación hasta 24 horas antes con reembolso del 60 %. No es cancelación gratuita —la Alhambra no devuelve las entradas al operador—, pero el porcentaje de reembolso es algo mayor que el del resto de visitas del comparador.
+politicaCancelacion: Cancelación hasta 24 horas antes con reembolso del 60 %. No es cancelación gratuita —la Alhambra no devuelve las entradas al operador—, pero el porcentaje de reembolso es algo mayor que el del resto de visitas de nuestra selección.
 preguntasFrecuentes:
 - pregunta: ¿Es la mejor relación entre precio y tamaño de grupo?
-  respuesta: Es de las más equilibradas. Por un precio intermedio entras en un grupo reducido —oyes mejor al guía y el ritmo es más cómodo— sin pagar el precio de un tour privado. Cuesta algo menos que otras visitas de grupo reducido del comparador, así que si buscas formato pequeño sin disparar el gasto, es una buena candidata.
+  respuesta: Es de las más equilibradas. Por un precio intermedio entras en un grupo reducido —oyes mejor al guía y el ritmo es más cómodo— sin pagar el precio de un tour privado. Cuesta algo menos que otras visitas de grupo reducido de nuestra selección, así que si buscas formato pequeño sin disparar el gasto, es una buena candidata.
 - pregunta: ¿Qué incluye además de la Alhambra?
   respuesta: El ticket cubre los Palacios Nazaríes, la Alcazaba, el Generalife y sus jardines, además del Palacio de Carlos V, e incluye radioguías. Si eliges esa opción al reservar, también se puede añadir la visita a la Fundación Rodríguez Acosta, un carmen-museo cercano.
 - pregunta: ¿Es accesible en silla de ruedas?
-  respuesta: Parcialmente. El acceso en silla de ruedas se hace por un recorrido alternativo dentro del recinto, y el guía te lo explica en el punto de encuentro. No es una visita plenamente adaptada, pero el operador sí contempla esta opción, a diferencia de otras del comparador. Confírmalo antes de reservar.
+  respuesta: Parcialmente. El acceso en silla de ruedas se hace por un recorrido alternativo dentro del recinto, y el guía te lo explica en el punto de encuentro. No es una visita plenamente adaptada, pero el operador sí contempla esta opción, a diferencia de otras de nuestra selección. Confírmalo antes de reservar.
 - pregunta: ¿Por qué la cancelación reembolsa el 60 %?
-  respuesta: Sigue sin ser cancelación gratuita —la entrada a la Alhambra no es reembolsable para el operador—, pero este operador devuelve un 60 % si cancelas con 24 horas de antelación, algo por encima del 50 % habitual en el comparador.
+  respuesta: Sigue sin ser cancelación gratuita —la entrada a la Alhambra no es reembolsable para el operador—, pero este operador devuelve un 60 % si cancelas con 24 horas de antelación, algo por encima del 50 % habitual de nuestra selección.
 - pregunta: ¿Con cuánta antelación conviene reservar?
   respuesta: 'El operador recomienda al menos una semana, y es buen consejo: la Alhambra se agota con tiempo y, además, las plazas de grupo reducido son limitadas por definición. Cuanto antes reserves, más fácil cuadrar fecha e idioma.'
 variantes:
@@ -79,7 +79,7 @@ opinionEditorial: 'Esta visita se mueve en el punto medio del catálogo, y lo ha
   Tiene un par de detalles que la diferencian. Dedica **una hora completa al Generalife**, más de lo habitual en visitas de 3 horas, así que si los jardines te interesan tanto como los palacios, aquí los disfrutas con calma. Y la cancelación reembolsa un **60 %** en lugar del 50 % habitual: sigue sin ser gratuita —es la norma de la Alhambra—, pero el margen es algo mejor.
 
 
-  En accesibilidad es de las más razonables del comparador: no es una visita plenamente adaptada, pero el operador sí contempla un recorrido alternativo para sillas de ruedas y el guía lo explica al empezar. No es garantía total, así que conviene confirmarlo antes de reservar, pero al menos no es un «no» rotundo como en otras opciones.
+  En accesibilidad es de las más razonables de nuestra selección: no es una visita plenamente adaptada, pero el operador sí contempla un recorrido alternativo para sillas de ruedas y el guía lo explica al empezar. No es garantía total, así que conviene confirmarlo antes de reservar, pero al menos no es un «no» rotundo como en otras opciones.
 
   '
 atraccionesRelacionadas:

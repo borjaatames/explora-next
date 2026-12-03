@@ -2,7 +2,7 @@
 titulo: 'Sevilla: Casa de la Memoria — Show de Flamenco Íntimo (Top Rated 4,8 · 13.526 Reseñas)'
 slug: casa-de-la-memoria-flamenco-show-intimo-sevilla
 ciudad: sevilla
-descripcion: Espectáculo flamenco de 1 hora en la Casa de la Memoria de Sevilla — patio andaluz tradicional con solo 2 filas de asientos para una experiencia INTIMA al máximo. 13.526 reseñas con 4,8/5. «Likely to sell out». Pases 19:30 y 21:00. Desde 24 €. Artistas diferentes cada noche, calidad artística reconocida internacionalmente.
+descripcion: Espectáculo flamenco de 1 hora en la Casa de la Memoria de Sevilla — patio andaluz tradicional con solo 2 filas de asientos para una experiencia INTIMA al máximo. 13.526 reseñas con 4,8/5. suele agotarse. Pases 19:30 y 21:00. Desde 24 €. Artistas diferentes cada noche, calidad artística reconocida internacionalmente.
 slugs:
   es: casa-de-la-memoria-flamenco-show-intimo-sevilla
   en: seville-casa-de-la-memoria-flamenco-show-intimate
@@ -28,7 +28,7 @@ highlights:
 - Artistas internacionalmente aclamados — el cuadro cambia cada noche (3 bailaores + 2 cantaores + guitarrista)
 - Pases diarios a las 19:30 y 21:00 (1 hora cada uno)
 - Calle Cuna 6 — pleno centro histórico de Sevilla
-- «Likely to sell out» — reserva con antelación (especialmente julio-agosto y fines de semana)
+- suele agotarse — reserva con antelación (especialmente julio-agosto y fines de semana)
 - Cancelación GRATUITA hasta 24 h antes
 incluye:
 - Espectáculo flamenco en directo de 1 hora
@@ -64,7 +64,7 @@ informacionImportante:
   - '**Capacidad limitada a ~30-50 plazas** en 2 filas alrededor del escenario — esa es su diferencia clave vs. teatros grandes'
   - Asientos NO son numerados — primero en llegar elige (la PRIMERA FILA ofrece la experiencia más íntima, vale la pena llegar 20 min antes)
   - 'Pases diarios: 19:30 y 21:00 (1 hora cada uno) — verifica disponibilidad al reservar'
-  - '**«Likely to sell out»** — reserva con antelación, especialmente julio-agosto y fines de semana'
+  - '**suele agotarse** — reserva con antelación, especialmente julio-agosto y fines de semana'
   - Foto y vídeo permitidos en muchos casos (sin flash) — verifica reglas al inicio del show
   - Edificio histórico s. XVI — el patio andaluz es parte de la experiencia
   - 'Artistas cambian cada noche — el cuadro habitual: 3 bailaores + 2 cantaores + 1 guitarrista'

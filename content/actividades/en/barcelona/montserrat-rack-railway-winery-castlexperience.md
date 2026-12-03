@@ -2,7 +2,7 @@
 titulo: Montserrat with Rack Railway, Black Madonna and 10th-Century Winery
 slug: montserrat-rack-railway-winery-castlexperience
 ciudad: barcelona
-descripcion: 'Flexible 6-10 hour excursion: coach, rack railway, monastery, optional Moreneta and 10th-century winery with tasting and tapas (optional). The most complete Castlexperience offer on GYG.'
+descripcion: 'Flexible 6-10 hour excursion: coach, rack railway, monastery, optional Moreneta and 10th-century winery with tasting and tapas (optional). The most complete Castlexperience offer on GetYourGuide.'
 slugs:
   es: montserrat-cremallera-bodega-castlexperience
   en: montserrat-rack-railway-winery-castlexperience
@@ -67,8 +67,8 @@ informacionImportante:
 accesibilidad: Tour not wheelchair accessible. For limited mobility, contact the operator before booking.
 politicaCancelacion: Free cancellation up to 24 hours before with full refund.
 preguntasFrecuentes:
-- pregunta: What's the difference vs the no-rack-railway option (EXB-22)?
-  respuesta: This DOES include rack railway (iconic for Montserrat). If you don't care about it and prefer to save, EXB-22 is ~€47 too but without rack railway. If you value the iconic image of the rack railway climbing the mountain, this is the choice.
+- pregunta: What's the difference vs the no-rack-railway option?
+  respuesta: This DOES include rack railway (iconic for Montserrat). If you don't care about it and prefer to save, the version without the rack railway is also about €47. If you value the iconic image of the rack railway climbing the mountain, this is the choice.
 - pregunta: What options are available when booking?
   respuesta: '4: (1) Rack railway + monastery (half-day, ~€47); (2) With winery and tapas (~€57, 7h); (3) With full lunch and winery (~€70, 9h); (4) With Moreneta included (~€5 extra). Each combination has its price.'
 - pregunta: Is the full lunch worth it?
@@ -82,7 +82,7 @@ variantes:
 opinionEditorial: 'The Castlexperience variant on GetYourGuide and the most complete of its catalog. €47 for the basic option with rack railway included is competitive, and if you upgrade to the option with winery and tapas (~€57) you essentially get full day with culture + oenology for a reasonable price.
 
 
-  Compared to its Viator twin (EXB-23, same operator with rack railway + winery + tapas), here you''ll find the same content but through GetYourGuide instead of Viator. For the end customer it''s indifferent; book where you have better confidence in the platform.
+
 
 
   Worth knowing: groups are 20 people and the operator shares transport with other groups. For an intimate format, see [the small-group tour with hotel pickup](/en/cities/barcelona/activities/barcelona-and-montserrat-small-group-hotel-pickup).

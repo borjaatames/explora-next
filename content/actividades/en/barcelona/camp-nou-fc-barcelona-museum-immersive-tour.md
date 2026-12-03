@@ -65,8 +65,8 @@ informacionImportante:
   - The visit is fully adapted for people with reduced mobility and wheelchair users
   - Children under 4 join free but require a ticket (pick up at the ticket office)
   - Non-refundable — once booked, no cancellation
-  - Robokeeper, Barça Virtual Dream, Digital Memory are paid add-ons — only included in the Total Experience Pass (t700918, ~€49)
-  - '**Precio oficial en `fcbarcelona.com`: €28. En GYG: ~€32**'
+  - Robokeeper, Barça Virtual Dream, Digital Memory are paid add-ons — only included in the Total Experience Pass (FC Barcelona Museum Total Experience Pass (with VR & Robokeeper))
+  - '**Precio oficial en `fcbarcelona.com`: €28. En GetYourGuide: ~€32**'
 accesibilidad: The visit is fully wheelchair accessible — FC Barcelona explicitly states it's adapted for people with reduced mobility. Lifts and ramps throughout the museum and viewpoint area. Assistance dogs allowed; other pets not. Children under 4 free.
 politicaCancelacion: 'NON-refundable. Once booked, the ticket cannot be cancelled, refunded or rescheduled. Note: ticket is valid 1 day - 4 months from purchase, so you have flexibility on when to use it within that window — but the specific booking date can''t be moved retroactively.'
 preguntasFrecuentes:
@@ -76,17 +76,17 @@ preguntasFrecuentes:
   respuesta: FC Barcelona's published target is late 2027 or early 2028. The stadium is currently operating at 62,652 capacity (vs. 105,000 target) for matches following Phase 1C licence approval in March 2026. Tours of the stadium bowl will gradually return as renovation phases complete — most likely starting with restricted areas first. Until then, the «Barça Immersive Tour» is the only FC Barcelona experience available at the venue.
 - pregunta: Is the immersive museum worth visiting if I'm not a football fan?
   respuesta: Reviews suggest YES, with caveats. The recurring sentiment from non-fans is «I don't watch football but the museum is genuinely impressive and emotional». The 360° Camp Nou Live room (recreating match-day atmosphere with crowd sounds, video projections, and tactile elements) is the most-praised element among non-fans. Football fans rate it consistently higher. If you have only 1 day in Barcelona and limited interest in football, skip; if you have 3+ days, it's a legitimate cultural experience.
-- pregunta: Should I book this or the Total Experience Pass (t700918)?
-  respuesta: This basic ticket (~€28) covers museum + audio guide + 360° room + construction viewpoint. The Total Experience Pass (t700918, ~€49) adds Robokeeper challenge (3 shots), Barça Virtual Dream VR experience, and a digital memory photo of your visit. The €21 difference is fair if you have kids who'd love the Robokeeper and VR (highly engaging for ages 6-14), or if you're a hardcore Barça fan wanting the full experience. For most adult casual visitors, the basic ticket is enough — the museum content is what justifies the visit, not the gamified extras.
+- pregunta: Should I book this or the Total Experience Pass (FC Barcelona Museum Total Experience Pass (with VR & Robokeeper))?
+  respuesta: This basic ticket (~€28) covers museum + audio guide + 360° room + construction viewpoint. The Total Experience Pass (FC Barcelona Museum Total Experience Pass (with VR & Robokeeper)) adds Robokeeper challenge (3 shots), Barça Virtual Dream VR experience, and a digital memory photo of your visit. The €21 difference is fair if you have kids who'd love the Robokeeper and VR (highly engaging for ages 6-14), or if you're a hardcore Barça fan wanting the full experience. For most adult casual visitors, the basic ticket is enough — the museum content is what justifies the visit, not the gamified extras.
 variantes:
 - camp-nou-fc-barcelona-museum-total-experience-pass
-opinionEditorial: 'Official FC Barcelona Museum ticket during the Camp Nou renovation period (2022-2028) — 12,092 reviews at 4.3/5, sold directly by FC Barcelona. The product is honestly named: it''s a museum visit with the «Barça Immersive Tour» format (interactive exhibits, 360° room, construction viewpoint), NOT a stadium tour. The recurring positive sentiment focuses on the 360° Camp Nou Live room (matchday atmosphere recreation with crowd sounds and projections) and the museum''s emotional pull even for non-fans. The recurring complaint, predictably, is «I expected to see inside the stadium» — read the listing before booking.
+opinionEditorial: 'Official FC Barcelona Museum ticket during the Camp Nou renovation period (2022-2028) — 12,092 reviews at 4.3/5, sold directly by FC Barcelona. The product is honestly named: it''s a museum visit with the «Barça Immersive Tour» format (interactive exhibits, 360° room, construction viewpoint), NOT a stadium tour. The what reviewers praise most focuses on the 360° Camp Nou Live room (matchday atmosphere recreation with crowd sounds and projections) and the museum''s emotional pull even for non-fans. The recurring complaint, predictably, is «I expected to see inside the stadium» — read the listing before booking.
 
 
-  **Price comparison:** the official FC Barcelona website (`fcbarcelona.com`) sells the Basic Ticket at **€28**. GetYourGuide sells it at ~€32 (~$35) — €4 more for platform service. If you don''t have a GYG loyalty preference, book directly with `fcbarcelona.com` to save €4.
+  **Price comparison:** the official FC Barcelona website (`fcbarcelona.com`) sells the Basic Ticket at **€28**. GetYourGuide sells it at ~€32 (~$35) — €4 more for platform service. If you don''t have a GetYourGuide loyalty preference, book directly with `fcbarcelona.com` to save €4.
 
 
-  Two operational notes: **(1)** the visit is fully wheelchair accessible (FC Barcelona explicitly states this). **(2)** the immersive 360° room includes flashing lights and is NOT recommended for visitors with epilepsy or photosensitivity. The Barça Virtual Dream, Robokeeper, and Digital Memory are paid add-ons NOT included in the basic ticket — if you want them, book the Total Experience Pass (t700918) instead which bundles them at ~€49.
+  Two operational notes: **(1)** the visit is fully wheelchair accessible (FC Barcelona explicitly states this). **(2)** the immersive 360° room includes flashing lights and is NOT recommended for visitors with epilepsy or photosensitivity. The Barça Virtual Dream, Robokeeper, and Digital Memory are paid add-ons NOT included in the basic ticket — if you want them, book the Total Experience Pass (FC Barcelona Museum Total Experience Pass (with VR & Robokeeper)) instead which bundles them at ~€49.
 
 
   Who it''s for: FC Barcelona fans (must-do during the stadium renovation), football enthusiasts in general, cultural visitors with 3+ days in Barcelona, families with kids 8+ (museum is engaging for them, especially the 360° room), and travellers building a Barcelona itinerary that includes non-Gaudí experiences. Who it''s NOT for: travellers expecting a traditional stadium tour (the bowl is closed — read the listing), visitors with epilepsy (the 360° room is intense), and anyone in a rush (the visit needs 1.5-2 hours minimum to be worthwhile at this price).
@@ -183,4 +183,4 @@ Official FC Barcelona Museum visit with the «Barça Immersive Tour» format —
 - Travellers expecting a traditional stadium tour (the bowl is closed).
 - Visitors with epilepsy (the 360° room has flashing lights).
 - Anyone in a rush (visit needs 1.5-2 hours minimum).
-- Hardcore Barça fans wanting the full experience — book Total Experience Pass (t700918) for €49 instead.
+- Hardcore Barça fans wanting the full experience — book Total Experience Pass ([FC Barcelona Museum Total Experience Pass (with VR & Robokeeper)](/en/cities/barcelona/activities/camp-nou-fc-barcelona-museum-total-experience-pass)) for €49 instead.

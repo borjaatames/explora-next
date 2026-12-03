@@ -2,7 +2,7 @@
 titulo: 'Costa Adeje: cruzeiro ecológico de golfinhos e baleias'
 slug: cruzeiro-ecologico-golfinhos-baleias-costa-adeje
 ciudad: tenerife
-descripcion: Catamarã à vela de 3 ou 5 horas a partir de Puerto Colón pela faixa marinha Teno-Rasca, com hidrofone, banho no mar, sanduíches e bebidas a bordo. 4,6/5 no GYG.
+descripcion: Catamarã à vela de 3 ou 5 horas a partir de Puerto Colón pela faixa marinha Teno-Rasca, com hidrofone, banho no mar, sanduíches e bebidas a bordo. 4,6/5 no GetYourGuide.
 slugs:
   es: crucero-ecologico-delfines-ballenas-costa-adeje
   en: eco-cruise-dolphins-whales-costa-adeje

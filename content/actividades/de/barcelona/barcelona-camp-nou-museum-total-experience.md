@@ -68,7 +68,7 @@ informacionImportante:
   - 'Digital Memory: 1 personalisiertes Foto deines Besuchs, digital geliefert'
   - Kinder unter 4 Jahren kommen kostenlos mit, brauchen aber ein Ticket (an der Kasse abholen)
   - 'Nicht erstattbar: Nach der Buchung keine Stornierung'
-  - '**Offizieller Preis auf fcbarcelona.com: 49 €. Bei GYG: ca. 54 €** (ca. 59 $)'
+  - '**Offizieller Preis auf fcbarcelona.com: 49 €. Bei GetYourGuide: ca. 54 €** (ca. 59 $)'
 accesibilidad: 'Der Besuch ist vollständig rollstuhlgerecht: Der FC Barcelona gibt ausdrücklich an, dass er für Menschen mit eingeschränkter Mobilität angepasst ist. Aufzüge und Rampen im ganzen Museum, am Aussichtspunkt, im Robokeeper-Bereich und in der VR-Zone. Assistenzhunde erlaubt. Kinder unter 4 Jahren frei.'
 politicaCancelacion: NICHT erstattbar. Nach der Buchung kann das Ticket weder storniert, erstattet noch umgebucht werden. Es gilt 1 Tag ab dem gebuchten Datum; innerhalb der Gültigkeit ist keine Umbuchung möglich.
 preguntasFrecuentes:

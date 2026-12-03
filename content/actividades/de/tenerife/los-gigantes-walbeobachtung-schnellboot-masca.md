@@ -56,20 +56,20 @@ informacionImportante:
   noAptoPara:
   - Wer die Bewegung eines schnellen Boots nicht verträgt
   aTenerEnCuenta:
-  - 'Das GYG-Angebot widerspricht sich bei Schnorchelausrüstung und Abholung: Frag beim Anbieter nach'
+  - 'Das GetYourGuide-Angebot widerspricht sich bei Schnorchelausrüstung und Abholung: Frag beim Anbieter nach'
   - Kein Rauchen (auch kein Dampfen), kein Alkohol, keine Drogen, keine Lautsprecher
   - Die Route kann sich je nach Seegang ändern
 accesibilidad: GetYourGuide gibt es als rollstuhlgerecht an; da es ein Schnellboot ist, frag vor der Buchung beim Anbieter nach.
 politicaCancelacion: Kostenlose Stornierung bis 24 Stunden vorher, mit voller Rückerstattung.
 preguntasFrecuentes:
 - pregunta: Wie lange bleibt man bei den Walen?
-  respuesta: Laut GYG-Ablauf etwa 15 Minuten Beobachtung nach 30 Minuten Fahrt; der Rest ist die Fahrt an den Klippen und der Stopp in Masca.
+  respuesta: Laut GetYourGuide-Ablauf etwa 15 Minuten Beobachtung nach 30 Minuten Fahrt; der Rest ist die Fahrt an den Klippen und der Stopp in Masca.
 - pregunta: Kann ich baden?
   respuesta: Ja, es gibt einen Stopp von etwa 15 Minuten in der Bucht von Masca zum Baden oder Schnorcheln, mit einem Getränk inklusive.
 - pregunta: Soll ich Schnorchelausrüstung mitbringen?
   respuesta: Die Beschreibung bittet darum, eigene mitzubringen, obwohl sie in der Liste als inklusive steht. Bring sie mit, wenn du kannst.
 - pregunta: Ist die Abholung inklusive?
-  respuesta: GYG gibt sie als inklusive an, nennt aber keine Abholpunkte oder Zeiten. Plan ein, selbst zum Hafen von Los Gigantes zu kommen.
+  respuesta: GetYourGuide gibt sie als inklusive an, nennt aber keine Abholpunkte oder Zeiten. Plan ein, selbst zum Hafen von Los Gigantes zu kommen.
 opinionEditorial: 'Wenn du in Los Gigantes, Puerto de Santiago oder Playa de la Arena wohnst, ist das der direkteste Weg, Wale und Delfine zu sehen und unterwegs die Klippen von unten, wo sie wirklich beeindrucken. Das Schnellboot ist schnell und holprig: nichts für alle, die leicht seekrank werden oder die gemächliche Beobachtung eines großen Boots suchen.'
 guiasRelacionadas:
 - walbeobachtung-teneriffa

@@ -22,7 +22,7 @@ cancelacionGratuita: true
 reservaSinPagar: true
 horasCancelacion: 24
 highlights:
-- Max 8 people group — the most intimate ratio in the comparator alongside EXB-26
+- Max 8 people group — the most intimate ratio in our selection
 - Sant Joan funicular included (climbs to the highest viewpoint of the park)
 - Easy hike on the Natural Park trails with wildlife and geology commentary
 - '5 languages available: Spanish, Catalan, English, German, Basque'
@@ -64,20 +64,20 @@ informacionImportante:
 accesibilidad: Wheelchair accessible per operator declaration. Confirm at booking in case the specific van model doesn't adapt to your wheelchair.
 politicaCancelacion: Free cancellation up to 24 hours before with full refund. If the operator cancels for weather, also 100% refund.
 preguntasFrecuentes:
-- pregunta: What's the difference vs Mont Escape (EXB-03)?
+- pregunta: What's the difference vs Mont Escape?
   respuesta: Both are small van groups. Mont Escape uses the Aeri cable car; this uses the Sant Joan funicular. UNIque operates in more languages (5 vs 3) and is wheelchair accessible. Mont Escape has 1,146 reviews vs 1,033 for UNIque — both at 4.9 ★.
 - pregunta: What does the funicular consist of?
   respuesta: The Sant Joan funicular is a traditional funicular climbing from the monastery (725 m) to the Sant Joan viewpoint (1,000 m) in about 7 minutes. It's different from the cable car (Aeri) that climbs from the valley to the monastery. From the upper viewpoint you see all Montserrat peaks and, on clear days, even the Pyrenees.
 - pregunta: How difficult is the hike?
   respuesta: Not difficult. It's an easy hike designed for all levels. The guide provides hiking poles. If you have serious mobility issues, contact in advance.
 - pregunta: What languages does the guide speak?
-  respuesta: Spanish, Catalan, English, German or Basque. Select language at booking — one of the few comparator tours offering so many languages in small group format.
+  respuesta: Spanish, Catalan, English, German or Basque. Select language at booking — one of the few selection tours offering so many languages in small group format.
 - pregunta: Is the Moreneta included?
   respuesta: Basilica and monastery access included. The Throne Room where the Moreneta is is NOT explicitly included — ask the guide on arrival if you want to see her during free time.
 variantes:
 - montserrat-cable-car-and-easy-hike-small-group
 - montserrat-private-tour-hotel-pickup
-opinionEditorial: 'Direct alternative to Mont Escape (EXB-03) in small-group format. The choice between them is practical: if you want cable car from the valley and basic hike, Mont Escape (€74) or this (€68) are equivalent. UNIque has a couple of advantages: 5 languages available (Mont Escape only has 3) and wheelchair accessibility declaration if confirmed with operator.
+opinionEditorial: 'Direct alternative to Mont Escape in small-group format. The choice between them is practical: if you want cable car from the valley and basic hike, Mont Escape (€74) or this (€68) are equivalent. UNIque has a couple of advantages: 5 languages available (Mont Escape only has 3) and wheelchair accessibility declaration if confirmed with operator.
 
 
   What you pay: €68 for base option. For that price you get group of 8, qualified guide, Sant Joan funicular (Montserrat''s most interesting upgrade), park hike and included hiking poles. If you want nature + small group + multilingual, this option offers most versatility.

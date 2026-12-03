@@ -2,7 +2,7 @@
 titulo: 'Costa Adeje: crucero ecológico de delfines y ballenas'
 slug: crucero-ecologico-delfines-ballenas-costa-adeje
 ciudad: tenerife
-descripcion: Catamarán de vela de 3 o 5 horas desde Puerto Colón por la franja marina Teno-Rasca, con hidrófono, baño en el mar, bocadillos y bebidas a bordo. 4,6/5 en GYG.
+descripcion: Catamarán de vela de 3 o 5 horas desde Puerto Colón por la franja marina Teno-Rasca, con hidrófono, baño en el mar, bocadillos y bebidas a bordo. 4,6/5 en GetYourGuide.
 slugs:
   es: crucero-ecologico-delfines-ballenas-costa-adeje
   en: eco-cruise-dolphins-whales-costa-adeje

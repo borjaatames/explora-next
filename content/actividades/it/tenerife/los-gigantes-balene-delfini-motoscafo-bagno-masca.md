@@ -56,20 +56,20 @@ informacionImportante:
   noAptoPara:
   - Chi non sopporta il movimento di una barca veloce
   aTenerEnCuenta:
-  - 'La scheda di GYG si contraddice su attrezzatura da snorkeling e prelievo: verifica con l''operatore'
+  - 'La scheda di GetYourGuide si contraddice su attrezzatura da snorkeling e prelievo: verifica con l''operatore'
   - Vietati fumo (anche sigarette elettroniche), alcol, droghe e casse audio
   - Il percorso può cambiare in base al mare
 accesibilidad: GetYourGuide la indica come accessibile in sedia a rotelle; trattandosi di un motoscafo, verifica con l'operatore prima di prenotare.
 politicaCancelacion: Cancellazione gratuita fino a 24 ore prima, con rimborso completo.
 preguntasFrecuentes:
 - pregunta: Quanto tempo si passa con le balene?
-  respuesta: L'itinerario di GYG indica circa 15 minuti di avvistamento dopo 30 minuti di navigazione; il resto è il giro sotto le scogliere e la sosta a Masca.
+  respuesta: L'itinerario di GetYourGuide indica circa 15 minuti di avvistamento dopo 30 minuti di navigazione; il resto è il giro sotto le scogliere e la sosta a Masca.
 - pregunta: Si può fare il bagno?
   respuesta: Sì, c'è una sosta di circa 15 minuti nella baia di Masca per il bagno o lo snorkeling, con una bevanda inclusa.
 - pregunta: Devo portare l'attrezzatura da snorkeling?
   respuesta: La descrizione chiede di portare la tua, anche se l'elenco di ciò che è incluso la cita. Portala, se puoi.
 - pregunta: Il prelievo è incluso?
-  respuesta: GYG lo indica come incluso ma non dà punti né orari di prelievo. Organizzati per arrivare da solo al porto di Los Gigantes.
+  respuesta: GetYourGuide lo indica come incluso ma non dà punti né orari di prelievo. Organizzati per arrivare da solo al porto di Los Gigantes.
 opinionEditorial: 'Se alloggi a Los Gigantes, Puerto de Santiago o Playa de la Arena, è il modo più diretto di vedere i cetacei e, già che ci sei, le scogliere dal basso, che è da dove impressionano davvero. Il motoscafo è veloce e salta parecchio: non fa per chi soffre il mal di mare né per chi cerca l''avvistamento con calma di una barca grande.'
 guiasRelacionadas:
 - avvistamento-balene-tenerife

@@ -63,7 +63,7 @@ preguntasFrecuentes:
 - pregunta: ¿En qué se diferencia de las cuevas del Sacromonte?
   respuesta: Los Jardines de Zoraya son un tablao tradicional en el Albayzín (otro barrio histórico, pero distinto del Sacromonte). En cueva el flamenco es más íntimo y crudo, sin escenario ni amplificación. En Zoraya hay tablao convencional, mesas, opción de cena previa en terraza con vistas a la Alhambra y formación más amplia (2 bailaoras + cantaor + guitarrista vs los formatos más reducidos de cueva). Es el flamenco más "de programa" del Albayzín.
 - pregunta: ¿Cómo es el formato con cena?
-  respuesta: Es una cena a la carta en la terraza del local, con vistas a la Alhambra, ANTES del espectáculo. Hay que llegar 90 minutos antes del show. La cena se paga aparte (no incluida en el precio del espectáculo). Si quieres flamenco + cena en un mismo sitio, esta es la opción. También está la opción «Jardines de Zoraya con cena» como producto separado en el comparador.
+  respuesta: Es una cena a la carta en la terraza del local, con vistas a la Alhambra, ANTES del espectáculo. Hay que llegar 90 minutos antes del show. La cena se paga aparte (no incluida en el precio del espectáculo). Si quieres flamenco + cena en un mismo sitio, esta es la opción. También está la opción «Jardines de Zoraya con cena» como producto separado de nuestra selección.
 - pregunta: ¿Hay buenas y malas mesas?
   respuesta: Sí. Los asientos se asignan al reservar, así que no es azar. Las mesas centrales tienen visión directa al escenario; algunas reseñas mencionan que las mesas laterales pueden tener líneas de visión parcialmente obstruidas. Si quieres garantizar buena vista, reserva pronto.
 - pregunta: ¿Cómo subo desde el centro?

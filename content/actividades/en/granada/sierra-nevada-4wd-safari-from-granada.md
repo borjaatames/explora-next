@@ -72,7 +72,7 @@ preguntasFrecuentes:
 - pregunta: Is it worth it with children?
   respuesta: Yes, especially if they enjoy the mountains. The walks are short, the 4×4 is exciting and the views are photogenic. That said, it's 6-7 hours in total — for very young children it can be long. From age 5-6 it works well.
 variantes: []
-opinionEditorial: 'The best-rated nature day trip from Granada by a wide margin: 4.9 / 5 from 1,718 reviews. It combines what few excursions manage: high mountain access for everyone (no serious trekking), 4×4 on tracks you couldn''t take in a normal car, small group (max 8 people) and a panoramic refuge at 2,500 m with a drink included. The «Likely to sell out» distinction confirms the demand — worth booking in advance.
+opinionEditorial: 'The best-rated nature day trip from Granada by a wide margin: 4.9 / 5 from 1,718 reviews. It combines what few excursions manage: high mountain access for everyone (no serious trekking), 4×4 on tracks you couldn''t take in a normal car, small group (max 8 people) and a panoramic refuge at 2,500 m with a drink included. The Often sells out distinction confirms the demand — worth booking in advance.
 
 
   The price (€75) is high compared to other Granada day trips (Alpujarra €71, Costa Tropical €58), but the product quality justifies it: a 4×4 with a mountain guide, group capped at 8 (a luxury in a group excursion) and a unique experience on the second-highest massif in the Iberian Peninsula. The walks during the activity are short — suitable for parents with older children, fit grandparents or people who don''t want serious hiking.

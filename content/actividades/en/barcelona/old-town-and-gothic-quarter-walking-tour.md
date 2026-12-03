@@ -23,7 +23,7 @@ highlights:
 - 2.5 hours covering La Rambla, La Boqueria market, Plaça Reial, the Cathedral, Plaça Sant Jaume and the medieval streets
 - Small group (max 15) — bookable as private group too
 - 'Excellent value: from €18 — among the most affordable top-rated tours in the area'
-- «Likely to sell out» — book ahead in May-September
+- Often sells out — book ahead in May-September
 incluye:
 - English or Spanish-speaking guide (selected at booking)
 - Walking tour of Barcelona Old Town and Gothic Quarter
@@ -70,24 +70,24 @@ accesibilidad: NOT recommended for wheelchair users — the 2.5-hour tour covers
 politicaCancelacion: 'FREE cancellation up to 24 hours before the start time — full refund. Within 24 hours: no refunds. Late arrivals: considered no-shows and non-refundable. Tour takes place rain or shine — bring an umbrella in autumn/winter.'
 preguntasFrecuentes:
 - pregunta: Is the Cathedral interior included?
-  respuesta: 'NO — this is an OUTDOOR walking tour. You''ll see the Cathedral exterior (Pla de la Seu, the Gothic facade, the side streets around it) but you do NOT enter the Cathedral itself. If you want the interior, book `cathedral-of-barcelona-entry-ticket` (€21 GYG / €16 direct) separately. Many travelers do both in the same day: walking tour in the morning (2.5 hours) + Cathedral entry in the afternoon (14:00-17:00 is the cultural visit window).'
-- pregunta: What's the difference vs. the Ramblas + Old Town + Gaudí Houses Walking Tour (t448358)?
-  respuesta: 't448358 covers MORE ground in 2.5 hours: Gothic Quarter + La Rambla + the «Gaudí Strip» of Passeig de Gràcia (passing Casa Batlló and Casa Milà from the outside). It''s faster-paced and uses public transport between the Old Town and the Eixample. t61664 (this tour) stays in the Old Town/Gothic Quarter exclusively — slower pace, deeper neighborhood focus. Choose t61664 if you want to understand the Gothic Quarter in depth; choose t448358 if you want a city-overview that includes Gaudí''s modernist Eixample. Note: t448358 is **English-only** — if you need Spanish, t61664 (this tour) is the choice.'
+  respuesta: 'NO — this is an OUTDOOR walking tour. You''ll see the Cathedral exterior (Pla de la Seu, the Gothic facade, the side streets around it) but you do NOT enter the Cathedral itself. If you want the interior, book `cathedral-of-barcelona-entry-ticket` (€21 GetYourGuide / €16 direct) separately. Many travelers do both in the same day: walking tour in the morning (2.5 hours) + Cathedral entry in the afternoon (14:00-17:00 is the cultural visit window).'
+- pregunta: What's the difference vs. the Ramblas + Old Town + Gaudí Houses Walking Tour (Ramblas, Old Town & Gaudí Houses Walking Tour)?
+  respuesta: 'Ramblas, Old Town & Gaudí Houses Walking Tour covers MORE ground in 2.5 hours: Gothic Quarter + La Rambla + the «Gaudí Strip» of Passeig de Gràcia (passing Casa Batlló and Casa Milà from the outside). It''s faster-paced and uses public transport between the Old Town and the Eixample. Old Town and Gothic Quarter Walking Tour (this tour) stays in the Old Town/Gothic Quarter exclusively — slower pace, deeper neighborhood focus. Choose Old Town and Gothic Quarter Walking Tour if you want to understand the Gothic Quarter in depth; choose Ramblas, Old Town & Gaudí Houses Walking Tour if you want a city-overview that includes Gaudí''s modernist Eixample. Note: Ramblas, Old Town & Gaudí Houses Walking Tour is **English-only** — if you need Spanish, Old Town and Gothic Quarter Walking Tour (this tour) is the choice.'
 - pregunta: Can I book in Spanish?
-  respuesta: YES — this is one of the few Gothic Quarter walking tours on GetYourGuide that explicitly offers Spanish as a live guide option. Select your language at booking. The competing top-volume products (t448358, t1014836) are English-only.
+  respuesta: YES — this is one of the few Gothic Quarter walking tours on GetYourGuide that explicitly offers Spanish as a live guide option. Select your language at booking. The competing top-volume products (Ramblas, Old Town & Gaudí Houses Walking Tour) are English-only.
 - pregunta: What's the actual route?
   respuesta: 'Typical route: Plaça de Catalunya (start) → top of La Rambla → La Boqueria market (food market, stop for photos) → Plaça Reial (palm-tree square, Gaudí streetlamps) → continue into the Gothic Quarter → Plaça Sant Jaume (political heart) → Plaça del Rei (medieval royal square) → Plaça de Sant Felip Neri (Spanish Civil War scars) → Carrer del Bisbe (with the famous bridge) → Cathedral exterior on Pla de la Seu (end). Route may vary slightly depending on guide and pace.'
 variantes: []
-opinionEditorial: 'The top-volume Gothic Quarter walking tour on GetYourGuide — 1,582 reviews at 4.8/5, operated by In Out Barcelona Tours. The recurring positive sentiment focuses on the guide''s depth on Gothic Quarter history (Roman Barcino origins, medieval Jewish quarter, the Battle of Catalonia, the Sant Felip Neri Spanish Civil War scars), the manageable pace (2.5 hours, small group of 15), and the route diversity (La Rambla + La Boqueria + medieval squares + Cathedral exterior all in one). The recurring complaint is the noise level on La Rambla and at La Boqueria — the optional headset rental at €1 onsite solves this. Guide rating is 4.9/5 (vs. 4.8/5 overall), suggesting the guides are the standout strength.
+opinionEditorial: 'The top-volume Gothic Quarter walking tour on GetYourGuide — 1,582 reviews at 4.8/5, operated by In Out Barcelona Tours. The what reviewers praise most focuses on the guide''s depth on Gothic Quarter history (Roman Barcino origins, medieval Jewish quarter, the Battle of Catalonia, the Sant Felip Neri Spanish Civil War scars), the manageable pace (2.5 hours, small group of 15), and the route diversity (La Rambla + La Boqueria + medieval squares + Cathedral exterior all in one). The recurring complaint is the noise level on La Rambla and at La Boqueria — the optional headset rental at €1 onsite solves this. Guide rating is 4.9/5 (vs. 4.8/5 overall), suggesting the guides are the standout strength.
 
 
-  **Price comparison:** there is no "official price" for a walking tour of the Gothic Quarter (it''s a public urban area). At €20 from GetYourGuide, this product is among the most affordable top-rated tours in the area. The competing t448358 (Ramblas + Old Town + Gaudí Houses) is ~€38, but covers more ground (the Eixample Gaudí Strip) and is English-only. The walking-only tour t1014836 (15+ Gems, Side Routes operator) is €20-ish with a higher 4.9/5 rating but smaller sample (117 reviews) and English-only.
+  **Price comparison:** there is no "official price" for a walking tour of the Gothic Quarter (it''s a public urban area). At €20 from GetYourGuide, this product is among the most affordable top-rated tours in the area. The competing Ramblas, Old Town & Gaudí Houses Walking Tour (Ramblas + Old Town + Gaudí Houses) is ~€38, but covers more ground (the Eixample Gaudí Strip) and is English-only. The walking-only tour Small Group Walking Tour Gothic & Gaudí Gems (15+ Gems, Side Routes operator) is €20-ish with a higher 4.9/5 rating but smaller sample (117 reviews) and English-only.
 
 
   Two operational notes: **(1)** the Cathedral interior is NOT included — you see it from the outside. If you want the interior, book `cathedral-of-barcelona-entry-ticket` separately. **(2)** the tour takes place rain or shine — bring an umbrella in autumn/winter.
 
 
-  Who it''s for: Spanish-speaking visitors (this is one of the few top-volume products with a Spanish guide), travellers wanting to understand the Gothic Quarter in depth (Roman origins, medieval period, Civil War scars), budget-conscious visitors (€20 for 2.5 hours is excellent value), and anyone who prefers a proven operator with social proof (1,582 reviews). Who it''s NOT for: wheelchair users (cobblestones), travellers wanting Cathedral interior (book separately), and those wanting the Eixample/Gaudí houses in the same tour (book t448358 instead).
+  Who it''s for: Spanish-speaking visitors (this is one of the few top-volume products with a Spanish guide), travellers wanting to understand the Gothic Quarter in depth (Roman origins, medieval period, Civil War scars), budget-conscious visitors (€20 for 2.5 hours is excellent value), and anyone who prefers a proven operator with social proof (1,582 reviews). Who it''s NOT for: wheelchair users (cobblestones), travellers wanting Cathedral interior (book separately), and those wanting the Eixample/Gaudí houses in the same tour (book Ramblas, Old Town & Gaudí Houses Walking Tour instead).
 
   '
 atraccionesRelacionadas:
@@ -166,5 +166,5 @@ A 2.5-hour live-guided walking tour through Barcelona's Old Town and Gothic Quar
 
 - Wheelchair users (cobblestone medieval streets without curb cuts).
 - Travellers expecting the Cathedral interior (it's NOT included — book separately).
-- Those wanting Eixample/Gaudí houses in the same tour (book t448358 instead).
+- Those wanting Eixample/Gaudí houses in the same tour (book [Ramblas, Old Town & Gaudí Houses Walking Tour](/en/cities/barcelona/activities/ramblas-old-town-and-gaudi-houses-walking-tour) instead).
 - Strict self-paced visitors who don't want a guided group.

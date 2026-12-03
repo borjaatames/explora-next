@@ -16,13 +16,13 @@ urlReserva: https://www.getyourguide.com/seville-l48/seville-tapas-crawl-t179534
 cancelacionGratuita: true
 horasCancelacion: 24
 highlights:
-- TOP-RATED tapas tour in Seville on GYG — 4.9/5 with 1,848 reviews (highest volume of any food tour in the city)
+- TOP-RATED tapas tour in Seville on GetYourGuide — 4.9/5 with 1,848 reviews (highest volume of any food tour in the city)
 - Small group (max. 10 people) — guarantees personal attention from the guide
 - 3-hour route through Seville's historic centre with 4-5 hand-picked tapas bars
 - 10 tapas servings + dessert + 4 drinks (red/white wine, beer, soft drinks)
 - Official guide in English, focused on Seville's culinary tradition and history
 - 'Meeting point: Catalina Casa de Comidas, Plaza Padre Jerónimo de Córdoba 12 (city centre)'
-- Operator with consistent quality — repeatedly named 'Likely to sell out' on GYG
+- Operator with consistent quality — repeatedly named 'Often sells out' on GetYourGuide
 - Free 24h cancellation
 incluye:
 - 3-hour guided tapas crawl
@@ -60,7 +60,7 @@ informacionImportante:
   - Anyone wanting a hotel pickup (the tour starts at a central meeting point)
   - Visitors in a hurry — the 3-hour pace is deliberate to enjoy each stop
   aTenerEnCuenta:
-  - 'TOP RATED: 4.9/5 with 1,848 reviews makes this the #1 tapas tour in Seville on GYG'
+  - 'TOP RATED: 4.9/5 with 1,848 reviews makes this the #1 tapas tour in Seville on GetYourGuide'
   - 'Group size: 10 people max — small enough for personal attention'
   - MENU ORDERED IN ADVANCE — declare allergies AT BOOKING time, not on the day
   - Evening slot recommended (around 19:00-22:00) for authentic Sevillian tapeo vibe
@@ -71,13 +71,13 @@ preguntasFrecuentes:
 - pregunta: Why is this tapas tour rated so highly?
   respuesta: '**1,848 reviews with 4.9/5 average** is exceptional for any tour in Seville — only some of the most popular monuments (Royal Alcázar, Cathedral) reach this volume. The reasons: (1) **Hand-picked bars** — the operator has refined the bar selection over years to maximise quality and avoid tourist traps; (2) **Small groups** (max 10) — guarantees personal attention; (3) **Generous portions** — 10 tapas + dessert is enough for a full dinner, not just snacks; (4) **English-speaking guides** with deep knowledge of Sevillian cuisine and history. The combination of consistent execution + small groups + value (€75 for full evening with food and drinks) explains the rating volume.'
 - pregunta: Can I do this tour if I'm vegan or vegetarian?
-  respuesta: '**NO, strict vegans/vegetarians cannot be accommodated** — this is one of the few tour explicit disclaimers. The menu is ordered in advance and includes traditional Andalusian tapas: Iberian ham, croquettes (with meat or fish), pringá, salmorejo (contains ham garnish), Spanish omelette, etc. There''s also a CROSS-CONTAMINATION risk for severe gluten allergies. If you''re vegan/vegetarian, look at: **`sevilla-tapas-tour-triana-cruzando-rio`** (Triana tapas tour — adaptable WITH PRIOR NOTICE), or specific GYG tours labelled «plant-based» or «vegan» (some exist with smaller review volumes).'
+  respuesta: '**NO, strict vegans/vegetarians cannot be accommodated** — this is one of the few tour explicit disclaimers. The menu is ordered in advance and includes traditional Andalusian tapas: Iberian ham, croquettes (with meat or fish), pringá, salmorejo (contains ham garnish), Spanish omelette, etc. There''s also a CROSS-CONTAMINATION risk for severe gluten allergies. If you''re vegan/vegetarian, look at: **`sevilla-tapas-tour-triana-cruzando-rio`** (Triana tapas tour — adaptable WITH PRIOR NOTICE), or specific GetYourGuide tours labelled «plant-based» or «vegan» (some exist with smaller review volumes).'
 - pregunta: What's the difference vs. the Triana tapas tour?
-  respuesta: '**This tour (Tapas Crawl, t179534):** historic CENTRE (Alfalfa neighbourhood near Las Setas), 4-5 bars, 10 tapas, EN-only guide, larger group (max 10), 1,848 reviews, NO hotel pickup. **Triana tour (`seville-tapas-tour-across-river-triana`, t26951):** TRIANA neighbourhood across the river, 3-4 bars + Triana Market, 8-10 tapas, ES/EN/FR guides, smaller group (max 8), 48 reviews but bilingual, INCLUDES hotel pickup. Choose this tour if: you only speak English, want the safest bet (most reviews), and prefer the city centre. Choose Triana if: you speak Spanish/French, want a more authentic neighbourhood feel, or need hotel pickup.'
+  respuesta: '**This tour (Tapas Crawl, Tapas Crawl in the Historic Centre (3h, Small Group max. 10) — TOP RATED 1,848 Reviews):** historic CENTRE (Alfalfa neighbourhood near Las Setas), 4-5 bars, 10 tapas, EN-only guide, larger group (max 10), 1,848 reviews, NO hotel pickup. **Triana tour (`seville-tapas-tour-across-river-triana`, Tapas Tour Across the River in Triana (3.5h, Small Group max. 8)):** TRIANA neighbourhood across the river, 3-4 bars + Triana Market, 8-10 tapas, ES/EN/FR guides, smaller group (max 8), 48 reviews but bilingual, INCLUDES hotel pickup. Choose this tour if: you only speak English, want the safest bet (most reviews), and prefer the city centre. Choose Triana if: you speak Spanish/French, want a more authentic neighbourhood feel, or need hotel pickup.'
 - pregunta: How do I combine this tour with other Seville activities?
   respuesta: '**This tour is an EVENING activity** (19:00-22:00 slot is most popular). Perfect day pairing: 10:00 **Cathedral + Giralda** (`seville-cathedral-giralda-entry-ticket`) → 11:30 **Royal Alcázar** (`real-alcazar-sevilla-tour-guiado-skip-line`) → 14:00 light lunch → 16:30 **Las Setas viewpoint** (`seville-setas-metropol-parasol-entry-ticket-viewpoint`) → 19:00 **this Tapas Crawl** (3 h) → 22:00 **flamenco show** (`teatro-flamenco-sevilla-show-mas-vendido`). The meeting point near Las Setas means you can finish the viewpoint at 18:30 and walk 5 min to the tapas crawl. After the tour, you''re 8 min walk from most flamenco tablaos.'
 variantes: []
-opinionEditorial: 'The **#1 tapas tour in Seville on GetYourGuide** by review volume — 1,848 reviews with 4.9/5 average makes this an exceptional benchmark. For **€75** you get 3 hours with a small group (max 10), official English-speaking guide, 10 tapas servings, dessert and 4 drinks across 4-5 hand-picked bars in the historic centre (Alfalfa neighbourhood, near Las Setas). The operator has refined the bar selection over years to deliver consistent quality — repeatedly «Likely to sell out» on GYG.
+opinionEditorial: 'The **#1 tapas tour in Seville on GetYourGuide** by review volume — 1,848 reviews with 4.9/5 average makes this an exceptional benchmark. For **€75** you get 3 hours with a small group (max 10), official English-speaking guide, 10 tapas servings, dessert and 4 drinks across 4-5 hand-picked bars in the historic centre (Alfalfa neighbourhood, near Las Setas). The operator has refined the bar selection over years to deliver consistent quality — repeatedly Often sells out on GetYourGuide.
 
 
   **The trade-off vs. Triana tour:** this is centre-focused and EN-only with a slightly larger group (max 10), versus Triana which is bilingual ES/EN/FR with smaller group (max 8) and hotel pickup. If you only speak English and want the «safest bet» by review volume, this is the obvious choice. If you want maximum authenticity in a non-touristic neighbourhood with hotel pickup, go Triana.
@@ -122,7 +122,7 @@ fecha_actualizacion: '2026-05-17'
 
 ## What you'll see
 
-A **3-hour tapas crawl through Seville's historic centre** with a small group (max. 10 people) and an official English-speaking guide. The TOP-RATED tapas tour in Seville on GYG with 1,848 reviews (4.9/5).
+A **3-hour tapas crawl through Seville's historic centre** with a small group (max. 10 people) and an official English-speaking guide. The TOP-RATED tapas tour in Seville on GetYourGuide with 1,848 reviews (4.9/5).
 
 - **4-5 hand-picked tapas bars** in the Alfalfa neighbourhood and surroundings (near Las Setas).
 - **10 tapas servings** + traditional dessert.

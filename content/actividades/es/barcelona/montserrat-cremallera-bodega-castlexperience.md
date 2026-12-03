@@ -2,7 +2,7 @@
 titulo: Montserrat con cremallera, Virgen Negra y bodega del siglo X
 slug: montserrat-cremallera-bodega-castlexperience
 ciudad: barcelona
-descripcion: 'Excursión flexible de 6-10 horas: bus, tren cremallera, monasterio, Moreneta opcional y bodega del siglo X con cata y tapas (opcional). La oferta más completa de Castlexperience en GYG.'
+descripcion: 'Excursión flexible de 6-10 horas: bus, tren cremallera, monasterio, Moreneta opcional y bodega del siglo X con cata y tapas (opcional). La oferta más completa de Castlexperience en GetYourGuide.'
 slugs:
   es: montserrat-cremallera-bodega-castlexperience
   en: montserrat-rack-railway-winery-castlexperience
@@ -67,8 +67,8 @@ informacionImportante:
 accesibilidad: Tour no accesible en silla de ruedas. Para movilidad reducida, contacta con el operador antes de reservar.
 politicaCancelacion: Cancelación gratuita hasta 24 horas antes con reembolso completo.
 preguntasFrecuentes:
-- pregunta: ¿Cuál es la diferencia con la opción sin cremallera (EXB-22)?
-  respuesta: Esta SÍ incluye tren cremallera (icónico de Montserrat). Si te da igual el cremallera y prefieres ahorrar, la EXB-22 es ~47 € también pero sin cremallera. Si te importa la imagen icónica del cremallera subiendo por la montaña, esta es la elección.
+- pregunta: ¿Cuál es la diferencia con la opción sin cremallera?
+  respuesta: Esta SÍ incluye tren cremallera (icónico de Montserrat). Si te da igual el cremallera y prefieres ahorrar, la versión sin cremallera cuesta también unos 47 €. Si te importa la imagen icónica del cremallera subiendo por la montaña, esta es la elección.
 - pregunta: ¿Qué opciones hay al reservar?
   respuesta: '4: (1) Cremallera + monasterio (medio día, ~47 €); (2) Con bodega y tapas (~57 €, 7 h); (3) Con almuerzo completo y bodega (~70 €, 9 h); (4) Con Moreneta incluida (extra ~5 €). Cada combinación tiene su precio.'
 - pregunta: ¿Vale la pena pagar el almuerzo completo?
@@ -82,7 +82,7 @@ variantes:
 opinionEditorial: 'La variante de Castlexperience en GetYourGuide y la más completa de su catálogo. 47 € por la opción básica con cremallera incluida es competitivo, y si subes a la opción con bodega y tapas (~57 €) tienes prácticamente día completo con cultura + enología por un precio razonable.
 
 
-  Comparado con su gemelo de Viator (EXB-23, mismo operador con cremallera + bodega + tapas), aquí encontrarás los mismos contenidos pero a través de GetYourGuide en lugar de Viator. Para el cliente final es indiferente; reserva donde tengas mejor confianza en la plataforma.
+
 
 
   Lo que conviene saber: los grupos son de 20 personas y el operador comparte transporte con otros grupos. Si quieres formato íntimo, busca una excursión en grupo reducido.

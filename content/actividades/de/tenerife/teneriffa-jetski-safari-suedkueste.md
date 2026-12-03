@@ -2,7 +2,7 @@
 titulo: 'Teneriffa: Jetski-Safari von 40 Minuten oder 1 Stunde'
 slug: teneriffa-jetski-safari-suedkueste
 ciudad: tenerife
-descripcion: 'Geführte Jetski-Safari ab der Marina San Miguel an der Südküste: Montaña Amarilla, Costa del Silencio und Montaña Roja. Kein Führerschein nötig. 4,5/5 bei GYG.'
+descripcion: 'Geführte Jetski-Safari ab der Marina San Miguel an der Südküste: Montaña Amarilla, Costa del Silencio und Montaña Roja. Kein Führerschein nötig. 4,5/5 bei GetYourGuide.'
 slugs:
   es: moto-de-agua-safari-costa-sur
   en: jet-ski-safari-south-tenerife
@@ -69,7 +69,7 @@ preguntasFrecuentes:
 - pregunta: Brauche ich einen Bootsführerschein?
   respuesta: Nein. Die Sicherheitseinweisung des Instructors und eine ordentliche Fitness reichen.
 - pregunta: Gilt der Preis pro Person oder pro Jetski?
-  respuesta: GYG zeigt den Preis pro Person. Jeder Jetski trägt zwei Personen bis 200 kg.
+  respuesta: GetYourGuide zeigt den Preis pro Person. Jeder Jetski trägt zwei Personen bis 200 kg.
 - pregunta: Kann ich mein Handy für Fotos mitnehmen?
   respuesta: Nein, Handys sind auf dem Jetski nicht erlaubt. Der Anbieter macht Fotos und Videos, die extra kosten.
 - pregunta: Gibt es ein Pfand?

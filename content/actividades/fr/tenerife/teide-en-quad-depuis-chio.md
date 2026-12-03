@@ -1,5 +1,5 @@
 ---
-titulo: 'Le Teide en quad depuis Chío : en journée ou au coucher du soleil'
+titulo: 'Le Teide en quad depuis Chío: en journée ou au coucher du soleil'
 slug: teide-en-quad-depuis-chio
 ciudad: tenerife
 descripcion: Balade guidée en quad depuis Chío (Guía de Isora) jusqu'au parc national du Teide, en journée ou au coucher du soleil, avec arrêts à des belvédères face au Pico Viejo. Note de 4,7/5.
@@ -37,10 +37,10 @@ incluye:
 noIncluye:
 - Transport jusqu'au point de rendez-vous
 - Caution de 100 € en espèces par quad (remboursable)
-- Photos et vidéos (l'offre GYG se contredit ; à vérifier)
+- Photos et vidéos (l'offre GetYourGuide se contredit; à vérifier)
 puntoEncuentro:
   texto: Quad Riders Tenerife, à côté de la station-service DISA de Chío (Guía de Isora).
-  descripcionGuia: 'Cherchez « Quad Riders Tenerife » sur votre GPS. Il n''y a pas de transfert : vous devez vous y rendre par vos propres moyens. Si vous ajoutez le jet-ski, cette partie a lieu au port de plaisance de San Miguel, à environ 35 km, 30 minutes avant l''heure réservée.'
+  descripcionGuia: 'Cherchez « Quad Riders Tenerife » sur votre GPS. Il n''y a pas de transfert: vous devez vous y rendre par vos propres moyens. Si vous ajoutez le jet-ski, cette partie a lieu au port de plaisance de San Miguel, à environ 35 km, 30 minutes avant l''heure réservée.'
   latitud: 28.2251
   longitud: -16.7878
   zoom: 15
@@ -70,7 +70,7 @@ accesibilidad: Ne convient pas aux personnes à mobilité réduite.
 politicaCancelacion: Annulation gratuite jusqu'à 24 heures avant, avec remboursement intégral.
 preguntasFrecuentes:
 - pregunta: Quel permis faut-il ?
-  respuesta: Un permis de conduire voiture définitif, au format physique. Le conducteur doit avoir 18 ans ou plus ; les passagers n'ont pas besoin de permis.
+  respuesta: Un permis de conduire voiture définitif, au format physique. Le conducteur doit avoir 18 ans ou plus; les passagers n'ont pas besoin de permis.
 - pregunta: Y a-t-il une prise en charge à l'hôtel ?
   respuesta: Non. Vous devez vous rendre à Chío, à Guía de Isora, par vos propres moyens.
 - pregunta: Y a-t-il une caution ?
@@ -129,9 +129,9 @@ Le parcours part de **Chío**, sur la commune de Guía de Isora, à mi-hauteur d
 
 Vous vous rendez par vos propres moyens à la base de **Quad Riders Tenerife**, à côté de la station-service DISA de Chío. **Il n'y a pas de transfert**, vous aurez donc besoin d'une voiture ou d'un taxi. Sur place, on vous remet un casque, une veste et des gants, on vous explique la conduite du quad et les règles de sécurité, et le groupe part avec un guide pour cinq quads maximum.
 
-Pour conduire, il faut avoir **18 ans et un permis voiture définitif et physique** ; les copies ne sont pas acceptées. Les passagers n'ont pas besoin de permis, mais doivent avoir au moins **7 ans et mesurer 120 cm**. Vous laissez une **caution de 100 € en espèces** par quad au départ.
+Pour conduire, il faut avoir **18 ans et un permis voiture définitif et physique**; les copies ne sont pas acceptées. Les passagers n'ont pas besoin de permis, mais doivent avoir au moins **7 ans et mesurer 120 cm**. Vous laissez une **caution de 100 € en espèces** par quad au départ.
 
-Si l'accès au Teide est fermé à cause de la météo ou de fermetures de routes, le guide bascule sur un itinéraire alternatif le long de la côte. Avec l'option coucher de soleil, portez des couches chaudes sous la veste : il fait froid là-haut dès que le soleil se couche.
+Si l'accès au Teide est fermé à cause de la météo ou de fermetures de routes, le guide bascule sur un itinéraire alternatif le long de la côte. Avec l'option coucher de soleil, portez des couches chaudes sous la veste: il fait froid là-haut dès que le soleil se couche.
 
 Il existe une formule combinée avec un **jet-ski**, mais elle a lieu ailleurs (port de plaisance de San Miguel, à environ 35 km), sans transfert entre les deux, et vous convenez de l'horaire directement avec le prestataire.
 
@@ -143,6 +143,6 @@ Il existe une formule combinée avec un **jet-ski**, mais elle a lieu ailleurs (
 
 ## À qui je ne la recommande pas
 
-- À ceux qui **n'ont pas de voiture** : se rendre à Chío est compliqué. La sortie en quad depuis Arona avec transfert est préférable.
+- À ceux qui **n'ont pas de voiture**: se rendre à Chío est compliqué. La sortie en quad depuis Arona avec transfert est préférable.
 - À ceux qui n'ont pas de **permis physique** ou voyagent avec de jeunes enfants.
-- À ceux qui veulent **atteindre le sommet** ou prendre le téléphérique : ce parcours n'y va pas.
+- À ceux qui veulent **atteindre le sommet** ou prendre le téléphérique: ce parcours n'y va pas.

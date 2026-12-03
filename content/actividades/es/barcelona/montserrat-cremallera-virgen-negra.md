@@ -22,7 +22,7 @@ highlights:
 - Subida a Montserrat en el tren cremallera histórico (Cremallera de Montserrat)
 - Visita guiada a la Real Basílica con acceso prioritario a la Moreneta (Virgen Negra)
 - Degustación de 4 licores típicos de la zona y visita al Espai Audiovisual
-- 'Operador con más volumen del comparador en GetYourGuide: 4,6 ★ con 7.700+ reseñas'
+- 'Operador con más volumen de nuestra selección en GetYourGuide: 4,6 ★ con 7.700+ reseñas'
 incluye:
 - Transporte en autobús con aire acondicionado desde Barcelona
 - Billete del tren cremallera
@@ -62,7 +62,7 @@ accesibilidad: 'Tour no recomendado para sillas de ruedas: incluye recorrido a p
 politicaCancelacion: 'Cancelación gratuita hasta 24 horas antes con reembolso completo. Reserva ahora y paga después: plan flexible sin cargo hoy.'
 preguntasFrecuentes:
 - pregunta: ¿Está incluido el acceso a la Moreneta?
-  respuesta: Sí, esta variante incluye acceso prioritario a la basílica y a la Moreneta. Es uno de los pocos tours del comparador que lo declara explícitamente — muchos solo cubren la basílica.
+  respuesta: Sí, esta variante incluye acceso prioritario a la basílica y a la Moreneta. Es uno de los pocos tours de nuestra selección que lo declara explícitamente — muchos solo cubren la basílica.
 - pregunta: ¿Qué es el tren cremallera y por qué importa?
   respuesta: Es el ascensor histórico que sube desde el valle hasta el monasterio en 12-15 minutos con vistas espectaculares de la montaña. Funciona desde 1892 con un sistema de ruedas dentadas. Es una de las imágenes icónicas de la visita a Montserrat.
 - pregunta: ¿Puedo escuchar la Escolanía (coro de niños)?

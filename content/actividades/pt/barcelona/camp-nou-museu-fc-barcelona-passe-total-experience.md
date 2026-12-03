@@ -73,7 +73,7 @@ accesibilidad: A visita é totalmente acessível em cadeira de rodas; o FC Barce
 politicaCancelacion: NÃO reembolsável. Depois de reservado, o bilhete não pode ser cancelado, reembolsado nem mudado de data. Só vale para o dia reservado.
 preguntasFrecuentes:
 - pregunta: Compensam os 21 € a mais em relação ao bilhete básico?
-  respuesta: 'Depende do grupo. **Compensa se:** viaja com crianças dos 6 aos 14 anos (o Robokeeper e a realidade virtual entusiasmam-nas e somam 30-45 minutos de diversão), é muito adepto do Barça ou é um presente para alguém que adora futebol. **Não compensa se:** é um visitante adulto sem grande interesse no clube (o que justifica a visita é o museu, não os extras), tem epilepsia (a realidade virtual e a sala 360° têm luzes intermitentes) ou tem pouco tempo. Para a maioria dos adultos, o bilhete básico t449261 a 28 € é a melhor compra.'
+  respuesta: 'Depende do grupo. **Compensa se:** viaja com crianças dos 6 aos 14 anos (o Robokeeper e a realidade virtual entusiasmam-nas e somam 30-45 minutos de diversão), é muito adepto do Barça ou é um presente para alguém que adora futebol. **Não compensa se:** é um visitante adulto sem grande interesse no clube (o que justifica a visita é o museu, não os extras), tem epilepsia (a realidade virtual e a sala 360° têm luzes intermitentes) ou tem pouco tempo. Para a maioria dos adultos, o bilhete básico Barça Immersive Tour no Museu do FC Barcelona (bilhete oficial) a 28 € é a melhor compra.'
 - pregunta: Em que consiste o Barça Virtual Dream?
   respuesta: 'Realidade virtual completa com óculos: uma experiência de 5-7 minutos que o põe no relvado na pele de um jogador, com o ambiente de um dia de jogo (público, banco, saída pelo túnel). As avaliações descrevem-na como «curta mas memorável». As crianças a partir dos 6 anos adoram; quem nunca experimentou realidade virtual de qualidade fica impressionado.'
 - pregunta: Quanto tempo é preciso para a experiência completa?
@@ -89,7 +89,7 @@ opinionEditorial: |
 
   Duas notas práticas: **(1)** a realidade virtual e a sala 360° têm luzes intermitentes, por isso NÃO são recomendadas a quem tem epilepsia ou fotossensibilidade. **(2)** nas horas de ponta (fins de semana e feriados), o Robokeeper pode ter filas de 15-20 minutos: vá cedo de manhã ou ao fim da tarde. A fotografia digital é uma boa recordação, mas não é o mais importante.
 
-  Para quem é: famílias com crianças dos 6 aos 14 anos, adeptos fervorosos do Barça, quem procura um presente especial e quem tem curiosidade pela realidade virtual. Para quem não é: adultos sem grande interesse no clube (o bilhete básico t449261 a 28 € chega), pessoas com epilepsia ou fotossensibilidade, quem tem pressa e quem quer poupar.
+  Para quem é: famílias com crianças dos 6 aos 14 anos, adeptos fervorosos do Barça, quem procura um presente especial e quem tem curiosidade pela realidade virtual. Para quem não é: adultos sem grande interesse no clube (o bilhete básico Barça Immersive Tour no Museu do FC Barcelona (bilhete oficial) a 28 € chega), pessoas com epilepsia ou fotossensibilidade, quem tem pressa e quem quer poupar.
 atraccionesRelacionadas:
 - camp-nou
 - futbol
@@ -178,7 +178,7 @@ A experiência oficial premium do FC Barcelona: tudo o que inclui o Barça Immer
 
 ## A quem NÃO a recomendo
 
-- Adultos sem grande interesse no clube (o bilhete básico t449261 a 28 € cobre o que a maioria quer).
+- Adultos sem grande interesse no clube (o bilhete básico [Barça Immersive Tour no Museu do FC Barcelona (bilhete oficial)](/pt/cities/barcelona/activities/camp-nou-museu-fc-barcelona-tour-imersivo) a 28 € cobre o que a maioria quer).
 - Pessoas com epilepsia ou fotossensibilidade (a realidade virtual e a sala 360° são intensas).
 - Quem tem pressa (os extras somam pelo menos 30-45 minutos).
 - Quem quer poupar (os 21 € a mais pesam para muitos).

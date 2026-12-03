@@ -131,7 +131,7 @@ The Reina Sofía is Spain's national 20th- and 21st-century art museum. The 75-m
 
 The tour lasts **exactly 75 minutes** with a professional official guide and skip-the-line entry. It's **simultaneously bilingual**: the guide explains in **Spanish and English at the same time** on the same route.
 
-**Gratuities are included** in the price (unusual on GYG).
+**Gratuities are included** in the price (unusual on GetYourGuide).
 
 Important about photos: in some halls (including the Guernica's) **photography is not allowed**. Where it is, photos must be **without flash, without selfie sticks and without tripods**.
 

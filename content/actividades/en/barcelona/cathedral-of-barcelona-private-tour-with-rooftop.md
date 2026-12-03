@@ -22,7 +22,7 @@ highlights:
 - Skip-the-line entry — no queue at the ticket office in high season
 - Rooftop terraces ACCESS INCLUDED — panoramic views over the Barri Gòtic and the city
 - Free cancellation up to 24 hours before — flexible for changing itineraries
-- «Likely to sell out» — book ahead during May-September
+- Often sells out — book ahead during May-September
 incluye:
 - Live tour guide (English, French or Spanish — chosen at booking)
 - Skip-the-line entry ticket to Barcelona Cathedral
@@ -55,7 +55,7 @@ informacionImportante:
   noAptoPara:
   - Wheelchair users and visitors with severe mobility issues (rooftop terraces require stairs)
   - Visitors with a fear of heights (rooftop terraces are elevated)
-  - Travelers who only want self-paced visit (book t428189 for that)
+  - Travelers who only want self-paced visit (book Entry Ticket (Cultural Visit, Self-Guided) for that)
   aTenerEnCuenta:
   - Active place of worship — dress modestly (no hats inside, no see-through clothing)
   - Free cancellation up to 24 hours before — full refund if cancelled in time
@@ -63,13 +63,13 @@ informacionImportante:
   - Rescheduling may be possible upon request (additional fees may apply)
   - Rooftop access requires climbing stairs — not wheelchair accessible
   - Live guide language must be selected at booking (EN, FR or ES)
-accesibilidad: NOT recommended for wheelchair users — the rooftop terraces access requires climbing stairs. The ground level of the cathedral can be visited by wheelchair via Porta de Santa Eulàlia (Carrer del Bisbe), but you would miss the rooftop highlight that justifies this product's price over t428189. If mobility is a constraint, book t428189 (Cathedral Entry Ticket) for the ground-level visit only and skip the rooftop premium.
+accesibilidad: NOT recommended for wheelchair users — the rooftop terraces access requires climbing stairs. The ground level of the cathedral can be visited by wheelchair via Porta de Santa Eulàlia (Carrer del Bisbe), but you would miss the rooftop highlight that justifies this product's price over Entry Ticket (Cultural Visit, Self-Guided). If mobility is a constraint, book Entry Ticket (Cultural Visit, Self-Guided) (Cathedral Entry Ticket) for the ground-level visit only and skip the rooftop premium.
 politicaCancelacion: 'FREE cancellation up to 24 hours before the start time — full refund. Within 24 hours: no refunds. Late arrivals: considered no-shows, non-refundable. Rescheduling may be possible upon request, subject to availability and additional fees.'
 preguntasFrecuentes:
-- pregunta: What's the difference vs. the basic entry ticket (t428189)?
+- pregunta: What's the difference vs. the basic entry ticket (Entry Ticket (Cultural Visit, Self-Guided))?
   respuesta: 'Three differences: (1) you get a LIVE GUIDE for 75-90 minutes (vs. self-paced), (2) ROOFTOP TERRACES are included (the basic ticket doesn''t include them — terraces are sold separately by the cathedral for €5-8 extra), (3) FREE CANCELLATION up to 24 hours before (the basic ticket is non-refundable). Price difference is ~€11 (€32 vs €21). Worth it if you want the rooftop, the historical narrative, or schedule flexibility. NOT worth it if you only want a quick self-paced cathedral tick-off.'
-- pregunta: What's the difference vs. the guided tour with VR (t638978)?
-  respuesta: 'Format: t949030 is PRIVATE or small-group with a live guide in EN/FR/ES; t638978 is a regular GROUP tour with both live guide AND a virtual reality experience on the rooftop. Same price (~€32). Choose t949030 if you want intimacy/personalization or you''re a small family/couple. Choose t638978 if the VR experience appeals to you (kids and tech-curious adults often love it) and you don''t mind sharing the tour with strangers.'
+- pregunta: What's the difference vs. the guided tour with VR (Guided Tour with VR Experience on the Rooftop)?
+  respuesta: 'Format: Private Tour with Rooftop Access (Skip the Line) is PRIVATE or small-group with a live guide in EN/FR/ES; Guided Tour with VR Experience on the Rooftop is a regular GROUP tour with both live guide AND a virtual reality experience on the rooftop. Same price (~€32). Choose Private Tour with Rooftop Access (Skip the Line) if you want intimacy/personalization or you''re a small family/couple. Choose Guided Tour with VR Experience on the Rooftop if the VR experience appeals to you (kids and tech-curious adults often love it) and you don''t mind sharing the tour with strangers.'
 - pregunta: Is the rooftop worth it?
   respuesta: 'For most travelers, YES. The terraces offer 360° panoramic views of the Barri Gòtic, the Sagrada Família (in the distance), Montjuïc, and the Mediterranean — at a fraction of the price of the Sagrada Família towers (€18+). The downside: you need to climb stairs to reach them (no lift), and the terraces are partially open-air (windy/rainy in winter). If you have a fear of heights or mobility issues, skip; otherwise it''s the best photo opportunity in the Gothic Quarter.'
 - pregunta: Can I book this as a true private tour just for my group?
@@ -77,16 +77,16 @@ preguntasFrecuentes:
 variantes:
 - cathedral-of-barcelona-entry-ticket
 - cathedral-of-barcelona-guided-tour-with-vr-experience
-opinionEditorial: 'The flexible-cancellation, guided-with-rooftop version of the Barcelona Cathedral product — 176 reviews at 4.5/5, sold by GetYourGuide as a live-guide experience in English, French or Spanish. The recurring positive sentiment focuses on the rooftop views (180-360° panoramas at a fraction of the Sagrada Família tower price), the guide''s narrative depth (history of the cathedral, the cloister geese, Santa Eulalia''s story) and the format flexibility (private or small-group). The recurring complaint is the rooftop''s accessibility — it requires climbing stairs, not suitable for wheelchair users or visitors with mobility issues.
+opinionEditorial: 'The flexible-cancellation, guided-with-rooftop version of the Barcelona Cathedral product — 176 reviews at 4.5/5, sold by GetYourGuide as a live-guide experience in English, French or Spanish. The what reviewers praise most focuses on the rooftop views (180-360° panoramas at a fraction of the Sagrada Família tower price), the guide''s narrative depth (history of the cathedral, the cloister geese, Santa Eulalia''s story) and the format flexibility (private or small-group). The recurring complaint is the rooftop''s accessibility — it requires climbing stairs, not suitable for wheelchair users or visitors with mobility issues.
 
 
   **Price comparison:** the official Barcelona Cathedral website (`catedralbcn.org`) sells the standard cultural entry at **€16** but does NOT bundle rooftop + guided tour as a single product — those are typically sold separately (rooftop €5-8 extra; guided tours not offered by the cathedral directly). GetYourGuide bundles all three (entry + rooftop + live guide) at ~€32 (~$34) — fair pricing for a private/small-group tour with skip-the-line. Direct comparison at the cathedral isn''t possible because the product format doesn''t exist there.
 
 
-  Two operational notes: **(1)** the rooftop is NOT wheelchair accessible (requires climbing stairs). If you need step-free access, book t428189 (Cathedral Entry Ticket) for the ground-level visit only. **(2)** "Likely to sell out" — book ahead during May-September when Barcelona is busiest.
+  Two operational notes: **(1)** the rooftop is NOT wheelchair accessible (requires climbing stairs). If you need step-free access, book Entry Ticket (Cultural Visit, Self-Guided) (Cathedral Entry Ticket) for the ground-level visit only. **(2)** "Often sells out" — book ahead during May-September when Barcelona is busiest.
 
 
-  Who it''s for: travellers who want the rooftop views (best Barri Gòtic panorama outside the Sagrada Família towers), couples or small families wanting personalized narrative, visitors with limited time who want skip-the-line + guide + rooftop in one package, and anyone who needs flexible cancellation (this one allows it up to 24 hours before). Who it''s NOT for: wheelchair users (rooftop requires stairs), budget travellers (the basic ticket t428189 at €21 covers the ground-level cathedral), and travellers who prefer self-paced visit without a guide.
+  Who it''s for: travellers who want the rooftop views (best Barri Gòtic panorama outside the Sagrada Família towers), couples or small families wanting personalized narrative, visitors with limited time who want skip-the-line + guide + rooftop in one package, and anyone who needs flexible cancellation (this one allows it up to 24 hours before). Who it''s NOT for: wheelchair users (rooftop requires stairs), budget travellers (the basic ticket Entry Ticket (Cultural Visit, Self-Guided) at €21 covers the ground-level cathedral), and travellers who prefer self-paced visit without a guide.
 
   '
 atraccionesRelacionadas:
@@ -161,6 +161,6 @@ A live-guided visit (private or small group) to Barcelona's medieval Gothic cath
 ## Who I would NOT recommend it to
 
 - Wheelchair users and visitors with mobility issues (rooftop requires stairs).
-- Budget travellers — t428189 (basic entry) at €21 covers the ground-level cathedral.
+- Budget travellers — [Entry Ticket (Cultural Visit, Self-Guided)](/en/cities/barcelona/activities/cathedral-of-barcelona-entry-ticket) (basic entry) at €21 covers the ground-level cathedral.
 - Travellers who prefer self-paced visit without a guide.
 - Visitors with a fear of heights (rooftop is elevated and partially open).

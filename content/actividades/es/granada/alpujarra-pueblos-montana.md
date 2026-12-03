@@ -64,8 +64,8 @@ preguntasFrecuentes:
   respuesta: No. El operador ofrece la opción de almuerzo tradicional alpujarreño en restaurante local, pero se paga aparte. Algunas reseñas mencionan que la información sobre precio y menú podría ser más clara — pregunta al guía al inicio del tour si te interesa. Como alternativa puedes llevar picnic y pararse en mirador.
 - pregunta: ¿Vale la pena con niños?
   respuesta: Sí, especialmente si les gusta la montaña y los pueblos. Eso sí, son 8-10 horas de jornada con coche entre pueblos — para niños menores de 5-6 años puede ser muy largo. A partir de 7-8 años funciona bien.
-- pregunta: ¿En qué se diferencia de la versión 'Originals by GYG'?
-  respuesta: La versión Originals (4,7 · 224 reseñas, 7 horas) es algo más corta y curada por GYG. Esta versión (4,7 · 358 reseñas, 8-10 horas) tiene más reseñas y la ventaja del tour privado opcional. Las dos cubren el mismo territorio, pero esta es más larga (incluye más tiempo de exploración o almuerzo).
+- pregunta: ¿En qué se diferencia de la versión 'Originals by GetYourGuide'?
+  respuesta: La versión Originals (4,7 · 224 reseñas, 7 horas) es algo más corta y curada por GetYourGuide. Esta versión (4,7 · 358 reseñas, 8-10 horas) tiene más reseñas y la ventaja del tour privado opcional. Las dos cubren el mismo territorio, pero esta es más larga (incluye más tiempo de exploración o almuerzo).
 - pregunta: ¿Hay opción privada?
   respuesta: Sí. Disponible al reservar para grupos pequeños. El tour privado permite ritmo personalizado, paradas adicionales y flexibilidad horaria. Ideal para familias o grupos cerrados que quieren autonomía.
 variantes:

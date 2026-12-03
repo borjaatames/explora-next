@@ -2,7 +2,7 @@
 titulo: 'Teide en quad desde Arona: de día o al atardecer'
 slug: quad-teide-desde-arona
 ciudad: tenerife
-descripcion: Ruta guiada en quad por carretera desde Arona hasta unos 2.100 m en el Parque Nacional del Teide, de día o al atardecer, con traslado incluido. 4,4/5 en GYG.
+descripcion: Ruta guiada en quad por carretera desde Arona hasta unos 2.100 m en el Parque Nacional del Teide, de día o al atardecer, con traslado incluido. 4,4/5 en GetYourGuide.
 slugs:
   es: quad-teide-desde-arona
   en: teide-quad-tour-from-arona

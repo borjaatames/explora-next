@@ -27,7 +27,7 @@ highlights:
 - 'Ritmo totalmente a tu medida: te paras donde quieras y preguntas sin límite'
 - Entrada sin colas a los Palacios Nazaríes, la Alcazaba y el Generalife
 - Disponible en español, inglés, alemán, francés e italiano
-- '4,9 sobre 5: una de las notas más altas del comparador'
+- '4,9 sobre 5: una de las notas más altas de nuestra selección'
 incluye:
 - Guía privado en exclusiva
 - Ticket de entrada sin colas a los Palacios Nazaríes
@@ -78,13 +78,13 @@ variantes:
 - alhambra-tour-guiado-con-entradas
 - visita-guiada-alhambra-generalife
 avisoReserva: Las entradas de la Alhambra se agotan con semanas de antelación
-opinionEditorial: 'Es la opción premium del comparador, y la pregunta clave es sencilla: ¿te compensan 280 € por persona tener la Alhambra a tu ritmo? Con un guía en exclusiva te detienes donde quieras, preguntas sin límite y ajustas la visita a lo que de verdad te interesa. La nota lo respalda —4,9 sobre 5, de las más altas del catálogo—, pero el precio es el más alto con diferencia.
+opinionEditorial: 'Es la opción premium de nuestra selección, y la pregunta clave es sencilla: ¿te compensan 280 € por persona tener la Alhambra a tu ritmo? Con un guía en exclusiva te detienes donde quieras, preguntas sin límite y ajustas la visita a lo que de verdad te interesa. La nota lo respalda —4,9 sobre 5, de las más altas del catálogo—, pero el precio es el más alto con diferencia.
 
 
   El matiz importante está en cómo se calcula ese precio: es **por persona**, pero al ser un tour privado el coste por cabeza baja cuanto más grande es el grupo. Para una familia de cuatro o un grupo de amigos, la distancia con un grupo reducido se acorta bastante. Para quien viaja solo o en pareja, 280 € por cabeza es un salto considerable que solo tiene sentido si la exclusividad es una prioridad real.
 
 
-  Dos avisos honestos antes de reservar. El operador indica expresamente que **no es apta para personas con movilidad reducida ni en silla de ruedas** —ser privado no lo cambia—. Y la **cancelación sigue siendo del 50 %**: la entrada de la Alhambra no es reembolsable ni en un privado. Con eso claro, si buscas la mejor experiencia posible y el presupuesto lo permite, es la opción más completa del comparador.
+  Dos avisos honestos antes de reservar. El operador indica expresamente que **no es apta para personas con movilidad reducida ni en silla de ruedas** —ser privado no lo cambia—. Y la **cancelación sigue siendo del 50 %**: la entrada de la Alhambra no es reembolsable ni en un privado. Con eso claro, si buscas la mejor experiencia posible y el presupuesto lo permite, es la opción más completa de nuestra selección.
 
   '
 atraccionesRelacionadas:
@@ -164,4 +164,4 @@ El acceso a los **Palacios Nazaríes tiene hora asignada** por el Patronato. La 
 - Si viajas solo o en pareja con presupuesto ajustado: 280 € por persona es un salto grande. El [grupo reducido](/ciudades/granada/actividades/alhambra-grupo-reducido) cubre el mismo recorrido por mucho menos.
 - Si tienes movilidad reducida o vas en silla de ruedas: el operador indica expresamente que no es apta.
 - Si esperas cancelación gratuita por ser un privado: el reembolso sigue siendo del 50 % por las reglas de la Alhambra.
-- Si solo quieres ver la Alhambra bien explicada sin más: cualquier opción de grupo del comparador cumple ese objetivo.
+- Si solo quieres ver la Alhambra bien explicada sin más: cualquier opción de grupo de nuestra selección cumple ese objetivo.

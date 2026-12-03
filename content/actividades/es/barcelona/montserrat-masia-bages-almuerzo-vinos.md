@@ -54,7 +54,7 @@ informacionImportante:
   - Si vuestro grupo es de más de 15 personas, hay que hacer dos reservas separadas
   - Máximo 22 viajeros en el tour
   - El maridaje de vinos está curado por un sommelier — experiencia gastronómica de gama alta
-  - Misma operación que EXB-20 (Barcelona Local Experiences) pero formato día completo
+  - Mismo operador que el medio día en grupo reducido (Barcelona Local Experiences), en formato de día completo
 accesibilidad: Accesibilidad limitada. No accesible en silla de ruedas estándar.
 politicaCancelacion: Cancelación gratuita hasta 24 horas antes con reembolso completo.
 preguntasFrecuentes:
@@ -71,10 +71,10 @@ preguntasFrecuentes:
 variantes:
 - montserrat-medio-dia-grupo-pequeno
 - montserrat-tour-privado-recogida-hotel
-opinionEditorial: 'El producto premium gastronómico del comparador. Si tu motivo principal para hacer la excursión es la enología y la gastronomía catalana de calidad, esta es la opción top: masía del siglo XII gestionada por la familia, sommelier que cura el maridaje plato a plato, vino servido con criterio.
+opinionEditorial: 'El producto premium gastronómico de nuestra selección. Si tu motivo principal para hacer la excursión es la enología y la gastronomía catalana de calidad, esta es la opción top: masía del siglo XII gestionada por la familia, sommelier que cura el maridaje plato a plato, vino servido con criterio.
 
 
-  Lo que pagas: 109 € es más del doble que la opción más barata del comparador (41 €). Pero NO es lo mismo — Castlexperience con bodega Oller del Mas (47-70 €) tiene buena cata, pero el almuerzo es más estandarizado. Aquí pagas por la experiencia gastronómica curada.
+  Lo que pagas: 109 € es más del doble que la opción más barata de nuestra selección (41 €). Pero NO es lo mismo — Castlexperience con bodega Oller del Mas (47-70 €) tiene buena cata, pero el almuerzo es más estandarizado. Aquí pagas por la experiencia gastronómica curada.
 
 
   Para quién es: parejas adultas en escapada de fin de semana, grupos pequeños de amigos enólogos, viajeros que valoran la gastronomía como protagonista del día. NO es la opción correcta si solo quieres «ver Montserrat y comer algo». Tampoco si vas con niños pequeños (la experiencia premium se desperdicia).

@@ -78,8 +78,6 @@ preguntasFrecuentes:
   respuesta: '**Ronda** (Málaga, 35,000 inhabitants) is famous for: (1) **The New Bridge (1793)** over the Tajo of Ronda — vertiginous 98 m gorges, one of Andalusia''s iconic images. (2) **Ronda Bullring** — the oldest in Spain (1785) and cradle of modern bullfighting. Museum entry +€9 optional. (3) **Medieval historic centre** — cobbled streets, Santa María la Mayor Church (former mosque), Casa del Rey Moro. (4) **Spectacular mountain views** from several viewpoints. Free time: 1.5-2 hours for lunch + personal visit.'
 - pregunta: What's special about Setenil de las Bodegas?
   respuesta: '**Setenil de las Bodegas** (Cádiz, ~3,000 inhabitants) is one of **Spain''s most photographed villages** for a reason unique in the world: houses are literally BUILT UNDER huge volcanic rock overhangs of the Tajo del río Trejo. Calle Cuevas del Sol and Cuevas de la Sombra have natural rock roofs — inhabitants took advantage of existing caves to build houses, bars and restaurants. It''s Unique Natural Heritage. The tour gives ~1h guided visit + free time for photos.'
-- pregunta: Is this excursion better than `from-seville-day-trip-to-the-white-villages-and-ronda` (t916816)?
-  respuesta: '**This (t67456, top selling):** 4,027 reviews, 4.5/5, from €55, 4 languages. RECOMMENDED for volume + languages + price. **t916816 (newer alternative):** 2026 product, similar format. Verify specific differences on GYG when booking (sometimes includes Grazalema or variants). For most visitors, **this (t67456) is the consolidated option** with more reviews backing quality.'
 variantes:
 - nombre: Shared Spanish Tour
   descripcion: 10h with Spanish-speaking guide. Multiple daily sessions. Min 4 people same language.
