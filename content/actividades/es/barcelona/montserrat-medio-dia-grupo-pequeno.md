@@ -67,11 +67,11 @@ preguntasFrecuentes:
 - pregunta: ¿Y la opción con coro de niños (Escolanía)?
   respuesta: La Escolanía actúa de lunes a viernes durante el periodo escolar sobre las 13:00. La opción con coro sale del centro de Barcelona a las 9:30 y te lleva a tiempo para la actuación. NO disponible en verano ni durante giras del coro.
 - pregunta: ¿Está incluido el cremallera?
-  respuesta: No. Este tour usa autobús directo al monasterio (no incluye tren cremallera). Si quieres cremallera, mira [Julia Travel](/ciudades/barcelona/actividades/montserrat-cremallera-virgen-negra) o cualquier variante de Castlexperience.
+  respuesta: No. Este tour usa autobús directo al monasterio (no incluye tren cremallera). Si quieres cremallera, mira [la excursión con cremallera y bodega](/ciudades/barcelona/actividades/montserrat-cremallera-bodega-castlexperience) o cualquier variante de Castlexperience.
 - pregunta: ¿En qué se diferencia del día completo con masía del Bages?
   respuesta: Esta variante es medio día (5 h 30 min, desde 59 €). La versión de día completo va con masía del Bages y bodega (9 h, ~109 €). Mismo operador (Barcelona Local Experiences) pero distinto formato.
 variantes:
-- montserrat-cremallera-virgen-negra
+- montserrat-cremallera-bodega-castlexperience
 - montserrat-basilica-y-traslados
 - montserrat-masia-bages-almuerzo-vinos
 opinionEditorial: 'Si quieres ver el monasterio con calma (antes de las multitudes turísticas) y tener libertad para elegir extras según tu interés (Moreneta, Escolanía, bodega), esta variante es muy versátil. 4,9 estrellas con 6.300+ reseñas avalan al operador.

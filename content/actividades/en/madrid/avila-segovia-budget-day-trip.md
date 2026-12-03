@@ -151,4 +151,4 @@ It's important to be clear on the format: **the monuments are seen from the outs
 - If you were expecting to enter the Cathedral, the Alcázar or climb the wall. This trip is exteriors only; for the entries there is the [version with tickets included](/en/cities/madrid/activities/avila-segovia-day-trip-with-tickets).
 - If mobility is an issue. The walking tours go through historic centres with slopes and cobblestones.
 - If you want to wander without rushing. It's two cities in 9 hours; the pace is brisk.
-- If you want a fuller or more tailored experience. A [private tour](/en/cities/madrid/activities/private-avila-segovia-escorial-tour) or the version with tickets offer more.
+- If you want a fuller or more tailored experience. A [private tour](/en/cities/madrid/activities/avila-segovia-private-day-trip-from-madrid-pickup) or the version with tickets offer more.

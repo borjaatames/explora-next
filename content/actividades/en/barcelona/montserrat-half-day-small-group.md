@@ -67,11 +67,11 @@ preguntasFrecuentes:
 - pregunta: And the choir option (Escolanía)?
   respuesta: The Escolanía is the oldest boys' choir in Europe (14th century). Performs Mon-Fri during school term around 13:00. The choir option leaves central Barcelona at 9:30 to be there in time. NOT available in summer or during choir tours.
 - pregunta: Is the rack railway included?
-  respuesta: No. This tour uses direct bus to the monastery (no rack railway). If you want rack railway, see [Julià Travel](/en/cities/barcelona/activities/montserrat-rack-railway-black-madonna) or any Castlexperience variant.
+  respuesta: No. This tour uses direct bus to the monastery (no rack railway). If you want rack railway, see [the rack railway and winery tour](/en/cities/barcelona/activities/montserrat-rack-railway-winery-castlexperience) or any Castlexperience variant.
 - pregunta: How is it different from the full-day tour with the Bages farmhouse?
   respuesta: This variant is half day (5 h 30 min, from €59). The full-day version is with Bages farmhouse and winery (9h, ~€109). Same operator (Barcelona Local Experiences) but different format.
 variantes:
-- montserrat-rack-railway-black-madonna
+- montserrat-rack-railway-winery-castlexperience
 - montserrat-basilica-and-transfers
 - montserrat-bages-farmhouse-lunch-and-wine
 opinionEditorial: 'If you want to see the monastery calmly (before the tourist crowds) and have freedom to choose extras based on your interest (Moreneta, Escolanía, winery), this variant is very versatile. 4.9 stars with 6,300+ reviews vouch for the operator.

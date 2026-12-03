@@ -77,8 +77,7 @@ preguntasFrecuentes:
   respuesta: Sí. El tren cremallera es completamente seguro y apto para todas las edades. Los niños suelen disfrutarlo. No hay restricción de edad para el tour, aunque para la bodega los niños se admiten gratis pero sin servicio de comida ni cata para ellos.
 - pregunta: ¿Y si llueve?
   respuesta: El tour se realiza con lluvia salvo condiciones extremas. El bus y los espacios interiores del monasterio están cubiertos; la subida en cremallera no se ve afectada. Si el operador cancela por meteo, te reembolsan al 100%.
-variantes:
-- montserrat-cremallera-virgen-negra
+variantes: []
 opinionEditorial: 'La variante de Castlexperience en GetYourGuide y la más completa de su catálogo. 47 € por la opción básica con cremallera incluida es competitivo, y si subes a la opción con bodega y tapas (~57 €) tienes prácticamente día completo con cultura + enología por un precio razonable.
 
 

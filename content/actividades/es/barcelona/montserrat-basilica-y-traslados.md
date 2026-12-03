@@ -73,7 +73,7 @@ preguntasFrecuentes:
 - pregunta: ¿Cuánto se tarda en llegar?
   respuesta: 'Unos 75 minutos en autobús desde el centro de Barcelona. La vuelta es similar. En total son 6 horas: ~2,5 h de transporte, 1 h de tour guiado y 3 h de tiempo libre.'
 variantes:
-- montserrat-cremallera-virgen-negra
+- montserrat-cremallera-bodega-castlexperience
 - montserrat-dia-completo-con-audioguia
 - montserrat-medio-dia-grupo-pequeno
 - montserrat-teleferico-y-caminata-grupo-pequeno
@@ -138,7 +138,7 @@ Trayecto Barcelona-Montserrat: 1 hora aproximadamente. Tour guiado de 1 hora a t
 
 ## A quién NO se lo recomiendo
 
-- Si tu prioridad es ver y tocar la Virgen Negra. Aquí NO se incluye. Mira [Julia Travel con Moreneta](/ciudades/barcelona/actividades/montserrat-cremallera-virgen-negra) o cualquier variante que la incluya explícitamente.
-- Si esperas el tren cremallera icónico — no está aquí. Mira [variantes con cremallera](/ciudades/barcelona/actividades/montserrat-cremallera-virgen-negra).
+- Si tu prioridad es ver y tocar la Virgen Negra. Aquí NO se incluye. Mira [Montserrat con cremallera, Virgen Negra y bodega](/ciudades/barcelona/actividades/montserrat-cremallera-bodega-castlexperience) o cualquier variante que la incluya explícitamente.
+- Si esperas el tren cremallera icónico — no está aquí. Mira [variantes con cremallera](/ciudades/barcelona/actividades/montserrat-cremallera-bodega-castlexperience).
 - Si vas a improvisar sin plan. 3 horas libres pueden quedarse cortas o largas dependiendo de tu energía.
 - Si quieres una experiencia integral (cultural + gastronómica). Mira [la opción con bodega y tapas](/ciudades/barcelona/actividades/montserrat-cremallera-bodega-castlexperience).

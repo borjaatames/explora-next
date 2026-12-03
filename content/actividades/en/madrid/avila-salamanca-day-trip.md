@@ -71,7 +71,7 @@ preguntasFrecuentes:
 variantes:
 - avila-segovia-day-trip-with-tickets
 - cuenca-enchanted-city-day-trip
-- private-avila-segovia-escorial-tour
+- avila-segovia-private-day-trip-from-madrid-pickup
 opinionEditorial: 'This is the right pick if you want to add Salamanca to your trip without giving it a whole day on your own. The golden city — with its Baroque Plaza Mayor, the University and the two cathedrals — is one of the most beautiful in Spain, and combining it with walled Ávila in a single outing from Madrid is a good use of time. An operator with almost 600 reviews and a solid 4.5 score.
 
 
@@ -153,7 +153,7 @@ Keep in mind the detail about entries: **Salamanca Cathedral and the walls of Á
 
 ## Who I would NOT recommend it to
 
-- If you were expecting a Spanish-only group. Here the guide alternates languages; consider a [private tour](/en/cities/madrid/activities/private-avila-segovia-escorial-tour) if the translation pauses bother you.
+- If you were expecting a Spanish-only group. Here the guide alternates languages; consider a [private tour](/en/cities/madrid/activities/avila-segovia-private-day-trip-from-madrid-pickup) if the translation pauses bother you.
 - If you assume you get into Salamanca Cathedral and the walls of Ávila. Those entries are a paid option; check which version you book.
 - If mobility is an issue. The streets of Ávila and Salamanca are narrow and cobbled.
 - If you want to see Salamanca at leisure. A shared day covers the highlights; the city deserves more time to be enjoyed properly.

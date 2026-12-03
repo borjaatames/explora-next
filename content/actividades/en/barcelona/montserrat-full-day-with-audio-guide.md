@@ -70,7 +70,7 @@ preguntasFrecuentes:
 - pregunta: What do I do during free time?
   respuesta: 'Typical: enter the basilica, ride the Sant Joan funicular (extra), eat at the buffet with views, visit the museum, do a short hike, or stroll through the local market.'
 variantes:
-- montserrat-rack-railway-black-madonna
+- montserrat-rack-railway-winery-castlexperience
 - montserrat-rack-railway-winery-castlexperience
 - montserrat-basilica-and-transfers
 opinionEditorial: 'The alternative to Julià Travel for the classic rack railway + monastery + Moreneta (optional). The operator (Catalunya Bus Turístic) is less famous but has 2,400+ reviews at 4.6 stars, so it''s solid. The bundled audio guide is a plus if you like to deepen after the guided tour.

@@ -4,6 +4,8 @@ slug: segeltoern-mittag-sonnenuntergang-open-bar-barcelona
 ciudad: barcelona
 descripcion: "Zwei Stunden auf einer Segeljacht ab Port Vell in kleiner Gruppe (max. 10 Personen), mit Open Bar, leichten Snacks und Badestopp bei gutem Wetter. Bewertet mit 4,8/5 bei über 2.700 Bewertungen. Ab 31 €."
 slugs:
+  es: velero-mediodia-atardecer-barra-libre-barcelona
+  en: barcelona-midday-sunset-sailing-open-bar
   de: segeltoern-mittag-sonnenuntergang-open-bar-barcelona
   fr: voile-midi-coucher-soleil-open-bar-barcelone
   it: vela-mezzogiorno-tramonto-open-bar-barcellona

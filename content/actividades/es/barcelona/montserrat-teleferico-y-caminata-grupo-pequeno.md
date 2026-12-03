@@ -142,7 +142,7 @@ Vuelta al monasterio con **1 hora de tiempo libre** para entrar a la basílica, 
 
 ## A quién NO se lo recomiendo
 
-- Si tu prioridad es la Virgen Negra (Moreneta). Esta variante NO la incluye explícitamente — mira [Julia Travel con Moreneta](/ciudades/barcelona/actividades/montserrat-cremallera-virgen-negra).
+- Si tu prioridad es la Virgen Negra (Moreneta). Esta variante NO la incluye explícitamente — mira [Montserrat con cremallera, Virgen Negra y bodega](/ciudades/barcelona/actividades/montserrat-cremallera-bodega-castlexperience).
 - Si vas con niños menores de 5 años (no aceptados) o con personas con movilidad reducida.
 - Si te interesa el tren cremallera icónico — aquí usan teleférico y furgoneta, no cremallera.
 - Si quieres comer en un sitio bonito como parte del tour — esta variante no incluye comida y no para para almorzar formalmente.

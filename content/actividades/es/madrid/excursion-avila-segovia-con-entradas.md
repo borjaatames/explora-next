@@ -73,7 +73,7 @@ preguntasFrecuentes:
 variantes:
 - excursion-avila-segovia-economica
 - excursion-avila-salamanca
-- tour-privado-avila-segovia-escorial
+- avila-segovia-tour-privado-desde-madrid-recogida
 opinionEditorial: 'Es la opción acertada si quieres ver Ávila y Segovia en un día sin preocuparte de comprar entradas por separado. Frente a la versión "escapada" más barata, esta incluye los accesos que de verdad cuentan —la Basílica de San Vicente, la Catedral y el Alcázar de Segovia— más la iglesia de Santa Teresa. Para un primer viaje a estas dos ciudades, llegar con todo resuelto y un guía oficial al lado compensa el sobreprecio.
 
 
@@ -157,4 +157,4 @@ A continuación, el bus continúa hacia **Segovia**. La visita guiada arranca en
 - Si quieres pasear con calma y sin reloj. Son dos ciudades en 9 horas; si buscas tranquilidad, dedica un día a cada una por tu cuenta.
 - Si la movilidad es un problema. Ávila y Segovia tienen cuestas, escalones y empedrado, y este formato no es accesible.
 - Si solo te interesan los exteriores y el presupuesto manda. Para eso está la [escapada de un día a Ávila y Segovia](/ciudades/madrid/actividades/excursion-avila-segovia-economica), más barata y sin entradas.
-- Si prefieres un ritmo y una atención a tu medida. Un [tour privado](/ciudades/madrid/actividades/tour-privado-avila-segovia-escorial) se adapta mejor, aunque a otro precio.
+- Si prefieres un ritmo y una atención a tu medida. Un [tour privado](/ciudades/madrid/actividades/avila-segovia-tour-privado-desde-madrid-recogida) se adapta mejor, aunque a otro precio.

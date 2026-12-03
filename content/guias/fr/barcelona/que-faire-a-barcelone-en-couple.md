@@ -1,11 +1,11 @@
 ---
 titulo: "Que faire à Barcelone en couple : les activités les plus romantiques, avec les prix (2026)"
-descripcion: "Que faire à Barcelone en couple : voilier au coucher du soleil avec open bar (55 €), flamenco dans un palais du XVIIe siècle (à partir de 30 €), Casa Batlló de nuit et dégustations."
+descripcion: "Que faire à Barcelone en couple : voilier au coucher du soleil avec open bar (31 €), flamenco dans un palais du XVIIe siècle (à partir de 30 €), Casa Batlló de nuit et dégustations."
 metaTitle: "Que faire à Barcelone en couple : idées romantiques et prix"
 categoria: "barcelona"
 slug: "que-faire-a-barcelone-en-couple"
 fecha: "2026-08-25"
-fecha_actualizacion: "2026-10-04"
+fecha_actualizacion: "2026-12-03"
 autor: Borja
 publicada: true
 destacada: false
@@ -26,12 +26,12 @@ slugs:
   it: cose-romantiche-da-fare-a-barcellona
   pt: o-que-fazer-em-barcelona-a-dois
 reservasArriba: true
-respuestaCorta: 'Les trois activités en couple que nous recommandons le plus à Barcelone sont la **sortie en voilier au coucher du soleil** avec open bar de cava, vin et bière (55 € par personne, 2 heures, 12 personnes maximum à bord), la **visite privée tapas, vin et flamenco** dans le quartier gothique et le Born (114 € par personne à deux) et le **flamenco au Palau Dalmases**, un palais baroque du XVIIe siècle (à partir de 30 € par personne). Pour une soirée différente, la **Casa Batlló de nuit avec concert sur la terrasse** et coupe de cava coûte 59 €.'
+respuestaCorta: 'Les trois activités en couple que nous recommandons le plus à Barcelone sont la **sortie en voilier au coucher du soleil** avec open bar de cava, vin et bière (31 € par personne, 2 heures, 10 personnes maximum à bord), la **visite privée tapas, vin et flamenco** dans le quartier gothique et le Born (114 € par personne à deux) et le **flamenco au Palau Dalmases**, un palais baroque du XVIIe siècle (à partir de 30 € par personne). Pour une soirée différente, la **Casa Batlló de nuit avec concert sur la terrasse** et coupe de cava coûte 59 €.'
 faq:
   - pregunta: "Quelle est l'activité la plus romantique de Barcelone ?"
-    respuesta: "Pour la plupart des couples, partir en voilier au coucher du soleil depuis le Port Vell : deux heures sur un Beneteau Oceanis 41, avec open bar de cava, vin et bière et des amuse-bouches, en groupe de 12 maximum, pour 55 € par personne. Ensuite, flamenco au Palau Dalmases, dans le Born."
+    respuesta: "Pour la plupart des couples, partir en voilier au coucher du soleil depuis le Port Vell : deux heures avec open bar de cava, vin, bière et sodas et des en-cas, en groupe de 10 maximum, à partir de 31 € par personne. Ensuite, flamenco au Palau Dalmases, dans le Born."
   - pregunta: "Combien coûte le voilier au coucher du soleil à Barcelone ?"
-    respuesta: "55 € par personne, avec skipper, open bar (cava, vin et bières), amuse-bouches et gilets. Départ de Marina Vela, dans le Port Vell ; âge minimum 8 ans. La sortie dépend de la météo : si elle est annulée pour mauvaises conditions, on vous propose une autre date ou le remboursement intégral."
+    respuesta: "À partir de 31 € par personne, avec skipper, open bar (cava, vin, bière et sodas) et en-cas. Départ du Port Vell, devant le restaurant MOLO39, à côté du Palau de Mar ; il y a des départs à midi et au coucher du soleil. En cas de retard, pas de remboursement ; l'annulation est gratuite jusqu'à 24 heures avant."
   - pregunta: "Où voir du flamenco en couple à Barcelone ?"
     respuesta: "Le Palau Dalmases, un palais du XVIIe siècle rue Montcada, propose des séances de 50-55 minutes à 17 h 30, 18 h 45, 20 h et 21 h 15, à partir de 30 € (40 € avec boisson en zone A). Si vous voulez dîner pendant le spectacle, le Tablao de Carmen, au Poble Espanyol, coûte à partir de 88 € par personne."
   - pregunta: "Que faire à Barcelone en couple un soir d'hiver ?"
@@ -39,10 +39,9 @@ faq:
   - pregunta: "Existe-t-il une séance photo pour les couples ?"
     respuesta: "Oui. La séance privée VIP dure une heure dans les lieux les plus connus de Barcelone, dont l'extérieur de la Sagrada Família, et livre 45-50 photos retouchées pour 125 € la séance. Il existe des versions plus courtes à partir de 35 €."
 actividades:
-  - navegacion-atardecer-barcelona-vela
+  - velero-mediodia-atardecer-barra-libre-barcelona
   - tapas-vino-y-flamenco-tour-privado-barcelona
   - palau-dalmases-flamenco-show-palacio-siglo-xvii
-  - casa-batllo-visita-nocturna-musica-en-vivo
   - barcelona-cata-de-vinos-azotea
   - fotografia-privada-vip-barcelona
   - casa-mila-experiencia-nocturna-con-cava
@@ -54,7 +53,7 @@ Barcelone a tout ce que demande un voyage en couple : la mer, des couchers de so
 
 | Activité | Durée | Prix pour deux | Pour quel couple |
 | --- | --- | --- | --- |
-| [Voilier au coucher du soleil](/en/cities/barcelona/activities/barcelona-sunset-sailing-experience) | 2 h | 110 € | L'activité phare ; open bar à bord |
+| [Voilier au coucher du soleil](/en/cities/barcelona/activities/barcelona-midday-sunset-sailing-open-bar) | 2 h | À partir de 62 € | L'activité phare ; open bar à bord |
 | [Tapas, vin et flamenco, visite privée](/fr/cities/barcelona/activities/barcelona-visite-privee-tapas-vin-flamenco) | 3 h | 228 € (114 € par personne) | Une soirée complète sans rien organiser |
 | [Flamenco au Palau Dalmases](/en/cities/barcelona/activities/palau-dalmases-flamenco-show-17th-century-palace) | 50-55 min | À partir de 60 € | Du flamenco dans un palais baroque |
 | [La Pedrera de nuit avec cava](/en/cities/barcelona/activities/casa-mila-night-experience-cava) | 1 h 30 | 79 € | Spectacle de lumière sur le toit-terrasse |
@@ -66,13 +65,13 @@ Prix « à partir de » de chaque fiche au 1er novembre 2026 ; ils peuvent varie
 
 ## Voilier au coucher du soleil
 
-Deux heures sur un **voilier Beneteau Oceanis 41** au départ de Marina Vela, dans le Port Vell : on sort au moteur entre paquebots de croisière et superyachts, le skipper hisse les voiles et vous longez la côte pendant que la ville s'illumine. À bord, **open bar de cava, vin et bière** et des amuse-bouches ; vous pouvez aider à la manœuvre ou ne rien faire du tout. C'est un petit groupe, de **12 personnes au maximum**.
+Deux heures à la voile au départ du **Port Vell**, à côté du Palau de Mar : le skipper vous raconte la ville pendant que vous longez la côte avec la Barceloneta et Montjuïc en vue et, au coucher du soleil, la ville qui s'illumine. À bord, **open bar de cava, vin, bière et sodas** et des en-cas, et une baignade si la météo le permet. C'est un petit groupe, de **10 personnes maximum**.
 
-- 55 € par personne ; âge minimum 8 ans.
+- À partir de 31 € par personne ; départs à midi et au coucher du soleil (celui du soir se remplit en premier).
 - Prenez une couche légère pour quand le soleil se couche.
 - La sortie dépend de la météo : si elle est annulée, on vous propose une autre date ou le remboursement intégral.
 
-[actividad: navegacion-atardecer-barcelona-vela]
+[actividad: velero-mediodia-atardecer-barra-libre-barcelona]
 
 ## Une soirée complète : tapas, vin et flamenco en privé
 
@@ -116,6 +115,6 @@ Si vous préférez dîner pendant le spectacle, le **Tablao de Carmen**, dans le
 
 ## Erreurs fréquentes
 
-- **Réserver le voilier et le flamenco trop rapprochés :** le bateau revient à Marina Vela et il y a une petite marche jusqu'au Born. Prévoyez de la marge.
+- **Réserver le voilier et le flamenco trop rapprochés :** le bateau revient au Port Vell et il y a une petite marche jusqu'au Born. Prévoyez de la marge.
 - **Acheter la Casa Batlló de nuit sans regarder le style du concert** ce jour-là.
 - **Aller au Tablao de Carmen en étant pressé :** le billet inclut le Poble Espanyol à partir de 16 h ; profitez-en avant le dîner.

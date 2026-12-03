@@ -4,6 +4,8 @@ slug: vela-mezzogiorno-tramonto-open-bar-barcellona
 ciudad: barcelona
 descripcion: "Due ore in barca a vela da Port Vell in piccolo gruppo (massimo 10 persone), con open bar, snack leggeri e bagno se il tempo lo permette. Voto 4,8/5 su oltre 2.700 recensioni. Da 31 €."
 slugs:
+  es: velero-mediodia-atardecer-barra-libre-barcelona
+  en: barcelona-midday-sunset-sailing-open-bar
   de: segeltoern-mittag-sonnenuntergang-open-bar-barcelona
   fr: voile-midi-coucher-soleil-open-bar-barcelone
   it: vela-mezzogiorno-tramonto-open-bar-barcellona

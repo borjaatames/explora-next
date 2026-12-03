@@ -73,7 +73,7 @@ preguntasFrecuentes:
 - pregunta: How long does it take to get there?
   respuesta: 'About 75 minutes by coach from central Barcelona. The return is similar. Total is 6 hours: ~2.5h of transport, 1h guided tour and 3h of free time.'
 variantes:
-- montserrat-rack-railway-black-madonna
+- montserrat-rack-railway-winery-castlexperience
 - montserrat-full-day-with-audio-guide
 - montserrat-half-day-small-group
 - montserrat-cable-car-and-easy-hike-small-group
@@ -138,7 +138,7 @@ Barcelona-Montserrat journey: about 1 hour. 1-hour guided tour upon arrival. The
 
 ## Who I would NOT recommend it to
 
-- If your priority is seeing and touching the Black Madonna. It's NOT included here. See [Julià Travel with Moreneta](/en/cities/barcelona/activities/montserrat-rack-railway-black-madonna) or any variant that includes it explicitly.
-- If you expect the iconic rack railway — not here. See [variants with rack railway](/en/cities/barcelona/activities/montserrat-rack-railway-black-madonna).
+- If your priority is seeing and touching the Black Madonna. It's NOT included here. See [Montserrat with rack railway, Black Madonna and winery](/en/cities/barcelona/activities/montserrat-rack-railway-winery-castlexperience) or any variant that includes it explicitly.
+- If you expect the iconic rack railway — not here. See [variants with rack railway](/en/cities/barcelona/activities/montserrat-rack-railway-winery-castlexperience).
 - If you'll improvise without a plan. 3 free hours can feel too short or too long depending on your energy.
 - If you want an integral experience (cultural + gastronomic). See [the winery and tapas option](/en/cities/barcelona/activities/montserrat-rack-railway-winery-castlexperience).

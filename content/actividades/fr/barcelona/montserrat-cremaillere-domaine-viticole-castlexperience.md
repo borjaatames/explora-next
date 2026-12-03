@@ -77,8 +77,7 @@ preguntasFrecuentes:
   respuesta: Oui. La crémaillère est tout à fait sûre et convient à tous les âges; les enfants l'adorent en général. Il n'y a pas d'âge minimum pour la visite; les enfants entrent gratuitement au domaine, mais sans repas ni dégustation.
 - pregunta: Et s'il pleut ?
   respuesta: La visite a lieu même sous la pluie, sauf conditions extrêmes. Le bus et l'intérieur du monastère sont couverts, et une pluie légère n'affecte pas la crémaillère. Si l'opérateur annule pour cause de météo, vous êtes remboursé à 100 %.
-variantes:
-- montserrat-rack-railway-black-madonna
+variantes: []
 opinionEditorial: 'La variante de Castlexperience sur GetYourGuide et la plus complète de son catalogue. 47 € pour l''option de base avec crémaillère, c''est compétitif, et avec l''option domaine viticole et tapas (env. 57 €) vous avez pratiquement une journée complète de culture et de vin à un prix raisonnable.
 
 

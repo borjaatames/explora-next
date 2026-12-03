@@ -151,4 +151,4 @@ Es importante tener claro el formato: **se ven los monumentos desde fuera**. No 
 - Si esperabas entrar a la Catedral, al Alcázar o subir a la muralla. Esta excursión es de exteriores; para los accesos está la [versión con entradas incluidas](/ciudades/madrid/actividades/excursion-avila-segovia-con-entradas).
 - Si la movilidad es un problema. Los tours a pie recorren cascos históricos con cuestas y empedrado.
 - Si quieres pasear sin prisa. Son dos ciudades en 9 horas; el ritmo es ágil.
-- Si buscas una experiencia más completa o a tu medida. Un [tour privado](/ciudades/madrid/actividades/tour-privado-avila-segovia-escorial) o la versión con entradas dan más de sí.
+- Si buscas una experiencia más completa o a tu medida. Un [tour privado](/ciudades/madrid/actividades/avila-segovia-tour-privado-desde-madrid-recogida) o la versión con entradas dan más de sí.

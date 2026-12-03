@@ -71,7 +71,7 @@ preguntasFrecuentes:
 variantes:
 - excursion-avila-segovia-con-entradas
 - excursion-cuenca-ciudad-encantada
-- tour-privado-avila-segovia-escorial
+- avila-segovia-tour-privado-desde-madrid-recogida
 opinionEditorial: 'Es la opción acertada si quieres añadir Salamanca a tu viaje sin dedicarle un día entero por tu cuenta. La ciudad dorada —con su Plaza Mayor barroca, la Universidad y las dos catedrales— es de las más bonitas de España, y combinarla con la Ávila amurallada en una sola salida desde Madrid es un buen aprovechamiento del tiempo. Operador con casi 600 reseñas y nota sólida de 4,5.
 
 
@@ -154,7 +154,7 @@ Ten en cuenta el detalle de las entradas: la **catedral de Salamanca y la murall
 
 ## A quién NO se lo recomiendo
 
-- Si esperabas un grupo solo en español. Aquí el guía alterna idiomas; valora un [tour privado](/ciudades/madrid/actividades/tour-privado-avila-segovia-escorial) si te incomodan las pausas de traducción.
+- Si esperabas un grupo solo en español. Aquí el guía alterna idiomas; valora un [tour privado](/ciudades/madrid/actividades/avila-segovia-tour-privado-desde-madrid-recogida) si te incomodan las pausas de traducción.
 - Si das por hecho que entras a la catedral de Salamanca y a la muralla de Ávila. Esos accesos son una opción de pago; revisa qué versión reservas.
 - Si la movilidad es un problema. Las calles de Ávila y Salamanca son estrechas y empedradas.
 - Si quieres ver Salamanca con calma. Un día compartido da para lo principal; la ciudad pide más tiempo para disfrutarse de verdad.

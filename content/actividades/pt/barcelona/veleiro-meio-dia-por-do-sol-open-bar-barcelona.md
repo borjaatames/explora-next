@@ -4,6 +4,8 @@ slug: veleiro-meio-dia-por-do-sol-open-bar-barcelona
 ciudad: barcelona
 descripcion: "Duas horas num veleiro a partir do Port Vell em grupo pequeno (máximo 10 pessoas), com open bar, snacks leves e banho se o tempo deixar. Avaliado com 4,8/5 em mais de 2.700 avaliações. Desde 31 €."
 slugs:
+  es: velero-mediodia-atardecer-barra-libre-barcelona
+  en: barcelona-midday-sunset-sailing-open-bar
   de: segeltoern-mittag-sonnenuntergang-open-bar-barcelona
   fr: voile-midi-coucher-soleil-open-bar-barcelone
   it: vela-mezzogiorno-tramonto-open-bar-barcellona

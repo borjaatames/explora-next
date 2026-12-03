@@ -70,7 +70,7 @@ preguntasFrecuentes:
 - pregunta: ¿Qué hago durante el tiempo libre?
   respuesta: 'Lo típico: entrar a la basílica, subir al funicular de Sant Joan (extra), comer algo en el bufé con vistas, visitar el museo, hacer una ruta corta de senderismo o pasear por el mercado de productos locales.'
 variantes:
-- montserrat-cremallera-virgen-negra
+- montserrat-cremallera-bodega-castlexperience
 - montserrat-cremallera-bodega-castlexperience
 - montserrat-basilica-y-traslados
 opinionEditorial: 'La alternativa a Julià Travel para el clásico cremallera + monasterio + Moreneta opcional. El operador (Catalunya Bus Turístic) es menos conocido pero acumula 2.400+ reseñas a 4,6 estrellas, así que está consolidado. La audioguía propia es un plus si te gusta profundizar después del tour guiado.

@@ -77,8 +77,7 @@ preguntasFrecuentes:
   respuesta: Ja. Die Zahnradbahn ist völlig sicher und für jedes Alter geeignet; Kinder fahren meist gern mit. Es gibt keine Altersgrenze für die Tour, Kinder kommen kostenlos mit ins Weingut, aber ohne Essen und Verkostung.
 - pregunta: Was passiert bei Regen?
   respuesta: Die Tour findet auch bei Regen statt, außer bei extremen Bedingungen. Bus und Klosterinneres sind überdacht, und leichter Regen beeinträchtigt die Zahnradbahn nicht. Sagt der Anbieter wegen des Wetters ab, bekommst du 100 % zurück.
-variantes:
-- montserrat-rack-railway-black-madonna
+variantes: []
 opinionEditorial: 'Die Variante von Castlexperience auf GetYourGuide und die vollständigste ihres Angebots. 47 € für die Basisoption mit Zahnradbahn sind konkurrenzfähig, und mit der Option Weingut und Tapas (ca. 57 €) bekommst du praktisch einen ganzen Tag mit Kultur und Wein zu einem vernünftigen Preis.
 
 

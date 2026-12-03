@@ -77,8 +77,7 @@ preguntasFrecuentes:
   respuesta: Yes. The rack railway is completely safe and suitable for all ages. Children usually enjoy it. There's no age restriction for the tour, although children join the winery for free but without food or tasting service.
 - pregunta: What if it rains?
   respuesta: The tour runs in rain except in extreme conditions. The coach and monastery interiors are covered; the rack railway isn't affected by light rain. If the operator cancels for weather, 100% refund.
-variantes:
-- montserrat-rack-railway-black-madonna
+variantes: []
 opinionEditorial: 'The Castlexperience variant on GetYourGuide and the most complete of its catalog. €47 for the basic option with rack railway included is competitive, and if you upgrade to the option with winery and tapas (~€57) you essentially get full day with culture + oenology for a reasonable price.
 
 

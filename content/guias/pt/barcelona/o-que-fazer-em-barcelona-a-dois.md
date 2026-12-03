@@ -1,11 +1,11 @@
 ---
 titulo: "O que fazer em Barcelona a dois: planos românticos com preços (2026)"
-descripcion: "Planos românticos em Barcelona: veleiro ao pôr do sol com bar aberto (55 €), flamenco num palácio do século XVII (desde 30 €), Casa Batlló à noite e provas de vinhos."
+descripcion: "Planos românticos em Barcelona: veleiro ao pôr do sol com bar aberto (31 €), flamenco num palácio do século XVII (desde 30 €), Casa Batlló à noite e provas de vinhos."
 metaTitle: "O que fazer em Barcelona a dois, com preços"
 categoria: "barcelona"
 slug: "o-que-fazer-em-barcelona-a-dois"
 fecha: "2026-08-25"
-fecha_actualizacion: "2026-10-04"
+fecha_actualizacion: "2026-12-03"
 autor: Borja
 publicada: true
 destacada: false
@@ -26,12 +26,12 @@ slugs:
   it: cose-romantiche-da-fare-a-barcellona
   pt: o-que-fazer-em-barcelona-a-dois
 reservasArriba: true
-respuestaCorta: "Os três planos que mais recomendamos para casais em Barcelona são um **passeio de veleiro ao pôr do sol** com bar aberto de cava, vinho e cerveja (55 € por pessoa, 2 horas, máximo 12 pessoas a bordo), o **tour privado de tapas, vinho e flamenco** pelo Bairro Gótico e El Born (114 € por pessoa para duas) e o **flamenco no Palau Dalmases**, um palácio barroco do século XVII (desde 30 € por pessoa). Para uma noite diferente, a **Casa Batlló à noite com concerto no terraço** e uma taça de cava custa 59 €."
+respuestaCorta: "Os três planos que mais recomendamos para casais em Barcelona são um **passeio de veleiro ao pôr do sol** com bar aberto de cava, vinho e cerveja (31 € por pessoa, 2 horas, máximo 10 pessoas a bordo), o **tour privado de tapas, vinho e flamenco** pelo Bairro Gótico e El Born (114 € por pessoa para duas) e o **flamenco no Palau Dalmases**, um palácio barroco do século XVII (desde 30 € por pessoa). Para uma noite diferente, a **Casa Batlló à noite com concerto no terraço** e uma taça de cava custa 59 €."
 faq:
   - pregunta: "Qual é o plano mais romântico em Barcelona?"
-    respuesta: "Para a maioria dos casais, um passeio de veleiro ao pôr do sol a partir do Port Vell: duas horas num Beneteau Oceanis 41, com bar aberto de cava, vinho e cerveja e petiscos, num grupo de 12 pessoas no máximo, por 55 € por pessoa. A seguir, flamenco no Palau Dalmases, em El Born."
+    respuesta: "Para a maioria dos casais, um passeio de veleiro ao pôr do sol a partir do Port Vell: duas horas com bar aberto de cava, vinho, cerveja e refrigerantes e petiscos, num grupo de 10 pessoas no máximo, desde 31 € por pessoa. A seguir, flamenco no Palau Dalmases, em El Born."
   - pregunta: "Quanto custa um passeio de veleiro ao pôr do sol em Barcelona?"
-    respuesta: "55 € por pessoa, com skipper, bar aberto (cava, vinho e cerveja), petiscos e coletes salva-vidas. Parte da Marina Vela, no Port Vell; idade mínima de 8 anos. Depende do tempo: se for cancelado por más condições, recebe outra data ou o reembolso total."
+    respuesta: "Desde 31 € por pessoa, com skipper, bar aberto (cava, vinho, cerveja e refrigerantes) e petiscos. Parte do Port Vell, em frente ao restaurante MOLO39, junto ao Palau de Mar; há saídas ao meio-dia e ao pôr do sol. Se chegar atrasado não há reembolso; o cancelamento é gratuito até 24 horas antes."
   - pregunta: "Onde é que um casal pode ver flamenco em Barcelona?"
     respuesta: "No Palau Dalmases, um palácio do século XVII na Carrer Montcada, há espetáculos de 50 a 55 minutos às 17h30, 18h45, 20h00 e 21h15, desde 30 € (40 € com bebida na zona A). Se quiser jantar durante o espetáculo, o Tablao de Carmen, no Poble Espanyol, custa desde 88 € por pessoa."
   - pregunta: "O que pode fazer um casal em Barcelona numa noite de inverno?"
@@ -39,10 +39,9 @@ faq:
   - pregunta: "Há sessões fotográficas para casais?"
     respuesta: "Sim. A sessão privada VIP dura uma hora pelos locais mais conhecidos de Barcelona, incluindo o exterior da Sagrada Família, e entrega 45 a 50 fotografias editadas por 125 € por sessão. As opções mais curtas começam nos 35 €."
 actividades:
-  - navegacion-atardecer-barcelona-vela
+  - velero-mediodia-atardecer-barra-libre-barcelona
   - tapas-vino-y-flamenco-tour-privado-barcelona
   - palau-dalmases-flamenco-show-palacio-siglo-xvii
-  - casa-batllo-visita-nocturna-musica-en-vivo
   - barcelona-cata-de-vinos-azotea
   - fotografia-privada-vip-barcelona
   - casa-mila-experiencia-nocturna-con-cava
@@ -54,7 +53,7 @@ Barcelona tem tudo o que uma viagem a dois pede: o mar, o pôr do sol, edifício
 
 | Atividade | Duração | Preço para dois | Ideal para |
 | --- | --- | --- | --- |
-| [Veleiro ao pôr do sol](/en/cities/barcelona/activities/barcelona-sunset-sailing-experience) | 2 h | 110 € | O plano principal; bar aberto a bordo |
+| [Veleiro ao pôr do sol](/en/cities/barcelona/activities/barcelona-midday-sunset-sailing-open-bar) | 2 h | Desde 62 € | O plano principal; bar aberto a bordo |
 | [Tapas, vinho e flamenco, tour privado](/pt/cities/barcelona/activities/barcelona-tour-privado-tapas-vinho-flamenco) | 3 h | 228 € (114 € cada) | Uma noite completa sem nada para organizar |
 | [Flamenco no Palau Dalmases](/en/cities/barcelona/activities/palau-dalmases-flamenco-show-17th-century-palace) | 50-55 min | Desde 60 € | Flamenco num palácio barroco |
 | [La Pedrera à noite com cava](/en/cities/barcelona/activities/casa-mila-night-experience-cava) | 1 h 30 min | 79 € | Espetáculo de luz no terraço |
@@ -66,13 +65,13 @@ Preços «desde» de cada página de atividade a 1 de novembro de 2026; podem va
 
 ## Veleiro ao pôr do sol
 
-Duas horas num **Beneteau Oceanis 41** a partir da Marina Vela, no Port Vell: sai-se a motor por entre navios de cruzeiro e superiates, o skipper iça as velas e navega-se ao longo da costa enquanto se acendem as luzes da cidade. A bordo há **bar aberto de cava, vinho e cerveja** e petiscos; pode ajudar a velejar ou simplesmente não fazer nada. É um grupo pequeno, **12 pessoas no máximo**.
+Duas horas à vela a partir do **Port Vell**, junto ao Palau de Mar: o skipper vai contando a cidade enquanto navegam ao longo da costa com a Barceloneta e Montjuïc à vista e, ao pôr do sol, as luzes a acender. A bordo há **bar aberto de cava, vinho, cerveja e refrigerantes** e petiscos, e uma paragem para nadar se o tempo deixar. É um grupo pequeno, de **10 pessoas no máximo**.
 
-- 55 € por pessoa; idade mínima de 8 anos.
+- Desde 31 € por pessoa; saídas ao meio-dia e ao pôr do sol (a do pôr do sol esgota primeiro).
 - Leve um agasalho leve para quando o sol se puser.
 - Depende do tempo: se for cancelado, recebe outra data ou o reembolso total.
 
-[actividad: navegacion-atardecer-barcelona-vela]
+[actividad: velero-mediodia-atardecer-barra-libre-barcelona]
 
 ## Uma noite completa: tapas, vinho e flamenco em privado
 
@@ -116,6 +115,6 @@ Se preferir comer durante o espetáculo, o **Tablao de Carmen**, dentro do Poble
 
 ## Erros comuns
 
-- **Reservar o veleiro e o flamenco seguidos:** o barco regressa à Marina Vela e El Born fica a uma caminhada. Deixe alguma margem.
+- **Reservar o veleiro e o flamenco seguidos:** o barco regressa ao Port Vell e El Born fica a uma caminhada. Deixe alguma margem.
 - **Comprar a Casa Batlló à noite sem verificar o estilo do concerto desse dia.**
 - **Ir à pressa ao Tablao de Carmen:** o bilhete inclui o Poble Espanyol a partir das 16h00, por isso aproveite antes do jantar.

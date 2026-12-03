@@ -1,11 +1,11 @@
 ---
 titulo: "Cosa fare in coppia a Barcellona: le esperienze più romantiche, con prezzi (2026)"
-descripcion: "Cosa fare in coppia a Barcellona: barca a vela al tramonto con open bar (55 €), flamenco in un palazzo del XVII secolo (da 30 €), Casa Batlló di sera e degustazioni."
+descripcion: "Cosa fare in coppia a Barcellona: barca a vela al tramonto con open bar (31 €), flamenco in un palazzo del XVII secolo (da 30 €), Casa Batlló di sera e degustazioni."
 metaTitle: "Cosa fare in coppia a Barcellona: idee romantiche e prezzi"
 categoria: "barcelona"
 slug: "cose-romantiche-da-fare-a-barcellona"
 fecha: "2026-08-25"
-fecha_actualizacion: "2026-10-04"
+fecha_actualizacion: "2026-12-03"
 autor: Borja
 publicada: true
 destacada: false
@@ -26,12 +26,12 @@ slugs:
   it: cose-romantiche-da-fare-a-barcellona
   pt: o-que-fazer-em-barcelona-a-dois
 reservasArriba: true
-respuestaCorta: 'Le tre esperienze di coppia che consigliamo di più a Barcellona sono la **navigazione in barca a vela al tramonto** con open bar di cava, vino e birra (55 € a persona, 2 ore, massimo 12 a bordo), il **tour privato di tapas, vino e flamenco** tra Gotico e Born (114 € a persona in coppia) e il **flamenco al Palau Dalmases**, un palazzo barocco del XVII secolo (da 30 € a persona). Per una serata diversa, **Casa Batlló di sera con concerto in terrazza** e calice di cava costa 59 €.'
+respuestaCorta: 'Le tre esperienze di coppia che consigliamo di più a Barcellona sono la **navigazione in barca a vela al tramonto** con open bar di cava, vino e birra (31 € a persona, 2 ore, massimo 10 a bordo), il **tour privato di tapas, vino e flamenco** tra Gotico e Born (114 € a persona in coppia) e il **flamenco al Palau Dalmases**, un palazzo barocco del XVII secolo (da 30 € a persona). Per una serata diversa, **Casa Batlló di sera con concerto in terrazza** e calice di cava costa 59 €.'
 faq:
   - pregunta: "Qual è l'esperienza più romantica di Barcellona?"
-    respuesta: "Per la maggior parte delle coppie, uscire in barca a vela al tramonto dal Port Vell: due ore su un Beneteau Oceanis 41, con open bar di cava, vino e birra e stuzzichini, in un gruppo di massimo 12 persone, a 55 € a persona. Dopo, flamenco al Palau Dalmases, nel Born."
+    respuesta: "Per la maggior parte delle coppie, uscire in barca a vela al tramonto dal Port Vell: due ore con open bar di cava, vino, birra e bibite e stuzzichini, in un gruppo di massimo 10 persone, da 31 € a persona. Dopo, flamenco al Palau Dalmases, nel Born."
   - pregunta: "Quanto costa la barca a vela al tramonto a Barcellona?"
-    respuesta: "55 € a persona, con skipper, open bar (cava, vino e birre), stuzzichini e giubbotti. Parte da Marina Vela, nel Port Vell; età minima 8 anni. Dipende dal meteo: se viene cancellata per maltempo, ti danno un'altra data o il rimborso completo."
+    respuesta: "Da 31 € a persona, con skipper, open bar (cava, vino, birra e bibite) e stuzzichini. Parte dal Port Vell, davanti al ristorante MOLO39, accanto al Palau de Mar; ci sono partenze a mezzogiorno e al tramonto. Se arrivi in ritardo non c'è rimborso; la cancellazione è gratuita fino a 24 ore prima."
   - pregunta: "Dove vedere il flamenco in coppia a Barcellona?"
     respuesta: "Il Palau Dalmases, un palazzo del XVII secolo in calle Montcada, ha spettacoli di 50-55 minuti alle 17:30, 18:45, 20:00 e 21:15, da 30 € (40 € con bevanda in zona A). Se volete cenare durante lo spettacolo, il Tablao de Carmen, nel Poble Espanyol, costa da 88 € a persona."
   - pregunta: "Cosa fare a Barcellona in coppia una sera d'inverno?"
@@ -39,10 +39,9 @@ faq:
   - pregunta: "C'è qualche servizio fotografico per coppie?"
     respuesta: "Sì. Il servizio privato VIP dura un'ora negli angoli più famosi di Barcellona, compreso l'esterno della Sagrada Família, e consegna 45-50 foto ritoccate per 125 € a sessione. Ci sono versioni più brevi da 35 €."
 actividades:
-  - navegacion-atardecer-barcelona-vela
+  - velero-mediodia-atardecer-barra-libre-barcelona
   - tapas-vino-y-flamenco-tour-privado-barcelona
   - palau-dalmases-flamenco-show-palacio-siglo-xvii
-  - casa-batllo-visita-nocturna-musica-en-vivo
   - barcelona-cata-de-vinos-azotea
   - fotografia-privada-vip-barcelona
   - casa-mila-experiencia-nocturna-con-cava
@@ -54,7 +53,7 @@ Barcellona ha tutto ciò che serve a un viaggio di coppia: mare, tramonti, edifi
 
 | Attività | Durata | Prezzo per due | Per quale coppia |
 | --- | --- | --- | --- |
-| [Barca a vela al tramonto](/en/cities/barcelona/activities/barcelona-sunset-sailing-experience) | 2 h | 110 € | L'esperienza di punta; open bar a bordo |
+| [Barca a vela al tramonto](/en/cities/barcelona/activities/barcelona-midday-sunset-sailing-open-bar) | 2 h | Da 62 € | L'esperienza di punta; open bar a bordo |
 | [Tapas, vino e flamenco, tour privato](/it/cities/barcelona/activities/barcellona-tour-privato-tapas-vino-flamenco) | 3 h | 228 € (114 € a persona) | Una serata completa senza organizzare nulla |
 | [Flamenco al Palau Dalmases](/en/cities/barcelona/activities/palau-dalmases-flamenco-show-17th-century-palace) | 50-55 min | Da 60 € | Flamenco in un palazzo barocco |
 | [La Pedrera di sera con cava](/en/cities/barcelona/activities/casa-mila-night-experience-cava) | 1 h 30 min | 79 € | Spettacolo di luci in terrazza |
@@ -66,13 +65,13 @@ Prezzi «da» di ogni scheda al 1° novembre 2026; possono variare in base alla 
 
 ## Barca a vela al tramonto
 
-Due ore su uno **yacht Beneteau Oceanis 41** da Marina Vela, nel Port Vell: si esce a motore tra navi da crociera e superyacht, lo skipper issa le vele e navigate lungo la costa mentre la città si illumina. A bordo c'è un **open bar di cava, vino e birra** e stuzzichini; potete aiutare a navigare o non fare nulla. È un gruppo ridotto, di **massimo 12 persone**.
+Due ore a vela dal **Port Vell**, accanto al Palau de Mar: lo skipper racconta la città mentre navigate lungo la costa con la Barceloneta e il Montjuïc in vista e, al tramonto, le luci che si accendono. A bordo c'è un **open bar di cava, vino, birra e bibite** e stuzzichini, e una sosta per fare il bagno se il tempo lo permette. È un gruppo ridotto, di **massimo 10 persone**.
 
-- 55 € a persona; età minima 8 anni.
+- Da 31 € a persona; partenze a mezzogiorno e al tramonto (quella del tramonto si riempie prima).
 - Portate uno strato leggero per quando cala il sole.
 - Dipende dal meteo: se viene cancellata, vi danno un'altra data o il rimborso completo.
 
-[actividad: navegacion-atardecer-barcelona-vela]
+[actividad: velero-mediodia-atardecer-barra-libre-barcelona]
 
 ## Una serata completa: tapas, vino e flamenco in privato
 
@@ -116,6 +115,6 @@ Se preferite cenare durante lo spettacolo, il **Tablao de Carmen**, all'interno 
 
 ## Errori tipici
 
-- **Prenotare la barca a vela e il flamenco troppo vicini:** la barca rientra a Marina Vela e fino al Born c'è una bella passeggiata. Lascia margine.
+- **Prenotare la barca a vela e il flamenco troppo vicini:** la barca rientra al Port Vell e fino al Born c'è una bella passeggiata. Lascia margine.
 - **Comprare Casa Batlló serale senza guardare lo stile del concerto** di quel giorno.
 - **Andare al Tablao de Carmen di fretta:** il biglietto include il Poble Espanyol dalle 16:00; approfittatene prima di cena.

@@ -142,7 +142,7 @@ Return to the monastery with **1 hour of free time** to enter the basilica, see 
 
 ## Who I would NOT recommend it to
 
-- If your priority is the Black Madonna (Moreneta). This variant does NOT explicitly include it — see [Julià Travel with Moreneta](/en/cities/barcelona/activities/montserrat-rack-railway-black-madonna).
+- If your priority is the Black Madonna (Moreneta). This variant does NOT explicitly include it — see [Montserrat with rack railway, Black Madonna and winery](/en/cities/barcelona/activities/montserrat-rack-railway-winery-castlexperience).
 - If traveling with children under 5 (not accepted) or people with reduced mobility.
 - If you want the iconic rack railway — here they use cable car and van, not rack railway.
 - If you want to eat somewhere nice as part of the tour — this variant doesn't include food and doesn't stop for a formal lunch.

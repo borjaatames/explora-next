@@ -4,6 +4,8 @@ slug: voile-midi-coucher-soleil-open-bar-barcelone
 ciudad: barcelona
 descripcion: "Deux heures sur un voilier au départ de Port Vell en petit groupe (10 personnes max.), avec open bar, en-cas légers et baignade si le temps le permet. Noté 4,8/5 sur plus de 2 700 avis. Dès 31 €."
 slugs:
+  es: velero-mediodia-atardecer-barra-libre-barcelona
+  en: barcelona-midday-sunset-sailing-open-bar
   de: segeltoern-mittag-sonnenuntergang-open-bar-barcelona
   fr: voile-midi-coucher-soleil-open-bar-barcelone
   it: vela-mezzogiorno-tramonto-open-bar-barcellona

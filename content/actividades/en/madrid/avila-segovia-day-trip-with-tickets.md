@@ -73,7 +73,7 @@ preguntasFrecuentes:
 variantes:
 - avila-segovia-budget-day-trip
 - avila-salamanca-day-trip
-- private-avila-segovia-escorial-tour
+- avila-segovia-private-day-trip-from-madrid-pickup
 opinionEditorial: 'This is the right pick if you want to see Ávila and Segovia in one day without worrying about buying tickets separately. Unlike the cheaper "escape" version, this one includes the entries that actually count — the Basilica of San Vicente, Segovia Cathedral and the Alcázar — plus the church of Saint Teresa. For a first trip to these two cities, arriving with everything sorted and an official guide alongside you is worth the extra cost.
 
 
@@ -157,4 +157,4 @@ Next, the coach continues to **Segovia**. The guided visit starts at the Roman A
 - If you want to wander calmly and without a clock. It's two cities in 9 hours; if you're after a relaxed visit, give each one its own day.
 - If mobility is an issue. Ávila and Segovia have slopes, steps and cobblestones, and this format is not accessible.
 - If you only care about the exteriors and budget is the priority. For that there is the [Ávila and Segovia budget day trip](/en/cities/madrid/activities/avila-segovia-budget-day-trip), cheaper and without entries.
-- If you'd rather have a pace and attention tailored to you. A [private tour](/en/cities/madrid/activities/private-avila-segovia-escorial-tour) fits better, though at a different price.
+- If you'd rather have a pace and attention tailored to you. A [private tour](/en/cities/madrid/activities/avila-segovia-private-day-trip-from-madrid-pickup) fits better, though at a different price.
