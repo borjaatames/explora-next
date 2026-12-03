@@ -31,6 +31,7 @@ import ReservasGuia from "@/components/guia/ReservasGuia";
 import PrivadasGuia from "@/components/guia/PrivadasGuia";
 import OpcionesGuia, { type OpcionGuia } from "@/components/guia/OpcionesGuia";
 import RespuestaCorta from "@/components/guia/RespuestaCorta";
+import BotonVerReservasGuia from "@/components/guia/BotonVerReservasGuia";
 import MapaDiaGuia from "@/components/guia/MapaDiaGuia";
 import { insertarMapasPorDia, obtenerMapasGuia } from "@/lib/mapasGuias";
 import TarjetaReservaInline from "@/components/guia/TarjetaReservaInline";
@@ -356,6 +357,8 @@ export default async function GuiaPage({ params }: Props) {
       />
 
       <RespuestaCorta texto={guia.respuestaCorta} idioma={lang} comprobado={guia.datosComprobados} />
+
+      {actividadesCarrusel.length > 0 && <BotonVerReservasGuia idioma={lang} />}
       <OpcionesGuia opciones={opcionesGuia} idioma={lang} />
       <ReservasGuia actividades={reservasArriba} idioma={lang} />
       <PrivadasGuia actividades={privadasGuia} idioma={lang} />

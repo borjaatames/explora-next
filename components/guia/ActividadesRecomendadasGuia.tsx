@@ -3,6 +3,7 @@ import Image from "next/image";
 import type { ActividadListItem } from "@/lib/actividades";
 import type { Idioma } from "@/lib/i18n/types";
 import { IDIOMA_LOCALE } from "@/lib/i18n/config";
+import { ANCLA_RESERVAS_GUIA } from "@/components/guia/BotonVerReservasGuia";
 
 type Props = {
   actividades: ActividadListItem[];
@@ -136,8 +137,9 @@ export default function ActividadesRecomendadasGuia({
 
   return (
     <section
+      id={variante === "guia" ? ANCLA_RESERVAS_GUIA : undefined}
       aria-labelledby="actividades-recomendadas-titulo"
-      className="border-t border-piedra-200"
+      className="border-t border-piedra-200 scroll-mt-20"
     >
       <div className="max-w-5xl mx-auto px-4 py-12 md:py-16">
         <span className="inline-block bg-anil-100 text-anil-700 text-xs font-semibold uppercase tracking-wider px-2 py-1 rounded mb-3">
