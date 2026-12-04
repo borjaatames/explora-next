@@ -2,7 +2,7 @@
 titulo: 'Fuerteventura: tour a la playa de Cofete y la Villa Winter'
 slug: tour-cofete-villa-winter
 ciudad: fuerteventura
-descripcion: 'Excursión de 4 horas en grupo de máximo 8 personas desde Jandía por la pista de Cofete: mirador, visita guiada a la Villa Winter y tiempo libre en la playa. Guía en alemán, inglés o polaco. 4,8/5 con casi 2.000 reseñas.'
+descripcion: 'Excursión de 4 horas en grupo de máximo 8 personas con recogida en tu hotel del sur (Costa Calma, Esquinzo o Jandía) por la pista de Cofete: mirador, visita guiada a la Villa Winter y tiempo libre en la playa. Salidas de mañana o de tarde. Guía en alemán o inglés. 4,8/5 con casi 2.000 reseñas.'
 slugs:
   es: tour-cofete-villa-winter
   en: cofete-villa-winter-tour
@@ -14,11 +14,10 @@ moneda: EUR
 idiomas:
 - de
 - en
-- pl
-proveedor: getyourguide
-urlReserva: https://www.getyourguide.com/es-es/fuerteventura-l419/fuerteventura-tour-por-la-playa-de-cofete-y-la-villa-winter-t428891/?partner_id=C71NOAW
+proveedor: bokun
+bokunProductId: 792416
+urlReserva: ''
 cancelacionGratuita: true
-reservaSinPagar: true
 horasCancelacion: 24
 highlights:
 - Pista de grava sobre las cumbres más altas de Fuerteventura
@@ -27,22 +26,24 @@ highlights:
 - Tiempo libre en la playa de Cofete
 - Grupo reducido de máximo 8 personas
 incluye:
-- Recogida y regreso en Jandía
-- Transporte durante la actividad
+- Recogida y regreso en tu hotel de Costa Calma, Esquinzo o Jandía (Morro Jable)
+- Vehículo con aire acondicionado para 8 personas
 - Guía
+- Visita guiada detallada a la Villa Winter
 noIncluye:
-- Bebidas (el operador recomienda llevarlas)
+- Comida y bebida (lleva agua)
+- Entrada a la Villa Winter: unos 2 € por persona, se paga allí
 puntoEncuentro:
-  texto: Recogida en Jandía (Morro Jable).
-  descripcionGuia: Al reservar consulta el punto exacto de recogida en Jandía; el regreso es al mismo punto.
-  latitud: 28.05
-  longitud: -14.35
-  zoom: 12
+  texto: Recogida en la puerta de tu hotel en Costa Calma, Esquinzo o Jandía (Morro Jable).
+  descripcionGuia: 'El operador confirma la hora exacta el día anterior. Horas habituales: por la mañana, Costa Calma 8:30, Esquinzo 8:45 y Jandía/Morro Jable 9:00; por la tarde, Costa Calma 14:15, Esquinzo 14:30 y Jandía/Morro Jable 14:45. El regreso es al mismo punto.'
+  latitud: 28.10
+  longitud: -14.33
+  zoom: 11
 detallesPracticos:
   ticketMovil: true
   confirmacionInmediata: true
   accesibleSilla: false
-  edadMinima: 2
+  edadMinima: 3
   mascotasPermitidas: false
 informacionImportante:
   queTraer:
@@ -50,25 +51,26 @@ informacionImportante:
   - Bebidas
   - Protección solar y una capa para el viento
   noAptoPara:
-  - Niños menores de 2 años
+  - Niños menores de 3 años
   - Personas con movilidad reducida
   aTenerEnCuenta:
-  - El guía habla alemán, inglés o polaco; no hay guía en español
+  - El guía habla alemán o inglés; no hay guía en español
   - Con mal tiempo puede no ser posible acceder a la pista de Cofete
-  - En la Villa Winter se cobra una tarifa de acceso; consulta en la reserva si va incluida
+  - La entrada a la Villa Winter (unos 2 € por persona) se paga allí
+  - La hora exacta de recogida llega el día anterior
   - El itinerario puede cambiar
 accesibilidad: No apto para personas con movilidad reducida.
 politicaCancelacion: Cancelación gratuita hasta 24 horas antes, con reembolso íntegro.
 preguntasFrecuentes:
 - pregunta: ¿El guía habla español?
-  respuesta: No. El tour se ofrece en alemán, inglés y polaco; cada grupo tiene un idioma principal.
+  respuesta: No. El tour se ofrece en alemán e inglés.
 - pregunta: ¿Cuánto tiempo se pasa en la playa?
   respuesta: Unos 35 minutos de tiempo libre en Cofete, más 35 minutos de visita guiada a la Villa Winter y una parada de 10 minutos en el mirador.
 - pregunta: ¿Se puede bañar uno en Cofete?
   respuesta: Es una playa con oleaje fuerte, corrientes peligrosas y sin socorristas. Lo prudente es no bañarse.
-- pregunta: ¿Recogen fuera de Jandía?
-  respuesta: La recogida y el regreso son en Jandía. Si te alojas en otra zona, consulta con el operador.
-opinionEditorial: 'Es una de las excursiones mejor valoradas de Fuerteventura y, en grupo de ocho, se vive bien. Resuelve lo más delicado de Cofete: conducir la pista sin poner en riesgo el coche de alquiler. El único pero es el idioma, sin guía en español. Si te alojas en el norte, ten en cuenta que la recogida es solo en Jandía.'
+- pregunta: ¿Dónde recogen?
+  respuesta: En la puerta del hotel en Costa Calma, Esquinzo y Jandía (Morro Jable). La hora exacta la confirma el operador el día anterior.
+opinionEditorial: 'Es una de las excursiones mejor valoradas de Fuerteventura y, en grupo de ocho, se vive bien. Resuelve lo más delicado de Cofete: conducir la pista sin poner en riesgo el coche de alquiler. El único pero es el idioma, sin guía en español. Si te alojas en el norte, ten en cuenta que la recogida es solo en el sur, de Costa Calma a Morro Jable.'
 guiasRelacionadas:
 - cofete-villa-winter-como-llegar
 - que-ver-en-fuerteventura
@@ -105,7 +107,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-10-24'
-fecha_actualizacion: '2026-10-24'
+fecha_actualizacion: '2026-12-04'
 ---
 
 ## Qué vas a ver
@@ -117,11 +119,11 @@ fecha_actualizacion: '2026-10-24'
 
 ## Cómo funciona
 
-Te recogen en **Jandía** en un vehículo para un grupo de **máximo ocho personas**. El itinerario publicado es: una parada sorpresa de 10 minutos, **mirador de Cofete** (10 minutos), **visita guiada a la Villa Winter** (35 minutos) y **tiempo libre en la playa** (35 minutos), con regreso a Jandía. En total, unas **cuatro horas**.
+Te recogen en tu hotel de **Costa Calma, Esquinzo o Jandía**, por la mañana o por la tarde, en un vehículo para un grupo de **máximo ocho personas**. El itinerario publicado es: una parada sorpresa de 10 minutos, **mirador de Cofete** (10 minutos), **visita guiada a la Villa Winter** (35 minutos) y **tiempo libre en la playa** (35 minutos), con regreso al hotel. En total, unas **cuatro horas**.
 
-En la Villa Winter se cobra una tarifa de acceso; la ficha de GetYourGuide la menciona a la vez como incluida y como tarifa adicional, así que confírmalo en tu reserva. La casa es una propiedad privada y su historia (construida a mediados del siglo XX, con fechas discutidas) ha alimentado todo tipo de leyendas.
+La entrada a la Villa Winter, unos 2 € por persona, se paga allí. La casa es una propiedad privada y su historia (construida a mediados del siglo XX, con fechas discutidas) ha alimentado todo tipo de leyendas.
 
-**Idioma:** el tour se hace en **alemán, inglés o polaco**, con un idioma principal por grupo. No hay guía en español.
+**Idioma:** el tour se hace en **alemán o inglés**. No hay guía en español.
 
 ## Lo práctico
 
@@ -133,7 +135,7 @@ En la Villa Winter se cobra una tarifa de acceso; la ficha de GetYourGuide la me
 ## A quién se lo recomiendo
 
 - A quien **no quiere meter el coche de alquiler** en la pista.
-- A quien se aloja en **Morro Jable o Jandía**.
+- A quien se aloja en el sur: **Costa Calma, Esquinzo, Jandía o Morro Jable**.
 - A quien le interesa la **historia de la Villa Winter** con alguien que la explique.
 
 ## A quién NO se lo recomiendo

@@ -2,7 +2,7 @@
 titulo: 'Fuerteventura: Cofete beach and Villa Winter tour'
 slug: cofete-villa-winter-tour
 ciudad: fuerteventura
-descripcion: '4-hour tour for a maximum of 8 people from Jandía along the Cofete track: viewpoint, guided visit to Villa Winter and free time on the beach. Guide in German, English or Polish. Rated 4.8/5 from almost 2,000 reviews.'
+descripcion: '4-hour tour for a maximum of 8 people with hotel pickup in the south (Costa Calma, Esquinzo or Jandía) along the Cofete track: viewpoint, guided visit to Villa Winter and free time on the beach. Morning or afternoon departures. Guide in German or English. Rated 4.8/5 from almost 2,000 reviews.'
 slugs:
   es: tour-cofete-villa-winter
   en: cofete-villa-winter-tour
@@ -14,11 +14,10 @@ moneda: EUR
 idiomas:
 - de
 - en
-- pl
-proveedor: getyourguide
-urlReserva: https://www.getyourguide.com/es-es/fuerteventura-l419/fuerteventura-tour-por-la-playa-de-cofete-y-la-villa-winter-t428891/?partner_id=C71NOAW
+proveedor: bokun
+bokunProductId: 792416
+urlReserva: ''
 cancelacionGratuita: true
-reservaSinPagar: true
 horasCancelacion: 24
 highlights:
 - Gravel track over Fuerteventura's highest peaks
@@ -27,22 +26,24 @@ highlights:
 - Free time on Cofete beach
 - Small group of up to 8 people
 incluye:
-- Pickup and return in Jandía
-- Transport during the activity
+- Pickup and return at your hotel in Costa Calma, Esquinzo or Jandía (Morro Jable)
+- Air-conditioned 8-seat vehicle
 - Guide
+- Detailed guided visit to Villa Winter
 noIncluye:
-- Drinks (the operator recommends bringing your own)
+- Food and drinks (bring water)
+- Villa Winter entrance: about €2 per person, paid on site
 puntoEncuentro:
-  texto: Pickup in Jandía (Morro Jable).
-  descripcionGuia: Check the exact pickup point in Jandía when booking; you're dropped back at the same point.
-  latitud: 28.05
-  longitud: -14.35
-  zoom: 12
+  texto: Pickup at your hotel door in Costa Calma, Esquinzo or Jandía (Morro Jable).
+  descripcionGuia: 'The operator confirms the exact time the day before. Usual times: morning, Costa Calma 8:30, Esquinzo 8:45 and Jandía/Morro Jable 9:00; afternoon, Costa Calma 14:15, Esquinzo 14:30 and Jandía/Morro Jable 14:45. Drop-off is at the same point.'
+  latitud: 28.10
+  longitud: -14.33
+  zoom: 11
 detallesPracticos:
   ticketMovil: true
   confirmacionInmediata: true
   accesibleSilla: false
-  edadMinima: 2
+  edadMinima: 3
   mascotasPermitidas: false
 informacionImportante:
   queTraer:
@@ -50,25 +51,26 @@ informacionImportante:
   - Drinks
   - Sun protection and a windproof layer
   noAptoPara:
-  - Children under 2
+  - Children under 3
   - People with reduced mobility
   aTenerEnCuenta:
-  - The guide speaks German, English or Polish; there's no Spanish-speaking guide
+  - The guide speaks German or English
   - In bad weather the Cofete track may not be accessible
-  - There's an access fee at Villa Winter; check in your booking whether it's included
+  - Villa Winter entrance (about €2 per person) is paid on site
+  - The exact pickup time arrives the day before
   - The itinerary may change
 accesibilidad: Not suitable for people with reduced mobility.
 politicaCancelacion: Free cancellation up to 24 hours before, with a full refund.
 preguntasFrecuentes:
 - pregunta: What languages is the tour in?
-  respuesta: German, English and Polish; each group has one main language, sometimes with English as a second.
+  respuesta: German and English.
 - pregunta: How long do you spend on the beach?
   respuesta: About 35 minutes of free time at Cofete, plus a 35-minute guided visit to Villa Winter and a 10-minute viewpoint stop.
 - pregunta: Can you swim at Cofete?
   respuesta: It's a beach with big surf, dangerous currents and no lifeguards. The sensible choice is not to swim.
-- pregunta: Is there pickup outside Jandía?
-  respuesta: Pickup and return are in Jandía. If you're staying elsewhere, check with the operator.
-opinionEditorial: 'It''s one of the best-rated day trips in Fuerteventura and, in a group of eight, it feels personal. It solves the trickiest part of Cofete: driving the track without risking your hire car. The only drawback is language: there''s no Spanish-speaking guide, and if you''re staying in the north, bear in mind that pickup is only in Jandía.'
+- pregunta: Where is the pickup?
+  respuesta: At your hotel door in Costa Calma, Esquinzo and Jandía (Morro Jable). The operator confirms the exact time the day before.
+opinionEditorial: 'It''s one of the best-rated day trips in Fuerteventura and, in a group of eight, it feels personal. It solves the trickiest part of Cofete: driving the track without risking your hire car. If you''re staying in the north, bear in mind that pickup is only in the south, from Costa Calma to Morro Jable.'
 guiasRelacionadas:
 - cofete-villa-winter-how-to-get-there
 - what-to-see-in-fuerteventura
@@ -104,7 +106,7 @@ atraccionesRelacionadas:
 publicada: true
 destacada: false
 fecha: '2026-10-24'
-fecha_actualizacion: '2026-10-24'
+fecha_actualizacion: '2026-12-04'
 ---
 
 ## What you'll see
@@ -116,11 +118,11 @@ fecha_actualizacion: '2026-10-24'
 
 ## How it works
 
-You're picked up in **Jandía** in a vehicle for a group of **up to eight people**. The published itinerary is: a 10-minute secret stop, the **Cofete viewpoint** (10 minutes), a **guided visit to Villa Winter** (35 minutes) and **free time on the beach** (35 minutes), then back to Jandía. About **four hours** in all.
+You're picked up at your hotel in **Costa Calma, Esquinzo or Jandía**, in the morning or afternoon, in a vehicle for a group of **up to eight people**. The published itinerary is: a 10-minute secret stop, the **Cofete viewpoint** (10 minutes), a **guided visit to Villa Winter** (35 minutes) and **free time on the beach** (35 minutes), then back to your hotel. About **four hours** in all.
 
-There's an access fee at Villa Winter; the GetYourGuide listing mentions it both as included and as an additional fee, so confirm it in your booking. The house is private property and its history (built in the mid-20th century, with disputed dates) has fuelled all sorts of legends.
+Villa Winter entrance, about €2 per person, is paid on site. The house is private property and its history (built in the mid-20th century, with disputed dates) has fuelled all sorts of legends.
 
-**Language:** the tour runs in **German, English or Polish**, with one main language per group.
+**Language:** the tour runs in **German or English**.
 
 ## Practical tips
 
@@ -132,10 +134,10 @@ There's an access fee at Villa Winter; the GetYourGuide listing mentions it both
 ## Who I'd recommend it to
 
 - Anyone who **doesn't want to take a hire car** on the track.
-- Anyone staying in **Morro Jable or Jandía**.
+- Anyone staying in the south: **Costa Calma, Esquinzo, Jandía or Morro Jable**.
 - Anyone interested in the **story of Villa Winter**, with someone to explain it.
 
 ## Who I would NOT recommend it to
 
-- Anyone who needs a **Spanish-speaking guide** (or another language not offered).
+- Anyone who needs a guide in a language other than **German or English**.
 - Anyone who wants to **spend the day at Cofete**: beach time is about 35 minutes.
