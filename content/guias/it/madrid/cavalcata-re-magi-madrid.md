@@ -47,7 +47,7 @@ actividades:
   - madrid-big-bus-night-tour
 ---
 
-La sera del 5 gennaio Madrid chiude la Castellana e mezzo milione di sacchetti si aprono per raccogliere le caramelle. È la cavalcata dei Re Magi più grande di Spagna, con più di 1.500 partecipanti, e si vede gratis arrivando per tempo.
+La sera del 5 gennaio Madrid chiude la Castellana e migliaia di famiglie riempiono i marciapiedi con i sacchetti per le caramelle. È la cavalcata dei Re Magi più grande di Spagna, con più di 1.500 partecipanti, e si vede gratis arrivando per tempo.
 
 ## Cosa aggiungere ai giorni dei Re Magi
 

@@ -47,7 +47,7 @@ actividades:
   - madrid-big-bus-night-tour
 ---
 
-Le soir du 5 janvier, Madrid ferme la Castellana et un demi-million de sacs s'ouvrent pour attraper les bonbons. C'est la plus grande cavalcade des Rois d'Espagne, avec plus de 1 500 participants, et on la voit gratuitement en arrivant tôt.
+Le soir du 5 janvier, Madrid ferme la Castellana et des milliers de familles bordent les trottoirs, un sac à la main pour les bonbons. C'est la plus grande cavalcade des Rois d'Espagne, avec plus de 1 500 participants, et on la voit gratuitement en arrivant tôt.
 
 ## De quoi compléter la fête des Rois
 

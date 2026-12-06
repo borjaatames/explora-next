@@ -47,7 +47,7 @@ actividades:
   - madrid-big-bus-night-tour
 ---
 
-On the evening of 5 January Madrid closes the Castellana and half a million bags open to catch sweets. It's the biggest Three Kings parade in Spain, with more than 1,500 participants, and you can watch it for free if you arrive early.
+On the evening of 5 January Madrid closes the Castellana and thousands of families line the pavements with bags for the sweets. It's the biggest Three Kings parade in Spain, with more than 1,500 participants, and you can watch it for free if you arrive early.
 
 ## Things to add to your Three Kings visit
 

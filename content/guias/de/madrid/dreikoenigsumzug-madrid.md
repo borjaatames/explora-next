@@ -47,7 +47,7 @@ actividades:
   - madrid-big-bus-night-tour
 ---
 
-Am Abend des 5. Januar sperrt Madrid die Castellana, und eine halbe Million Tüten öffnen sich für die Bonbons. Es ist der größte Dreikönigsumzug Spaniens, mit mehr als 1.500 Mitwirkenden, und wer früh kommt, sieht ihn gratis.
+Am Abend des 5. Januar sperrt Madrid die Castellana, und Tausende Familien säumen mit Tüten für die Bonbons die Gehwege. Es ist der größte Dreikönigsumzug Spaniens, mit mehr als 1.500 Mitwirkenden, und wer früh kommt, sieht ihn gratis.
 
 ## Pläne rund um den Dreikönigstag
 

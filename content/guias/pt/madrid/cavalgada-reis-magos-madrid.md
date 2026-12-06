@@ -47,7 +47,7 @@ actividades:
   - madrid-big-bus-night-tour
 ---
 
-Na tarde de 5 de janeiro Madrid fecha a Castellana e meio milhão de sacos abrem-se para apanhar rebuçados. É a maior cavalgada de Reis de Espanha, com mais de 1.500 participantes, e vê-se de graça chegando cedo.
+Na tarde de 5 de janeiro Madrid fecha a Castellana e milhares de famílias enchem os passeios com sacos para os rebuçados. É a maior cavalgada de Reis de Espanha, com mais de 1.500 participantes, e vê-se de graça chegando cedo.
 
 ## Planos para completar os dias de Reis
 

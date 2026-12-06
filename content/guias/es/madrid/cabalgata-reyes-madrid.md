@@ -47,7 +47,7 @@ actividades:
   - madrid-big-bus-night-tour
 ---
 
-La tarde del 5 de enero Madrid corta la Castellana y medio millón de bolsas se abren para recoger caramelos. Es la cabalgata más grande de España, con más de 1.500 participantes, y se puede ver sin pagar nada si llegas con tiempo.
+La tarde del 5 de enero Madrid corta la Castellana y miles de familias llenan las aceras con bolsas para los caramelos. Es la cabalgata más grande de España, con más de 1.500 participantes, y se puede ver sin pagar nada si llegas con tiempo.
 
 ## Planes para completar el día de Reyes
 
