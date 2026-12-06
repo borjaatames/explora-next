@@ -32,7 +32,7 @@ incluye:
 - Visita guiada detallada a la Villa Winter
 noIncluye:
 - Comida y bebida (lleva agua)
-- Entrada a la Villa Winter: unos 2 € por persona, se paga allí
+- 'Entrada a la Villa Winter: unos 2 € por persona, se paga allí'
 puntoEncuentro:
   texto: Recogida en la puerta de tu hotel en Costa Calma, Esquinzo o Jandía (Morro Jable).
   descripcionGuia: 'El operador confirma la hora exacta el día anterior. Horas habituales: por la mañana, Costa Calma 8:30, Esquinzo 8:45 y Jandía/Morro Jable 9:00; por la tarde, Costa Calma 14:15, Esquinzo 14:30 y Jandía/Morro Jable 14:45. El regreso es al mismo punto.'

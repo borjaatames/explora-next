@@ -32,7 +32,7 @@ incluye:
 - Ausführliche Führung durch die Villa Winter
 noIncluye:
 - Essen und Getränke (Wasser mitnehmen)
-- Eintritt Villa Winter: etwa 2 € pro Person, vor Ort zu zahlen
+- 'Eintritt Villa Winter: etwa 2 € pro Person, vor Ort zu zahlen'
 puntoEncuentro:
   texto: Abholung vor deinem Hotel in Costa Calma, Esquinzo oder Jandía (Morro Jable).
   descripcionGuia: 'Der Anbieter bestätigt die genaue Uhrzeit am Vortag. Übliche Zeiten: vormittags Costa Calma 8:30, Esquinzo 8:45 und Jandía/Morro Jable 9:00; nachmittags Costa Calma 14:15, Esquinzo 14:30 und Jandía/Morro Jable 14:45. Rückfahrt zum selben Punkt.'
