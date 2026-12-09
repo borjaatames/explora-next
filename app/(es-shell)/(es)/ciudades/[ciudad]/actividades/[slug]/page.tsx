@@ -623,7 +623,7 @@ export default async function ActividadPage({ params }: Props) {
 
             <div className="border-t border-piedra-200 md:border-0 md:space-y-12">
             {/* 5. Qué incluye / no incluye */}
-            <SeccionMovil idioma="es" seccion="incluye" ocultarTitulo={false}>
+            <SeccionMovil idioma="es" seccion="incluye" ocultarTitulo={false} abiertaInicial>
             {(actividad.incluye.length > 0 ||
               actividad.noIncluye.length > 0) && (
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">

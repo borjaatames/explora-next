@@ -74,6 +74,8 @@ type Props = {
   seccion: SeccionFicha;
   /** Oculta en móvil el H2 propio de la sección (el botón ya lo nombra). */
   ocultarTitulo?: boolean;
+  /** La sección nace abierta en móvil (la que más se abría a mano). */
+  abiertaInicial?: boolean;
   children: ReactNode;
 };
 
@@ -87,9 +89,10 @@ export default function SeccionMovil({
   idioma,
   seccion,
   ocultarTitulo = true,
+  abiertaInicial = false,
   children,
 }: Props) {
-  const [abierto, setAbierto] = useState(false);
+  const [abierto, setAbierto] = useState(abiertaInicial);
   const id = useId();
   const titulo = TITULOS[idioma][seccion];
 
