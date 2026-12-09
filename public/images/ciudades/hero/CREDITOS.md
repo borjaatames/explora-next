@@ -14,3 +14,4 @@
 - `lanzarote.webp` — Pexels, Uri Espinosa (Pexels License) — https://www.pexels.com/photo/375378/
 - `fuerteventura.webp` — Wikimedia Commons, Pablosievert (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Dunas_de_Corralejo.jpg
 - `jerez-de-la-frontera.webp` — Wikimedia Commons, Diego Delso (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Catedral,_Jerez_de_la_Frontera,_Espa%C3%B1a,_2015-12-07,_DD_21-23_HDR.JPG
+- segovia.webp — foto de Bernard Gagnon, CC BY-SA 3.0, vía Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Aqueduct_of_Segovia_01.jpg

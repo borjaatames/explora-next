@@ -40,6 +40,7 @@ export const ZONA_DE_CIUDAD: Readonly<Record<string, ZonaCiudades>> = {
   bilbao: "norte",
   "santiago-de-compostela": "norte",
   salamanca: "norte",
+  segovia: "norte",
 };
 
 type TextosZona = { titulo: string; subtitulo: string };
