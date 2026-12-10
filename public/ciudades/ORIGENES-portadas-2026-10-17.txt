@@ -21,3 +21,4 @@ fuerteventura: ciudades/hero/fuerteventura.webp (Wikimedia, Pablosievert, CC BY-
 jerez-de-la-frontera: ciudades/hero/jerez-de-la-frontera.webp (Wikimedia, Diego Delso, CC BY-SA 4.0) -> 314 KB (añadida el 28 nov 2026: faltaba y la tarjeta salía en blanco)
 
 10-12-2026 (Claude): segovia, san-sebastian, zaragoza, cartagena, almeria, jaen -> recorte 1400x1050 de public/images/ciudades/hero/<slug>.webp (créditos en public/images/ciudades/hero/CREDITOS.md)
+10-12-2026 (Claude): huelva, toledo, santander, logrono, asturias, menorca -> recorte 1400x1050 de public/images/ciudades/hero/<slug>.webp

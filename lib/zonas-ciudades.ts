@@ -46,6 +46,12 @@ export const ZONA_DE_CIUDAD: Readonly<Record<string, ZonaCiudades>> = {
   cartagena: "mediterraneo",
   almeria: "andalucia",
   jaen: "andalucia",
+  huelva: "andalucia",
+  toledo: "norte",
+  santander: "norte",
+  logrono: "norte",
+  asturias: "norte",
+  menorca: "islas",
 };
 
 type TextosZona = { titulo: string; subtitulo: string };

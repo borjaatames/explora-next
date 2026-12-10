@@ -1,0 +1,116 @@
+---
+titulo: "Toledo: audioguía en el móvil y pasaporte de viaje digital"
+slug: toledo-audioguia-pasaporte-digital-viastelia
+ciudad: toledo
+descripcion: "Audioguía de Toledo para el móvil, en español e inglés, con mapa de paradas y pasaporte de viaje digital con tu nombre. Sin instalar ninguna app. 9,99 €."
+slugs:
+  es: toledo-audioguia-pasaporte-digital-viastelia
+  en: toledo-self-guided-audio-guide-digital-passport
+duracion: "1 día"
+duracionMinutos: 1440
+precioDesde: 9.99
+moneda: EUR
+idiomas:
+- en
+- es
+proveedor: bokun
+bokunProductId: 1357091
+urlReserva: ''
+cancelacionGratuita: false
+highlights:
+- "Audios narrados de los lugares imprescindibles, en español e inglés"
+- "Mapa con todas las paradas y ruta a Google Maps"
+- "Se abre en el navegador del móvil, sin instalar nada"
+incluye:
+- "Pasaporte de viaje digital de Toledo con tu nombre"
+- "Audioguía narrada de cada parada, en español e inglés"
+- "Mapa interactivo con todas las paradas"
+noIncluye:
+- "Entradas a los monumentos"
+- "Transporte"
+puntoEncuentro:
+  texto: "Recogida en tu hotel o alojamiento"
+  descripcionGuia: "Indica tu alojamiento al reservar y el operador te recogerá allí."
+detallesPracticos:
+  ticketMovil: true
+  confirmacionInmediata: true
+  accesibleSilla: false
+informacionImportante:
+  queTraer:
+  - "Calzado cómodo"
+  - "El bono de la reserva en el móvil"
+  aTenerEnCuenta:
+  - "No tiene fecha ni hora: recibes el código por email al reservar"
+accesibilidad: "Si necesitas accesibilidad especial, escríbenos antes de reservar y lo consultamos con el operador."
+politicaCancelacion: "Según el operador, la reserva no admite cancelación con reembolso: revisa bien la fecha antes de pagar."
+preguntasFrecuentes:
+- pregunta: "¿Cuánto cuesta?"
+  respuesta: "Desde 9,99 € por persona."
+- pregunta: "¿Dónde empieza?"
+  respuesta: "Indica tu alojamiento al reservar y el operador te recogerá allí."
+- pregunta: "¿Puedo cancelar?"
+  respuesta: "No: según el operador la reserva no es reembolsable."
+- pregunta: "¿Cómo funciona?"
+  respuesta: "Tras la compra recibes por email un código. Lo activas en passport.viastelia.com/activar y abres la audioguía en el navegador del móvil."
+opinionEditorial: "Una opción barata para recorrer Toledo por tu cuenta, con los audios y el mapa en el móvil.\n\nDesde 9,99 € por persona. Es un producto que acabamos de incorporar y aún no tiene opiniones publicadas."
+atraccionesRelacionadas:
+- audioguia
+categoria: visitasGuiadas
+keywords:
+- "audioguia toledo"
+- "visita autoguiada toledo"
+imagen: "https://imgcdn.bokun.tools/4f71f9bb-3ab1-45c1-a825-b4cb0047ee87.jpeg"
+imagenAlt: "Toledo, una de las paradas de la audioguía"
+galeria:
+- src: "https://imgcdn.bokun.tools/988eef4c-e0a2-4d9f-8efd-1fa7590ed28e.jpeg"
+  alt: "Toledo, una de las paradas de la audioguía (2)"
+- src: "https://imgcdn.bokun.tools/f13a46a7-75d0-4ca7-91df-bd0142c21090.jpeg"
+  alt: "Toledo, una de las paradas de la audioguía (3)"
+- src: "https://imgcdn.bokun.tools/68e9b2cf-f80e-4758-9797-8a0723e812be.jpeg"
+  alt: "Toledo, una de las paradas de la audioguía (4)"
+- src: "https://imgcdn.bokun.tools/959a56e5-f2d6-46c2-a9ae-c61da576fb07.jpeg"
+  alt: "Toledo, una de las paradas de la audioguía (5)"
+publicada: true
+destacada: false
+fecha: '2026-12-10'
+fecha_actualizacion: '2026-12-10'
+privada: false
+precioPorGrupo: false
+---
+
+## El recorrido
+
+ViaStelia Passport es tu audioguía y pasaporte de viaje digital para descubrir Toledo por tu cuenta, cuando quieras y a tu ritmo. Lo abres en el navegador de tu móvil, sin instalar ninguna aplicación.
+
+Tras la compra recibes por email un código personal. Lo introduces en passport.viastelia.com/activar junto con tu email y tu pasaporte queda listo con tu nombre en la portada.
+
+Qué encontrarás dentro:
+
+Ideal para quien recorre la ciudad a pie, en transporte público o en coche, en familia, en pareja o en solitario y prefiere explorar sin horarios ni grupos. Dentro del pasaporte tienes un vídeo tutorial de un minuto que explica todo paso a paso.
+
+Validez: 12 meses desde la compra. No incluye transporte, entradas ni conexión de datos.
+
+## Día a día
+
+1. **The Primate Cathedral**
+1. **The Plaza de Zocodover**
+1. **The Alcázar**
+1. **Santa María la Blanca**
+1. **The Synagogue of El Tránsito**
+1. **San Juan de los Reyes**
+1. **Santo Tomé and the Burial of the Count of Orgaz**
+1. **The El Greco Museum**
+1. **The Tavera Hospital**
+1. **The Bisagra Gate**
+1. **The San Martín Bridge**
+1. **The Mirador del Valle**
+1. **The windmills of Consuegra**
+1. **Tembleque**
+1. **Talavera de la Reina**
+1. **Oropesa**
+
+## Cómo funciona
+
+- Duración: **1 día**.
+- Precio: desde 9,99 € por persona.
+- Cancelación: sin reembolso.

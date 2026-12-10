@@ -20,3 +20,9 @@
 - cartagena.webp — Diego Delso, CC BY-SA 4.0, vía Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Teatro_romano_de_Cartagena,_Espa%C3%B1a,_2022-07-16,_DD_06.jpg
 - almeria.webp — Mike Peel (www.mikepeel.net), CC BY-SA 4.0, vía Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Alcazaba_de_Almer%C3%ADa_2022_020.jpg
 - jaen.webp — Alphacosmos, CC BY-SA 4.0, vía Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Catedral_de_Ja%C3%A9n_vista_urbana_2.jpg
+- huelva.webp — "Riotinto Pier.jpg", Fernando, CC BY-SA 4.0, Wikimedia Commons (recorte 2400×1600).
+- toledo.webp — "Toledo Skyline Panorama, Spain - Dec 2006.jpg", Diliff, CC BY 2.5, Wikimedia Commons (recorte 2400×1600).
+- santander.webp — "Cantabria. Santander. Boat. The Magdalena Palace. Spain (2905085215).jpg", Tomás Fano, CC BY-SA 2.0, Wikimedia Commons (recorte 2400×1600).
+- logrono.webp — "Puente piedra - Logroño.jpg", Coralma*, CC BY-SA 4.0, Wikimedia Commons (recorte 2400×1600).
+- asturias.webp — "Lago Enol (Lagos de Covadonga, Picos de Europa, Asturias, España).JPG", Tanja Freibott, CC BY-SA 3.0 es, Wikimedia Commons (recorte 2400×1600).
+- menorca.webp — "Cala Pregonda - Menorca - panoramio.jpg", SSANTY, CC BY-SA 3.0, Wikimedia Commons (recorte 2400×1600).
