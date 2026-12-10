@@ -26,6 +26,9 @@ keywords:
   - "que ver en segovia"
   - "guia de segovia"
   - "turismo segovia"
+slugs:
+  es: segovia
+  en: segovia
 atracciones:
   - nombre: "Acueducto"
     descripcion: "Obra romana de finales del siglo I o comienzos del II, levantada con sillares de granito sin argamasa. En la plaza del Azoguejo alcanza unos 28 metros de altura, con dos pisos de arcos."
