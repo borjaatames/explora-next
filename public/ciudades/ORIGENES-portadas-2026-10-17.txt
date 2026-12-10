@@ -19,3 +19,5 @@ girona: girona/casas-onar/pexels-6088130.jpeg (3634x2423) -> 411 KB
 lanzarote: ciudades/hero/lanzarote.webp (Pexels, Uri Espinosa) -> 286 KB
 fuerteventura: ciudades/hero/fuerteventura.webp (Wikimedia, Pablosievert, CC BY-SA 4.0) -> 232 KB
 jerez-de-la-frontera: ciudades/hero/jerez-de-la-frontera.webp (Wikimedia, Diego Delso, CC BY-SA 4.0) -> 314 KB (añadida el 28 nov 2026: faltaba y la tarjeta salía en blanco)
+
+10-12-2026 (Claude): segovia, san-sebastian, zaragoza, cartagena, almeria, jaen -> recorte 1400x1050 de public/images/ciudades/hero/<slug>.webp (créditos en public/images/ciudades/hero/CREDITOS.md)
