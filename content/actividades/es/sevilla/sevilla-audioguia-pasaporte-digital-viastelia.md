@@ -1,0 +1,127 @@
+---
+titulo: "Sevilla: audioguía en el móvil y pasaporte de viaje digital"
+slug: sevilla-audioguia-pasaporte-digital-viastelia
+ciudad: sevilla
+descripcion: "Audioguía de Sevilla para el móvil, en español e inglés, con mapa de paradas y pasaporte de viaje digital con tu nombre. Sin instalar ninguna app. 9,99 €."
+slugs:
+  es: sevilla-audioguia-pasaporte-digital-viastelia
+  en: sevilla-self-guided-audio-guide-digital-passport
+duracion: "1 día"
+duracionMinutos: 1440
+precioDesde: 9.99
+moneda: EUR
+idiomas:
+- en
+- es
+proveedor: bokun
+bokunProductId: 1356486
+urlReserva: ''
+cancelacionGratuita: false
+highlights:
+- "Audios narrados de los lugares imprescindibles, en español e inglés"
+- "Mapa con todas las paradas y ruta a Google Maps"
+- "Se abre en el navegador del móvil, sin instalar nada"
+- "Úsala cuando quieras y a tu ritmo"
+incluye:
+- "Pasaporte de viaje digital de Sevilla con tu nombre"
+- "Audioguía narrada de cada parada, en español e inglés"
+- "Mapa interactivo con todas las paradas"
+- "Sellos, fotos, notas y valoraciones digitales"
+noIncluye:
+- "Entradas a los monumentos"
+- "Transporte"
+puntoEncuentro:
+  texto: "Recogida en tu hotel o alojamiento"
+  descripcionGuia: "Indica tu alojamiento al reservar y el operador te recogerá allí."
+detallesPracticos:
+  ticketMovil: true
+  confirmacionInmediata: true
+  accesibleSilla: false
+informacionImportante:
+  queTraer:
+  - "Calzado cómodo"
+  - "El bono de la reserva en el móvil"
+  aTenerEnCuenta:
+  - "No tiene fecha ni hora: recibes el código por email al reservar"
+  - "No incluye entradas a los monumentos"
+accesibilidad: "Si necesitas accesibilidad especial, escríbenos antes de reservar y lo consultamos con el operador."
+politicaCancelacion: "Según el operador, la reserva no admite cancelación con reembolso: revisa bien la fecha antes de pagar."
+preguntasFrecuentes:
+- pregunta: "¿Cuánto cuesta?"
+  respuesta: "Desde 9,99 € por persona."
+- pregunta: "¿Dónde empieza?"
+  respuesta: "Indica tu alojamiento al reservar y el operador te recogerá allí."
+- pregunta: "¿Puedo cancelar?"
+  respuesta: "No: según el operador la reserva no es reembolsable."
+- pregunta: "¿Cómo funciona?"
+  respuesta: "Tras la compra recibes por email un código. Lo activas en passport.viastelia.com/activar y abres la audioguía en el navegador del móvil."
+opinionEditorial: "Una opción barata para recorrer Sevilla por tu cuenta: los audios de cada parada y el mapa en el móvil, sin horarios ni grupo.\n\nDesde 9,99 € por persona. Es un producto que acabamos de incorporar y aún no tiene opiniones publicadas."
+atraccionesRelacionadas:
+- audioguia
+categoria: visitasGuiadas
+keywords:
+- "audioguia sevilla"
+- "audioguia movil sevilla"
+- "visita autoguiada sevilla"
+imagen: "https://imgcdn.bokun.tools/2acfaa50-e748-4881-a440-6135032c3983.jpeg"
+imagenAlt: "Sevilla, una de las paradas de la audioguía"
+galeria:
+- src: "https://imgcdn.bokun.tools/341bc894-7551-424b-8082-0a4fbeb1c8a2.jpeg"
+  alt: "Sevilla, una de las paradas de la audioguía (2)"
+- src: "https://imgcdn.bokun.tools/696676c7-017a-4cac-ae3b-996fa25ce65b.jpeg"
+  alt: "Sevilla, una de las paradas de la audioguía (3)"
+- src: "https://imgcdn.bokun.tools/da2e7739-11ae-4fa5-838f-88cc7df936ca.jpeg"
+  alt: "Sevilla, una de las paradas de la audioguía (4)"
+- src: "https://imgcdn.bokun.tools/815b3a16-0ecd-4e94-a807-6fe476a55728.jpeg"
+  alt: "Sevilla, una de las paradas de la audioguía (5)"
+publicada: true
+destacada: false
+fecha: '2026-12-10'
+fecha_actualizacion: '2026-12-10'
+privada: false
+precioPorGrupo: false
+---
+
+## El recorrido
+
+ViaStelia Passport es tu audioguía y pasaporte de viaje digital para descubrir Sevilla por tu cuenta, cuando quieras y a tu ritmo. Lo abres en el navegador de tu móvil, sin instalar ninguna aplicación.
+
+Tras la compra recibes por email un código personal. Lo introduces en passport.viastelia.com/activar junto con tu email y tu pasaporte queda listo con tu nombre en la portada.
+
+Qué encontrarás dentro:
+
+Ideal para quien recorre la ciudad a pie, en transporte público o en coche, en familia, en pareja o en solitario y prefiere explorar sin horarios ni grupos. Dentro del pasaporte tienes un vídeo tutorial de un minuto que explica todo paso a paso.
+
+Validez: 12 meses desde la compra. No incluye transporte, entradas ni conexión de datos.
+
+## Día a día
+
+1. **The Cathedral and the Giralda**
+1. **The Royal Alcázar**
+1. **The Archive of the Indies**
+1. **The Santa Cruz neighborhood**
+1. **The Casa de Pilatos**
+1. **The Hospital de los Venerables**
+1. **The Plaza de España**
+1. **María Luisa Park**
+1. **The old Tobacco Factory**
+1. **The Torre del Oro**
+1. **The Maestranza**
+1. **Triana**
+1. **The Mushrooms**
+1. **The Palacio de las Dueñas**
+1. **La Macarena**
+1. **Itálica**
+1. **San Isidoro del Campo**
+1. **Carmona**
+1. **Écija**
+1. **Osuna**
+1. **The Cerro del Hierro**
+1. **Cazalla de la Sierra**
+1. **Constantina**
+
+## Cómo funciona
+
+- Duración: **1 día**.
+- Precio: desde 9,99 € por persona.
+- Cancelación: sin reembolso.

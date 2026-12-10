@@ -1,0 +1,130 @@
+---
+titulo: "Lanzarote: audioguía en el móvil y pasaporte de viaje digital"
+slug: lanzarote-audioguia-pasaporte-digital-viastelia
+ciudad: lanzarote
+descripcion: "Audioguía de Lanzarote para el móvil, en español e inglés, con mapa de paradas y pasaporte de viaje digital con tu nombre. Sin instalar ninguna app. 9,99 €."
+slugs:
+  es: lanzarote-audioguia-pasaporte-digital-viastelia
+  en: lanzarote-self-guided-audio-guide-digital-passport
+duracion: "1 día"
+duracionMinutos: 1440
+precioDesde: 9.99
+moneda: EUR
+idiomas:
+- en
+- es
+proveedor: bokun
+bokunProductId: 1354530
+urlReserva: ''
+cancelacionGratuita: false
+highlights:
+- "Audios narrados de los lugares imprescindibles, en español e inglés"
+- "Mapa con todas las paradas y ruta a Google Maps"
+- "Se abre en el navegador del móvil, sin instalar nada"
+- "Úsala cuando quieras y a tu ritmo"
+incluye:
+- "Pasaporte de viaje digital de Lanzarote con tu nombre"
+- "Audioguía narrada de cada parada, en español e inglés"
+- "Mapa interactivo con todas las paradas"
+- "Sellos, fotos, notas y valoraciones digitales"
+noIncluye:
+- "Entradas a los monumentos"
+- "Transporte"
+puntoEncuentro:
+  texto: "Recogida en tu hotel o alojamiento"
+  descripcionGuia: "Indica tu alojamiento al reservar y el operador te recogerá allí."
+detallesPracticos:
+  ticketMovil: true
+  confirmacionInmediata: true
+  accesibleSilla: false
+informacionImportante:
+  queTraer:
+  - "Calzado cómodo"
+  - "El bono de la reserva en el móvil"
+  aTenerEnCuenta:
+  - "No tiene fecha ni hora: recibes el código por email al reservar"
+  - "No incluye entradas a los monumentos"
+accesibilidad: "Si necesitas accesibilidad especial, escríbenos antes de reservar y lo consultamos con el operador."
+politicaCancelacion: "Según el operador, la reserva no admite cancelación con reembolso: revisa bien la fecha antes de pagar."
+preguntasFrecuentes:
+- pregunta: "¿Cuánto cuesta?"
+  respuesta: "Desde 9,99 € por persona."
+- pregunta: "¿Dónde empieza?"
+  respuesta: "Indica tu alojamiento al reservar y el operador te recogerá allí."
+- pregunta: "¿Puedo cancelar?"
+  respuesta: "No: según el operador la reserva no es reembolsable."
+- pregunta: "¿Cómo funciona?"
+  respuesta: "Tras la compra recibes por email un código. Lo activas en passport.viastelia.com/activar y abres la audioguía en el navegador del móvil."
+opinionEditorial: "Una opción barata para recorrer Lanzarote por tu cuenta: los audios de cada parada y el mapa en el móvil, sin horarios ni grupo.\n\nDesde 9,99 € por persona. Es un producto que acabamos de incorporar y aún no tiene opiniones publicadas."
+atraccionesRelacionadas:
+- audioguia
+categoria: visitasGuiadas
+keywords:
+- "audioguia lanzarote"
+- "audioguia movil lanzarote"
+- "visita autoguiada lanzarote"
+imagen: "https://imgcdn.bokun.tools/5a0c2658-8d64-4b2f-9bf0-30078d46f32a.jpeg"
+imagenAlt: "Lanzarote, una de las paradas de la audioguía"
+galeria:
+- src: "https://imgcdn.bokun.tools/1c893cc7-8e74-4aed-ae7e-20989c819760.jpeg"
+  alt: "Lanzarote, una de las paradas de la audioguía (2)"
+- src: "https://imgcdn.bokun.tools/42afe71c-0434-45ca-bdf3-f0b54730be4f.jpeg"
+  alt: "Lanzarote, una de las paradas de la audioguía (3)"
+- src: "https://imgcdn.bokun.tools/0e566607-f264-491d-9881-93eaa289d578.jpeg"
+  alt: "Lanzarote, una de las paradas de la audioguía (4)"
+- src: "https://imgcdn.bokun.tools/d4f726a4-c842-4131-873c-78d8dd0e5e3e.jpeg"
+  alt: "Lanzarote, una de las paradas de la audioguía (5)"
+publicada: true
+destacada: false
+fecha: '2026-12-10'
+fecha_actualizacion: '2026-12-10'
+privada: false
+precioPorGrupo: false
+---
+
+## El recorrido
+
+ViaStelia Passport es tu audioguía y pasaporte de viaje digital para descubrir Lanzarote por tu cuenta, cuando quieras y a tu ritmo. Lo abres en el navegador de tu móvil, sin instalar ninguna aplicación.
+
+Tras la compra recibes por email un código personal. Lo introduces en passport.viastelia.com/activar junto con tu email y tu pasaporte queda listo con tu nombre en la portada.
+
+Qué encontrarás dentro:
+
+Ideal para quien viaja en coche de alquiler, en familia, en pareja o en solitario y prefiere explorar sin horarios ni grupos. Dentro del pasaporte tienes un vídeo tutorial de un minuto que explica todo paso a paso.
+
+Validez: 12 meses desde la compra. No incluye transporte, entradas ni conexión de datos.
+
+## Día a día
+
+1. **Charco de San Ginés**
+1. **San Gabriel & San José Castles**
+1. **Costa Teguise**
+1. **Teguise Old Town & Sunday Market**
+1. **César Manrique House in Tahíche**
+1. **Monument to the Farmer**
+1. **Cactus Garden & Cochineal**
+1. **Haría, Valley of a Thousand Palms**
+1. **Jameos del Agua**
+1. **Cueva de los Verdes**
+1. **Arrieta & Punta Mujeres**
+1. **Mirador del Río**
+1. **Órzola & Caletón Blanco**
+1. **Famara & its Cliffs**
+1. **La Graciosa**
+1. **Fire Mountains & Islote de Hilario**
+1. **Volcano Route**
+1. **Mancha Blanca & Our Lady of the Volcanoes**
+1. **El Golfo & Charco de los Clicos**
+1. **Los Hervideros**
+1. **Janubio Salt Flats**
+1. **La Geria Vineyards**
+1. **Uga & Yaiza, the White Villages**
+1. **Puerto del Carmen & Puerto Calero**
+1. **Playa Blanca & El Rubicón**
+1. **Papagayo Beaches**
+
+## Cómo funciona
+
+- Duración: **1 día**.
+- Precio: desde 9,99 € por persona.
+- Cancelación: sin reembolso.

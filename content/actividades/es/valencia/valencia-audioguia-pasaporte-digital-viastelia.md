@@ -1,0 +1,125 @@
+---
+titulo: "Valencia: audioguía en el móvil y pasaporte de viaje digital"
+slug: valencia-audioguia-pasaporte-digital-viastelia
+ciudad: valencia
+descripcion: "Audioguía de Valencia para el móvil, en español e inglés, con mapa de paradas y pasaporte de viaje digital con tu nombre. Sin instalar ninguna app. 9,99 €."
+slugs:
+  es: valencia-audioguia-pasaporte-digital-viastelia
+  en: valencia-self-guided-audio-guide-digital-passport
+duracion: "1 día"
+duracionMinutos: 1440
+precioDesde: 9.99
+moneda: EUR
+idiomas:
+- en
+- es
+proveedor: bokun
+bokunProductId: 1356487
+urlReserva: ''
+cancelacionGratuita: false
+highlights:
+- "Audios narrados de los lugares imprescindibles, en español e inglés"
+- "Mapa con todas las paradas y ruta a Google Maps"
+- "Se abre en el navegador del móvil, sin instalar nada"
+- "Úsala cuando quieras y a tu ritmo"
+incluye:
+- "Pasaporte de viaje digital de Valencia con tu nombre"
+- "Audioguía narrada de cada parada, en español e inglés"
+- "Mapa interactivo con todas las paradas"
+- "Sellos, fotos, notas y valoraciones digitales"
+noIncluye:
+- "Entradas a los monumentos"
+- "Transporte"
+puntoEncuentro:
+  texto: "Recogida en tu hotel o alojamiento"
+  descripcionGuia: "Indica tu alojamiento al reservar y el operador te recogerá allí."
+detallesPracticos:
+  ticketMovil: true
+  confirmacionInmediata: true
+  accesibleSilla: false
+informacionImportante:
+  queTraer:
+  - "Calzado cómodo"
+  - "El bono de la reserva en el móvil"
+  aTenerEnCuenta:
+  - "No tiene fecha ni hora: recibes el código por email al reservar"
+  - "No incluye entradas a los monumentos"
+accesibilidad: "Si necesitas accesibilidad especial, escríbenos antes de reservar y lo consultamos con el operador."
+politicaCancelacion: "Según el operador, la reserva no admite cancelación con reembolso: revisa bien la fecha antes de pagar."
+preguntasFrecuentes:
+- pregunta: "¿Cuánto cuesta?"
+  respuesta: "Desde 9,99 € por persona."
+- pregunta: "¿Dónde empieza?"
+  respuesta: "Indica tu alojamiento al reservar y el operador te recogerá allí."
+- pregunta: "¿Puedo cancelar?"
+  respuesta: "No: según el operador la reserva no es reembolsable."
+- pregunta: "¿Cómo funciona?"
+  respuesta: "Tras la compra recibes por email un código. Lo activas en passport.viastelia.com/activar y abres la audioguía en el navegador del móvil."
+opinionEditorial: "Una opción barata para recorrer Valencia por tu cuenta: los audios de cada parada y el mapa en el móvil, sin horarios ni grupo.\n\nDesde 9,99 € por persona. Es un producto que acabamos de incorporar y aún no tiene opiniones publicadas."
+atraccionesRelacionadas:
+- audioguia
+categoria: visitasGuiadas
+keywords:
+- "audioguia valencia"
+- "audioguia movil valencia"
+- "visita autoguiada valencia"
+imagen: "https://imgcdn.bokun.tools/a44368e4-2703-452e-9f1b-861d06ea5c5b.jpeg"
+imagenAlt: "Valencia, una de las paradas de la audioguía"
+galeria:
+- src: "https://imgcdn.bokun.tools/7349f97b-db07-41b5-9f6a-3c5b3e800270.jpeg"
+  alt: "Valencia, una de las paradas de la audioguía (2)"
+- src: "https://imgcdn.bokun.tools/856428c5-7a43-4de7-b1f7-9b727ef58523.jpeg"
+  alt: "Valencia, una de las paradas de la audioguía (3)"
+- src: "https://imgcdn.bokun.tools/b4fd1cab-914c-48d8-bba3-7cbd224d8cbb.jpeg"
+  alt: "Valencia, una de las paradas de la audioguía (4)"
+- src: "https://imgcdn.bokun.tools/f9837409-f714-489e-a9a7-74d1740e2fbe.jpeg"
+  alt: "Valencia, una de las paradas de la audioguía (5)"
+publicada: true
+destacada: false
+fecha: '2026-12-10'
+fecha_actualizacion: '2026-12-10'
+privada: false
+precioPorGrupo: false
+---
+
+## El recorrido
+
+ViaStelia Passport es tu audioguía y pasaporte de viaje digital para descubrir Valencia por tu cuenta, cuando quieras y a tu ritmo. Lo abres en el navegador de tu móvil, sin instalar ninguna aplicación.
+
+Tras la compra recibes por email un código personal. Lo introduces en passport.viastelia.com/activar junto con tu email y tu pasaporte queda listo con tu nombre en la portada.
+
+Qué encontrarás dentro:
+
+Ideal para quien recorre la ciudad a pie, en transporte público o en coche, en familia, en pareja o en solitario y prefiere explorar sin horarios ni grupos. Dentro del pasaporte tienes un vídeo tutorial de un minuto que explica todo paso a paso.
+
+Validez: 12 meses desde la compra. No incluye transporte, entradas ni conexión de datos.
+
+## Día a día
+
+1. **The Cathedral and the Miguelete**
+1. **The Silk Exchange**
+1. **The Central Market**
+1. **The Serranos Towers**
+1. **The El Carmen neighborhood**
+1. **The Quart Towers**
+1. **The Turia Garden**
+1. **The City of Arts and Sciences**
+1. **The Oceanogràfic**
+1. **Malvarrosa**
+1. **El Cabanyal**
+1. **La Marina**
+1. **El Palmar**
+1. **The Devesa del Saler**
+1. **The castle of Sagunto**
+1. **The Roman theater of Sagunto**
+1. **Xàtiva**
+1. **Requena**
+1. **Chulilla**
+1. **The Ducal Palace of Gandia**
+1. **The castle of Cullera**
+
+## Cómo funciona
+
+- Duración: **1 día**.
+- Precio: desde 9,99 € por persona.
+- Cancelación: sin reembolso.

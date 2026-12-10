@@ -1,0 +1,127 @@
+---
+titulo: "Barcelona: audioguía en el móvil y pasaporte de viaje digital"
+slug: barcelona-audioguia-pasaporte-digital-viastelia
+ciudad: barcelona
+descripcion: "Audioguía de Barcelona para el móvil, en español e inglés, con mapa de paradas y pasaporte de viaje digital con tu nombre. Sin instalar ninguna app. 9,99 €."
+slugs:
+  es: barcelona-audioguia-pasaporte-digital-viastelia
+  en: barcelona-self-guided-audio-guide-digital-passport
+duracion: "1 día"
+duracionMinutos: 1440
+precioDesde: 9.99
+moneda: EUR
+idiomas:
+- en
+- es
+proveedor: bokun
+bokunProductId: 1356459
+urlReserva: ''
+cancelacionGratuita: false
+highlights:
+- "Audios narrados de los lugares imprescindibles, en español e inglés"
+- "Mapa con todas las paradas y ruta a Google Maps"
+- "Se abre en el navegador del móvil, sin instalar nada"
+- "Úsala cuando quieras y a tu ritmo"
+incluye:
+- "Pasaporte de viaje digital de Barcelona con tu nombre"
+- "Audioguía narrada de cada parada, en español e inglés"
+- "Mapa interactivo con todas las paradas"
+- "Sellos, fotos, notas y valoraciones digitales"
+noIncluye:
+- "Entradas a los monumentos"
+- "Transporte"
+puntoEncuentro:
+  texto: "Recogida en tu hotel o alojamiento"
+  descripcionGuia: "Indica tu alojamiento al reservar y el operador te recogerá allí."
+detallesPracticos:
+  ticketMovil: true
+  confirmacionInmediata: true
+  accesibleSilla: false
+informacionImportante:
+  queTraer:
+  - "Calzado cómodo"
+  - "El bono de la reserva en el móvil"
+  aTenerEnCuenta:
+  - "No tiene fecha ni hora: recibes el código por email al reservar"
+  - "No incluye entradas a los monumentos"
+accesibilidad: "Si necesitas accesibilidad especial, escríbenos antes de reservar y lo consultamos con el operador."
+politicaCancelacion: "Según el operador, la reserva no admite cancelación con reembolso: revisa bien la fecha antes de pagar."
+preguntasFrecuentes:
+- pregunta: "¿Cuánto cuesta?"
+  respuesta: "Desde 9,99 € por persona."
+- pregunta: "¿Dónde empieza?"
+  respuesta: "Indica tu alojamiento al reservar y el operador te recogerá allí."
+- pregunta: "¿Puedo cancelar?"
+  respuesta: "No: según el operador la reserva no es reembolsable."
+- pregunta: "¿Cómo funciona?"
+  respuesta: "Tras la compra recibes por email un código. Lo activas en passport.viastelia.com/activar y abres la audioguía en el navegador del móvil."
+opinionEditorial: "Una opción barata para recorrer Barcelona por tu cuenta: los audios de cada parada y el mapa en el móvil, sin horarios ni grupo.\n\nDesde 9,99 € por persona. Es un producto que acabamos de incorporar y aún no tiene opiniones publicadas."
+atraccionesRelacionadas:
+- audioguia
+categoria: visitasGuiadas
+keywords:
+- "audioguia barcelona"
+- "audioguia movil barcelona"
+- "visita autoguiada barcelona"
+imagen: "https://imgcdn.bokun.tools/34c623c8-9ed0-448d-9359-329957e6a1ca.jpeg"
+imagenAlt: "Barcelona, una de las paradas de la audioguía"
+galeria:
+- src: "https://imgcdn.bokun.tools/93ed7a71-1c70-4c94-9347-9994f53018ef.jpeg"
+  alt: "Barcelona, una de las paradas de la audioguía (2)"
+- src: "https://imgcdn.bokun.tools/2b4e5bc2-8b9a-47d9-a862-9075ecfe75ad.jpeg"
+  alt: "Barcelona, una de las paradas de la audioguía (3)"
+- src: "https://imgcdn.bokun.tools/4400afcc-61ff-4184-a747-adc84d45286f.jpeg"
+  alt: "Barcelona, una de las paradas de la audioguía (4)"
+- src: "https://imgcdn.bokun.tools/4e9eba5e-452c-4a73-bcb2-0f1d9631a5ee.jpeg"
+  alt: "Barcelona, una de las paradas de la audioguía (5)"
+publicada: true
+destacada: false
+fecha: '2026-12-10'
+fecha_actualizacion: '2026-12-10'
+privada: false
+precioPorGrupo: false
+---
+
+## El recorrido
+
+ViaStelia Passport es tu audioguía y pasaporte de viaje digital para descubrir Barcelona por tu cuenta, cuando quieras y a tu ritmo. Lo abres en el navegador de tu móvil, sin instalar ninguna aplicación.
+
+Tras la compra recibes por email un código personal. Lo introduces en passport.viastelia.com/activar junto con tu email y tu pasaporte queda listo con tu nombre en la portada.
+
+Qué encontrarás dentro:
+
+Ideal para quien recorre la ciudad a pie, en transporte público o en coche, en familia, en pareja o en solitario y prefiere explorar sin horarios ni grupos. Dentro del pasaporte tienes un vídeo tutorial de un minuto que explica todo paso a paso.
+
+Validez: 12 meses desde la compra. No incluye transporte, entradas ni conexión de datos.
+
+## Día a día
+
+1. **The Sagrada Família**
+1. **The Passeig de Gràcia: Casa Batlló and La Pedrera**
+1. **The Sant Pau Hospital**
+1. **Park Güell**
+1. **Gràcia and its squares**
+1. **The Bunkers del Carmel**
+1. **The Rambla and the Boqueria**
+1. **The Gothic Quarter and the Cathedral**
+1. **The Born and Santa Maria del Mar**
+1. **The Palau de la Música**
+1. **Montjuïc**
+1. **The Barceloneta and the port**
+1. **The beaches and the Port Olímpic**
+1. **Tibidabo**
+1. **Collserola and the Carretera de les Aigües**
+1. **The monastery and La Moreneta**
+1. **The trails and the Holy Cave**
+1. **Sitges**
+1. **The Garraf**
+1. **The Maresme**
+1. **The Colònia Güell**
+1. **The Penedès and cava**
+1. **The Montseny**
+
+## Cómo funciona
+
+- Duración: **1 día**.
+- Precio: desde 9,99 € por persona.
+- Cancelación: sin reembolso.
