@@ -1,3 +1,12 @@
 # Créditos de las fotos
 - catedral-oviedo.webp — "Catedral de Oviedo 2010.JPG", javier.losa, CC BY-SA 2.0, Wikimedia Commons (recorte 1600×1200).
 - plaza-catedral-oviedo.webp — "Catedral de Oviedo 03.jpg", Simon Burchell, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- oviedo-573827.webp — "De twaalf apostelen in de Camara Santa vd Kathedraal van Oviedo.jpg", Coralma*, CC0, Wikimedia Commons (recorte 1600×1200).
+- oviedo-573827-2.webp — "Portada de ingreso a la Cámara Santa de la Catedral de Oviedo.jpg", Jl FilpoC, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- oviedo-611349.webp — "Oviedo 20 Universidad by-dpc.jpg", David Perez, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- oviedo-611349-2.webp — "Claustro Universidad de Oviedo.JPG", Sitomon, CC BY-SA 2.5, Wikimedia Commons (recorte 1600×1200).
+- oviedo-1431256.webp — "Oviedo Calle Cimadevilla (53035775979).jpg", Jorge Franganillo, CC BY 2.0, Wikimedia Commons (recorte 1600×1200).
+- oviedo-1431256-2.webp — "Oviedo - 53222649932.jpg", Jorge Franganillo, CC BY 2.0, Wikimedia Commons (recorte 1600×1200).
+- oviedo-870825.webp — "Oviedo- Plaza de la Constitución - 53222649937.jpg", Jorge Franganillo, CC BY 2.0, Wikimedia Commons (recorte 1600×1200).
+- oviedo-870825-2.webp — "Oviedo - Plaza de la Constitucion - Ayuntamiento - panoramio.jpg", charles lecompte, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- casco-historico-oviedo.webp — "Oviedo - 53222649932.jpg", Jorge Franganillo, CC BY 2.0, Wikimedia Commons (recorte 1600×1200).

@@ -17,3 +17,6 @@ Fotos con licencia sin atribución obligatoria (Unsplash License / Pexels Licens
 | pexels-alcazar-globos-amanecer.webp | Pexels | 22725860 |
 | pexels-globo-amarillo.webp | Pexels | 19770752 |
 | pexels-globo-cielo-azul.webp | Pexels | 29135146 |
+- globos-sobre-alcazar.webp — "Alcázar de Segovia desde la Ronda de Don Juan II.jpg", Isabel SBL, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- globo-aerostatico.webp — "Balloon and Moon over Speyer.jpg", Kmtextor, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- globo-inflando.webp — "Cappadocia Balloon Inflating Wikimedia Commons.JPG", Benh LIEU SONG (Flickr), CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
