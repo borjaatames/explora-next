@@ -15,3 +15,8 @@
 - `fuerteventura.webp` — Wikimedia Commons, Pablosievert (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Dunas_de_Corralejo.jpg
 - `jerez-de-la-frontera.webp` — Wikimedia Commons, Diego Delso (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Catedral,_Jerez_de_la_Frontera,_Espa%C3%B1a,_2015-12-07,_DD_21-23_HDR.JPG
 - segovia.webp — foto de Bernard Gagnon, CC BY-SA 3.0, vía Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Aqueduct_of_Segovia_01.jpg
+- san-sebastian.webp — Ermell, CC BY-SA 4.0, vía Wikimedia Commons, https://commons.wikimedia.org/wiki/File:San_Sebastian_Kontxa_beach_1190650.jpg
+- zaragoza.webp — Juanedc (Zaragoza, España), CC BY 2.0, vía Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_del_Pilar_(9296329316).jpg
+- cartagena.webp — Diego Delso, CC BY-SA 4.0, vía Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Teatro_romano_de_Cartagena,_Espa%C3%B1a,_2022-07-16,_DD_06.jpg
+- almeria.webp — Mike Peel (www.mikepeel.net), CC BY-SA 4.0, vía Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Alcazaba_de_Almer%C3%ADa_2022_020.jpg
+- jaen.webp — Alphacosmos, CC BY-SA 4.0, vía Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Catedral_de_Ja%C3%A9n_vista_urbana_2.jpg
