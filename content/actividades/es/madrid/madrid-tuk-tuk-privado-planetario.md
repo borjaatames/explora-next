@@ -1,0 +1,83 @@
+---
+titulo: "Madrid: tour privado en tuk-tuk eléctrico y visita al Planetario"
+slug: madrid-tuk-tuk-privado-planetario
+ciudad: madrid
+descripcion: "Recorrido privado en tuk-tuk eléctrico con guía por el Palacio Real, la Almudena, La Latina y Madrid Río, y visita al Planetario de Madrid."
+slugs:
+  es: madrid-tuk-tuk-privado-planetario
+  en: madrid-private-tuk-tuk-planetarium
+duracion: "1 hora y 30 minutos"
+duracionMinutos: 90
+precioDesde: 160
+moneda: EUR
+idiomas: []
+proveedor: bokun
+bokunProductId: 1350878
+urlReserva: ''
+cancelacionGratuita: true
+horasCancelacion: 24
+highlights:
+- "Tuk-tuk eléctrico privado con guía"
+- "Palacio Real, Almudena, La Latina y Madrid Río"
+- "Visita al Planetario de Madrid"
+incluye:
+noIncluye:
+- "Propinas"
+puntoEncuentro:
+  texto: "Recogida en tu hotel o alojamiento"
+  descripcionGuia: "Indica tu alojamiento al reservar y el operador te recogerá allí."
+detallesPracticos:
+  ticketMovil: true
+  confirmacionInmediata: true
+  accesibleSilla: false
+informacionImportante:
+  queTraer:
+  - "Calzado cómodo"
+  - "El bono de la reserva en el móvil"
+  aTenerEnCuenta:
+  - "El precio es por grupo, no por persona: 160 € para 2 y 160 € para 4"
+accesibilidad: "Si necesitas accesibilidad especial, escríbenos antes de reservar y lo consultamos con el operador."
+politicaCancelacion: "Cancelación gratuita con reembolso íntegro si cancelas con más de 24 horas de antelación. Dentro de las 24 horas previas no hay reembolso."
+preguntasFrecuentes:
+- pregunta: "¿Cuánto cuesta?"
+  respuesta: "Es un precio por grupo: 160 € para 2 y 160 € para 4."
+- pregunta: "¿Dónde empieza?"
+  respuesta: "Indica tu alojamiento al reservar y el operador te recogerá allí."
+- pregunta: "¿Puedo cancelar?"
+  respuesta: "Sí, gratis hasta 24 horas antes."
+opinionEditorial: "1 hora y 30 minutos, con guía y transporte solo para vuestro grupo y sin compartir con otros viajeros.\n\nSale desde 160 € para 2 personas. Es un producto que acabamos de incorporar y aún no tiene opiniones publicadas."
+atraccionesRelacionadas:
+- madrid-rio
+categoria: toursCiudad
+keywords:
+- "tuk tuk madrid planetario"
+- "tuk tuk privado madrid"
+imagen: "https://imgcdn.bokun.tools/59258c57-0053-42b7-833a-389367b75085.jpeg"
+imagenAlt: "Tuk-tuk eléctrico en Madrid"
+galeria:
+- src: "https://imgcdn.bokun.tools/47b11225-f426-4a94-8023-3f0235a548b4.jpeg"
+  alt: "Tuk-tuk eléctrico en Madrid (2)"
+publicada: true
+destacada: false
+fecha: '2026-12-10'
+fecha_actualizacion: '2026-12-10'
+privada: true
+precioPorGrupo: true
+preciosGrupo:
+- personas: 2
+  total: 160
+- personas: 4
+  total: 160
+---
+
+## El recorrido
+
+Descubre Madrid en un recorrido privado en tuk-tuk eléctrico con guía local y combina sus calles con una visita al Planetario de Madrid.
+
+Durante el paseo conocerás lugares emblemáticos como el Palacio Real, la Catedral de la Almudena, La Latina y Madrid Río, con historias y curiosidades de la ciudad. La experiencia continúa con una proyección inmersiva en el Planetario para explorar estrellas, planetas y galaxias.
+
+## Cómo funciona
+
+- Duración: **1 hora y 30 minutos**.
+- Precio por grupo: 160 € para 2 y 160 € para 4.
+- Cancelación: gratis hasta 24 horas antes.
