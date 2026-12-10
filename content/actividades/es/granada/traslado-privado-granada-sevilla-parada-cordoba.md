@@ -1,90 +1,80 @@
 ---
-titulo: "Traslado privado de Granada a Sevilla con parada en Córdoba"
+titulo: "Traslado privado de Granada a Sevilla con visita guiada en Córdoba"
 slug: traslado-privado-granada-sevilla-parada-cordoba
 ciudad: granada
-descripcion: "Traslado privado de Granada a Sevilla con conductor y una parada de hasta 4 horas libres en Córdoba: aprovechas el día de viaje para conocer Córdoba. Recogida en tu alojamiento. Precio por vehículo."
+descripcion: "Traslado privado de Granada a Sevilla con parada en Córdoba: visita guiada con entradas a la Mezquita-Catedral y la Sinagoga."
 slugs:
   es: traslado-privado-granada-sevilla-parada-cordoba
-  en: private-transfer-granada-to-seville-stop-in-cordoba
+  en: private-transfer-granada-seville-stop-cordoba
 duracion: "9 horas"
 duracionMinutos: 540
-precioDesde: 700
+precioDesde: 844
 moneda: EUR
-idiomas:
-- es
-- en
+idiomas: []
 proveedor: bokun
-bokunProductId: 1020835
+bokunProductId: 938186
 urlReserva: ''
 cancelacionGratuita: true
 horasCancelacion: 24
+minimoPersonas: 2
+bokunPedirPersonas: true
 highlights:
-- "Traslado privado puerta a puerta de Granada a Sevilla"
-- "Parada de hasta 4 horas en Córdoba"
-- "Vehículo con aire acondicionado y conductor"
-- "Recogida en tu hotel o apartamento"
-- "Visita guiada en Córdoba opcional"
+- "Transporte privado puerta a puerta"
+- "Parada en Córdoba con guía privado"
+- "Entradas a la Mezquita-Catedral y la Sinagoga"
 incluye:
-- "Transporte privado con conductor"
-- "Vehículo con aire acondicionado"
-- "Hasta 4 horas libres en Córdoba"
+- "Transporte privado"
+- "Entradas a la mezquita de Córdoba y sinagoga"
+- "Visita guiada privada"
 noIncluye:
-- "Visita guiada en Córdoba (opcional, con suplemento)"
-- "Comida y bebida"
-- "Propinas"
+- "Almuerzo"
 puntoEncuentro:
-  texto: "Recogida en tu hotel o apartamento de Granada"
-  descripcionGuia: "El conductor te recoge en tu hotel o apartamento de Granada. Tras la reserva, el operador contacta contigo para concretar la dirección y la hora."
+  texto: "Recogida en tu hotel o alojamiento"
+  descripcionGuia: "Indica tu alojamiento al reservar y el operador te recogerá allí."
 detallesPracticos:
   ticketMovil: true
   confirmacionInmediata: true
   accesibleSilla: false
 informacionImportante:
   queTraer:
+  - "Calzado cómodo"
   - "El bono de la reserva en el móvil"
   aTenerEnCuenta:
-  - "El precio es por grupo, no por persona: 700 € para 2, 920 € para 4 y 1.140 € para 6"
-  - "Jóvenes de 12 a 15 años: 150 € cada uno; niños de 4 a 11: 100 €"
-  - "Indica al reservar el hotel o apartamento de recogida y el de destino"
-  - "Sale a las 9:00"
-accesibilidad: "Según el operador, no es accesible en silla de ruedas."
+  - "El precio es por grupo, no por persona: 844 € para 2, 944 € para 4 y 1044 € para 6"
+  - "Mínimo 2 personas"
+accesibilidad: "Si necesitas accesibilidad especial, escríbenos antes de reservar y lo consultamos con el operador."
 politicaCancelacion: "Cancelación gratuita con reembolso íntegro si cancelas con más de 24 horas de antelación. Dentro de las 24 horas previas no hay reembolso."
 preguntasFrecuentes:
 - pregunta: "¿Cuánto cuesta?"
-  respuesta: "Es un precio por grupo: 700 € para 2, 920 € para 4 y 1.140 € para 6."
-- pregunta: "¿Dónde me recogen y dónde me dejan?"
-  respuesta: "Te recogen en tu alojamiento de Granada y te dejan en el de Sevilla."
-- pregunta: "¿Qué pasa con las maletas durante la parada?"
-  respuesta: "Viajan en el vehículo privado mientras visitas Córdoba."
-- pregunta: "¿La parada incluye guía?"
-  respuesta: "No: es tiempo libre. La visita guiada se puede añadir como opción."
+  respuesta: "Es un precio por grupo: 844 € para 2, 944 € para 4 y 1044 € para 6."
+- pregunta: "¿Dónde empieza?"
+  respuesta: "Indica tu alojamiento al reservar y el operador te recogerá allí."
 - pregunta: "¿Puedo cancelar?"
   respuesta: "Sí, gratis hasta 24 horas antes."
-opinionEditorial: "En lugar de perder el día de viaje en la carretera o en un tren, lo conviertes en una visita a Córdoba con el equipaje en el coche. Es más caro que el transporte público, pero ahorra una excursión aparte.\n\nSale desde 700 € para 2 personas. Es un producto que acabamos de incorporar y aún no tiene opiniones publicadas."
+opinionEditorial: "9 horas, con guía y transporte solo para vuestro grupo y sin compartir con otros viajeros.\n\nSale desde 844 € para 2 personas. Es un producto que acabamos de incorporar y aún no tiene opiniones publicadas."
 atraccionesRelacionadas:
 - traslados
 categoria: traslados
 keywords:
-- "traslado privado granada sevilla"
-- "traslado granada sevilla con parada en córdoba"
-- "transfer privado granada a sevilla"
-imagen: "https://imgcdn.bokun.tools/94bc4c94-f857-4ff2-a9cd-37b2cf5208a7.jpg"
-imagenAlt: "Traslado privado de Granada a Sevilla con parada en Córdoba"
+- "traslado privado de granada a sevilla con visita guiada en córdoba"
+- "traslado privado granada sevilla parada cordoba"
+imagen: "https://imgcdn.bokun.tools/d2c9b7de-74e3-4ec5-b6d0-2ea571934aaf.jpeg"
+imagenAlt: "Mezquita-Catedral de Córdoba"
 galeria:
-- src: "https://imgcdn.bokun.tools/36803a71-aaba-43ab-b962-4d80e134e204.jpg"
-  alt: "Traslado privado de Granada a Sevilla con parada en Córdoba (2)"
-- src: "https://imgcdn.bokun.tools/7e333e78-30b7-409f-bf28-c5ff898d854c.jpg"
-  alt: "Traslado privado de Granada a Sevilla con parada en Córdoba (3)"
-- src: "https://imgcdn.bokun.tools/19c60659-bfaa-41d6-a7c4-f165e02e406f.jpg"
-  alt: "Traslado privado de Granada a Sevilla con parada en Córdoba (4)"
-- src: "https://imgcdn.bokun.tools/8f348781-d66f-4c51-a4d2-9b4b1f0a5365.jpg"
-  alt: "Traslado privado de Granada a Sevilla con parada en Córdoba (5)"
-- src: "https://imgcdn.bokun.tools/aa05f601-69ce-46aa-a534-f11567ff8f52.jpg"
-  alt: "Traslado privado de Granada a Sevilla con parada en Córdoba (6)"
-- src: "https://imgcdn.bokun.tools/1de237ba-ea92-4be7-bd89-e63aaa667cca.jpg"
-  alt: "Traslado privado de Granada a Sevilla con parada en Córdoba (7)"
-- src: "https://imgcdn.bokun.tools/bd9d364f-da3d-42fc-8dd0-1e3f4607014d.jpg"
-  alt: "Traslado privado de Granada a Sevilla con parada en Córdoba (8)"
+- src: "https://imgcdn.bokun.tools/c0dad43b-a8e8-44f5-8edc-7e79a1964c11.jpeg"
+  alt: "Mezquita-Catedral de Córdoba (2)"
+- src: "https://imgcdn.bokun.tools/ac555816-b266-4394-9b33-fab9cf6c21ce.jpeg"
+  alt: "Mezquita-Catedral de Córdoba (3)"
+- src: "https://imgcdn.bokun.tools/3448d917-b579-466b-8541-eb4eb8750944.jpeg"
+  alt: "Mezquita-Catedral de Córdoba (4)"
+- src: "https://imgcdn.bokun.tools/72618daa-7937-4c14-86e6-573cb6cd430b.jpeg"
+  alt: "Mezquita-Catedral de Córdoba (5)"
+- src: "https://imgcdn.bokun.tools/75f07c58-aca8-4d2a-a4a7-75c16fb3fa4c.jpeg"
+  alt: "Mezquita-Catedral de Córdoba (6)"
+- src: "https://imgcdn.bokun.tools/1ea1b8d5-d708-4e81-87d6-c69e1260c897.jpeg"
+  alt: "Mezquita-Catedral de Córdoba (7)"
+- src: "https://imgcdn.bokun.tools/ea08f2e1-ec00-4a33-87fa-5fe7fa78d72f.jpeg"
+  alt: "Mezquita-Catedral de Córdoba (8)"
 publicada: true
 destacada: false
 fecha: '2026-12-10'
@@ -93,24 +83,25 @@ privada: true
 precioPorGrupo: true
 preciosGrupo:
 - personas: 2
-  total: 700
+  total: 844
 - personas: 4
-  total: 920
+  total: 944
 - personas: 6
-  total: 1140
+  total: 1044
 ---
 
 ## El recorrido
 
-El conductor te recoge en tu alojamiento de **Granada** y te lleva a **Córdoba**, donde tienes **hasta 4 horas libres** para recorrer por tu cuenta el casco histórico, la **Mezquita** por fuera y las tabernas para comer. Después seguís viaje hasta tu alojamiento en **Sevilla**.
+Una alternativa ideal para aprovechar al máximo nuestro viaje por Andalucía es tener alojamiento en dos ciudades como Granada y Sevilla para poder visitar el inmenso territorio andaluz.
+
+Una oportunidad es visitar Córdoba de camino a Sevilla desde Granada. A primera hora de la mañana, nos dirigimos a Sevilla, pero haciendo una parada para visitar la ciudad de Córdoba. Capital del Califato, Córdoba es la ciudad judía, pero también musulmana y cristiana. Un legado patrimonial de los más importantes del mundo.
+
+Una ciudad que es necesario visitar para ver el esplendor arquitectónico que ha perdurado hasta nuestros días. Al llegar, visitamos la mezquita de Córdoba, una de las más espectaculares del mundo, declarada Patrimonio de la Humanidad, que junto con el barrio judío y los patios de Córdoba, forman el triángulo del patrimonio de la UNESCO. Visitaremos la sinagoga, el zoco, el barrio judío y los callejones y plazas que se pierden entre calles sinuosas.
+
+Después del almuerzo, continuamos con nuestro viaje a Sevilla, llegando por la tarde para poder registrarnos en el hotel o apartamento.
 
 ## Cómo funciona
 
-- Es un **traslado de ida**, de Granada a Sevilla.
-- Recogida en tu alojamiento; el operador confirma la hora contigo.
-- **Precio por grupo**: 700 € para 2, 920 € para 4 y 1.140 € para 6.
-
-## A quién se lo recomiendo
-
-- A quien cambia de ciudad con maletas y no quiere renunciar a Córdoba.
-- A familias y grupos de 4 a 6, que reparten el coste del vehículo.
+- Duración: **9 horas**.
+- Precio por grupo: 844 € para 2, 944 € para 4 y 1044 € para 6.
+- Cancelación: gratis hasta 24 horas antes.
