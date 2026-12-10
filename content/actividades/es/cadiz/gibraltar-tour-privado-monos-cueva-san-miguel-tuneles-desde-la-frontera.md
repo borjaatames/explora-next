@@ -79,11 +79,9 @@ keywords:
 - "tour privado peñon de gibraltar"
 - "gibraltar monos cueva san miguel guia privado"
 - "gibraltar desde la linea tour"
-imagen: "https://imgcdn.bokun.tools/855aff59-a12b-40b4-8e64-538197519392.jpg"
+imagen: "https://imgcdn.bokun.tools/66e9c7d0-5659-4298-863a-365f6cee26ac.jpg"
 imagenAlt: "Tour privado por el Peñón de Gibraltar"
 galeria:
-- src: "https://imgcdn.bokun.tools/66e9c7d0-5659-4298-863a-365f6cee26ac.jpg"
-  alt: "Tour privado por el Peñón de Gibraltar (2)"
 - src: "https://imgcdn.bokun.tools/6c9bbe44-b65a-4391-8f19-0dadd6a2979f.jpg"
   alt: "Tour privado por el Peñón de Gibraltar (3)"
 - src: "https://imgcdn.bokun.tools/356f77dc-9915-4fdb-988f-479e1c631246.jpg"
