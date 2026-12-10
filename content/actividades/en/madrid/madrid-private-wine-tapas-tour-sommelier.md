@@ -22,6 +22,9 @@ highlights:
 - "Traditional and contemporary tapas"
 - "Chueca or Alcalá-Huertas route"
 incluye:
+- "Sommelier for 2 hours"
+- "Three wines and a vermouth"
+- "Traditional and contemporary tapas"
 noIncluye:
 - "Tips"
 puntoEncuentro:

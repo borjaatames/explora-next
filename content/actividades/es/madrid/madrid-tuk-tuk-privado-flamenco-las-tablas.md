@@ -23,6 +23,9 @@ highlights:
 - "Espectáculo en el tablao Las Tablas"
 - "Recogida incluida"
 incluye:
+- "Tour privado en tuk-tuk de 1 hora con guía"
+- "Entrada al espectáculo de flamenco en Las Tablas"
+- "Recogida"
 noIncluye:
 - "Propinas"
 puntoEncuentro:

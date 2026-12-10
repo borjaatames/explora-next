@@ -21,6 +21,8 @@ highlights:
 - "Palacio Real, Almudena, La Latina y Madrid Río"
 - "Visita al Planetario de Madrid"
 incluye:
+- "Tour privado en tuk-tuk eléctrico con guía"
+- "Entrada al Planetario de Madrid"
 noIncluye:
 - "Propinas"
 puntoEncuentro:

@@ -23,6 +23,9 @@ highlights:
 - "Show at the Las Tablas tablao"
 - "Pickup included"
 incluye:
+- "1-hour private tuk-tuk tour with guide"
+- "Flamenco show ticket at Las Tablas"
+- "Pickup"
 noIncluye:
 - "Tips"
 puntoEncuentro:

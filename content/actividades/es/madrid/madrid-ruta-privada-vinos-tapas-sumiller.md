@@ -22,6 +22,9 @@ highlights:
 - "Tapas tradicionales y contemporáneas"
 - "Ruta por Chueca o por Alcalá-Huertas"
 incluye:
+- "Sumiller durante 2 horas"
+- "Tres vinos y un vermú"
+- "Tapas tradicionales y contemporáneas"
 noIncluye:
 - "Propinas"
 puntoEncuentro:

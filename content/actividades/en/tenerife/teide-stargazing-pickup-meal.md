@@ -21,6 +21,9 @@ highlights:
 - "Pickup included"
 - "Meal included depending on the rate"
 incluye:
+- "Stargazing session"
+- "Pickup"
+- "Meal (depending on the rate)"
 noIncluye:
 - "Tips"
 puntoEncuentro:
@@ -35,6 +38,7 @@ informacionImportante:
   - "Comfortable shoes"
   - "Your booking voucher on your phone"
   aTenerEnCuenta:
+  - "Instant confirmation when you book"
 accesibilidad: "If you need special accessibility, write to us before booking and we will check with the operator."
 politicaCancelacion: "Free cancellation with a full refund if you cancel more than 24 hours in advance. No refund within 24 hours of the start."
 preguntasFrecuentes:

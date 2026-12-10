@@ -39,6 +39,7 @@ informacionImportante:
   - "Calzado cómodo"
   - "El bono de la reserva en el móvil"
   aTenerEnCuenta:
+  - "Confirmación inmediata al reservar"
 accesibilidad: "Si necesitas accesibilidad especial, escríbenos antes de reservar y lo consultamos con el operador."
 politicaCancelacion: "Cancelación gratuita con reembolso íntegro si cancelas con más de 24 horas de antelación. Dentro de las 24 horas previas no hay reembolso."
 preguntasFrecuentes:
