@@ -22,6 +22,10 @@ keywords:
 slugs:
   es: que-ver-en-jaen
   en: what-to-see-in-jaen
+  de: jaen-sehenswuerdigkeiten
+  fr: que-voir-a-jaen
+  it: cosa-vedere-a-jaen
+  pt: o-que-ver-em-jaen
 reservasArriba: true
 actividades:
   - jaen-visita-guiada-catedral-entrada

@@ -22,6 +22,10 @@ keywords:
 slugs:
   es: sierra-de-cazorla-que-ver
   en: sierra-de-cazorla-what-to-see
+  de: sierra-de-cazorla-sehenswuerdigkeiten
+  fr: sierra-de-cazorla-que-voir
+  it: sierra-de-cazorla-cosa-vedere
+  pt: serra-de-cazorla-o-que-ver
 reservasArriba: true
 actividades:
   - cazorla-almazara-museo-cata-aove

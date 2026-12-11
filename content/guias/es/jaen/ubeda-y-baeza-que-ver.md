@@ -22,6 +22,10 @@ keywords:
 slugs:
   es: ubeda-y-baeza-que-ver
   en: ubeda-and-baeza-what-to-see
+  de: ubeda-und-baeza-sehenswuerdigkeiten
+  fr: ubeda-et-baeza-que-voir
+  it: ubeda-e-baeza-cosa-vedere
+  pt: ubeda-e-baeza-o-que-ver
 reservasArriba: true
 actividades:
   - jaen-excursion-dia-ubeda-baeza
