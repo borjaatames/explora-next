@@ -22,6 +22,10 @@ keywords:
 slugs:
   es: que-ver-en-almeria
   en: what-to-see-in-almeria
+  de: almeria-sehenswuerdigkeiten
+  fr: que-voir-a-almeria
+  it: cosa-vedere-ad-almeria
+  pt: o-que-ver-em-almeria
 reservasArriba: true
 actividades:
   - almeria-alcazaba-visita-guiada

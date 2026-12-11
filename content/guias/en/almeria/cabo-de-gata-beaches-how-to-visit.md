@@ -22,6 +22,10 @@ keywords:
 slugs:
   es: cabo-de-gata-playas-como-visitarlo
   en: cabo-de-gata-beaches-how-to-visit
+  de: cabo-de-gata-straende-besuchen
+  fr: cabo-de-gata-plages-comment-visiter
+  it: cabo-de-gata-spiagge-come-visitarlo
+  pt: cabo-de-gata-praias-como-visitar
 reservasArriba: true
 actividades:
   - cabo-de-gata-barco-5-playas-carboneras

@@ -22,6 +22,10 @@ keywords:
 slugs:
   es: desierto-de-tabernas-poblados-del-oeste
   en: tabernas-desert-wild-west-film-sets
+  de: tabernas-wueste-westernstaedte
+  fr: desert-de-tabernas-villages-western
+  it: deserto-di-tabernas-villaggi-western
+  pt: deserto-de-tabernas-povoados-do-oeste
 reservasArriba: true
 actividades:
   - desierto-tabernas-ruta-4x4-guiada
