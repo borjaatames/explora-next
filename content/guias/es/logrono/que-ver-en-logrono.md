@@ -22,6 +22,10 @@ keywords:
 slugs:
   es: que-ver-en-logrono
   en: what-to-see-in-logrono
+  de: logrono-sehenswuerdigkeiten
+  fr: que-voir-a-logrono
+  it: cosa-vedere-a-logrono
+  pt: o-que-ver-em-logrono
 reservasArriba: true
 actividades:
   - logrono-monumental-tour-guia-oficial

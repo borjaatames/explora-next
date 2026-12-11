@@ -22,6 +22,10 @@ keywords:
 slugs:
   es: bodegas-logrono-haro-cual-visitar
   en: wineries-logrono-haro-which-to-visit
+  de: weingueter-logrono-haro
+  fr: caves-logrono-haro-laquelle-visiter
+  it: cantine-logrono-haro-quale-visitare
+  pt: adegas-logrono-haro-qual-visitar
 reservasArriba: true
 actividades:
   - logrono-bodega-vina-ijalba-visita-cata-3-vinos

@@ -22,6 +22,10 @@ keywords:
 slugs:
   es: calle-laurel-logrono-pinchos
   en: calle-laurel-logrono-pinchos-guide
+  de: calle-laurel-logrono-pinchos
+  fr: calle-laurel-logrono-pinchos
+  it: calle-laurel-logrono-pinchos
+  pt: calle-laurel-logrono-pinchos
 reservasArriba: true
 actividades:
   - logrono-tour-pintxos-tapas-bebidas
