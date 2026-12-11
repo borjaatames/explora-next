@@ -178,6 +178,18 @@ export const GUIAS_DE_INDEXABLES: ReadonlySet<string> = new Set([
   "/de/guides/logrono/calle-laurel-logrono-pinchos",
   "/de/guides/logrono/logrono-sehenswuerdigkeiten",
   "/de/guides/logrono/weingueter-logrono-haro",
+  "/de/guides/huelva/donana-und-el-rocio-besuchen",
+  "/de/guides/huelva/huelva-sehenswuerdigkeiten",
+  "/de/guides/huelva/muelle-de-las-carabelas-tickets-oeffnungszeiten",
+  "/de/guides/cartagena/calblanque-und-la-manga-straende",
+  "/de/guides/cartagena/cartagena-sehenswuerdigkeiten",
+  "/de/guides/cartagena/roemisches-theater-cartagena-tickets-oeffnungszeiten",
+  "/de/guides/segovia/hoces-del-duraton-besuchen",
+  "/de/guides/segovia/palast-la-granja-de-san-ildefonso-besuch",
+  "/de/guides/segovia/pedraza-sehenswuerdigkeiten",
+  "/de/guides/toledo/puy-du-fou-spanien-tickets-tipps",
+  "/de/guides/toledo/toledo-bei-nacht-was-tun",
+  "/de/guides/toledo/windmuehlen-von-consuegra-besuchen",
 ]);
 
 /** `ruta` es un path absoluto del sitio, sin dominio (p. ej. `/de/guides/mallorca/x`). */
