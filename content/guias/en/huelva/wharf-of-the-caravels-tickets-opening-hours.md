@@ -22,6 +22,10 @@ keywords:
 slugs:
   es: muelle-de-las-carabelas-entradas-horarios
   en: wharf-of-the-caravels-tickets-opening-hours
+  de: muelle-de-las-carabelas-tickets-oeffnungszeiten
+  fr: quai-des-caravelles-billets-horaires
+  it: molo-delle-caravelle-biglietti-orari
+  pt: cais-das-caravelas-bilhetes-horarios
 reservasArriba: true
 actividades:
   - huelva-barco-muelle-de-las-carabelas

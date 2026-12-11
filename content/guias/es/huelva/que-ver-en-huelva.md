@@ -22,6 +22,10 @@ keywords:
 slugs:
   es: que-ver-en-huelva
   en: what-to-see-in-huelva
+  de: huelva-sehenswuerdigkeiten
+  fr: que-voir-a-huelva
+  it: cosa-vedere-a-huelva
+  pt: o-que-ver-em-huelva
 reservasArriba: true
 actividades:
   - huelva-tour-privado-pie-guia-local
