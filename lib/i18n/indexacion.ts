@@ -151,6 +151,21 @@ export const GUIAS_DE_INDEXABLES: ReadonlySet<string> = new Set([
   "/de/guides/malaga/ronda-ab-malaga",
   "/de/guides/sevilla/ausfluege-ab-sevilla",
   "/de/guides/sevilla/sevilla-in-2-tagen",
+  // Ciudades nuevas (traducciones completas, dic 2026)
+  "/de/guides/san-sebastian/ausfluege-ab-san-sebastian",
+  "/de/guides/san-sebastian/pintxos-in-san-sebastian",
+  "/de/guides/san-sebastian/san-sebastian-sehenswuerdigkeiten",
+  "/de/guides/menorca/ciutadella-sehenswuerdigkeiten",
+  "/de/guides/menorca/menorca-sehenswuerdigkeiten",
+  "/de/guides/menorca/schoenste-buchten-menorca",
+  "/de/guides/asturias/asturien-sehenswuerdigkeiten",
+  "/de/guides/asturias/covadonga-seen-anfahrt",
+  "/de/guides/asturias/cudillero-sehenswuerdigkeiten",
+  "/de/guides/asturias/playa-de-las-catedrales-besuchen",
+  "/de/guides/santander/cabarceno-naturpark-tickets-tipps",
+  "/de/guides/santander/comillas-sehenswuerdigkeiten",
+  "/de/guides/santander/santander-sehenswuerdigkeiten",
+  "/de/guides/santander/santillana-del-mar-und-altamira",
 ]);
 
 /** `ruta` es un path absoluto del sitio, sin dominio (p. ej. `/de/guides/mallorca/x`). */
