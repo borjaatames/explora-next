@@ -6,6 +6,10 @@ descripcion: "One-day ticket to the Puy du Fou Spain park near Toledo: shows abo
 slugs:
   es: puy-du-fou-espana-entrada-parque
   en: puy-du-fou-spain-park-ticket
+  de: puy-du-fou-spanien-ticket-park
+  fr: puy-du-fou-espagne-billet-parc
+  it: puy-du-fou-spagna-biglietto-parco
+  pt: puy-du-fou-espanha-bilhete-parque
 duracion: "2 hours"
 duracionMinutos: 120
 precioDesde: 33

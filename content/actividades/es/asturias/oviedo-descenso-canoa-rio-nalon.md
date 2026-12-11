@@ -6,6 +6,10 @@ descripcion: "Descenso de 3,5 horas en canoa por el río Nalón cerca de Oviedo,
 slugs:
   es: oviedo-descenso-canoa-rio-nalon
   en: oviedo-canoe-descent-nalon-river
+  de: oviedo-kanufahrt-fluss-nalon
+  fr: oviedo-descente-canoe-riviere-nalon
+  it: oviedo-discesa-canoa-fiume-nalon
+  pt: oviedo-descida-canoa-rio-nalon
 duracion: "3,5 horas"
 duracionMinutos: 210
 precioDesde: 45

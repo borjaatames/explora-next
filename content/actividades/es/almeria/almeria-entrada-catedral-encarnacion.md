@@ -6,6 +6,10 @@ descripcion: "Entrada sin colas a la Catedral-fortaleza de Almería, de estilo g
 slugs:
   es: almeria-entrada-catedral-encarnacion
   en: almeria-cathedral-of-the-incarnation-ticket
+  de: almeria-ticket-kathedrale-encarnacion
+  fr: almeria-billet-cathedrale-incarnation
+  it: almeria-biglietto-cattedrale-encarnacion
+  pt: almeria-bilhete-catedral-encarnacion
 duracion: "45 minutos"
 duracionMinutos: 45
 precioDesde: 8

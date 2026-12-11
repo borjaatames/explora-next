@@ -6,6 +6,10 @@ descripcion: "Two-hour boat trip from Carboneras along five of the best beaches 
 slugs:
   es: cabo-de-gata-barco-5-playas-carboneras
   en: cabo-de-gata-boat-trip-5-beaches
+  de: cabo-de-gata-bootsfahrt-5-straende-carboneras
+  fr: cabo-de-gata-bateau-5-plages-carboneras
+  it: cabo-de-gata-barca-5-spiagge-carboneras
+  pt: cabo-de-gata-barco-5-praias-carboneras
 duracion: "2 hours"
 duracionMinutos: 120
 precioDesde: 70

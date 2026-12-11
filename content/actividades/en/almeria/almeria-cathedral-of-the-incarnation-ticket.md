@@ -6,6 +6,10 @@ descripcion: "Skip-the-line ticket to Almería's Gothic-Renaissance fortress cat
 slugs:
   es: almeria-entrada-catedral-encarnacion
   en: almeria-cathedral-of-the-incarnation-ticket
+  de: almeria-ticket-kathedrale-encarnacion
+  fr: almeria-billet-cathedrale-incarnation
+  it: almeria-biglietto-cattedrale-encarnacion
+  pt: almeria-bilhete-catedral-encarnacion
 duracion: "45 minutes"
 duracionMinutos: 45
 precioDesde: 8

@@ -6,6 +6,7 @@ descripcion: "Sortie guidée de 3 h 30 en kayak depuis Cala en Porter pour entre
 slugs:
   es: cala-en-porter-kayak-cuevas-esnorquel-gopro
   en: cala-en-porter-kayak-caves-snorkel-gopro
+  de: cala-en-porter-kajak-hoehlen-schnorcheln-gopro
   fr: cala-en-porter-kayak-grottes-snorkeling-gopro
   it: cala-en-porter-kayak-grotte-snorkeling-gopro
   pt: cala-en-porter-caiaque-grutas-snorkel-gopro

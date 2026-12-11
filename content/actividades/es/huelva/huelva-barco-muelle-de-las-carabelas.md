@@ -6,6 +6,10 @@ descripcion: "Excursión de 3,5 horas en barco desde Punta Umbría hasta La Ráb
 slugs:
   es: huelva-barco-muelle-de-las-carabelas
   en: huelva-boat-trip-caravels-wharf
+  de: huelva-bootsfahrt-muelle-de-las-carabelas
+  fr: huelva-bateau-muelle-de-las-carabelas
+  it: huelva-barca-muelle-de-las-carabelas
+  pt: huelva-barco-muelle-de-las-carabelas
 duracion: "3,5 horas"
 duracionMinutos: 210
 precioDesde: 45

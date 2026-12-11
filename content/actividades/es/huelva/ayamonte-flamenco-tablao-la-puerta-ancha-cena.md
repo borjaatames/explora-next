@@ -6,6 +6,10 @@ descripcion: "Espectáculo de flamenco en vivo en Ayamonte seguido de cena andal
 slugs:
   es: ayamonte-flamenco-tablao-la-puerta-ancha-cena
   en: ayamonte-live-flamenco-la-puerta-ancha-dinner
+  de: ayamonte-flamenco-tablao-la-puerta-ancha-abendessen
+  fr: ayamonte-flamenco-tablao-la-puerta-ancha-diner
+  it: ayamonte-flamenco-tablao-la-puerta-ancha-cena
+  pt: ayamonte-flamenco-tablao-la-puerta-ancha-jantar
 duracion: "2 horas"
 duracionMinutos: 120
 precioDesde: 55

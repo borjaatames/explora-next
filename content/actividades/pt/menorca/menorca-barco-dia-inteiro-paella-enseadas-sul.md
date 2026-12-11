@@ -6,6 +6,7 @@ descripcion: "Passeio de barco de 7 horas desde Ciutadella a enseadas como Son S
 slugs:
   es: menorca-barco-dia-completo-paella-calas-sur
   en: menorca-full-day-boat-trip-paella-south-coves
+  de: menorca-ganztags-bootsausflug-suedbuchten-paella
   fr: minorque-bateau-journee-paella-criques-sud
   it: minorca-barca-giornata-paella-cale-sud
   pt: menorca-barco-dia-inteiro-paella-enseadas-sul

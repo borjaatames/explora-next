@@ -6,6 +6,10 @@ descripcion: "Ticket for the «El Sueño de Toledo» night show: 70 minutes of S
 slugs:
   es: sueno-de-toledo-espectaculo-nocturno-puy-du-fou
   en: el-sueno-de-toledo-night-show-puy-du-fou
+  de: el-sueno-de-toledo-nachtshow-puy-du-fou
+  fr: el-sueno-de-toledo-spectacle-nocturne-puy-du-fou
+  it: el-sueno-de-toledo-spettacolo-notturno-puy-du-fou
+  pt: el-sueno-de-toledo-espetaculo-noturno-puy-du-fou
 duracion: "70 minutes"
 duracionMinutos: 70
 precioDesde: 40

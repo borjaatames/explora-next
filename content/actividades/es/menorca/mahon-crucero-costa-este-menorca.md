@@ -6,6 +6,10 @@ descripcion: "Crucero de 3,5 horas desde Mahón por la costa este con tiempo par
 slugs:
   es: mahon-crucero-costa-este-menorca
   en: mahon-day-cruise-east-coast-menorca
+  de: mahon-tageskreuzfahrt-ostkueste-menorca
+  fr: mahon-croisiere-cote-est-minorque
+  it: mahon-crociera-costa-est-minorca
+  pt: mahon-cruzeiro-costa-leste-menorca
 duracion: "3,5 horas"
 duracionMinutos: 210
 precioDesde: 40

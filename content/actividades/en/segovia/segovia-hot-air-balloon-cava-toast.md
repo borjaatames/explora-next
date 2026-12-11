@@ -6,6 +6,10 @@ descripcion: "Hot-air balloon flight over Segovia at sunrise, about 3 hours in t
 slugs:
   es: segovia-globo-aerostatico-brindis-cava
   en: segovia-hot-air-balloon-cava-toast
+  de: segovia-ballonfahrt-sonnenaufgang-cava
+  fr: segovie-montgolfiere-lever-soleil-cava
+  it: segovia-mongolfiera-alba-cava
+  pt: segovia-balao-nascer-do-sol-cava
 duracion: "3 hours"
 duracionMinutos: 180
 precioDesde: 150

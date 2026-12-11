@@ -5,6 +5,11 @@ ciudad: menorca
 descripcion: "Excursión de 3 horas en kayak por la costa norte de Menorca con esnórquel en la reserva marina y baño en s'Arenalet. Desde 40 €."
 slugs:
   es: menorca-kayak-esnorquel-reserva-marina-norte
+  en: menorca-kayak-snorkel-northern-marine-reserve
+  de: menorca-kajak-schnorcheln-meeresreservat-norden
+  fr: minorque-kayak-snorkeling-reserve-marine-nord
+  it: minorca-kayak-snorkeling-riserva-marina-nord
+  pt: menorca-caiaque-snorkel-reserva-marinha-norte
 duracion: "3 horas"
 duracionMinutos: 180
 precioDesde: 40

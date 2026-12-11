@@ -6,6 +6,10 @@ descripcion: "Four-hour private boat tour from Port d'Addaia to beaches, coves a
 slugs:
   es: menorca-barco-privado-costa-norte-addaia
   en: menorca-private-boat-north-coast-addaia
+  de: menorca-privates-boot-nordkueste-addaia
+  fr: minorque-bateau-prive-cote-nord-addaia
+  it: minorca-barca-privata-costa-nord-addaia
+  pt: menorca-barco-privado-costa-norte-addaia
 duracion: "4 hours"
 duracionMinutos: 240
 precioDesde: 380

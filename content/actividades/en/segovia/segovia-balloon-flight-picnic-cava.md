@@ -6,6 +6,10 @@ descripcion: "Hot-air balloon flight over Segovia with EoloFly, with a picnic an
 slugs:
   es: segovia-globo-picnic-cava
   en: segovia-balloon-flight-picnic-cava
+  de: segovia-ballonfahrt-picknick-cava
+  fr: segovie-montgolfiere-pique-nique-cava
+  it: segovia-mongolfiera-picnic-cava
+  pt: segovia-balao-piquenique-cava
 duracion: "3 hours"
 duracionMinutos: 180
 precioDesde: 205

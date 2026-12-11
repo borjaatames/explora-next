@@ -6,6 +6,10 @@ descripcion: "Salida de 2 horas en barco con Blue Dive para hacer esnórquel en 
 slugs:
   es: menorca-safari-esnorquel-barco
   en: menorca-snorkel-safari-boat
+  de: menorca-schnorchelsafari-boot
+  fr: minorque-safari-snorkeling-bateau
+  it: minorca-safari-snorkeling-barca
+  pt: menorca-safari-snorkel-barco
 duracion: "2 horas"
 duracionMinutos: 120
 precioDesde: 48

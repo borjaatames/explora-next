@@ -6,6 +6,7 @@ descripcion: "Escursione in barca di 7 ore da Ciutadella verso cale come Son Sau
 slugs:
   es: menorca-barco-dia-completo-paella-calas-sur
   en: menorca-full-day-boat-trip-paella-south-coves
+  de: menorca-ganztags-bootsausflug-suedbuchten-paella
   fr: minorque-bateau-journee-paella-criques-sud
   it: minorca-barca-giornata-paella-cale-sud
   pt: menorca-barco-dia-inteiro-paella-enseadas-sul

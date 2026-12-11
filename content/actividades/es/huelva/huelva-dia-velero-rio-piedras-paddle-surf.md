@@ -5,6 +5,11 @@ ciudad: huelva
 descripcion: "Día de 6 horas en velero por el río Piedras, con paradas para nadar, paddle surf y refrigerios."
 slugs:
   es: huelva-dia-velero-rio-piedras-paddle-surf
+  en: huelva-sailboat-day-piedras-river-paddleboard
+  de: huelva-segeltag-fluss-piedras-paddleboard
+  fr: huelva-journee-voilier-riviere-piedras-paddle
+  it: huelva-giornata-barca-a-vela-fiume-piedras-paddle
+  pt: huelva-dia-veleiro-rio-piedras-paddle
 duracion: "6 horas"
 duracionMinutos: 360
 precioDesde: 99

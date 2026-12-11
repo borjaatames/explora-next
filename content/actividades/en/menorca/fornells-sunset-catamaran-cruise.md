@@ -6,6 +6,10 @@ descripcion: "Two-hour sunset catamaran trip from Fornells with refreshments and
 slugs:
   es: fornells-catamaran-atardecer
   en: fornells-sunset-catamaran-cruise
+  de: fornells-katamaran-sonnenuntergang
+  fr: fornells-catamaran-coucher-de-soleil
+  it: fornells-catamarano-tramonto
+  pt: fornells-catamara-por-do-sol
 duracion: "2 hours"
 duracionMinutos: 120
 precioDesde: 72

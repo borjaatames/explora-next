@@ -6,6 +6,10 @@ descripcion: "Salida de 3 horas en velero desde Carboneras por cuevas y playas d
 slugs:
   es: carboneras-velero-cuevas-cabo-de-gata-los-muertos
   en: carboneras-sailing-tour-cabo-de-gata-caves
+  de: carboneras-segeltoern-hoehlen-cabo-de-gata-los-muertos
+  fr: carboneras-voilier-grottes-cabo-de-gata-los-muertos
+  it: carboneras-barca-a-vela-grotte-cabo-de-gata-los-muertos
+  pt: carboneras-veleiro-grutas-cabo-de-gata-los-muertos
 duracion: "3 horas"
 duracionMinutos: 180
 precioDesde: 75

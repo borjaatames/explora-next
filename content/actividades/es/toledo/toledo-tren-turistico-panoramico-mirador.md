@@ -6,6 +6,10 @@ descripcion: "Paseo de 45 minutos en el tren turístico de Toledo alrededor de l
 slugs:
   es: toledo-tren-turistico-panoramico-mirador
   en: toledo-panoramic-tourist-train-viewpoint
+  de: toledo-panorama-touristenzug-aussichtspunkt
+  fr: tolede-train-touristique-panoramique-mirador
+  it: toledo-trenino-turistico-panoramico-belvedere
+  pt: toledo-comboio-turistico-panoramico-miradouro
 duracion: "45 minutos"
 duracionMinutos: 45
 precioDesde: 11.5

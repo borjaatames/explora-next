@@ -5,6 +5,11 @@ ciudad: almeria
 descripcion: "Salida de 2 horas en barco desde Garrucha por la costa de Mojácar, Garrucha y Vera, con guía. 5/5."
 slugs:
   es: garrucha-tour-barco-mojacar-vera
+  en: garrucha-guided-boat-tour-mojacar-vera
+  de: garrucha-bootstour-mojacar-vera
+  fr: garrucha-tour-bateau-mojacar-vera
+  it: garrucha-giro-barca-mojacar-vera
+  pt: garrucha-passeio-barco-mojacar-vera
 duracion: "2 horas"
 duracionMinutos: 120
 precioDesde: 70

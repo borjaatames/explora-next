@@ -6,6 +6,10 @@ descripcion: "A 3.5-hour canoe trip down the Nalón river near Oviedo, with calm
 slugs:
   es: oviedo-descenso-canoa-rio-nalon
   en: oviedo-canoe-descent-nalon-river
+  de: oviedo-kanufahrt-fluss-nalon
+  fr: oviedo-descente-canoe-riviere-nalon
+  it: oviedo-discesa-canoa-fiume-nalon
+  pt: oviedo-descida-canoa-rio-nalon
 duracion: "3.5 hours"
 duracionMinutos: 210
 precioDesde: 45

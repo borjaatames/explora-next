@@ -6,6 +6,7 @@ descripcion: "Cruzeiro de 3 horas desde Fornells num barco rápido e estável po
 slugs:
   es: fornells-barco-3-horas-costa-norte-menorca
   en: fornells-3-hour-boat-tour-menorca-coast
+  de: fornells-bootstour-3-stunden-kueste-menorca
   fr: fornells-bateau-3-heures-cote-minorque
   it: fornells-barca-3-ore-costa-minorca
   pt: fornells-barco-3-horas-costa-menorca

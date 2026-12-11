@@ -5,6 +5,11 @@ ciudad: segovia
 descripcion: "Vuelo en globo aerostático sobre Segovia y sus alrededores con Aerotours, con opción de traslado desde Madrid. 4,9/5 en GetYourGuide."
 slugs:
   es: segovia-paseo-globo-traslado-madrid
+  en: segovia-hot-air-balloon-optional-transfer-madrid
+  de: segovia-ballonfahrt-transfer-madrid
+  fr: segovie-montgolfiere-transfert-madrid
+  it: segovia-mongolfiera-trasferimento-madrid
+  pt: segovia-balao-transfer-madrid
 duracion: "3 horas"
 duracionMinutos: 180
 precioDesde: 205

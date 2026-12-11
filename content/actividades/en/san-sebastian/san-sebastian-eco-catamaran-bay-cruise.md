@@ -6,6 +6,10 @@ descripcion: "Forty-minute ride on a hybrid catamaran around La Concha bay, with
 slugs:
   es: san-sebastian-catamaran-ecologico-bahia
   en: san-sebastian-eco-catamaran-bay-cruise
+  de: san-sebastian-oeko-katamaran-bucht
+  fr: saint-sebastien-catamaran-ecologique-baie
+  it: san-sebastian-catamarano-ecologico-baia
+  pt: san-sebastian-catamara-ecologico-baia
 duracion: "40 minutes"
 duracionMinutos: 40
 precioDesde: 14

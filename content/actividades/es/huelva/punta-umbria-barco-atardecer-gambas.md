@@ -5,6 +5,11 @@ ciudad: huelva
 descripcion: "Paseo de hora y media en barco por la ría al atardecer, con las marismas del Odiel y gambas blancas de Huelva con vino."
 slugs:
   es: punta-umbria-barco-atardecer-gambas
+  en: punta-umbria-sunset-boat-trip-prawns
+  de: punta-umbria-bootsfahrt-sonnenuntergang-garnelen
+  fr: punta-umbria-bateau-coucher-soleil-crevettes
+  it: punta-umbria-barca-tramonto-gamberi
+  pt: punta-umbria-barco-por-do-sol-camaroes
 duracion: "1,5 horas"
 duracionMinutos: 90
 precioDesde: 30

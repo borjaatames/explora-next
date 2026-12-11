@@ -6,6 +6,7 @@ descripcion: "Three-and-a-half-hour guided kayak trip from Cala en Porter into s
 slugs:
   es: cala-en-porter-kayak-cuevas-esnorquel-gopro
   en: cala-en-porter-kayak-caves-snorkel-gopro
+  de: cala-en-porter-kajak-hoehlen-schnorcheln-gopro
   fr: cala-en-porter-kayak-grottes-snorkeling-gopro
   it: cala-en-porter-kayak-grotte-snorkeling-gopro
   pt: cala-en-porter-caiaque-grutas-snorkel-gopro

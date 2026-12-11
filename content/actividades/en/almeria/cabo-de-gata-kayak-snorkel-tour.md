@@ -6,6 +6,10 @@ descripcion: "Three-hour guided kayak trip with snorkelling stops in Cabo de Gat
 slugs:
   es: cabo-de-gata-kayak-esnorquel
   en: cabo-de-gata-kayak-snorkel-tour
+  de: cabo-de-gata-kajak-schnorcheln-naturpark
+  fr: cabo-de-gata-kayak-snorkeling-parc-naturel
+  it: cabo-de-gata-kayak-snorkeling-parco-naturale
+  pt: cabo-de-gata-caiaque-snorkel-parque-natural
 duracion: "3 hours"
 duracionMinutos: 180
 precioDesde: 45

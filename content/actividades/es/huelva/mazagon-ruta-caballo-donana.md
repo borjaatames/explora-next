@@ -5,6 +5,11 @@ ciudad: huelva
 descripcion: "Paseo de 2 horas a caballo por la costa y las dunas del espacio natural de Doñana desde Mazagón. 5/5."
 slugs:
   es: mazagon-ruta-caballo-donana
+  en: mazagon-full-horse-ride-donana
+  de: mazagon-ausritt-donana
+  fr: mazagon-balade-cheval-donana
+  it: mazagon-passeggiata-cavallo-donana
+  pt: mazagon-passeio-cavalo-donana
 duracion: "2 horas"
 duracionMinutos: 120
 precioDesde: 40

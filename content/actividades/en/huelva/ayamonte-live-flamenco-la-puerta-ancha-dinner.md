@@ -6,6 +6,10 @@ descripcion: "Live flamenco show in Ayamonte followed by an Andalusian dinner (s
 slugs:
   es: ayamonte-flamenco-tablao-la-puerta-ancha-cena
   en: ayamonte-live-flamenco-la-puerta-ancha-dinner
+  de: ayamonte-flamenco-tablao-la-puerta-ancha-abendessen
+  fr: ayamonte-flamenco-tablao-la-puerta-ancha-diner
+  it: ayamonte-flamenco-tablao-la-puerta-ancha-cena
+  pt: ayamonte-flamenco-tablao-la-puerta-ancha-jantar
 duracion: "2 hours"
 duracionMinutos: 120
 precioDesde: 55

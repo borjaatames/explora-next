@@ -5,6 +5,11 @@ ciudad: almeria
 descripcion: "Paseo guiado de 2 horas a caballo, a paso tranquilo, por el desierto de Tabernas desde el Rancho Malcaminos. 4,9/5 con más de 500 opiniones."
 slugs:
   es: desierto-tabernas-paseo-a-caballo
+  en: tabernas-desert-horse-riding
+  de: tabernas-wueste-ausritt
+  fr: desert-de-tabernas-balade-a-cheval
+  it: deserto-di-tabernas-passeggiata-a-cavallo
+  pt: deserto-de-tabernas-passeio-a-cavalo
 duracion: "2 horas"
 duracionMinutos: 120
 precioDesde: 45

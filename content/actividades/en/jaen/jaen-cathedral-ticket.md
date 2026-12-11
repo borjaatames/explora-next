@@ -6,6 +6,10 @@ descripcion: "Entry ticket to Jaén's Cathedral of the Assumption, a gem of Anda
 slugs:
   es: jaen-entrada-catedral
   en: jaen-cathedral-ticket
+  de: jaen-ticket-kathedrale
+  fr: jaen-billet-cathedrale
+  it: jaen-biglietto-cattedrale
+  pt: jaen-bilhete-catedral
 duracion: "2 hours"
 duracionMinutos: 120
 precioDesde: 10

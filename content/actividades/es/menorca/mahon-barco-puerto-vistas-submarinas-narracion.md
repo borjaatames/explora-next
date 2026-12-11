@@ -5,6 +5,11 @@ ciudad: menorca
 descripcion: "Paseo de una hora en catamarán por el puerto de Mahón con explicaciones sobre su historia y visión submarina. Desde 18 € y casi 900 opiniones."
 slugs:
   es: mahon-barco-puerto-vistas-submarinas-narracion
+  en: mahon-harbour-boat-trip-underwater-viewing
+  de: mahon-hafenrundfahrt-unterwassersicht
+  fr: mahon-tour-bateau-port-vision-sous-marine
+  it: mahon-giro-barca-porto-visione-subacquea
+  pt: mahon-passeio-barco-porto-visao-subaquatica
 duracion: "1 hora"
 duracionMinutos: 60
 precioDesde: 18

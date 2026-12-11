@@ -6,6 +6,10 @@ descripcion: "Paseo en barco de 3,5 a 7 horas desde Ciutadella a Macarella, Maca
 slugs:
   es: menorca-barco-calas-sur-paella-opcional-ciutadella
   en: menorca-boat-trip-south-coves-optional-paella
+  de: menorca-bootsausflug-suedbuchten-paella-optional
+  fr: minorque-bateau-criques-sud-paella-option
+  it: minorca-barca-calette-sud-paella-opzionale
+  pt: menorca-barco-enseadas-sul-paella-opcional
 duracion: "3,5 horas"
 duracionMinutos: 210
 precioDesde: 40

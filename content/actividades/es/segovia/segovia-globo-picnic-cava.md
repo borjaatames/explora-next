@@ -6,6 +6,10 @@ descripcion: "Vuelo en globo aerostático sobre Segovia con EoloFly, con pícnic
 slugs:
   es: segovia-globo-picnic-cava
   en: segovia-balloon-flight-picnic-cava
+  de: segovia-ballonfahrt-picknick-cava
+  fr: segovie-montgolfiere-pique-nique-cava
+  it: segovia-mongolfiera-picnic-cava
+  pt: segovia-balao-piquenique-cava
 duracion: "3 horas"
 duracionMinutos: 180
 precioDesde: 205

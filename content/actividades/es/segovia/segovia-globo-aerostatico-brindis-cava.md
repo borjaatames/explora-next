@@ -6,6 +6,10 @@ descripcion: "Vuelo en globo aerostático de unas 3 horas en total sobre Segovia
 slugs:
   es: segovia-globo-aerostatico-brindis-cava
   en: segovia-hot-air-balloon-cava-toast
+  de: segovia-ballonfahrt-sonnenaufgang-cava
+  fr: segovie-montgolfiere-lever-soleil-cava
+  it: segovia-mongolfiera-alba-cava
+  pt: segovia-balao-nascer-do-sol-cava
 duracion: "3 horas"
 duracionMinutos: 180
 precioDesde: 150

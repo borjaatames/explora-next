@@ -6,6 +6,10 @@ descripcion: "Salida de 3,5 horas en barco tradicional por 10 playas vírgenes d
 slugs:
   es: menorca-barco-tradicional-10-playas-sur
   en: menorca-traditional-boat-10-south-beaches
+  de: menorca-traditionelles-boot-10-suedstraende
+  fr: minorque-bateau-traditionnel-10-plages-sud
+  it: minorca-barca-tradizionale-10-spiagge-sud
+  pt: menorca-barco-tradicional-10-praias-sul
 duracion: "3,5 horas"
 duracionMinutos: 210
 precioDesde: 110

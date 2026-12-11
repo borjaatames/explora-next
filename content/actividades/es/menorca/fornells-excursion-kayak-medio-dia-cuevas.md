@@ -5,6 +5,11 @@ ciudad: menorca
 descripcion: "Excursión de 3 horas en kayak desde Fornells a cuevas y grutas a las que solo se llega por mar. Desde 35 €."
 slugs:
   es: fornells-excursion-kayak-medio-dia-cuevas
+  en: fornells-half-day-kayak-trip-caves
+  de: fornells-kajaktour-halbtags-hoehlen
+  fr: fornells-kayak-demi-journee-grottes
+  it: fornells-kayak-mezza-giornata-grotte
+  pt: fornells-caiaque-meio-dia-grutas
 duracion: "3 horas"
 duracionMinutos: 180
 precioDesde: 35

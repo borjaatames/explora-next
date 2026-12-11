@@ -6,6 +6,10 @@ descripcion: "Two-hour boat trip with Blue Dive to snorkel spots in Menorca only
 slugs:
   es: menorca-safari-esnorquel-barco
   en: menorca-snorkel-safari-boat
+  de: menorca-schnorchelsafari-boot
+  fr: minorque-safari-snorkeling-bateau
+  it: minorca-safari-snorkeling-barca
+  pt: menorca-safari-snorkel-barco
 duracion: "2 hours"
 duracionMinutos: 120
 precioDesde: 48

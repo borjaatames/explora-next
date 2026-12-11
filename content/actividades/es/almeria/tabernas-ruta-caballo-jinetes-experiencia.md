@@ -5,6 +5,11 @@ ciudad: almeria
 descripcion: "Ruta guiada de 3 horas a caballo por el desierto de Tabernas, pensada para jinetes con experiencia demostrada. 4,9/5."
 slugs:
   es: tabernas-ruta-caballo-jinetes-experiencia
+  en: tabernas-horse-ride-experienced-riders
+  de: tabernas-ausritt-erfahrene-reiter
+  fr: tabernas-balade-cheval-cavaliers-confirmes
+  it: tabernas-passeggiata-cavallo-cavalieri-esperti
+  pt: tabernas-passeio-cavalo-cavaleiros-experientes
 duracion: "3 horas"
 duracionMinutos: 180
 precioDesde: 80

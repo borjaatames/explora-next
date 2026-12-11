@@ -6,6 +6,7 @@ descripcion: "Ruta guiada de 3,5 horas en kayak desde Cala en Porter para entrar
 slugs:
   es: cala-en-porter-kayak-cuevas-esnorquel-gopro
   en: cala-en-porter-kayak-caves-snorkel-gopro
+  de: cala-en-porter-kajak-hoehlen-schnorcheln-gopro
   fr: cala-en-porter-kayak-grottes-snorkeling-gopro
   it: cala-en-porter-kayak-grotte-snorkeling-gopro
   pt: cala-en-porter-caiaque-grutas-snorkel-gopro

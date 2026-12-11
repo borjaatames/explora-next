@@ -6,6 +6,10 @@ descripcion: "One-hour sunset cruise on a hybrid catamaran around La Concha bay,
 slugs:
   es: san-sebastian-atardecer-catamaran-la-concha
   en: san-sebastian-sunset-catamaran-la-concha
+  de: san-sebastian-katamaran-sonnenuntergang-la-concha
+  fr: saint-sebastien-catamaran-coucher-soleil-la-concha
+  it: san-sebastian-catamarano-tramonto-la-concha
+  pt: san-sebastian-catamara-por-do-sol-la-concha
 duracion: "1 hour"
 duracionMinutos: 60
 precioDesde: 20

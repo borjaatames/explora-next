@@ -6,6 +6,10 @@ descripcion: "Paseo de 40 minutos en catamarán híbrido por la bahía de La Con
 slugs:
   es: san-sebastian-catamaran-ecologico-bahia
   en: san-sebastian-eco-catamaran-bay-cruise
+  de: san-sebastian-oeko-katamaran-bucht
+  fr: saint-sebastien-catamaran-ecologique-baie
+  it: san-sebastian-catamarano-ecologico-baia
+  pt: san-sebastian-catamara-ecologico-baia
 duracion: "40 minutos"
 duracionMinutos: 40
 precioDesde: 14

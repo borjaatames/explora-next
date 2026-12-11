@@ -6,6 +6,10 @@ descripcion: "Private boat trip from the Real Club Marítimo along the Huelva es
 slugs:
   es: huelva-paseo-barco-ria-marismas-odiel
   en: huelva-private-boat-trip-estuary-odiel-marshes
+  de: huelva-private-bootsfahrt-ria-odiel-marschen
+  fr: huelva-bateau-prive-ria-marais-odiel
+  it: huelva-barca-privata-ria-paludi-odiel
+  pt: huelva-barco-privado-ria-sapais-odiel
 duracion: "8 hours"
 duracionMinutos: 480
 precioDesde: 480

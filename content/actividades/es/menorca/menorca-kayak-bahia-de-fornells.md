@@ -5,6 +5,11 @@ ciudad: menorca
 descripcion: "Salida de 2 a 4 horas en kayak por las aguas tranquilas de la bahía de Fornells, con pequeñas playas y rincones solo accesibles desde el mar. Desde 20 €."
 slugs:
   es: menorca-kayak-bahia-de-fornells
+  en: menorca-kayak-fornells-bay
+  de: menorca-kajak-bucht-fornells
+  fr: minorque-kayak-baie-de-fornells
+  it: minorca-kayak-baia-di-fornells
+  pt: menorca-caiaque-baia-de-fornells
 duracion: "2 horas"
 duracionMinutos: 120
 precioDesde: 20

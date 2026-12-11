@@ -6,6 +6,10 @@ descripcion: "Salida de 2 horas en catamarán al atardecer desde Fornells, con r
 slugs:
   es: fornells-catamaran-atardecer
   en: fornells-sunset-catamaran-cruise
+  de: fornells-katamaran-sonnenuntergang
+  fr: fornells-catamaran-coucher-de-soleil
+  it: fornells-catamarano-tramonto
+  pt: fornells-catamara-por-do-sol
 duracion: "2 horas"
 duracionMinutos: 120
 precioDesde: 72

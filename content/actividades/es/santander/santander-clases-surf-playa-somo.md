@@ -5,6 +5,11 @@ ciudad: santander
 descripcion: "Clase de surf de 2 horas en la playa de Somo, frente a Santander, con profesores cualificados y nivel a elegir. Desde 35 € y 4,7/5."
 slugs:
   es: santander-clases-surf-playa-somo
+  en: santander-surf-lessons-somo-beach
+  de: santander-surfkurs-strand-somo
+  fr: santander-cours-surf-plage-somo
+  it: santander-lezioni-surf-spiaggia-somo
+  pt: santander-aulas-surf-praia-somo
 duracion: "2 horas"
 duracionMinutos: 120
 precioDesde: 35

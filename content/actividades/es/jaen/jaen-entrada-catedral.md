@@ -6,6 +6,10 @@ descripcion: "Entrada a la Catedral de la Asunción de Jaén, joya del Renacimie
 slugs:
   es: jaen-entrada-catedral
   en: jaen-cathedral-ticket
+  de: jaen-ticket-kathedrale
+  fr: jaen-billet-cathedrale
+  it: jaen-biglietto-cattedrale
+  pt: jaen-bilhete-catedral
 duracion: "2 horas"
 duracionMinutos: 120
 precioDesde: 10

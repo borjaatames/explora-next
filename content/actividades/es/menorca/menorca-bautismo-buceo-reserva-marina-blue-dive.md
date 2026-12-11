@@ -5,6 +5,11 @@ ciudad: menorca
 descripcion: "Inmersión de iniciación de 2,5 horas con Blue Dive en la reserva marina del norte de Menorca: clase con monitor y buceo desde Addaia. 4,7/5."
 slugs:
   es: menorca-bautismo-buceo-reserva-marina-blue-dive
+  en: menorca-try-scuba-diving-marine-reserve-blue-dive
+  de: menorca-schnuppertauchen-meeresreservat-blue-dive
+  fr: minorque-bapteme-plongee-reserve-marine-blue-dive
+  it: minorca-battesimo-subacqueo-riserva-marina-blue-dive
+  pt: menorca-batismo-mergulho-reserva-marinha-blue-dive
 duracion: "2,5 horas"
 duracionMinutos: 150
 precioDesde: 95

@@ -5,6 +5,11 @@ ciudad: huelva
 descripcion: "Paseo de 2 horas a caballo al atardecer por la costa de Doñana desde Mazagón, con la puesta de sol desde la playa."
 slugs:
   es: mazagon-paseo-caballo-atardecer-donana
+  en: mazagon-sunset-horse-ride-donana
+  de: mazagon-ausritt-sonnenuntergang-donana
+  fr: mazagon-balade-cheval-coucher-soleil-donana
+  it: mazagon-passeggiata-cavallo-tramonto-donana
+  pt: mazagon-passeio-cavalo-por-do-sol-donana
 duracion: "2 horas"
 duracionMinutos: 120
 precioDesde: 40

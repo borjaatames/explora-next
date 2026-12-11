@@ -6,6 +6,10 @@ descripcion: "A 45-minute ride on Toledo's tourist train around the city, with a
 slugs:
   es: toledo-tren-turistico-panoramico-mirador
   en: toledo-panoramic-tourist-train-viewpoint
+  de: toledo-panorama-touristenzug-aussichtspunkt
+  fr: tolede-train-touristique-panoramique-mirador
+  it: toledo-trenino-turistico-panoramico-belvedere
+  pt: toledo-comboio-turistico-panoramico-miradouro
 duracion: "45 minutes"
 duracionMinutos: 45
 precioDesde: 11.5

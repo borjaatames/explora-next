@@ -6,6 +6,10 @@ descripcion: "A 3.5 to 7-hour boat trip from Ciutadella to Macarella, Macarellet
 slugs:
   es: menorca-barco-calas-sur-paella-opcional-ciutadella
   en: menorca-boat-trip-south-coves-optional-paella
+  de: menorca-bootsausflug-suedbuchten-paella-optional
+  fr: minorque-bateau-criques-sud-paella-option
+  it: minorca-barca-calette-sud-paella-opzionale
+  pt: menorca-barco-enseadas-sul-paella-opcional
 duracion: "3.5 hours"
 duracionMinutos: 210
 precioDesde: 40

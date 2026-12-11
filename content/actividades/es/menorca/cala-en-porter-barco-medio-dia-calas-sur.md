@@ -5,7 +5,12 @@ ciudad: menorca
 descripcion: "Salida compartida de unas 3,5 horas en barco desde Cala en Porter hasta Cala Turqueta, recorriendo la costa sur de Menorca sin tráfico ni aparcamientos. 4,8/5."
 slugs:
   es: cala-en-porter-barco-medio-dia-calas-sur
-duracion: "3,7 horas"
+  en: cala-en-porter-half-day-boat-trip-south-coves-turqueta
+  de: cala-en-porter-bootsausflug-halbtags-suedbuchten-turqueta
+  fr: cala-en-porter-bateau-demi-journee-criques-sud-turqueta
+  it: cala-en-porter-barca-mezza-giornata-calette-sud-turqueta
+  pt: cala-en-porter-barco-meio-dia-enseadas-sul-turqueta
+duracion: "220 minutos"
 duracionMinutos: 220
 precioDesde: 85
 moneda: EUR

@@ -6,7 +6,10 @@ descripcion: "Entrada combinada con audiogu√≠a a la Catedral-fortaleza de Almer√
 slugs:
   es: almeria-entrada-catedral-convento-las-puras
   en: almeria-cathedral-las-puras-convent-ticket
+  de: almeria-ticket-kathedrale-kloster-las-puras
   fr: almeria-billet-cathedrale-couvent-las-puras
+  it: almeria-biglietto-cattedrale-convento-las-puras
+  pt: almeria-bilhete-catedral-convento-las-puras
 duracion: "1,5 horas"
 duracionMinutos: 90
 precioDesde: 12

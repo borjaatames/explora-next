@@ -9,6 +9,7 @@ slugs:
   de: hafen-mahon-1-stunde-bootsfahrt-unterwassersicht
   fr: port-de-mahon-croisiere-1-heure-vision-sous-marine
   it: porto-di-mahon-crociera-1-ora-vista-sottomarina
+  pt: porto-de-mahon-cruzeiro-1-hora-visao-subaquatica
 duracion: "1 ora"
 duracionMinutos: 60
 precioDesde: 18

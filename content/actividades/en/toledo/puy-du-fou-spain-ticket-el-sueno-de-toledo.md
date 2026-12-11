@@ -6,6 +6,10 @@ descripcion: "Combined ticket for the Puy du Fou Spain park near Toledo and its 
 slugs:
   es: puy-du-fou-espana-entrada-sueno-de-toledo
   en: puy-du-fou-spain-ticket-el-sueno-de-toledo
+  de: puy-du-fou-spanien-park-und-el-sueno-de-toledo
+  fr: puy-du-fou-espagne-parc-et-el-sueno-de-toledo
+  it: puy-du-fou-spagna-parco-e-el-sueno-de-toledo
+  pt: puy-du-fou-espanha-parque-e-el-sueno-de-toledo
 duracion: "2 hours"
 duracionMinutos: 120
 precioDesde: 68

@@ -6,6 +6,10 @@ descripcion: "A 3.5-hour boat trip from Punta Umbría to La Rábida, with entry 
 slugs:
   es: huelva-barco-muelle-de-las-carabelas
   en: huelva-boat-trip-caravels-wharf
+  de: huelva-bootsfahrt-muelle-de-las-carabelas
+  fr: huelva-bateau-muelle-de-las-carabelas
+  it: huelva-barca-muelle-de-las-carabelas
+  pt: huelva-barco-muelle-de-las-carabelas
 duracion: "3.5 hours"
 duracionMinutos: 210
 precioDesde: 45
