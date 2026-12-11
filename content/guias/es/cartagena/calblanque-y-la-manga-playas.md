@@ -22,6 +22,10 @@ keywords:
 slugs:
   es: calblanque-y-la-manga-playas
   en: calblanque-and-la-manga-beaches
+  de: calblanque-und-la-manga-straende
+  fr: calblanque-et-la-manga-plages
+  it: calblanque-e-la-manga-spiagge
+  pt: calblanque-e-la-manga-praias
 reservasArriba: true
 actividades:
   - cartagena-visita-privada-teatro-romano-muralla-punica

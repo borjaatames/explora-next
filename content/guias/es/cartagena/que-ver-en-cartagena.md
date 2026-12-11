@@ -22,6 +22,10 @@ keywords:
 slugs:
   es: que-ver-en-cartagena
   en: what-to-see-in-cartagena
+  de: cartagena-sehenswuerdigkeiten
+  fr: que-voir-a-carthagene
+  it: cosa-vedere-a-cartagena
+  pt: o-que-ver-em-cartagena
 reservasArriba: true
 actividades:
   - cartagena-visita-privada-teatro-romano-muralla-punica

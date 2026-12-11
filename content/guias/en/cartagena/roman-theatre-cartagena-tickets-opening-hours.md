@@ -22,6 +22,10 @@ keywords:
 slugs:
   es: teatro-romano-de-cartagena-entradas-horarios
   en: roman-theatre-cartagena-tickets-opening-hours
+  de: roemisches-theater-cartagena-tickets-oeffnungszeiten
+  fr: theatre-romain-de-carthagene-billets-horaires
+  it: teatro-romano-di-cartagena-biglietti-orari
+  pt: teatro-romano-de-cartagena-bilhetes-horarios
 reservasArriba: true
 actividades:
   - cartagena-visita-privada-teatro-romano-muralla-punica
