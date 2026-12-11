@@ -22,6 +22,10 @@ keywords:
 slugs:
   es: toledo-de-noche-que-hacer
   en: toledo-at-night-what-to-do
+  de: toledo-bei-nacht-was-tun
+  fr: tolede-la-nuit-que-faire
+  it: toledo-di-notte-cosa-fare
+  pt: toledo-a-noite-o-que-fazer
 reservasArriba: true
 actividades:
   - toledo-noche-magica-tour-nocturno

@@ -22,6 +22,10 @@ keywords:
 slugs:
   es: molinos-de-consuegra-como-visitar
   en: consuegra-windmills-how-to-visit
+  de: windmuehlen-von-consuegra-besuchen
+  fr: moulins-de-consuegra-comment-visiter
+  it: mulini-di-consuegra-come-visitarli
+  pt: moinhos-de-consuegra-como-visitar
 reservasArriba: true
 actividades:
   - desde-madrid-toledo-molinos-don-quijote

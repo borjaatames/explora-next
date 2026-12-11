@@ -22,6 +22,10 @@ keywords:
 slugs:
   es: puy-du-fou-espana-entradas-consejos
   en: puy-du-fou-spain-tickets-tips
+  de: puy-du-fou-spanien-tickets-tipps
+  fr: puy-du-fou-espagne-billets-conseils
+  it: puy-du-fou-spagna-biglietti-consigli
+  pt: puy-du-fou-espanha-bilhetes-dicas
 reservasArriba: true
 actividades:
   - puy-du-fou-espana-entrada-parque

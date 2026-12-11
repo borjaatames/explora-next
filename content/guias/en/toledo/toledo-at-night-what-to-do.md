@@ -22,6 +22,10 @@ keywords:
 slugs:
   es: toledo-de-noche-que-hacer
   en: toledo-at-night-what-to-do
+  de: toledo-bei-nacht-was-tun
+  fr: tolede-la-nuit-que-faire
+  it: toledo-di-notte-cosa-fare
+  pt: toledo-a-noite-o-que-fazer
 reservasArriba: true
 actividades:
   - toledo-noche-magica-tour-nocturno
@@ -85,7 +89,7 @@ The old town is safe, but it has slopes, steps and cobbles: wear comfortable sho
 - **The Wooden Man:** the automaton that, they say, Juanelo Turriano built to fetch his food.
 - **Bécquer:** he lived in Toledo and set several of his *Legends* here, such as *The Kiss* and *The Golden Bracelet*.
 
-A guide telling them on the exact spot changes the walk:
+A guide telling them on the exact spot changes the walk; most night tours run in Spanish.
 
 [actividad: toledo-noche-magica-tour-nocturno]
 
