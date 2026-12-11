@@ -166,6 +166,18 @@ export const GUIAS_DE_INDEXABLES: ReadonlySet<string> = new Set([
   "/de/guides/santander/comillas-sehenswuerdigkeiten",
   "/de/guides/santander/santander-sehenswuerdigkeiten",
   "/de/guides/santander/santillana-del-mar-und-altamira",
+  "/de/guides/almeria/almeria-sehenswuerdigkeiten",
+  "/de/guides/almeria/cabo-de-gata-straende-besuchen",
+  "/de/guides/almeria/tabernas-wueste-westernstaedte",
+  "/de/guides/zaragoza/aljaferia-palast-tickets-oeffnungszeiten",
+  "/de/guides/zaragoza/belchite-altes-dorf-besuchen",
+  "/de/guides/zaragoza/saragossa-sehenswuerdigkeiten",
+  "/de/guides/jaen/jaen-sehenswuerdigkeiten",
+  "/de/guides/jaen/sierra-de-cazorla-sehenswuerdigkeiten",
+  "/de/guides/jaen/ubeda-und-baeza-sehenswuerdigkeiten",
+  "/de/guides/logrono/calle-laurel-logrono-pinchos",
+  "/de/guides/logrono/logrono-sehenswuerdigkeiten",
+  "/de/guides/logrono/weingueter-logrono-haro",
 ]);
 
 /** `ruta` es un path absoluto del sitio, sin dominio (p. ej. `/de/guides/mallorca/x`). */
