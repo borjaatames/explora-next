@@ -6,3 +6,9 @@
 - faro-cavalleria.webp — "Far de Cavalleria - 00.jpg", Nicolas Vigier, CC0, Wikimedia Commons (recorte 1600×1200).
 - paddle-surf.webp — "Woman stand up paddle surfing.jpg", Bill Ebbesen, CC BY 3.0, Wikimedia Commons (recorte 1600×1200).
 - paddle-surf-puerto.webp — "Stand up paddle, Lac d'Esparron, Esparron-de-Verdon-8655.jpg", Raimond Spekking, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- wing-foil.webp — "Wingfoiling Sylt.png", Edbong, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- vela-ligera.webp — "Dinghy sailing at Colemere.jpg", Bugsybanana, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- vela-ligera-2.webp — "Dinghy sailing - geograph.org.uk - 6789509.jpg", Anthony O'Neil, CC BY-SA 2.0, Wikimedia Commons (recorte 1600×1200).
+- windsurf.webp — "Windsurfing Wing Foiling Rosses Point.jpg", Randusr836, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- velero-atardecer.webp — "Velero en atardecer.jpg", Rserron, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- veleros-amarrados.webp — "Veleros en el atardecer.JPG", Albina Rubiolo, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).

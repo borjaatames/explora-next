@@ -7,3 +7,6 @@
 - faro-cabo-de-gata.webp — "Panoramica del Cabo de Gata, Almeria (Almeria).jpg", Pablo Forcén Soler (Forcy), Public domain, Wikimedia Commons (recorte 1600×1200).
 - mojacar.webp — "Vista desde el faro de Cabo de Gata I.jpg", José Antonio JG, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
 - playa-de-los-muertos-mesa-roldan.webp — "Mojácar, en Almería (España).jpg", INDALOMANIA, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- cala-de-enmedio.webp — "Cala de Enmedio.jpg", Dgalan, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- cala-de-enmedio-acantilado.webp — "Cala enmedio 02.jpg", MdeVicente, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- cala-de-enmedio-playa.webp — "Cala enmedio 04.jpg", MdeVicente, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
