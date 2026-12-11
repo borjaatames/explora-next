@@ -22,6 +22,10 @@ keywords:
 slugs:
   es: que-ver-en-zaragoza
   en: what-to-see-in-zaragoza
+  de: saragossa-sehenswuerdigkeiten
+  fr: que-voir-a-saragosse
+  it: cosa-vedere-a-saragozza
+  pt: o-que-ver-em-saragoca
 reservasArriba: true
 actividades:
   - zaragoza-monumental-tour-guia-oficial

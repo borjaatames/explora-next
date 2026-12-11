@@ -22,6 +22,10 @@ keywords:
 slugs:
   es: belchite-pueblo-viejo-como-visitarlo
   en: belchite-old-town-how-to-visit
+  de: belchite-altes-dorf-besuchen
+  fr: belchite-vieux-village-comment-visiter
+  it: belchite-paese-vecchio-come-visitarlo
+  pt: belchite-povoacao-velha-como-visitar
 reservasArriba: true
 actividades:
   - zaragoza-tour-aceite-belchite

@@ -22,6 +22,10 @@ keywords:
 slugs:
   es: palacio-de-la-aljaferia-entradas-horarios
   en: aljaferia-palace-tickets-opening-hours
+  de: aljaferia-palast-tickets-oeffnungszeiten
+  fr: palais-de-l-aljaferia-billets-horaires
+  it: palazzo-dell-aljaferia-biglietti-orari
+  pt: palacio-da-aljaferia-bilhetes-horarios
 reservasArriba: true
 actividades:
   - zaragoza-aljaferia-entrada-visita-guiada
