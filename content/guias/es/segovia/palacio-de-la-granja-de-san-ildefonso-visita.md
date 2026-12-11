@@ -21,6 +21,7 @@ keywords:
   - "la granja segovia"
 slugs:
   es: palacio-de-la-granja-de-san-ildefonso-visita
+  en: royal-palace-la-granja-san-ildefonso-visit
 reservasArriba: true
 actividades:
   - palacio-real-la-granja-visita-guiada-con-entrada

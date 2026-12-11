@@ -21,6 +21,7 @@ keywords:
   - "parque de la naturaleza de cabárceno"
 slugs:
   es: parque-de-cabarceno-entradas-consejos
+  en: cabarceno-park-tickets-tips
 reservasArriba: true
 actividades:
   - entrada-parque-naturaleza-cabarceno

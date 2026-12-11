@@ -21,6 +21,7 @@ keywords:
   - "baños árabes jaén"
 slugs:
   es: que-ver-en-jaen
+  en: what-to-see-in-jaen
 reservasArriba: true
 actividades:
   - jaen-visita-guiada-catedral-entrada

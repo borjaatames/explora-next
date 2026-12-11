@@ -21,6 +21,7 @@ keywords:
   - "tapas almería"
 slugs:
   es: que-ver-en-almeria
+  en: what-to-see-in-almeria
 reservasArriba: true
 actividades:
   - almeria-alcazaba-visita-guiada

@@ -21,6 +21,7 @@ keywords:
   - "ruta de don quijote"
 slugs:
   es: molinos-de-consuegra-como-visitar
+  en: consuegra-windmills-how-to-visit
 reservasArriba: true
 actividades:
   - desde-madrid-toledo-molinos-don-quijote

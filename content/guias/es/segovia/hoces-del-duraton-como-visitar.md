@@ -21,6 +21,7 @@ keywords:
   - "hoces del duratón ruta"
 slugs:
   es: hoces-del-duraton-como-visitar
+  en: hoces-del-duraton-how-to-visit
 reservasArriba: true
 actividades:
   - pedraza-travesia-caballo-picnic-opcional

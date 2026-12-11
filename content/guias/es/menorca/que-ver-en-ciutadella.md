@@ -21,6 +21,7 @@ keywords:
   - "naveta des tudons"
 slugs:
   es: que-ver-en-ciutadella
+  en: what-to-see-in-ciutadella
 reservasArriba: true
 actividades:
   - menorca-barco-calas-sur-paella-opcional-ciutadella

@@ -21,6 +21,7 @@ keywords:
   - "playas cerca de cartagena"
 slugs:
   es: calblanque-y-la-manga-playas
+  en: calblanque-and-la-manga-beaches
 reservasArriba: true
 actividades:
   - cartagena-visita-privada-teatro-romano-muralla-punica

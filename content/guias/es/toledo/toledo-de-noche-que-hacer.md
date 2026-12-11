@@ -21,6 +21,7 @@ keywords:
   - "leyendas de toledo"
 slugs:
   es: toledo-de-noche-que-hacer
+  en: toledo-at-night-what-to-do
 reservasArriba: true
 actividades:
   - toledo-noche-magica-tour-nocturno

@@ -21,6 +21,7 @@ keywords:
   - "calle san juan logroño"
 slugs:
   es: calle-laurel-logrono-pinchos
+  en: calle-laurel-logrono-pinchos-guide
 reservasArriba: true
 actividades:
   - logrono-tour-pintxos-tapas-bebidas

@@ -21,6 +21,7 @@ keywords:
   - "sacra capilla del salvador"
 slugs:
   es: ubeda-y-baeza-que-ver
+  en: ubeda-and-baeza-what-to-see
 reservasArriba: true
 actividades:
   - jaen-excursion-dia-ubeda-baeza

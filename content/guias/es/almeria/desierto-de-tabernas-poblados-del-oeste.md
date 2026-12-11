@@ -21,6 +21,7 @@ keywords:
   - "qué ver en tabernas"
 slugs:
   es: desierto-de-tabernas-poblados-del-oeste
+  en: tabernas-desert-wild-west-film-sets
 reservasArriba: true
 actividades:
   - desierto-tabernas-ruta-4x4-guiada

@@ -21,6 +21,7 @@ keywords:
   - "comillas cantabria"
 slugs:
   es: que-ver-en-comillas
+  en: what-to-see-in-comillas
 reservasArriba: true
 actividades:
   - santander-comillas-modernismo-capricho-gaudi

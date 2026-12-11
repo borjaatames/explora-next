@@ -21,6 +21,7 @@ keywords:
   - "pueblos bonitos segovia"
 slugs:
   es: pedraza-que-ver
+  en: pedraza-what-to-see
 reservasArriba: true
 actividades:
   - pedraza-travesia-caballo-picnic-opcional

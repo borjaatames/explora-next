@@ -21,6 +21,7 @@ keywords:
   - "belchite desde zaragoza"
 slugs:
   es: belchite-pueblo-viejo-como-visitarlo
+  en: belchite-old-town-how-to-visit
 reservasArriba: true
 actividades:
   - zaragoza-tour-aceite-belchite

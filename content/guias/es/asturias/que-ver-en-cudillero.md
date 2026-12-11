@@ -21,6 +21,7 @@ keywords:
   - "playa del silencio"
 slugs:
   es: que-ver-en-cudillero
+  en: what-to-see-in-cudillero
 reservasArriba: true
 actividades:
   - desde-oviedo-luarca-cudillero-aviles

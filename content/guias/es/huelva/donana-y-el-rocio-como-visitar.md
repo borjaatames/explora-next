@@ -21,6 +21,7 @@ keywords:
   - "doñana 4x4"
 slugs:
   es: donana-y-el-rocio-como-visitar
+  en: donana-and-el-rocio-how-to-visit
 reservasArriba: true
 actividades:
   - el-rocio-tour-4x4-parque-nacional-donana

@@ -21,6 +21,7 @@ keywords:
   - "visitar teatro romano cartagena"
 slugs:
   es: teatro-romano-de-cartagena-entradas-horarios
+  en: roman-theatre-cartagena-tickets-opening-hours
 reservasArriba: true
 actividades:
   - cartagena-visita-privada-teatro-romano-muralla-punica

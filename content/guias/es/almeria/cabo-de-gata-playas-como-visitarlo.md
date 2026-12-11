@@ -21,6 +21,7 @@ keywords:
   - "qué ver en cabo de gata"
 slugs:
   es: cabo-de-gata-playas-como-visitarlo
+  en: cabo-de-gata-beaches-how-to-visit
 reservasArriba: true
 actividades:
   - cabo-de-gata-barco-5-playas-carboneras

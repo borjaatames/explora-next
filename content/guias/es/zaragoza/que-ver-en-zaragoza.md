@@ -21,6 +21,7 @@ keywords:
   - "zaragoza en dos días"
 slugs:
   es: que-ver-en-zaragoza
+  en: what-to-see-in-zaragoza
 reservasArriba: true
 actividades:
   - zaragoza-monumental-tour-guia-oficial

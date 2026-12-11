@@ -21,6 +21,7 @@ keywords:
   - "qué hacer en cartagena"
 slugs:
   es: que-ver-en-cartagena
+  en: what-to-see-in-cartagena
 reservasArriba: true
 actividades:
   - cartagena-visita-privada-teatro-romano-muralla-punica

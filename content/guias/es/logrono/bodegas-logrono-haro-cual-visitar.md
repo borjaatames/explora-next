@@ -21,6 +21,7 @@ keywords:
   - "enoturismo la rioja"
 slugs:
   es: bodegas-logrono-haro-cual-visitar
+  en: wineries-logrono-haro-which-to-visit
 reservasArriba: true
 actividades:
   - logrono-bodega-vina-ijalba-visita-cata-3-vinos

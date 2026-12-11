@@ -21,6 +21,7 @@ keywords:
   - "qué hacer en logroño"
 slugs:
   es: que-ver-en-logrono
+  en: what-to-see-in-logrono
 reservasArriba: true
 actividades:
   - logrono-monumental-tour-guia-oficial

@@ -21,6 +21,7 @@ keywords:
   - "puy du fou toledo"
 slugs:
   es: puy-du-fou-espana-entradas-consejos
+  en: puy-du-fou-spain-tickets-tips
 reservasArriba: true
 actividades:
   - puy-du-fou-espana-entrada-parque

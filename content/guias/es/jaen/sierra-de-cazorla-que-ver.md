@@ -21,6 +21,7 @@ keywords:
   - "cazorla en dos días"
 slugs:
   es: sierra-de-cazorla-que-ver
+  en: sierra-de-cazorla-what-to-see
 reservasArriba: true
 actividades:
   - cazorla-almazara-museo-cata-aove

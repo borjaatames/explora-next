@@ -21,6 +21,7 @@ keywords:
   - "carabelas de colón"
 slugs:
   es: muelle-de-las-carabelas-entradas-horarios
+  en: wharf-of-the-caravels-tickets-opening-hours
 reservasArriba: true
 actividades:
   - huelva-barco-muelle-de-las-carabelas

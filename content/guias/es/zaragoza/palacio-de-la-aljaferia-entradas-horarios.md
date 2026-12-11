@@ -21,6 +21,7 @@ keywords:
   - "visita guiada aljafería"
 slugs:
   es: palacio-de-la-aljaferia-entradas-horarios
+  en: aljaferia-palace-tickets-opening-hours
 reservasArriba: true
 actividades:
   - zaragoza-aljaferia-entrada-visita-guiada
