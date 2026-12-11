@@ -22,6 +22,10 @@ keywords:
 slugs:
   es: que-ver-en-ciutadella
   en: what-to-see-in-ciutadella
+  de: ciutadella-sehenswuerdigkeiten
+  fr: que-voir-a-ciutadella
+  it: cosa-vedere-a-ciutadella
+  pt: o-que-ver-em-ciutadella
 reservasArriba: true
 actividades:
   - menorca-barco-calas-sur-paella-opcional-ciutadella

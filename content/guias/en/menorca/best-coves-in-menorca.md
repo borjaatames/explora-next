@@ -22,6 +22,10 @@ keywords:
 slugs:
   es: mejores-calas-de-menorca
   en: best-coves-in-menorca
+  de: schoenste-buchten-menorca
+  fr: plus-belles-criques-de-minorque
+  it: migliori-cale-di-minorca
+  pt: melhores-calas-de-menorca
 reservasArriba: true
 actividades:
   - menorca-barco-calas-sur-paella-opcional-ciutadella

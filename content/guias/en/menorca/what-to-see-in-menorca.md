@@ -22,6 +22,10 @@ keywords:
 slugs:
   es: que-ver-en-menorca
   en: what-to-see-in-menorca
+  de: menorca-sehenswuerdigkeiten
+  fr: que-voir-a-minorque
+  it: cosa-vedere-a-minorca
+  pt: o-que-ver-em-menorca
 reservasArriba: true
 actividades:
   - menorca-barco-dia-completo-paella-calas-sur
