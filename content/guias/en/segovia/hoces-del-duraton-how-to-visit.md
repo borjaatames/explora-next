@@ -22,6 +22,10 @@ keywords:
 slugs:
   es: hoces-del-duraton-como-visitar
   en: hoces-del-duraton-how-to-visit
+  de: hoces-del-duraton-besuchen
+  fr: hoces-del-duraton-comment-visiter
+  it: hoces-del-duraton-come-visitarle
+  pt: hoces-del-duraton-como-visitar
 reservasArriba: true
 actividades:
   - pedraza-travesia-caballo-picnic-opcional

@@ -22,6 +22,10 @@ keywords:
 slugs:
   es: pedraza-que-ver
   en: pedraza-what-to-see
+  de: pedraza-sehenswuerdigkeiten
+  fr: pedraza-que-voir
+  it: pedraza-cosa-vedere
+  pt: pedraza-o-que-ver
 reservasArriba: true
 actividades:
   - pedraza-travesia-caballo-picnic-opcional
