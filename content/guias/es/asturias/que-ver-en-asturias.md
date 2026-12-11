@@ -22,6 +22,10 @@ keywords:
 slugs:
   es: que-ver-en-asturias
   en: what-to-see-in-asturias
+  de: asturien-sehenswuerdigkeiten
+  fr: que-voir-dans-les-asturies
+  it: cosa-vedere-nelle-asturie
+  pt: o-que-ver-nas-asturias
 reservasArriba: true
 actividades:
   - oviedo-tour-a-pie-centro-historico

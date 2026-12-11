@@ -22,6 +22,10 @@ keywords:
 slugs:
   es: que-ver-en-cudillero
   en: what-to-see-in-cudillero
+  de: cudillero-sehenswuerdigkeiten
+  fr: que-voir-a-cudillero
+  it: cosa-vedere-a-cudillero
+  pt: o-que-ver-em-cudillero
 reservasArriba: true
 actividades:
   - desde-oviedo-luarca-cudillero-aviles

@@ -22,6 +22,10 @@ keywords:
 slugs:
   es: playa-de-las-catedrales-como-visitar
   en: cathedrals-beach-how-to-visit
+  de: playa-de-las-catedrales-besuchen
+  fr: plage-des-cathedrales-comment-visiter
+  it: spiaggia-delle-cattedrali-come-visitarla
+  pt: praia-das-catedrais-como-visitar
 reservasArriba: true
 actividades:
   - asturias-excursion-playa-de-las-catedrales-ribadeo-tapia

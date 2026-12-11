@@ -22,6 +22,10 @@ keywords:
 slugs:
   es: lagos-de-covadonga-como-subir
   en: covadonga-lakes-how-to-get-there
+  de: covadonga-seen-anfahrt
+  fr: lacs-de-covadonga-comment-monter
+  it: laghi-di-covadonga-come-salire
+  pt: lagos-de-covadonga-como-subir
 reservasArriba: true
 actividades:
   - desde-oviedo-lagos-covadonga-cangas-de-onis-lastres
