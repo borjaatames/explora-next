@@ -22,6 +22,10 @@ keywords:
 slugs:
   es: pintxos-en-san-sebastian
   en: pintxos-in-san-sebastian
+  de: pintxos-in-san-sebastian
+  fr: pintxos-a-saint-sebastien
+  it: pintxos-a-san-sebastian
+  pt: pintxos-em-san-sebastian
 reservasArriba: true
 actividades:
   - san-sebastian-tour-pintxos-y-vinos

@@ -22,6 +22,10 @@ keywords:
 slugs:
   es: que-ver-en-san-sebastian
   en: what-to-see-in-san-sebastian
+  de: san-sebastian-sehenswuerdigkeiten
+  fr: que-voir-a-saint-sebastien
+  it: cosa-vedere-a-san-sebastian
+  pt: o-que-ver-em-san-sebastian
 reservasArriba: true
 actividades:
   - san-sebastian-tour-a-pie-imprescindibles

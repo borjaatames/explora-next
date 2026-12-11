@@ -22,6 +22,10 @@ keywords:
 slugs:
   es: excursiones-desde-san-sebastian
   en: day-trips-from-san-sebastian
+  de: ausfluege-ab-san-sebastian
+  fr: excursions-depuis-saint-sebastien
+  it: escursioni-da-san-sebastian
+  pt: excursoes-a-partir-de-san-sebastian
 reservasArriba: true
 actividades:
   - desde-san-sebastian-hondarribia-pasaia-tour
