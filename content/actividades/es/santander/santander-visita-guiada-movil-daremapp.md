@@ -81,6 +81,12 @@ galeria:
   alt: "Santander, parada de la visita con el móvil (6)"
 - src: "https://imgcdn.bokun.tools/795bf954-d7a7-47cb-9b88-1ff6891e701c.jpg"
   alt: "Santander, parada de la visita con el móvil (7)"
+- src: "/images/actividades/santander/pereda/pereda-w01.webp"
+  alt: "Paseo de Pereda, Santander"
+- src: "/images/actividades/santander/botin/botin-w00.webp"
+  alt: "Centro Botín, Santander"
+- src: "/images/actividades/santander/catedral/catedral-w00.webp"
+  alt: "Catedral de Santander"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

@@ -76,6 +76,14 @@ galeria:
   alt: "Centro Botín in Santander (5)"
 - src: "https://imgcdn.bokun.tools/bd8f370b-24d1-44aa-a4a2-c95915a6d712"
   alt: "Centro Botín in Santander (6)"
+- src: "/images/actividades/santander/botin/botin-w00.webp"
+  alt: "Centro Botín, Santander"
+- src: "/images/actividades/santander/pereda/pereda-w01.webp"
+  alt: "Paseo de Pereda, Santander"
+- src: "/images/actividades/santander/bahia/bahia-pe-36884610.webp"
+  alt: "Bay of Santander"
+- src: "/images/actividades/santander/botin/botin-w01.webp"
+  alt: "Centro Botín, Santander"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

@@ -56,6 +56,25 @@ keywords:
 - "toledo de noche"
 imagen: "/images/actividades/toledo/bisagra/puerta-vieja-bisagra.webp"
 imagenAlt: "Puerta Vieja de Bisagra y murallas de Toledo"
+galeria:
+- src: "/images/actividades/toledo/noche/noche-w00.webp"
+  alt: "Toledo de noche"
+- src: "/images/actividades/toledo/noche/noche-w01.webp"
+  alt: "Toledo de noche"
+- src: "/images/actividades/toledo/noche/noche-w04.webp"
+  alt: "Toledo de noche"
+- src: "/images/actividades/toledo/noche/noche-w02.webp"
+  alt: "Toledo de noche"
+- src: "/images/actividades/toledo/noche/noche-pe-18218761.webp"
+  alt: "Toledo de noche"
+- src: "/images/actividades/toledo/noche/noche-pe-2703137.webp"
+  alt: "Toledo de noche"
+- src: "/images/actividades/toledo/noche/noche-pi-4793689.webp"
+  alt: "Toledo de noche"
+- src: "/images/actividades/toledo/noche/noche-pi-4794263.webp"
+  alt: "Toledo de noche"
+- src: "/images/actividades/toledo/noche/noche-pi-527818.webp"
+  alt: "Toledo de noche"
 ratingProveedor: 4.5
 numeroOpiniones: 171
 atraccionesRelacionadas:

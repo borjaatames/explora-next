@@ -64,6 +64,20 @@ imagenAlt: "Brücke von Murillo über den Gállego"
 galeria:
 - src: "/images/actividades/zaragoza/rio-gallego/salto-puente.webp"
   alt: "Sprung von einer Brücke mit Gurt"
+- src: "/images/actividades/zaragoza/rafting/rafting-pe-11183384.webp"
+  alt: "Wildwasser-Rafting"
+- src: "/images/actividades/zaragoza/riglos/riglos-w02.webp"
+  alt: "Mallos de Riglos"
+- src: "/images/actividades/zaragoza/rafting/rafting-pe-26098594.webp"
+  alt: "Wildwasser-Rafting"
+- src: "/images/actividades/zaragoza/riglos/riglos-w04.webp"
+  alt: "Mallos de Riglos"
+- src: "/images/actividades/zaragoza/rafting/rafting-pe-36791113.webp"
+  alt: "Wildwasser-Rafting"
+- src: "/images/actividades/zaragoza/riglos/riglos-w09.webp"
+  alt: "Mallos de Riglos"
+- src: "/images/actividades/zaragoza/rafting/rafting-pi-1259609.webp"
+  alt: "Wildwasser-Rafting"
 ratingProveedor: 5.0
 numeroOpiniones: 3
 atraccionesRelacionadas:

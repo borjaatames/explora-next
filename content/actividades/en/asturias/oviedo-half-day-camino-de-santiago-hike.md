@@ -55,6 +55,25 @@ keywords:
 - "camino de santiago day hike"
 imagen: "/images/actividades/asturias/camino-primitivo/camino-primitivo.webp"
 imagenAlt: "Camino Primitivo in Asturias"
+galeria:
+- src: "/images/actividades/asturias/catedral/catedral-w00.webp"
+  alt: "Oviedo Cathedral"
+- src: "/images/actividades/asturias/naranco/naranco-w00.webp"
+  alt: "Santa María del Naranco, Oviedo"
+- src: "/images/actividades/asturias/lillo/lillo-w00.webp"
+  alt: "San Miguel de Lillo, Oviedo"
+- src: "/images/actividades/asturias/fontan/fontan-w50.webp"
+  alt: "Plaza del Fontán, Oviedo"
+- src: "/images/actividades/asturias/catedral/catedral-w09.webp"
+  alt: "Oviedo Cathedral"
+- src: "/images/actividades/asturias/naranco/naranco-w02.webp"
+  alt: "Santa María del Naranco, Oviedo"
+- src: "/images/actividades/asturias/lillo/lillo-w01.webp"
+  alt: "San Miguel de Lillo, Oviedo"
+- src: "/images/actividades/asturias/fontan/fontan-w51.webp"
+  alt: "Plaza del Fontán, Oviedo"
+- src: "/images/actividades/asturias/catedral/catedral-w08.webp"
+  alt: "Oviedo Cathedral"
 ratingProveedor: 5.0
 numeroOpiniones: 8
 atraccionesRelacionadas:

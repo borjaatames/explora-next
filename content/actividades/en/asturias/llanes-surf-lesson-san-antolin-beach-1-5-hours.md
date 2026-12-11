@@ -88,6 +88,10 @@ galeria:
   alt: "San Antolín beach in Llanes (7)"
 - src: "https://imgcdn.bokun.tools/bbc87c0e-24a2-47f1-a8cd-0f383af5e18e.jpeg"
   alt: "San Antolín beach in Llanes (8)"
+- src: "/images/actividades/asturias/san-antolin/san-antolin-w00.webp"
+  alt: "San Antolín beach, Llanes"
+- src: "/images/actividades/santander/surf/surf-pe-38942920.webp"
+  alt: "Surf lesson on the beach"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

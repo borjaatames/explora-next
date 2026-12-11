@@ -54,6 +54,25 @@ keywords:
 - "toledo hidden history tour"
 imagen: "/images/actividades/toledo/subterraneo/cuevas-de-hercules-entrada.webp"
 imagenAlt: "Entrance to the Caves of Hercules, Toledo"
+galeria:
+- src: "/images/actividades/toledo/termas/termas-w00.webp"
+  alt: "Roman baths of Toledo"
+- src: "/images/actividades/toledo/san-roman/san-roman-w06.webp"
+  alt: "Church of San Román, Toledo"
+- src: "/images/actividades/toledo/salvador/salvador-w00.webp"
+  alt: "Church of El Salvador, Toledo"
+- src: "/images/actividades/toledo/jesuitas/jesuitas-w09.webp"
+  alt: "Jesuit Church, Toledo"
+- src: "/images/actividades/toledo/termas/termas-w02.webp"
+  alt: "Roman baths of Toledo"
+- src: "/images/actividades/toledo/san-roman/san-roman-w02.webp"
+  alt: "Church of San Román, Toledo"
+- src: "/images/actividades/toledo/salvador/salvador-w08.webp"
+  alt: "Church of El Salvador, Toledo"
+- src: "/images/actividades/toledo/jesuitas/jesuitas-w06.webp"
+  alt: "Jesuit Church, Toledo"
+- src: "/images/actividades/toledo/san-roman/san-roman-w07.webp"
+  alt: "Church of San Román, Toledo"
 ratingProveedor: 4.6
 numeroOpiniones: 196
 atraccionesRelacionadas:

@@ -91,6 +91,12 @@ galeria:
   alt: "Pintxos en un bar de la Parte Vieja de San Sebastián (6)"
 - src: "https://imgcdn.bokun.tools/ecf21eb7-eb6f-4fd7-a6f9-a8e26821e667.jpg"
   alt: "Pintxos en un bar de la Parte Vieja de San Sebastián (7)"
+- src: "/images/actividades/san-sebastian/pintxos/pintxos-w02.webp"
+  alt: "Pintxos en San Sebastián"
+- src: "/images/actividades/san-sebastian/parte-vieja/parte-vieja-w00.webp"
+  alt: "Parte Vieja de San Sebastián"
+- src: "/images/actividades/san-sebastian/plaza-constitucion/plaza-constitucion-w00.webp"
+  alt: "Plaza de la Constitución, San Sebastián"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

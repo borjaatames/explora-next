@@ -70,6 +70,16 @@ galeria:
   alt: "Toledo, una de las paradas de la audioguía (4)"
 - src: "https://imgcdn.bokun.tools/959a56e5-f2d6-46c2-a9ae-c61da576fb07.jpeg"
   alt: "Toledo, una de las paradas de la audioguía (5)"
+- src: "/images/actividades/toledo/catedral/catedral-pe-39574818.webp"
+  alt: "Catedral de Toledo"
+- src: "/images/actividades/toledo/zocodover/zocodover-w00.webp"
+  alt: "Plaza de Zocodover, Toledo"
+- src: "/images/actividades/toledo/alcazar/alcazar-de-toledo-fachada.webp"
+  alt: "Fachada del Alcázar de Toledo"
+- src: "/images/actividades/toledo/juderia/calle-samuel-levi.webp"
+  alt: "Calle Samuel Leví en la judería de Toledo"
+- src: "/images/actividades/toledo/san-juan-de-los-reyes/artesonado.webp"
+  alt: "Artesonado en San Juan de los Reyes"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

@@ -60,6 +60,20 @@ imagenAlt: "Trasmoz castle"
 galeria:
 - src: "/images/actividades/zaragoza/trasmoz/castillo-trasmoz-2.webp"
   alt: "Tower of Trasmoz castle"
+- src: "/images/actividades/zaragoza/veruela/veruela-w00.webp"
+  alt: "Veruela Monastery"
+- src: "/images/actividades/zaragoza/trasmoz/trasmoz-w04.webp"
+  alt: "Trasmoz Castle"
+- src: "/images/actividades/zaragoza/veruela/veruela-w01.webp"
+  alt: "Veruela Monastery"
+- src: "/images/actividades/zaragoza/trasmoz/trasmoz-w02.webp"
+  alt: "Trasmoz Castle"
+- src: "/images/actividades/zaragoza/veruela/veruela-w03.webp"
+  alt: "Veruela Monastery"
+- src: "/images/actividades/zaragoza/trasmoz/trasmoz-w05.webp"
+  alt: "Trasmoz Castle"
+- src: "/images/actividades/zaragoza/veruela/veruela-w05.webp"
+  alt: "Veruela Monastery"
 ratingProveedor: 4.7
 numeroOpiniones: 6
 atraccionesRelacionadas:

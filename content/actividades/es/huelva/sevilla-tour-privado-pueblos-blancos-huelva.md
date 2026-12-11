@@ -61,6 +61,16 @@ imagenAlt: "Pueblo de la Sierra de Aracena"
 galeria:
 - src: "/images/actividades/huelva/sierra-de-aracena/sierra-de-aracena-904624-2.webp"
   alt: "Pueblo de la Sierra de Aracena"
+- src: "/images/actividades/huelva/aracena/aracena-w00.webp"
+  alt: "Aracena"
+- src: "/images/actividades/huelva/aracena/aracena-w03.webp"
+  alt: "Aracena"
+- src: "/images/actividades/huelva/aracena/aracena-w08.webp"
+  alt: "Aracena"
+- src: "/images/actividades/huelva/aracena/aracena-w07.webp"
+  alt: "Aracena"
+- src: "/images/actividades/huelva/aracena/aracena-w09.webp"
+  alt: "Aracena"
 atraccionesRelacionadas:
 - "sierra-de-aracena"
 publicada: true

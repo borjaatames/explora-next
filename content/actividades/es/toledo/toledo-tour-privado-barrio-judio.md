@@ -59,6 +59,22 @@ imagenAlt: "Sinagoga del Tránsito"
 galeria:
 - src: "/images/actividades/toledo/juderia/sinagoga-transito-sala.webp"
   alt: "Sala de oración de la Sinagoga del Tránsito"
+- src: "/images/actividades/toledo/juderia/calle-samuel-levi.webp"
+  alt: "Calle Samuel Leví en la judería de Toledo"
+- src: "/images/actividades/toledo/san-juan-de-los-reyes/artesonado.webp"
+  alt: "Artesonado en San Juan de los Reyes"
+- src: "/images/actividades/toledo/santo-tome/santo-tome-w02.webp"
+  alt: "Iglesia de Santo Tomé, Toledo"
+- src: "/images/actividades/toledo/san-martin/puente-san-martin-reflejo.webp"
+  alt: "Puente de San Martín reflejado en el Tajo"
+- src: "/images/actividades/toledo/panoramica/panoramica-pe-11829276.webp"
+  alt: "Vista de Toledo y el Tajo"
+- src: "/images/actividades/toledo/san-juan-de-los-reyes/san-juan-de-los-reyes.webp"
+  alt: "Monasterio de San Juan de los Reyes"
+- src: "/images/actividades/toledo/santo-tome/santo-tome-w01.webp"
+  alt: "Iglesia de Santo Tomé, Toledo"
+- src: "/images/actividades/toledo/san-martin/puente-san-martin.webp"
+  alt: "Puente de San Martín en Toledo"
 ratingProveedor: 5.0
 numeroOpiniones: 44
 atraccionesRelacionadas:

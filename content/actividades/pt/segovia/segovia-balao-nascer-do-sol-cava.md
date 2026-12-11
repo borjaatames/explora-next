@@ -63,6 +63,25 @@ keywords:
 - "voo de balão segóvia"
 imagen: "/images/actividades/segovia/globo/globos-sobre-alcazar.webp"
 imagenAlt: "Alcázar de Segóvia"
+galeria:
+- src: "/images/actividades/segovia/globo/globo-pe-22725860.webp"
+  alt: "Balão de ar quente sobre Segóvia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w00.webp"
+  alt: "Vista de Segóvia"
+- src: "/images/actividades/segovia/globo/globo-pi-6786313.webp"
+  alt: "Balão de ar quente sobre Segóvia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w01.webp"
+  alt: "Vista de Segóvia"
+- src: "/images/actividades/segovia/globo/globo-pi-6786315.webp"
+  alt: "Balão de ar quente sobre Segóvia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w04.webp"
+  alt: "Vista de Segóvia"
+- src: "/images/actividades/segovia/globo/globo-pi-6786317.webp"
+  alt: "Balão de ar quente sobre Segóvia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w10.webp"
+  alt: "Vista de Segóvia"
+- src: "/images/actividades/segovia/globo/globo-pi-6786321.webp"
+  alt: "Balão de ar quente sobre Segóvia"
 ratingProveedor: 4.6
 numeroOpiniones: 80
 atraccionesRelacionadas:

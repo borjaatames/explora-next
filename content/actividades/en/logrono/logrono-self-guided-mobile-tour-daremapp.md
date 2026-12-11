@@ -81,6 +81,12 @@ galeria:
   alt: "Logroño, a stop on the mobile tour (6)"
 - src: "https://imgcdn.bokun.tools/9f48e858-395c-4f6c-a11b-bdeba55c6085.jpg"
   alt: "Logroño, a stop on the mobile tour (7)"
+- src: "/images/actividades/logrono/redonda/redonda-w02.webp"
+  alt: "Co-cathedral of Santa María de la Redonda, Logroño"
+- src: "/images/actividades/logrono/casco/casco-w50.webp"
+  alt: "Logroño old town"
+- src: "/images/actividades/logrono/puente/puente-w00.webp"
+  alt: "Puente de Piedra, Logroño"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

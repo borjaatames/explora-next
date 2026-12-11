@@ -3,3 +3,16 @@
 - cudillero-936993-2.webp — "Faro de Cabo de Peñas, fachada sur.jpg", Malopez 21, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
 - cudillero-1456653.webp — "Cadavedo 06 ermita by-dpc.jpg", David Perez, CC BY 4.0, Wikimedia Commons (recorte 1600×1200).
 - cudillero-1456653-2.webp — "Cadavedo 05 ermita by-dpc.jpg", David Perez, CC BY 4.0, Wikimedia Commons (recorte 1600×1200).
+- cudillero-w00.webp — "Cudillero-Asturias-@vilanchelo.jpg", Vilanchelo, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- cudillero-w05.webp — "Cudillero (89009791).jpeg", Javi Stolz, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- cudillero-w11.webp — "Cudillero-2010.JPG", Javier.losa, CC BY-SA 2.0, Wikimedia Commons (recorte 1600×1200).
+- cudillero-w07.webp — "Cudillero Asturias 2.jpg", Markus Bernet, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- cudillero-w10.webp — "Cudillero Sep 16 (176436627).jpeg", Manuel Pérez, CC BY 3.0, Wikimedia Commons (recorte 1600×1200).
+- cudillero-w06.webp — "Cudillero Asturias.jpg", Markus Bernet, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- cudillero-pe-15958399.webp — Pexels, foto 15958399 de ?, ,  (recorte 1600×1200).
+- cudillero-pe-27820600.webp — Pexels, foto 27820600 de ?, ,  (recorte 1600×1200).
+- cudillero-pi-2715624.webp — Pixabay, foto 2715624 de ?, ,  (recorte 1600×1200).
+- cudillero-pi-5694391.webp — Pixabay, foto 5694391 de ?, ,  (recorte 1600×1200).
+- cudillero-pi-7274466.webp — Pixabay, foto 7274466 de ?, ,  (recorte 1600×1200).
+- cudillero-pe-5267656.webp — Pexels, foto 5267656 de ?, ,  (recorte 1600×1200).
+- cudillero-pi-3357819.webp — Pixabay, foto 3357819 de ?, ,  (recorte 1600×1200).

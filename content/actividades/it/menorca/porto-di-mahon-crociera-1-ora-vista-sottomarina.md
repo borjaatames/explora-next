@@ -69,6 +69,22 @@ imagenAlt: "Porto di Mahón"
 galeria:
 - src: "/images/actividades/menorca/mahon/puerto-de-mahon-barcos.webp"
   alt: "Barche nel porto di Mahón"
+- src: "/images/actividades/menorca/mahon-puerto/mahon-puerto-w08.webp"
+  alt: "Porto di Mahón"
+- src: "/images/actividades/menorca/la-mola/la-mola-w10.webp"
+  alt: "Fortaleza de La Mola, Mahón"
+- src: "/images/actividades/menorca/illa-del-rei/illa-del-rei-w01.webp"
+  alt: "Illa del Rei, puerto de Mahón"
+- src: "/images/actividades/menorca/es-castell/es-castell-w00.webp"
+  alt: "Es Castell (Cales Fonts)"
+- src: "/images/actividades/menorca/mahon/mahon-w00.webp"
+  alt: "Mahón"
+- src: "/images/actividades/menorca/mahon-puerto/mahon-puerto-w03.webp"
+  alt: "Porto di Mahón"
+- src: "/images/actividades/menorca/la-mola/la-mola-w02.webp"
+  alt: "Fortaleza de La Mola, Mahón"
+- src: "/images/actividades/menorca/illa-del-rei/illa-del-rei-w02.webp"
+  alt: "Illa del Rei, puerto de Mahón"
 ratingProveedor: 4.6
 numeroOpiniones: 493
 atraccionesRelacionadas:

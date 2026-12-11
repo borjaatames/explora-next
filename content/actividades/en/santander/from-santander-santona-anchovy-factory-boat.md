@@ -57,6 +57,25 @@ keywords:
 - "anchovy factory cantabria"
 imagen: "/images/actividades/santander/santona/iglesia-santona.webp"
 imagenAlt: "Church of Santa María in Santoña"
+galeria:
+- src: "/images/actividades/santander/santona/santona-w06.webp"
+  alt: "Santoña"
+- src: "/images/actividades/santander/laredo/laredo-w50.webp"
+  alt: "La Salvé beach, Laredo"
+- src: "/images/actividades/santander/anchoas/anchoas-w01.webp"
+  alt: "Cantabrian anchovies"
+- src: "/images/actividades/santander/santona/santona-w00.webp"
+  alt: "Santoña"
+- src: "/images/actividades/santander/laredo/laredo-w51.webp"
+  alt: "La Salvé beach, Laredo"
+- src: "/images/actividades/santander/santona/santona-w04.webp"
+  alt: "Santoña"
+- src: "/images/actividades/santander/laredo/laredo-w52.webp"
+  alt: "La Salvé beach, Laredo"
+- src: "/images/actividades/santander/santona/santona-w08.webp"
+  alt: "Santoña"
+- src: "/images/actividades/santander/laredo/playa-laredo.webp"
+  alt: "La Salvé beach, Laredo"
 ratingProveedor: 4.4
 numeroOpiniones: 19
 atraccionesRelacionadas:

@@ -65,6 +65,20 @@ imagenAlt: "Le Nalón"
 galeria:
 - src: "/images/actividades/asturias/rio-nalon/rio-nalon-421211-2.webp"
   alt: "Vallée du Nalón"
+- src: "/images/actividades/asturias/nalon/nalon-w04.webp"
+  alt: "Rivière Nalón"
+- src: "/images/actividades/asturias/canoa/canoa-pe-38930107.webp"
+  alt: "Canoës sur la rivière"
+- src: "/images/actividades/asturias/nalon/nalon-w03.webp"
+  alt: "Rivière Nalón"
+- src: "/images/actividades/asturias/canoa/canoa-pe-39384026.webp"
+  alt: "Canoës sur la rivière"
+- src: "/images/actividades/asturias/nalon/nalon-w09.webp"
+  alt: "Rivière Nalón"
+- src: "/images/actividades/asturias/nalon/nalon-w10.webp"
+  alt: "Rivière Nalón"
+- src: "/images/actividades/asturias/nalon/nalon-w05.webp"
+  alt: "Rivière Nalón"
 ratingProveedor: 4.9
 numeroOpiniones: 21
 atraccionesRelacionadas:

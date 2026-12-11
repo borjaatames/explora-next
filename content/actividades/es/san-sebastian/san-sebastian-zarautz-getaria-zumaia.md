@@ -57,6 +57,25 @@ keywords:
 - "excursión costa vasca"
 imagen: "/images/actividades/san-sebastian/getaria/getaria-atardecer.webp"
 imagenAlt: "Getaria al atardecer"
+galeria:
+- src: "/images/actividades/san-sebastian/getaria/getaria-w01.webp"
+  alt: "Getaria"
+- src: "/images/actividades/san-sebastian/zarautz/zarautz-w09.webp"
+  alt: "Zarautz"
+- src: "/images/actividades/san-sebastian/zumaia/zumaia-w00.webp"
+  alt: "Flysch de Zumaia"
+- src: "/images/actividades/san-sebastian/getaria/getaria-w06.webp"
+  alt: "Getaria"
+- src: "/images/actividades/san-sebastian/zarautz/zarautz-w07.webp"
+  alt: "Zarautz"
+- src: "/images/actividades/san-sebastian/zumaia/zumaia-w03.webp"
+  alt: "Flysch de Zumaia"
+- src: "/images/actividades/san-sebastian/getaria/getaria-w05.webp"
+  alt: "Getaria"
+- src: "/images/actividades/san-sebastian/zarautz/zarautz-w04.webp"
+  alt: "Zarautz"
+- src: "/images/actividades/san-sebastian/zumaia/zumaia-w11.webp"
+  alt: "Flysch de Zumaia"
 ratingProveedor: 4.7
 numeroOpiniones: 66
 atraccionesRelacionadas:

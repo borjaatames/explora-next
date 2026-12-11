@@ -62,6 +62,21 @@ keywords:
 - "tablao la puerta ancha"
 imagen: "/images/actividades/huelva/ayamonte/flamenco.webp"
 imagenAlt: "Spectacle de flamenco"
+galeria:
+- src: "/images/actividades/huelva/ayamonte/ayamonte-w00.webp"
+  alt: "Ayamonte"
+- src: "/images/actividades/huelva/ayamonte/ayamonte-w06.webp"
+  alt: "Ayamonte"
+- src: "/images/actividades/huelva/ayamonte/ayamonte-w02.webp"
+  alt: "Ayamonte"
+- src: "/images/actividades/huelva/ayamonte/ayamonte-w01.webp"
+  alt: "Ayamonte"
+- src: "/images/actividades/huelva/ayamonte/ayamonte-w03.webp"
+  alt: "Ayamonte"
+- src: "/images/actividades/huelva/ayamonte/ayamonte-w51.webp"
+  alt: "Ayamonte"
+- src: "/images/actividades/huelva/ayamonte/ayamonte-w52.webp"
+  alt: "Ayamonte"
 ratingProveedor: 5.0
 numeroOpiniones: 12
 atraccionesRelacionadas:

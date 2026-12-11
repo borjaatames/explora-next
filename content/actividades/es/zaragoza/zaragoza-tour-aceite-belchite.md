@@ -61,6 +61,22 @@ imagenAlt: "Pueblo viejo de Belchite"
 galeria:
 - src: "/images/actividades/zaragoza/belchite/belchite-ruinas.webp"
   alt: "Ruinas del pueblo viejo de Belchite"
+- src: "/images/actividades/jaen/aceite/aceite-pi-2657696.webp"
+  alt: "Aceite de oliva virgen extra"
+- src: "/images/actividades/jaen/aceite/aceite-pi-1596417.webp"
+  alt: "Aceite de oliva virgen extra"
+- src: "/images/actividades/zaragoza/belchite/belchite-w06.webp"
+  alt: "Pueblo viejo de Belchite"
+- src: "/images/actividades/jaen/aceite/aceite-pe-35636872.webp"
+  alt: "Aceite de oliva virgen extra"
+- src: "/images/actividades/zaragoza/belchite/belchite-w08.webp"
+  alt: "Pueblo viejo de Belchite"
+- src: "/images/actividades/jaen/aceite/aceite-jaen.webp"
+  alt: "Olivares en Garcíez, Jaén"
+- src: "/images/actividades/zaragoza/belchite/belchite-w10.webp"
+  alt: "Pueblo viejo de Belchite"
+- src: "/images/actividades/jaen/aceite/almazara-antigua.webp"
+  alt: "Tinaja de aceite de oliva"
 ratingProveedor: 5.0
 numeroOpiniones: 35
 atraccionesRelacionadas:

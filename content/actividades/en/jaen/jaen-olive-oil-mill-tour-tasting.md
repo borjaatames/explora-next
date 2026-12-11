@@ -64,6 +64,22 @@ imagenAlt: "Olive oil being extracted at a mill"
 galeria:
 - src: "/images/actividades/jaen/aceite/molino-aceite-moderno.webp"
   alt: "Machinery in a modern olive mill"
+- src: "/images/actividades/jaen/olivar/olivar-pe-29749216.webp"
+  alt: "Olive groves of Jaén"
+- src: "/images/actividades/jaen/almazara/almazara-pi-3803133.webp"
+  alt: "Olive oil mill"
+- src: "/images/actividades/jaen/aceite/aceite-pi-2657696.webp"
+  alt: "Extra virgin olive oil"
+- src: "/images/actividades/jaen/aceituna/aceituna-w01.webp"
+  alt: "Olive harvest"
+- src: "/images/actividades/jaen/olivar/olivar-pi-4082872.webp"
+  alt: "Olive groves of Jaén"
+- src: "/images/actividades/jaen/almazara/almazara-pe-15565294.webp"
+  alt: "Olive oil mill"
+- src: "/images/actividades/jaen/aceite/aceite-pi-1596417.webp"
+  alt: "Extra virgin olive oil"
+- src: "/images/actividades/jaen/aceituna/aceituna-w00.webp"
+  alt: "Olive harvest"
 ratingProveedor: 5.0
 numeroOpiniones: 91
 atraccionesRelacionadas:

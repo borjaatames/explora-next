@@ -59,6 +59,20 @@ imagenAlt: "Almería Alcazaba"
 galeria:
 - src: "/images/actividades/almeria/alcazaba/alcazaba-murallas.webp"
   alt: "Alcazaba walls"
+- src: "/images/actividades/almeria/alcazaba-jardines/alcazaba-jardines-w01.webp"
+  alt: "Gardens of the Alcazaba of Almería"
+- src: "/images/actividades/almeria/ciudad/ciudad-pe-19096440.webp"
+  alt: "Almería"
+- src: "/images/actividades/almeria/alcazaba/alcazaba-w02.webp"
+  alt: "Alcazaba of Almería"
+- src: "/images/actividades/almeria/alcazaba-jardines/alcazaba-jardines-w02.webp"
+  alt: "Gardens of the Alcazaba of Almería"
+- src: "/images/actividades/almeria/ciudad/ciudad-pi-3292297.webp"
+  alt: "Almería"
+- src: "/images/actividades/almeria/alcazaba/alcazaba-w03.webp"
+  alt: "Alcazaba of Almería"
+- src: "/images/actividades/almeria/ciudad/ciudad-pi-212243.webp"
+  alt: "Almería"
 ratingProveedor: 5.0
 numeroOpiniones: 31
 atraccionesRelacionadas:

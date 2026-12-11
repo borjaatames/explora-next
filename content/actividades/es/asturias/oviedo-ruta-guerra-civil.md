@@ -54,6 +54,25 @@ keywords:
 - "asedio oviedo visita"
 imagen: "/images/actividades/asturias/oviedo/casco-historico-oviedo.webp"
 imagenAlt: "Casco histórico de Oviedo"
+galeria:
+- src: "/images/actividades/asturias/catedral/catedral-w00.webp"
+  alt: "Catedral de Oviedo"
+- src: "/images/actividades/asturias/fontan/fontan-w50.webp"
+  alt: "Plaza del Fontán, Oviedo"
+- src: "/images/actividades/asturias/trascorrales/trascorrales-w50.webp"
+  alt: "Plaza de Trascorrales, Oviedo"
+- src: "/images/actividades/asturias/oviedo/oviedo-pe-38700627.webp"
+  alt: "Oviedo"
+- src: "/images/actividades/asturias/camara-santa/camara-santa-w07.webp"
+  alt: "Cámara Santa, Catedral de Oviedo"
+- src: "/images/actividades/asturias/foncalada/foncalada-w02.webp"
+  alt: "La Foncalada, Oviedo"
+- src: "/images/actividades/asturias/gascona/gascona-w00.webp"
+  alt: "Calle Gascona, Oviedo"
+- src: "/images/actividades/asturias/catedral/catedral-w09.webp"
+  alt: "Catedral de Oviedo"
+- src: "/images/actividades/asturias/fontan/fontan-w51.webp"
+  alt: "Plaza del Fontán, Oviedo"
 ratingProveedor: 5.0
 numeroOpiniones: 4
 atraccionesRelacionadas:

@@ -62,6 +62,20 @@ imagenAlt: "Sala con bóveda de los Baños Árabes de Jaén"
 galeria:
 - src: "/images/actividades/jaen/banos-arabes/banos-arabes-jaen-columnas.webp"
   alt: "Columnas y arcos de los Baños Árabes"
+- src: "/images/actividades/jaen/catedral/catedral-w09.webp"
+  alt: "Catedral de Jaén"
+- src: "/images/actividades/jaen/catedral-interior/catedral-interior-w01.webp"
+  alt: "Interior de la Catedral de Jaén"
+- src: "/images/actividades/jaen/castillo/castillo-w00.webp"
+  alt: "Castillo de Santa Catalina, Jaén"
+- src: "/images/actividades/jaen/catedral/catedral-w08.webp"
+  alt: "Catedral de Jaén"
+- src: "/images/actividades/jaen/banos-arabes/banos-arabes-w02.webp"
+  alt: "Baños árabes de Jaén"
+- src: "/images/actividades/jaen/catedral-interior/catedral-interior-w07.webp"
+  alt: "Interior de la Catedral de Jaén"
+- src: "/images/actividades/jaen/castillo/castillo-w02.webp"
+  alt: "Castillo de Santa Catalina, Jaén"
 ratingProveedor: 4.9
 numeroOpiniones: 282
 atraccionesRelacionadas:

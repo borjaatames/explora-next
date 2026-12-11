@@ -64,6 +64,22 @@ imagenAlt: "Mahón harbour"
 galeria:
 - src: "/images/actividades/menorca/puerto-mahon/puerto-de-mahon-2.webp"
   alt: "Boats in Mahón harbour"
+- src: "/images/actividades/menorca/mahon-puerto/mahon-puerto-w08.webp"
+  alt: "Mahón harbour"
+- src: "/images/actividades/menorca/la-mola/la-mola-w10.webp"
+  alt: "La Mola Fortress, Mahón"
+- src: "/images/actividades/menorca/illa-del-rei/illa-del-rei-w01.webp"
+  alt: "Illa del Rei, Mahón harbour"
+- src: "/images/actividades/menorca/es-castell/es-castell-w00.webp"
+  alt: "Es Castell (Cales Fonts)"
+- src: "/images/actividades/menorca/mahon/mahon-w00.webp"
+  alt: "Mahón"
+- src: "/images/actividades/menorca/mahon-puerto/mahon-puerto-w03.webp"
+  alt: "Mahón harbour"
+- src: "/images/actividades/menorca/la-mola/la-mola-w02.webp"
+  alt: "La Mola Fortress, Mahón"
+- src: "/images/actividades/menorca/illa-del-rei/illa-del-rei-w02.webp"
+  alt: "Illa del Rei, Mahón harbour"
 ratingProveedor: 4.4
 numeroOpiniones: 875
 atraccionesRelacionadas:

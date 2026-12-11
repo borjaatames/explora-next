@@ -58,6 +58,25 @@ keywords:
 - "best of toledo tour"
 imagen: "/images/actividades/toledo/catedral-toledo/wikimedia-163466149-hero.webp"
 imagenAlt: "Main façade of Toledo Cathedral"
+galeria:
+- src: "/images/actividades/toledo/catedral/catedral-pe-39574818.webp"
+  alt: "Toledo Cathedral"
+- src: "/images/actividades/toledo/zocodover/zocodover-w00.webp"
+  alt: "Plaza de Zocodover, Toledo"
+- src: "/images/actividades/toledo/alcazar/alcazar-de-toledo-fachada.webp"
+  alt: "Façade of Toledo Alcázar"
+- src: "/images/actividades/toledo/juderia/calle-samuel-levi.webp"
+  alt: "Calle Samuel Leví in Toledo's Jewish quarter"
+- src: "/images/actividades/toledo/san-juan-de-los-reyes/artesonado.webp"
+  alt: "Coffered ceiling in San Juan de los Reyes"
+- src: "/images/actividades/toledo/san-martin/puente-san-martin-reflejo.webp"
+  alt: "San Martín bridge reflected in the Tagus"
+- src: "/images/actividades/toledo/bisagra/puerta-nueva-bisagra.webp"
+  alt: "Puerta Nueva de Bisagra en Toledo"
+- src: "/images/actividades/toledo/santo-tome/santo-tome-w02.webp"
+  alt: "Church of Santo Tomé, Toledo"
+- src: "/images/actividades/toledo/panoramica/panoramica-pe-11829276.webp"
+  alt: "View of Toledo and the Tagus"
 ratingProveedor: 4.7
 numeroOpiniones: 705
 atraccionesRelacionadas:

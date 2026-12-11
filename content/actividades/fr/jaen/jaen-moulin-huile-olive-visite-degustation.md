@@ -64,6 +64,22 @@ imagenAlt: "Extraction d'huile d'olive dans un moulin"
 galeria:
 - src: "/images/actividades/jaen/aceite/molino-aceite-moderno.webp"
   alt: "Machines d'un moulin à huile moderne"
+- src: "/images/actividades/jaen/olivar/olivar-pe-29749216.webp"
+  alt: "Oliveraies de Jaén"
+- src: "/images/actividades/jaen/almazara/almazara-pi-3803133.webp"
+  alt: "Moulin à huile d’olive"
+- src: "/images/actividades/jaen/aceite/aceite-pi-2657696.webp"
+  alt: "Huile d’olive vierge extra"
+- src: "/images/actividades/jaen/aceituna/aceituna-w01.webp"
+  alt: "Récolte des olives"
+- src: "/images/actividades/jaen/olivar/olivar-pi-4082872.webp"
+  alt: "Oliveraies de Jaén"
+- src: "/images/actividades/jaen/almazara/almazara-pe-15565294.webp"
+  alt: "Moulin à huile d’olive"
+- src: "/images/actividades/jaen/aceite/aceite-pi-1596417.webp"
+  alt: "Huile d’olive vierge extra"
+- src: "/images/actividades/jaen/aceituna/aceituna-w00.webp"
+  alt: "Récolte des olives"
 ratingProveedor: 5.0
 numeroOpiniones: 91
 atraccionesRelacionadas:

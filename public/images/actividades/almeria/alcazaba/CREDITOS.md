@@ -1,3 +1,15 @@
 # Créditos de las fotos
 - alcazaba-almeria.webp — "Alcazaba 1, Almeria, Spain.jpg", Jebulon, CC0, Wikimedia Commons (recorte 1600×1200).
 - alcazaba-murallas.webp — "Horizon créneaux Alcazaba, Almeria, Spain.jpg", Jebulon, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- alcazaba-w00.webp — "Alcazaba 1, Almeria, Spain.jpg", Jebulon, CC0, Wikimedia Commons (recorte 1600×1200).
+- alcazaba-w02.webp — "Tour de l'Hommage, Alcazaba, Almeria, Spain.jpg", Jebulon, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- alcazaba-w03.webp — "Alcazaba de Almería 2022 020.jpg", Photograph by Mike Peel (www.mikepeel.net)., CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- alcazaba-w04.webp — "Alcazaba de Almería 2022 049.jpg", Photograph by Mike Peel (www.mikepeel.net)., CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- alcazaba-w05.webp — "Alcazaba de Almería 2022 047.jpg", Photograph by Mike Peel (www.mikepeel.net)., CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- alcazaba-w08.webp — "Alcazaba de Almería 2022 114.jpg", Photograph by Mike Peel (www.mikepeel.net)., CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- alcazaba-w11.webp — "Alcazaba de Almería 2022 069.jpg", Photograph by Mike Peel (www.mikepeel.net)., CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- alcazaba-w06.webp — "Alcazaba de Almería 2022 107.jpg", Photograph by Mike Peel (www.mikepeel.net)., CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- alcazaba-pe-13341150.webp — Pexels, foto 13341150 de ?, ,  (recorte 1600×1200).
+- alcazaba-pe-16440427.webp — Pexels, foto 16440427 de ?, ,  (recorte 1600×1200).
+- alcazaba-pe-40271025.webp — Pexels, foto 40271025 de ?, ,  (recorte 1600×1200).
+- alcazaba-pi-4000193.webp — Pixabay, foto 4000193 de ?, ,  (recorte 1600×1200).

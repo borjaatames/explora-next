@@ -91,6 +91,10 @@ galeria:
   alt: "El Teatro Romano de Cartagena (7)"
 - src: "https://imgcdn.bokun.tools/cab58bae-ce06-4bf0-909d-428312c3b405.jpg"
   alt: "El Teatro Romano de Cartagena (8)"
+- src: "/images/actividades/cartagena/teatro/teatro-w02.webp"
+  alt: "Teatro romano de Cartagena"
+- src: "/images/actividades/cartagena/ciudad/ciudad-pe-12313589.webp"
+  alt: "Teatro romano de Cartagena"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

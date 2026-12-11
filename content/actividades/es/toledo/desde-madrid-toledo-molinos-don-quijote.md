@@ -60,6 +60,20 @@ imagenAlt: "Molinos de viento de La Mancha"
 galeria:
 - src: "/images/actividades/toledo/molinos/molinos-anochecer.webp"
   alt: "Molinos de La Mancha al anochecer"
+- src: "/images/actividades/toledo/panoramica/panoramica-pe-11829276.webp"
+  alt: "Vista de Toledo y el Tajo"
+- src: "/images/actividades/toledo/catedral/catedral-pe-39574818.webp"
+  alt: "Catedral de Toledo"
+- src: "/images/actividades/toledo/consuegra/consuegra-w05.webp"
+  alt: "Molinos de viento de Consuegra"
+- src: "/images/actividades/toledo/panoramica/panoramica-pe-20300744.webp"
+  alt: "Vista de Toledo y el Tajo"
+- src: "/images/actividades/toledo/catedral/catedral-pe-37389626.webp"
+  alt: "Catedral de Toledo"
+- src: "/images/actividades/toledo/consuegra/consuegra-w06.webp"
+  alt: "Molinos de viento de Consuegra"
+- src: "/images/actividades/toledo/panoramica/panoramica-pe-39657693.webp"
+  alt: "Vista de Toledo y el Tajo"
 ratingProveedor: 4.9
 numeroOpiniones: 142
 atraccionesRelacionadas:

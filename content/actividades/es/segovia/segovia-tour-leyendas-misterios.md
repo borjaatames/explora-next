@@ -54,6 +54,25 @@ keywords:
 - "tour nocturno segovia"
 imagen: "/images/actividades/segovia/plaza-mayor/plaza-mayor-segovia.webp"
 imagenAlt: "Plaza Mayor de Segovia"
+galeria:
+- src: "/images/actividades/segovia/noche/noche-w01.webp"
+  alt: "Segovia de noche"
+- src: "/images/actividades/segovia/juderia/juderia-w00.webp"
+  alt: "Judería de Segovia"
+- src: "/images/actividades/segovia/casco/casco-w00.webp"
+  alt: "Casco histórico de Segovia"
+- src: "/images/actividades/segovia/vera-cruz/vera-cruz-w04.webp"
+  alt: "Iglesia de la Vera Cruz, Segovia"
+- src: "/images/actividades/segovia/alcazar/alcazar-w00.webp"
+  alt: "Alcázar de Segovia"
+- src: "/images/actividades/segovia/acueducto/acueducto-w01.webp"
+  alt: "Acueducto de Segovia"
+- src: "/images/actividades/segovia/noche/noche-w03.webp"
+  alt: "Segovia de noche"
+- src: "/images/actividades/segovia/juderia/juderia-w03.webp"
+  alt: "Judería de Segovia"
+- src: "/images/actividades/segovia/casco/casco-pe-29527094.webp"
+  alt: "Casco histórico de Segovia"
 ratingProveedor: 4.7
 numeroOpiniones: 42
 atraccionesRelacionadas:

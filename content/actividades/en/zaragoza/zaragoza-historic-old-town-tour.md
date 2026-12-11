@@ -57,6 +57,25 @@ keywords:
 - "zaragoza old town walk"
 imagen: "/images/actividades/zaragoza/zuda/torreon-zuda-murallas.webp"
 imagenAlt: "Torreón de la Zuda by the Roman walls"
+galeria:
+- src: "/images/actividades/zaragoza/pilar/pilar-w02.webp"
+  alt: "Basilica of El Pilar, Zaragoza"
+- src: "/images/actividades/zaragoza/plaza-pilar/plaza-pilar-w09.webp"
+  alt: "Plaza del Pilar, Zaragoza"
+- src: "/images/actividades/zaragoza/la-seo/la-seo-w00.webp"
+  alt: "La Seo Cathedral, Zaragoza"
+- src: "/images/actividades/zaragoza/lonja/lonja-w00.webp"
+  alt: "La Lonja de Zaragoza"
+- src: "/images/actividades/zaragoza/puente-de-piedra/puente-de-piedra-w00.webp"
+  alt: "Puente de Piedra, Zaragoza"
+- src: "/images/actividades/zaragoza/murallas/murallas-w03.webp"
+  alt: "Roman walls of Zaragoza"
+- src: "/images/actividades/zaragoza/mercado-central/mercado-central-w00.webp"
+  alt: "Zaragoza Central Market"
+- src: "/images/actividades/zaragoza/calle-alfonso/calle-alfonso-w01.webp"
+  alt: "Calle Alfonso I, Zaragoza"
+- src: "/images/actividades/zaragoza/aljaferia/aljaferia-w04.webp"
+  alt: "Aljafería Palace, Zaragoza"
 ratingProveedor: 5.0
 numeroOpiniones: 14
 atraccionesRelacionadas:

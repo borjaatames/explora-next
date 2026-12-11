@@ -62,6 +62,23 @@ keywords:
 - "cabarceno nature park tour"
 imagen: "/images/actividades/santander/cabarceno/cabarceno-paisaje.webp"
 imagenAlt: "Karst landscape at Cabárceno"
+galeria:
+- src: "/images/actividades/santander/cabarceno/cabarceno-w51.webp"
+  alt: "Cabárceno Nature Park"
+- src: "/images/actividades/santander/cabarceno/cabarceno-w52.webp"
+  alt: "Cabárceno Nature Park"
+- src: "/images/actividades/santander/cabarceno/cabarceno-w53.webp"
+  alt: "Cabárceno Nature Park"
+- src: "/images/actividades/santander/cabarceno/cabarceno-pe-23623517.webp"
+  alt: "Cabárceno Nature Park"
+- src: "/images/actividades/santander/cabarceno/cabarceno-pe-40017094.webp"
+  alt: "Cabárceno Nature Park"
+- src: "/images/actividades/santander/cabarceno/cabarceno-pe-5959140.webp"
+  alt: "Cabárceno Nature Park"
+- src: "/images/actividades/santander/cabarceno/cabarceno-pi-3729322.webp"
+  alt: "Cabárceno Nature Park"
+- src: "/images/actividades/santander/cabarceno/cabarceno-pi-3729324.webp"
+  alt: "Cabárceno Nature Park"
 ratingProveedor: 4.7
 numeroOpiniones: 82
 atraccionesRelacionadas:

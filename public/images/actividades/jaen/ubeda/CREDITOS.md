@@ -2,3 +2,14 @@
 - ubeda-922283.webp — "Plaza Vázquez de Molina (Úbeda).jpg", Axel Cotón Gutiérrez, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
 - ubeda-922283-2.webp — "CazÚbedaFuenteRenacentista.jpg", Ziegler175, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
 - plaza-vazquez-de-molina.webp — "Plaza Vázquez de Molina (Úbeda).jpg", Axel Cotón Gutiérrez, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- ubeda-w07.webp — ""Ein Meisterwerk der Renaissance-Architektur". 01.jpg", Holger Uwe Schmitt, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- ubeda-w10.webp — "Sacra Capilla del Salvador, en Úbeda (Jaén, España).jpg", Mihael Grmek, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- ubeda-w08.webp — "Basílica de Santa María de los Reales Alcázares, Úbeda (Spain).jpg", Heparina1985, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- ubeda-w11.webp — "L06 024 Úbeda, Palacio Vázquez de Molina.jpg", Falk2, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- ubeda-w00.webp — "Plaza Vázquez de Molina (Úbeda).jpg", Axel Cotón Gutiérrez, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- ubeda-w09.webp — "L06 023 Úbeda, Palacio Vázquez de Molina.jpg", Falk2, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- ubeda-w06.webp — "Úbeda - Basílica de Santa María de los Reales Alcázares - 04.jpg", Benjamin Smith, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- ubeda-pe-35267673.webp — Pexels, foto 35267673 de ?, ,  (recorte 1600×1200).
+- ubeda-pe-35282544.webp — Pexels, foto 35282544 de ?, ,  (recorte 1600×1200).
+- ubeda-pe-35411262.webp — Pexels, foto 35411262 de ?, ,  (recorte 1600×1200).
+- ubeda-pi-1747809.webp — Pixabay, foto 1747809 de ?, ,  (recorte 1600×1200).

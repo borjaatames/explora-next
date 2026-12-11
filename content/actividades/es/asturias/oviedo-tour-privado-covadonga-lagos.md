@@ -58,6 +58,20 @@ imagenAlt: "Santa Cueva de Covadonga"
 galeria:
 - src: "/images/actividades/asturias/covadonga/covadonga-560162-2.webp"
   alt: "Capilla de la Santa Cueva de Covadonga"
+- src: "/images/actividades/asturias/covadonga/covadonga-w06.webp"
+  alt: "Basílica de Covadonga"
+- src: "/images/actividades/asturias/lagos/lagos-w00.webp"
+  alt: "Lagos de Covadonga"
+- src: "/images/actividades/asturias/cangas/cangas-w00.webp"
+  alt: "Puente romano de Cangas de Onís"
+- src: "/images/actividades/asturias/covadonga/covadonga-w02.webp"
+  alt: "Basílica de Covadonga"
+- src: "/images/actividades/asturias/santa-cueva/santa-cueva-w06.webp"
+  alt: "Santa Cueva de Covadonga"
+- src: "/images/actividades/asturias/lagos/lagos-w03.webp"
+  alt: "Lagos de Covadonga"
+- src: "/images/actividades/asturias/cangas/cangas-w02.webp"
+  alt: "Puente romano de Cangas de Onís"
 ratingProveedor: 4.4
 numeroOpiniones: 13
 atraccionesRelacionadas:

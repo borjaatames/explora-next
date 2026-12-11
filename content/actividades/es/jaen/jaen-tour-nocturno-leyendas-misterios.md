@@ -58,6 +58,23 @@ keywords:
 - "qué hacer en jaén de noche"
 imagen: "/images/actividades/jaen/catedral/catedral-jaen-noche.webp"
 imagenAlt: "Catedral de Jaén iluminada de noche"
+galeria:
+- src: "/images/actividades/jaen/catedral/catedral-w09.webp"
+  alt: "Catedral de Jaén"
+- src: "/images/actividades/jaen/banos-arabes/banos-arabes-w00.webp"
+  alt: "Baños árabes de Jaén"
+- src: "/images/actividades/jaen/castillo/castillo-w00.webp"
+  alt: "Castillo de Santa Catalina, Jaén"
+- src: "/images/actividades/jaen/catedral/catedral-w08.webp"
+  alt: "Catedral de Jaén"
+- src: "/images/actividades/jaen/banos-arabes/banos-arabes-w02.webp"
+  alt: "Baños árabes de Jaén"
+- src: "/images/actividades/jaen/castillo/castillo-w02.webp"
+  alt: "Castillo de Santa Catalina, Jaén"
+- src: "/images/actividades/jaen/catedral/catedral-w00.webp"
+  alt: "Catedral de Jaén"
+- src: "/images/actividades/jaen/banos-arabes/banos-arabes-jaen-columnas.webp"
+  alt: "Columnas y arcos de los Baños Árabes"
 ratingProveedor: 4.9
 numeroOpiniones: 87
 atraccionesRelacionadas:

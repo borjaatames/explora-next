@@ -76,6 +76,10 @@ galeria:
   alt: "Cabo de Gata coastline (7)"
 - src: "https://imgcdn.bokun.tools/24c3fc68-20e1-4a88-b4c8-857104aa30d3.jpeg"
   alt: "Cabo de Gata coastline (8)"
+- src: "/images/actividades/almeria/cabo-de-gata/cabo-de-gata-w02.webp"
+  alt: "Cabo de Gata"
+- src: "/images/actividades/almeria/playa-muertos/playa-muertos-w02.webp"
+  alt: "Playa de los Muertos, Carboneras"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

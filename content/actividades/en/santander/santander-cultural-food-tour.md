@@ -60,6 +60,20 @@ imagenAlt: "Mercado de la Esperanza in Santander"
 galeria:
 - src: "/images/actividades/santander/mercado/mercado-esperanza-panoramica.webp"
   alt: "Panorama of Mercado de la Esperanza"
+- src: "/images/actividades/santander/pereda/pereda-w01.webp"
+  alt: "Paseo de Pereda, Santander"
+- src: "/images/actividades/santander/catedral/catedral-w00.webp"
+  alt: "Santander Cathedral"
+- src: "/images/actividades/santander/botin/botin-w00.webp"
+  alt: "Centro Botín, Santander"
+- src: "/images/actividades/santander/mercado/mercado-w03.webp"
+  alt: "Esperanza Market, Santander"
+- src: "/images/actividades/santander/pereda/pereda-w00.webp"
+  alt: "Paseo de Pereda, Santander"
+- src: "/images/actividades/santander/catedral/catedral-santander-interior.webp"
+  alt: "Interior of Santander Cathedral"
+- src: "/images/actividades/santander/botin/botin-w01.webp"
+  alt: "Centro Botín, Santander"
 ratingProveedor: 4.9
 numeroOpiniones: 6
 atraccionesRelacionadas:

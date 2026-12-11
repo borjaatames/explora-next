@@ -67,6 +67,20 @@ galeria:
   alt: "Aceite de oliva de Jaén (2)"
 - src: "https://imgcdn.bokun.tools/ec4513e3-145e-4195-ae67-3b66e0a36a5c.jpeg"
   alt: "Aceite de oliva de Jaén (3)"
+- src: "/images/actividades/jaen/olivar/olivar-pe-29749216.webp"
+  alt: "Olivar de Jaén"
+- src: "/images/actividades/jaen/almazara/almazara-pi-3803133.webp"
+  alt: "Almazara de aceite de oliva"
+- src: "/images/actividades/jaen/aceite/aceite-pi-2657696.webp"
+  alt: "Aceite de oliva virgen extra"
+- src: "/images/actividades/jaen/aceituna/aceituna-w01.webp"
+  alt: "Recogida de la aceituna"
+- src: "/images/actividades/jaen/olivar/olivar-pi-4082872.webp"
+  alt: "Olivar de Jaén"
+- src: "/images/actividades/jaen/almazara/almazara-pe-15565294.webp"
+  alt: "Almazara de aceite de oliva"
+- src: "/images/actividades/jaen/aceite/aceite-pi-1596417.webp"
+  alt: "Aceite de oliva virgen extra"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

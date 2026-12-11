@@ -62,6 +62,20 @@ imagenAlt: "Cathédrale de Jaén"
 galeria:
 - src: "/images/actividades/jaen/catedral-jaen/catedral-jaen-498573-2.webp"
   alt: "Cathédrale de Jaén"
+- src: "/images/actividades/jaen/catedral/catedral-w09.webp"
+  alt: "Cathédrale de Jaén"
+- src: "/images/actividades/jaen/catedral/catedral-w08.webp"
+  alt: "Cathédrale de Jaén"
+- src: "/images/actividades/jaen/catedral-interior/catedral-interior-w07.webp"
+  alt: "Intérieur de la cathédrale de Jaén"
+- src: "/images/actividades/jaen/catedral/catedral-w00.webp"
+  alt: "Cathédrale de Jaén"
+- src: "/images/actividades/jaen/catedral-interior/catedral-interior-w09.webp"
+  alt: "Intérieur de la cathédrale de Jaén"
+- src: "/images/actividades/jaen/catedral/catedral-w11.webp"
+  alt: "Cathédrale de Jaén"
+- src: "/images/actividades/jaen/catedral-interior/catedral-interior-w08.webp"
+  alt: "Intérieur de la cathédrale de Jaén"
 ratingProveedor: 4.7
 numeroOpiniones: 25
 atraccionesRelacionadas:

@@ -65,6 +65,22 @@ imagenAlt: "La Concha bay and beach in San Sebastián"
 galeria:
 - src: "/images/actividades/san-sebastian/la-concha/la-concha-ciudad.webp"
   alt: "San Sebastián and La Concha from above"
+- src: "/images/actividades/san-sebastian/la-concha/la-concha-w00.webp"
+  alt: "La Concha beach, San Sebastián"
+- src: "/images/actividades/san-sebastian/ayuntamiento/ayuntamiento-w00.webp"
+  alt: "San Sebastián City Hall"
+- src: "/images/actividades/san-sebastian/parte-vieja/parte-vieja-w00.webp"
+  alt: "San Sebastián Old Town"
+- src: "/images/actividades/san-sebastian/plaza-constitucion/plaza-constitucion-w00.webp"
+  alt: "Plaza de la Constitución, San Sebastián"
+- src: "/images/actividades/san-sebastian/santa-maria/santa-maria-w00.webp"
+  alt: "Basilica of Santa María del Coro, San Sebastián"
+- src: "/images/actividades/san-sebastian/puerto/puerto-w00.webp"
+  alt: "San Sebastián harbour"
+- src: "/images/actividades/san-sebastian/buen-pastor/buen-pastor-w00.webp"
+  alt: "Buen Pastor Cathedral, San Sebastián"
+- src: "/images/actividades/san-sebastian/maria-cristina/maria-cristina-w00.webp"
+  alt: "María Cristina Bridge, San Sebastián"
 ratingProveedor: 4.6
 numeroOpiniones: 129
 atraccionesRelacionadas:

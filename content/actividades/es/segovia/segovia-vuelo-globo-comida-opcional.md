@@ -64,6 +64,22 @@ imagenAlt: "Silueta de un globo aerostático al sol bajo"
 galeria:
 - src: "/images/actividades/segovia/globo/grabado-globo-alcazar.webp"
   alt: "Grabado del primer vuelo militar en globo junto al Alcázar"
+- src: "/images/actividades/segovia/globo/globo-pe-22725860.webp"
+  alt: "Globo aerostático sobre Segovia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w00.webp"
+  alt: "Vista de Segovia"
+- src: "/images/actividades/segovia/globo/globo-pi-6786313.webp"
+  alt: "Globo aerostático sobre Segovia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w01.webp"
+  alt: "Vista de Segovia"
+- src: "/images/actividades/segovia/globo/globo-pi-6786315.webp"
+  alt: "Globo aerostático sobre Segovia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w04.webp"
+  alt: "Vista de Segovia"
+- src: "/images/actividades/segovia/globo/globo-pi-6786317.webp"
+  alt: "Globo aerostático sobre Segovia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w10.webp"
+  alt: "Vista de Segovia"
 ratingProveedor: 5.0
 numeroOpiniones: 17
 atraccionesRelacionadas:

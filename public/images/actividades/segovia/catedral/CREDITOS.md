@@ -5,3 +5,17 @@
 - catedral-exterior-2.webp — "Exterior de la catedral de Segovia 06.jpg", Miguel Hermoso Cuesta, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
 - portada-claustro.webp — "Portada de entrada al claustro de la Catedral de Segovia.jpg", José Luis Filpo Cabana, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
 - puerta-claustro-detalle.webp — "Puerta claustro Segovia 03.JPG", Miguel Hermoso Cuesta, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- catedral-w00.webp — "Catedral de Santa María de Segovia - 01.jpg", Carlos Delgado, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- catedral-w04.webp — "Catedral, Segovia, España, 2024-06-14, DD 22.jpg", Diego Delso, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- catedral-w07.webp — "Catedral, Segovia, España, 2024-06-14, DD 31.jpg", Diego Delso, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- catedral-w02.webp — "Catedral, Segovia, España, 2024-06-14, DD 36-38 HDR.jpg", Diego Delso, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- catedral-w03.webp — "Catedral, Segovia, España, 2024-06-14, DD 66-68 HDR.jpg", Diego Delso, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- catedral-w08.webp — "Catedral, Segovia, España, 2024-06-14, DD 32-34 HDR.jpg", Diego Delso, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- catedral-w11.webp — "CATEDRAL DE SEGOVIA AGOSTO 2.010 - panoramio.jpg", m.dolores paderne sa…, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- catedral-w05.webp — "Catedral de Santa María de Segovia - 36.jpg", Carlos Delgado, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- catedral-w10.webp — "Catedral de Segovia en marzo de 2022 09.jpg", Emilio J. Rodríguez Posada, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- catedral-pe-20270663.webp — Pexels, foto 20270663 de Javier Balseiro, Licencia Pexels, https://www.pexels.com/photo/traditional-cathedral-in-spain-20270663/ (recorte 1600×1200).
+- catedral-pi-1402545.webp — Pixabay, foto 1402545 de BarbeeAnne, Licencia Pixabay, https://pixabay.com/photos/espa%C3%B1a-la-bella-spain-segovia-1402545/ (recorte 1600×1200).
+- catedral-pi-93072.webp — Pixabay, foto 93072 de 12019, Licencia Pixabay, https://pixabay.com/photos/segovia-spain-cathedral-spires-93072/ (recorte 1600×1200).
+- catedral-pi-1375908.webp — Pixabay, foto 1375908 de gavilla, Licencia Pixabay, https://pixabay.com/photos/segovia-cathedral-monument-city-1375908/ (recorte 1600×1200).
+- catedral-un-lq9nykse6g4.webp — Unsplash, foto lq9NYkSe6g4 de Jordi Vich Navarro, Licencia Unsplash, https://unsplash.com/photos/a-view-of-a-city-with-mountains-in-the-background-lq9NYkSe6g4 (recorte 1600×1200).

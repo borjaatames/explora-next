@@ -60,6 +60,20 @@ imagenAlt: "Arches of the Segovia Aqueduct"
 galeria:
 - src: "/images/actividades/segovia/acueducto/acueducto-azoguejo.webp"
   alt: "The Aqueduct over Plaza del Azoguejo"
+- src: "/images/actividades/segovia/catedral/catedral-w00.webp"
+  alt: "Segovia Cathedral"
+- src: "/images/actividades/segovia/alcazar/alcazar-w00.webp"
+  alt: "Alcázar of Segovia"
+- src: "/images/actividades/segovia/catedral-interior/catedral-interior-w06.webp"
+  alt: "Inside Segovia Cathedral"
+- src: "/images/actividades/segovia/alcazar-interior/alcazar-interior-w01.webp"
+  alt: "Inside the Alcázar of Segovia"
+- src: "/images/actividades/segovia/plaza-mayor/plaza-mayor-w00.webp"
+  alt: "Plaza Mayor, Segovia"
+- src: "/images/actividades/segovia/acueducto/acueducto-w02.webp"
+  alt: "Segovia Aqueduct"
+- src: "/images/actividades/segovia/catedral/catedral-w04.webp"
+  alt: "Segovia Cathedral"
 ratingProveedor: 4.2
 numeroOpiniones: 324
 atraccionesRelacionadas:

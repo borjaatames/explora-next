@@ -62,6 +62,22 @@ imagenAlt: "Restos de las termas romanas bajo Toledo"
 galeria:
 - src: "/images/actividades/toledo/subterraneo/toledo-subterraneo-restos.webp"
   alt: "Espacio subterráneo con restos históricos en Toledo"
+- src: "/images/actividades/toledo/san-roman/san-roman-w06.webp"
+  alt: "Iglesia de San Román, Toledo"
+- src: "/images/actividades/toledo/salvador/salvador-w00.webp"
+  alt: "Iglesia del Salvador, Toledo"
+- src: "/images/actividades/toledo/jesuitas/jesuitas-w09.webp"
+  alt: "Iglesia de los Jesuitas, Toledo"
+- src: "/images/actividades/toledo/san-roman/san-roman-w02.webp"
+  alt: "Iglesia de San Román, Toledo"
+- src: "/images/actividades/toledo/salvador/salvador-w08.webp"
+  alt: "Iglesia del Salvador, Toledo"
+- src: "/images/actividades/toledo/jesuitas/jesuitas-w06.webp"
+  alt: "Iglesia de los Jesuitas, Toledo"
+- src: "/images/actividades/toledo/subterraneo/termas-galeria.webp"
+  alt: "Galería de las termas romanas"
+- src: "/images/actividades/toledo/san-roman/san-roman-w07.webp"
+  alt: "Iglesia de San Román, Toledo"
 ratingProveedor: 4.7
 numeroOpiniones: 255
 atraccionesRelacionadas:

@@ -65,6 +65,22 @@ imagenAlt: "Dunes et marais de Doñana"
 galeria:
 - src: "/images/actividades/huelva/donana/caballos-marisma-donana.webp"
   alt: "Chevaux dans les marais de Doñana"
+- src: "/images/actividades/huelva/el-rocio/el-rocio-w06.webp"
+  alt: "El Rocío"
+- src: "/images/actividades/huelva/donana/donana-w03.webp"
+  alt: "Parc national de Doñana"
+- src: "/images/actividades/huelva/rocio/rocio-pe-16778545.webp"
+  alt: "El Rocío"
+- src: "/images/actividades/huelva/el-rocio/el-rocio-w09.webp"
+  alt: "El Rocío"
+- src: "/images/actividades/huelva/donana/donana-w08.webp"
+  alt: "Parc national de Doñana"
+- src: "/images/actividades/huelva/rocio/rocio-pi-285338.webp"
+  alt: "El Rocío"
+- src: "/images/actividades/huelva/el-rocio/el-rocio-w00.webp"
+  alt: "El Rocío"
+- src: "/images/actividades/huelva/donana/donana-w05.webp"
+  alt: "Parc national de Doñana"
 ratingProveedor: 4.3
 numeroOpiniones: 209
 atraccionesRelacionadas:

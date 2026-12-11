@@ -62,6 +62,22 @@ imagenAlt: "The Rocher de la Vierge in Biarritz"
 galeria:
 - src: "/images/actividades/san-sebastian/biarritz/biarritz-costa.webp"
   alt: "Biarritz coast with the Rocher de la Vierge"
+- src: "/images/actividades/san-sebastian/biarritz/biarritz-w00.webp"
+  alt: "Biarritz"
+- src: "/images/actividades/san-sebastian/bayona/bayona-w00.webp"
+  alt: "Bayonne"
+- src: "/images/actividades/san-sebastian/san-juan-de-luz/san-juan-de-luz-w01.webp"
+  alt: "Saint-Jean-de-Luz"
+- src: "/images/actividades/san-sebastian/biarritz/biarritz-w01.webp"
+  alt: "Biarritz"
+- src: "/images/actividades/san-sebastian/san-juan-de-luz/san-juan-de-luz-w02.webp"
+  alt: "Saint-Jean-de-Luz"
+- src: "/images/actividades/san-sebastian/biarritz/biarritz-w04.webp"
+  alt: "Biarritz"
+- src: "/images/actividades/san-sebastian/san-juan-de-luz/san-juan-de-luz-w07.webp"
+  alt: "Saint-Jean-de-Luz"
+- src: "/images/actividades/san-sebastian/biarritz/biarritz-w05.webp"
+  alt: "Biarritz"
 ratingProveedor: 4.5
 numeroOpiniones: 68
 atraccionesRelacionadas:

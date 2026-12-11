@@ -60,6 +60,20 @@ imagenAlt: "Viñedos junto a Laguardia"
 galeria:
 - src: "/images/actividades/san-sebastian/rioja/vinedo-laguardia-invierno.webp"
   alt: "Viñedo de Laguardia en invierno"
+- src: "/images/actividades/san-sebastian/vinedos/vinedos-w02.webp"
+  alt: "Viñedos de la Rioja Alavesa"
+- src: "/images/actividades/san-sebastian/vinedos/vinedos-w03.webp"
+  alt: "Viñedos de la Rioja Alavesa"
+- src: "/images/actividades/san-sebastian/rioja-alavesa/rioja-alavesa-w05.webp"
+  alt: "Laguardia, Rioja Alavesa"
+- src: "/images/actividades/san-sebastian/vinedos/vinedos-w04.webp"
+  alt: "Viñedos de la Rioja Alavesa"
+- src: "/images/actividades/san-sebastian/rioja-alavesa/rioja-alavesa-w08.webp"
+  alt: "Laguardia, Rioja Alavesa"
+- src: "/images/actividades/san-sebastian/vinedos/vinedos-w00.webp"
+  alt: "Viñedos de la Rioja Alavesa"
+- src: "/images/actividades/san-sebastian/rioja-alavesa/rioja-alavesa-w09.webp"
+  alt: "Laguardia, Rioja Alavesa"
 ratingProveedor: 4.8
 numeroOpiniones: 72
 atraccionesRelacionadas:

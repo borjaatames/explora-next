@@ -60,6 +60,20 @@ imagenAlt: "Queso Mahón-Menorca"
 galeria:
 - src: "/images/actividades/menorca/queso/quesos-menorca-mercado.webp"
   alt: "Quesos de Menorca en un mercado"
+- src: "/images/actividades/menorca/queso/queso-w01.webp"
+  alt: "Queso Mahón-Menorca"
+- src: "/images/actividades/menorca/queso/queso-w03.webp"
+  alt: "Queso Mahón-Menorca"
+- src: "/images/actividades/menorca/queso/queso-pe-8287393.webp"
+  alt: "Queso Mahón-Menorca"
+- src: "/images/actividades/menorca/queso/queso-pi-2785.webp"
+  alt: "Queso Mahón-Menorca"
+- src: "/images/actividades/menorca/queso/queso-pe-10560868.webp"
+  alt: "Queso Mahón-Menorca"
+- src: "/images/actividades/menorca/queso/queso-pi-6153716.webp"
+  alt: "Queso Mahón-Menorca"
+- src: "/images/actividades/menorca/queso/queso-mahon.webp"
+  alt: "Queso de Mahón"
 ratingProveedor: 4.6
 numeroOpiniones: 238
 atraccionesRelacionadas:

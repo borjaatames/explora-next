@@ -58,6 +58,23 @@ keywords:
 - "puy du fou park toledo"
 imagen: "/images/actividades/toledo/puy-du-fou/puy-du-fou-arco.webp"
 imagenAlt: "Horseshoe arch at Puy du Fou Spain"
+galeria:
+- src: "/images/actividades/toledo/puy-du-fou/puy-du-fou-w00.webp"
+  alt: "Puy du Fou España"
+- src: "/images/actividades/toledo/puy-du-fou/puy-du-fou-w02.webp"
+  alt: "Puy du Fou España"
+- src: "/images/actividades/toledo/puy-du-fou/puy-du-fou-w03.webp"
+  alt: "Puy du Fou España"
+- src: "/images/actividades/toledo/puy-du-fou/puy-du-fou-w05.webp"
+  alt: "Puy du Fou España"
+- src: "/images/actividades/toledo/puy-du-fou/puy-du-fou-w08.webp"
+  alt: "Puy du Fou España"
+- src: "/images/actividades/toledo/puy-du-fou/puy-du-fou-w11.webp"
+  alt: "Puy du Fou España"
+- src: "/images/actividades/toledo/puy-du-fou/puy-du-fou-pueblo.webp"
+  alt: "Recreated village at Puy du Fou Spain"
+- src: "/images/actividades/toledo/puy-du-fou/sueno-de-toledo-escenario.webp"
+  alt: "Night stage at Puy du Fou Spain"
 ratingProveedor: 4.7
 numeroOpiniones: 58
 atraccionesRelacionadas:

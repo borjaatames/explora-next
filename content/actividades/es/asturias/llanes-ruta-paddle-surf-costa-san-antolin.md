@@ -77,6 +77,10 @@ galeria:
   alt: "Playa de San Antolín en Llanes (7)"
 - src: "https://imgcdn.bokun.tools/3d647573-9936-44ed-a1d4-ab55a3535626.jpeg"
   alt: "Playa de San Antolín en Llanes (8)"
+- src: "/images/actividades/asturias/san-antolin/san-antolin-w00.webp"
+  alt: "Playa de San Antolín, Llanes"
+- src: "/images/actividades/santander/surf/surf-pe-38942920.webp"
+  alt: "Clase de surf en la playa"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

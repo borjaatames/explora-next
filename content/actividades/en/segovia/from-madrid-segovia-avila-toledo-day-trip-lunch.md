@@ -60,6 +60,20 @@ imagenAlt: "The walls of Ávila"
 galeria:
 - src: "/images/actividades/segovia/avila/murallas-avila-2.webp"
   alt: "Section of the Ávila walls"
+- src: "/images/actividades/segovia/avila/avila-w04.webp"
+  alt: "Walls of Ávila"
+- src: "/images/actividades/segovia/acueducto/acueducto-w01.webp"
+  alt: "Segovia Aqueduct"
+- src: "/images/actividades/segovia/alcazar/alcazar-w00.webp"
+  alt: "Alcázar of Segovia"
+- src: "/images/actividades/toledo/panoramica/panoramica-pe-11829276.webp"
+  alt: "View of Toledo and the Tagus"
+- src: "/images/actividades/segovia/catedral/catedral-w00.webp"
+  alt: "Segovia Cathedral"
+- src: "/images/actividades/toledo/catedral/catedral-pe-39574818.webp"
+  alt: "Toledo Cathedral"
+- src: "/images/actividades/segovia/acueducto/acueducto-w02.webp"
+  alt: "Segovia Aqueduct"
 ratingProveedor: 4.7
 numeroOpiniones: 980
 atraccionesRelacionadas:

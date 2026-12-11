@@ -65,6 +65,25 @@ keywords:
 - "climb segovia cathedral"
 imagen: "/images/actividades/segovia/catedral/catedral-segovia-trascoro.webp"
 imagenAlt: "Retrochoir of Segovia Cathedral"
+galeria:
+- src: "/images/actividades/segovia/catedral/catedral-w00.webp"
+  alt: "Segovia Cathedral"
+- src: "/images/actividades/segovia/panoramica/panoramica-w00.webp"
+  alt: "View of Segovia"
+- src: "/images/actividades/segovia/catedral-interior/catedral-interior-w06.webp"
+  alt: "Inside Segovia Cathedral"
+- src: "/images/actividades/segovia/plaza-mayor/plaza-mayor-w00.webp"
+  alt: "Plaza Mayor, Segovia"
+- src: "/images/actividades/segovia/catedral/catedral-w04.webp"
+  alt: "Segovia Cathedral"
+- src: "/images/actividades/segovia/panoramica/panoramica-w01.webp"
+  alt: "View of Segovia"
+- src: "/images/actividades/segovia/catedral-interior/catedral-interior-w08.webp"
+  alt: "Inside Segovia Cathedral"
+- src: "/images/actividades/segovia/plaza-mayor/plaza-mayor-w02.webp"
+  alt: "Plaza Mayor, Segovia"
+- src: "/images/actividades/segovia/catedral/catedral-w07.webp"
+  alt: "Segovia Cathedral"
 ratingProveedor: 4.6
 numeroOpiniones: 103
 atraccionesRelacionadas:

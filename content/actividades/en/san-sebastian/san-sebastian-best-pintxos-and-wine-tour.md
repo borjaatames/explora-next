@@ -63,6 +63,22 @@ imagenAlt: "Selection of pintxos on a bar counter"
 galeria:
 - src: "/images/actividades/san-sebastian/pintxos/barra-pintxos.webp"
   alt: "Pintxos bar in San Sebastián"
+- src: "/images/actividades/san-sebastian/pintxos/pintxos-w02.webp"
+  alt: "Pintxos in San Sebastián"
+- src: "/images/actividades/san-sebastian/parte-vieja/parte-vieja-w00.webp"
+  alt: "San Sebastián Old Town"
+- src: "/images/actividades/san-sebastian/plaza-constitucion/plaza-constitucion-w00.webp"
+  alt: "Plaza de la Constitución, San Sebastián"
+- src: "/images/actividades/san-sebastian/santa-maria/santa-maria-w00.webp"
+  alt: "Basilica of Santa María del Coro, San Sebastián"
+- src: "/images/actividades/san-sebastian/puerto/puerto-w00.webp"
+  alt: "San Sebastián harbour"
+- src: "/images/actividades/san-sebastian/pintxos/pintxos-w04.webp"
+  alt: "Pintxos in San Sebastián"
+- src: "/images/actividades/san-sebastian/parte-vieja/parte-vieja-w01.webp"
+  alt: "San Sebastián Old Town"
+- src: "/images/actividades/san-sebastian/plaza-constitucion/plaza-constitucion-w01.webp"
+  alt: "Plaza de la Constitución, San Sebastián"
 ratingProveedor: 4.9
 numeroOpiniones: 658
 atraccionesRelacionadas:

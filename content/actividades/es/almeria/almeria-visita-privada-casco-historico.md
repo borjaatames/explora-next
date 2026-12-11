@@ -91,6 +91,10 @@ galeria:
   alt: "La Alcazaba de Almería (7)"
 - src: "https://imgcdn.bokun.tools/39e453a0-ce39-406e-b44d-4582a627108c.jpg"
   alt: "La Alcazaba de Almería (8)"
+- src: "/images/actividades/almeria/alcazaba/alcazaba-w00.webp"
+  alt: "Alcazaba de Almería"
+- src: "/images/actividades/almeria/catedral/catedral-w02.webp"
+  alt: "Catedral de Almería"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

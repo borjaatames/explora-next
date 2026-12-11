@@ -64,6 +64,20 @@ imagenAlt: "Colegiata de Santa Juliana en Santillana del Mar"
 galeria:
 - src: "/images/actividades/santander/santillana/santillana-del-mar.webp"
   alt: "Vista de Santillana del Mar y sus alrededores"
+- src: "/images/actividades/santander/altamira/altamira-w00.webp"
+  alt: "Museo de Altamira"
+- src: "/images/actividades/santander/santillana/santillana-w06.webp"
+  alt: "Santillana del Mar"
+- src: "/images/actividades/santander/altamira/altamira-w01.webp"
+  alt: "Museo de Altamira"
+- src: "/images/actividades/santander/santillana/santillana-w08.webp"
+  alt: "Santillana del Mar"
+- src: "/images/actividades/santander/altamira/neocueva-acceso.webp"
+  alt: "Museo de Altamira"
+- src: "/images/actividades/santander/santillana/santillana-w07.webp"
+  alt: "Santillana del Mar"
+- src: "/images/actividades/santander/altamira/neocueva.webp"
+  alt: "Museo de Altamira"
 ratingProveedor: 4.8
 numeroOpiniones: 162
 atraccionesRelacionadas:

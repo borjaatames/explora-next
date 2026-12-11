@@ -60,6 +60,20 @@ imagenAlt: "La Mancha windmills"
 galeria:
 - src: "/images/actividades/toledo/molinos/molinos-anochecer.webp"
   alt: "La Mancha windmills at dusk"
+- src: "/images/actividades/toledo/panoramica/panoramica-pe-11829276.webp"
+  alt: "View of Toledo and the Tagus"
+- src: "/images/actividades/toledo/catedral/catedral-pe-39574818.webp"
+  alt: "Toledo Cathedral"
+- src: "/images/actividades/toledo/consuegra/consuegra-w05.webp"
+  alt: "Windmills of Consuegra"
+- src: "/images/actividades/toledo/panoramica/panoramica-pe-20300744.webp"
+  alt: "View of Toledo and the Tagus"
+- src: "/images/actividades/toledo/catedral/catedral-pe-37389626.webp"
+  alt: "Toledo Cathedral"
+- src: "/images/actividades/toledo/consuegra/consuegra-w06.webp"
+  alt: "Windmills of Consuegra"
+- src: "/images/actividades/toledo/panoramica/panoramica-pe-39657693.webp"
+  alt: "View of Toledo and the Tagus"
 ratingProveedor: 4.9
 numeroOpiniones: 142
 atraccionesRelacionadas:

@@ -3,3 +3,11 @@
 - tabernas-ramblas.webp — "Desierto de Tabernas, Almería (8603339045).jpg", Pablo, CC BY 2.0, Wikimedia Commons (recorte 1600×1200).
 - rambla-tabernas.webp — "Rambla en el Desierto de Tabernas (2).jpg", Juanjo Salvador, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
 - castillo-tabernas-atardecer.webp — "IAPH 70 0010170 (cropped eswikivoyage).jpg", Juan Carlos Cazalla Montijano, CC BY 4.0, Wikimedia Commons (recorte 1600×1200).
+- tabernas-w05.webp — "Looking west from the Desierto de Tabernas (6394537429).jpg", Roy Luck, CC BY 2.0, Wikimedia Commons (recorte 1600×1200).
+- tabernas-w01.webp — "Desierto de Tabernas, Almería (8603339045).jpg", Pablo, CC BY 2.0, Wikimedia Commons (recorte 1600×1200).
+- tabernas-w02.webp — "Desierto de Tabernas, Almería (8603335295).jpg", Pablo, CC BY 2.0, Wikimedia Commons (recorte 1600×1200).
+- tabernas-w11.webp — "Parada en Desierto de Tabernas by Maksym Abramov.jpg", Maksym Abramov, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- tabernas-w03.webp — "Desierto de Tabernas, Almería (8603329897).jpg", Pablo, CC BY 2.0, Wikimedia Commons (recorte 1600×1200).
+- tabernas-w09.webp — "Atardece en Desierto de Tabernas by Maksym Abramov.jpg", Maksym Abramov, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- tabernas-pe-29345092.webp — Pexels, foto 29345092 de ?, ,  (recorte 1600×1200).
+- tabernas-pe-14776702.webp — Pexels, foto 14776702 de ?, ,  (recorte 1600×1200).

@@ -64,6 +64,22 @@ imagenAlt: "Mongolfiera"
 galeria:
 - src: "/images/actividades/segovia/globo/globo-inflando.webp"
   alt: "Pallone in fase di gonfiaggio"
+- src: "/images/actividades/segovia/globo/globo-pe-22725860.webp"
+  alt: "Mongolfiera sopra Segovia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w00.webp"
+  alt: "Vista di Segovia"
+- src: "/images/actividades/segovia/globo/globo-pi-6786313.webp"
+  alt: "Mongolfiera sopra Segovia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w01.webp"
+  alt: "Vista di Segovia"
+- src: "/images/actividades/segovia/globo/globo-pi-6786315.webp"
+  alt: "Mongolfiera sopra Segovia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w04.webp"
+  alt: "Vista di Segovia"
+- src: "/images/actividades/segovia/globo/globo-pi-6786317.webp"
+  alt: "Mongolfiera sopra Segovia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w10.webp"
+  alt: "Vista di Segovia"
 ratingProveedor: 4.9
 numeroOpiniones: 64
 atraccionesRelacionadas:

@@ -61,6 +61,22 @@ imagenAlt: "Belchite old town"
 galeria:
 - src: "/images/actividades/zaragoza/belchite/belchite-ruinas.webp"
   alt: "Ruins of Belchite old town"
+- src: "/images/actividades/jaen/aceite/aceite-pi-2657696.webp"
+  alt: "Extra virgin olive oil"
+- src: "/images/actividades/jaen/aceite/aceite-pi-1596417.webp"
+  alt: "Extra virgin olive oil"
+- src: "/images/actividades/zaragoza/belchite/belchite-w06.webp"
+  alt: "Old town of Belchite"
+- src: "/images/actividades/jaen/aceite/aceite-pe-35636872.webp"
+  alt: "Extra virgin olive oil"
+- src: "/images/actividades/zaragoza/belchite/belchite-w08.webp"
+  alt: "Old town of Belchite"
+- src: "/images/actividades/jaen/aceite/aceite-jaen.webp"
+  alt: "Olive groves at Garcíez, Jaén"
+- src: "/images/actividades/zaragoza/belchite/belchite-w10.webp"
+  alt: "Old town of Belchite"
+- src: "/images/actividades/jaen/aceite/almazara-antigua.webp"
+  alt: "Olive oil jar"
 ratingProveedor: 5.0
 numeroOpiniones: 35
 atraccionesRelacionadas:

@@ -81,6 +81,12 @@ galeria:
   alt: "San Sebastián, a stop on the mobile tour (6)"
 - src: "https://imgcdn.bokun.tools/31f86ba3-b14f-4660-ab26-529ead5be3b0.jpg"
   alt: "San Sebastián, a stop on the mobile tour (7)"
+- src: "/images/actividades/san-sebastian/la-concha/la-concha-w00.webp"
+  alt: "La Concha beach, San Sebastián"
+- src: "/images/actividades/san-sebastian/ayuntamiento/ayuntamiento-w00.webp"
+  alt: "San Sebastián City Hall"
+- src: "/images/actividades/san-sebastian/parte-vieja/parte-vieja-w00.webp"
+  alt: "San Sebastián Old Town"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

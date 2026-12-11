@@ -57,6 +57,25 @@ keywords:
 - "capricho de gaudí excursión"
 imagen: "/images/actividades/santander/comillas/universidad-pontificia.webp"
 imagenAlt: "Antigua Universidad Pontificia de Comillas"
+galeria:
+- src: "/images/actividades/santander/capricho/capricho-w01.webp"
+  alt: "El Capricho de Gaudí, Comillas"
+- src: "/images/actividades/santander/comillas/comillas-w01.webp"
+  alt: "Comillas"
+- src: "/images/actividades/santander/capricho/capricho-w08.webp"
+  alt: "El Capricho de Gaudí, Comillas"
+- src: "/images/actividades/santander/comillas/comillas-w00.webp"
+  alt: "Comillas"
+- src: "/images/actividades/santander/capricho/capricho-w09.webp"
+  alt: "El Capricho de Gaudí, Comillas"
+- src: "/images/actividades/santander/comillas/comillas-pe-33360267.webp"
+  alt: "Comillas"
+- src: "/images/actividades/santander/capricho/capricho-w03.webp"
+  alt: "El Capricho de Gaudí, Comillas"
+- src: "/images/actividades/santander/comillas/capricho-de-gaudi-hortensias.webp"
+  alt: "El Capricho de Gaudí entre hortensias"
+- src: "/images/actividades/santander/capricho/capricho-w05.webp"
+  alt: "El Capricho de Gaudí, Comillas"
 ratingProveedor: 4.7
 numeroOpiniones: 30
 atraccionesRelacionadas:

@@ -63,6 +63,25 @@ keywords:
 - "o que ver em segóvia"
 imagen: "/images/actividades/segovia/catedral/catedral-segovia-coro.webp"
 imagenAlt: "Coro da Catedral de Segóvia"
+galeria:
+- src: "/images/actividades/segovia/catedral/catedral-w00.webp"
+  alt: "Catedral de Segóvia"
+- src: "/images/actividades/segovia/catedral-interior/catedral-interior-w06.webp"
+  alt: "Interior da Catedral de Segóvia"
+- src: "/images/actividades/segovia/plaza-mayor/plaza-mayor-w00.webp"
+  alt: "Plaza Mayor, Segóvia"
+- src: "/images/actividades/segovia/catedral/catedral-w04.webp"
+  alt: "Catedral de Segóvia"
+- src: "/images/actividades/segovia/catedral-interior/catedral-interior-w08.webp"
+  alt: "Interior da Catedral de Segóvia"
+- src: "/images/actividades/segovia/plaza-mayor/plaza-mayor-w02.webp"
+  alt: "Plaza Mayor, Segóvia"
+- src: "/images/actividades/segovia/catedral/catedral-w07.webp"
+  alt: "Catedral de Segóvia"
+- src: "/images/actividades/segovia/catedral-interior/catedral-interior-w09.webp"
+  alt: "Interior da Catedral de Segóvia"
+- src: "/images/actividades/segovia/plaza-mayor/plaza-mayor-w04.webp"
+  alt: "Plaza Mayor, Segóvia"
 ratingProveedor: 4.7
 numeroOpiniones: 308
 atraccionesRelacionadas:

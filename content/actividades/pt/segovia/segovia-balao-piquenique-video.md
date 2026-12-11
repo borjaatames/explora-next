@@ -63,6 +63,25 @@ keywords:
 - "balão segóvia piquenique"
 imagen: "/images/actividades/segovia/globo/globo-campos-castilla.webp"
 imagenAlt: "Balão de ar quente sobre campos de Castela"
+galeria:
+- src: "/images/actividades/segovia/globo/globo-pe-22725860.webp"
+  alt: "Balão de ar quente sobre Segóvia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w00.webp"
+  alt: "Vista de Segóvia"
+- src: "/images/actividades/segovia/globo/globo-pi-6786313.webp"
+  alt: "Balão de ar quente sobre Segóvia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w01.webp"
+  alt: "Vista de Segóvia"
+- src: "/images/actividades/segovia/globo/globo-pi-6786315.webp"
+  alt: "Balão de ar quente sobre Segóvia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w04.webp"
+  alt: "Vista de Segóvia"
+- src: "/images/actividades/segovia/globo/globo-pi-6786317.webp"
+  alt: "Balão de ar quente sobre Segóvia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w10.webp"
+  alt: "Vista de Segóvia"
+- src: "/images/actividades/segovia/globo/globo-pi-6786321.webp"
+  alt: "Balão de ar quente sobre Segóvia"
 ratingProveedor: 4.6
 numeroOpiniones: 5
 atraccionesRelacionadas:

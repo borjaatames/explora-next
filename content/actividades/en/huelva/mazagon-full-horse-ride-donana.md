@@ -64,6 +64,22 @@ imagenAlt: "Horses in Doñana"
 galeria:
 - src: "/images/actividades/huelva/donana/donana-1487864-2.webp"
   alt: "Horses in El Rocío village"
+- src: "/images/actividades/huelva/caballo-playa/caballo-playa-pi-456018.webp"
+  alt: "Horse ride on the beach"
+- src: "/images/actividades/huelva/mazagon/mazagon-w06.webp"
+  alt: "Mazagón beach"
+- src: "/images/actividades/huelva/caballos/caballos-w06.webp"
+  alt: "Horses in Doñana"
+- src: "/images/actividades/huelva/donana/donana-w03.webp"
+  alt: "Doñana National Park"
+- src: "/images/actividades/huelva/caballo-playa/caballo-playa-pe-11289051.webp"
+  alt: "Horse ride on the beach"
+- src: "/images/actividades/huelva/mazagon/mazagon-w04.webp"
+  alt: "Mazagón beach"
+- src: "/images/actividades/huelva/caballos/caballos-w02.webp"
+  alt: "Horses in Doñana"
+- src: "/images/actividades/huelva/donana/donana-w08.webp"
+  alt: "Doñana National Park"
 ratingProveedor: 5.0
 numeroOpiniones: 3
 atraccionesRelacionadas:

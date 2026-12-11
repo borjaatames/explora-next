@@ -64,6 +64,20 @@ imagenAlt: "Surf lesson on the beach"
 galeria:
 - src: "/images/actividades/santander/somo/escuela-surf.webp"
   alt: "Surf school"
+- src: "/images/actividades/santander/surf/surf-pe-38942920.webp"
+  alt: "Surf lesson on the beach"
+- src: "/images/actividades/santander/somo/somo-w00.webp"
+  alt: "Somo beach"
+- src: "/images/actividades/santander/surf/surf-pe-6299971.webp"
+  alt: "Surf lesson on the beach"
+- src: "/images/actividades/santander/surf/surf-pe-20265084.webp"
+  alt: "Surf lesson on the beach"
+- src: "/images/actividades/santander/surf/surf-pe-20265080.webp"
+  alt: "Surf lesson on the beach"
+- src: "/images/actividades/santander/surf/surf-pe-6560118.webp"
+  alt: "Surf lesson on the beach"
+- src: "/images/actividades/santander/surf/surf-pi-3473335.webp"
+  alt: "Surf lesson on the beach"
 ratingProveedor: 4.7
 numeroOpiniones: 123
 atraccionesRelacionadas:

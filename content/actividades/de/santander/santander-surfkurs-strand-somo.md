@@ -64,6 +64,20 @@ imagenAlt: "Surfkurs am Strand"
 galeria:
 - src: "/images/actividades/santander/somo/escuela-surf.webp"
   alt: "Surfschule"
+- src: "/images/actividades/santander/surf/surf-pe-38942920.webp"
+  alt: "Surfkurs am Strand"
+- src: "/images/actividades/santander/somo/somo-w00.webp"
+  alt: "Strand von Somo"
+- src: "/images/actividades/santander/surf/surf-pe-6299971.webp"
+  alt: "Surfkurs am Strand"
+- src: "/images/actividades/santander/surf/surf-pe-20265084.webp"
+  alt: "Surfkurs am Strand"
+- src: "/images/actividades/santander/surf/surf-pe-20265080.webp"
+  alt: "Surfkurs am Strand"
+- src: "/images/actividades/santander/surf/surf-pe-6560118.webp"
+  alt: "Surfkurs am Strand"
+- src: "/images/actividades/santander/surf/surf-pi-3473335.webp"
+  alt: "Surfkurs am Strand"
 ratingProveedor: 4.7
 numeroOpiniones: 123
 atraccionesRelacionadas:

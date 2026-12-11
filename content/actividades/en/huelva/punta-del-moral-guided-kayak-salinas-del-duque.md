@@ -61,6 +61,25 @@ keywords:
 - "kayak isla cristina"
 imagen: "/images/actividades/huelva/punta-del-moral/punta-del-moral.webp"
 imagenAlt: "Punta del Moral seafront"
+galeria:
+- src: "/images/actividades/huelva/punta-del-moral/punta-del-moral-w01.webp"
+  alt: "Punta del Moral"
+- src: "/images/actividades/huelva/isla-cristina/isla-cristina-w04.webp"
+  alt: "Isla Cristina"
+- src: "/images/actividades/huelva/ayamonte/ayamonte-w00.webp"
+  alt: "Ayamonte"
+- src: "/images/actividades/huelva/marismas/marismas-pe-32465104.webp"
+  alt: "Flamingos in the marshes"
+- src: "/images/actividades/huelva/isla-cristina/isla-cristina-w07.webp"
+  alt: "Isla Cristina"
+- src: "/images/actividades/huelva/ayamonte/ayamonte-w06.webp"
+  alt: "Ayamonte"
+- src: "/images/actividades/huelva/marismas/marismas-pe-37118462.webp"
+  alt: "Flamingos in the marshes"
+- src: "/images/actividades/huelva/isla-cristina/isla-cristina-w08.webp"
+  alt: "Isla Cristina"
+- src: "/images/actividades/huelva/ayamonte/ayamonte-w02.webp"
+  alt: "Ayamonte"
 ratingProveedor: 4.7
 numeroOpiniones: 4
 atraccionesRelacionadas:

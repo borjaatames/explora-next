@@ -92,6 +92,10 @@ galeria:
   alt: "Plaza renacentista en Úbeda (7)"
 - src: "https://imgcdn.bokun.tools/e6e701cf-7ace-4c23-8a18-d64c73dbfca4.jpg"
   alt: "Plaza renacentista en Úbeda (8)"
+- src: "/images/actividades/jaen/ubeda/ubeda-w07.webp"
+  alt: "Úbeda"
+- src: "/images/actividades/jaen/baeza-populo/baeza-populo-w01.webp"
+  alt: "Plaza del Pópulo, Baeza"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

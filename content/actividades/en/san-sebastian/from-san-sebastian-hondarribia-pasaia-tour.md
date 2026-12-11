@@ -59,6 +59,25 @@ keywords:
 - "basque coast day trip"
 imagen: "/images/actividades/san-sebastian/hondarribia/murallas-hondarribia.webp"
 imagenAlt: "The walls of Hondarribia"
+galeria:
+- src: "/images/actividades/san-sebastian/hondarribia/hondarribia-w04.webp"
+  alt: "Hondarribia"
+- src: "/images/actividades/san-sebastian/pasaia/pasaia-w00.webp"
+  alt: "Pasai Donibane"
+- src: "/images/actividades/san-sebastian/hondarribia/hondarribia-w10.webp"
+  alt: "Hondarribia"
+- src: "/images/actividades/san-sebastian/pasaia/pasaia-w04.webp"
+  alt: "Pasai Donibane"
+- src: "/images/actividades/san-sebastian/hondarribia/hondarribia-w11.webp"
+  alt: "Hondarribia"
+- src: "/images/actividades/san-sebastian/pasaia/pasaia-w05.webp"
+  alt: "Pasai Donibane"
+- src: "/images/actividades/san-sebastian/hondarribia/hondarribia-pe-14423261.webp"
+  alt: "Hondarribia"
+- src: "/images/actividades/san-sebastian/pasaia/pasaia-w10.webp"
+  alt: "Pasai Donibane"
+- src: "/images/actividades/san-sebastian/hondarribia/hondarribia-pe-32403480.webp"
+  alt: "Hondarribia"
 ratingProveedor: 4.7
 numeroOpiniones: 158
 atraccionesRelacionadas:

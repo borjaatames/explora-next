@@ -61,6 +61,20 @@ imagenAlt: "San Vicente de la Sonsierra among vineyards"
 galeria:
 - src: "/images/actividades/logrono/san-vicente-sonsierra/plaza-san-vicente.webp"
   alt: "Square in San Vicente de la Sonsierra"
+- src: "/images/actividades/logrono/san-vicente/san-vicente-w03.webp"
+  alt: "San Vicente de la Sonsierra"
+- src: "/images/actividades/logrono/vinedos/vinedos-w09.webp"
+  alt: "Vineyards of La Rioja"
+- src: "/images/actividades/logrono/bodega/bodega-pe-14018318.webp"
+  alt: "Barrels in a winery"
+- src: "/images/actividades/logrono/cata/cata-pe-31011781.webp"
+  alt: "Wine tasting"
+- src: "/images/actividades/logrono/vinedos/vinedos-w05.webp"
+  alt: "Vineyards of La Rioja"
+- src: "/images/actividades/logrono/bodega/bodega-pe-2581022.webp"
+  alt: "Barrels in a winery"
+- src: "/images/actividades/logrono/cata/cata-pi-1952051.webp"
+  alt: "Wine tasting"
 ratingProveedor: 5.0
 numeroOpiniones: 1
 atraccionesRelacionadas:

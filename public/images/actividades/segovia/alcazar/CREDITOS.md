@@ -4,3 +4,16 @@
 - armaduras-alcazar.webp — "Interior del Alcázar de Segovia, 2016 5.JPG", Benjamín Núñez González, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
 - patio-de-armas.webp — "Patio de Armas, Alcázar de Segovia.jpg", José Luis Filpo Cabana, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
 - patio-del-reloj.webp — "Patio Reloj Alcazar Segovia 2.JPG", Gryffindor, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- alcazar-w00.webp — "Segovia - Alcázar de Segovia 22 2017-10-24.jpg", Rafa Esteve, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- alcazar-w01.webp — "Segovia - Alcazar ext 02.jpg", Selbymay, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- alcazar-w02.webp — "Segovia - Alcázar de Segovia 05 2017-10-22.jpg", Rafa Esteve, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- alcazar-w09.webp — "Segovia - Alcazar ext 01.jpg", Selbymay, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- alcazar-w05.webp — "Alcázar of Segovia 11.jpg", Bernard Gagnon, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- alcazar-w11.webp — "Alcázar of Segovia 04.jpg", Bernard Gagnon, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- alcazar-w06.webp — "Alcázar of Segovia 13.jpg", Bernard Gagnon, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- alcazar-w04.webp — "Alcázar of Segovia 14.jpg", Bernard Gagnon, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- alcazar-pe-10157041.webp — Pexels, foto 10157041 de Ramon Perucho, Licencia Pexels, https://www.pexels.com/photo/landscape-with-castle-in-fields-10157041/ (recorte 1600×1200).
+- alcazar-pe-41224960.webp — Pexels, foto 41224960 de JOSE GALLARDO, Licencia Pexels, https://www.pexels.com/photo/majestic-alcazar-of-segovia-in-clear-daylight-41224960/ (recorte 1600×1200).
+- alcazar-pi-336719.webp — Pixabay, foto 336719 de Carlos_Bonilla_Miranda, Licencia Pixabay, https://pixabay.com/photos/castle-alcazar-palace-architecture-336719/ (recorte 1600×1200).
+- alcazar-pi-8566449.webp — Pixabay, foto 8566449 de ELG21, Licencia Pixabay, https://pixabay.com/photos/alcazar-de-segovia-castle-spain-8566449/ (recorte 1600×1200).
+- alcazar-un-jugqwreweqw.webp — Unsplash, foto jUGqWReweQw de Hasmik Ghazaryan Olson, Licencia Unsplash, https://unsplash.com/photos/a-large-castle-with-towers-and-turrets-on-a-sunny-day-jUGqWReweQw (recorte 1600×1200).

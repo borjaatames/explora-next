@@ -57,6 +57,23 @@ keywords:
 - "rioja monastery winery"
 imagen: "/images/actividades/logrono/mendavia/mendavia.webp"
 imagenAlt: "Mendavia"
+galeria:
+- src: "/images/actividades/logrono/vinedos/vinedos-w09.webp"
+  alt: "Vineyards of La Rioja"
+- src: "/images/actividades/logrono/bodega/bodega-pe-14018318.webp"
+  alt: "Barrels in a winery"
+- src: "/images/actividades/logrono/cata/cata-pe-31011781.webp"
+  alt: "Wine tasting"
+- src: "/images/actividades/logrono/mendavia/mendavia-w05.webp"
+  alt: "Mendavia"
+- src: "/images/actividades/logrono/vinedos/vinedos-w05.webp"
+  alt: "Vineyards of La Rioja"
+- src: "/images/actividades/logrono/bodega/bodega-pe-2581022.webp"
+  alt: "Barrels in a winery"
+- src: "/images/actividades/logrono/cata/cata-pi-1952051.webp"
+  alt: "Wine tasting"
+- src: "/images/actividades/logrono/vinedos/vinedos-w00.webp"
+  alt: "Vineyards of La Rioja"
 ratingProveedor: 5.0
 numeroOpiniones: 6
 atraccionesRelacionadas:

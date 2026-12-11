@@ -70,6 +70,18 @@ galeria:
   alt: "Catedral de Jaén (3)"
 - src: "https://imgcdn.bokun.tools/d363c0ae-4231-4e98-8671-7f477b02ba51.jpeg"
   alt: "Catedral de Jaén (4)"
+- src: "/images/actividades/jaen/catedral/catedral-w09.webp"
+  alt: "Catedral de Jaén"
+- src: "/images/actividades/jaen/catedral-interior/catedral-interior-w01.webp"
+  alt: "Interior de la Catedral de Jaén"
+- src: "/images/actividades/jaen/catedral/catedral-w08.webp"
+  alt: "Catedral de Jaén"
+- src: "/images/actividades/jaen/catedral-interior/catedral-interior-w07.webp"
+  alt: "Interior de la Catedral de Jaén"
+- src: "/images/actividades/jaen/catedral/catedral-w00.webp"
+  alt: "Catedral de Jaén"
+- src: "/images/actividades/jaen/catedral-interior/catedral-interior-w09.webp"
+  alt: "Interior de la Catedral de Jaén"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

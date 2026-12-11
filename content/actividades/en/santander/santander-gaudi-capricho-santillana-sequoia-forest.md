@@ -63,6 +63,22 @@ imagenAlt: "Gaudí's El Capricho in Comillas"
 galeria:
 - src: "/images/actividades/santander/comillas/capricho-de-gaudi-hortensias.webp"
   alt: "Gaudí's El Capricho among hydrangeas"
+- src: "/images/actividades/santander/santillana/santillana-w00.webp"
+  alt: "Santillana del Mar"
+- src: "/images/actividades/santander/secuoyas/secuoyas-w00.webp"
+  alt: "Sequoia forest of Cabezón de la Sal"
+- src: "/images/actividades/santander/comillas/comillas-w01.webp"
+  alt: "Comillas"
+- src: "/images/actividades/santander/capricho/capricho-w08.webp"
+  alt: "Gaudí's El Capricho, Comillas"
+- src: "/images/actividades/santander/santillana/santillana-w06.webp"
+  alt: "Santillana del Mar"
+- src: "/images/actividades/santander/comillas/comillas-w00.webp"
+  alt: "Comillas"
+- src: "/images/actividades/santander/santillana/santillana-w08.webp"
+  alt: "Santillana del Mar"
+- src: "/images/actividades/santander/comillas/comillas-pe-33360267.webp"
+  alt: "Comillas"
 ratingProveedor: 4.6
 numeroOpiniones: 114
 atraccionesRelacionadas:

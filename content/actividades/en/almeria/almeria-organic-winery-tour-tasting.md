@@ -60,6 +60,22 @@ imagenAlt: "Vineyard"
 galeria:
 - src: "/images/actividades/almeria/vino/vinedo-2.webp"
   alt: "Vineyard in spring"
+- src: "/images/actividades/logrono/cata/cata-pe-31011781.webp"
+  alt: "Wine tasting"
+- src: "/images/actividades/logrono/bodega/bodega-pe-14018318.webp"
+  alt: "Barrels in a winery"
+- src: "/images/actividades/logrono/cata/cata-pi-1952051.webp"
+  alt: "Wine tasting"
+- src: "/images/actividades/logrono/bodega/bodega-pe-2581022.webp"
+  alt: "Barrels in a winery"
+- src: "/images/actividades/logrono/cata/cata-pe-8775200.webp"
+  alt: "Wine tasting"
+- src: "/images/actividades/logrono/bodega/bodega-pi-2110737.webp"
+  alt: "Barrels in a winery"
+- src: "/images/actividades/logrono/cata/cata-pi-553467.webp"
+  alt: "Wine tasting"
+- src: "/images/actividades/logrono/bodega/bodega-pi-3943965.webp"
+  alt: "Barrels in a winery"
 ratingProveedor: 4.6
 numeroOpiniones: 11
 atraccionesRelacionadas:

@@ -81,6 +81,12 @@ galeria:
   alt: "Toledo, a stop on the mobile tour (6)"
 - src: "https://imgcdn.bokun.tools/e8dcdc4d-0374-4b8c-affc-6b2b1cb44c49.jpg"
   alt: "Toledo, a stop on the mobile tour (7)"
+- src: "/images/actividades/toledo/catedral/catedral-pe-39574818.webp"
+  alt: "Toledo Cathedral"
+- src: "/images/actividades/toledo/zocodover/zocodover-w00.webp"
+  alt: "Plaza de Zocodover, Toledo"
+- src: "/images/actividades/toledo/alcazar/alcazar-de-toledo-fachada.webp"
+  alt: "Façade of Toledo Alcázar"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

@@ -82,6 +82,10 @@ galeria:
   alt: "Winery in Rioja (7)"
 - src: "https://imgcdn.bokun.tools/dcb2635f-1a7b-4b7d-a9c5-4bdabf8b24cd.jpeg"
   alt: "Winery in Rioja (8)"
+- src: "/images/actividades/logrono/vinedos/vinedos-w09.webp"
+  alt: "Vineyards of La Rioja"
+- src: "/images/actividades/logrono/bodega/bodega-pe-14018318.webp"
+  alt: "Barrels in a winery"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

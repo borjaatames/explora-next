@@ -57,6 +57,23 @@ keywords:
 - "bodega monasterio rioja"
 imagen: "/images/actividades/logrono/mendavia/mendavia.webp"
 imagenAlt: "Mendavia"
+galeria:
+- src: "/images/actividades/logrono/vinedos/vinedos-w09.webp"
+  alt: "Viñedos de La Rioja"
+- src: "/images/actividades/logrono/bodega/bodega-pe-14018318.webp"
+  alt: "Barricas en una bodega"
+- src: "/images/actividades/logrono/cata/cata-pe-31011781.webp"
+  alt: "Cata de vinos"
+- src: "/images/actividades/logrono/mendavia/mendavia-w05.webp"
+  alt: "Mendavia"
+- src: "/images/actividades/logrono/vinedos/vinedos-w05.webp"
+  alt: "Viñedos de La Rioja"
+- src: "/images/actividades/logrono/bodega/bodega-pe-2581022.webp"
+  alt: "Barricas en una bodega"
+- src: "/images/actividades/logrono/cata/cata-pi-1952051.webp"
+  alt: "Cata de vinos"
+- src: "/images/actividades/logrono/vinedos/vinedos-w00.webp"
+  alt: "Viñedos de La Rioja"
 ratingProveedor: 5.0
 numeroOpiniones: 6
 atraccionesRelacionadas:

@@ -58,6 +58,22 @@ imagenAlt: "Neocave at the Altamira Museum"
 galeria:
 - src: "/images/actividades/santander/altamira/neocueva-acceso.webp"
   alt: "Entrance to the Altamira Neocave"
+- src: "/images/actividades/santander/santillana/santillana-w00.webp"
+  alt: "Santillana del Mar"
+- src: "/images/actividades/santander/capricho/capricho-w01.webp"
+  alt: "Gaudí's El Capricho, Comillas"
+- src: "/images/actividades/santander/comillas/comillas-w01.webp"
+  alt: "Comillas"
+- src: "/images/actividades/santander/santillana/santillana-w06.webp"
+  alt: "Santillana del Mar"
+- src: "/images/actividades/santander/altamira/altamira-w01.webp"
+  alt: "Altamira Museum"
+- src: "/images/actividades/santander/capricho/capricho-w08.webp"
+  alt: "Gaudí's El Capricho, Comillas"
+- src: "/images/actividades/santander/comillas/comillas-w00.webp"
+  alt: "Comillas"
+- src: "/images/actividades/santander/santillana/santillana-w08.webp"
+  alt: "Santillana del Mar"
 ratingProveedor: 4.4
 numeroOpiniones: 49
 atraccionesRelacionadas:

@@ -72,6 +72,22 @@ imagenAlt: "Cala Macarella a Minorca"
 galeria:
 - src: "/images/actividades/menorca/calas/cala-macarella-barcos.webp"
   alt: "Barche ancorate a Cala Macarella"
+- src: "/images/actividades/menorca/macarella/macarella-w04.webp"
+  alt: "Cala Macarella"
+- src: "/images/actividades/menorca/turqueta/turqueta-w00.webp"
+  alt: "Cala en Turqueta"
+- src: "/images/actividades/menorca/son-saura/son-saura-w05.webp"
+  alt: "Spiaggia di Son Saura"
+- src: "/images/actividades/menorca/trebaluger/trebaluger-w01.webp"
+  alt: "Cala Trebalúger"
+- src: "/images/actividades/menorca/mitjana/mitjana-w01.webp"
+  alt: "Cala Mitjana"
+- src: "/images/actividades/menorca/galdana/galdana-w01.webp"
+  alt: "Cala Galdana"
+- src: "/images/actividades/menorca/ciutadella-puerto/ciutadella-puerto-w00.webp"
+  alt: "Porto di Ciutadella"
+- src: "/images/actividades/menorca/macarella/macarella-w08.webp"
+  alt: "Cala Macarella"
 ratingProveedor: 4.5
 numeroOpiniones: 1526
 atraccionesRelacionadas:

@@ -63,6 +63,25 @@ keywords:
 - "tour sidra país vasco"
 imagen: "/images/actividades/san-sebastian/sidreria/sidra-txotx.webp"
 imagenAlt: "Vaso de sidra natural recién servida en una sidrería"
+galeria:
+- src: "/images/actividades/san-sebastian/sidreria/sidreria-pi-4863277.webp"
+  alt: "Barricas de sidra (kupelas)"
+- src: "/images/actividades/san-sebastian/pintxos/pintxos-w02.webp"
+  alt: "Pintxos en San Sebastián"
+- src: "/images/actividades/san-sebastian/la-concha/la-concha-w00.webp"
+  alt: "Playa de La Concha, San Sebastián"
+- src: "/images/actividades/san-sebastian/sidreria/sidreria-pe-12617483.webp"
+  alt: "Barricas de sidra (kupelas)"
+- src: "/images/actividades/san-sebastian/pintxos/pintxos-w04.webp"
+  alt: "Pintxos en San Sebastián"
+- src: "/images/actividades/san-sebastian/la-concha/la-concha-w01.webp"
+  alt: "Playa de La Concha, San Sebastián"
+- src: "/images/actividades/san-sebastian/sidreria/sidreria-pe-5537785.webp"
+  alt: "Barricas de sidra (kupelas)"
+- src: "/images/actividades/san-sebastian/pintxos/pintxos-w09.webp"
+  alt: "Pintxos en San Sebastián"
+- src: "/images/actividades/san-sebastian/la-concha/la-concha-w02.webp"
+  alt: "Playa de La Concha, San Sebastián"
 ratingProveedor: 4.9
 numeroOpiniones: 204
 atraccionesRelacionadas:

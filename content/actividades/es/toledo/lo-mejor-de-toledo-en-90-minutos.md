@@ -59,6 +59,20 @@ imagenAlt: "Plaza de Zocodover en Toledo"
 galeria:
 - src: "/images/actividades/toledo/zocodover/zocodover-arco.webp"
   alt: "Arco de la Sangre en la plaza de Zocodover"
+- src: "/images/actividades/toledo/catedral/catedral-pe-39574818.webp"
+  alt: "Catedral de Toledo"
+- src: "/images/actividades/toledo/alcazar/alcazar-de-toledo-fachada.webp"
+  alt: "Fachada del Alcázar de Toledo"
+- src: "/images/actividades/toledo/juderia/calle-samuel-levi.webp"
+  alt: "Calle Samuel Leví en la judería de Toledo"
+- src: "/images/actividades/toledo/san-juan-de-los-reyes/artesonado.webp"
+  alt: "Artesonado en San Juan de los Reyes"
+- src: "/images/actividades/toledo/san-martin/puente-san-martin-reflejo.webp"
+  alt: "Puente de San Martín reflejado en el Tajo"
+- src: "/images/actividades/toledo/bisagra/puerta-nueva-bisagra.webp"
+  alt: "Puerta Nueva de Bisagra en Toledo"
+- src: "/images/actividades/toledo/santo-tome/santo-tome-w02.webp"
+  alt: "Iglesia de Santo Tomé, Toledo"
 ratingProveedor: 4.5
 numeroOpiniones: 162
 atraccionesRelacionadas:

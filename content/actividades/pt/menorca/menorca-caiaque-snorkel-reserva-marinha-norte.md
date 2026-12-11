@@ -61,6 +61,23 @@ keywords:
 - "snorkel reserva marinha menorca"
 imagen: "/images/actividades/menorca/costa-norte/cabo-cavalleria.webp"
 imagenAlt: "Cabo de Cavalleria"
+galeria:
+- src: "/images/actividades/menorca/kayak/kayak-pe-23944770.webp"
+  alt: "Caiaque no mar"
+- src: "/images/actividades/menorca/snorkel/snorkel-pe-2404370.webp"
+  alt: "Snorkeling em águas límpidas"
+- src: "/images/actividades/menorca/cavalleria/cavalleria-w00.webp"
+  alt: "Cap de Cavalleria"
+- src: "/images/actividades/menorca/fornells/fornells-w00.webp"
+  alt: "Fornells"
+- src: "/images/actividades/menorca/kayak/kayak-pe-39384026.webp"
+  alt: "Caiaque no mar"
+- src: "/images/actividades/menorca/snorkel/snorkel-pe-34653884.webp"
+  alt: "Snorkeling em águas límpidas"
+- src: "/images/actividades/menorca/fornells/fornells-w06.webp"
+  alt: "Fornells"
+- src: "/images/actividades/menorca/kayak/kayak-pe-14622038.webp"
+  alt: "Caiaque no mar"
 ratingProveedor: 4.5
 numeroOpiniones: 259
 atraccionesRelacionadas:

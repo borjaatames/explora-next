@@ -60,6 +60,20 @@ imagenAlt: "Ermita de La Regalina en Cadavedo"
 galeria:
 - src: "/images/actividades/asturias/cudillero/cudillero-1456653-2.webp"
   alt: "Ermita de La Regalina sobre la costa"
+- src: "/images/actividades/asturias/lagos/lagos-w00.webp"
+  alt: "Lagos de Covadonga"
+- src: "/images/actividades/asturias/covadonga/covadonga-w06.webp"
+  alt: "Basílica de Covadonga"
+- src: "/images/actividades/asturias/cudillero/cudillero-w00.webp"
+  alt: "Cudillero"
+- src: "/images/actividades/asturias/gijon/gijon-w00.webp"
+  alt: "Gijón"
+- src: "/images/actividades/asturias/lagos/lagos-w03.webp"
+  alt: "Lagos de Covadonga"
+- src: "/images/actividades/asturias/covadonga/covadonga-w02.webp"
+  alt: "Basílica de Covadonga"
+- src: "/images/actividades/asturias/cudillero/cudillero-w05.webp"
+  alt: "Cudillero"
 ratingProveedor: 5.0
 numeroOpiniones: 4
 atraccionesRelacionadas:

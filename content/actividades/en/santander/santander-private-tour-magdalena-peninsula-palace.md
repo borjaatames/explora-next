@@ -57,6 +57,25 @@ keywords:
 - "santander private tour"
 imagen: "/images/actividades/santander/magdalena/comedor-gala-magdalena.webp"
 imagenAlt: "State dining room of the Magdalena Palace"
+galeria:
+- src: "/images/actividades/santander/magdalena/magdalena-w06.webp"
+  alt: "Magdalena Palace, Santander"
+- src: "/images/actividades/santander/magdalena-peninsula/magdalena-peninsula-w03.webp"
+  alt: "Magdalena Peninsula, Santander"
+- src: "/images/actividades/santander/sardinero/sardinero-w00.webp"
+  alt: "El Sardinero beach, Santander"
+- src: "/images/actividades/santander/magdalena/magdalena-w08.webp"
+  alt: "Magdalena Palace, Santander"
+- src: "/images/actividades/santander/magdalena-peninsula/magdalena-peninsula-w08.webp"
+  alt: "Magdalena Peninsula, Santander"
+- src: "/images/actividades/santander/sardinero/sardinero-w05.webp"
+  alt: "El Sardinero beach, Santander"
+- src: "/images/actividades/santander/magdalena/magdalena-w09.webp"
+  alt: "Magdalena Palace, Santander"
+- src: "/images/actividades/santander/magdalena-peninsula/magdalena-peninsula-w02.webp"
+  alt: "Magdalena Peninsula, Santander"
+- src: "/images/actividades/santander/sardinero/sardinero-w03.webp"
+  alt: "El Sardinero beach, Santander"
 ratingProveedor: 4.6
 numeroOpiniones: 11
 atraccionesRelacionadas:

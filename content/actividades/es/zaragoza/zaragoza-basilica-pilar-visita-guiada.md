@@ -57,6 +57,23 @@ keywords:
 - "goya pilar"
 imagen: "/images/actividades/zaragoza/centro/pilar-desde-el-ebro.webp"
 imagenAlt: "La Basílica del Pilar y el Puente de Piedra desde el Ebro"
+galeria:
+- src: "/images/actividades/zaragoza/pilar/pilar-w02.webp"
+  alt: "Basílica del Pilar, Zaragoza"
+- src: "/images/actividades/zaragoza/plaza-pilar/plaza-pilar-w09.webp"
+  alt: "Plaza del Pilar, Zaragoza"
+- src: "/images/actividades/zaragoza/puente-de-piedra/puente-de-piedra-w00.webp"
+  alt: "Puente de Piedra, Zaragoza"
+- src: "/images/actividades/zaragoza/pilar/pilar-w03.webp"
+  alt: "Basílica del Pilar, Zaragoza"
+- src: "/images/actividades/zaragoza/plaza-pilar/plaza-pilar-w03.webp"
+  alt: "Plaza del Pilar, Zaragoza"
+- src: "/images/actividades/zaragoza/pilar/pilar-w07.webp"
+  alt: "Basílica del Pilar, Zaragoza"
+- src: "/images/actividades/zaragoza/plaza-pilar/plaza-pilar-w00.webp"
+  alt: "Plaza del Pilar, Zaragoza"
+- src: "/images/actividades/zaragoza/puente-de-piedra/puente-de-piedra-w02.webp"
+  alt: "Puente de Piedra, Zaragoza"
 ratingProveedor: 4.8
 numeroOpiniones: 56
 atraccionesRelacionadas:

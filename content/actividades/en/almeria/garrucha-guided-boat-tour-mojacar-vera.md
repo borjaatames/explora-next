@@ -61,6 +61,23 @@ keywords:
 - "mojacar boat tour"
 imagen: "/images/actividades/almeria/mojacar/costa-mojacar.webp"
 imagenAlt: "Garrucha harbour"
+galeria:
+- src: "/images/actividades/almeria/mojacar/mojacar-w07.webp"
+  alt: "Mojácar"
+- src: "/images/actividades/almeria/vera/vera-w09.webp"
+  alt: "Vera, Almería"
+- src: "/images/actividades/almeria/garrucha/garrucha-w03.webp"
+  alt: "Garrucha"
+- src: "/images/actividades/almeria/mojacar/mojacar-w03.webp"
+  alt: "Mojácar"
+- src: "/images/actividades/almeria/vera/vera-w00.webp"
+  alt: "Vera, Almería"
+- src: "/images/actividades/almeria/garrucha/garrucha-w06.webp"
+  alt: "Garrucha"
+- src: "/images/actividades/almeria/mojacar/mojacar-w05.webp"
+  alt: "Mojácar"
+- src: "/images/actividades/almeria/garrucha/garrucha-w02.webp"
+  alt: "Garrucha"
 ratingProveedor: 5.0
 numeroOpiniones: 16
 atraccionesRelacionadas:

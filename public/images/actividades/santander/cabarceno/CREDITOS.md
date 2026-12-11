@@ -1,3 +1,14 @@
 # Créditos de las fotos
 - cabarceno-animales.webp — "Spain.Cantabria.Cabárceno.Parque.01.JPG", No machine-readable author provided. Yearofthedragon assumed, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
 - cabarceno-paisaje.webp — "Parque de Cabarceno.jpg", Samu, CC BY 2.0, Wikimedia Commons (recorte 1600×1200).
+- cabarceno-pe-23623517.webp — Pexels, foto 23623517 de ?, ,  (recorte 1600×1200).
+- cabarceno-pe-40017094.webp — Pexels, foto 40017094 de ?, ,  (recorte 1600×1200).
+- cabarceno-pe-5959140.webp — Pexels, foto 5959140 de ?, ,  (recorte 1600×1200).
+- cabarceno-pi-3729322.webp — Pixabay, foto 3729322 de ?, ,  (recorte 1600×1200).
+- cabarceno-pi-3729324.webp — Pixabay, foto 3729324 de ?, ,  (recorte 1600×1200).
+- cabarceno-pe-40017122.webp — Pexels, foto 40017122 de ?, ,  (recorte 1600×1200).
+- cabarceno-pi-3716085.webp — Pixabay, foto 3716085 de ?, ,  (recorte 1600×1200).
+- cabarceno-w50.webp — "Parque de Cabarceno.jpg", Samu, CC BY 2.0, Wikimedia Commons (recorte 1600×1200).
+- cabarceno-w51.webp — "Parque Natural de Cabárceno (3356792943).jpg", Laura Suarez from Edinburgh, United Kingdom, CC BY-SA 2.0, Wikimedia Commons (recorte 1600×1200).
+- cabarceno-w52.webp — "Cabárceno (3225089998).jpg", amaianos from Galicia, CC BY 2.0, Wikimedia Commons (recorte 1600×1200).
+- cabarceno-w53.webp — "Hartza- Cabárceno.jpg", Makeip, CC0, Wikimedia Commons (recorte 1600×1200).

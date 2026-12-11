@@ -62,6 +62,25 @@ keywords:
 - "kajak addaia menorca"
 imagen: "/images/actividades/menorca/addaia/platja-de-mongofre.webp"
 imagenAlt: "Strand von Mongofre"
+galeria:
+- src: "/images/actividades/menorca/addaia/addaia-w01.webp"
+  alt: "Addaia"
+- src: "/images/actividades/menorca/kayak/kayak-pe-23944770.webp"
+  alt: "Kajak auf dem Meer"
+- src: "/images/actividades/menorca/favaritx/favaritx-w02.webp"
+  alt: "Leuchtturm von Favàritx"
+- src: "/images/actividades/menorca/addaia/addaia-w03.webp"
+  alt: "Addaia"
+- src: "/images/actividades/menorca/kayak/kayak-pe-39384026.webp"
+  alt: "Kajak auf dem Meer"
+- src: "/images/actividades/menorca/favaritx/favaritx-w00.webp"
+  alt: "Leuchtturm von Favàritx"
+- src: "/images/actividades/menorca/addaia/addaia-w08.webp"
+  alt: "Addaia"
+- src: "/images/actividades/menorca/kayak/kayak-pe-14622038.webp"
+  alt: "Kajak auf dem Meer"
+- src: "/images/actividades/menorca/favaritx/favaritx-w01.webp"
+  alt: "Leuchtturm von Favàritx"
 ratingProveedor: 5.0
 numeroOpiniones: 2
 atraccionesRelacionadas:

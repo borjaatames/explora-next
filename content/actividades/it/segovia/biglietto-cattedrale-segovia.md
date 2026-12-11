@@ -63,6 +63,25 @@ keywords:
 - "cosa vedere a segovia"
 imagen: "/images/actividades/segovia/catedral/catedral-segovia-coro.webp"
 imagenAlt: "Coro della Cattedrale di Segovia"
+galeria:
+- src: "/images/actividades/segovia/catedral/catedral-w00.webp"
+  alt: "Cattedrale di Segovia"
+- src: "/images/actividades/segovia/catedral-interior/catedral-interior-w06.webp"
+  alt: "Interno della cattedrale di Segovia"
+- src: "/images/actividades/segovia/plaza-mayor/plaza-mayor-w00.webp"
+  alt: "Plaza Mayor, Segovia"
+- src: "/images/actividades/segovia/catedral/catedral-w04.webp"
+  alt: "Cattedrale di Segovia"
+- src: "/images/actividades/segovia/catedral-interior/catedral-interior-w08.webp"
+  alt: "Interno della cattedrale di Segovia"
+- src: "/images/actividades/segovia/plaza-mayor/plaza-mayor-w02.webp"
+  alt: "Plaza Mayor, Segovia"
+- src: "/images/actividades/segovia/catedral/catedral-w07.webp"
+  alt: "Cattedrale di Segovia"
+- src: "/images/actividades/segovia/catedral-interior/catedral-interior-w09.webp"
+  alt: "Interno della cattedrale di Segovia"
+- src: "/images/actividades/segovia/plaza-mayor/plaza-mayor-w04.webp"
+  alt: "Plaza Mayor, Segovia"
 ratingProveedor: 4.7
 numeroOpiniones: 308
 atraccionesRelacionadas:

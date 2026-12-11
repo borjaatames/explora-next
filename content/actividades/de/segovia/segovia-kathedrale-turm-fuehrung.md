@@ -65,6 +65,25 @@ keywords:
 - "segovia aussicht"
 imagen: "/images/actividades/segovia/catedral/catedral-segovia-trascoro.webp"
 imagenAlt: "Retrochor der Kathedrale von Segovia"
+galeria:
+- src: "/images/actividades/segovia/catedral/catedral-w00.webp"
+  alt: "Kathedrale von Segovia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w00.webp"
+  alt: "Blick auf Segovia"
+- src: "/images/actividades/segovia/catedral-interior/catedral-interior-w06.webp"
+  alt: "Innenraum der Kathedrale von Segovia"
+- src: "/images/actividades/segovia/plaza-mayor/plaza-mayor-w00.webp"
+  alt: "Plaza Mayor, Segovia"
+- src: "/images/actividades/segovia/catedral/catedral-w04.webp"
+  alt: "Kathedrale von Segovia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w01.webp"
+  alt: "Blick auf Segovia"
+- src: "/images/actividades/segovia/catedral-interior/catedral-interior-w08.webp"
+  alt: "Innenraum der Kathedrale von Segovia"
+- src: "/images/actividades/segovia/plaza-mayor/plaza-mayor-w02.webp"
+  alt: "Plaza Mayor, Segovia"
+- src: "/images/actividades/segovia/catedral/catedral-w07.webp"
+  alt: "Kathedrale von Segovia"
 ratingProveedor: 4.6
 numeroOpiniones: 103
 atraccionesRelacionadas:

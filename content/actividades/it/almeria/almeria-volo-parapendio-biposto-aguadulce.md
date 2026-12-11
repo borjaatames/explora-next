@@ -64,6 +64,22 @@ imagenAlt: "Parapendio biposto in volo"
 galeria:
 - src: "/images/actividades/almeria/parapente/parapentes.webp"
   alt: "Due parapendii nel cielo"
+- src: "/images/actividades/san-sebastian/parapente/parapente-pi-4397807.webp"
+  alt: "Volo in parapendio biposto sulla costa"
+- src: "/images/actividades/almeria/aguadulce/aguadulce-w50.webp"
+  alt: "Aguadulce, costa di Almería"
+- src: "/images/actividades/san-sebastian/parapente/parapente-pi-7062932.webp"
+  alt: "Volo in parapendio biposto sulla costa"
+- src: "/images/actividades/almeria/aguadulce/aguadulce-w51.webp"
+  alt: "Aguadulce, costa di Almería"
+- src: "/images/actividades/san-sebastian/parapente/parapente-pi-3701016.webp"
+  alt: "Volo in parapendio biposto sulla costa"
+- src: "/images/actividades/almeria/aguadulce/aguadulce-w52.webp"
+  alt: "Aguadulce, costa di Almería"
+- src: "/images/actividades/san-sebastian/parapente/parapente-pi-4397809.webp"
+  alt: "Volo in parapendio biposto sulla costa"
+- src: "/images/actividades/san-sebastian/parapente/parapente-donostia.webp"
+  alt: "Parapendio sopra San Sebastián"
 ratingProveedor: 5.0
 numeroOpiniones: 2
 atraccionesRelacionadas:

@@ -62,6 +62,22 @@ imagenAlt: "Olivar en la provincia de Jaén"
 galeria:
 - src: "/images/actividades/jaen/aceite/paisaje-olivar.webp"
   alt: "Paisaje de olivar"
+- src: "/images/actividades/jaen/olivar/olivar-pe-29749216.webp"
+  alt: "Olivar de Jaén"
+- src: "/images/actividades/jaen/almazara/almazara-pi-3803133.webp"
+  alt: "Almazara de aceite de oliva"
+- src: "/images/actividades/jaen/aceite/aceite-pi-2657696.webp"
+  alt: "Aceite de oliva virgen extra"
+- src: "/images/actividades/jaen/aceituna/aceituna-w01.webp"
+  alt: "Recogida de la aceituna"
+- src: "/images/actividades/jaen/olivar/olivar-pi-4082872.webp"
+  alt: "Olivar de Jaén"
+- src: "/images/actividades/jaen/almazara/almazara-pe-15565294.webp"
+  alt: "Almazara de aceite de oliva"
+- src: "/images/actividades/jaen/aceite/aceite-pi-1596417.webp"
+  alt: "Aceite de oliva virgen extra"
+- src: "/images/actividades/jaen/aceituna/aceituna-w00.webp"
+  alt: "Recogida de la aceituna"
 ratingProveedor: 4.9
 numeroOpiniones: 55
 atraccionesRelacionadas:

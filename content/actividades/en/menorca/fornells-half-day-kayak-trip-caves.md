@@ -64,6 +64,20 @@ imagenAlt: "Rocky north coast of Menorca"
 galeria:
 - src: "/images/actividades/menorca/fornells/faro-cavalleria.webp"
   alt: "Cavalleria lighthouse"
+- src: "/images/actividades/menorca/fornells/fornells-w00.webp"
+  alt: "Fornells"
+- src: "/images/actividades/menorca/kayak/kayak-pe-23944770.webp"
+  alt: "Sea kayaking"
+- src: "/images/actividades/menorca/fornells/fornells-w06.webp"
+  alt: "Fornells"
+- src: "/images/actividades/menorca/kayak/kayak-pe-39384026.webp"
+  alt: "Sea kayaking"
+- src: "/images/actividades/menorca/cavalleria/cavalleria-w02.webp"
+  alt: "Cap de Cavalleria"
+- src: "/images/actividades/menorca/fornells/fornells-w01.webp"
+  alt: "Fornells"
+- src: "/images/actividades/menorca/kayak/kayak-pe-14622038.webp"
+  alt: "Sea kayaking"
 ratingProveedor: 4.4
 numeroOpiniones: 174
 atraccionesRelacionadas:

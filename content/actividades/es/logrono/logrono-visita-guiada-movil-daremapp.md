@@ -81,6 +81,12 @@ galeria:
   alt: "Logroño, parada de la visita con el móvil (6)"
 - src: "https://imgcdn.bokun.tools/9f48e858-395c-4f6c-a11b-bdeba55c6085.jpg"
   alt: "Logroño, parada de la visita con el móvil (7)"
+- src: "/images/actividades/logrono/redonda/redonda-w02.webp"
+  alt: "Concatedral de Santa María de la Redonda, Logroño"
+- src: "/images/actividades/logrono/casco/casco-w50.webp"
+  alt: "Casco antiguo de Logroño"
+- src: "/images/actividades/logrono/puente/puente-w00.webp"
+  alt: "Puente de Piedra, Logroño"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

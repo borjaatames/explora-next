@@ -1,3 +1,12 @@
 # Créditos de las fotos
 - gijon-937668.webp — "Universidad Laboral gijon (cropped).jpg", Claudio85, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
 - gijon-937668-2.webp — "Patio de la Universidad Laboral de Gijón desde la biblioteca.jpg", Torres05, CC0, Wikimedia Commons (recorte 1600×1200).
+- gijon-w00.webp — "Colegio San Lorenzo, Antigua Pescadería y Casa Consistorial de Gijón.jpg", Torres05, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- gijon-w03.webp — "Vista elevada de Cimadevilla y el Cerro de Santa Catalina, Gijón.jpg", Torres05, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- gijon-w01.webp — "Gijon-playa san lorenzo y Cimadevilla.JPG", autor en Commons, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- gijon-pe-12545957.webp — Pexels, foto 12545957 de ?, ,  (recorte 1600×1200).
+- gijon-pe-13636584.webp — Pexels, foto 13636584 de ?, ,  (recorte 1600×1200).
+- gijon-pi-1114326.webp — Pixabay, foto 1114326 de ?, ,  (recorte 1600×1200).
+- gijon-pi-9680217.webp — Pixabay, foto 9680217 de ?, ,  (recorte 1600×1200).
+- gijon-pe-40437509.webp — Pexels, foto 40437509 de ?, ,  (recorte 1600×1200).
+- gijon-pi-711044.webp — Pixabay, foto 711044 de ?, ,  (recorte 1600×1200).

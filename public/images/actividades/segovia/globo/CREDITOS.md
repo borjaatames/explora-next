@@ -23,3 +23,13 @@ Fotos con licencia sin atribución obligatoria (Unsplash License / Pexels Licens
 - globo-campos-castilla.webp — "Globo patrimonio natural.jpg", Rodelar, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
 - globo-silueta-atardecer.webp — "Patrimonio natural en vuelo.jpg", Rodelar, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
 - grabado-globo-alcazar.webp — "Primer vuelo con fines militares de la historia en el Alcázar.jpg", Carlos Merino, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- globo-pe-22725860.webp — Pexels, foto 22725860 de Sebastian Cantos, Licencia Pexels, https://www.pexels.com/photo/castle-in-spain-during-sunset-22725860/ (recorte 1600×1200).
+- globo-pi-6786313.webp — Pixabay, foto 6786313 de ajgpfotografia, Licencia Pixabay, https://pixabay.com/photos/hot-air-balloon-flying-scenery-6786313/ (recorte 1600×1200).
+- globo-pi-6786315.webp — Pixabay, foto 6786315 de ajgpfotografia, Licencia Pixabay, https://pixabay.com/photos/hot-air-balloon-flying-scenery-6786315/ (recorte 1600×1200).
+- globo-pi-6786317.webp — Pixabay, foto 6786317 de ajgpfotografia, Licencia Pixabay, https://pixabay.com/photos/hot-air-balloon-flying-scenery-6786317/ (recorte 1600×1200).
+- globo-pi-6786321.webp — Pixabay, foto 6786321 de ajgpfotografia, Licencia Pixabay, https://pixabay.com/photos/hot-air-balloon-travel-adventure-6786321/ (recorte 1600×1200).
+- globo-un-0cbxzsq6l6y.webp — Unsplash, foto 0CBXzsQ6L6Y de Anna Kurasova, Licencia Unsplash, https://unsplash.com/photos/hot-air-balloons-flying-over-city-buildings-during-daytime-0CBXzsQ6L6Y (recorte 1600×1200).
+- globo-un-clmmortdmaw.webp — Unsplash, foto CLMMORTdMAw de Anna Kurasova, Licencia Unsplash, https://unsplash.com/photos/red-and-black-hot-air-balloon-in-the-sky-CLMMORTdMAw (recorte 1600×1200).
+- globo-un-xvdwhk7bwzy.webp — Unsplash, foto XVdWhk7BWZY de Edu GonzÃ¡lez, Licencia Unsplash, https://unsplash.com/photos/hot-air-balloons-over-the-city-XVdWhk7BWZY (recorte 1600×1200).
+- globo-pe-27377782.webp — Pexels, foto 27377782 de Manuel Torres Garcia, Licencia Pexels, https://www.pexels.com/photo/european-balloon-festival-en-igualada-27377782/ (recorte 1600×1200).
+- globo-pe-27377785.webp — Pexels, foto 27377785 de Manuel Torres Garcia, Licencia Pexels, https://www.pexels.com/photo/european-balloon-festival-en-igualada-27377785/ (recorte 1600×1200).

@@ -1,3 +1,14 @@
 # Créditos de las fotos
 - rocher-de-la-vierge-biarritz.webp — "Virgen de la Roca, Biarritz, Francia, 2023-01-06, DD 26-28 HDR.jpg", Diego Delso, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
 - biarritz-costa.webp — "Rocher de la Vierge depuis l'esplanade.jpg", Christian David, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- biarritz-w00.webp — "00 1466 Biarritz - Frankreich.jpg", W. Bulach, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- biarritz-w01.webp — "Biarritz-Plage.JPG", Florian Pépellin, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- biarritz-w04.webp — "00 3779 Seebad Biarritz - Frankreich.jpg", W. Bulach, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- biarritz-w05.webp — "Biarritz océan Atlantique.jpg", Pelalion, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- biarritz-w11.webp — "Plage de Biarritz.jpg", Handelsgeselschaft, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- biarritz-w09.webp — "Biarritz-Blvd-Prince-de-Galles-byRundvald.jpg", Rundvald, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- biarritz-pe-15456325.webp — Pexels, foto 15456325 de Ulrick Trappschuh, Licencia Pexels, https://www.pexels.com/photo/bridge-leading-to-rock-with-statue-15456325/ (recorte 1600×1200).
+- biarritz-pe-33962517.webp — Pexels, foto 33962517 de Mikael Dubarry, Licencia Pexels, https://www.pexels.com/photo/scenic-ocean-view-of-biarritz-waterfront-architecture-33962517/ (recorte 1600×1200).
+- biarritz-pi-4013618.webp — Pixabay, foto 4013618 de moibtz, Licencia Pixabay, https://pixabay.com/photos/biarritz-sea-ocean-architecture-4013618/ (recorte 1600×1200).
+- biarritz-pi-3247556.webp — Pixabay, foto 3247556 de BABinfo, Licencia Pixabay, https://pixabay.com/photos/biarritz-architecture-villa-belza-3247556/ (recorte 1600×1200).
+- biarritz-pe-15433187.webp — Pexels, foto 15433187 de Mykhailo Volkov, Licencia Pexels, https://www.pexels.com/photo/photo-of-the-coastline-with-a-beach-15433187/ (recorte 1600×1200).

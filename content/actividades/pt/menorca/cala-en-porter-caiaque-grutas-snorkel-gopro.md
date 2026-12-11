@@ -74,6 +74,20 @@ imagenAlt: "Falésias de Cala en Porter"
 galeria:
 - src: "/images/actividades/menorca/cala-en-porter/cala-en-porter-playa.webp"
   alt: "Praia de Cala en Porter"
+- src: "/images/actividades/menorca/cales-coves/cales-coves-w02.webp"
+  alt: "Cales Coves"
+- src: "/images/actividades/menorca/kayak/kayak-pe-23944770.webp"
+  alt: "Caiaque no mar"
+- src: "/images/actividades/menorca/snorkel/snorkel-pe-2404370.webp"
+  alt: "Snorkeling em águas límpidas"
+- src: "/images/actividades/menorca/cala-en-porter/cala-en-porter-w06.webp"
+  alt: "Cala en Porter"
+- src: "/images/actividades/menorca/cales-coves/cales-coves-w01.webp"
+  alt: "Cales Coves"
+- src: "/images/actividades/menorca/kayak/kayak-pe-39384026.webp"
+  alt: "Caiaque no mar"
+- src: "/images/actividades/menorca/snorkel/snorkel-pe-34653884.webp"
+  alt: "Snorkeling em águas límpidas"
 ratingProveedor: 4.5
 numeroOpiniones: 1141
 atraccionesRelacionadas:

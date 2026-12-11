@@ -58,6 +58,22 @@ imagenAlt: "Mount Urgull in San Sebastián"
 galeria:
 - src: "/images/actividades/san-sebastian/urgull/san-sebastian-noche.webp"
   alt: "San Sebastián at night from the hill"
+- src: "/images/actividades/san-sebastian/la-concha/la-concha-w00.webp"
+  alt: "La Concha beach, San Sebastián"
+- src: "/images/actividades/san-sebastian/peine-del-viento/peine-del-viento-w01.webp"
+  alt: "Comb of the Wind, San Sebastián"
+- src: "/images/actividades/san-sebastian/miramar/miramar-w02.webp"
+  alt: "Miramar Palace, San Sebastián"
+- src: "/images/actividades/san-sebastian/zurriola/zurriola-w03.webp"
+  alt: "Zurriola beach, San Sebastián"
+- src: "/images/actividades/san-sebastian/maria-cristina/maria-cristina-w00.webp"
+  alt: "María Cristina Bridge, San Sebastián"
+- src: "/images/actividades/san-sebastian/ayuntamiento/ayuntamiento-w00.webp"
+  alt: "San Sebastián City Hall"
+- src: "/images/actividades/san-sebastian/buen-pastor/buen-pastor-w00.webp"
+  alt: "Buen Pastor Cathedral, San Sebastián"
+- src: "/images/actividades/san-sebastian/la-concha/la-concha-w01.webp"
+  alt: "La Concha beach, San Sebastián"
 ratingProveedor: 4.8
 numeroOpiniones: 540
 atraccionesRelacionadas:

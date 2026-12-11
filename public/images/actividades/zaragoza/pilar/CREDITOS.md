@@ -3,3 +3,16 @@
 - plaza-del-pilar-fuente.webp — "Zaragoza Church of San Juan de los Panetes seen from Plaza de Nuestra Señora del Pilar.jpg", Ymblanter, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
 - cupulas-pilar.webp — "Basílica del Pilar 9.JPG", David Abián, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
 - boveda-regina-martyrum.webp — "Bóveda Regina Martyrum, Basílica del Pilar (Zaragoza).jpg", José Luis Filpo Cabana, CC BY 4.0, Wikimedia Commons (recorte 1600×1200).
+- pilar-w02.webp — "Iglesia Magistral de Nuestra Señora del Pilar - Zaragoza (ES).jpg", David Caponera, CC BY-SA 3.0 es, Wikimedia Commons (recorte 1600×1200).
+- pilar-w03.webp — "Basílica del Pilar, Zaragoza, Aragón.jpg", autor en Commons, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- pilar-w07.webp — "Zaragoza - Basilica de Nuestra Señora del Pilar 01.jpg", Rab Lawrence, CC BY 2.0, Wikimedia Commons (recorte 1600×1200).
+- pilar-w05.webp — "Catedral-Basílica de Nuestra Señora del Pilar, Zaragoza, August 2026.jpg", Kawon Kez Sel, CC0, Wikimedia Commons (recorte 1600×1200).
+- pilar-w00.webp — "Basilica del Pilar (Zaragoza, Aragon).jpg", Willtron, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- pilar-w08.webp — "Catedral-Basílica de Nuestra Señora del Pilar, Zaragoza - panoramio.jpg", edu1975, CC BY 3.0, Wikimedia Commons (recorte 1600×1200).
+- pilar-w10.webp — "Plaza del Pilar vor Basílica de Nuestra Señora del Pilar Rathaus Cathedr del Salvador Zaragoza Aragon Spanien Foto Wolfgang Pehlemann P1150538.jpg", Wolfgang Pehlemann, CC BY-SA 3.0 de, Wikimedia Commons (recorte 1600×1200).
+- pilar-w04.webp — "Zaragoza Rio Ebro and Catedral-Basílica del Pilar upstream from Puente de Piedra.jpg", Ymblanter, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- pilar-pe-10430436.webp — Pexels, foto 10430436 de ?, ,  (recorte 1600×1200).
+- pilar-pe-13472919.webp — Pexels, foto 13472919 de ?, ,  (recorte 1600×1200).
+- pilar-pe-36914150.webp — Pexels, foto 36914150 de ?, ,  (recorte 1600×1200).
+- pilar-pi-426372.webp — Pixabay, foto 426372 de ?, ,  (recorte 1600×1200).
+- pilar-pi-426375.webp — Pixabay, foto 426375 de ?, ,  (recorte 1600×1200).

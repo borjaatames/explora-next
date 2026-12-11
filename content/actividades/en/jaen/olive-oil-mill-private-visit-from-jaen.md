@@ -67,6 +67,20 @@ galeria:
   alt: "Olive oil from Jaén (2)"
 - src: "https://imgcdn.bokun.tools/ec4513e3-145e-4195-ae67-3b66e0a36a5c.jpeg"
   alt: "Olive oil from Jaén (3)"
+- src: "/images/actividades/jaen/olivar/olivar-pe-29749216.webp"
+  alt: "Olive groves of Jaén"
+- src: "/images/actividades/jaen/almazara/almazara-pi-3803133.webp"
+  alt: "Olive oil mill"
+- src: "/images/actividades/jaen/aceite/aceite-pi-2657696.webp"
+  alt: "Extra virgin olive oil"
+- src: "/images/actividades/jaen/aceituna/aceituna-w01.webp"
+  alt: "Olive harvest"
+- src: "/images/actividades/jaen/olivar/olivar-pi-4082872.webp"
+  alt: "Olive groves of Jaén"
+- src: "/images/actividades/jaen/almazara/almazara-pe-15565294.webp"
+  alt: "Olive oil mill"
+- src: "/images/actividades/jaen/aceite/aceite-pi-1596417.webp"
+  alt: "Extra virgin olive oil"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

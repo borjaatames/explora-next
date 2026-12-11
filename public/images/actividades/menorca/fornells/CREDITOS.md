@@ -12,3 +12,13 @@
 - windsurf.webp — "Windsurfing Wing Foiling Rosses Point.jpg", Randusr836, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
 - velero-atardecer.webp — "Velero en atardecer.jpg", Rserron, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
 - veleros-amarrados.webp — "Veleros en el atardecer.JPG", Albina Rubiolo, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- fornells-w00.webp — "Fornells - Port.jpg", Josep Renalias (Lohen11), CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- fornells-w06.webp — "Fornells IMGP7622.jpg", Nikodem Nijaki, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- fornells-w01.webp — "Fornells IMGP7724.jpg", Nikodem Nijaki, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- fornells-w03.webp — "Fornells IMGP7625.jpg", Nikodem Nijaki, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- fornells-w05.webp — "Torre de Sanitja.jpg", Jordiventura96, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- fornells-w11.webp — "Iglesia de San Antonio Abad en Fornells, es Mercadal, Menorca 20180624 180439 Richtone(HDR).jpg", Josefito123, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- fornells-w07.webp — "Torre de Sanitja (es Mercadal) - 3.jpg", Ferran Llorens, CC BY-SA 2.0, Wikimedia Commons (recorte 1600×1200).
+- fornells-w08.webp — "Near Fornells (16461376821).jpg", Markus Trienke, CC BY-SA 2.0, Wikimedia Commons (recorte 1600×1200).
+- fornells-pi-1232155.webp — Pixabay, foto 1232155 de ?, ,  (recorte 1600×1200).
+- fornells-pi-1232158.webp — Pixabay, foto 1232158 de ?, ,  (recorte 1600×1200).

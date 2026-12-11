@@ -61,6 +61,18 @@ imagenAlt: "Puerto pesquero de Isla Cristina"
 galeria:
 - src: "/images/actividades/huelva/isla-cristina/isla-cristina-barcos.webp"
   alt: "Barcos amarrados en Isla Cristina"
+- src: "/images/actividades/huelva/isla-cristina/isla-cristina-w04.webp"
+  alt: "Isla Cristina"
+- src: "/images/actividades/huelva/marismas/marismas-pe-32465104.webp"
+  alt: "Flamencos en las marismas"
+- src: "/images/actividades/huelva/isla-cristina/isla-cristina-w07.webp"
+  alt: "Isla Cristina"
+- src: "/images/actividades/huelva/marismas/marismas-pe-37118462.webp"
+  alt: "Flamencos en las marismas"
+- src: "/images/actividades/huelva/isla-cristina/isla-cristina-w08.webp"
+  alt: "Isla Cristina"
+- src: "/images/actividades/huelva/isla-cristina/isla-cristina-w00.webp"
+  alt: "Isla Cristina"
 ratingProveedor: 4.7
 numeroOpiniones: 600
 atraccionesRelacionadas:

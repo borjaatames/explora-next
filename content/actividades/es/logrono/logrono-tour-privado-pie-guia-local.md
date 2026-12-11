@@ -56,6 +56,25 @@ keywords:
 - "visita guiada logroño"
 imagen: "/images/actividades/logrono/logrono/logrono-centro.webp"
 imagenAlt: "Interior de la Concatedral de la Redonda"
+galeria:
+- src: "/images/actividades/logrono/redonda/redonda-w02.webp"
+  alt: "Concatedral de Santa María de la Redonda, Logroño"
+- src: "/images/actividades/logrono/casco/casco-w50.webp"
+  alt: "Casco antiguo de Logroño"
+- src: "/images/actividades/logrono/puente/puente-w00.webp"
+  alt: "Puente de Piedra, Logroño"
+- src: "/images/actividades/logrono/espolon/espolon-w00.webp"
+  alt: "Paseo del Espolón, Logroño"
+- src: "/images/actividades/logrono/laurel/laurel-w04.webp"
+  alt: "Calle del Laurel, Logroño"
+- src: "/images/actividades/logrono/ebro/ebro-w03.webp"
+  alt: "El Ebro en Logroño"
+- src: "/images/actividades/logrono/puente-hierro/puente-hierro-pi-351209.webp"
+  alt: "Puente de Hierro, Logroño"
+- src: "/images/actividades/logrono/redonda/redonda-w07.webp"
+  alt: "Concatedral de Santa María de la Redonda, Logroño"
+- src: "/images/actividades/logrono/casco/casco-w51.webp"
+  alt: "Casco antiguo de Logroño"
 ratingProveedor: 5.0
 numeroOpiniones: 1
 atraccionesRelacionadas:

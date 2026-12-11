@@ -10,3 +10,15 @@
 - cala-de-enmedio.webp — "Cala de Enmedio.jpg", Dgalan, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
 - cala-de-enmedio-acantilado.webp — "Cala enmedio 02.jpg", MdeVicente, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
 - cala-de-enmedio-playa.webp — "Cala enmedio 04.jpg", MdeVicente, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- cabo-de-gata-w02.webp — "Arrecife de las Sirenas 01.jpg", Rubén CD, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- cabo-de-gata-w03.webp — "Arrecife de las Sirenas 02.jpg", Rubén CD, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- cabo-de-gata-w05.webp — "Arrecife de las Sirenas III.jpg", Dgalan, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- cabo-de-gata-w00.webp — "Cabo de Gata, Arrecife de Las Sirenas.jpg", Noelia Campillo, CC BY-SA 3.0 es, Wikimedia Commons (recorte 1600×1200).
+- cabo-de-gata-w04.webp — "Arrecife de las Sirenas.JPG", Benreis, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- cabo-de-gata-w07.webp — "Panorámica desde el Faro de Cabo de Gata (2023) by MiriamEG.jpg", Mairimeg, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- cabo-de-gata-pe-10174818.webp — Pexels, foto 10174818 de ?, ,  (recorte 1600×1200).
+- cabo-de-gata-pe-13827062.webp — Pexels, foto 13827062 de ?, ,  (recorte 1600×1200).
+- cabo-de-gata-pe-15610493.webp — Pexels, foto 15610493 de ?, ,  (recorte 1600×1200).
+- cabo-de-gata-pi-4716344.webp — Pixabay, foto 4716344 de ?, ,  (recorte 1600×1200).
+- cabo-de-gata-pi-4076093.webp — Pixabay, foto 4076093 de ?, ,  (recorte 1600×1200).
+- cabo-de-gata-pe-16973278.webp — Pexels, foto 16973278 de ?, ,  (recorte 1600×1200).

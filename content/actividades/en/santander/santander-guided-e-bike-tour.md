@@ -57,6 +57,25 @@ keywords:
 - "santander e-bike"
 imagen: "/images/actividades/santander/magdalena/palacio-magdalena.webp"
 imagenAlt: "Magdalena Palace in Santander"
+galeria:
+- src: "/images/actividades/santander/magdalena/magdalena-w06.webp"
+  alt: "Magdalena Palace, Santander"
+- src: "/images/actividades/santander/sardinero/sardinero-w00.webp"
+  alt: "El Sardinero beach, Santander"
+- src: "/images/actividades/santander/magdalena-peninsula/magdalena-peninsula-w03.webp"
+  alt: "Magdalena Peninsula, Santander"
+- src: "/images/actividades/santander/botin/botin-w00.webp"
+  alt: "Centro Botín, Santander"
+- src: "/images/actividades/santander/pereda/pereda-w01.webp"
+  alt: "Paseo de Pereda, Santander"
+- src: "/images/actividades/santander/puertochico/puertochico-w00.webp"
+  alt: "Puertochico, Santander"
+- src: "/images/actividades/santander/magdalena/magdalena-w08.webp"
+  alt: "Magdalena Palace, Santander"
+- src: "/images/actividades/santander/sardinero/sardinero-w05.webp"
+  alt: "El Sardinero beach, Santander"
+- src: "/images/actividades/santander/magdalena-peninsula/magdalena-peninsula-w08.webp"
+  alt: "Magdalena Peninsula, Santander"
 ratingProveedor: 4.8
 numeroOpiniones: 34
 atraccionesRelacionadas:

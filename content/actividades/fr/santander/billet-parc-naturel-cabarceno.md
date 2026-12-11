@@ -67,6 +67,20 @@ imagenAlt: "Animaux au parc naturel de Cabárceno"
 galeria:
 - src: "/images/actividades/santander/cabarceno/cabarceno-paisaje.webp"
   alt: "Paysage karstique de Cabárceno"
+- src: "/images/actividades/santander/cabarceno/cabarceno-w51.webp"
+  alt: "Parc naturel de Cabárceno"
+- src: "/images/actividades/santander/cabarceno/cabarceno-w52.webp"
+  alt: "Parc naturel de Cabárceno"
+- src: "/images/actividades/santander/cabarceno/cabarceno-w53.webp"
+  alt: "Parc naturel de Cabárceno"
+- src: "/images/actividades/santander/cabarceno/cabarceno-pe-23623517.webp"
+  alt: "Parc naturel de Cabárceno"
+- src: "/images/actividades/santander/cabarceno/cabarceno-pe-40017094.webp"
+  alt: "Parc naturel de Cabárceno"
+- src: "/images/actividades/santander/cabarceno/cabarceno-pe-5959140.webp"
+  alt: "Parc naturel de Cabárceno"
+- src: "/images/actividades/santander/cabarceno/cabarceno-pi-3729322.webp"
+  alt: "Parc naturel de Cabárceno"
 ratingProveedor: 4.7
 numeroOpiniones: 184
 atraccionesRelacionadas:

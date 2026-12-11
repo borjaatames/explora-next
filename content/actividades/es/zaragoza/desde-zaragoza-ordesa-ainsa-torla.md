@@ -58,6 +58,22 @@ imagenAlt: "Plaza Mayor de Aínsa"
 galeria:
 - src: "/images/actividades/zaragoza/ainsa/plaza-mayor-ainsa-2.webp"
   alt: "Plaza Mayor de Aínsa al atardecer"
+- src: "/images/actividades/zaragoza/ordesa/ordesa-w01.webp"
+  alt: "Valle de Ordesa"
+- src: "/images/actividades/zaragoza/torla/torla-w04.webp"
+  alt: "Torla-Ordesa"
+- src: "/images/actividades/zaragoza/ainsa/ainsa-w11.webp"
+  alt: "Aínsa"
+- src: "/images/actividades/zaragoza/ordesa/ordesa-w02.webp"
+  alt: "Valle de Ordesa"
+- src: "/images/actividades/zaragoza/torla/torla-w02.webp"
+  alt: "Torla-Ordesa"
+- src: "/images/actividades/zaragoza/ainsa/ainsa-w09.webp"
+  alt: "Aínsa"
+- src: "/images/actividades/zaragoza/ordesa/ordesa-w05.webp"
+  alt: "Valle de Ordesa"
+- src: "/images/actividades/zaragoza/torla/torla-w01.webp"
+  alt: "Torla-Ordesa"
 ratingProveedor: 5.0
 numeroOpiniones: 3
 atraccionesRelacionadas:

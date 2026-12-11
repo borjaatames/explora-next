@@ -81,6 +81,10 @@ galeria:
   alt: "Bodega en la Rioja (7)"
 - src: "https://imgcdn.bokun.tools/dcb2635f-1a7b-4b7d-a9c5-4bdabf8b24cd.jpeg"
   alt: "Bodega en la Rioja (8)"
+- src: "/images/actividades/logrono/vinedos/vinedos-w09.webp"
+  alt: "Viñedos de La Rioja"
+- src: "/images/actividades/logrono/bodega/bodega-pe-14018318.webp"
+  alt: "Barricas en una bodega"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

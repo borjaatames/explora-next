@@ -63,6 +63,25 @@ keywords:
 - "basque cider tour"
 imagen: "/images/actividades/san-sebastian/sidreria/sidra-txotx.webp"
 imagenAlt: "Glass of natural cider just poured at a cider house"
+galeria:
+- src: "/images/actividades/san-sebastian/sidreria/sidreria-pi-4863277.webp"
+  alt: "Cider barrels"
+- src: "/images/actividades/san-sebastian/pintxos/pintxos-w02.webp"
+  alt: "Pintxos in San Sebastián"
+- src: "/images/actividades/san-sebastian/la-concha/la-concha-w00.webp"
+  alt: "La Concha beach, San Sebastián"
+- src: "/images/actividades/san-sebastian/sidreria/sidreria-pe-12617483.webp"
+  alt: "Cider barrels"
+- src: "/images/actividades/san-sebastian/pintxos/pintxos-w04.webp"
+  alt: "Pintxos in San Sebastián"
+- src: "/images/actividades/san-sebastian/la-concha/la-concha-w01.webp"
+  alt: "La Concha beach, San Sebastián"
+- src: "/images/actividades/san-sebastian/sidreria/sidreria-pe-5537785.webp"
+  alt: "Cider barrels"
+- src: "/images/actividades/san-sebastian/pintxos/pintxos-w09.webp"
+  alt: "Pintxos in San Sebastián"
+- src: "/images/actividades/san-sebastian/la-concha/la-concha-w02.webp"
+  alt: "La Concha beach, San Sebastián"
 ratingProveedor: 4.9
 numeroOpiniones: 204
 atraccionesRelacionadas:

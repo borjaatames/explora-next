@@ -60,6 +60,22 @@ imagenAlt: "Cúpulas de la Basílica del Pilar"
 galeria:
 - src: "/images/actividades/zaragoza/pilar/boveda-regina-martyrum.webp"
   alt: "Bóveda Regina Martyrum de Goya en el Pilar"
+- src: "/images/actividades/zaragoza/pilar/pilar-w02.webp"
+  alt: "Basílica del Pilar, Zaragoza"
+- src: "/images/actividades/zaragoza/plaza-pilar/plaza-pilar-w09.webp"
+  alt: "Plaza del Pilar, Zaragoza"
+- src: "/images/actividades/zaragoza/la-seo/la-seo-w00.webp"
+  alt: "La Seo, catedral del Salvador de Zaragoza"
+- src: "/images/actividades/zaragoza/lonja/lonja-w00.webp"
+  alt: "La Lonja de Zaragoza"
+- src: "/images/actividades/zaragoza/puente-de-piedra/puente-de-piedra-w00.webp"
+  alt: "Puente de Piedra, Zaragoza"
+- src: "/images/actividades/zaragoza/murallas/murallas-w03.webp"
+  alt: "Murallas romanas de Zaragoza"
+- src: "/images/actividades/zaragoza/mercado-central/mercado-central-w00.webp"
+  alt: "Mercado Central de Zaragoza"
+- src: "/images/actividades/zaragoza/calle-alfonso/calle-alfonso-w01.webp"
+  alt: "Calle Alfonso I, Zaragoza"
 ratingProveedor: 4.6
 numeroOpiniones: 9
 atraccionesRelacionadas:

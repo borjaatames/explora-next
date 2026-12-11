@@ -70,6 +70,12 @@ galeria:
   alt: "Village in the Alpujarra (4)"
 - src: "https://imgcdn.bokun.tools/32c076ce-2a3c-482f-96cc-ed4994f8c754.jpeg"
   alt: "Village in the Alpujarra (5)"
+- src: "/images/actividades/almeria/alpujarra/alpujarra-w50.webp"
+  alt: "Laujar de Andarax, Alpujarra almeriense"
+- src: "/images/actividades/almeria/alpujarra/alpujarra-w51.webp"
+  alt: "Laujar de Andarax, Alpujarra almeriense"
+- src: "/images/actividades/almeria/alpujarra/alpujarra-w52.webp"
+  alt: "Laujar de Andarax, Alpujarra almeriense"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

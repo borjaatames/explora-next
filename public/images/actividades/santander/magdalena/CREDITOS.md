@@ -1,3 +1,12 @@
 # Créditos de las fotos
 - palacio-magdalena.webp — "Palacio de la Magdalena 4.jpg", Jesús Gómez Fernández, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
 - comedor-gala-magdalena.webp — "Comedor de gala del Palacio de la Magdalena (Santander).jpg", Jl FilpoC, CC BY 4.0, Wikimedia Commons (recorte 1600×1200).
+- magdalena-w06.webp — "Palacio de la Magdalena, Santander, Cantabria, Spain - panoramio.jpg", Carlos Cunha, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- magdalena-w08.webp — "Palacio de la Magdalena, Santander (Cantabria, España).jpg", Kokonotanloko, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- magdalena-w09.webp — "LaMagdalena.jpg", Roquex, CC0, Wikimedia Commons (recorte 1600×1200).
+- magdalena-w04.webp — "Palacio de la Magdalena en Santander.jpg", User:Pedronchi, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- magdalena-w10.webp — "Palacio Magdalena, Santander - panoramio.jpg", Carlos Cunha, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- magdalena-w01.webp — "Comedor de gala del Palacio de la Magdalena (Santander).jpg", Jl FilpoC, CC BY 4.0, Wikimedia Commons (recorte 1600×1200).
+- magdalena-w02.webp — "Recibidor del Palacio de la Magdalena, Santander.jpg", Jl FilpoC, CC BY 4.0, Wikimedia Commons (recorte 1600×1200).
+- magdalena-w00.webp — "Palacio de la Magdalena 4.jpg", Jesús Gómez Fernández, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- magdalena-pi-2789338.webp — Pixabay, foto 2789338 de ?, ,  (recorte 1600×1200).

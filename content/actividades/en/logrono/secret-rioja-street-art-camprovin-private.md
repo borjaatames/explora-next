@@ -58,6 +58,23 @@ keywords:
 - "secret rioja tour"
 imagen: "/images/actividades/logrono/camprovin/camprovin.webp"
 imagenAlt: "Camprovín"
+galeria:
+- src: "/images/actividades/logrono/vinedos/vinedos-w09.webp"
+  alt: "Vineyards of La Rioja"
+- src: "/images/actividades/logrono/briones/briones-w01.webp"
+  alt: "Briones, La Rioja"
+- src: "/images/actividades/logrono/camprovin/camprovin-w07.webp"
+  alt: "Camprovín, La Rioja"
+- src: "/images/actividades/logrono/vinedos/vinedos-w05.webp"
+  alt: "Vineyards of La Rioja"
+- src: "/images/actividades/logrono/briones/briones-w00.webp"
+  alt: "Briones, La Rioja"
+- src: "/images/actividades/logrono/vinedos/vinedos-w00.webp"
+  alt: "Vineyards of La Rioja"
+- src: "/images/actividades/logrono/briones/briones-w05.webp"
+  alt: "Briones, La Rioja"
+- src: "/images/actividades/logrono/vinedos/vinedos-w11.webp"
+  alt: "Vineyards of La Rioja"
 ratingProveedor: 5.0
 numeroOpiniones: 3
 atraccionesRelacionadas:

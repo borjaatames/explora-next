@@ -5,3 +5,15 @@
 - aljaferia-salon-dorado.webp — "Zaragoza Aljafería Salón Dorado 6584.jpg", GFreihalter, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
 - patio-santa-isabel.webp — "Aljafería - Patio de Santa Isabel 001.jpg", Américo Toledano, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
 - patio-santa-isabel-arco.webp — "Zaragoza Aljafería Patio de Santa Isabel 589.jpg", GFreihalter, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- aljaferia-w04.webp — "The southern façade of the Aljafería Palace in Zaragoza, Spain. (2026).jpg", Stch2022, CC0, Wikimedia Commons (recorte 1600×1200).
+- aljaferia-w00.webp — "Aljafería Palace.jpg", Fernando, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- aljaferia-w07.webp — "The ornate stucco yesería decorative archways of the northern halls of the Aljafería Palace in Zaragoza, Spain. (2026) .03.jpg", Stch2022, CC0, Wikimedia Commons (recorte 1600×1200).
+- aljaferia-w06.webp — "The ornate stucco yesería decorative archways of the northern halls of the Aljafería Palace in Zaragoza, Spain. (2026) .04.jpg", Stch2022, CC0, Wikimedia Commons (recorte 1600×1200).
+- aljaferia-w09.webp — "Palacio de la Aljafería 103.jpg", Juanedc, CC BY 2.0, Wikimedia Commons (recorte 1600×1200).
+- aljaferia-w01.webp — "Cúpula de la maqsura de la Mezquita del Palacio de la Aljafería.jpg", Jl FilpoC, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- aljaferia-w02.webp — "Vista del Palacio de La Aljaferia , Zaragoza , España. - panoramio.jpg", McBodes, CC BY 3.0, Wikimedia Commons (recorte 1600×1200).
+- aljaferia-w08.webp — "Palacio de la Aljafería (9327157000).jpg", Juanedc from Zaragoza, España, CC BY 2.0, Wikimedia Commons (recorte 1600×1200).
+- aljaferia-pe-13516886.webp — Pexels, foto 13516886 de ?, ,  (recorte 1600×1200).
+- aljaferia-pi-2025256.webp — Pixabay, foto 2025256 de ?, ,  (recorte 1600×1200).
+- aljaferia-pe-13472310.webp — Pexels, foto 13472310 de ?, ,  (recorte 1600×1200).
+- aljaferia-pe-34659696.webp — Pexels, foto 34659696 de ?, ,  (recorte 1600×1200).

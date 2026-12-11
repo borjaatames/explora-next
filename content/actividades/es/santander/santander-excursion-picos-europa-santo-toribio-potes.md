@@ -64,6 +64,20 @@ imagenAlt: "Monasterio de Santo Toribio de Liébana"
 galeria:
 - src: "/images/actividades/santander/liebana/santo-toribio-claustro.webp"
   alt: "Edificios del monasterio de Santo Toribio de Liébana"
+- src: "/images/actividades/santander/potes/potes-w02.webp"
+  alt: "Potes"
+- src: "/images/actividades/santander/fuente-de/fuente-de-w01.webp"
+  alt: "Teleférico de Fuente Dé"
+- src: "/images/actividades/santander/picos/picos-pe-34272790.webp"
+  alt: "Picos de Europa"
+- src: "/images/actividades/santander/potes/potes-w06.webp"
+  alt: "Potes"
+- src: "/images/actividades/santander/santo-toribio/santo-toribio-w06.webp"
+  alt: "Monasterio de Santo Toribio de Liébana"
+- src: "/images/actividades/santander/fuente-de/fuente-de-w06.webp"
+  alt: "Teleférico de Fuente Dé"
+- src: "/images/actividades/santander/picos/picos-pe-34329631.webp"
+  alt: "Picos de Europa"
 ratingProveedor: 4.8
 numeroOpiniones: 359
 atraccionesRelacionadas:

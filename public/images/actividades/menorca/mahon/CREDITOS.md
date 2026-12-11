@@ -1,3 +1,12 @@
 # Créditos de las fotos
 - puerto-de-mahon.webp — "Puerto de Maó 20221230 002.jpg", Américo Toledano, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
 - puerto-de-mahon-barcos.webp — "Puerto de Maó 20221230 004.jpg", Américo Toledano, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- mahon-w00.webp — "ESP — Islas Baleares — Menorca — Gemeinde Maó — Maó ciudad — costa de ses voltes — Mattes 2023-04-26.JPG", User:Mateus2019, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- mahon-w02.webp — "Electrica Mahonesa Port Mahon Minorca night - panoramio.jpg", Santiago Lap, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- mahon-w06.webp — "Mahon Minorca center at night I - panoramio.jpg", Santiago Lap, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- mahon-w07.webp — "Ses Voltes Port Mahon Minorca night - panoramio.jpg", Santiago Lap, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- mahon-w03.webp — "Mahon Minorca atardecer - panoramio.jpg", Santiago Lap, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- mahon-pe-19101494.webp — Pexels, foto 19101494 de ?, ,  (recorte 1600×1200).
+- mahon-pe-30014378.webp — Pexels, foto 30014378 de ?, ,  (recorte 1600×1200).
+- mahon-pe-32849446.webp — Pexels, foto 32849446 de ?, ,  (recorte 1600×1200).
+- mahon-pe-37910232.webp — Pexels, foto 37910232 de ?, ,  (recorte 1600×1200).

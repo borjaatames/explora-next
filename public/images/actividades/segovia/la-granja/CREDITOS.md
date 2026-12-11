@@ -1,3 +1,14 @@
 # Créditos de las fotos
 - palacio-la-granja.webp — "San Ildefonso - Palacio Real de la Granja 2.jpg", Zarateman, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
 - palacio-la-granja-fachada.webp — "San Ildefonso - Palacio Real de la Granja 3.jpg", Zarateman, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- la-granja-w07.webp — "San Ildefonso - Palacio Real de la Granja-Terraza y Parterre 2.jpg", Zarateman, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- la-granja-w08.webp — "San Ildefonso - Palacio Real de la Granja-Terraza y Parterre 1.jpg", Zarateman, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- la-granja-w06.webp — "San Ildefonso - Palacio Real de la Granja 6.jpg", Zarateman, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- la-granja-w03.webp — "San Ildefonso - Palacio Real de la Granja 5.jpg", Zarateman, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- la-granja-w09.webp — "San Ildefonso - Palacio Real de la Granja-Patio de Coches.jpg", Zarateman, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- la-granja-w04.webp — "San Ildefonso - Palacio Real de la Granja 3.jpg", Zarateman, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- la-granja-w02.webp — "San Ildefonso - Palacio Real de la Granja 2.jpg", Zarateman, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- la-granja-pe-12603562.webp — Pexels, foto 12603562 de JOSE GALLARDO, Licencia Pexels, https://www.pexels.com/photo/the-el-pardo-royal-palace-in-madrid-12603562/ (recorte 1600×1200).
+- la-granja-pe-15244520.webp — Pexels, foto 15244520 de Emilio Sánchez  Hernández, Licencia Pexels, https://www.pexels.com/photo/royal-palace-of-la-granja-de-san-ildefonso-15244520/ (recorte 1600×1200).
+- la-granja-pe-5512840.webp — Pexels, foto 5512840 de Sara Di nocera, Licencia Pexels, https://www.pexels.com/photo/tsarskoye-selo-garden-5512840/ (recorte 1600×1200).
+- la-granja-pi-7296008.webp — Pixabay, foto 7296008 de Protocultura, Licencia Pixabay, https://pixabay.com/photos/palace-fountain-7296008/ (recorte 1600×1200).

@@ -59,6 +59,22 @@ imagenAlt: "Sculpted detail of Oviedo Cathedral"
 galeria:
 - src: "/images/actividades/asturias/catedral-oviedo/catedral-oviedo-598212-2.webp"
   alt: "Holy Chamber of Oviedo Cathedral"
+- src: "/images/actividades/asturias/catedral/catedral-w00.webp"
+  alt: "Oviedo Cathedral"
+- src: "/images/actividades/asturias/camara-santa/camara-santa-w07.webp"
+  alt: "Holy Chamber, Oviedo Cathedral"
+- src: "/images/actividades/asturias/oviedo/oviedo-pe-38700627.webp"
+  alt: "Oviedo"
+- src: "/images/actividades/asturias/catedral/catedral-w09.webp"
+  alt: "Oviedo Cathedral"
+- src: "/images/actividades/asturias/camara-santa/camara-santa-w10.webp"
+  alt: "Holy Chamber, Oviedo Cathedral"
+- src: "/images/actividades/asturias/oviedo/oviedo-pi-2818532.webp"
+  alt: "Oviedo"
+- src: "/images/actividades/asturias/catedral/catedral-w08.webp"
+  alt: "Oviedo Cathedral"
+- src: "/images/actividades/asturias/camara-santa/camara-santa-w08.webp"
+  alt: "Holy Chamber, Oviedo Cathedral"
 ratingProveedor: 4.8
 numeroOpiniones: 22
 atraccionesRelacionadas:

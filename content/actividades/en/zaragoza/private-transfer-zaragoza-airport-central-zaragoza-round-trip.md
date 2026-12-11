@@ -74,6 +74,10 @@ galeria:
   alt: "Private transfer car (7)"
 - src: "https://imgcdn.bokun.tools/65392b75-ae6c-4e40-b6eb-924b6f3f6ef9.jpg"
   alt: "Private transfer car (8)"
+- src: "/images/actividades/zaragoza/pilar/pilar-w02.webp"
+  alt: "Basilica of El Pilar, Zaragoza"
+- src: "/images/actividades/zaragoza/plaza-pilar/plaza-pilar-w09.webp"
+  alt: "Plaza del Pilar, Zaragoza"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

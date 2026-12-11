@@ -4,3 +4,11 @@
 - gildas-donostia.webp — "Gildas en Donostia.jpg", Biskuit from Atlanta, GA, CC BY-SA 2.0, Wikimedia Commons (recorte 1600×1200).
 - barra-pintxos-donosti.webp — "Barra de pintxos Donosti 03.JPG", Basotxerri, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
 - barra-pintxos-donosti-2.webp — "Barra de pintxos Donosti 04.JPG", Basotxerri, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- pintxos-w02.webp — "Pintxos Donostia 2014 9 8.JPG", Gordito1869, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- pintxos-w04.webp — "Pintxos Donostia 2014 9 14.JPG", Gordito1869, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- pintxos-w09.webp — "Pintxos Donostia 2014 9 12.JPG", Gordito1869, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- pintxos-w10.webp — "Pintxos Donostia 2014 9 9.JPG", Gordito1869, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- pintxos-w00.webp — "Pintxos Donostia 2014.JPG", Gordito1869, CC BY 3.0, Wikimedia Commons (recorte 1600×1200).
+- pintxos-w01.webp — "Pintxos Donostia 2014 9 13.JPG", Gordito1869, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- pintxos-un-vuzvx53fag.webp — Unsplash, foto vuzv_X53Fag de Jason Zeis, Licencia Unsplash, https://unsplash.com/photos/lively-spanish-tapas-bar-with-hanging-hams-and-warm-lights-vuzv_X53Fag (recorte 1600×1200).
+- pintxos-pe-38681148.webp — Pexels, foto 38681148 de Gonzalo Guzmán García, Licencia Pexels, https://www.pexels.com/photo/spanish-pincho-tapas-with-olives-and-walnuts-38681148/ (recorte 1600×1200).

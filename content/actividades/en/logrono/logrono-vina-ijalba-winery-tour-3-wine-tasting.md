@@ -63,6 +63,22 @@ imagenAlt: "Rows of vines in La Rioja"
 galeria:
 - src: "/images/actividades/logrono/vino/vinedo-rioja-otono.webp"
   alt: "Rioja vineyard in autumn"
+- src: "/images/actividades/logrono/vinedos/vinedos-w09.webp"
+  alt: "Vineyards of La Rioja"
+- src: "/images/actividades/logrono/bodega/bodega-pe-14018318.webp"
+  alt: "Barrels in a winery"
+- src: "/images/actividades/logrono/cata/cata-pe-31011781.webp"
+  alt: "Wine tasting"
+- src: "/images/actividades/logrono/haro/haro-w03.webp"
+  alt: "Station district, Haro"
+- src: "/images/actividades/logrono/briones/briones-w01.webp"
+  alt: "Briones, La Rioja"
+- src: "/images/actividades/logrono/vinedos/vinedos-w05.webp"
+  alt: "Vineyards of La Rioja"
+- src: "/images/actividades/logrono/bodega/bodega-pe-2581022.webp"
+  alt: "Barrels in a winery"
+- src: "/images/actividades/logrono/cata/cata-pi-1952051.webp"
+  alt: "Wine tasting"
 ratingProveedor: 4.7
 numeroOpiniones: 59
 atraccionesRelacionadas:

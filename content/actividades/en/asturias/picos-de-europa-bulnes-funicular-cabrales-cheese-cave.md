@@ -64,6 +64,22 @@ imagenAlt: "Bulnes in the Picos de Europa"
 galeria:
 - src: "/images/actividades/asturias/bulnes/funicular-de-bulnes.webp"
   alt: "The Bulnes funicular"
+- src: "/images/actividades/asturias/bulnes/bulnes-w04.webp"
+  alt: "Bulnes, Picos de Europa"
+- src: "/images/actividades/asturias/cabrales/cabrales-w04.webp"
+  alt: "Naranjo de Bulnes (Picu Urriellu)"
+- src: "/images/actividades/asturias/picos/picos-pe-19819784.webp"
+  alt: "Naranjo de Bulnes, Picos de Europa"
+- src: "/images/actividades/asturias/bulnes/bulnes-w05.webp"
+  alt: "Bulnes, Picos de Europa"
+- src: "/images/actividades/asturias/cabrales/cabrales-w03.webp"
+  alt: "Naranjo de Bulnes (Picu Urriellu)"
+- src: "/images/actividades/asturias/picos/picos-pe-33455263.webp"
+  alt: "Naranjo de Bulnes, Picos de Europa"
+- src: "/images/actividades/asturias/bulnes/bulnes-w03.webp"
+  alt: "Bulnes, Picos de Europa"
+- src: "/images/actividades/asturias/cabrales/cabrales-w08.webp"
+  alt: "Naranjo de Bulnes (Picu Urriellu)"
 ratingProveedor: 4.5
 numeroOpiniones: 186
 atraccionesRelacionadas:

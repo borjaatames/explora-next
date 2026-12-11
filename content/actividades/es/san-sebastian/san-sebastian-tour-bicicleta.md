@@ -60,6 +60,20 @@ imagenAlt: "Peine del Viento"
 galeria:
 - src: "/images/actividades/san-sebastian/peine-del-viento/peine-del-viento-2.webp"
   alt: "Peine del Viento junto al mar"
+- src: "/images/actividades/san-sebastian/la-concha/la-concha-w00.webp"
+  alt: "Playa de La Concha, San Sebastián"
+- src: "/images/actividades/san-sebastian/miramar/miramar-w02.webp"
+  alt: "Palacio de Miramar, San Sebastián"
+- src: "/images/actividades/san-sebastian/zurriola/zurriola-w03.webp"
+  alt: "Playa de la Zurriola, San Sebastián"
+- src: "/images/actividades/san-sebastian/maria-cristina/maria-cristina-w00.webp"
+  alt: "Puente de María Cristina, San Sebastián"
+- src: "/images/actividades/san-sebastian/ayuntamiento/ayuntamiento-w00.webp"
+  alt: "Ayuntamiento de San Sebastián"
+- src: "/images/actividades/san-sebastian/buen-pastor/buen-pastor-w00.webp"
+  alt: "Catedral del Buen Pastor, San Sebastián"
+- src: "/images/actividades/san-sebastian/la-concha/la-concha-w01.webp"
+  alt: "Playa de La Concha, San Sebastián"
 ratingProveedor: 4.6
 numeroOpiniones: 122
 atraccionesRelacionadas:

@@ -65,6 +65,22 @@ imagenAlt: "Sunset over La Concha bay"
 galeria:
 - src: "/images/actividades/san-sebastian/la-concha/atardecer-concha-2.webp"
   alt: "Sunset at La Concha"
+- src: "/images/actividades/san-sebastian/la-concha/la-concha-w00.webp"
+  alt: "La Concha beach, San Sebastián"
+- src: "/images/actividades/san-sebastian/santa-clara/santa-clara-w03.webp"
+  alt: "Santa Clara Island, San Sebastián"
+- src: "/images/actividades/san-sebastian/puerto/puerto-w00.webp"
+  alt: "San Sebastián harbour"
+- src: "/images/actividades/san-sebastian/urgull/urgull-w10.webp"
+  alt: "Monte Urgull, San Sebastián"
+- src: "/images/actividades/san-sebastian/igueldo/igueldo-w00.webp"
+  alt: "Monte Igueldo, San Sebastián"
+- src: "/images/actividades/san-sebastian/la-concha/la-concha-w01.webp"
+  alt: "La Concha beach, San Sebastián"
+- src: "/images/actividades/san-sebastian/santa-clara/santa-clara-w07.webp"
+  alt: "Santa Clara Island, San Sebastián"
+- src: "/images/actividades/san-sebastian/puerto/puerto-w04.webp"
+  alt: "San Sebastián harbour"
 ratingProveedor: 4.4
 numeroOpiniones: 140
 atraccionesRelacionadas:

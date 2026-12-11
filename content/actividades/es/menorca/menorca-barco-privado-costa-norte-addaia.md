@@ -66,6 +66,22 @@ imagenAlt: "Port d'Addaia"
 galeria:
 - src: "/images/actividades/menorca/costa-norte/cala-costa-norte.webp"
   alt: "Port d'Addaia en verano"
+- src: "/images/actividades/menorca/addaia/addaia-w01.webp"
+  alt: "Addaia"
+- src: "/images/actividades/menorca/favaritx/favaritx-w02.webp"
+  alt: "Faro de Favàritx"
+- src: "/images/actividades/menorca/barco/barco-pe-12256501.webp"
+  alt: "Barcos en la costa de Menorca"
+- src: "/images/actividades/menorca/es-grau/es-grau-w03.webp"
+  alt: "Es Grau"
+- src: "/images/actividades/menorca/addaia/addaia-w03.webp"
+  alt: "Addaia"
+- src: "/images/actividades/menorca/favaritx/favaritx-w00.webp"
+  alt: "Faro de Favàritx"
+- src: "/images/actividades/menorca/barco/barco-pe-32849471.webp"
+  alt: "Barcos en la costa de Menorca"
+- src: "/images/actividades/menorca/es-grau/es-grau-w01.webp"
+  alt: "Es Grau"
 ratingProveedor: 4.9
 numeroOpiniones: 41
 atraccionesRelacionadas:

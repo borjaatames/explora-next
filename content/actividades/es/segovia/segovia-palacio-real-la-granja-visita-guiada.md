@@ -57,6 +57,22 @@ imagenAlt: "Palacio Real de La Granja de San Ildefonso"
 galeria:
 - src: "/images/actividades/segovia/la-granja/palacio-la-granja-fachada.webp"
   alt: "Fachada del Palacio Real de La Granja"
+- src: "/images/actividades/segovia/la-granja/la-granja-w07.webp"
+  alt: "Palacio Real de La Granja de San Ildefonso"
+- src: "/images/actividades/segovia/la-granja-jardines/la-granja-jardines-w01.webp"
+  alt: "Jardines y fuentes de La Granja"
+- src: "/images/actividades/segovia/la-granja/la-granja-w08.webp"
+  alt: "Palacio Real de La Granja de San Ildefonso"
+- src: "/images/actividades/segovia/la-granja-jardines/la-granja-jardines-w05.webp"
+  alt: "Jardines y fuentes de La Granja"
+- src: "/images/actividades/segovia/la-granja/la-granja-w06.webp"
+  alt: "Palacio Real de La Granja de San Ildefonso"
+- src: "/images/actividades/segovia/la-granja-jardines/la-granja-jardines-w06.webp"
+  alt: "Jardines y fuentes de La Granja"
+- src: "/images/actividades/segovia/la-granja/la-granja-w03.webp"
+  alt: "Palacio Real de La Granja de San Ildefonso"
+- src: "/images/actividades/segovia/la-granja-jardines/la-granja-jardines-w10.webp"
+  alt: "Jardines y fuentes de La Granja"
 ratingProveedor: 4.5
 numeroOpiniones: 54
 atraccionesRelacionadas:

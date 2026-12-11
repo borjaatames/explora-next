@@ -64,6 +64,20 @@ imagenAlt: "Murillo bridge over the Gállego river"
 galeria:
 - src: "/images/actividades/zaragoza/rio-gallego/salto-puente.webp"
   alt: "Jump from a bridge in a harness"
+- src: "/images/actividades/zaragoza/rafting/rafting-pe-11183384.webp"
+  alt: "White-water rafting"
+- src: "/images/actividades/zaragoza/riglos/riglos-w02.webp"
+  alt: "Mallos de Riglos"
+- src: "/images/actividades/zaragoza/rafting/rafting-pe-26098594.webp"
+  alt: "White-water rafting"
+- src: "/images/actividades/zaragoza/riglos/riglos-w04.webp"
+  alt: "Mallos de Riglos"
+- src: "/images/actividades/zaragoza/rafting/rafting-pe-36791113.webp"
+  alt: "White-water rafting"
+- src: "/images/actividades/zaragoza/riglos/riglos-w09.webp"
+  alt: "Mallos de Riglos"
+- src: "/images/actividades/zaragoza/rafting/rafting-pi-1259609.webp"
+  alt: "White-water rafting"
 ratingProveedor: 5.0
 numeroOpiniones: 3
 atraccionesRelacionadas:

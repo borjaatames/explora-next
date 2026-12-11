@@ -1,0 +1,11 @@
+# Créditos
+- zumaia-w00.webp — "Flysch coast between Deba and Zumaia.jpg", Jörg Braukmann, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- zumaia-w03.webp — "Flysch - Zumaia (3).JPG", Simoncio, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- zumaia-w11.webp — "Flysch-Zumaia@vilanchelo.jpg", Vilanchelo, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- zumaia-w07.webp — "Zumaia Flysch 003.jpg", Jean Michel Etchecolonea, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- zumaia-pe-13086167.webp — Pexels, foto 13086167 de Emilio Sánchez  Hernández, Licencia Pexels, https://www.pexels.com/photo/geological-structures-on-ocean-shore-13086167/ (recorte 1600×1200).
+- zumaia-pe-36634636.webp — Pexels, foto 36634636 de Mike Art 🎥 Visual Creator | Photography and Video 📸, Licencia Pexels, https://www.pexels.com/photo/drone-view-of-dramatic-rocky-coastline-in-cantabria-36634636/ (recorte 1600×1200).
+- zumaia-pi-6998762.webp — Pixabay, foto 6998762 de Eleatell, Licencia Pixabay, https://pixabay.com/photos/cliffs-basque-coast-geopark-sea-6998762/ (recorte 1600×1200).
+- zumaia-pi-6998763.webp — Pixabay, foto 6998763 de Eleatell, Licencia Pixabay, https://pixabay.com/photos/cliffs-basque-coast-geopark-sea-6998763/ (recorte 1600×1200).
+- zumaia-pi-8198987.webp — Pixabay, foto 8198987 de ELG21, Licencia Pixabay, https://pixabay.com/photos/beach-cliffs-flysch-zumaia-spain-8198987/ (recorte 1600×1200).
+- zumaia-pe-33628906.webp — Pexels, foto 33628906 de Osviel Rodriguez Valdés, Licencia Pexels, https://www.pexels.com/photo/dramatic-flysch-coastline-in-sopelana-spain-33628906/ (recorte 1600×1200).

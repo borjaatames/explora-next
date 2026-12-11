@@ -71,6 +71,16 @@ galeria:
   alt: "Alcazaba de Almería (4)"
 - src: "https://imgcdn.bokun.tools/95490b12-ccff-40fe-928e-d2ff8bea2b62.jpeg"
   alt: "Alcazaba de Almería (5)"
+- src: "/images/actividades/almeria/alcazaba/alcazaba-w00.webp"
+  alt: "Alcazaba de Almería"
+- src: "/images/actividades/almeria/refugios/refugios-w06.webp"
+  alt: "Refugios de la Guerra Civil de Almería"
+- src: "/images/actividades/almeria/alcazaba-jardines/alcazaba-jardines-w01.webp"
+  alt: "Jardines de la Alcazaba de Almería"
+- src: "/images/actividades/almeria/catedral/catedral-w02.webp"
+  alt: "Catedral de Almería"
+- src: "/images/actividades/almeria/alcazaba/alcazaba-w02.webp"
+  alt: "Alcazaba de Almería"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

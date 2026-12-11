@@ -60,6 +60,22 @@ imagenAlt: "Lago Calabazosa en Somiedo"
 galeria:
 - src: "/images/actividades/asturias/somiedo/somiedo-1314529-2.webp"
   alt: "Lagos de Saliencia en Somiedo"
+- src: "/images/actividades/asturias/somiedo/somiedo-w01.webp"
+  alt: "Parque Natural de Somiedo"
+- src: "/images/actividades/asturias/senda-oso/senda-oso-w02.webp"
+  alt: "Senda del Oso"
+- src: "/images/actividades/asturias/somiedo/somiedo-w05.webp"
+  alt: "Parque Natural de Somiedo"
+- src: "/images/actividades/asturias/senda-oso/senda-oso-w06.webp"
+  alt: "Senda del Oso"
+- src: "/images/actividades/asturias/somiedo/somiedo-w09.webp"
+  alt: "Parque Natural de Somiedo"
+- src: "/images/actividades/asturias/senda-oso/senda-oso-w07.webp"
+  alt: "Senda del Oso"
+- src: "/images/actividades/asturias/somiedo/somiedo-w02.webp"
+  alt: "Parque Natural de Somiedo"
+- src: "/images/actividades/asturias/senda-oso/senda-oso-w00.webp"
+  alt: "Senda del Oso"
 ratingProveedor: 4.6
 numeroOpiniones: 11
 atraccionesRelacionadas:

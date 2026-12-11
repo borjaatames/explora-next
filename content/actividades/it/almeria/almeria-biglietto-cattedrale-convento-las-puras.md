@@ -63,6 +63,25 @@ keywords:
 - "las puras almería"
 imagen: "/images/actividades/almeria/catedral/sol-de-portocarrero.webp"
 imagenAlt: "Sole di Portocarrero sulla facciata della Cattedrale di Almería"
+galeria:
+- src: "/images/actividades/almeria/catedral/catedral-w02.webp"
+  alt: "Cattedrale di Almería"
+- src: "/images/actividades/almeria/catedral-interior/catedral-interior-w00.webp"
+  alt: "Interno della cattedrale di Almería"
+- src: "/images/actividades/almeria/ciudad/ciudad-pe-19096440.webp"
+  alt: "Almería"
+- src: "/images/actividades/almeria/cable-ingles/cable-ingles-w00.webp"
+  alt: "Cable Inglés, Almería"
+- src: "/images/actividades/almeria/catedral/catedral-w03.webp"
+  alt: "Cattedrale di Almería"
+- src: "/images/actividades/almeria/catedral-interior/catedral-interior-w01.webp"
+  alt: "Interno della cattedrale di Almería"
+- src: "/images/actividades/almeria/ciudad/ciudad-pi-3292297.webp"
+  alt: "Almería"
+- src: "/images/actividades/almeria/cable-ingles/cable-ingles-w01.webp"
+  alt: "Cable Inglés, Almería"
+- src: "/images/actividades/almeria/catedral/catedral-w10.webp"
+  alt: "Cattedrale di Almería"
 ratingProveedor: 4.6
 numeroOpiniones: 49
 atraccionesRelacionadas:

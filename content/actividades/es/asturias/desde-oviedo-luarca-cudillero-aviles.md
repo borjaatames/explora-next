@@ -62,6 +62,22 @@ imagenAlt: "Casas de colores de Cudillero"
 galeria:
 - src: "/images/actividades/asturias/costa/cudillero-puerto.webp"
   alt: "Puerto de Cudillero"
+- src: "/images/actividades/asturias/luarca/luarca-w01.webp"
+  alt: "Luarca"
+- src: "/images/actividades/asturias/cudillero/cudillero-w00.webp"
+  alt: "Cudillero"
+- src: "/images/actividades/asturias/aviles/aviles-w50.webp"
+  alt: "Avilés"
+- src: "/images/actividades/asturias/luarca/luarca-w10.webp"
+  alt: "Luarca"
+- src: "/images/actividades/asturias/cudillero/cudillero-w05.webp"
+  alt: "Cudillero"
+- src: "/images/actividades/asturias/aviles/aviles-w51.webp"
+  alt: "Avilés"
+- src: "/images/actividades/asturias/luarca/luarca-w00.webp"
+  alt: "Luarca"
+- src: "/images/actividades/asturias/cudillero/cudillero-w11.webp"
+  alt: "Cudillero"
 ratingProveedor: 4.7
 numeroOpiniones: 217
 atraccionesRelacionadas:

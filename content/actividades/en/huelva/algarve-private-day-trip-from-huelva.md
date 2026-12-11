@@ -70,6 +70,18 @@ galeria:
   alt: "Algarve coastline (3)"
 - src: "https://imgcdn.bokun.tools/2b795ee0-e4cc-4c44-af33-f92d47c6db03.jpeg"
   alt: "Algarve coastline (4)"
+- src: "/images/actividades/huelva/tavira/tavira-w00.webp"
+  alt: "Tavira, Algarve"
+- src: "/images/actividades/huelva/faro/faro-w01.webp"
+  alt: "Faro, Algarve"
+- src: "/images/actividades/huelva/algarve/algarve-pi-2738663.webp"
+  alt: "Tavira, Algarve"
+- src: "/images/actividades/huelva/tavira/tavira-w08.webp"
+  alt: "Tavira, Algarve"
+- src: "/images/actividades/huelva/faro/faro-w00.webp"
+  alt: "Faro, Algarve"
+- src: "/images/actividades/huelva/algarve/algarve-pi-3160579.webp"
+  alt: "Tavira, Algarve"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

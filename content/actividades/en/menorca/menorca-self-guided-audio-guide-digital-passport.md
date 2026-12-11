@@ -77,6 +77,16 @@ galeria:
   alt: "Menorca, one of the audio guide stops (4)"
 - src: "https://imgcdn.bokun.tools/c9fcf7b3-d19d-4205-b29f-ad395e07d838.jpeg"
   alt: "Menorca, one of the audio guide stops (5)"
+- src: "/images/actividades/menorca/mahon/mahon-w00.webp"
+  alt: "Mahón"
+- src: "/images/actividades/menorca/ciutadella/ciutadella-w06.webp"
+  alt: "Ciutadella de Menorca"
+- src: "/images/actividades/menorca/mahon-puerto/mahon-puerto-w08.webp"
+  alt: "Mahón harbour"
+- src: "/images/actividades/menorca/ciutadella-puerto/ciutadella-puerto-w00.webp"
+  alt: "Ciutadella harbour"
+- src: "/images/actividades/menorca/mahon/mahon-w02.webp"
+  alt: "Mahón"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

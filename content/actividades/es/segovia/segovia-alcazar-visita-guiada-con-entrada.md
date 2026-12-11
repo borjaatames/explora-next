@@ -87,6 +87,16 @@ galeria:
   alt: "Artesonado dorado de una sala del Alcázar de Segovia"
 - src: "/images/actividades/madrid/segovia/acueducto-hero.webp"
   alt: "El acueducto romano de Segovia sobre la plaza del Azoguejo, con sus dos pisos de arcos de granito"
+- src: "/images/actividades/segovia/acueducto/acueducto-w01.webp"
+  alt: "Acueducto de Segovia"
+- src: "/images/actividades/segovia/alcazar/alcazar-w00.webp"
+  alt: "Alcázar de Segovia"
+- src: "/images/actividades/segovia/alcazar-interior/alcazar-interior-w01.webp"
+  alt: "Interior del Alcázar de Segovia"
+- src: "/images/actividades/segovia/plaza-mayor/plaza-mayor-w00.webp"
+  alt: "Plaza Mayor de Segovia"
+- src: "/images/actividades/segovia/catedral/catedral-w00.webp"
+  alt: "Catedral de Segovia"
 publicada: true
 destacada: false
 fecha: '2026-12-09'

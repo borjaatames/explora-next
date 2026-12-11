@@ -65,6 +65,22 @@ imagenAlt: "Dune e paludi di Doñana"
 galeria:
 - src: "/images/actividades/huelva/donana/caballos-marisma-donana.webp"
   alt: "Cavalli nelle paludi di Doñana"
+- src: "/images/actividades/huelva/el-rocio/el-rocio-w06.webp"
+  alt: "El Rocío"
+- src: "/images/actividades/huelva/donana/donana-w03.webp"
+  alt: "Parco nazionale di Doñana"
+- src: "/images/actividades/huelva/rocio/rocio-pe-16778545.webp"
+  alt: "El Rocío"
+- src: "/images/actividades/huelva/el-rocio/el-rocio-w09.webp"
+  alt: "El Rocío"
+- src: "/images/actividades/huelva/donana/donana-w08.webp"
+  alt: "Parco nazionale di Doñana"
+- src: "/images/actividades/huelva/rocio/rocio-pi-285338.webp"
+  alt: "El Rocío"
+- src: "/images/actividades/huelva/el-rocio/el-rocio-w00.webp"
+  alt: "El Rocío"
+- src: "/images/actividades/huelva/donana/donana-w05.webp"
+  alt: "Parco nazionale di Doñana"
 ratingProveedor: 4.3
 numeroOpiniones: 209
 atraccionesRelacionadas:

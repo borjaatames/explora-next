@@ -58,6 +58,23 @@ keywords:
 - "calle laurel tour"
 imagen: "/images/actividades/logrono/calle-laurel/calle-laurel.webp"
 imagenAlt: "Mushroom pintxos on Calle Laurel"
+galeria:
+- src: "/images/actividades/logrono/laurel/laurel-w04.webp"
+  alt: "Calle del Laurel, Logroño"
+- src: "/images/actividades/logrono/pinchos/pinchos-pe-24596510.webp"
+  alt: "Pinchos"
+- src: "/images/actividades/logrono/redonda/redonda-w02.webp"
+  alt: "Co-cathedral of Santa María de la Redonda, Logroño"
+- src: "/images/actividades/logrono/espolon/espolon-w00.webp"
+  alt: "Paseo del Espolón, Logroño"
+- src: "/images/actividades/logrono/laurel/laurel-w07.webp"
+  alt: "Calle del Laurel, Logroño"
+- src: "/images/actividades/logrono/pinchos/pinchos-pe-38681146.webp"
+  alt: "Pinchos"
+- src: "/images/actividades/logrono/redonda/redonda-w07.webp"
+  alt: "Co-cathedral of Santa María de la Redonda, Logroño"
+- src: "/images/actividades/logrono/espolon/espolon-w08.webp"
+  alt: "Paseo del Espolón, Logroño"
 atraccionesRelacionadas:
 - "calle-laurel"
 publicada: true

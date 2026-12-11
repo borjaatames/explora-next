@@ -55,6 +55,25 @@ keywords:
 - "almeria catamaran"
 imagen: "/images/actividades/almeria/puerto/atardecer-almeria.webp"
 imagenAlt: "Harbour at sunset"
+galeria:
+- src: "/images/actividades/almeria/puerto/puerto-w10.webp"
+  alt: "Port of Almería"
+- src: "/images/actividades/almeria/cable-ingles/cable-ingles-w00.webp"
+  alt: "Cable Inglés, Almería"
+- src: "/images/actividades/almeria/alcazaba/alcazaba-w00.webp"
+  alt: "Alcazaba of Almería"
+- src: "/images/actividades/almeria/ciudad/ciudad-pe-19096440.webp"
+  alt: "Almería"
+- src: "/images/actividades/almeria/puerto/puerto-w09.webp"
+  alt: "Port of Almería"
+- src: "/images/actividades/almeria/cable-ingles/cable-ingles-w01.webp"
+  alt: "Cable Inglés, Almería"
+- src: "/images/actividades/almeria/alcazaba/alcazaba-w02.webp"
+  alt: "Alcazaba of Almería"
+- src: "/images/actividades/almeria/ciudad/ciudad-pi-3292297.webp"
+  alt: "Almería"
+- src: "/images/actividades/almeria/puerto/puerto-w08.webp"
+  alt: "Port of Almería"
 ratingProveedor: 4.6
 numeroOpiniones: 24
 atraccionesRelacionadas:

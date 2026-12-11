@@ -61,6 +61,25 @@ keywords:
 - "rafting gállego"
 imagen: "/images/actividades/zaragoza/rio-gallego/mallos-de-riglos-rio.webp"
 imagenAlt: "Les Mallos de Riglos au-dessus de la vallée du Gállego"
+galeria:
+- src: "/images/actividades/zaragoza/rafting/rafting-pe-11183384.webp"
+  alt: "Rafting en eaux vives"
+- src: "/images/actividades/zaragoza/riglos/riglos-w02.webp"
+  alt: "Mallos de Riglos"
+- src: "/images/actividades/zaragoza/murillo/murillo-w00.webp"
+  alt: "Murillo de Gállego"
+- src: "/images/actividades/zaragoza/rafting/rafting-pe-26098594.webp"
+  alt: "Rafting en eaux vives"
+- src: "/images/actividades/zaragoza/riglos/riglos-w04.webp"
+  alt: "Mallos de Riglos"
+- src: "/images/actividades/zaragoza/rafting/rafting-pe-36791113.webp"
+  alt: "Rafting en eaux vives"
+- src: "/images/actividades/zaragoza/riglos/riglos-w09.webp"
+  alt: "Mallos de Riglos"
+- src: "/images/actividades/zaragoza/rafting/rafting-pi-1259609.webp"
+  alt: "Rafting en eaux vives"
+- src: "/images/actividades/zaragoza/riglos/riglos-w01.webp"
+  alt: "Mallos de Riglos"
 ratingProveedor: 4.9
 numeroOpiniones: 93
 atraccionesRelacionadas:

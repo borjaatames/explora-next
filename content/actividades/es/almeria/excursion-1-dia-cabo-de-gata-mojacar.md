@@ -60,6 +60,22 @@ imagenAlt: "Panorámica del Cabo de Gata"
 galeria:
 - src: "/images/actividades/almeria/cabo-de-gata/mojacar.webp"
   alt: "Vista desde el faro de Cabo de Gata"
+- src: "/images/actividades/almeria/cabo-de-gata/cabo-de-gata-w02.webp"
+  alt: "Cabo de Gata"
+- src: "/images/actividades/almeria/mojacar/mojacar-w07.webp"
+  alt: "Mojácar"
+- src: "/images/actividades/almeria/playa-muertos/playa-muertos-w02.webp"
+  alt: "Playa de los Muertos, Carboneras"
+- src: "/images/actividades/almeria/carboneras/carboneras-w07.webp"
+  alt: "Carboneras"
+- src: "/images/actividades/almeria/cabo-de-gata/cabo-de-gata-w03.webp"
+  alt: "Cabo de Gata"
+- src: "/images/actividades/almeria/mojacar/mojacar-w03.webp"
+  alt: "Mojácar"
+- src: "/images/actividades/almeria/playa-muertos/playa-muertos-w01.webp"
+  alt: "Playa de los Muertos, Carboneras"
+- src: "/images/actividades/almeria/carboneras/carboneras-w00.webp"
+  alt: "Carboneras"
 ratingProveedor: 4.5
 numeroOpiniones: 17
 atraccionesRelacionadas:

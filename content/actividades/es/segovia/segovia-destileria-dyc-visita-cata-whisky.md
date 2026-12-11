@@ -55,6 +55,25 @@ keywords:
 - "cata whisky segovia"
 imagen: "/images/actividades/segovia/dyc/destileria-dyc-entorno.webp"
 imagenAlt: "Entorno de la destilería DYC junto a Segovia"
+galeria:
+- src: "/images/actividades/segovia/whisky/whisky-pe-34635797.webp"
+  alt: "Barricas de whisky"
+- src: "/images/actividades/segovia/panoramica/panoramica-w00.webp"
+  alt: "Vista de Segovia"
+- src: "/images/actividades/segovia/whisky/whisky-pe-34635799.webp"
+  alt: "Barricas de whisky"
+- src: "/images/actividades/segovia/panoramica/panoramica-w01.webp"
+  alt: "Vista de Segovia"
+- src: "/images/actividades/segovia/whisky/whisky-pe-34968168.webp"
+  alt: "Barricas de whisky"
+- src: "/images/actividades/segovia/panoramica/panoramica-w04.webp"
+  alt: "Vista de Segovia"
+- src: "/images/actividades/segovia/whisky/whisky-pi-2382373.webp"
+  alt: "Barricas de whisky"
+- src: "/images/actividades/segovia/panoramica/panoramica-w10.webp"
+  alt: "Vista de Segovia"
+- src: "/images/actividades/segovia/whisky/whisky-un-kmleqwmzug.webp"
+  alt: "Barricas de whisky"
 ratingProveedor: 4.6
 numeroOpiniones: 7
 atraccionesRelacionadas:

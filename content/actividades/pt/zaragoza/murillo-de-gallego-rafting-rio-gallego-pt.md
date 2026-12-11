@@ -64,6 +64,22 @@ imagenAlt: "Igreja de Riglos sob os Mallos"
 galeria:
 - src: "/images/actividades/zaragoza/rio-gallego/mallos-de-riglos.webp"
   alt: "Paredes dos Mallos de Riglos"
+- src: "/images/actividades/zaragoza/rafting/rafting-pe-11183384.webp"
+  alt: "Rafting em águas bravas"
+- src: "/images/actividades/zaragoza/riglos/riglos-w02.webp"
+  alt: "Mallos de Riglos"
+- src: "/images/actividades/zaragoza/murillo/murillo-w00.webp"
+  alt: "Murillo de Gállego"
+- src: "/images/actividades/zaragoza/rafting/rafting-pe-26098594.webp"
+  alt: "Rafting em águas bravas"
+- src: "/images/actividades/zaragoza/riglos/riglos-w04.webp"
+  alt: "Mallos de Riglos"
+- src: "/images/actividades/zaragoza/rafting/rafting-pe-36791113.webp"
+  alt: "Rafting em águas bravas"
+- src: "/images/actividades/zaragoza/riglos/riglos-w09.webp"
+  alt: "Mallos de Riglos"
+- src: "/images/actividades/zaragoza/rafting/rafting-pi-1259609.webp"
+  alt: "Rafting em águas bravas"
 ratingProveedor: 4.7
 numeroOpiniones: 30
 atraccionesRelacionadas:

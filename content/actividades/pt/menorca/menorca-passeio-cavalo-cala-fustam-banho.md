@@ -65,6 +65,22 @@ imagenAlt: "Cala Fustam, Menorca"
 galeria:
 - src: "/images/actividades/menorca/cala-fustam/cala-fustam-agua.webp"
   alt: "Águas cristalinas de Cala Fustam"
+- src: "/images/actividades/menorca/escorxada/escorxada-w00.webp"
+  alt: "Camí de Cavalls, costa sur de Menorca"
+- src: "/images/actividades/menorca/mitjana/mitjana-w01.webp"
+  alt: "Cala Mitjana"
+- src: "/images/actividades/menorca/escorxada/escorxada-w02.webp"
+  alt: "Camí de Cavalls, costa sur de Menorca"
+- src: "/images/actividades/menorca/mitjana/mitjana-w02.webp"
+  alt: "Cala Mitjana"
+- src: "/images/actividades/menorca/mitjana/mitjana-w10.webp"
+  alt: "Cala Mitjana"
+- src: "/images/actividades/menorca/mitjana/mitjana-w08.webp"
+  alt: "Cala Mitjana"
+- src: "/images/actividades/menorca/mitjana/mitjana-w04.webp"
+  alt: "Cala Mitjana"
+- src: "/images/actividades/menorca/mitjana/mitjana-w07.webp"
+  alt: "Cala Mitjana"
 ratingProveedor: 5.0
 numeroOpiniones: 3
 atraccionesRelacionadas:

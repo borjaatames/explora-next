@@ -65,6 +65,22 @@ imagenAlt: "Silhueta de um balão ao sol baixo"
 galeria:
 - src: "/images/actividades/segovia/globo/grabado-globo-alcazar.webp"
   alt: "Gravura do primeiro voo militar de balão junto ao Alcázar"
+- src: "/images/actividades/segovia/globo/globo-pe-22725860.webp"
+  alt: "Balão de ar quente sobre Segóvia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w00.webp"
+  alt: "Vista de Segóvia"
+- src: "/images/actividades/segovia/globo/globo-pi-6786313.webp"
+  alt: "Balão de ar quente sobre Segóvia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w01.webp"
+  alt: "Vista de Segóvia"
+- src: "/images/actividades/segovia/globo/globo-pi-6786315.webp"
+  alt: "Balão de ar quente sobre Segóvia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w04.webp"
+  alt: "Vista de Segóvia"
+- src: "/images/actividades/segovia/globo/globo-pi-6786317.webp"
+  alt: "Balão de ar quente sobre Segóvia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w10.webp"
+  alt: "Vista de Segóvia"
 ratingProveedor: 5.0
 numeroOpiniones: 17
 atraccionesRelacionadas:

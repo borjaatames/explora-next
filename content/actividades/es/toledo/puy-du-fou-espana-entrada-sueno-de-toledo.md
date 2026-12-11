@@ -58,6 +58,23 @@ keywords:
 - "sueño de toledo entradas"
 imagen: "/images/actividades/toledo/puy-du-fou/puy-du-fou-pueblo.webp"
 imagenAlt: "Pueblo recreado en Puy du Fou España"
+galeria:
+- src: "/images/actividades/toledo/puy-du-fou/puy-du-fou-w02.webp"
+  alt: "Puy du Fou España"
+- src: "/images/actividades/toledo/puy-du-fou/puy-du-fou-w03.webp"
+  alt: "Puy du Fou España"
+- src: "/images/actividades/toledo/puy-du-fou/puy-du-fou-w01.webp"
+  alt: "Puy du Fou España"
+- src: "/images/actividades/toledo/puy-du-fou/puy-du-fou-w05.webp"
+  alt: "Puy du Fou España"
+- src: "/images/actividades/toledo/puy-du-fou/puy-du-fou-w08.webp"
+  alt: "Puy du Fou España"
+- src: "/images/actividades/toledo/puy-du-fou/puy-du-fou-w11.webp"
+  alt: "Puy du Fou España"
+- src: "/images/actividades/toledo/puy-du-fou/puy-du-fou-arco.webp"
+  alt: "Arco de herradura en Puy du Fou España"
+- src: "/images/actividades/toledo/puy-du-fou/sueno-de-toledo-escenario.webp"
+  alt: "Escenario nocturno de Puy du Fou España"
 ratingProveedor: 4.6
 numeroOpiniones: 192
 atraccionesRelacionadas:

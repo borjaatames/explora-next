@@ -59,6 +59,25 @@ keywords:
 - "bodega familiar rioja"
 imagen: "/images/actividades/logrono/laguardia/laguardia.webp"
 imagenAlt: "Viñedos en otoño en Rioja Alavesa"
+galeria:
+- src: "/images/actividades/logrono/laguardia/laguardia-w03.webp"
+  alt: "Laguardia y la Sierra de Cantabria"
+- src: "/images/actividades/san-sebastian/rioja-alavesa/rioja-alavesa-w00.webp"
+  alt: "Laguardia, Rioja Alavesa"
+- src: "/images/actividades/logrono/bodega/bodega-pe-14018318.webp"
+  alt: "Barricas en una bodega"
+- src: "/images/actividades/logrono/laguardia/laguardia-w04.webp"
+  alt: "Laguardia y la Sierra de Cantabria"
+- src: "/images/actividades/san-sebastian/rioja-alavesa/rioja-alavesa-w05.webp"
+  alt: "Laguardia, Rioja Alavesa"
+- src: "/images/actividades/logrono/vinedos/vinedos-w05.webp"
+  alt: "Viñedos de La Rioja"
+- src: "/images/actividades/logrono/bodega/bodega-pe-2581022.webp"
+  alt: "Barricas en una bodega"
+- src: "/images/actividades/san-sebastian/rioja-alavesa/rioja-alavesa-w08.webp"
+  alt: "Laguardia, Rioja Alavesa"
+- src: "/images/actividades/logrono/vinedos/vinedos-w00.webp"
+  alt: "Viñedos de La Rioja"
 ratingProveedor: 5.0
 numeroOpiniones: 5
 atraccionesRelacionadas:

@@ -57,6 +57,22 @@ imagenAlt: "Exterior de la Catedral de Segovia"
 galeria:
 - src: "/images/actividades/segovia/catedral/catedral-exterior-2.webp"
   alt: "Pináculos de la Catedral de Segovia"
+- src: "/images/actividades/segovia/acueducto/acueducto-w01.webp"
+  alt: "Acueducto de Segovia"
+- src: "/images/actividades/segovia/catedral/catedral-w00.webp"
+  alt: "Catedral de Segovia"
+- src: "/images/actividades/segovia/alcazar/alcazar-w00.webp"
+  alt: "Alcázar de Segovia"
+- src: "/images/actividades/segovia/catedral-interior/catedral-interior-w06.webp"
+  alt: "Interior de la Catedral de Segovia"
+- src: "/images/actividades/segovia/alcazar-interior/alcazar-interior-w01.webp"
+  alt: "Interior del Alcázar de Segovia"
+- src: "/images/actividades/segovia/plaza-mayor/plaza-mayor-w00.webp"
+  alt: "Plaza Mayor de Segovia"
+- src: "/images/actividades/segovia/acueducto/acueducto-w02.webp"
+  alt: "Acueducto de Segovia"
+- src: "/images/actividades/segovia/catedral/catedral-w04.webp"
+  alt: "Catedral de Segovia"
 ratingProveedor: 4.3
 numeroOpiniones: 54
 atraccionesRelacionadas:

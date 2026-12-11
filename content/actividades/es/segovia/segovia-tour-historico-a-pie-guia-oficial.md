@@ -63,6 +63,22 @@ imagenAlt: "Fachada de la Casa de los Picos en Segovia"
 galeria:
 - src: "/images/actividades/segovia/centro/casa-de-los-picos-detalle.webp"
   alt: "Detalle de los picos de granito de la fachada"
+- src: "/images/actividades/segovia/acueducto/acueducto-w01.webp"
+  alt: "Acueducto de Segovia"
+- src: "/images/actividades/segovia/casco/casco-w00.webp"
+  alt: "Casco histórico de Segovia"
+- src: "/images/actividades/segovia/plaza-mayor/plaza-mayor-w00.webp"
+  alt: "Plaza Mayor de Segovia"
+- src: "/images/actividades/segovia/catedral/catedral-w00.webp"
+  alt: "Catedral de Segovia"
+- src: "/images/actividades/segovia/juderia/juderia-w00.webp"
+  alt: "Judería de Segovia"
+- src: "/images/actividades/segovia/alcazar/alcazar-w00.webp"
+  alt: "Alcázar de Segovia"
+- src: "/images/actividades/segovia/san-esteban/san-esteban-w00.webp"
+  alt: "Iglesia de San Esteban, Segovia"
+- src: "/images/actividades/segovia/san-millan/san-millan-w00.webp"
+  alt: "Iglesia de San Millán, Segovia"
 ratingProveedor: 4.6
 numeroOpiniones: 100
 atraccionesRelacionadas:

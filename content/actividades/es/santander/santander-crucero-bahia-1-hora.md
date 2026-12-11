@@ -60,6 +60,22 @@ imagenAlt: "Velero en la bahía de Santander"
 galeria:
 - src: "/images/actividades/santander/bahia/bahia-santander-vista.webp"
   alt: "Vista de la bahía de Santander"
+- src: "/images/actividades/santander/bahia/bahia-pe-36884610.webp"
+  alt: "Bahía de Santander"
+- src: "/images/actividades/santander/magdalena/magdalena-w06.webp"
+  alt: "Palacio de la Magdalena, Santander"
+- src: "/images/actividades/santander/puertochico/puertochico-w00.webp"
+  alt: "Puertochico, Santander"
+- src: "/images/actividades/santander/sardinero/sardinero-w00.webp"
+  alt: "Playa de El Sardinero, Santander"
+- src: "/images/actividades/santander/botin/botin-w00.webp"
+  alt: "Centro Botín, Santander"
+- src: "/images/actividades/santander/bahia/bahia-pe-40972285.webp"
+  alt: "Bahía de Santander"
+- src: "/images/actividades/santander/magdalena/magdalena-w08.webp"
+  alt: "Palacio de la Magdalena, Santander"
+- src: "/images/actividades/santander/puertochico/puertochico-w01.webp"
+  alt: "Puertochico, Santander"
 ratingProveedor: 4.5
 numeroOpiniones: 736
 atraccionesRelacionadas:

@@ -63,6 +63,22 @@ imagenAlt: "Hileras de viñedo en La Rioja"
 galeria:
 - src: "/images/actividades/logrono/vino/vinedo-rioja-otono.webp"
   alt: "Viñedo riojano en otoño"
+- src: "/images/actividades/logrono/vinedos/vinedos-w09.webp"
+  alt: "Viñedos de La Rioja"
+- src: "/images/actividades/logrono/bodega/bodega-pe-14018318.webp"
+  alt: "Barricas en una bodega"
+- src: "/images/actividades/logrono/cata/cata-pe-31011781.webp"
+  alt: "Cata de vinos"
+- src: "/images/actividades/logrono/haro/haro-w03.webp"
+  alt: "Barrio de la Estación, Haro"
+- src: "/images/actividades/logrono/briones/briones-w01.webp"
+  alt: "Briones, La Rioja"
+- src: "/images/actividades/logrono/vinedos/vinedos-w05.webp"
+  alt: "Viñedos de La Rioja"
+- src: "/images/actividades/logrono/bodega/bodega-pe-2581022.webp"
+  alt: "Barricas en una bodega"
+- src: "/images/actividades/logrono/cata/cata-pi-1952051.webp"
+  alt: "Cata de vinos"
 ratingProveedor: 4.7
 numeroOpiniones: 59
 atraccionesRelacionadas:

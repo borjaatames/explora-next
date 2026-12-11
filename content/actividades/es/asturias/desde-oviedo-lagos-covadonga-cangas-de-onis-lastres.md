@@ -70,6 +70,20 @@ galeria:
   alt: "Puente romano de Cangas de Onís"
 - src: "/images/actividades/asturias/covadonga/puerto-de-lastres.webp"
   alt: "Puerto y casas de Lastres"
+- src: "/images/actividades/asturias/lagos/lagos-w00.webp"
+  alt: "Lagos de Covadonga"
+- src: "/images/actividades/asturias/covadonga/covadonga-w06.webp"
+  alt: "Basílica de Covadonga"
+- src: "/images/actividades/asturias/santa-cueva/santa-cueva-w00.webp"
+  alt: "Santa Cueva de Covadonga"
+- src: "/images/actividades/asturias/cangas/cangas-w00.webp"
+  alt: "Puente romano de Cangas de Onís"
+- src: "/images/actividades/asturias/lastres/lastres-w06.webp"
+  alt: "Lastres"
+- src: "/images/actividades/asturias/lagos/lagos-w03.webp"
+  alt: "Lagos de Covadonga"
+- src: "/images/actividades/asturias/covadonga/covadonga-w02.webp"
+  alt: "Basílica de Covadonga"
 ratingProveedor: 4.7
 numeroOpiniones: 1000
 atraccionesRelacionadas:

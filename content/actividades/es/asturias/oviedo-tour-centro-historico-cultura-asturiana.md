@@ -57,6 +57,22 @@ imagenAlt: "Plaza de la Constitución de Oviedo"
 galeria:
 - src: "/images/actividades/asturias/oviedo/oviedo-870825-2.webp"
   alt: "Ayuntamiento de Oviedo de noche"
+- src: "/images/actividades/asturias/catedral/catedral-w00.webp"
+  alt: "Catedral de Oviedo"
+- src: "/images/actividades/asturias/fontan/fontan-w50.webp"
+  alt: "Plaza del Fontán, Oviedo"
+- src: "/images/actividades/asturias/trascorrales/trascorrales-w50.webp"
+  alt: "Plaza de Trascorrales, Oviedo"
+- src: "/images/actividades/asturias/oviedo/oviedo-pe-38700627.webp"
+  alt: "Oviedo"
+- src: "/images/actividades/asturias/camara-santa/camara-santa-w07.webp"
+  alt: "Cámara Santa, Catedral de Oviedo"
+- src: "/images/actividades/asturias/foncalada/foncalada-w02.webp"
+  alt: "La Foncalada, Oviedo"
+- src: "/images/actividades/asturias/gascona/gascona-w00.webp"
+  alt: "Calle Gascona, Oviedo"
+- src: "/images/actividades/asturias/catedral/catedral-w09.webp"
+  alt: "Catedral de Oviedo"
 ratingProveedor: 5.0
 numeroOpiniones: 7
 atraccionesRelacionadas:

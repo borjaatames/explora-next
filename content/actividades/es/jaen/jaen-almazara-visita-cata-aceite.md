@@ -57,6 +57,25 @@ keywords:
 - "cata aceite jaén"
 imagen: "/images/actividades/jaen/aceite/aceite-jaen.webp"
 imagenAlt: "Olivares en Garcíez, Jaén"
+galeria:
+- src: "/images/actividades/jaen/olivar/olivar-pe-29749216.webp"
+  alt: "Olivar de Jaén"
+- src: "/images/actividades/jaen/almazara/almazara-pi-3803133.webp"
+  alt: "Almazara de aceite de oliva"
+- src: "/images/actividades/jaen/aceite/aceite-pi-2657696.webp"
+  alt: "Aceite de oliva virgen extra"
+- src: "/images/actividades/jaen/aceituna/aceituna-w01.webp"
+  alt: "Recogida de la aceituna"
+- src: "/images/actividades/jaen/olivar/olivar-pi-4082872.webp"
+  alt: "Olivar de Jaén"
+- src: "/images/actividades/jaen/almazara/almazara-pe-15565294.webp"
+  alt: "Almazara de aceite de oliva"
+- src: "/images/actividades/jaen/aceite/aceite-pi-1596417.webp"
+  alt: "Aceite de oliva virgen extra"
+- src: "/images/actividades/jaen/aceituna/aceituna-w00.webp"
+  alt: "Recogida de la aceituna"
+- src: "/images/actividades/jaen/olivar/olivar-pi-4082908.webp"
+  alt: "Olivar de Jaén"
 ratingProveedor: 4.8
 numeroOpiniones: 36
 atraccionesRelacionadas:

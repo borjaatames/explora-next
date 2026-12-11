@@ -59,6 +59,22 @@ imagenAlt: "La Mota Fortress"
 galeria:
 - src: "/images/actividades/jaen/alcala-la-real/alcala-la-real-886998-2.webp"
   alt: "La Mota Fortress"
+- src: "/images/actividades/jaen/olivar/olivar-pe-29749216.webp"
+  alt: "Olive groves of Jaén"
+- src: "/images/actividades/jaen/alcala-la-real/alcala-la-real-w09.webp"
+  alt: "Fortaleza de la Mota, Alcalá la Real"
+- src: "/images/actividades/jaen/olivar/olivar-pi-4082872.webp"
+  alt: "Olive groves of Jaén"
+- src: "/images/actividades/jaen/alcala-la-real/alcala-la-real-w11.webp"
+  alt: "Fortaleza de la Mota, Alcalá la Real"
+- src: "/images/actividades/jaen/olivar/olivar-pi-4082908.webp"
+  alt: "Olive groves of Jaén"
+- src: "/images/actividades/jaen/alcala-la-real/alcala-la-real-w01.webp"
+  alt: "Fortaleza de la Mota, Alcalá la Real"
+- src: "/images/actividades/jaen/olivar/olivar-549399-2.webp"
+  alt: "Olive groves of Jaén"
+- src: "/images/actividades/jaen/alcala-la-real/alcala-la-real-w03.webp"
+  alt: "Fortaleza de la Mota, Alcalá la Real"
 ratingProveedor: 5.0
 numeroOpiniones: 1
 atraccionesRelacionadas:

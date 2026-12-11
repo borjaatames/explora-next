@@ -62,6 +62,25 @@ keywords:
 - "vuelo en globo segovia"
 imagen: "/images/actividades/segovia/globo/globos-sobre-alcazar.webp"
 imagenAlt: "Alcázar de Segovia"
+galeria:
+- src: "/images/actividades/segovia/globo/globo-pe-22725860.webp"
+  alt: "Globo aerostático sobre Segovia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w00.webp"
+  alt: "Vista de Segovia"
+- src: "/images/actividades/segovia/globo/globo-pi-6786313.webp"
+  alt: "Globo aerostático sobre Segovia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w01.webp"
+  alt: "Vista de Segovia"
+- src: "/images/actividades/segovia/globo/globo-pi-6786315.webp"
+  alt: "Globo aerostático sobre Segovia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w04.webp"
+  alt: "Vista de Segovia"
+- src: "/images/actividades/segovia/globo/globo-pi-6786317.webp"
+  alt: "Globo aerostático sobre Segovia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w10.webp"
+  alt: "Vista de Segovia"
+- src: "/images/actividades/segovia/globo/globo-pi-6786321.webp"
+  alt: "Globo aerostático sobre Segovia"
 ratingProveedor: 4.6
 numeroOpiniones: 80
 atraccionesRelacionadas:

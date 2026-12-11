@@ -60,6 +60,22 @@ imagenAlt: "Viñedo"
 galeria:
 - src: "/images/actividades/almeria/vino/vinedo-2.webp"
   alt: "Viñedo en primavera"
+- src: "/images/actividades/logrono/cata/cata-pe-31011781.webp"
+  alt: "Cata de vinos"
+- src: "/images/actividades/logrono/bodega/bodega-pe-14018318.webp"
+  alt: "Barricas en una bodega"
+- src: "/images/actividades/logrono/cata/cata-pi-1952051.webp"
+  alt: "Cata de vinos"
+- src: "/images/actividades/logrono/bodega/bodega-pe-2581022.webp"
+  alt: "Barricas en una bodega"
+- src: "/images/actividades/logrono/cata/cata-pe-8775200.webp"
+  alt: "Cata de vinos"
+- src: "/images/actividades/logrono/bodega/bodega-pi-2110737.webp"
+  alt: "Barricas en una bodega"
+- src: "/images/actividades/logrono/cata/cata-pi-553467.webp"
+  alt: "Cata de vinos"
+- src: "/images/actividades/logrono/bodega/bodega-pi-3943965.webp"
+  alt: "Barricas en una bodega"
 ratingProveedor: 4.6
 numeroOpiniones: 11
 atraccionesRelacionadas:

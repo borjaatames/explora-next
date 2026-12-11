@@ -57,6 +57,22 @@ imagenAlt: "Arcos del Palacio de la Aljafería"
 galeria:
 - src: "/images/actividades/zaragoza/aljaferia/aljaferia-salon-dorado.webp"
   alt: "Salón Dorado de la Aljafería"
+- src: "/images/actividades/zaragoza/aljaferia/aljaferia-w04.webp"
+  alt: "Palacio de la Aljafería, Zaragoza"
+- src: "/images/actividades/zaragoza/aljaferia-interior/aljaferia-interior-w00.webp"
+  alt: "Patio de Santa Isabel, Aljafería"
+- src: "/images/actividades/zaragoza/aljaferia/aljaferia-w00.webp"
+  alt: "Palacio de la Aljafería, Zaragoza"
+- src: "/images/actividades/zaragoza/aljaferia-interior/aljaferia-interior-w03.webp"
+  alt: "Patio de Santa Isabel, Aljafería"
+- src: "/images/actividades/zaragoza/aljaferia/aljaferia-w07.webp"
+  alt: "Palacio de la Aljafería, Zaragoza"
+- src: "/images/actividades/zaragoza/aljaferia-interior/aljaferia-interior-w04.webp"
+  alt: "Patio de Santa Isabel, Aljafería"
+- src: "/images/actividades/zaragoza/aljaferia/aljaferia-w06.webp"
+  alt: "Palacio de la Aljafería, Zaragoza"
+- src: "/images/actividades/zaragoza/aljaferia-interior/aljaferia-interior-w09.webp"
+  alt: "Patio de Santa Isabel, Aljafería"
 ratingProveedor: 4.6
 numeroOpiniones: 96
 atraccionesRelacionadas:

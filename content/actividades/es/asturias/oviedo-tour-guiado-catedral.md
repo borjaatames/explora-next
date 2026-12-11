@@ -59,6 +59,22 @@ imagenAlt: "Detalle escultórico de la Catedral de Oviedo"
 galeria:
 - src: "/images/actividades/asturias/catedral-oviedo/catedral-oviedo-598212-2.webp"
   alt: "Cámara Santa de la Catedral de Oviedo"
+- src: "/images/actividades/asturias/catedral/catedral-w00.webp"
+  alt: "Catedral de Oviedo"
+- src: "/images/actividades/asturias/camara-santa/camara-santa-w07.webp"
+  alt: "Cámara Santa, Catedral de Oviedo"
+- src: "/images/actividades/asturias/oviedo/oviedo-pe-38700627.webp"
+  alt: "Oviedo"
+- src: "/images/actividades/asturias/catedral/catedral-w09.webp"
+  alt: "Catedral de Oviedo"
+- src: "/images/actividades/asturias/camara-santa/camara-santa-w10.webp"
+  alt: "Cámara Santa, Catedral de Oviedo"
+- src: "/images/actividades/asturias/oviedo/oviedo-pi-2818532.webp"
+  alt: "Oviedo"
+- src: "/images/actividades/asturias/catedral/catedral-w08.webp"
+  alt: "Catedral de Oviedo"
+- src: "/images/actividades/asturias/camara-santa/camara-santa-w08.webp"
+  alt: "Cámara Santa, Catedral de Oviedo"
 ratingProveedor: 4.8
 numeroOpiniones: 22
 atraccionesRelacionadas:

@@ -63,6 +63,25 @@ keywords:
 - "schnorcheln cabo de gata"
 imagen: "/images/actividades/almeria/cabo-de-gata/cabo-de-gata-agua.webp"
 imagenAlt: "Klares Wasser im Cabo de Gata"
+galeria:
+- src: "/images/actividades/almeria/cabo-de-gata/cabo-de-gata-w02.webp"
+  alt: "Cabo de Gata"
+- src: "/images/actividades/menorca/kayak/kayak-pe-23944770.webp"
+  alt: "Kajak auf dem Meer"
+- src: "/images/actividades/menorca/snorkel/snorkel-pe-2404370.webp"
+  alt: "Schnorcheln in klarem Wasser"
+- src: "/images/actividades/almeria/cabo-de-gata/cabo-de-gata-w03.webp"
+  alt: "Cabo de Gata"
+- src: "/images/actividades/menorca/kayak/kayak-pe-39384026.webp"
+  alt: "Kajak auf dem Meer"
+- src: "/images/actividades/menorca/snorkel/snorkel-pe-34653884.webp"
+  alt: "Schnorcheln in klarem Wasser"
+- src: "/images/actividades/almeria/cabo-de-gata/cabo-de-gata-w05.webp"
+  alt: "Cabo de Gata"
+- src: "/images/actividades/menorca/kayak/kayak-pe-14622038.webp"
+  alt: "Kajak auf dem Meer"
+- src: "/images/actividades/menorca/snorkel/snorkel-pe-34653890.webp"
+  alt: "Schnorcheln in klarem Wasser"
 ratingProveedor: 4.7
 numeroOpiniones: 645
 atraccionesRelacionadas:

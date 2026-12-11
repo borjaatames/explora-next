@@ -92,6 +92,10 @@ galeria:
   alt: "La Basílica del Pilar de Zaragoza (7)"
 - src: "https://imgcdn.bokun.tools/4a2156a7-0201-43e1-b06e-44877fdc60fd.jpg"
   alt: "La Basílica del Pilar de Zaragoza (8)"
+- src: "/images/actividades/zaragoza/pilar/pilar-w02.webp"
+  alt: "Basílica del Pilar, Zaragoza"
+- src: "/images/actividades/zaragoza/plaza-pilar/plaza-pilar-w09.webp"
+  alt: "Plaza del Pilar, Zaragoza"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

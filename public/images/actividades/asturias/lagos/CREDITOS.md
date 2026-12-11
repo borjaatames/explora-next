@@ -1,0 +1,14 @@
+# Créditos
+- lagos-w00.webp — "ES1200001-Picos de Europa-Lagos de Covadonga-Lago Ercina IGP0475.JPG", Aglaya72, CC BY-SA 3.0 es, Wikimedia Commons (recorte 1600×1200).
+- lagos-w03.webp — "Covadonga - Lago Ercina 2.jpg", Zarateman, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- lagos-w01.webp — "Lagos de Covadonga lago de la Ercina 1.jpg", Txo, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- lagos-w04.webp — "Lago Ercina (Lagos de Covadonga, Picos de Europa, Asturias, España) 01.JPG", Tanja Freibott, CC BY-SA 3.0 es, Wikimedia Commons (recorte 1600×1200).
+- lagos-w10.webp — "Lago Ercina, Lagos de Covadonga.jpg", Angelrtz, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- lagos-w06.webp — "Lago Ercina (Lagos de Covadonga, Picos de Europa, Asturias, España) 02.JPG", Tanja Freibott, CC BY-SA 3.0 es, Wikimedia Commons (recorte 1600×1200).
+- lagos-w02.webp — "Lagos de Covadonga lago de la Ercina.jpg", Txo, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- lagos-w09.webp — "Vistas lagos de covadonga 05.jpg", Luis Parra Rubio, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- lagos-pe-13820865.webp — Pexels, foto 13820865 de ?, ,  (recorte 1600×1200).
+- lagos-pi-7289318.webp — Pixabay, foto 7289318 de ?, ,  (recorte 1600×1200).
+- lagos-pi-7309715.webp — Pixabay, foto 7309715 de ?, ,  (recorte 1600×1200).
+- lagos-pi-9278324.webp — Pixabay, foto 9278324 de ?, ,  (recorte 1600×1200).
+- lagos-pi-1627883.webp — Pixabay, foto 1627883 de ?, ,  (recorte 1600×1200).

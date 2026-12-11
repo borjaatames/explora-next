@@ -56,6 +56,23 @@ keywords:
 - "segovia highlights tour"
 imagen: "/images/actividades/segovia/plaza-mayor/catedral-desde-plaza-mayor.webp"
 imagenAlt: "Segovia Cathedral from Plaza Mayor"
+galeria:
+- src: "/images/actividades/segovia/acueducto/acueducto-w01.webp"
+  alt: "Segovia Aqueduct"
+- src: "/images/actividades/segovia/casco/casco-w00.webp"
+  alt: "Segovia old town"
+- src: "/images/actividades/segovia/catedral/catedral-w00.webp"
+  alt: "Segovia Cathedral"
+- src: "/images/actividades/segovia/juderia/juderia-w00.webp"
+  alt: "Jewish quarter of Segovia"
+- src: "/images/actividades/segovia/alcazar/alcazar-w00.webp"
+  alt: "Alcázar of Segovia"
+- src: "/images/actividades/segovia/san-esteban/san-esteban-w00.webp"
+  alt: "Church of San Esteban, Segovia"
+- src: "/images/actividades/segovia/san-millan/san-millan-w00.webp"
+  alt: "Church of San Millán, Segovia"
+- src: "/images/actividades/segovia/acueducto/acueducto-w02.webp"
+  alt: "Segovia Aqueduct"
 ratingProveedor: 4.9
 numeroOpiniones: 33
 atraccionesRelacionadas:

@@ -4,3 +4,16 @@
 - puerto-de-lastres.webp — "Lastres 02 puerto by-dpc.jpg", David Perez, CC BY 4.0, Wikimedia Commons (recorte 1600×1200).
 - covadonga-560162.webp — "Covadonga - Cueva Santa 03.jpg", Zarateman, CC0, Wikimedia Commons (recorte 1600×1200).
 - covadonga-560162-2.webp — "La Santa Cueva de Covadonga, Asturias.JPG", Rosina Peixoto, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- covadonga-w06.webp — "Santuario de Covadonga.2.jpg", Francisco de Asís Alfaro Fernández, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- covadonga-w02.webp — "Santuario de covadonga 2.jpg", Arturo Nikolai, CC BY-SA 2.0, Wikimedia Commons (recorte 1600×1200).
+- covadonga-w00.webp — "Basílica de Covadonga y Santa Cueva (Santuario de Covadonga).jpg", Jl FilpoC, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- covadonga-w08.webp — "Santuario de Covadonga y alrededores (Cangas de Onis) - 001 (30398836320).jpg", Luis Rogelio HM, CC BY-SA 2.0, Wikimedia Commons (recorte 1600×1200).
+- covadonga-w01.webp — "Santuario de Covadonga. - panoramio.jpg", McBodes, CC BY 3.0, Wikimedia Commons (recorte 1600×1200).
+- covadonga-w05.webp — "Santuario de Covadonga y alrededores (Cangas de Onis) - 003 (30064897063).jpg", Luis Rogelio HM, CC BY-SA 2.0, Wikimedia Commons (recorte 1600×1200).
+- covadonga-pe-17005937.webp — Pexels, foto 17005937 de ?, ,  (recorte 1600×1200).
+- covadonga-pe-17005939.webp — Pexels, foto 17005939 de ?, ,  (recorte 1600×1200).
+- covadonga-pe-27600043.webp — Pexels, foto 27600043 de ?, ,  (recorte 1600×1200).
+- covadonga-pi-7428090.webp — Pixabay, foto 7428090 de ?, ,  (recorte 1600×1200).
+- covadonga-pe-13841017.webp — Pexels, foto 13841017 de ?, ,  (recorte 1600×1200).
+- covadonga-pi-1695007.webp — Pixabay, foto 1695007 de ?, ,  (recorte 1600×1200).
+- covadonga-pi-9280403.webp — Pixabay, foto 9280403 de ?, ,  (recorte 1600×1200).

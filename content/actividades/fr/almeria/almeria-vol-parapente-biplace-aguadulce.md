@@ -64,6 +64,22 @@ imagenAlt: "Parapente biplace en vol"
 galeria:
 - src: "/images/actividades/almeria/parapente/parapentes.webp"
   alt: "Deux parapentes dans le ciel"
+- src: "/images/actividades/san-sebastian/parapente/parapente-pi-4397807.webp"
+  alt: "Vol en parapente biplace au-dessus de la côte"
+- src: "/images/actividades/almeria/aguadulce/aguadulce-w50.webp"
+  alt: "Aguadulce, côte d’Almería"
+- src: "/images/actividades/san-sebastian/parapente/parapente-pi-7062932.webp"
+  alt: "Vol en parapente biplace au-dessus de la côte"
+- src: "/images/actividades/almeria/aguadulce/aguadulce-w51.webp"
+  alt: "Aguadulce, côte d’Almería"
+- src: "/images/actividades/san-sebastian/parapente/parapente-pi-3701016.webp"
+  alt: "Vol en parapente biplace au-dessus de la côte"
+- src: "/images/actividades/almeria/aguadulce/aguadulce-w52.webp"
+  alt: "Aguadulce, côte d’Almería"
+- src: "/images/actividades/san-sebastian/parapente/parapente-pi-4397809.webp"
+  alt: "Vol en parapente biplace au-dessus de la côte"
+- src: "/images/actividades/san-sebastian/parapente/parapente-donostia.webp"
+  alt: "Parapente au-dessus de Saint-Sébastien"
 ratingProveedor: 5.0
 numeroOpiniones: 2
 atraccionesRelacionadas:

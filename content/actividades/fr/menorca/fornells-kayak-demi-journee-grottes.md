@@ -64,6 +64,20 @@ imagenAlt: "Côte rocheuse du nord de Minorque"
 galeria:
 - src: "/images/actividades/menorca/fornells/faro-cavalleria.webp"
   alt: "Phare de Cavalleria"
+- src: "/images/actividades/menorca/fornells/fornells-w00.webp"
+  alt: "Fornells"
+- src: "/images/actividades/menorca/kayak/kayak-pe-23944770.webp"
+  alt: "Kayak en mer"
+- src: "/images/actividades/menorca/fornells/fornells-w06.webp"
+  alt: "Fornells"
+- src: "/images/actividades/menorca/kayak/kayak-pe-39384026.webp"
+  alt: "Kayak en mer"
+- src: "/images/actividades/menorca/cavalleria/cavalleria-w02.webp"
+  alt: "Cap de Cavalleria"
+- src: "/images/actividades/menorca/fornells/fornells-w01.webp"
+  alt: "Fornells"
+- src: "/images/actividades/menorca/kayak/kayak-pe-14622038.webp"
+  alt: "Kayak en mer"
 ratingProveedor: 4.4
 numeroOpiniones: 174
 atraccionesRelacionadas:

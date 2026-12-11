@@ -64,6 +64,22 @@ imagenAlt: "Hot-air balloon"
 galeria:
 - src: "/images/actividades/segovia/globo/globo-inflando.webp"
   alt: "Balloon being inflated"
+- src: "/images/actividades/segovia/globo/globo-pe-22725860.webp"
+  alt: "Hot-air balloon over Segovia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w00.webp"
+  alt: "View of Segovia"
+- src: "/images/actividades/segovia/globo/globo-pi-6786313.webp"
+  alt: "Hot-air balloon over Segovia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w01.webp"
+  alt: "View of Segovia"
+- src: "/images/actividades/segovia/globo/globo-pi-6786315.webp"
+  alt: "Hot-air balloon over Segovia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w04.webp"
+  alt: "View of Segovia"
+- src: "/images/actividades/segovia/globo/globo-pi-6786317.webp"
+  alt: "Hot-air balloon over Segovia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w10.webp"
+  alt: "View of Segovia"
 ratingProveedor: 4.9
 numeroOpiniones: 64
 atraccionesRelacionadas:

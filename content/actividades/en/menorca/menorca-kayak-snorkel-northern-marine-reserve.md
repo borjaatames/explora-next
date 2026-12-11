@@ -61,6 +61,23 @@ keywords:
 - "snorkel marine reserve menorca"
 imagen: "/images/actividades/menorca/costa-norte/cabo-cavalleria.webp"
 imagenAlt: "Cape Cavalleria"
+galeria:
+- src: "/images/actividades/menorca/kayak/kayak-pe-23944770.webp"
+  alt: "Sea kayaking"
+- src: "/images/actividades/menorca/snorkel/snorkel-pe-2404370.webp"
+  alt: "Snorkelling in clear water"
+- src: "/images/actividades/menorca/cavalleria/cavalleria-w00.webp"
+  alt: "Cap de Cavalleria"
+- src: "/images/actividades/menorca/fornells/fornells-w00.webp"
+  alt: "Fornells"
+- src: "/images/actividades/menorca/kayak/kayak-pe-39384026.webp"
+  alt: "Sea kayaking"
+- src: "/images/actividades/menorca/snorkel/snorkel-pe-34653884.webp"
+  alt: "Snorkelling in clear water"
+- src: "/images/actividades/menorca/fornells/fornells-w06.webp"
+  alt: "Fornells"
+- src: "/images/actividades/menorca/kayak/kayak-pe-14622038.webp"
+  alt: "Sea kayaking"
 ratingProveedor: 4.5
 numeroOpiniones: 259
 atraccionesRelacionadas:

@@ -60,6 +60,14 @@ imagenAlt: "Cultivated mushrooms"
 galeria:
 - src: "/images/actividades/menorca/setas/setas.webp"
   alt: "Mushrooms"
+- src: "/images/actividades/menorca/setas/setas-w50.webp"
+  alt: "Mushroom growing"
+- src: "/images/actividades/menorca/setas/setas-w51.webp"
+  alt: "Mushroom growing"
+- src: "/images/actividades/menorca/setas/setas-w52.webp"
+  alt: "Mushroom growing"
+- src: "/images/actividades/menorca/setas/setas-w53.webp"
+  alt: "Mushroom growing"
 ratingProveedor: 4.9
 numeroOpiniones: 74
 atraccionesRelacionadas:

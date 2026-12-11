@@ -64,6 +64,22 @@ imagenAlt: "Cavalli a Doñana"
 galeria:
 - src: "/images/actividades/huelva/donana/donana-1487864-2.webp"
   alt: "Cavalli nel villaggio di El Rocío"
+- src: "/images/actividades/huelva/caballo-playa/caballo-playa-pi-456018.webp"
+  alt: "Passeggiata a cavallo sulla spiaggia"
+- src: "/images/actividades/huelva/mazagon/mazagon-w06.webp"
+  alt: "Spiaggia di Mazagón"
+- src: "/images/actividades/huelva/caballos/caballos-w06.webp"
+  alt: "Cavalli a Doñana"
+- src: "/images/actividades/huelva/donana/donana-w03.webp"
+  alt: "Parco nazionale di Doñana"
+- src: "/images/actividades/huelva/caballo-playa/caballo-playa-pe-11289051.webp"
+  alt: "Passeggiata a cavallo sulla spiaggia"
+- src: "/images/actividades/huelva/mazagon/mazagon-w04.webp"
+  alt: "Spiaggia di Mazagón"
+- src: "/images/actividades/huelva/caballos/caballos-w02.webp"
+  alt: "Cavalli a Doñana"
+- src: "/images/actividades/huelva/donana/donana-w08.webp"
+  alt: "Parco nazionale di Doñana"
 ratingProveedor: 5.0
 numeroOpiniones: 3
 atraccionesRelacionadas:

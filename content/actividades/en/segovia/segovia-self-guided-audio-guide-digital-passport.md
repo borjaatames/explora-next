@@ -80,6 +80,16 @@ galeria:
   alt: "Segovia, one of the audio guide stops (4)"
 - src: "https://imgcdn.bokun.tools/b297ff05-d6a9-4d07-9338-f64492534674.jpeg"
   alt: "Segovia, one of the audio guide stops (5)"
+- src: "/images/actividades/segovia/acueducto/acueducto-w01.webp"
+  alt: "Segovia Aqueduct"
+- src: "/images/actividades/segovia/casco/casco-w00.webp"
+  alt: "Segovia old town"
+- src: "/images/actividades/segovia/plaza-mayor/plaza-mayor-w00.webp"
+  alt: "Plaza Mayor, Segovia"
+- src: "/images/actividades/segovia/catedral/catedral-w00.webp"
+  alt: "Segovia Cathedral"
+- src: "/images/actividades/segovia/juderia/juderia-w00.webp"
+  alt: "Jewish quarter of Segovia"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

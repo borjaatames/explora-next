@@ -59,6 +59,22 @@ imagenAlt: "Toledo Alcázar"
 galeria:
 - src: "/images/actividades/toledo/alcazar/alcazar-de-toledo-fachada.webp"
   alt: "Façade of Toledo Alcázar"
+- src: "/images/actividades/toledo/museo-ejercito/museo-ejercito-w00.webp"
+  alt: "Alcázar of Toledo, Army Museum"
+- src: "/images/actividades/toledo/zocodover/zocodover-w00.webp"
+  alt: "Plaza de Zocodover, Toledo"
+- src: "/images/actividades/toledo/panoramica/panoramica-pe-11829276.webp"
+  alt: "View of Toledo and the Tagus"
+- src: "/images/actividades/toledo/museo-ejercito/museo-ejercito-w07.webp"
+  alt: "Alcázar of Toledo, Army Museum"
+- src: "/images/actividades/toledo/zocodover/zocodover-w06.webp"
+  alt: "Plaza de Zocodover, Toledo"
+- src: "/images/actividades/toledo/panoramica/panoramica-pe-20300744.webp"
+  alt: "View of Toledo and the Tagus"
+- src: "/images/actividades/toledo/museo-ejercito/museo-ejercito-w11.webp"
+  alt: "Alcázar of Toledo, Army Museum"
+- src: "/images/actividades/toledo/zocodover/zocodover-w09.webp"
+  alt: "Plaza de Zocodover, Toledo"
 ratingProveedor: 4.4
 numeroOpiniones: 201
 atraccionesRelacionadas:

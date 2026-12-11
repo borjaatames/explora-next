@@ -59,6 +59,23 @@ keywords:
 - "el sueño de toledo billet"
 imagen: "/images/actividades/toledo/puy-du-fou/puy-du-fou-pueblo.webp"
 imagenAlt: "Village reconstitué au Puy du Fou España"
+galeria:
+- src: "/images/actividades/toledo/puy-du-fou/puy-du-fou-w02.webp"
+  alt: "Puy du Fou España"
+- src: "/images/actividades/toledo/puy-du-fou/puy-du-fou-w03.webp"
+  alt: "Puy du Fou España"
+- src: "/images/actividades/toledo/puy-du-fou/puy-du-fou-w01.webp"
+  alt: "Puy du Fou España"
+- src: "/images/actividades/toledo/puy-du-fou/puy-du-fou-w05.webp"
+  alt: "Puy du Fou España"
+- src: "/images/actividades/toledo/puy-du-fou/puy-du-fou-w08.webp"
+  alt: "Puy du Fou España"
+- src: "/images/actividades/toledo/puy-du-fou/puy-du-fou-w11.webp"
+  alt: "Puy du Fou España"
+- src: "/images/actividades/toledo/puy-du-fou/puy-du-fou-arco.webp"
+  alt: "Arc en fer à cheval au Puy du Fou España"
+- src: "/images/actividades/toledo/puy-du-fou/sueno-de-toledo-escenario.webp"
+  alt: "Scène nocturne du Puy du Fou España"
 ratingProveedor: 4.6
 numeroOpiniones: 192
 atraccionesRelacionadas:

@@ -60,6 +60,22 @@ imagenAlt: "Poblado talayótico de Torre d'en Galmés"
 galeria:
 - src: "/images/actividades/menorca/ciutadella/ciutadella-puerto.webp"
   alt: "Casa con cueva en Torre d'en Galmés"
+- src: "/images/actividades/menorca/ciutadella/ciutadella-w06.webp"
+  alt: "Ciutadella de Menorca"
+- src: "/images/actividades/menorca/naveta/naveta-w06.webp"
+  alt: "Naveta des Tudons"
+- src: "/images/actividades/menorca/monte-toro/monte-toro-w04.webp"
+  alt: "Monte Toro"
+- src: "/images/actividades/menorca/fornells/fornells-w00.webp"
+  alt: "Fornells"
+- src: "/images/actividades/menorca/binibeca/binibeca-w00.webp"
+  alt: "Binibeca Vell"
+- src: "/images/actividades/menorca/mahon/mahon-w00.webp"
+  alt: "Mahón"
+- src: "/images/actividades/menorca/cavalleria/cavalleria-w00.webp"
+  alt: "Cap de Cavalleria"
+- src: "/images/actividades/menorca/ciutadella/ciutadella-w02.webp"
+  alt: "Ciutadella de Menorca"
 ratingProveedor: 4.5
 numeroOpiniones: 129
 atraccionesRelacionadas:

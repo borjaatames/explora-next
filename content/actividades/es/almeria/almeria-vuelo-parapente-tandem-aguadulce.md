@@ -63,6 +63,22 @@ imagenAlt: "Parapente biplaza en vuelo"
 galeria:
 - src: "/images/actividades/almeria/parapente/parapentes.webp"
   alt: "Dos parapentes en el cielo"
+- src: "/images/actividades/san-sebastian/parapente/parapente-pi-4397807.webp"
+  alt: "Vuelo en parapente biplaza sobre la costa"
+- src: "/images/actividades/almeria/aguadulce/aguadulce-w50.webp"
+  alt: "Aguadulce, costa de Almería"
+- src: "/images/actividades/san-sebastian/parapente/parapente-pi-7062932.webp"
+  alt: "Vuelo en parapente biplaza sobre la costa"
+- src: "/images/actividades/almeria/aguadulce/aguadulce-w51.webp"
+  alt: "Aguadulce, costa de Almería"
+- src: "/images/actividades/san-sebastian/parapente/parapente-pi-3701016.webp"
+  alt: "Vuelo en parapente biplaza sobre la costa"
+- src: "/images/actividades/almeria/aguadulce/aguadulce-w52.webp"
+  alt: "Aguadulce, costa de Almería"
+- src: "/images/actividades/san-sebastian/parapente/parapente-pi-4397809.webp"
+  alt: "Vuelo en parapente biplaza sobre la costa"
+- src: "/images/actividades/san-sebastian/parapente/parapente-donostia.webp"
+  alt: "Parapente sobre San Sebastián"
 ratingProveedor: 5.0
 numeroOpiniones: 2
 atraccionesRelacionadas:

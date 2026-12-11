@@ -74,6 +74,16 @@ galeria:
   alt: "Segovia, una de las paradas de la audioguía (4)"
 - src: "https://imgcdn.bokun.tools/b297ff05-d6a9-4d07-9338-f64492534674.jpeg"
   alt: "Segovia, una de las paradas de la audioguía (5)"
+- src: "/images/actividades/segovia/acueducto/acueducto-w01.webp"
+  alt: "Acueducto de Segovia"
+- src: "/images/actividades/segovia/casco/casco-w00.webp"
+  alt: "Casco histórico de Segovia"
+- src: "/images/actividades/segovia/plaza-mayor/plaza-mayor-w00.webp"
+  alt: "Plaza Mayor de Segovia"
+- src: "/images/actividades/segovia/catedral/catedral-w00.webp"
+  alt: "Catedral de Segovia"
+- src: "/images/actividades/segovia/juderia/juderia-w00.webp"
+  alt: "Judería de Segovia"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

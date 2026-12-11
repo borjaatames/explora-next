@@ -57,6 +57,25 @@ keywords:
 - "península de la magdalena tour"
 imagen: "/images/actividades/santander/magdalena/comedor-gala-magdalena.webp"
 imagenAlt: "Comedor de gala del Palacio de la Magdalena"
+galeria:
+- src: "/images/actividades/santander/magdalena/magdalena-w06.webp"
+  alt: "Palacio de la Magdalena, Santander"
+- src: "/images/actividades/santander/magdalena-peninsula/magdalena-peninsula-w03.webp"
+  alt: "Península de la Magdalena, Santander"
+- src: "/images/actividades/santander/sardinero/sardinero-w00.webp"
+  alt: "Playa de El Sardinero, Santander"
+- src: "/images/actividades/santander/magdalena/magdalena-w08.webp"
+  alt: "Palacio de la Magdalena, Santander"
+- src: "/images/actividades/santander/magdalena-peninsula/magdalena-peninsula-w08.webp"
+  alt: "Península de la Magdalena, Santander"
+- src: "/images/actividades/santander/sardinero/sardinero-w05.webp"
+  alt: "Playa de El Sardinero, Santander"
+- src: "/images/actividades/santander/magdalena/magdalena-w09.webp"
+  alt: "Palacio de la Magdalena, Santander"
+- src: "/images/actividades/santander/magdalena-peninsula/magdalena-peninsula-w02.webp"
+  alt: "Península de la Magdalena, Santander"
+- src: "/images/actividades/santander/sardinero/sardinero-w03.webp"
+  alt: "Playa de El Sardinero, Santander"
 ratingProveedor: 4.6
 numeroOpiniones: 11
 atraccionesRelacionadas:

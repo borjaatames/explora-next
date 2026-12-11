@@ -62,6 +62,25 @@ keywords:
 - "eolofly ségovie"
 imagen: "/images/actividades/segovia/globo/globo-sobre-segovia.webp"
 imagenAlt: "Montgolfière au-dessus de Ségovie"
+galeria:
+- src: "/images/actividades/segovia/globo/globo-pe-22725860.webp"
+  alt: "Montgolfière au-dessus de Ségovie"
+- src: "/images/actividades/segovia/panoramica/panoramica-w00.webp"
+  alt: "Vue de Ségovie"
+- src: "/images/actividades/segovia/globo/globo-pi-6786313.webp"
+  alt: "Montgolfière au-dessus de Ségovie"
+- src: "/images/actividades/segovia/panoramica/panoramica-w01.webp"
+  alt: "Vue de Ségovie"
+- src: "/images/actividades/segovia/globo/globo-pi-6786315.webp"
+  alt: "Montgolfière au-dessus de Ségovie"
+- src: "/images/actividades/segovia/panoramica/panoramica-w04.webp"
+  alt: "Vue de Ségovie"
+- src: "/images/actividades/segovia/globo/globo-pi-6786317.webp"
+  alt: "Montgolfière au-dessus de Ségovie"
+- src: "/images/actividades/segovia/panoramica/panoramica-w10.webp"
+  alt: "Vue de Ségovie"
+- src: "/images/actividades/segovia/globo/globo-pi-6786321.webp"
+  alt: "Montgolfière au-dessus de Ségovie"
 ratingProveedor: 4.8
 numeroOpiniones: 19
 atraccionesRelacionadas:

@@ -70,6 +70,16 @@ galeria:
   alt: "Renaissance square in Baeza (3)"
 - src: "https://imgcdn.bokun.tools/e49adfd7-2cdc-4d45-90a8-33bbf72f6d8e.png"
   alt: "Renaissance square in Baeza (4)"
+- src: "/images/actividades/jaen/ubeda/ubeda-w07.webp"
+  alt: "Úbeda"
+- src: "/images/actividades/jaen/baeza-populo/baeza-populo-w01.webp"
+  alt: "Plaza del Pópulo, Baeza"
+- src: "/images/actividades/jaen/ubeda-salvador/ubeda-salvador-w11.webp"
+  alt: "Sacra Capilla del Salvador, Úbeda"
+- src: "/images/actividades/jaen/baeza/baeza-w01.webp"
+  alt: "Baeza"
+- src: "/images/actividades/jaen/olivar/olivar-pe-29749216.webp"
+  alt: "Olive groves of Jaén"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

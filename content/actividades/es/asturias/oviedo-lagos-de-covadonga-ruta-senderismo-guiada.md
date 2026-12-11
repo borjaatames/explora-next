@@ -58,6 +58,22 @@ imagenAlt: "Lago Enol en Covadonga"
 galeria:
 - src: "/images/actividades/asturias/lagos-de-covadonga/lagos-de-covadonga-416087-2.webp"
   alt: "Lago Enol"
+- src: "/images/actividades/asturias/lagos/lagos-w00.webp"
+  alt: "Lagos de Covadonga"
+- src: "/images/actividades/asturias/covadonga/covadonga-w06.webp"
+  alt: "Basílica de Covadonga"
+- src: "/images/actividades/asturias/lagos/lagos-w03.webp"
+  alt: "Lagos de Covadonga"
+- src: "/images/actividades/asturias/covadonga/covadonga-w02.webp"
+  alt: "Basílica de Covadonga"
+- src: "/images/actividades/asturias/lagos/lagos-w01.webp"
+  alt: "Lagos de Covadonga"
+- src: "/images/actividades/asturias/covadonga/covadonga-w00.webp"
+  alt: "Basílica de Covadonga"
+- src: "/images/actividades/asturias/lagos/lagos-w04.webp"
+  alt: "Lagos de Covadonga"
+- src: "/images/actividades/asturias/covadonga/covadonga-w08.webp"
+  alt: "Basílica de Covadonga"
 ratingProveedor: 4.5
 numeroOpiniones: 21
 atraccionesRelacionadas:

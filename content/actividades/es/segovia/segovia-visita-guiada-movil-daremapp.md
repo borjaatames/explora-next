@@ -81,6 +81,12 @@ galeria:
   alt: "Segovia, parada de la visita con el móvil (6)"
 - src: "https://imgcdn.bokun.tools/abb425bb-eabd-449a-82a7-63fa0588f1e9.jpg"
   alt: "Segovia, parada de la visita con el móvil (7)"
+- src: "/images/actividades/segovia/acueducto/acueducto-w01.webp"
+  alt: "Acueducto de Segovia"
+- src: "/images/actividades/segovia/casco/casco-w00.webp"
+  alt: "Casco histórico de Segovia"
+- src: "/images/actividades/segovia/plaza-mayor/plaza-mayor-w00.webp"
+  alt: "Plaza Mayor de Segovia"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

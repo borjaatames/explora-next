@@ -64,6 +64,22 @@ imagenAlt: "Tandem paraglider in flight"
 galeria:
 - src: "/images/actividades/almeria/parapente/parapentes.webp"
   alt: "Two paragliders in the sky"
+- src: "/images/actividades/san-sebastian/parapente/parapente-pi-4397807.webp"
+  alt: "Tandem paragliding over the coast"
+- src: "/images/actividades/almeria/aguadulce/aguadulce-w50.webp"
+  alt: "Aguadulce, Almería coast"
+- src: "/images/actividades/san-sebastian/parapente/parapente-pi-7062932.webp"
+  alt: "Tandem paragliding over the coast"
+- src: "/images/actividades/almeria/aguadulce/aguadulce-w51.webp"
+  alt: "Aguadulce, Almería coast"
+- src: "/images/actividades/san-sebastian/parapente/parapente-pi-3701016.webp"
+  alt: "Tandem paragliding over the coast"
+- src: "/images/actividades/almeria/aguadulce/aguadulce-w52.webp"
+  alt: "Aguadulce, Almería coast"
+- src: "/images/actividades/san-sebastian/parapente/parapente-pi-4397809.webp"
+  alt: "Tandem paragliding over the coast"
+- src: "/images/actividades/san-sebastian/parapente/parapente-donostia.webp"
+  alt: "Paraglider over San Sebastián"
 ratingProveedor: 5.0
 numeroOpiniones: 2
 atraccionesRelacionadas:

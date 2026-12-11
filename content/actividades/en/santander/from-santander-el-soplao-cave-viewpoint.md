@@ -60,6 +60,20 @@ imagenAlt: "El Soplao cave visitor centre"
 galeria:
 - src: "/images/actividades/santander/el-soplao/entorno-el-soplao.webp"
   alt: "Landscape around El Soplao"
+- src: "/images/actividades/santander/el-soplao/el-soplao-w10.webp"
+  alt: "El Soplao Cave"
+- src: "/images/actividades/santander/san-vicente/san-vicente-pe-13639392.webp"
+  alt: "San Vicente de la Barquera"
+- src: "/images/actividades/santander/el-soplao/el-soplao-w02.webp"
+  alt: "El Soplao Cave"
+- src: "/images/actividades/santander/san-vicente/san-vicente-pe-13639394.webp"
+  alt: "San Vicente de la Barquera"
+- src: "/images/actividades/santander/san-vicente/san-vicente-pi-4278422.webp"
+  alt: "San Vicente de la Barquera"
+- src: "/images/actividades/santander/el-soplao/el-soplao-w09.webp"
+  alt: "El Soplao Cave"
+- src: "/images/actividades/santander/san-vicente/san-vicente-pe-36732277.webp"
+  alt: "San Vicente de la Barquera"
 ratingProveedor: 4.9
 numeroOpiniones: 38
 atraccionesRelacionadas:

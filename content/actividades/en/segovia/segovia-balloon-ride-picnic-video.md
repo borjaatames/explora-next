@@ -62,6 +62,25 @@ keywords:
 - "segovia balloon picnic"
 imagen: "/images/actividades/segovia/globo/globo-campos-castilla.webp"
 imagenAlt: "Hot-air balloon over Castilian fields"
+galeria:
+- src: "/images/actividades/segovia/globo/globo-pe-22725860.webp"
+  alt: "Hot-air balloon over Segovia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w00.webp"
+  alt: "View of Segovia"
+- src: "/images/actividades/segovia/globo/globo-pi-6786313.webp"
+  alt: "Hot-air balloon over Segovia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w01.webp"
+  alt: "View of Segovia"
+- src: "/images/actividades/segovia/globo/globo-pi-6786315.webp"
+  alt: "Hot-air balloon over Segovia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w04.webp"
+  alt: "View of Segovia"
+- src: "/images/actividades/segovia/globo/globo-pi-6786317.webp"
+  alt: "Hot-air balloon over Segovia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w10.webp"
+  alt: "View of Segovia"
+- src: "/images/actividades/segovia/globo/globo-pi-6786321.webp"
+  alt: "Hot-air balloon over Segovia"
 ratingProveedor: 4.6
 numeroOpiniones: 5
 atraccionesRelacionadas:

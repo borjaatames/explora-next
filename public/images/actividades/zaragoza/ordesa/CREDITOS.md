@@ -1,0 +1,13 @@
+# Créditos
+- ordesa-w01.webp — "J20 921 Valle de Ordesa.jpg", Falk2, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- ordesa-w02.webp — "Ordesa Valley from Mirador de Calcilarruego.jpg", Martin Stiburek, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- ordesa-w05.webp — "Valle De Ordesa (149217243).jpeg", Javier Nade, CC BY 3.0, Wikimedia Commons (recorte 1600×1200).
+- ordesa-w09.webp — "Camino al monte pedido, valle ordesa.jpg", Kellekai, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- ordesa-w10.webp — "Valle de Ordesa 08 40 25 987000.jpeg", Robot8A, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- ordesa-w00.webp — "J20 975 Valle de Ordesa.jpg", Falk2, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- ordesa-pe-19288530.webp — Pexels, foto 19288530 de ?, ,  (recorte 1600×1200).
+- ordesa-pe-20270997.webp — Pexels, foto 20270997 de ?, ,  (recorte 1600×1200).
+- ordesa-pe-27729413.webp — Pexels, foto 27729413 de ?, ,  (recorte 1600×1200).
+- ordesa-pi-6758195.webp — Pixabay, foto 6758195 de ?, ,  (recorte 1600×1200).
+- ordesa-pi-7583415.webp — Pixabay, foto 7583415 de ?, ,  (recorte 1600×1200).
+- ordesa-pe-27729401.webp — Pexels, foto 27729401 de ?, ,  (recorte 1600×1200).

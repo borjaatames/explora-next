@@ -57,6 +57,20 @@ imagenAlt: "Plaza Vázquez de Molina en Úbeda"
 galeria:
 - src: "/images/actividades/jaen/ubeda/ubeda-922283-2.webp"
   alt: "Fuente renacentista en Úbeda"
+- src: "/images/actividades/jaen/ubeda/ubeda-w07.webp"
+  alt: "Úbeda"
+- src: "/images/actividades/jaen/ubeda-salvador/ubeda-salvador-w11.webp"
+  alt: "Sacra Capilla del Salvador, Úbeda"
+- src: "/images/actividades/jaen/ubeda-salvador/ubeda-salvador-w05.webp"
+  alt: "Sacra Capilla del Salvador, Úbeda"
+- src: "/images/actividades/jaen/ubeda/ubeda-w08.webp"
+  alt: "Úbeda"
+- src: "/images/actividades/jaen/ubeda-salvador/ubeda-salvador-w00.webp"
+  alt: "Sacra Capilla del Salvador, Úbeda"
+- src: "/images/actividades/jaen/ubeda/ubeda-w11.webp"
+  alt: "Úbeda"
+- src: "/images/actividades/jaen/ubeda-salvador/ubeda-salvador-w04.webp"
+  alt: "Sacra Capilla del Salvador, Úbeda"
 ratingProveedor: 4.8
 numeroOpiniones: 27
 atraccionesRelacionadas:

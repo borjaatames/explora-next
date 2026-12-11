@@ -65,6 +65,25 @@ keywords:
 - "couvent las puras"
 imagen: "/images/actividades/almeria/catedral/sol-de-portocarrero.webp"
 imagenAlt: "Le Soleil de Portocarrero sur la façade de la cathédrale d'Almería"
+galeria:
+- src: "/images/actividades/almeria/catedral/catedral-w02.webp"
+  alt: "Cathédrale d’Almería"
+- src: "/images/actividades/almeria/catedral-interior/catedral-interior-w00.webp"
+  alt: "Intérieur de la cathédrale d’Almería"
+- src: "/images/actividades/almeria/ciudad/ciudad-pe-19096440.webp"
+  alt: "Almería"
+- src: "/images/actividades/almeria/cable-ingles/cable-ingles-w00.webp"
+  alt: "Cable Inglés, Almería"
+- src: "/images/actividades/almeria/catedral/catedral-w03.webp"
+  alt: "Cathédrale d’Almería"
+- src: "/images/actividades/almeria/catedral-interior/catedral-interior-w01.webp"
+  alt: "Intérieur de la cathédrale d’Almería"
+- src: "/images/actividades/almeria/ciudad/ciudad-pi-3292297.webp"
+  alt: "Almería"
+- src: "/images/actividades/almeria/cable-ingles/cable-ingles-w01.webp"
+  alt: "Cable Inglés, Almería"
+- src: "/images/actividades/almeria/catedral/catedral-w10.webp"
+  alt: "Cathédrale d’Almería"
 ratingProveedor: 4.6
 numeroOpiniones: 49
 atraccionesRelacionadas:

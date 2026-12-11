@@ -64,6 +64,22 @@ imagenAlt: "Chevaux à Doñana"
 galeria:
 - src: "/images/actividades/huelva/donana/donana-1487864-2.webp"
   alt: "Chevaux dans le village d'El Rocío"
+- src: "/images/actividades/huelva/caballo-playa/caballo-playa-pi-456018.webp"
+  alt: "Balade à cheval sur la plage"
+- src: "/images/actividades/huelva/mazagon/mazagon-w06.webp"
+  alt: "Plage de Mazagón"
+- src: "/images/actividades/huelva/caballos/caballos-w06.webp"
+  alt: "Chevaux à Doñana"
+- src: "/images/actividades/huelva/donana/donana-w03.webp"
+  alt: "Parc national de Doñana"
+- src: "/images/actividades/huelva/caballo-playa/caballo-playa-pe-11289051.webp"
+  alt: "Balade à cheval sur la plage"
+- src: "/images/actividades/huelva/mazagon/mazagon-w04.webp"
+  alt: "Plage de Mazagón"
+- src: "/images/actividades/huelva/caballos/caballos-w02.webp"
+  alt: "Chevaux à Doñana"
+- src: "/images/actividades/huelva/donana/donana-w08.webp"
+  alt: "Parc national de Doñana"
 ratingProveedor: 5.0
 numeroOpiniones: 3
 atraccionesRelacionadas:

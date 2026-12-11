@@ -83,6 +83,10 @@ galeria:
   alt: "Zaragoza, a stop on the mobile tour (7)"
 - src: "https://imgcdn.bokun.tools/3fd23222-d063-4147-be41-58b4e1625f50.jpg"
   alt: "Zaragoza, a stop on the mobile tour (8)"
+- src: "/images/actividades/zaragoza/pilar/pilar-w02.webp"
+  alt: "Basilica of El Pilar, Zaragoza"
+- src: "/images/actividades/zaragoza/plaza-pilar/plaza-pilar-w09.webp"
+  alt: "Plaza del Pilar, Zaragoza"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

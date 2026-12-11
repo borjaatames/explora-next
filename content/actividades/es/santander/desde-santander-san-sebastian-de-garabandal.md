@@ -60,6 +60,20 @@ imagenAlt: "Imagen de la Virgen en Los Pinos de Garabandal"
 galeria:
 - src: "/images/actividades/santander/garabandal/iglesia-garabandal.webp"
   alt: "Iglesia de San Sebastián de Garabandal"
+- src: "/images/actividades/santander/garabandal/garabandal-w11.webp"
+  alt: "San Sebastián de Garabandal"
+- src: "/images/actividades/santander/garabandal/garabandal-w05.webp"
+  alt: "San Sebastián de Garabandal"
+- src: "/images/actividades/santander/garabandal/garabandal-w08.webp"
+  alt: "San Sebastián de Garabandal"
+- src: "/images/actividades/santander/garabandal/garabandal-w04.webp"
+  alt: "San Sebastián de Garabandal"
+- src: "/images/actividades/santander/garabandal/garabandal-w50.webp"
+  alt: "San Sebastián de Garabandal"
+- src: "/images/actividades/santander/garabandal/garabandal-w51.webp"
+  alt: "San Sebastián de Garabandal"
+- src: "/images/actividades/santander/garabandal/garabandal-w52.webp"
+  alt: "San Sebastián de Garabandal"
 ratingProveedor: 4.9
 numeroOpiniones: 28
 atraccionesRelacionadas:

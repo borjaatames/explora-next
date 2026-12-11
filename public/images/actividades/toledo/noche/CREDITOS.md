@@ -1,3 +1,12 @@
 # Créditos de las fotos
 - puente-alcantara-noche.webp — "Puente de Alcántara de noche (Toledo) - panoramio.jpg", Pablo Costa Tirado (…, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
 - catedral-toledo-noche.webp — "Catedral toledo noche - panoramio.jpg", jose antonio casanov…, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- noche-w00.webp — "Catedral toledo noche - panoramio.jpg", jose antonio casanov…, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- noche-w01.webp — "Puente de Alcántara de noche (Toledo) - panoramio.jpg", Pablo Costa Tirado (…, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- noche-w04.webp — "Alcazar Toledo Noche.jpg", Rafa Esteve, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- noche-w02.webp — "Cae la noche en Toledo - panoramio.jpg", NibasH, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- noche-pe-18218761.webp — Pexels, foto 18218761 de ?, ,  (recorte 1600×1200).
+- noche-pe-2703137.webp — Pexels, foto 2703137 de ?, ,  (recorte 1600×1200).
+- noche-pi-4793689.webp — Pixabay, foto 4793689 de ?, ,  (recorte 1600×1200).
+- noche-pi-4794263.webp — Pixabay, foto 4794263 de ?, ,  (recorte 1600×1200).
+- noche-pi-527818.webp — Pixabay, foto 527818 de ?, ,  (recorte 1600×1200).

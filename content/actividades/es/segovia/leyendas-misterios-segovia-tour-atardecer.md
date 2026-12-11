@@ -85,6 +85,18 @@ galeria:
   alt: "Arcos de granito del Acueducto de Segovia vistos desde abajo"
 - src: "/images/actividades/madrid/segovia/segovia-cathedral-alcazar-old-town-history-hero.webp"
   alt: "El Alcázar de Segovia con la Catedral al fondo"
+- src: "/images/actividades/segovia/noche/noche-w01.webp"
+  alt: "Segovia de noche"
+- src: "/images/actividades/segovia/juderia/juderia-w00.webp"
+  alt: "Judería de Segovia"
+- src: "/images/actividades/segovia/casco/casco-w00.webp"
+  alt: "Casco histórico de Segovia"
+- src: "/images/actividades/segovia/vera-cruz/vera-cruz-w04.webp"
+  alt: "Iglesia de la Vera Cruz, Segovia"
+- src: "/images/actividades/segovia/alcazar/alcazar-w00.webp"
+  alt: "Alcázar de Segovia"
+- src: "/images/actividades/segovia/acueducto/acueducto-w01.webp"
+  alt: "Acueducto de Segovia"
 publicada: true
 destacada: false
 fecha: '2026-12-09'

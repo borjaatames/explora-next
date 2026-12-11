@@ -64,6 +64,22 @@ imagenAlt: "Paraglider over San Sebastián"
 galeria:
 - src: "/images/actividades/san-sebastian/parapente/parapente-sagrado-corazon.webp"
   alt: "Paraglider by the Sacred Heart on Mount Urgull"
+- src: "/images/actividades/san-sebastian/parapente/parapente-pi-4397807.webp"
+  alt: "Tandem paragliding over the coast"
+- src: "/images/actividades/san-sebastian/orio/orio-w00.webp"
+  alt: "Orio, Gipuzkoa"
+- src: "/images/actividades/san-sebastian/zarautz/zarautz-w09.webp"
+  alt: "Zarautz"
+- src: "/images/actividades/san-sebastian/parapente/parapente-pi-7062932.webp"
+  alt: "Tandem paragliding over the coast"
+- src: "/images/actividades/san-sebastian/orio/orio-w03.webp"
+  alt: "Orio, Gipuzkoa"
+- src: "/images/actividades/san-sebastian/zarautz/zarautz-w07.webp"
+  alt: "Zarautz"
+- src: "/images/actividades/san-sebastian/parapente/parapente-pi-3701016.webp"
+  alt: "Tandem paragliding over the coast"
+- src: "/images/actividades/san-sebastian/orio/orio-w05.webp"
+  alt: "Orio, Gipuzkoa"
 ratingProveedor: 4.7
 numeroOpiniones: 7
 atraccionesRelacionadas:

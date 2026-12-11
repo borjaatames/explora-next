@@ -60,6 +60,20 @@ imagenAlt: "Lake Ercina at Covadonga"
 galeria:
 - src: "/images/actividades/santander/covadonga/lago-ercina-2.webp"
   alt: "Lake Ercina and mountains"
+- src: "/images/actividades/asturias/lagos/lagos-w00.webp"
+  alt: "Covadonga Lakes"
+- src: "/images/actividades/asturias/covadonga/covadonga-w06.webp"
+  alt: "Basilica of Covadonga"
+- src: "/images/actividades/asturias/santa-cueva/santa-cueva-w00.webp"
+  alt: "Holy Cave of Covadonga"
+- src: "/images/actividades/asturias/cangas/cangas-w00.webp"
+  alt: "Roman bridge of Cangas de Onís"
+- src: "/images/actividades/asturias/covadonga/covadonga-w02.webp"
+  alt: "Basilica of Covadonga"
+- src: "/images/actividades/asturias/santa-cueva/santa-cueva-w06.webp"
+  alt: "Holy Cave of Covadonga"
+- src: "/images/actividades/asturias/cangas/cangas-w02.webp"
+  alt: "Roman bridge of Cangas de Onís"
 ratingProveedor: 4.7
 numeroOpiniones: 132
 atraccionesRelacionadas:

@@ -61,6 +61,20 @@ imagenAlt: "Toledo desde el mirador del Valle"
 galeria:
 - src: "/images/actividades/toledo/mirador-del-valle/alcazar-desde-valle.webp"
   alt: "Alcázar de Toledo"
+- src: "/images/actividades/toledo/mirador/mirador-w06.webp"
+  alt: "Toledo desde el Mirador del Valle"
+- src: "/images/actividades/toledo/panoramica/panoramica-pe-11829276.webp"
+  alt: "Vista de Toledo y el Tajo"
+- src: "/images/actividades/toledo/zocodover/zocodover-w00.webp"
+  alt: "Plaza de Zocodover, Toledo"
+- src: "/images/actividades/toledo/san-martin/puente-san-martin-reflejo.webp"
+  alt: "Puente de San Martín reflejado en el Tajo"
+- src: "/images/actividades/toledo/bisagra/puerta-nueva-bisagra.webp"
+  alt: "Puerta Nueva de Bisagra en Toledo"
+- src: "/images/actividades/toledo/panoramica/panoramica-pe-20300744.webp"
+  alt: "Vista de Toledo y el Tajo"
+- src: "/images/actividades/toledo/zocodover/zocodover-w06.webp"
+  alt: "Plaza de Zocodover, Toledo"
 ratingProveedor: 4.4
 numeroOpiniones: 123
 atraccionesRelacionadas:

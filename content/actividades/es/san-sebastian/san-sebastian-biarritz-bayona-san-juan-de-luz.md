@@ -60,6 +60,22 @@ imagenAlt: "Puerto de San Juan de Luz"
 galeria:
 - src: "/images/actividades/san-sebastian/san-juan-de-luz/puerto-noche.webp"
   alt: "Puerto de San Juan de Luz de noche"
+- src: "/images/actividades/san-sebastian/biarritz/biarritz-w00.webp"
+  alt: "Biarritz"
+- src: "/images/actividades/san-sebastian/bayona/bayona-w00.webp"
+  alt: "Bayona (Francia)"
+- src: "/images/actividades/san-sebastian/san-juan-de-luz/san-juan-de-luz-w01.webp"
+  alt: "San Juan de Luz"
+- src: "/images/actividades/san-sebastian/biarritz/biarritz-w01.webp"
+  alt: "Biarritz"
+- src: "/images/actividades/san-sebastian/san-juan-de-luz/san-juan-de-luz-w02.webp"
+  alt: "San Juan de Luz"
+- src: "/images/actividades/san-sebastian/biarritz/biarritz-w04.webp"
+  alt: "Biarritz"
+- src: "/images/actividades/san-sebastian/san-juan-de-luz/san-juan-de-luz-w07.webp"
+  alt: "San Juan de Luz"
+- src: "/images/actividades/san-sebastian/biarritz/biarritz-w05.webp"
+  alt: "Biarritz"
 ratingProveedor: 4.8
 numeroOpiniones: 41
 atraccionesRelacionadas:

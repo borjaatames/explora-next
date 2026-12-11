@@ -68,6 +68,22 @@ imagenAlt: "Cala del Cabo de Gata vista desde el mar"
 galeria:
 - src: "/images/actividades/almeria/cabo-de-gata/cabo-de-gata-costa.webp"
   alt: "Costa volcánica del Cabo de Gata"
+- src: "/images/actividades/almeria/cabo-de-gata/cabo-de-gata-w02.webp"
+  alt: "Cabo de Gata"
+- src: "/images/actividades/almeria/playa-muertos/playa-muertos-w02.webp"
+  alt: "Playa de los Muertos, Carboneras"
+- src: "/images/actividades/almeria/carboneras/carboneras-w07.webp"
+  alt: "Carboneras"
+- src: "/images/actividades/almeria/cala-enmedio/cala-enmedio-w00.webp"
+  alt: "Cala de Enmedio, Cabo de Gata"
+- src: "/images/actividades/almeria/cabo-de-gata/cabo-de-gata-w03.webp"
+  alt: "Cabo de Gata"
+- src: "/images/actividades/almeria/playa-muertos/playa-muertos-w01.webp"
+  alt: "Playa de los Muertos, Carboneras"
+- src: "/images/actividades/almeria/carboneras/carboneras-w00.webp"
+  alt: "Carboneras"
+- src: "/images/actividades/almeria/cabo-de-gata/cabo-de-gata-w05.webp"
+  alt: "Cabo de Gata"
 ratingProveedor: 4.5
 numeroOpiniones: 289
 atraccionesRelacionadas:

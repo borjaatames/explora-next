@@ -1,3 +1,11 @@
 # Créditos de las fotos
 - pedraza-villa.webp — "Pedraza, en Segovia (España).jpg", Luis Rogelio HM, CC BY-SA 2.0, Wikimedia Commons (recorte 1600×1200).
 - pedraza-iglesia-bastion.webp — "PedrazaIglesiaSanJuanYBastión 7133490.jpg", Rowanwindwhistler, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- pedraza-w01.webp — "40172 Pedraza, Segovia, Spain - panoramio.jpg", Michal Gorski, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- pedraza-w04.webp — "40172 Pedraza, Segovia, Spain - panoramio - Michal Gorski (1).jpg", Michal Gorski, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- pedraza-w06.webp — "Pedraza (Segovia) desde la carretera de acceso.jpg", Wikipedio~commonswiki, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- pedraza-w11.webp — "Calle de Pedraza. Segovia.jpg", Jose Luis Filpo Cabana, CC BY 3.0, Wikimedia Commons (recorte 1600×1200).
+- pedraza-w03.webp — "40172 Pedraza, Segovia, Spain - panoramio - Michal Gorski.jpg", Michal Gorski, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- pedraza-w10.webp — "Castillo de Pedraza (Segovia).jpg", Jose Luis Filpo Cabana, CC BY 3.0, Wikimedia Commons (recorte 1600×1200).
+- pedraza-w02.webp — "Pedraza (Segovia) Casonas.jpg", Jose Luis Filpo Cabana, CC BY 3.0, Wikimedia Commons (recorte 1600×1200).
+- pedraza-pi-3647177.webp — Pixabay, foto 3647177 de javierAlamo, Licencia Pixabay, https://pixabay.com/photos/tourism-rural-landscape-pedraza-3647177/ (recorte 1600×1200).

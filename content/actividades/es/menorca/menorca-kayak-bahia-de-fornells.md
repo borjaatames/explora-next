@@ -61,6 +61,25 @@ keywords:
 - "bahía de fornells"
 imagen: "/images/actividades/menorca/fornells/bahia-fornells-vista.webp"
 imagenAlt: "Bahía de Fornells vista desde lo alto"
+galeria:
+- src: "/images/actividades/menorca/fornells/fornells-w00.webp"
+  alt: "Fornells"
+- src: "/images/actividades/menorca/kayak/kayak-pe-23944770.webp"
+  alt: "Kayak en el mar"
+- src: "/images/actividades/menorca/cavalleria/cavalleria-w00.webp"
+  alt: "Cap de Cavalleria"
+- src: "/images/actividades/menorca/fornells/fornells-w06.webp"
+  alt: "Fornells"
+- src: "/images/actividades/menorca/kayak/kayak-pe-39384026.webp"
+  alt: "Kayak en el mar"
+- src: "/images/actividades/menorca/cavalleria/cavalleria-w02.webp"
+  alt: "Cap de Cavalleria"
+- src: "/images/actividades/menorca/fornells/fornells-w01.webp"
+  alt: "Fornells"
+- src: "/images/actividades/menorca/kayak/kayak-pe-14622038.webp"
+  alt: "Kayak en el mar"
+- src: "/images/actividades/menorca/cavalleria/cavalleria-w07.webp"
+  alt: "Cap de Cavalleria"
 ratingProveedor: 4.6
 numeroOpiniones: 139
 atraccionesRelacionadas:

@@ -58,6 +58,25 @@ keywords:
 - "espectáculo nocturno puy du fou"
 imagen: "/images/actividades/toledo/puy-du-fou/sueno-de-toledo-escenario.webp"
 imagenAlt: "Escenario nocturno de Puy du Fou España"
+galeria:
+- src: "/images/actividades/toledo/puy-du-fou/puy-du-fou-w00.webp"
+  alt: "Puy du Fou España"
+- src: "/images/actividades/toledo/puy-du-fou/puy-du-fou-w02.webp"
+  alt: "Puy du Fou España"
+- src: "/images/actividades/toledo/puy-du-fou/puy-du-fou-w03.webp"
+  alt: "Puy du Fou España"
+- src: "/images/actividades/toledo/puy-du-fou/puy-du-fou-w01.webp"
+  alt: "Puy du Fou España"
+- src: "/images/actividades/toledo/puy-du-fou/puy-du-fou-w05.webp"
+  alt: "Puy du Fou España"
+- src: "/images/actividades/toledo/puy-du-fou/puy-du-fou-w08.webp"
+  alt: "Puy du Fou España"
+- src: "/images/actividades/toledo/puy-du-fou/puy-du-fou-w11.webp"
+  alt: "Puy du Fou España"
+- src: "/images/actividades/toledo/puy-du-fou/puy-du-fou-arco.webp"
+  alt: "Arco de herradura en Puy du Fou España"
+- src: "/images/actividades/toledo/puy-du-fou/puy-du-fou-pueblo.webp"
+  alt: "Pueblo recreado en Puy du Fou España"
 ratingProveedor: 4.8
 numeroOpiniones: 136
 atraccionesRelacionadas:

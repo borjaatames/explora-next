@@ -76,6 +76,10 @@ galeria:
   alt: "Viñedos de la Rioja (7)"
 - src: "https://imgcdn.bokun.tools/771005e8-d4af-4459-9e77-1ae21f6ef33e.jpg"
   alt: "Viñedos de la Rioja (8)"
+- src: "/images/actividades/logrono/vinedos/vinedos-w09.webp"
+  alt: "Viñedos de La Rioja"
+- src: "/images/actividades/logrono/bodega/bodega-pe-14018318.webp"
+  alt: "Barricas en una bodega"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

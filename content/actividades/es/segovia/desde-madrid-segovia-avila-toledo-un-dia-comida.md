@@ -60,6 +60,20 @@ imagenAlt: "Murallas de Ávila"
 galeria:
 - src: "/images/actividades/segovia/avila/murallas-avila-2.webp"
   alt: "Lienzo de las murallas de Ávila"
+- src: "/images/actividades/segovia/avila/avila-w04.webp"
+  alt: "Murallas de Ávila"
+- src: "/images/actividades/segovia/acueducto/acueducto-w01.webp"
+  alt: "Acueducto de Segovia"
+- src: "/images/actividades/segovia/alcazar/alcazar-w00.webp"
+  alt: "Alcázar de Segovia"
+- src: "/images/actividades/toledo/panoramica/panoramica-pe-11829276.webp"
+  alt: "Vista de Toledo y el Tajo"
+- src: "/images/actividades/segovia/catedral/catedral-w00.webp"
+  alt: "Catedral de Segovia"
+- src: "/images/actividades/toledo/catedral/catedral-pe-39574818.webp"
+  alt: "Catedral de Toledo"
+- src: "/images/actividades/segovia/acueducto/acueducto-w02.webp"
+  alt: "Acueducto de Segovia"
 ratingProveedor: 4.7
 numeroOpiniones: 980
 atraccionesRelacionadas:

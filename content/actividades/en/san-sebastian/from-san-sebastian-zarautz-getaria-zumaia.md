@@ -57,6 +57,25 @@ keywords:
 - "basque coast tour"
 imagen: "/images/actividades/san-sebastian/getaria/getaria-atardecer.webp"
 imagenAlt: "Getaria at dusk"
+galeria:
+- src: "/images/actividades/san-sebastian/getaria/getaria-w01.webp"
+  alt: "Getaria"
+- src: "/images/actividades/san-sebastian/zarautz/zarautz-w09.webp"
+  alt: "Zarautz"
+- src: "/images/actividades/san-sebastian/zumaia/zumaia-w00.webp"
+  alt: "Zumaia flysch"
+- src: "/images/actividades/san-sebastian/getaria/getaria-w06.webp"
+  alt: "Getaria"
+- src: "/images/actividades/san-sebastian/zarautz/zarautz-w07.webp"
+  alt: "Zarautz"
+- src: "/images/actividades/san-sebastian/zumaia/zumaia-w03.webp"
+  alt: "Zumaia flysch"
+- src: "/images/actividades/san-sebastian/getaria/getaria-w05.webp"
+  alt: "Getaria"
+- src: "/images/actividades/san-sebastian/zarautz/zarautz-w04.webp"
+  alt: "Zarautz"
+- src: "/images/actividades/san-sebastian/zumaia/zumaia-w11.webp"
+  alt: "Zumaia flysch"
 ratingProveedor: 4.7
 numeroOpiniones: 66
 atraccionesRelacionadas:

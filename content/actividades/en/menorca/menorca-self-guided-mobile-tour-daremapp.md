@@ -81,6 +81,12 @@ galeria:
   alt: "Menorca, a stop on the mobile tour (6)"
 - src: "https://imgcdn.bokun.tools/31c622d3-e7b2-4273-bb4d-8efa59b600d6.jpg"
   alt: "Menorca, a stop on the mobile tour (7)"
+- src: "/images/actividades/menorca/mahon/mahon-w00.webp"
+  alt: "Mahón"
+- src: "/images/actividades/menorca/ciutadella/ciutadella-w06.webp"
+  alt: "Ciutadella de Menorca"
+- src: "/images/actividades/menorca/mahon-puerto/mahon-puerto-w08.webp"
+  alt: "Mahón harbour"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

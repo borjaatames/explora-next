@@ -58,6 +58,20 @@ imagenAlt: "Playa de La Salve en Laredo"
 galeria:
 - src: "/images/actividades/santander/laredo/playa-laredo.webp"
   alt: "Playa de Laredo"
+- src: "/images/actividades/santander/santona/santona-w06.webp"
+  alt: "Santoña"
+- src: "/images/actividades/santander/anchoas/anchoas-w01.webp"
+  alt: "Bocartes del Cantábrico"
+- src: "/images/actividades/santander/santona/santona-w00.webp"
+  alt: "Santoña"
+- src: "/images/actividades/santander/laredo/laredo-w51.webp"
+  alt: "Playa de La Salvé, Laredo"
+- src: "/images/actividades/santander/santona/santona-w04.webp"
+  alt: "Santoña"
+- src: "/images/actividades/santander/laredo/laredo-w52.webp"
+  alt: "Playa de La Salvé, Laredo"
+- src: "/images/actividades/santander/santona/santona-w08.webp"
+  alt: "Santoña"
 ratingProveedor: 4.7
 numeroOpiniones: 4
 atraccionesRelacionadas:

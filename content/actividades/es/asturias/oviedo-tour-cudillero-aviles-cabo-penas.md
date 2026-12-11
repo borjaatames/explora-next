@@ -60,6 +60,20 @@ imagenAlt: "Cabo de Peñas y su faro"
 galeria:
 - src: "/images/actividades/asturias/cudillero/cudillero-936993-2.webp"
   alt: "Faro del cabo de Peñas"
+- src: "/images/actividades/asturias/cudillero/cudillero-w00.webp"
+  alt: "Cudillero"
+- src: "/images/actividades/asturias/aviles/aviles-w50.webp"
+  alt: "Avilés"
+- src: "/images/actividades/asturias/cudillero/cudillero-w05.webp"
+  alt: "Cudillero"
+- src: "/images/actividades/asturias/aviles/aviles-w51.webp"
+  alt: "Avilés"
+- src: "/images/actividades/asturias/cabo-penas/cabo-penas-w05.webp"
+  alt: "Cabo Peñas"
+- src: "/images/actividades/asturias/cudillero/cudillero-w11.webp"
+  alt: "Cudillero"
+- src: "/images/actividades/asturias/aviles/aviles-w52.webp"
+  alt: "Avilés"
 ratingProveedor: 5.0
 numeroOpiniones: 5
 atraccionesRelacionadas:

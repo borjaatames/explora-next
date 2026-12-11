@@ -64,6 +64,22 @@ imagenAlt: "Puente y castillo de San Vicente de la Barquera"
 galeria:
 - src: "/images/actividades/santander/san-vicente/san-vicente-puerto.webp"
   alt: "Barcos en San Vicente de la Barquera"
+- src: "/images/actividades/santander/santillana/santillana-w00.webp"
+  alt: "Santillana del Mar"
+- src: "/images/actividades/santander/altamira/altamira-w00.webp"
+  alt: "Museo de Altamira"
+- src: "/images/actividades/santander/capricho/capricho-w01.webp"
+  alt: "El Capricho de Gaudí, Comillas"
+- src: "/images/actividades/santander/comillas/comillas-w01.webp"
+  alt: "Comillas"
+- src: "/images/actividades/santander/san-vicente/san-vicente-pe-13639392.webp"
+  alt: "San Vicente de la Barquera"
+- src: "/images/actividades/santander/santillana/santillana-w06.webp"
+  alt: "Santillana del Mar"
+- src: "/images/actividades/santander/altamira/altamira-w01.webp"
+  alt: "Museo de Altamira"
+- src: "/images/actividades/santander/capricho/capricho-w08.webp"
+  alt: "El Capricho de Gaudí, Comillas"
 ratingProveedor: 4.8
 numeroOpiniones: 95
 atraccionesRelacionadas:

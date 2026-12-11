@@ -60,6 +60,20 @@ imagenAlt: "La Regalina chapel, Cadavedo"
 galeria:
 - src: "/images/actividades/asturias/cudillero/cudillero-1456653-2.webp"
   alt: "La Regalina chapel above the coast"
+- src: "/images/actividades/asturias/lagos/lagos-w00.webp"
+  alt: "Covadonga Lakes"
+- src: "/images/actividades/asturias/covadonga/covadonga-w06.webp"
+  alt: "Basilica of Covadonga"
+- src: "/images/actividades/asturias/cudillero/cudillero-w00.webp"
+  alt: "Cudillero"
+- src: "/images/actividades/asturias/gijon/gijon-w00.webp"
+  alt: "Gijón"
+- src: "/images/actividades/asturias/lagos/lagos-w03.webp"
+  alt: "Covadonga Lakes"
+- src: "/images/actividades/asturias/covadonga/covadonga-w02.webp"
+  alt: "Basilica of Covadonga"
+- src: "/images/actividades/asturias/cudillero/cudillero-w05.webp"
+  alt: "Cudillero"
 ratingProveedor: 5.0
 numeroOpiniones: 4
 atraccionesRelacionadas:

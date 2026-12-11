@@ -65,6 +65,22 @@ imagenAlt: "Silhouette d'une montgolfière au soleil couchant"
 galeria:
 - src: "/images/actividades/segovia/globo/grabado-globo-alcazar.webp"
   alt: "Gravure du premier vol militaire en ballon près de l'Alcazar"
+- src: "/images/actividades/segovia/globo/globo-pe-22725860.webp"
+  alt: "Montgolfière au-dessus de Ségovie"
+- src: "/images/actividades/segovia/panoramica/panoramica-w00.webp"
+  alt: "Vue de Ségovie"
+- src: "/images/actividades/segovia/globo/globo-pi-6786313.webp"
+  alt: "Montgolfière au-dessus de Ségovie"
+- src: "/images/actividades/segovia/panoramica/panoramica-w01.webp"
+  alt: "Vue de Ségovie"
+- src: "/images/actividades/segovia/globo/globo-pi-6786315.webp"
+  alt: "Montgolfière au-dessus de Ségovie"
+- src: "/images/actividades/segovia/panoramica/panoramica-w04.webp"
+  alt: "Vue de Ségovie"
+- src: "/images/actividades/segovia/globo/globo-pi-6786317.webp"
+  alt: "Montgolfière au-dessus de Ségovie"
+- src: "/images/actividades/segovia/panoramica/panoramica-w10.webp"
+  alt: "Vue de Ségovie"
 ratingProveedor: 5.0
 numeroOpiniones: 17
 atraccionesRelacionadas:

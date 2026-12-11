@@ -2,3 +2,11 @@
 - baeza-1055652.webp — "Baeza 03b.jpg", Zarateman, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
 - baeza-1055652-2.webp — "Baeza - Andalousie 100 (33526241918).jpg", Alain Rouiller, CC BY-SA 2.0, Wikimedia Commons (recorte 1600×1200).
 - calle-baeza.webp — "Baeza - Andalousie 100 (33526241918).jpg", Alain Rouiller, CC BY-SA 2.0, Wikimedia Commons (recorte 1600×1200).
+- baeza-w01.webp — "Catedral de la Natividad de Ntra. Señora y Fuente de Santa María, en Baeza (Jaén, España).jpg", Arnoldius, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- baeza-w02.webp — "Baeza-Fuente Santa Maria y Seminario San Felipe Neri-20110918.jpg", Daniel Villafruela., CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- baeza-w03.webp — "Seminario Menor San Felipe Neri Baeza-2.jpg", JLVwiki, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- baeza-pe-36686833.webp — Pexels, foto 36686833 de ?, ,  (recorte 1600×1200).
+- baeza-pe-36686835.webp — Pexels, foto 36686835 de ?, ,  (recorte 1600×1200).
+- baeza-pi-7405935.webp — Pixabay, foto 7405935 de ?, ,  (recorte 1600×1200).
+- baeza-pe-36686834.webp — Pexels, foto 36686834 de ?, ,  (recorte 1600×1200).
+- baeza-pi-4082908.webp — Pixabay, foto 4082908 de ?, ,  (recorte 1600×1200).

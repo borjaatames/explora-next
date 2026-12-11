@@ -1,0 +1,13 @@
+# Créditos
+- consuegra-w00.webp — "Moulins La Mancha.jpg", Jebulon, Public domain, Wikimedia Commons (recorte 1600×1200).
+- consuegra-w05.webp — "Molinos de Consuegra -6 (51508550434).jpg", Luis Ascenso from Lisbon, Portugal, CC BY 2.0, Wikimedia Commons (recorte 1600×1200).
+- consuegra-w06.webp — "Campos de molinos de viento. Consuegra, Toledo.JPG", Feranza, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- consuegra-w08.webp — "Molinos de Consuegra - Toledo - panoramio.jpg", diego_cue, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- consuegra-w03.webp — "Molinos de Consuegra, Consuegra (cropped).jpg", Photograph: Albertocsc, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- consuegra-w01.webp — "WLM14ES - Molinos La Mancha - Hugo Díaz-Regañón.jpg", Hugo Díaz-Regañón, CC BY-SA 2.0, Wikimedia Commons (recorte 1600×1200).
+- consuegra-pe-16760778.webp — Pexels, foto 16760778 de ?, ,  (recorte 1600×1200).
+- consuegra-pe-22880902.webp — Pexels, foto 22880902 de ?, ,  (recorte 1600×1200).
+- consuegra-pe-8144325.webp — Pexels, foto 8144325 de ?, ,  (recorte 1600×1200).
+- consuegra-pi-4278675.webp — Pixabay, foto 4278675 de ?, ,  (recorte 1600×1200).
+- consuegra-pi-4278683.webp — Pixabay, foto 4278683 de ?, ,  (recorte 1600×1200).
+- consuegra-pe-37101735.webp — Pexels, foto 37101735 de ?, ,  (recorte 1600×1200).

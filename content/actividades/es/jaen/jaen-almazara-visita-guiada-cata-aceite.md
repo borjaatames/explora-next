@@ -64,6 +64,22 @@ imagenAlt: "Extracción de aceite de oliva en una almazara"
 galeria:
 - src: "/images/actividades/jaen/aceite/molino-aceite-moderno.webp"
   alt: "Maquinaria de una almazara moderna"
+- src: "/images/actividades/jaen/olivar/olivar-pe-29749216.webp"
+  alt: "Olivar de Jaén"
+- src: "/images/actividades/jaen/almazara/almazara-pi-3803133.webp"
+  alt: "Almazara de aceite de oliva"
+- src: "/images/actividades/jaen/aceite/aceite-pi-2657696.webp"
+  alt: "Aceite de oliva virgen extra"
+- src: "/images/actividades/jaen/aceituna/aceituna-w01.webp"
+  alt: "Recogida de la aceituna"
+- src: "/images/actividades/jaen/olivar/olivar-pi-4082872.webp"
+  alt: "Olivar de Jaén"
+- src: "/images/actividades/jaen/almazara/almazara-pe-15565294.webp"
+  alt: "Almazara de aceite de oliva"
+- src: "/images/actividades/jaen/aceite/aceite-pi-1596417.webp"
+  alt: "Aceite de oliva virgen extra"
+- src: "/images/actividades/jaen/aceituna/aceituna-w00.webp"
+  alt: "Recogida de la aceituna"
 ratingProveedor: 5.0
 numeroOpiniones: 91
 atraccionesRelacionadas:

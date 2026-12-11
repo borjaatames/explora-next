@@ -70,6 +70,16 @@ galeria:
   alt: "Santander, una de las paradas de la audioguía (4)"
 - src: "https://imgcdn.bokun.tools/679feff5-bf9f-4e86-9d9d-b514fb924d1d.jpeg"
   alt: "Santander, una de las paradas de la audioguía (5)"
+- src: "/images/actividades/santander/pereda/pereda-w01.webp"
+  alt: "Paseo de Pereda, Santander"
+- src: "/images/actividades/santander/botin/botin-w00.webp"
+  alt: "Centro Botín, Santander"
+- src: "/images/actividades/santander/catedral/catedral-w00.webp"
+  alt: "Catedral de Santander"
+- src: "/images/actividades/santander/mercado/mercado-w00.webp"
+  alt: "Mercado de la Esperanza, Santander"
+- src: "/images/actividades/santander/puertochico/puertochico-w00.webp"
+  alt: "Puertochico, Santander"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

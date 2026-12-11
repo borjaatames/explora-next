@@ -57,6 +57,20 @@ imagenAlt: "Puente de Alcántara y Alcázar de noche"
 galeria:
 - src: "/images/actividades/toledo/noche/catedral-toledo-noche.webp"
   alt: "Catedral de Toledo de noche"
+- src: "/images/actividades/toledo/noche/noche-w04.webp"
+  alt: "Toledo de noche"
+- src: "/images/actividades/toledo/noche/noche-w02.webp"
+  alt: "Toledo de noche"
+- src: "/images/actividades/toledo/noche/noche-pe-18218761.webp"
+  alt: "Toledo de noche"
+- src: "/images/actividades/toledo/noche/noche-pe-2703137.webp"
+  alt: "Toledo de noche"
+- src: "/images/actividades/toledo/noche/noche-pi-4793689.webp"
+  alt: "Toledo de noche"
+- src: "/images/actividades/toledo/noche/noche-pi-4794263.webp"
+  alt: "Toledo de noche"
+- src: "/images/actividades/toledo/noche/noche-pi-527818.webp"
+  alt: "Toledo de noche"
 ratingProveedor: 4.2
 numeroOpiniones: 146
 atraccionesRelacionadas:

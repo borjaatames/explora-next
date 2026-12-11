@@ -59,6 +59,20 @@ imagenAlt: "Cristales de yeso en las Cuevas de Sorbas"
 galeria:
 - src: "/images/actividades/almeria/sorbas/paisaje-karst-sorbas.webp"
   alt: "Paisaje del Karst en Yesos de Sorbas"
+- src: "/images/actividades/almeria/sorbas/sorbas-w01.webp"
+  alt: "Sorbas"
+- src: "/images/actividades/almeria/tabernas/tabernas-w05.webp"
+  alt: "Desierto de Tabernas"
+- src: "/images/actividades/almeria/sorbas/sorbas-w09.webp"
+  alt: "Sorbas"
+- src: "/images/actividades/almeria/tabernas/tabernas-w01.webp"
+  alt: "Desierto de Tabernas"
+- src: "/images/actividades/almeria/tabernas/tabernas-w02.webp"
+  alt: "Desierto de Tabernas"
+- src: "/images/actividades/almeria/sorbas/sorbas-w00.webp"
+  alt: "Sorbas"
+- src: "/images/actividades/almeria/tabernas/tabernas-w11.webp"
+  alt: "Desierto de Tabernas"
 ratingProveedor: 4.9
 numeroOpiniones: 100
 atraccionesRelacionadas:

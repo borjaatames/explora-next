@@ -1,0 +1,12 @@
+# Créditos
+- macarella-w04.webp — "Cala Macarella (16418874921).jpg", Markus Trienke, CC BY-SA 2.0, Wikimedia Commons (recorte 1600×1200).
+- macarella-w08.webp — "Cala Macarella (16420724535).jpg", Markus Trienke, CC BY-SA 2.0, Wikimedia Commons (recorte 1600×1200).
+- macarella-w00.webp — "Cala Macarella.jpg", Paul Stephenson, CC BY 2.0, Wikimedia Commons (recorte 1600×1200).
+- macarella-w07.webp — "Cala Macarella (16234829117).jpg", Markus Trienke, CC BY-SA 2.0, Wikimedia Commons (recorte 1600×1200).
+- macarella-w11.webp — "Cala Macarella - panoramio (1).jpg", Javier Casado Tirado, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- macarella-w06.webp — "Cala Macarella 2.jpg", Marcelsala007, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- macarella-w05.webp — "Cala Macarella (16419868752).jpg", Markus Trienke, CC BY-SA 2.0, Wikimedia Commons (recorte 1600×1200).
+- macarella-w01.webp — "Menorca, cerca Cala Macarella - 50129985763.jpg", Nicolas Vigier, CC0, Wikimedia Commons (recorte 1600×1200).
+- macarella-w10.webp — "Cala Macarella (Menorca).jpg", Bolinhodeamor, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- macarella-pe-33667441.webp — Pexels, foto 33667441 de ?, ,  (recorte 1600×1200).
+- macarella-pi-4910753.webp — Pixabay, foto 4910753 de ?, ,  (recorte 1600×1200).

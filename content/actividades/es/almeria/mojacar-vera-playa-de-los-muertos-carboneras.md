@@ -57,6 +57,25 @@ keywords:
 - "tour desde mojácar"
 imagen: "/images/actividades/almeria/cabo-de-gata/playa-de-los-muertos-mesa-roldan.webp"
 imagenAlt: "Mojácar"
+galeria:
+- src: "/images/actividades/almeria/mojacar/mojacar-w07.webp"
+  alt: "Mojácar"
+- src: "/images/actividades/almeria/playa-muertos/playa-muertos-w02.webp"
+  alt: "Playa de los Muertos, Carboneras"
+- src: "/images/actividades/almeria/carboneras/carboneras-w07.webp"
+  alt: "Carboneras"
+- src: "/images/actividades/almeria/vera/vera-w09.webp"
+  alt: "Vera, Almería"
+- src: "/images/actividades/almeria/mojacar/mojacar-w03.webp"
+  alt: "Mojácar"
+- src: "/images/actividades/almeria/playa-muertos/playa-muertos-w01.webp"
+  alt: "Playa de los Muertos, Carboneras"
+- src: "/images/actividades/almeria/carboneras/carboneras-w00.webp"
+  alt: "Carboneras"
+- src: "/images/actividades/almeria/vera/vera-w00.webp"
+  alt: "Vera, Almería"
+- src: "/images/actividades/almeria/mojacar/mojacar-w05.webp"
+  alt: "Mojácar"
 ratingProveedor: 5.0
 numeroOpiniones: 30
 atraccionesRelacionadas:

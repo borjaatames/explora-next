@@ -85,6 +85,16 @@ galeria:
   alt: "Arcos del Acueducto junto a un balcón con adornos navideños"
 - src: "https://imgcdn.bokun.tools/8793d189-ab7b-41de-b9bb-65fb0d6f3afc.jpeg"
   alt: "Grupo en una escalinata con luces de Navidad"
+- src: "/images/actividades/segovia/noche/noche-w01.webp"
+  alt: "Segovia de noche"
+- src: "/images/actividades/segovia/plaza-mayor/plaza-mayor-w00.webp"
+  alt: "Plaza Mayor de Segovia"
+- src: "/images/actividades/segovia/acueducto/acueducto-w01.webp"
+  alt: "Acueducto de Segovia"
+- src: "/images/actividades/segovia/catedral/catedral-w00.webp"
+  alt: "Catedral de Segovia"
+- src: "/images/actividades/segovia/noche/noche-w03.webp"
+  alt: "Segovia de noche"
 publicada: true
 destacada: false
 fecha: '2026-12-09'

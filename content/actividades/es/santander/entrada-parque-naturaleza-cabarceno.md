@@ -67,6 +67,20 @@ imagenAlt: "Animales en el Parque de la Naturaleza de Cabárceno"
 galeria:
 - src: "/images/actividades/santander/cabarceno/cabarceno-paisaje.webp"
   alt: "Paisaje kárstico de Cabárceno"
+- src: "/images/actividades/santander/cabarceno/cabarceno-w51.webp"
+  alt: "Parque de la Naturaleza de Cabárceno"
+- src: "/images/actividades/santander/cabarceno/cabarceno-w52.webp"
+  alt: "Parque de la Naturaleza de Cabárceno"
+- src: "/images/actividades/santander/cabarceno/cabarceno-w53.webp"
+  alt: "Parque de la Naturaleza de Cabárceno"
+- src: "/images/actividades/santander/cabarceno/cabarceno-pe-23623517.webp"
+  alt: "Parque de la Naturaleza de Cabárceno"
+- src: "/images/actividades/santander/cabarceno/cabarceno-pe-40017094.webp"
+  alt: "Parque de la Naturaleza de Cabárceno"
+- src: "/images/actividades/santander/cabarceno/cabarceno-pe-5959140.webp"
+  alt: "Parque de la Naturaleza de Cabárceno"
+- src: "/images/actividades/santander/cabarceno/cabarceno-pi-3729322.webp"
+  alt: "Parque de la Naturaleza de Cabárceno"
 ratingProveedor: 4.7
 numeroOpiniones: 184
 atraccionesRelacionadas:

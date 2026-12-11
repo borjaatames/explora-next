@@ -61,6 +61,25 @@ keywords:
 - "équitation désert almería"
 imagen: "/images/actividades/almeria/desierto-de-tabernas/caballo-paisaje-arido.webp"
 imagenAlt: "Cheval dans un paysage aride"
+galeria:
+- src: "/images/actividades/almeria/caballo-desierto/caballo-desierto-pe-18353700.webp"
+  alt: "Balade à cheval dans le désert"
+- src: "/images/actividades/almeria/tabernas/tabernas-w05.webp"
+  alt: "Désert de Tabernas"
+- src: "/images/actividades/almeria/fort-bravo/fort-bravo-w50.webp"
+  alt: "Fort Bravo, desierto de Tabernas"
+- src: "/images/actividades/almeria/caballo-desierto/caballo-desierto-pe-29796555.webp"
+  alt: "Balade à cheval dans le désert"
+- src: "/images/actividades/almeria/tabernas/tabernas-w01.webp"
+  alt: "Désert de Tabernas"
+- src: "/images/actividades/almeria/fort-bravo/fort-bravo-w51.webp"
+  alt: "Fort Bravo, desierto de Tabernas"
+- src: "/images/actividades/almeria/caballo-desierto/caballo-desierto-pe-17304109.webp"
+  alt: "Balade à cheval dans le désert"
+- src: "/images/actividades/almeria/tabernas/tabernas-w02.webp"
+  alt: "Désert de Tabernas"
+- src: "/images/actividades/almeria/fort-bravo/fort-bravo-w52.webp"
+  alt: "Fort Bravo, desierto de Tabernas"
 ratingProveedor: 4.9
 numeroOpiniones: 17
 atraccionesRelacionadas:

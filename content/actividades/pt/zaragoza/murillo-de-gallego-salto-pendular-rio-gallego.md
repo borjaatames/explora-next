@@ -64,6 +64,20 @@ imagenAlt: "Ponte de Murillo sobre o rio Gállego"
 galeria:
 - src: "/images/actividades/zaragoza/rio-gallego/salto-puente.webp"
   alt: "Salto de uma ponte com arnês"
+- src: "/images/actividades/zaragoza/rafting/rafting-pe-11183384.webp"
+  alt: "Rafting em águas bravas"
+- src: "/images/actividades/zaragoza/riglos/riglos-w02.webp"
+  alt: "Mallos de Riglos"
+- src: "/images/actividades/zaragoza/rafting/rafting-pe-26098594.webp"
+  alt: "Rafting em águas bravas"
+- src: "/images/actividades/zaragoza/riglos/riglos-w04.webp"
+  alt: "Mallos de Riglos"
+- src: "/images/actividades/zaragoza/rafting/rafting-pe-36791113.webp"
+  alt: "Rafting em águas bravas"
+- src: "/images/actividades/zaragoza/riglos/riglos-w09.webp"
+  alt: "Mallos de Riglos"
+- src: "/images/actividades/zaragoza/rafting/rafting-pi-1259609.webp"
+  alt: "Rafting em águas bravas"
 ratingProveedor: 5.0
 numeroOpiniones: 3
 atraccionesRelacionadas:

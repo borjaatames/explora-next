@@ -63,6 +63,25 @@ keywords:
 - "snorkeling cabo de gata"
 imagen: "/images/actividades/almeria/cabo-de-gata/cabo-de-gata-agua.webp"
 imagenAlt: "Eaux transparentes du Cabo de Gata"
+galeria:
+- src: "/images/actividades/almeria/cabo-de-gata/cabo-de-gata-w02.webp"
+  alt: "Cabo de Gata"
+- src: "/images/actividades/menorca/kayak/kayak-pe-23944770.webp"
+  alt: "Kayak en mer"
+- src: "/images/actividades/menorca/snorkel/snorkel-pe-2404370.webp"
+  alt: "Snorkeling en eau claire"
+- src: "/images/actividades/almeria/cabo-de-gata/cabo-de-gata-w03.webp"
+  alt: "Cabo de Gata"
+- src: "/images/actividades/menorca/kayak/kayak-pe-39384026.webp"
+  alt: "Kayak en mer"
+- src: "/images/actividades/menorca/snorkel/snorkel-pe-34653884.webp"
+  alt: "Snorkeling en eau claire"
+- src: "/images/actividades/almeria/cabo-de-gata/cabo-de-gata-w05.webp"
+  alt: "Cabo de Gata"
+- src: "/images/actividades/menorca/kayak/kayak-pe-14622038.webp"
+  alt: "Kayak en mer"
+- src: "/images/actividades/menorca/snorkel/snorkel-pe-34653890.webp"
+  alt: "Snorkeling en eau claire"
 ratingProveedor: 4.7
 numeroOpiniones: 645
 atraccionesRelacionadas:

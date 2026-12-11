@@ -57,6 +57,25 @@ keywords:
 - "tour bici eléctrica santander"
 imagen: "/images/actividades/santander/magdalena/palacio-magdalena.webp"
 imagenAlt: "Palacio de la Magdalena en Santander"
+galeria:
+- src: "/images/actividades/santander/magdalena/magdalena-w06.webp"
+  alt: "Palacio de la Magdalena, Santander"
+- src: "/images/actividades/santander/sardinero/sardinero-w00.webp"
+  alt: "Playa de El Sardinero, Santander"
+- src: "/images/actividades/santander/magdalena-peninsula/magdalena-peninsula-w03.webp"
+  alt: "Península de la Magdalena, Santander"
+- src: "/images/actividades/santander/botin/botin-w00.webp"
+  alt: "Centro Botín, Santander"
+- src: "/images/actividades/santander/pereda/pereda-w01.webp"
+  alt: "Paseo de Pereda, Santander"
+- src: "/images/actividades/santander/puertochico/puertochico-w00.webp"
+  alt: "Puertochico, Santander"
+- src: "/images/actividades/santander/magdalena/magdalena-w08.webp"
+  alt: "Palacio de la Magdalena, Santander"
+- src: "/images/actividades/santander/sardinero/sardinero-w05.webp"
+  alt: "Playa de El Sardinero, Santander"
+- src: "/images/actividades/santander/magdalena-peninsula/magdalena-peninsula-w08.webp"
+  alt: "Península de la Magdalena, Santander"
 ratingProveedor: 4.8
 numeroOpiniones: 34
 atraccionesRelacionadas:

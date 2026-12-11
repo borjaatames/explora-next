@@ -62,6 +62,22 @@ imagenAlt: "Mezquita del Cristo de la Luz en Toledo"
 galeria:
 - src: "/images/actividades/toledo/cristo-de-la-luz/cristo-de-la-luz-abside.webp"
   alt: "Ábside mudéjar del Cristo de la Luz"
+- src: "/images/actividades/toledo/santo-tome/santo-tome-w02.webp"
+  alt: "Iglesia de Santo Tomé, Toledo"
+- src: "/images/actividades/toledo/juderia/calle-samuel-levi.webp"
+  alt: "Calle Samuel Leví en la judería de Toledo"
+- src: "/images/actividades/toledo/san-juan-de-los-reyes/artesonado.webp"
+  alt: "Artesonado en San Juan de los Reyes"
+- src: "/images/actividades/toledo/jesuitas/jesuitas-w09.webp"
+  alt: "Iglesia de los Jesuitas, Toledo"
+- src: "/images/actividades/toledo/salvador/salvador-w00.webp"
+  alt: "Iglesia del Salvador, Toledo"
+- src: "/images/actividades/toledo/santo-tome/santo-tome-w01.webp"
+  alt: "Iglesia de Santo Tomé, Toledo"
+- src: "/images/actividades/toledo/juderia/sinagoga-transito-sala.webp"
+  alt: "Sala de oración de la Sinagoga del Tránsito"
+- src: "/images/actividades/toledo/san-juan-de-los-reyes/san-juan-de-los-reyes.webp"
+  alt: "Monasterio de San Juan de los Reyes"
 ratingProveedor: 4.7
 numeroOpiniones: 445
 atraccionesRelacionadas:

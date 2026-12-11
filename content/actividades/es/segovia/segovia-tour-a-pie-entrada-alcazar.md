@@ -54,6 +54,23 @@ keywords:
 - "visita guiada alcázar segovia"
 imagen: "/images/actividades/segovia/alcazar/armaduras-alcazar.webp"
 imagenAlt: "Armaduras en el interior del Alcázar de Segovia"
+galeria:
+- src: "/images/actividades/segovia/acueducto/acueducto-w01.webp"
+  alt: "Acueducto de Segovia"
+- src: "/images/actividades/segovia/alcazar/alcazar-w00.webp"
+  alt: "Alcázar de Segovia"
+- src: "/images/actividades/segovia/alcazar-interior/alcazar-interior-w01.webp"
+  alt: "Interior del Alcázar de Segovia"
+- src: "/images/actividades/segovia/plaza-mayor/plaza-mayor-w00.webp"
+  alt: "Plaza Mayor de Segovia"
+- src: "/images/actividades/segovia/catedral/catedral-w00.webp"
+  alt: "Catedral de Segovia"
+- src: "/images/actividades/segovia/acueducto/acueducto-w02.webp"
+  alt: "Acueducto de Segovia"
+- src: "/images/actividades/segovia/alcazar/alcazar-w01.webp"
+  alt: "Alcázar de Segovia"
+- src: "/images/actividades/segovia/alcazar-interior/alcazar-interior-w00.webp"
+  alt: "Interior del Alcázar de Segovia"
 ratingProveedor: 4.7
 numeroOpiniones: 93
 atraccionesRelacionadas:

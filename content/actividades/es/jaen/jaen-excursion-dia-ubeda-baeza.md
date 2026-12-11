@@ -60,6 +60,20 @@ imagenAlt: "Calle de Baeza"
 galeria:
 - src: "/images/actividades/jaen/ubeda/plaza-vazquez-de-molina.webp"
   alt: "Plaza Vázquez de Molina en Úbeda"
+- src: "/images/actividades/jaen/ubeda/ubeda-w07.webp"
+  alt: "Úbeda"
+- src: "/images/actividades/jaen/baeza-populo/baeza-populo-w01.webp"
+  alt: "Plaza del Pópulo, Baeza"
+- src: "/images/actividades/jaen/ubeda-salvador/ubeda-salvador-w11.webp"
+  alt: "Sacra Capilla del Salvador, Úbeda"
+- src: "/images/actividades/jaen/baeza/baeza-w01.webp"
+  alt: "Baeza"
+- src: "/images/actividades/jaen/olivar/olivar-pe-29749216.webp"
+  alt: "Olivar de Jaén"
+- src: "/images/actividades/jaen/baeza-populo/baeza-populo-w00.webp"
+  alt: "Plaza del Pópulo, Baeza"
+- src: "/images/actividades/jaen/ubeda-salvador/ubeda-salvador-w05.webp"
+  alt: "Sacra Capilla del Salvador, Úbeda"
 ratingProveedor: 5.0
 numeroOpiniones: 1
 atraccionesRelacionadas:

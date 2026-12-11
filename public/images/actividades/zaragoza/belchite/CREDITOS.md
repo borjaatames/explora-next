@@ -1,3 +1,14 @@
 # Créditos de las fotos
 - pueblo-viejo-belchite.webp — "Viejo Belchite 20180709.jpg", Javier Pérez Montes, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
 - belchite-ruinas.webp — "Pueblo viejo de Belchite, Zaragoza, España, 2017-01-04, DD 109-111 HDR.jpg", Diego Delso, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- belchite-w00.webp — "Viejo Belchite 20180709.jpg", Javier Pérez Montes, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- belchite-w01.webp — "Pueblo viejo de Belchite, Zaragoza, España, 2017-01-04, DD 109-111 HDR.jpg", Diego Delso, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- belchite-w06.webp — "Belchite, pueblo viejo - panoramio (1).jpg", Angel Fandos, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- belchite-w08.webp — "Belchite, pueblo viejo - panoramio.jpg", Angel Fandos, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- belchite-w10.webp — "Belchite. Pueblo viejo. Iglesia de San Martín de Tours (21562355682).jpg", Fernando, CC BY-SA 2.0, Wikimedia Commons (recorte 1600×1200).
+- belchite-w05.webp — "Belchite pueblo viejo torre del reloj.jpg", Txo, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- belchite-w02.webp — "Pueblo viejo de Belchite, Zaragoza, España, 2015-01-08, DD 02.JPG", Diego Delso, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- belchite-pe-10720121.webp — Pexels, foto 10720121 de ?, ,  (recorte 1600×1200).
+- belchite-pe-33873659.webp — Pexels, foto 33873659 de ?, ,  (recorte 1600×1200).
+- belchite-pe-40875037.webp — Pexels, foto 40875037 de ?, ,  (recorte 1600×1200).
+- belchite-pe-37296381.webp — Pexels, foto 37296381 de ?, ,  (recorte 1600×1200).

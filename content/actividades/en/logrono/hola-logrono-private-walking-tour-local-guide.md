@@ -56,6 +56,25 @@ keywords:
 - "logrono walking tour"
 imagen: "/images/actividades/logrono/logrono/logrono-centro.webp"
 imagenAlt: "Inside La Redonda co-cathedral"
+galeria:
+- src: "/images/actividades/logrono/redonda/redonda-w02.webp"
+  alt: "Co-cathedral of Santa María de la Redonda, Logroño"
+- src: "/images/actividades/logrono/casco/casco-w50.webp"
+  alt: "Logroño old town"
+- src: "/images/actividades/logrono/puente/puente-w00.webp"
+  alt: "Puente de Piedra, Logroño"
+- src: "/images/actividades/logrono/espolon/espolon-w00.webp"
+  alt: "Paseo del Espolón, Logroño"
+- src: "/images/actividades/logrono/laurel/laurel-w04.webp"
+  alt: "Calle del Laurel, Logroño"
+- src: "/images/actividades/logrono/ebro/ebro-w03.webp"
+  alt: "The Ebro in Logroño"
+- src: "/images/actividades/logrono/puente-hierro/puente-hierro-pi-351209.webp"
+  alt: "Puente de Hierro, Logroño"
+- src: "/images/actividades/logrono/redonda/redonda-w07.webp"
+  alt: "Co-cathedral of Santa María de la Redonda, Logroño"
+- src: "/images/actividades/logrono/casco/casco-w51.webp"
+  alt: "Logroño old town"
 ratingProveedor: 5.0
 numeroOpiniones: 1
 atraccionesRelacionadas:

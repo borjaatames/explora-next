@@ -58,6 +58,23 @@ keywords:
 - "jaen at night"
 imagen: "/images/actividades/jaen/catedral/catedral-jaen-noche.webp"
 imagenAlt: "Jaén Cathedral lit up at night"
+galeria:
+- src: "/images/actividades/jaen/catedral/catedral-w09.webp"
+  alt: "Jaén Cathedral"
+- src: "/images/actividades/jaen/banos-arabes/banos-arabes-w00.webp"
+  alt: "Arab baths of Jaén"
+- src: "/images/actividades/jaen/castillo/castillo-w00.webp"
+  alt: "Santa Catalina Castle, Jaén"
+- src: "/images/actividades/jaen/catedral/catedral-w08.webp"
+  alt: "Jaén Cathedral"
+- src: "/images/actividades/jaen/banos-arabes/banos-arabes-w02.webp"
+  alt: "Arab baths of Jaén"
+- src: "/images/actividades/jaen/castillo/castillo-w02.webp"
+  alt: "Santa Catalina Castle, Jaén"
+- src: "/images/actividades/jaen/catedral/catedral-w00.webp"
+  alt: "Jaén Cathedral"
+- src: "/images/actividades/jaen/banos-arabes/banos-arabes-jaen-columnas.webp"
+  alt: "Columns and arches of the Arab Baths"
 ratingProveedor: 4.9
 numeroOpiniones: 87
 atraccionesRelacionadas:

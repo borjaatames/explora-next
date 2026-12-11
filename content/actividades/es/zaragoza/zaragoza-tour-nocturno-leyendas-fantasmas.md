@@ -57,6 +57,22 @@ imagenAlt: "Zaragoza de noche"
 galeria:
 - src: "/images/actividades/zaragoza/noche/paseo-independencia-noche.webp"
   alt: "Paseo de la Independencia de noche"
+- src: "/images/actividades/zaragoza/noche/noche-w00.webp"
+  alt: "Zaragoza de noche"
+- src: "/images/actividades/zaragoza/pilar/pilar-w02.webp"
+  alt: "Basílica del Pilar, Zaragoza"
+- src: "/images/actividades/zaragoza/plaza-pilar/plaza-pilar-w09.webp"
+  alt: "Plaza del Pilar, Zaragoza"
+- src: "/images/actividades/zaragoza/la-seo/la-seo-w00.webp"
+  alt: "La Seo, catedral del Salvador de Zaragoza"
+- src: "/images/actividades/zaragoza/noche/noche-w01.webp"
+  alt: "Zaragoza de noche"
+- src: "/images/actividades/zaragoza/pilar/pilar-w03.webp"
+  alt: "Basílica del Pilar, Zaragoza"
+- src: "/images/actividades/zaragoza/plaza-pilar/plaza-pilar-w03.webp"
+  alt: "Plaza del Pilar, Zaragoza"
+- src: "/images/actividades/zaragoza/la-seo/la-seo-w10.webp"
+  alt: "La Seo, catedral del Salvador de Zaragoza"
 ratingProveedor: 5.0
 numeroOpiniones: 1
 atraccionesRelacionadas:

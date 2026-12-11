@@ -61,6 +61,25 @@ keywords:
 - "addaia caiaque"
 imagen: "/images/actividades/menorca/addaia/punta-de-mongofre.webp"
 imagenAlt: "Punta de Mongofre junto a Addaia"
+galeria:
+- src: "/images/actividades/menorca/addaia/addaia-w01.webp"
+  alt: "Addaia"
+- src: "/images/actividades/menorca/kayak/kayak-pe-23944770.webp"
+  alt: "Caiaque no mar"
+- src: "/images/actividades/menorca/favaritx/favaritx-w02.webp"
+  alt: "Farol de Favàritx"
+- src: "/images/actividades/menorca/addaia/addaia-w03.webp"
+  alt: "Addaia"
+- src: "/images/actividades/menorca/kayak/kayak-pe-39384026.webp"
+  alt: "Caiaque no mar"
+- src: "/images/actividades/menorca/favaritx/favaritx-w00.webp"
+  alt: "Farol de Favàritx"
+- src: "/images/actividades/menorca/addaia/addaia-w08.webp"
+  alt: "Addaia"
+- src: "/images/actividades/menorca/kayak/kayak-pe-14622038.webp"
+  alt: "Caiaque no mar"
+- src: "/images/actividades/menorca/favaritx/favaritx-w01.webp"
+  alt: "Farol de Favàritx"
 ratingProveedor: 4.9
 numeroOpiniones: 6
 atraccionesRelacionadas:

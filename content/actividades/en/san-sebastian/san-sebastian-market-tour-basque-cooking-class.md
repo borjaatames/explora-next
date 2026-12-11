@@ -58,6 +58,22 @@ imagenAlt: "Pintxos counter in San Sebastián"
 galeria:
 - src: "/images/actividades/san-sebastian/pintxos/barra-pintxos-donosti-2.webp"
   alt: "Pintxos on a bar counter"
+- src: "/images/actividades/san-sebastian/pintxos/pintxos-w02.webp"
+  alt: "Pintxos in San Sebastián"
+- src: "/images/actividades/san-sebastian/parte-vieja/parte-vieja-w00.webp"
+  alt: "San Sebastián Old Town"
+- src: "/images/actividades/san-sebastian/plaza-constitucion/plaza-constitucion-w00.webp"
+  alt: "Plaza de la Constitución, San Sebastián"
+- src: "/images/actividades/san-sebastian/puerto/puerto-w00.webp"
+  alt: "San Sebastián harbour"
+- src: "/images/actividades/san-sebastian/pintxos/pintxos-w04.webp"
+  alt: "Pintxos in San Sebastián"
+- src: "/images/actividades/san-sebastian/parte-vieja/parte-vieja-w01.webp"
+  alt: "San Sebastián Old Town"
+- src: "/images/actividades/san-sebastian/plaza-constitucion/plaza-constitucion-w01.webp"
+  alt: "Plaza de la Constitución, San Sebastián"
+- src: "/images/actividades/san-sebastian/puerto/puerto-w04.webp"
+  alt: "San Sebastián harbour"
 ratingProveedor: 5.0
 numeroOpiniones: 31
 atraccionesRelacionadas:

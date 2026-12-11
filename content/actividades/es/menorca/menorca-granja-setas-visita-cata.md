@@ -60,6 +60,14 @@ imagenAlt: "Setas de cultivo"
 galeria:
 - src: "/images/actividades/menorca/setas/setas.webp"
   alt: "Setas"
+- src: "/images/actividades/menorca/setas/setas-w50.webp"
+  alt: "Cultivo de setas"
+- src: "/images/actividades/menorca/setas/setas-w51.webp"
+  alt: "Cultivo de setas"
+- src: "/images/actividades/menorca/setas/setas-w52.webp"
+  alt: "Cultivo de setas"
+- src: "/images/actividades/menorca/setas/setas-w53.webp"
+  alt: "Cultivo de setas"
 ratingProveedor: 4.9
 numeroOpiniones: 74
 atraccionesRelacionadas:

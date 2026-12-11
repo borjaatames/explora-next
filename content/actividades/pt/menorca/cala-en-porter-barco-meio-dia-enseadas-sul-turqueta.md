@@ -63,6 +63,22 @@ imagenAlt: "Cala en Turqueta, Menorca"
 galeria:
 - src: "/images/actividades/menorca/calas/cala-turqueta-pinos.webp"
   alt: "Pinheiros sobre Cala en Turqueta"
+- src: "/images/actividades/menorca/cala-en-porter/cala-en-porter-w00.webp"
+  alt: "Cala en Porter"
+- src: "/images/actividades/menorca/cales-coves/cales-coves-w02.webp"
+  alt: "Cales Coves"
+- src: "/images/actividades/menorca/trebaluger/trebaluger-w01.webp"
+  alt: "Cala Trebalúger"
+- src: "/images/actividades/menorca/mitjana/mitjana-w01.webp"
+  alt: "Cala Mitjana"
+- src: "/images/actividades/menorca/galdana/galdana-w01.webp"
+  alt: "Cala Galdana"
+- src: "/images/actividades/menorca/barco/barco-pe-12256501.webp"
+  alt: "Barcos na costa de Menorca"
+- src: "/images/actividades/menorca/cala-en-porter/cala-en-porter-w06.webp"
+  alt: "Cala en Porter"
+- src: "/images/actividades/menorca/cales-coves/cales-coves-w01.webp"
+  alt: "Cales Coves"
 ratingProveedor: 4.8
 numeroOpiniones: 105
 atraccionesRelacionadas:

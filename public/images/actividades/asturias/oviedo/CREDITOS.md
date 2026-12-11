@@ -10,3 +10,7 @@
 - oviedo-870825.webp — "Oviedo- Plaza de la Constitución - 53222649937.jpg", Jorge Franganillo, CC BY 2.0, Wikimedia Commons (recorte 1600×1200).
 - oviedo-870825-2.webp — "Oviedo - Plaza de la Constitucion - Ayuntamiento - panoramio.jpg", charles lecompte, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
 - casco-historico-oviedo.webp — "Oviedo - 53222649932.jpg", Jorge Franganillo, CC BY 2.0, Wikimedia Commons (recorte 1600×1200).
+- oviedo-pe-38700627.webp — Pexels, foto 38700627 de ?, ,  (recorte 1600×1200).
+- oviedo-pi-2818532.webp — Pixabay, foto 2818532 de ?, ,  (recorte 1600×1200).
+- oviedo-pi-7539089.webp — Pixabay, foto 7539089 de ?, ,  (recorte 1600×1200).
+- oviedo-pi-3879408.webp — Pixabay, foto 3879408 de ?, ,  (recorte 1600×1200).

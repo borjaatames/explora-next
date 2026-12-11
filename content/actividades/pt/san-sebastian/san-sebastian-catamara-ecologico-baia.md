@@ -66,6 +66,22 @@ imagenAlt: "A ilha de Santa Clara"
 galeria:
 - src: "/images/actividades/san-sebastian/santa-clara/isla-santa-clara-atardecer.webp"
   alt: "Santa Clara ao entardecer"
+- src: "/images/actividades/san-sebastian/la-concha/la-concha-w00.webp"
+  alt: "Playa de La Concha, San Sebastián"
+- src: "/images/actividades/san-sebastian/santa-clara/santa-clara-w03.webp"
+  alt: "Isla de Santa Clara, San Sebastián"
+- src: "/images/actividades/san-sebastian/puerto/puerto-w00.webp"
+  alt: "Puerto de San Sebastián"
+- src: "/images/actividades/san-sebastian/urgull/urgull-w10.webp"
+  alt: "Monte Urgull, San Sebastián"
+- src: "/images/actividades/san-sebastian/igueldo/igueldo-w00.webp"
+  alt: "Monte Igueldo, San Sebastián"
+- src: "/images/actividades/san-sebastian/la-concha/la-concha-w01.webp"
+  alt: "Playa de La Concha, San Sebastián"
+- src: "/images/actividades/san-sebastian/santa-clara/santa-clara-w07.webp"
+  alt: "Isla de Santa Clara, San Sebastián"
+- src: "/images/actividades/san-sebastian/puerto/puerto-w04.webp"
+  alt: "Puerto de San Sebastián"
 ratingProveedor: 4.2
 numeroOpiniones: 599
 atraccionesRelacionadas:

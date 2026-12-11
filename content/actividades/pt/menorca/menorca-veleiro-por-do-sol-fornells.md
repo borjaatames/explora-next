@@ -65,6 +65,22 @@ imagenAlt: "Veleiro ao pôr do sol"
 galeria:
 - src: "/images/actividades/menorca/fornells/veleros-amarrados.webp"
   alt: "Barcos atracados ao entardecer"
+- src: "/images/actividades/menorca/atardecer/atardecer-pi-8394639.webp"
+  alt: "Pôr do sol na costa de Menorca"
+- src: "/images/actividades/menorca/fornells/fornells-w00.webp"
+  alt: "Fornells"
+- src: "/images/actividades/menorca/cavalleria/cavalleria-w00.webp"
+  alt: "Cap de Cavalleria"
+- src: "/images/actividades/menorca/atardecer/atardecer-pi-2561397.webp"
+  alt: "Pôr do sol na costa de Menorca"
+- src: "/images/actividades/menorca/fornells/fornells-w06.webp"
+  alt: "Fornells"
+- src: "/images/actividades/menorca/cavalleria/cavalleria-w02.webp"
+  alt: "Cap de Cavalleria"
+- src: "/images/actividades/menorca/fornells/fornells-w01.webp"
+  alt: "Fornells"
+- src: "/images/actividades/menorca/cavalleria/cavalleria-w07.webp"
+  alt: "Cap de Cavalleria"
 ratingProveedor: 4.0
 numeroOpiniones: 33
 atraccionesRelacionadas:

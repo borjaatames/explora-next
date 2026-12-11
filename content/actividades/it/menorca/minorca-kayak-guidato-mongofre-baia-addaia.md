@@ -62,6 +62,25 @@ keywords:
 - "kayak addaia minorca"
 imagen: "/images/actividades/menorca/addaia/platja-de-mongofre.webp"
 imagenAlt: "Spiaggia di Mongofre"
+galeria:
+- src: "/images/actividades/menorca/addaia/addaia-w01.webp"
+  alt: "Addaia"
+- src: "/images/actividades/menorca/kayak/kayak-pe-23944770.webp"
+  alt: "Kayak in mare"
+- src: "/images/actividades/menorca/favaritx/favaritx-w02.webp"
+  alt: "Faro di Favàritx"
+- src: "/images/actividades/menorca/addaia/addaia-w03.webp"
+  alt: "Addaia"
+- src: "/images/actividades/menorca/kayak/kayak-pe-39384026.webp"
+  alt: "Kayak in mare"
+- src: "/images/actividades/menorca/favaritx/favaritx-w00.webp"
+  alt: "Faro di Favàritx"
+- src: "/images/actividades/menorca/addaia/addaia-w08.webp"
+  alt: "Addaia"
+- src: "/images/actividades/menorca/kayak/kayak-pe-14622038.webp"
+  alt: "Kayak in mare"
+- src: "/images/actividades/menorca/favaritx/favaritx-w01.webp"
+  alt: "Faro di Favàritx"
 ratingProveedor: 5.0
 numeroOpiniones: 2
 atraccionesRelacionadas:

@@ -93,6 +93,12 @@ galeria:
   alt: "Tour en bicicleta eléctrica por San Sebastián (6)"
 - src: "https://imgcdn.bokun.tools/cd0b65b9-e727-4922-8671-d247c8d8e368.jpg"
   alt: "Tour en bicicleta eléctrica por San Sebastián (7)"
+- src: "/images/actividades/san-sebastian/la-concha/la-concha-w00.webp"
+  alt: "Playa de La Concha, San Sebastián"
+- src: "/images/actividades/san-sebastian/peine-del-viento/peine-del-viento-w01.webp"
+  alt: "Peine del Viento, San Sebastián"
+- src: "/images/actividades/san-sebastian/miramar/miramar-w02.webp"
+  alt: "Palacio de Miramar, San Sebastián"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

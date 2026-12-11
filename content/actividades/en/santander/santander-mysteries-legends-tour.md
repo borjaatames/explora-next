@@ -57,6 +57,25 @@ keywords:
 - "santander mystery tour"
 imagen: "/images/actividades/santander/catedral/catedral-santander-interior.webp"
 imagenAlt: "Interior of Santander Cathedral"
+galeria:
+- src: "/images/actividades/santander/pereda/pereda-w01.webp"
+  alt: "Paseo de Pereda, Santander"
+- src: "/images/actividades/santander/botin/botin-w00.webp"
+  alt: "Centro Botín, Santander"
+- src: "/images/actividades/santander/catedral/catedral-w00.webp"
+  alt: "Santander Cathedral"
+- src: "/images/actividades/santander/mercado/mercado-w00.webp"
+  alt: "Esperanza Market, Santander"
+- src: "/images/actividades/santander/puertochico/puertochico-w00.webp"
+  alt: "Puertochico, Santander"
+- src: "/images/actividades/santander/magdalena/magdalena-w06.webp"
+  alt: "Magdalena Palace, Santander"
+- src: "/images/actividades/santander/sardinero/sardinero-w00.webp"
+  alt: "El Sardinero beach, Santander"
+- src: "/images/actividades/santander/bahia/bahia-pe-36884610.webp"
+  alt: "Bay of Santander"
+- src: "/images/actividades/santander/pereda/pereda-w00.webp"
+  alt: "Paseo de Pereda, Santander"
 ratingProveedor: 5.0
 numeroOpiniones: 6
 atraccionesRelacionadas:

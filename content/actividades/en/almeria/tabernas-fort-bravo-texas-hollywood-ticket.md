@@ -61,6 +61,22 @@ imagenAlt: "Street in Fort Bravo"
 galeria:
 - src: "/images/actividades/almeria/desierto-de-tabernas/fort-bravo-mision.webp"
   alt: "Mission and houses at Fort Bravo"
+- src: "/images/actividades/almeria/fort-bravo/fort-bravo-w50.webp"
+  alt: "Fort Bravo, Tabernas Desert"
+- src: "/images/actividades/almeria/tabernas/tabernas-w05.webp"
+  alt: "Tabernas Desert"
+- src: "/images/actividades/almeria/fort-bravo/fort-bravo-w51.webp"
+  alt: "Fort Bravo, Tabernas Desert"
+- src: "/images/actividades/almeria/tabernas/tabernas-w01.webp"
+  alt: "Tabernas Desert"
+- src: "/images/actividades/almeria/fort-bravo/fort-bravo-w52.webp"
+  alt: "Fort Bravo, Tabernas Desert"
+- src: "/images/actividades/almeria/tabernas/tabernas-w02.webp"
+  alt: "Tabernas Desert"
+- src: "/images/actividades/almeria/fort-bravo/fort-bravo-w53.webp"
+  alt: "Fort Bravo, Tabernas Desert"
+- src: "/images/actividades/almeria/tabernas/tabernas-w11.webp"
+  alt: "Tabernas Desert"
 ratingProveedor: 4.3
 numeroOpiniones: 97
 atraccionesRelacionadas:

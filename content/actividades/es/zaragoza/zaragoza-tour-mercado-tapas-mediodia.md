@@ -61,6 +61,20 @@ imagenAlt: "Mercado Central de Zaragoza"
 galeria:
 - src: "/images/actividades/zaragoza/mercado-central/mercado-central-2.webp"
   alt: "Fachada del Mercado Central"
+- src: "/images/actividades/zaragoza/tapas/tapas-w05.webp"
+  alt: "Tapas en Zaragoza"
+- src: "/images/actividades/zaragoza/el-tubo/el-tubo-w02.webp"
+  alt: "El Tubo, Zaragoza"
+- src: "/images/actividades/zaragoza/murallas/murallas-w03.webp"
+  alt: "Murallas romanas de Zaragoza"
+- src: "/images/actividades/zaragoza/mercado-central/mercado-central-w06.webp"
+  alt: "Mercado Central de Zaragoza"
+- src: "/images/actividades/zaragoza/tapas/tapas-pe-24596510.webp"
+  alt: "Tapas en Zaragoza"
+- src: "/images/actividades/zaragoza/el-tubo/el-tubo-w00.webp"
+  alt: "El Tubo, Zaragoza"
+- src: "/images/actividades/zaragoza/murallas/murallas-w07.webp"
+  alt: "Murallas romanas de Zaragoza"
 ratingProveedor: 5.0
 numeroOpiniones: 9
 atraccionesRelacionadas:

@@ -62,6 +62,20 @@ imagenAlt: "Patio de Santa Isabel en el Palacio de la Aljafería"
 galeria:
 - src: "/images/actividades/zaragoza/aljaferia/aljaferia-patio-jardin.webp"
   alt: "Arcos y jardín del patio de la Aljafería"
+- src: "/images/actividades/zaragoza/aljaferia/aljaferia-w04.webp"
+  alt: "Palacio de la Aljafería, Zaragoza"
+- src: "/images/actividades/zaragoza/aljaferia/aljaferia-w00.webp"
+  alt: "Palacio de la Aljafería, Zaragoza"
+- src: "/images/actividades/zaragoza/aljaferia-interior/aljaferia-interior-w03.webp"
+  alt: "Patio de Santa Isabel, Aljafería"
+- src: "/images/actividades/zaragoza/aljaferia/aljaferia-w07.webp"
+  alt: "Palacio de la Aljafería, Zaragoza"
+- src: "/images/actividades/zaragoza/aljaferia-interior/aljaferia-interior-w04.webp"
+  alt: "Patio de Santa Isabel, Aljafería"
+- src: "/images/actividades/zaragoza/aljaferia/aljaferia-w06.webp"
+  alt: "Palacio de la Aljafería, Zaragoza"
+- src: "/images/actividades/zaragoza/aljaferia-interior/aljaferia-interior-w09.webp"
+  alt: "Patio de Santa Isabel, Aljafería"
 ratingProveedor: 4.8
 numeroOpiniones: 128
 atraccionesRelacionadas:

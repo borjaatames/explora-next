@@ -64,6 +64,22 @@ imagenAlt: "Parapente au-dessus de Saint-Sébastien"
 galeria:
 - src: "/images/actividades/san-sebastian/parapente/parapente-sagrado-corazon.webp"
   alt: "Parapente près du Sacré-Cœur du mont Urgull"
+- src: "/images/actividades/san-sebastian/parapente/parapente-pi-4397807.webp"
+  alt: "Vol en parapente biplace au-dessus de la côte"
+- src: "/images/actividades/san-sebastian/orio/orio-w00.webp"
+  alt: "Orio, Gipuzkoa"
+- src: "/images/actividades/san-sebastian/zarautz/zarautz-w09.webp"
+  alt: "Zarautz"
+- src: "/images/actividades/san-sebastian/parapente/parapente-pi-7062932.webp"
+  alt: "Vol en parapente biplace au-dessus de la côte"
+- src: "/images/actividades/san-sebastian/orio/orio-w03.webp"
+  alt: "Orio, Gipuzkoa"
+- src: "/images/actividades/san-sebastian/zarautz/zarautz-w07.webp"
+  alt: "Zarautz"
+- src: "/images/actividades/san-sebastian/parapente/parapente-pi-3701016.webp"
+  alt: "Vol en parapente biplace au-dessus de la côte"
+- src: "/images/actividades/san-sebastian/orio/orio-w05.webp"
+  alt: "Orio, Gipuzkoa"
 ratingProveedor: 4.7
 numeroOpiniones: 7
 atraccionesRelacionadas:

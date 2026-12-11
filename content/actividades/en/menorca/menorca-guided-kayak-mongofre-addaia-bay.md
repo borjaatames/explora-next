@@ -61,6 +61,25 @@ keywords:
 - "kayak addaia menorca"
 imagen: "/images/actividades/menorca/addaia/platja-de-mongofre.webp"
 imagenAlt: "Mongofre beach"
+galeria:
+- src: "/images/actividades/menorca/addaia/addaia-w01.webp"
+  alt: "Addaia"
+- src: "/images/actividades/menorca/kayak/kayak-pe-23944770.webp"
+  alt: "Sea kayaking"
+- src: "/images/actividades/menorca/favaritx/favaritx-w02.webp"
+  alt: "Favàritx lighthouse"
+- src: "/images/actividades/menorca/addaia/addaia-w03.webp"
+  alt: "Addaia"
+- src: "/images/actividades/menorca/kayak/kayak-pe-39384026.webp"
+  alt: "Sea kayaking"
+- src: "/images/actividades/menorca/favaritx/favaritx-w00.webp"
+  alt: "Favàritx lighthouse"
+- src: "/images/actividades/menorca/addaia/addaia-w08.webp"
+  alt: "Addaia"
+- src: "/images/actividades/menorca/kayak/kayak-pe-14622038.webp"
+  alt: "Sea kayaking"
+- src: "/images/actividades/menorca/favaritx/favaritx-w01.webp"
+  alt: "Favàritx lighthouse"
 ratingProveedor: 5.0
 numeroOpiniones: 2
 atraccionesRelacionadas:

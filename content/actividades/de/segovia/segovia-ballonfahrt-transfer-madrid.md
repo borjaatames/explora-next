@@ -64,6 +64,22 @@ imagenAlt: "Heißluftballon"
 galeria:
 - src: "/images/actividades/segovia/globo/globo-inflando.webp"
   alt: "Ballon beim Aufrüsten"
+- src: "/images/actividades/segovia/globo/globo-pe-22725860.webp"
+  alt: "Heißluftballon über Segovia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w00.webp"
+  alt: "Blick auf Segovia"
+- src: "/images/actividades/segovia/globo/globo-pi-6786313.webp"
+  alt: "Heißluftballon über Segovia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w01.webp"
+  alt: "Blick auf Segovia"
+- src: "/images/actividades/segovia/globo/globo-pi-6786315.webp"
+  alt: "Heißluftballon über Segovia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w04.webp"
+  alt: "Blick auf Segovia"
+- src: "/images/actividades/segovia/globo/globo-pi-6786317.webp"
+  alt: "Heißluftballon über Segovia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w10.webp"
+  alt: "Blick auf Segovia"
 ratingProveedor: 4.9
 numeroOpiniones: 64
 atraccionesRelacionadas:

@@ -66,6 +66,20 @@ imagenAlt: "Paysage du désert de Tabernas"
 galeria:
 - src: "/images/actividades/almeria/tabernas/tabernas-ramblas.webp"
   alt: "Ravines et lits asséchés du désert de Tabernas"
+- src: "/images/actividades/almeria/tabernas/tabernas-w05.webp"
+  alt: "Désert de Tabernas"
+- src: "/images/actividades/almeria/fort-bravo/fort-bravo-w50.webp"
+  alt: "Fort Bravo, desierto de Tabernas"
+- src: "/images/actividades/almeria/fort-bravo/fort-bravo-w51.webp"
+  alt: "Fort Bravo, desierto de Tabernas"
+- src: "/images/actividades/almeria/tabernas/tabernas-w02.webp"
+  alt: "Désert de Tabernas"
+- src: "/images/actividades/almeria/fort-bravo/fort-bravo-w52.webp"
+  alt: "Fort Bravo, desierto de Tabernas"
+- src: "/images/actividades/almeria/tabernas/tabernas-w11.webp"
+  alt: "Désert de Tabernas"
+- src: "/images/actividades/almeria/fort-bravo/fort-bravo-w53.webp"
+  alt: "Fort Bravo, desierto de Tabernas"
 ratingProveedor: 4.9
 numeroOpiniones: 1650
 atraccionesRelacionadas:

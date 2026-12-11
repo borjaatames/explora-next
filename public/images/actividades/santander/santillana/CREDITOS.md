@@ -3,3 +3,13 @@
 - santillana-del-mar.webp — "Santillana del Mar nucleo.jpg", Luis Fermín TURIEL PEREDO, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
 - plaza-mayor-santillana.webp — "Plaza Mayor, Santillana del Mar.jpg", Cosal, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
 - santillana-calle.webp — "S00 177e Santillana del Mar, Plaza mayor.jpg", Falk2, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- santillana-w00.webp — "Colegiata Santa Juliana, Santillana del Mar, Cantabria, España14.jpg", Diego Delso, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- santillana-w06.webp — "Plaza de Santillana del Mar.jpg", Nurfermi, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- santillana-w08.webp — "Santillana del Mar. Plaza de Ramón y Pelayo.jpg", José Luis Filpo Cabana, CC BY 3.0, Wikimedia Commons (recorte 1600×1200).
+- santillana-w07.webp — "Santillana del Mar - Colegiata de Santa Juliana, claustro 02.jpg", Zarateman, CC0, Wikimedia Commons (recorte 1600×1200).
+- santillana-w03.webp — "Santillana del Mar - 015 (40448804854).jpg", Luis Rogelio HM, CC BY-SA 2.0, Wikimedia Commons (recorte 1600×1200).
+- santillana-w11.webp — "Santillana del Mar - Museo Jesús Otero 4.jpg", Zarateman, CC0, Wikimedia Commons (recorte 1600×1200).
+- santillana-w02.webp — "Fuente, Calle del Río (Santillana del Mar).jpg", Jl FilpoC, CC BY 4.0, Wikimedia Commons (recorte 1600×1200).
+- santillana-pe-34100359.webp — Pexels, foto 34100359 de ?, ,  (recorte 1600×1200).
+- santillana-pi-2663317.webp — Pixabay, foto 2663317 de ?, ,  (recorte 1600×1200).
+- santillana-pe-38149941.webp — Pexels, foto 38149941 de ?, ,  (recorte 1600×1200).

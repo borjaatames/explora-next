@@ -1,0 +1,14 @@
+# Créditos
+- catedrales-w03.webp — "Playa de las catedrales 2018002.jpg", Anual, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- catedrales-w00.webp — "Playa de las Catedrales, Lugo 1.jpg", Forrest Roche, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- catedrales-w05.webp — "Playa De Las Catedrales Ribadeo (207427175).jpeg", Andrea, CC BY 3.0, Wikimedia Commons (recorte 1600×1200).
+- catedrales-w08.webp — "Playa de Las Catedrales (30620628845).jpg", wolfgang.mller54 from Niedersachsen /Germany, CC BY 2.0, Wikimedia Commons (recorte 1600×1200).
+- catedrales-w07.webp — "Playa de las Catedrales 02.jpg", Carmen Sanz Cabedo, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- catedrales-w04.webp — "Playa de las Catedrales (15714589519).jpg", Frayle from Salamanca, España, Public domain, Wikimedia Commons (recorte 1600×1200).
+- catedrales-w01.webp — "Costa en Playa de las Catedrales.jpg", SusoRedondo, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- catedrales-pe-6566995.webp — Pexels, foto 6566995 de ?, ,  (recorte 1600×1200).
+- catedrales-pe-8004784.webp — Pexels, foto 8004784 de ?, ,  (recorte 1600×1200).
+- catedrales-pe-6588238.webp — Pexels, foto 6588238 de ?, ,  (recorte 1600×1200).
+- catedrales-pi-1796073.webp — Pixabay, foto 1796073 de ?, ,  (recorte 1600×1200).
+- catedrales-pi-2716218.webp — Pixabay, foto 2716218 de ?, ,  (recorte 1600×1200).
+- catedrales-pe-13683723.webp — Pexels, foto 13683723 de ?, ,  (recorte 1600×1200).

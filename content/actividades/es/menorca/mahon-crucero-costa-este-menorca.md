@@ -67,6 +67,22 @@ imagenAlt: "Cala Mesquida en Menorca"
 galeria:
 - src: "/images/actividades/menorca/costa-este/binibeca.webp"
   alt: "Torre de defensa de Cala Mesquida"
+- src: "/images/actividades/menorca/mesquida/mesquida-w07.webp"
+  alt: "Sa Mesquida"
+- src: "/images/actividades/menorca/es-grau/es-grau-w03.webp"
+  alt: "Es Grau"
+- src: "/images/actividades/menorca/illa-colom/illa-colom-w00.webp"
+  alt: "Illa d'en Colom"
+- src: "/images/actividades/menorca/favaritx/favaritx-w02.webp"
+  alt: "Faro de Favàritx"
+- src: "/images/actividades/menorca/la-mola/la-mola-w10.webp"
+  alt: "Fortaleza de La Mola, Mahón"
+- src: "/images/actividades/menorca/mesquida/mesquida-w08.webp"
+  alt: "Sa Mesquida"
+- src: "/images/actividades/menorca/es-grau/es-grau-w01.webp"
+  alt: "Es Grau"
+- src: "/images/actividades/menorca/illa-colom/illa-colom-w02.webp"
+  alt: "Illa d'en Colom"
 ratingProveedor: 4.1
 numeroOpiniones: 80
 atraccionesRelacionadas:

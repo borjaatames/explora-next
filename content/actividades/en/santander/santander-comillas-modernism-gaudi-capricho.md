@@ -57,6 +57,25 @@ keywords:
 - "gaudi capricho tour"
 imagen: "/images/actividades/santander/comillas/universidad-pontificia.webp"
 imagenAlt: "Former Pontifical University of Comillas"
+galeria:
+- src: "/images/actividades/santander/capricho/capricho-w01.webp"
+  alt: "Gaudí's El Capricho, Comillas"
+- src: "/images/actividades/santander/comillas/comillas-w01.webp"
+  alt: "Comillas"
+- src: "/images/actividades/santander/capricho/capricho-w08.webp"
+  alt: "Gaudí's El Capricho, Comillas"
+- src: "/images/actividades/santander/comillas/comillas-w00.webp"
+  alt: "Comillas"
+- src: "/images/actividades/santander/capricho/capricho-w09.webp"
+  alt: "Gaudí's El Capricho, Comillas"
+- src: "/images/actividades/santander/comillas/comillas-pe-33360267.webp"
+  alt: "Comillas"
+- src: "/images/actividades/santander/capricho/capricho-w03.webp"
+  alt: "Gaudí's El Capricho, Comillas"
+- src: "/images/actividades/santander/comillas/capricho-de-gaudi-hortensias.webp"
+  alt: "Gaudí's El Capricho among hydrangeas"
+- src: "/images/actividades/santander/capricho/capricho-w05.webp"
+  alt: "Gaudí's El Capricho, Comillas"
 ratingProveedor: 4.7
 numeroOpiniones: 30
 atraccionesRelacionadas:

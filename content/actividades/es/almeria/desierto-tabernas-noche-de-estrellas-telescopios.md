@@ -57,6 +57,25 @@ keywords:
 - "noche de estrellas desierto"
 imagen: "/images/actividades/almeria/tabernas/castillo-tabernas-atardecer.webp"
 imagenAlt: "Castillo de Tabernas al atardecer"
+galeria:
+- src: "/images/actividades/almeria/tabernas/tabernas-w05.webp"
+  alt: "Desierto de Tabernas"
+- src: "/images/actividades/almeria/tabernas/tabernas-w01.webp"
+  alt: "Desierto de Tabernas"
+- src: "/images/actividades/almeria/tabernas/tabernas-w02.webp"
+  alt: "Desierto de Tabernas"
+- src: "/images/actividades/almeria/tabernas/tabernas-w11.webp"
+  alt: "Desierto de Tabernas"
+- src: "/images/actividades/almeria/tabernas/tabernas-w03.webp"
+  alt: "Desierto de Tabernas"
+- src: "/images/actividades/almeria/tabernas/tabernas-w09.webp"
+  alt: "Desierto de Tabernas"
+- src: "/images/actividades/almeria/tabernas/tabernas-pe-29345092.webp"
+  alt: "Desierto de Tabernas"
+- src: "/images/actividades/almeria/tabernas/tabernas-pe-14776702.webp"
+  alt: "Desierto de Tabernas"
+- src: "/images/actividades/almeria/tabernas/desierto-tabernas.webp"
+  alt: "Paisaje del desierto de Tabernas"
 ratingProveedor: 5.0
 numeroOpiniones: 115
 atraccionesRelacionadas:

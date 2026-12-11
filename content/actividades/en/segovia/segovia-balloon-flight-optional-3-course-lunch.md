@@ -64,6 +64,22 @@ imagenAlt: "Silhouette of a hot-air balloon in low sun"
 galeria:
 - src: "/images/actividades/segovia/globo/grabado-globo-alcazar.webp"
   alt: "Engraving of the first military balloon flight at the Alcázar"
+- src: "/images/actividades/segovia/globo/globo-pe-22725860.webp"
+  alt: "Hot-air balloon over Segovia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w00.webp"
+  alt: "View of Segovia"
+- src: "/images/actividades/segovia/globo/globo-pi-6786313.webp"
+  alt: "Hot-air balloon over Segovia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w01.webp"
+  alt: "View of Segovia"
+- src: "/images/actividades/segovia/globo/globo-pi-6786315.webp"
+  alt: "Hot-air balloon over Segovia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w04.webp"
+  alt: "View of Segovia"
+- src: "/images/actividades/segovia/globo/globo-pi-6786317.webp"
+  alt: "Hot-air balloon over Segovia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w10.webp"
+  alt: "View of Segovia"
 ratingProveedor: 5.0
 numeroOpiniones: 17
 atraccionesRelacionadas:

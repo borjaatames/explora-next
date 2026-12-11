@@ -71,6 +71,16 @@ galeria:
   alt: "Tapas in a bar in Almería (4)"
 - src: "https://imgcdn.bokun.tools/8e8d0ada-d802-455a-9baf-889f68f66bf7.jpeg"
   alt: "Tapas in a bar in Almería (5)"
+- src: "/images/actividades/almeria/tapas/tapas-w03.webp"
+  alt: "Tapas in Almería"
+- src: "/images/actividades/almeria/ciudad/ciudad-pe-19096440.webp"
+  alt: "Almería"
+- src: "/images/actividades/almeria/catedral/catedral-w02.webp"
+  alt: "Almería Cathedral"
+- src: "/images/actividades/almeria/cable-ingles/cable-ingles-w00.webp"
+  alt: "Cable Inglés, Almería"
+- src: "/images/actividades/almeria/tapas/tapas-w02.webp"
+  alt: "Tapas in Almería"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

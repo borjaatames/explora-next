@@ -86,6 +86,14 @@ galeria:
   alt: "The Old Town of San Sebastián (5)"
 - src: "https://imgcdn.bokun.tools/ebcd0b92-0cb2-446d-b066-03a8aac2b3b9.jpg"
   alt: "The Old Town of San Sebastián (6)"
+- src: "/images/actividades/san-sebastian/la-concha/la-concha-w00.webp"
+  alt: "La Concha beach, San Sebastián"
+- src: "/images/actividades/san-sebastian/ayuntamiento/ayuntamiento-w00.webp"
+  alt: "San Sebastián City Hall"
+- src: "/images/actividades/san-sebastian/parte-vieja/parte-vieja-w00.webp"
+  alt: "San Sebastián Old Town"
+- src: "/images/actividades/san-sebastian/plaza-constitucion/plaza-constitucion-w00.webp"
+  alt: "Plaza de la Constitución, San Sebastián"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

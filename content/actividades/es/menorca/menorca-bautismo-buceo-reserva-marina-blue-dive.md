@@ -60,6 +60,25 @@ keywords:
 - "buceo addaia"
 imagen: "/images/actividades/menorca/reserva-marina/buceador.webp"
 imagenAlt: "Buceador bajo el agua"
+galeria:
+- src: "/images/actividades/menorca/snorkel/snorkel-pe-2404370.webp"
+  alt: "Esnórquel en aguas transparentes"
+- src: "/images/actividades/menorca/cavalleria/cavalleria-w00.webp"
+  alt: "Cap de Cavalleria"
+- src: "/images/actividades/menorca/fornells/fornells-w00.webp"
+  alt: "Fornells"
+- src: "/images/actividades/menorca/snorkel/snorkel-pe-34653884.webp"
+  alt: "Esnórquel en aguas transparentes"
+- src: "/images/actividades/menorca/cavalleria/cavalleria-w02.webp"
+  alt: "Cap de Cavalleria"
+- src: "/images/actividades/menorca/fornells/fornells-w06.webp"
+  alt: "Fornells"
+- src: "/images/actividades/menorca/snorkel/snorkel-pe-34653890.webp"
+  alt: "Esnórquel en aguas transparentes"
+- src: "/images/actividades/menorca/cavalleria/cavalleria-w07.webp"
+  alt: "Cap de Cavalleria"
+- src: "/images/actividades/menorca/fornells/fornells-w01.webp"
+  alt: "Fornells"
 ratingProveedor: 4.7
 numeroOpiniones: 317
 atraccionesRelacionadas:

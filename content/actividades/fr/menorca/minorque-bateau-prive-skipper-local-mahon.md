@@ -65,6 +65,20 @@ imagenAlt: "Voiliers au mouillage à Cales Coves"
 galeria:
 - src: "/images/actividades/menorca/cales-coves/cales-coves.webp"
   alt: "Cales Coves, Minorque"
+- src: "/images/actividades/menorca/cales-coves/cales-coves-w02.webp"
+  alt: "Cales Coves"
+- src: "/images/actividades/menorca/mahon-puerto/mahon-puerto-w08.webp"
+  alt: "Port de Mahón"
+- src: "/images/actividades/menorca/binibeca/binibeca-w00.webp"
+  alt: "Binibeca Vell"
+- src: "/images/actividades/menorca/es-castell/es-castell-w00.webp"
+  alt: "Es Castell (Cales Fonts)"
+- src: "/images/actividades/menorca/barco/barco-pe-12256501.webp"
+  alt: "Bateaux sur la côte de Minorque"
+- src: "/images/actividades/menorca/mahon-puerto/mahon-puerto-w03.webp"
+  alt: "Port de Mahón"
+- src: "/images/actividades/menorca/binibeca/binibeca-w01.webp"
+  alt: "Binibeca Vell"
 ratingProveedor: 5.0
 numeroOpiniones: 3
 atraccionesRelacionadas:

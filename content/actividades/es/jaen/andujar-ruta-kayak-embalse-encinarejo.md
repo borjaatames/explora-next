@@ -63,6 +63,16 @@ imagenAlt: "Embalse del Encinarejo"
 galeria:
 - src: "/images/actividades/jaen/encinarejo/encinarejo-valle.webp"
   alt: "Valle del Jándula y el embalse del Encinarejo"
+- src: "/images/actividades/jaen/andujar/andujar-w00.webp"
+  alt: "Sierra de Andújar"
+- src: "/images/actividades/jaen/andujar/andujar-w06.webp"
+  alt: "Sierra de Andújar"
+- src: "/images/actividades/jaen/andujar/andujar-w02.webp"
+  alt: "Sierra de Andújar"
+- src: "/images/actividades/jaen/andujar/andujar-w07.webp"
+  alt: "Sierra de Andújar"
+- src: "/images/actividades/jaen/andujar/andujar-w09.webp"
+  alt: "Sierra de Andújar"
 atraccionesRelacionadas:
 - "encinarejo"
 publicada: true

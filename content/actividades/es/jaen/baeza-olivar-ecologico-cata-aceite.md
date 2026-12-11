@@ -60,6 +60,22 @@ imagenAlt: "Olivar ecológico centenario"
 galeria:
 - src: "/images/actividades/jaen/olivar/olivar-816183-2.webp"
   alt: "Olivos centenarios"
+- src: "/images/actividades/jaen/olivar/olivar-pe-29749216.webp"
+  alt: "Olivar de Jaén"
+- src: "/images/actividades/jaen/almazara/almazara-pi-3803133.webp"
+  alt: "Almazara de aceite de oliva"
+- src: "/images/actividades/jaen/aceite/aceite-pi-2657696.webp"
+  alt: "Aceite de oliva virgen extra"
+- src: "/images/actividades/jaen/baeza-populo/baeza-populo-w01.webp"
+  alt: "Plaza del Pópulo, Baeza"
+- src: "/images/actividades/jaen/aceituna/aceituna-w01.webp"
+  alt: "Recogida de la aceituna"
+- src: "/images/actividades/jaen/olivar/olivar-pi-4082872.webp"
+  alt: "Olivar de Jaén"
+- src: "/images/actividades/jaen/almazara/almazara-pe-15565294.webp"
+  alt: "Almazara de aceite de oliva"
+- src: "/images/actividades/jaen/aceite/aceite-pi-1596417.webp"
+  alt: "Aceite de oliva virgen extra"
 ratingProveedor: 4.6
 numeroOpiniones: 8
 atraccionesRelacionadas:

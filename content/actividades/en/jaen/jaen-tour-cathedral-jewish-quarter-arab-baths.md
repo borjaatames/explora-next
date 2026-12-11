@@ -62,6 +62,20 @@ imagenAlt: "Vaulted hall of the Arab Baths in Jaén"
 galeria:
 - src: "/images/actividades/jaen/banos-arabes/banos-arabes-jaen-columnas.webp"
   alt: "Columns and arches of the Arab Baths"
+- src: "/images/actividades/jaen/catedral/catedral-w09.webp"
+  alt: "Jaén Cathedral"
+- src: "/images/actividades/jaen/catedral-interior/catedral-interior-w01.webp"
+  alt: "Inside Jaén Cathedral"
+- src: "/images/actividades/jaen/castillo/castillo-w00.webp"
+  alt: "Santa Catalina Castle, Jaén"
+- src: "/images/actividades/jaen/catedral/catedral-w08.webp"
+  alt: "Jaén Cathedral"
+- src: "/images/actividades/jaen/banos-arabes/banos-arabes-w02.webp"
+  alt: "Arab baths of Jaén"
+- src: "/images/actividades/jaen/catedral-interior/catedral-interior-w07.webp"
+  alt: "Inside Jaén Cathedral"
+- src: "/images/actividades/jaen/castillo/castillo-w02.webp"
+  alt: "Santa Catalina Castle, Jaén"
 ratingProveedor: 4.9
 numeroOpiniones: 282
 atraccionesRelacionadas:

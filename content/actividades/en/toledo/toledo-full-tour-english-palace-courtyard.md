@@ -57,6 +57,22 @@ imagenAlt: "Courtyard of the Casa del Diamantista in Toledo"
 galeria:
 - src: "/images/actividades/toledo/patios/patio-casa-del-greco.webp"
   alt: "Courtyard of El Greco's House"
+- src: "/images/actividades/toledo/catedral/catedral-pe-39574818.webp"
+  alt: "Toledo Cathedral"
+- src: "/images/actividades/toledo/zocodover/zocodover-w00.webp"
+  alt: "Plaza de Zocodover, Toledo"
+- src: "/images/actividades/toledo/juderia/calle-samuel-levi.webp"
+  alt: "Calle Samuel Leví in Toledo's Jewish quarter"
+- src: "/images/actividades/toledo/san-juan-de-los-reyes/artesonado.webp"
+  alt: "Coffered ceiling in San Juan de los Reyes"
+- src: "/images/actividades/toledo/santo-tome/santo-tome-w02.webp"
+  alt: "Church of Santo Tomé, Toledo"
+- src: "/images/actividades/toledo/san-martin/puente-san-martin-reflejo.webp"
+  alt: "San Martín bridge reflected in the Tagus"
+- src: "/images/actividades/toledo/panoramica/panoramica-pe-11829276.webp"
+  alt: "View of Toledo and the Tagus"
+- src: "/images/actividades/toledo/catedral/catedral-pe-37389626.webp"
+  alt: "Toledo Cathedral"
 ratingProveedor: 4.6
 numeroOpiniones: 181
 atraccionesRelacionadas:

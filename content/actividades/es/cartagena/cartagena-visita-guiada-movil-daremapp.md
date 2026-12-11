@@ -79,6 +79,14 @@ galeria:
   alt: "Cartagena, parada de la visita con el móvil (5)"
 - src: "https://imgcdn.bokun.tools/f39fcb31-62cc-4e20-ba9d-695570f12326.jpg"
   alt: "Cartagena, parada de la visita con el móvil (6)"
+- src: "/images/actividades/cartagena/teatro/teatro-w02.webp"
+  alt: "Teatro romano de Cartagena"
+- src: "/images/actividades/cartagena/ciudad/ciudad-pe-12313589.webp"
+  alt: "Teatro romano de Cartagena"
+- src: "/images/actividades/cartagena/teatro/teatro-w05.webp"
+  alt: "Teatro romano de Cartagena"
+- src: "/images/actividades/cartagena/ciudad/ciudad-pe-15055503.webp"
+  alt: "Teatro romano de Cartagena"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

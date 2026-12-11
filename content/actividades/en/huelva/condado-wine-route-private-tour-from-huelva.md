@@ -69,6 +69,20 @@ galeria:
   alt: "Vineyards in El Condado (2)"
 - src: "https://imgcdn.bokun.tools/51bc5e74-2494-49a2-b1b6-e401654f4938.jpeg"
   alt: "Vineyards in El Condado (3)"
+- src: "/images/actividades/huelva/niebla/niebla-w05.webp"
+  alt: "Walls of Niebla"
+- src: "/images/actividades/logrono/cata/cata-pe-31011781.webp"
+  alt: "Wine tasting"
+- src: "/images/actividades/huelva/niebla/niebla-w00.webp"
+  alt: "Walls of Niebla"
+- src: "/images/actividades/logrono/cata/cata-pi-1952051.webp"
+  alt: "Wine tasting"
+- src: "/images/actividades/huelva/niebla/niebla-w04.webp"
+  alt: "Walls of Niebla"
+- src: "/images/actividades/logrono/cata/cata-pe-8775200.webp"
+  alt: "Wine tasting"
+- src: "/images/actividades/huelva/niebla/niebla-w02.webp"
+  alt: "Walls of Niebla"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

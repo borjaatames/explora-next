@@ -60,6 +60,25 @@ keywords:
 - "wüste tabernas pferd"
 imagen: "/images/actividades/almeria/tabernas/rambla-tabernas.webp"
 imagenAlt: "Trockental in der Wüste von Tabernas"
+galeria:
+- src: "/images/actividades/almeria/caballo-desierto/caballo-desierto-pe-18353700.webp"
+  alt: "Ausritt in der Wüste"
+- src: "/images/actividades/almeria/tabernas/tabernas-w05.webp"
+  alt: "Wüste von Tabernas"
+- src: "/images/actividades/almeria/fort-bravo/fort-bravo-w50.webp"
+  alt: "Fort Bravo, desierto de Tabernas"
+- src: "/images/actividades/almeria/caballo-desierto/caballo-desierto-pe-29796555.webp"
+  alt: "Ausritt in der Wüste"
+- src: "/images/actividades/almeria/tabernas/tabernas-w01.webp"
+  alt: "Wüste von Tabernas"
+- src: "/images/actividades/almeria/fort-bravo/fort-bravo-w51.webp"
+  alt: "Fort Bravo, desierto de Tabernas"
+- src: "/images/actividades/almeria/caballo-desierto/caballo-desierto-pe-17304109.webp"
+  alt: "Ausritt in der Wüste"
+- src: "/images/actividades/almeria/tabernas/tabernas-w02.webp"
+  alt: "Wüste von Tabernas"
+- src: "/images/actividades/almeria/fort-bravo/fort-bravo-w52.webp"
+  alt: "Fort Bravo, desierto de Tabernas"
 ratingProveedor: 4.9
 numeroOpiniones: 504
 atraccionesRelacionadas:

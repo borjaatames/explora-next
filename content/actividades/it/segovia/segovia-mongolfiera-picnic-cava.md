@@ -62,6 +62,25 @@ keywords:
 - "eolofly segovia"
 imagen: "/images/actividades/segovia/globo/globo-sobre-segovia.webp"
 imagenAlt: "Mongolfiera su Segovia"
+galeria:
+- src: "/images/actividades/segovia/globo/globo-pe-22725860.webp"
+  alt: "Mongolfiera sopra Segovia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w00.webp"
+  alt: "Vista di Segovia"
+- src: "/images/actividades/segovia/globo/globo-pi-6786313.webp"
+  alt: "Mongolfiera sopra Segovia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w01.webp"
+  alt: "Vista di Segovia"
+- src: "/images/actividades/segovia/globo/globo-pi-6786315.webp"
+  alt: "Mongolfiera sopra Segovia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w04.webp"
+  alt: "Vista di Segovia"
+- src: "/images/actividades/segovia/globo/globo-pi-6786317.webp"
+  alt: "Mongolfiera sopra Segovia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w10.webp"
+  alt: "Vista di Segovia"
+- src: "/images/actividades/segovia/globo/globo-pi-6786321.webp"
+  alt: "Mongolfiera sopra Segovia"
 ratingProveedor: 4.8
 numeroOpiniones: 19
 atraccionesRelacionadas:

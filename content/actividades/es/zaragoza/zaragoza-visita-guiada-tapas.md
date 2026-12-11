@@ -57,6 +57,23 @@ keywords:
 - "tapas típicas zaragoza"
 imagen: "/images/actividades/zaragoza/tapas/tapas-variadas.webp"
 imagenAlt: "Tapas variadas en una barra"
+galeria:
+- src: "/images/actividades/zaragoza/el-tubo/el-tubo-w02.webp"
+  alt: "El Tubo, Zaragoza"
+- src: "/images/actividades/zaragoza/calle-alfonso/calle-alfonso-w01.webp"
+  alt: "Calle Alfonso I, Zaragoza"
+- src: "/images/actividades/zaragoza/plaza-pilar/plaza-pilar-w09.webp"
+  alt: "Plaza del Pilar, Zaragoza"
+- src: "/images/actividades/zaragoza/pilar/pilar-w02.webp"
+  alt: "Basílica del Pilar, Zaragoza"
+- src: "/images/actividades/zaragoza/tapas/tapas-pe-24596510.webp"
+  alt: "Tapas en Zaragoza"
+- src: "/images/actividades/zaragoza/el-tubo/el-tubo-w00.webp"
+  alt: "El Tubo, Zaragoza"
+- src: "/images/actividades/zaragoza/calle-alfonso/calle-alfonso-w06.webp"
+  alt: "Calle Alfonso I, Zaragoza"
+- src: "/images/actividades/zaragoza/plaza-pilar/plaza-pilar-w03.webp"
+  alt: "Plaza del Pilar, Zaragoza"
 ratingProveedor: 5.0
 numeroOpiniones: 7
 atraccionesRelacionadas:

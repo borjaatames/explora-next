@@ -1,0 +1,12 @@
+# Créditos
+- castillo-w00.webp — "Castillo de Jaén III.JPG", Pepepitos, Public domain, Wikimedia Commons (recorte 1600×1200).
+- castillo-w02.webp — "Jaén - Castillo de Santa Catalina 24.jpg", Zarateman, CC0, Wikimedia Commons (recorte 1600×1200).
+- castillo-w06.webp — "Jaén - Castillo de Santa Catalina 28.jpg", Zarateman, CC0, Wikimedia Commons (recorte 1600×1200).
+- castillo-w05.webp — "Jaén - Castillo de Santa Catalina 33.jpg", Zarateman, CC0, Wikimedia Commons (recorte 1600×1200).
+- castillo-w07.webp — "Jaén - Castillo de Santa Catalina 16.jpg", Zarateman, CC0, Wikimedia Commons (recorte 1600×1200).
+- castillo-w01.webp — "Jaén - Castillo de Santa Catalina 34.jpg", Zarateman, CC0, Wikimedia Commons (recorte 1600×1200).
+- castillo-pe-35340104.webp — Pexels, foto 35340104 de ?, ,  (recorte 1600×1200).
+- castillo-pe-35403218.webp — Pexels, foto 35403218 de ?, ,  (recorte 1600×1200).
+- castillo-pe-35403215.webp — Pexels, foto 35403215 de ?, ,  (recorte 1600×1200).
+- castillo-pe-35340111.webp — Pexels, foto 35340111 de ?, ,  (recorte 1600×1200).
+- castillo-pe-38814187.webp — Pexels, foto 38814187 de ?, ,  (recorte 1600×1200).

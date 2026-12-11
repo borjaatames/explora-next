@@ -58,6 +58,22 @@ imagenAlt: "Hake in koskera sauce"
 galeria:
 - src: "/images/actividades/san-sebastian/cocina/revuelto-setas.webp"
   alt: "Scrambled eggs with mushrooms and ham"
+- src: "/images/actividades/san-sebastian/pintxos/pintxos-w02.webp"
+  alt: "Pintxos in San Sebastián"
+- src: "/images/actividades/san-sebastian/sidreria/sidreria-pi-4863277.webp"
+  alt: "Cider barrels"
+- src: "/images/actividades/san-sebastian/parte-vieja/parte-vieja-w00.webp"
+  alt: "San Sebastián Old Town"
+- src: "/images/actividades/san-sebastian/pintxos/pintxos-w04.webp"
+  alt: "Pintxos in San Sebastián"
+- src: "/images/actividades/san-sebastian/sidreria/sidreria-pe-12617483.webp"
+  alt: "Cider barrels"
+- src: "/images/actividades/san-sebastian/parte-vieja/parte-vieja-w01.webp"
+  alt: "San Sebastián Old Town"
+- src: "/images/actividades/san-sebastian/pintxos/pintxos-w09.webp"
+  alt: "Pintxos in San Sebastián"
+- src: "/images/actividades/san-sebastian/sidreria/sidreria-pe-5537785.webp"
+  alt: "Cider barrels"
 ratingProveedor: 4.8
 numeroOpiniones: 144
 atraccionesRelacionadas:

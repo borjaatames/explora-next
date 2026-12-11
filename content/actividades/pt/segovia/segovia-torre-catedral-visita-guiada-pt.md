@@ -65,6 +65,25 @@ keywords:
 - "segóvia vista"
 imagen: "/images/actividades/segovia/catedral/catedral-segovia-trascoro.webp"
 imagenAlt: "Trascoro da Catedral de Segóvia"
+galeria:
+- src: "/images/actividades/segovia/catedral/catedral-w00.webp"
+  alt: "Catedral de Segóvia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w00.webp"
+  alt: "Vista de Segóvia"
+- src: "/images/actividades/segovia/catedral-interior/catedral-interior-w06.webp"
+  alt: "Interior da Catedral de Segóvia"
+- src: "/images/actividades/segovia/plaza-mayor/plaza-mayor-w00.webp"
+  alt: "Plaza Mayor, Segóvia"
+- src: "/images/actividades/segovia/catedral/catedral-w04.webp"
+  alt: "Catedral de Segóvia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w01.webp"
+  alt: "Vista de Segóvia"
+- src: "/images/actividades/segovia/catedral-interior/catedral-interior-w08.webp"
+  alt: "Interior da Catedral de Segóvia"
+- src: "/images/actividades/segovia/plaza-mayor/plaza-mayor-w02.webp"
+  alt: "Plaza Mayor, Segóvia"
+- src: "/images/actividades/segovia/catedral/catedral-w07.webp"
+  alt: "Catedral de Segóvia"
 ratingProveedor: 4.6
 numeroOpiniones: 103
 atraccionesRelacionadas:

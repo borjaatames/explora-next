@@ -63,6 +63,20 @@ imagenAlt: "Clase de surf en la playa"
 galeria:
 - src: "/images/actividades/santander/somo/escuela-surf.webp"
   alt: "Escuela de surf"
+- src: "/images/actividades/santander/surf/surf-pe-38942920.webp"
+  alt: "Clase de surf en la playa"
+- src: "/images/actividades/santander/somo/somo-w00.webp"
+  alt: "Playa de Somo"
+- src: "/images/actividades/santander/surf/surf-pe-6299971.webp"
+  alt: "Clase de surf en la playa"
+- src: "/images/actividades/santander/surf/surf-pe-20265084.webp"
+  alt: "Clase de surf en la playa"
+- src: "/images/actividades/santander/surf/surf-pe-20265080.webp"
+  alt: "Clase de surf en la playa"
+- src: "/images/actividades/santander/surf/surf-pe-6560118.webp"
+  alt: "Clase de surf en la playa"
+- src: "/images/actividades/santander/surf/surf-pi-3473335.webp"
+  alt: "Clase de surf en la playa"
 ratingProveedor: 4.7
 numeroOpiniones: 123
 atraccionesRelacionadas:

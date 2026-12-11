@@ -63,6 +63,25 @@ keywords:
 - "visit segovia cathedral"
 imagen: "/images/actividades/segovia/catedral/catedral-segovia-coro.webp"
 imagenAlt: "Choir of Segovia Cathedral"
+galeria:
+- src: "/images/actividades/segovia/catedral/catedral-w00.webp"
+  alt: "Segovia Cathedral"
+- src: "/images/actividades/segovia/catedral-interior/catedral-interior-w06.webp"
+  alt: "Inside Segovia Cathedral"
+- src: "/images/actividades/segovia/plaza-mayor/plaza-mayor-w00.webp"
+  alt: "Plaza Mayor, Segovia"
+- src: "/images/actividades/segovia/catedral/catedral-w04.webp"
+  alt: "Segovia Cathedral"
+- src: "/images/actividades/segovia/catedral-interior/catedral-interior-w08.webp"
+  alt: "Inside Segovia Cathedral"
+- src: "/images/actividades/segovia/plaza-mayor/plaza-mayor-w02.webp"
+  alt: "Plaza Mayor, Segovia"
+- src: "/images/actividades/segovia/catedral/catedral-w07.webp"
+  alt: "Segovia Cathedral"
+- src: "/images/actividades/segovia/catedral-interior/catedral-interior-w09.webp"
+  alt: "Inside Segovia Cathedral"
+- src: "/images/actividades/segovia/plaza-mayor/plaza-mayor-w04.webp"
+  alt: "Plaza Mayor, Segovia"
 ratingProveedor: 4.7
 numeroOpiniones: 308
 atraccionesRelacionadas:

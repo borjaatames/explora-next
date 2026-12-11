@@ -57,6 +57,25 @@ keywords:
 - "zaragoza wine and tapas"
 imagen: "/images/actividades/zaragoza/zuda/torreon-de-la-zuda.webp"
 imagenAlt: "Torreón de la Zuda in Zaragoza"
+galeria:
+- src: "/images/actividades/zaragoza/tapas/tapas-w05.webp"
+  alt: "Tapas in Zaragoza"
+- src: "/images/actividades/zaragoza/el-tubo/el-tubo-w02.webp"
+  alt: "El Tubo, Zaragoza"
+- src: "/images/actividades/zaragoza/calle-alfonso/calle-alfonso-w01.webp"
+  alt: "Calle Alfonso I, Zaragoza"
+- src: "/images/actividades/zaragoza/plaza-pilar/plaza-pilar-w09.webp"
+  alt: "Plaza del Pilar, Zaragoza"
+- src: "/images/actividades/zaragoza/pilar/pilar-w02.webp"
+  alt: "Basilica of El Pilar, Zaragoza"
+- src: "/images/actividades/zaragoza/tapas/tapas-pe-24596510.webp"
+  alt: "Tapas in Zaragoza"
+- src: "/images/actividades/zaragoza/el-tubo/el-tubo-w00.webp"
+  alt: "El Tubo, Zaragoza"
+- src: "/images/actividades/zaragoza/calle-alfonso/calle-alfonso-w06.webp"
+  alt: "Calle Alfonso I, Zaragoza"
+- src: "/images/actividades/zaragoza/plaza-pilar/plaza-pilar-w03.webp"
+  alt: "Plaza del Pilar, Zaragoza"
 ratingProveedor: 4.9
 numeroOpiniones: 7
 atraccionesRelacionadas:

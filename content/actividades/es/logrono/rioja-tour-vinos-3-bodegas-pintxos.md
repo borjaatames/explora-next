@@ -57,6 +57,25 @@ keywords:
 - "rioja alavesa tour"
 imagen: "/images/actividades/logrono/vino/rioja-alavesa.webp"
 imagenAlt: "Viñedos de Elvillar en otoño"
+galeria:
+- src: "/images/actividades/logrono/vinedos/vinedos-w09.webp"
+  alt: "Viñedos de La Rioja"
+- src: "/images/actividades/logrono/bodega/bodega-pe-14018318.webp"
+  alt: "Barricas en una bodega"
+- src: "/images/actividades/logrono/cata/cata-pe-31011781.webp"
+  alt: "Cata de vinos"
+- src: "/images/actividades/logrono/haro/haro-w03.webp"
+  alt: "Barrio de la Estación, Haro"
+- src: "/images/actividades/logrono/laurel/laurel-w04.webp"
+  alt: "Calle del Laurel, Logroño"
+- src: "/images/actividades/logrono/pinchos/pinchos-pe-24596510.webp"
+  alt: "Pinchos"
+- src: "/images/actividades/logrono/vinedos/vinedos-w05.webp"
+  alt: "Viñedos de La Rioja"
+- src: "/images/actividades/logrono/bodega/bodega-pe-2581022.webp"
+  alt: "Barricas en una bodega"
+- src: "/images/actividades/logrono/cata/cata-pi-1952051.webp"
+  alt: "Cata de vinos"
 ratingProveedor: 5.0
 numeroOpiniones: 7
 atraccionesRelacionadas:

@@ -60,6 +60,22 @@ imagenAlt: "The Tagus around Toledo"
 galeria:
 - src: "/images/actividades/toledo/panoramica/tajo-toledo-2.webp"
   alt: "Tagus river panorama in Toledo"
+- src: "/images/actividades/toledo/mirador/mirador-w06.webp"
+  alt: "Toledo from the Mirador del Valle"
+- src: "/images/actividades/toledo/panoramica/panoramica-pe-11829276.webp"
+  alt: "View of Toledo and the Tagus"
+- src: "/images/actividades/toledo/zocodover/zocodover-w00.webp"
+  alt: "Plaza de Zocodover, Toledo"
+- src: "/images/actividades/toledo/san-martin/puente-san-martin-reflejo.webp"
+  alt: "San Martín bridge reflected in the Tagus"
+- src: "/images/actividades/toledo/bisagra/puerta-nueva-bisagra.webp"
+  alt: "Puerta Nueva de Bisagra en Toledo"
+- src: "/images/actividades/toledo/mirador/mirador-w01.webp"
+  alt: "Toledo from the Mirador del Valle"
+- src: "/images/actividades/toledo/panoramica/panoramica-pe-20300744.webp"
+  alt: "View of Toledo and the Tagus"
+- src: "/images/actividades/toledo/zocodover/zocodover-w06.webp"
+  alt: "Plaza de Zocodover, Toledo"
 ratingProveedor: 4.3
 numeroOpiniones: 133
 atraccionesRelacionadas:

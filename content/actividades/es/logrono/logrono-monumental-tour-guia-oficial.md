@@ -60,6 +60,22 @@ imagenAlt: "Esculturas de la Concatedral de la Redonda en Logroño"
 galeria:
 - src: "/images/actividades/logrono/redonda/redonda-boveda.webp"
   alt: "Bóveda de la Concatedral de la Redonda"
+- src: "/images/actividades/logrono/redonda/redonda-w02.webp"
+  alt: "Concatedral de Santa María de la Redonda, Logroño"
+- src: "/images/actividades/logrono/casco/casco-w50.webp"
+  alt: "Casco antiguo de Logroño"
+- src: "/images/actividades/logrono/puente/puente-w00.webp"
+  alt: "Puente de Piedra, Logroño"
+- src: "/images/actividades/logrono/espolon/espolon-w00.webp"
+  alt: "Paseo del Espolón, Logroño"
+- src: "/images/actividades/logrono/laurel/laurel-w04.webp"
+  alt: "Calle del Laurel, Logroño"
+- src: "/images/actividades/logrono/ebro/ebro-w03.webp"
+  alt: "El Ebro en Logroño"
+- src: "/images/actividades/logrono/puente-hierro/puente-hierro-pi-351209.webp"
+  alt: "Puente de Hierro, Logroño"
+- src: "/images/actividades/logrono/redonda/redonda-w07.webp"
+  alt: "Concatedral de Santa María de la Redonda, Logroño"
 ratingProveedor: 4.6
 numeroOpiniones: 34
 atraccionesRelacionadas:

@@ -61,6 +61,25 @@ keywords:
 - "lezione windsurf fornells"
 imagen: "/images/actividades/menorca/fornells/windsurf.webp"
 imagenAlt: "Windsurfista in acqua"
+galeria:
+- src: "/images/actividades/menorca/vela/vela-pe-33183784.webp"
+  alt: "Windsurf e vela"
+- src: "/images/actividades/menorca/fornells/fornells-w00.webp"
+  alt: "Fornells"
+- src: "/images/actividades/menorca/vela/vela-pi-2298647.webp"
+  alt: "Windsurf e vela"
+- src: "/images/actividades/menorca/fornells/fornells-w06.webp"
+  alt: "Fornells"
+- src: "/images/actividades/menorca/vela/vela-pe-14493485.webp"
+  alt: "Windsurf e vela"
+- src: "/images/actividades/menorca/fornells/fornells-w01.webp"
+  alt: "Fornells"
+- src: "/images/actividades/menorca/vela/vela-pi-5488056.webp"
+  alt: "Windsurf e vela"
+- src: "/images/actividades/menorca/fornells/fornells-w03.webp"
+  alt: "Fornells"
+- src: "/images/actividades/menorca/fornells/fornells-w05.webp"
+  alt: "Fornells"
 ratingProveedor: 4.9
 numeroOpiniones: 11
 atraccionesRelacionadas:

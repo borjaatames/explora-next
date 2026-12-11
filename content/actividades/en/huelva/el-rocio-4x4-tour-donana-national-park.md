@@ -64,6 +64,22 @@ imagenAlt: "Doñana dunes and marshes"
 galeria:
 - src: "/images/actividades/huelva/donana/caballos-marisma-donana.webp"
   alt: "Horses in the Doñana marshes"
+- src: "/images/actividades/huelva/el-rocio/el-rocio-w06.webp"
+  alt: "El Rocío"
+- src: "/images/actividades/huelva/donana/donana-w03.webp"
+  alt: "Doñana National Park"
+- src: "/images/actividades/huelva/rocio/rocio-pe-16778545.webp"
+  alt: "El Rocío"
+- src: "/images/actividades/huelva/el-rocio/el-rocio-w09.webp"
+  alt: "El Rocío"
+- src: "/images/actividades/huelva/donana/donana-w08.webp"
+  alt: "Doñana National Park"
+- src: "/images/actividades/huelva/rocio/rocio-pi-285338.webp"
+  alt: "El Rocío"
+- src: "/images/actividades/huelva/el-rocio/el-rocio-w00.webp"
+  alt: "El Rocío"
+- src: "/images/actividades/huelva/donana/donana-w05.webp"
+  alt: "Doñana National Park"
 ratingProveedor: 4.3
 numeroOpiniones: 209
 atraccionesRelacionadas:

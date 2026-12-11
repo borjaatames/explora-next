@@ -63,6 +63,22 @@ imagenAlt: "Globo aerostático"
 galeria:
 - src: "/images/actividades/segovia/globo/globo-inflando.webp"
   alt: "Globo inflándose"
+- src: "/images/actividades/segovia/globo/globo-pe-22725860.webp"
+  alt: "Globo aerostático sobre Segovia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w00.webp"
+  alt: "Vista de Segovia"
+- src: "/images/actividades/segovia/globo/globo-pi-6786313.webp"
+  alt: "Globo aerostático sobre Segovia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w01.webp"
+  alt: "Vista de Segovia"
+- src: "/images/actividades/segovia/globo/globo-pi-6786315.webp"
+  alt: "Globo aerostático sobre Segovia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w04.webp"
+  alt: "Vista de Segovia"
+- src: "/images/actividades/segovia/globo/globo-pi-6786317.webp"
+  alt: "Globo aerostático sobre Segovia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w10.webp"
+  alt: "Vista de Segovia"
 ratingProveedor: 4.9
 numeroOpiniones: 64
 atraccionesRelacionadas:

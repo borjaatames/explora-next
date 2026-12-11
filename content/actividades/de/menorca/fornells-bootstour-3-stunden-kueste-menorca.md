@@ -66,6 +66,23 @@ keywords:
 - "nordküste menorca boot"
 imagen: "/images/actividades/menorca/fornells/puerto-fornells.webp"
 imagenAlt: "Hafen von Fornells auf Menorca"
+galeria:
+- src: "/images/actividades/menorca/cavalleria/cavalleria-w00.webp"
+  alt: "Cap de Cavalleria"
+- src: "/images/actividades/menorca/pregonda/pregonda-w01.webp"
+  alt: "Cala Pregonda"
+- src: "/images/actividades/menorca/barco/barco-pe-12256501.webp"
+  alt: "Boote an der Küste Menorcas"
+- src: "/images/actividades/menorca/fornells/fornells-w06.webp"
+  alt: "Fornells"
+- src: "/images/actividades/menorca/cavalleria/cavalleria-w02.webp"
+  alt: "Cap de Cavalleria"
+- src: "/images/actividades/menorca/pregonda/pregonda-w02.webp"
+  alt: "Cala Pregonda"
+- src: "/images/actividades/menorca/barco/barco-pe-32849471.webp"
+  alt: "Boote an der Küste Menorcas"
+- src: "/images/actividades/menorca/fornells/fornells-w01.webp"
+  alt: "Fornells"
 ratingProveedor: 4.7
 numeroOpiniones: 869
 atraccionesRelacionadas:

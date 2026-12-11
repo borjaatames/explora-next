@@ -63,6 +63,25 @@ keywords:
 - "menorca sunset boot"
 imagen: "/images/actividades/menorca/fornells/entrada-bahia-fornells.webp"
 imagenAlt: "Einfahrt in die Bucht von Fornells"
+galeria:
+- src: "/images/actividades/menorca/atardecer/atardecer-pi-8394639.webp"
+  alt: "Sonnenuntergang an der Küste Menorcas"
+- src: "/images/actividades/menorca/fornells/fornells-w00.webp"
+  alt: "Fornells"
+- src: "/images/actividades/menorca/cavalleria/cavalleria-w00.webp"
+  alt: "Cap de Cavalleria"
+- src: "/images/actividades/menorca/atardecer/atardecer-pi-2561397.webp"
+  alt: "Sonnenuntergang an der Küste Menorcas"
+- src: "/images/actividades/menorca/fornells/fornells-w06.webp"
+  alt: "Fornells"
+- src: "/images/actividades/menorca/cavalleria/cavalleria-w02.webp"
+  alt: "Cap de Cavalleria"
+- src: "/images/actividades/menorca/fornells/fornells-w01.webp"
+  alt: "Fornells"
+- src: "/images/actividades/menorca/cavalleria/cavalleria-w07.webp"
+  alt: "Cap de Cavalleria"
+- src: "/images/actividades/menorca/fornells/fornells-w03.webp"
+  alt: "Fornells"
 ratingProveedor: 4.7
 numeroOpiniones: 171
 atraccionesRelacionadas:

@@ -77,6 +77,16 @@ galeria:
   alt: "Toledo, one of the audio guide stops (4)"
 - src: "https://imgcdn.bokun.tools/959a56e5-f2d6-46c2-a9ae-c61da576fb07.jpeg"
   alt: "Toledo, one of the audio guide stops (5)"
+- src: "/images/actividades/toledo/catedral/catedral-pe-39574818.webp"
+  alt: "Toledo Cathedral"
+- src: "/images/actividades/toledo/zocodover/zocodover-w00.webp"
+  alt: "Plaza de Zocodover, Toledo"
+- src: "/images/actividades/toledo/alcazar/alcazar-de-toledo-fachada.webp"
+  alt: "Façade of Toledo Alcázar"
+- src: "/images/actividades/toledo/juderia/calle-samuel-levi.webp"
+  alt: "Calle Samuel Leví in Toledo's Jewish quarter"
+- src: "/images/actividades/toledo/san-juan-de-los-reyes/artesonado.webp"
+  alt: "Coffered ceiling in San Juan de los Reyes"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

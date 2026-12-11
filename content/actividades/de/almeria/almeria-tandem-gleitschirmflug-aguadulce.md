@@ -64,6 +64,22 @@ imagenAlt: "Tandem-Gleitschirm im Flug"
 galeria:
 - src: "/images/actividades/almeria/parapente/parapentes.webp"
   alt: "Zwei Gleitschirme am Himmel"
+- src: "/images/actividades/san-sebastian/parapente/parapente-pi-4397807.webp"
+  alt: "Tandem-Gleitschirmflug über der Küste"
+- src: "/images/actividades/almeria/aguadulce/aguadulce-w50.webp"
+  alt: "Aguadulce, Küste von Almería"
+- src: "/images/actividades/san-sebastian/parapente/parapente-pi-7062932.webp"
+  alt: "Tandem-Gleitschirmflug über der Küste"
+- src: "/images/actividades/almeria/aguadulce/aguadulce-w51.webp"
+  alt: "Aguadulce, Küste von Almería"
+- src: "/images/actividades/san-sebastian/parapente/parapente-pi-3701016.webp"
+  alt: "Tandem-Gleitschirmflug über der Küste"
+- src: "/images/actividades/almeria/aguadulce/aguadulce-w52.webp"
+  alt: "Aguadulce, Küste von Almería"
+- src: "/images/actividades/san-sebastian/parapente/parapente-pi-4397809.webp"
+  alt: "Tandem-Gleitschirmflug über der Küste"
+- src: "/images/actividades/san-sebastian/parapente/parapente-donostia.webp"
+  alt: "Gleitschirm über San Sebastián"
 ratingProveedor: 5.0
 numeroOpiniones: 2
 atraccionesRelacionadas:

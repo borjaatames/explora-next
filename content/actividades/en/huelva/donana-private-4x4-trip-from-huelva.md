@@ -73,6 +73,14 @@ galeria:
   alt: "Doñana wetlands (5)"
 - src: "https://imgcdn.bokun.tools/5e8f4359-d191-48f0-983e-37fd44973c0c.jpeg"
   alt: "Doñana wetlands (6)"
+- src: "/images/actividades/huelva/donana/donana-w03.webp"
+  alt: "Doñana National Park"
+- src: "/images/actividades/huelva/el-rocio/el-rocio-w06.webp"
+  alt: "El Rocío"
+- src: "/images/actividades/huelva/rocio/rocio-pe-16778545.webp"
+  alt: "El Rocío"
+- src: "/images/actividades/huelva/donana/donana-w08.webp"
+  alt: "Doñana National Park"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

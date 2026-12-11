@@ -75,6 +75,10 @@ galeria:
   alt: "Coche de traslado privado (7)"
 - src: "https://imgcdn.bokun.tools/e3002440-5509-4814-b8d4-f028f5eefd1e.jpg"
   alt: "Coche de traslado privado (8)"
+- src: "/images/actividades/zaragoza/pilar/pilar-w02.webp"
+  alt: "Basílica del Pilar, Zaragoza"
+- src: "/images/actividades/zaragoza/plaza-pilar/plaza-pilar-w09.webp"
+  alt: "Plaza del Pilar, Zaragoza"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

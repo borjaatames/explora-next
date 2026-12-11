@@ -1,3 +1,17 @@
 # Créditos de las fotos
 - acueducto-arcos.webp — "Acueducto de Segovia 01.jpg", David Corral Gadea, CC BY-SA 3.0 es, Wikimedia Commons (recorte 1600×1200).
 - acueducto-azoguejo.webp — "AcueductoSegovia04.JPG", Manuel González Olaechea y Franco, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- acueducto-w01.webp — "AcueductoSegovia04.JPG", Manuel González Olaechea y Franco, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- acueducto-w02.webp — "Aqueduct of Segovia 08.jpg", Bernard Gagnon, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- acueducto-w05.webp — "Acueducto, Segovia, España, 2024-06-14, DD 12.jpg", Diego Delso, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- acueducto-w06.webp — "Acueducto, Segovia, España, 2024-06-14, DD 19.jpg", Diego Delso, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200).
+- acueducto-w09.webp — "Acueducto de Segovia (4).JPG", 23Agata, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- acueducto-w10.webp — "ACUEDUCTO DE SEGOVIA - panoramio.jpg", m.dolores paderne sa…, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- acueducto-w11.webp — "Acueducto de Segovia (España).JPG", Cotarelo75, CC BY-SA 3.0, Wikimedia Commons (recorte 1600×1200).
+- acueducto-w00.webp — "Acueducto de Segovia 01.jpg", David Corral Gadea, CC BY-SA 3.0 es, Wikimedia Commons (recorte 1600×1200).
+- acueducto-pe-15583525.webp — Pexels, foto 15583525 de Emilio Sánchez  Hernández, Licencia Pexels, https://www.pexels.com/photo/roman-aqueduct-of-segovia-15583525/ (recorte 1600×1200).
+- acueducto-pi-2709012.webp — Pixabay, foto 2709012 de NakNakNak, Licencia Pixabay, https://pixabay.com/photos/spain-segovia-aqueduct-2709012/ (recorte 1600×1200).
+- acueducto-pi-6565498.webp — Pixabay, foto 6565498 de ELG21, Licencia Pixabay, https://pixabay.com/photos/aqueduct-restaurant-history-6565498/ (recorte 1600×1200).
+- acueducto-pi-876322.webp — Pixabay, foto 876322 de WikimediaImages, Licencia Pixabay, https://pixabay.com/photos/aqueduct-segovia-night-roman-spain-876322/ (recorte 1600×1200).
+- acueducto-un-obbddf8udss.webp — Unsplash, foto ObBdDf8UDSs de Marco De Hevia, Licencia Unsplash, https://unsplash.com/photos/brown-brick-wall-under-cloudy-sky-during-daytime-ObBdDf8UDSs (recorte 1600×1200).
+- acueducto-pi-876321.webp — Pixabay, foto 876321 de WikimediaImages, Licencia Pixabay, https://pixabay.com/photos/aqueduct-segovia-roman-spain-876321/ (recorte 1600×1200).

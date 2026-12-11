@@ -60,6 +60,22 @@ imagenAlt: "Universidad Laboral, Gijón"
 galeria:
 - src: "/images/actividades/asturias/gijon/gijon-937668-2.webp"
   alt: "Courtyard of the Universidad Laboral, Gijón"
+- src: "/images/actividades/asturias/gijon/gijon-w00.webp"
+  alt: "Gijón"
+- src: "/images/actividades/asturias/gijon/gijon-w03.webp"
+  alt: "Gijón"
+- src: "/images/actividades/asturias/gijon/gijon-w01.webp"
+  alt: "Gijón"
+- src: "/images/actividades/asturias/laboral/laboral-w09.webp"
+  alt: "Laboral University, Gijón"
+- src: "/images/actividades/asturias/gijon/gijon-pe-12545957.webp"
+  alt: "Gijón"
+- src: "/images/actividades/asturias/laboral/laboral-w10.webp"
+  alt: "Laboral University, Gijón"
+- src: "/images/actividades/asturias/gijon/gijon-pe-13636584.webp"
+  alt: "Gijón"
+- src: "/images/actividades/asturias/laboral/laboral-w05.webp"
+  alt: "Laboral University, Gijón"
 ratingProveedor: 4.8
 numeroOpiniones: 6
 atraccionesRelacionadas:

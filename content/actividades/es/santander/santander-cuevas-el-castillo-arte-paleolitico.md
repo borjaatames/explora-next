@@ -65,6 +65,14 @@ imagenAlt: "Entrada a la cueva de El Castillo en Puente Viesgo"
 galeria:
 - src: "/images/actividades/santander/el-castillo/monte-castillo-puente-viesgo.webp"
   alt: "Monte Castillo en Puente Viesgo"
+- src: "/images/actividades/santander/puente-viesgo/puente-viesgo-w07.webp"
+  alt: "Puente Viesgo, Monte Castillo"
+- src: "/images/actividades/santander/puente-viesgo/puente-viesgo-w09.webp"
+  alt: "Puente Viesgo, Monte Castillo"
+- src: "/images/actividades/santander/puente-viesgo/puente-viesgo-w51.webp"
+  alt: "Puente Viesgo, Monte Castillo"
+- src: "/images/actividades/santander/puente-viesgo/puente-viesgo-w53.webp"
+  alt: "Puente Viesgo, Monte Castillo"
 ratingProveedor: 4.9
 numeroOpiniones: 76
 atraccionesRelacionadas:

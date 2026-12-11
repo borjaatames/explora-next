@@ -59,6 +59,22 @@ imagenAlt: "El Tránsito synagogue"
 galeria:
 - src: "/images/actividades/toledo/juderia/sinagoga-transito-sala.webp"
   alt: "Prayer hall of El Tránsito synagogue"
+- src: "/images/actividades/toledo/juderia/calle-samuel-levi.webp"
+  alt: "Calle Samuel Leví in Toledo's Jewish quarter"
+- src: "/images/actividades/toledo/san-juan-de-los-reyes/artesonado.webp"
+  alt: "Coffered ceiling in San Juan de los Reyes"
+- src: "/images/actividades/toledo/santo-tome/santo-tome-w02.webp"
+  alt: "Church of Santo Tomé, Toledo"
+- src: "/images/actividades/toledo/san-martin/puente-san-martin-reflejo.webp"
+  alt: "San Martín bridge reflected in the Tagus"
+- src: "/images/actividades/toledo/panoramica/panoramica-pe-11829276.webp"
+  alt: "View of Toledo and the Tagus"
+- src: "/images/actividades/toledo/san-juan-de-los-reyes/san-juan-de-los-reyes.webp"
+  alt: "San Juan de los Reyes monastery"
+- src: "/images/actividades/toledo/santo-tome/santo-tome-w01.webp"
+  alt: "Church of Santo Tomé, Toledo"
+- src: "/images/actividades/toledo/san-martin/puente-san-martin.webp"
+  alt: "San Martín bridge in Toledo"
 ratingProveedor: 5.0
 numeroOpiniones: 44
 atraccionesRelacionadas:

@@ -60,6 +60,20 @@ imagenAlt: "Cathedrals Beach"
 galeria:
 - src: "/images/actividades/asturias/playa-de-las-catedrales/playa-de-las-catedrales-987289-2.webp"
   alt: "Cathedrals Beach coastline"
+- src: "/images/actividades/asturias/catedrales/catedrales-w03.webp"
+  alt: "Cathedrals Beach"
+- src: "/images/actividades/asturias/ribadeo/ribadeo-w02.webp"
+  alt: "Ribadeo"
+- src: "/images/actividades/asturias/tapia/tapia-w03.webp"
+  alt: "Tapia de Casariego"
+- src: "/images/actividades/asturias/ribadeo/ribadeo-w09.webp"
+  alt: "Ribadeo"
+- src: "/images/actividades/asturias/tapia/tapia-w00.webp"
+  alt: "Tapia de Casariego"
+- src: "/images/actividades/asturias/catedrales/catedrales-w05.webp"
+  alt: "Cathedrals Beach"
+- src: "/images/actividades/asturias/ribadeo/ribadeo-w00.webp"
+  alt: "Ribadeo"
 ratingProveedor: 4.5
 numeroOpiniones: 104
 atraccionesRelacionadas:

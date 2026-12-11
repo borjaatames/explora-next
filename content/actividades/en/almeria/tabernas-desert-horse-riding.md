@@ -60,6 +60,25 @@ keywords:
 - "tabernas desert horse"
 imagen: "/images/actividades/almeria/tabernas/rambla-tabernas.webp"
 imagenAlt: "Gully in the Tabernas Desert"
+galeria:
+- src: "/images/actividades/almeria/caballo-desierto/caballo-desierto-pe-18353700.webp"
+  alt: "Horse ride in the desert"
+- src: "/images/actividades/almeria/tabernas/tabernas-w05.webp"
+  alt: "Tabernas Desert"
+- src: "/images/actividades/almeria/fort-bravo/fort-bravo-w50.webp"
+  alt: "Fort Bravo, Tabernas Desert"
+- src: "/images/actividades/almeria/caballo-desierto/caballo-desierto-pe-29796555.webp"
+  alt: "Horse ride in the desert"
+- src: "/images/actividades/almeria/tabernas/tabernas-w01.webp"
+  alt: "Tabernas Desert"
+- src: "/images/actividades/almeria/fort-bravo/fort-bravo-w51.webp"
+  alt: "Fort Bravo, Tabernas Desert"
+- src: "/images/actividades/almeria/caballo-desierto/caballo-desierto-pe-17304109.webp"
+  alt: "Horse ride in the desert"
+- src: "/images/actividades/almeria/tabernas/tabernas-w02.webp"
+  alt: "Tabernas Desert"
+- src: "/images/actividades/almeria/fort-bravo/fort-bravo-w52.webp"
+  alt: "Fort Bravo, Tabernas Desert"
 ratingProveedor: 4.9
 numeroOpiniones: 504
 atraccionesRelacionadas:

@@ -57,6 +57,22 @@ imagenAlt: "Portada del claustro de la Catedral de Segovia"
 galeria:
 - src: "/images/actividades/segovia/catedral/puerta-claustro-detalle.webp"
   alt: "Detalle de la puerta del claustro"
+- src: "/images/actividades/segovia/catedral/catedral-w00.webp"
+  alt: "Catedral de Segovia"
+- src: "/images/actividades/segovia/catedral-interior/catedral-interior-w06.webp"
+  alt: "Interior de la Catedral de Segovia"
+- src: "/images/actividades/segovia/plaza-mayor/plaza-mayor-w00.webp"
+  alt: "Plaza Mayor de Segovia"
+- src: "/images/actividades/segovia/catedral/catedral-w04.webp"
+  alt: "Catedral de Segovia"
+- src: "/images/actividades/segovia/catedral-interior/catedral-interior-w08.webp"
+  alt: "Interior de la Catedral de Segovia"
+- src: "/images/actividades/segovia/plaza-mayor/plaza-mayor-w02.webp"
+  alt: "Plaza Mayor de Segovia"
+- src: "/images/actividades/segovia/catedral/catedral-w07.webp"
+  alt: "Catedral de Segovia"
+- src: "/images/actividades/segovia/catedral-interior/catedral-interior-w09.webp"
+  alt: "Interior de la Catedral de Segovia"
 ratingProveedor: 4.2
 numeroOpiniones: 32
 atraccionesRelacionadas:

@@ -59,6 +59,23 @@ keywords:
 - "fitu viewpoint"
 imagen: "/images/actividades/asturias/costa/ribadesella-playa.webp"
 imagenAlt: "Ribadesella beach"
+galeria:
+- src: "/images/actividades/asturias/llanes/llanes-w00.webp"
+  alt: "Llanes"
+- src: "/images/actividades/asturias/tazones/tazones-w08.webp"
+  alt: "Tazones"
+- src: "/images/actividades/asturias/lastres/lastres-w06.webp"
+  alt: "Lastres"
+- src: "/images/actividades/asturias/llanes/llanes-w11.webp"
+  alt: "Llanes"
+- src: "/images/actividades/asturias/ribadesella/ribadesella-w04.webp"
+  alt: "Ribadesella"
+- src: "/images/actividades/asturias/tazones/tazones-w04.webp"
+  alt: "Tazones"
+- src: "/images/actividades/asturias/lastres/lastres-w03.webp"
+  alt: "Lastres"
+- src: "/images/actividades/asturias/llanes/llanes-pe-36314502.webp"
+  alt: "Llanes"
 ratingProveedor: 4.8
 numeroOpiniones: 76
 atraccionesRelacionadas:

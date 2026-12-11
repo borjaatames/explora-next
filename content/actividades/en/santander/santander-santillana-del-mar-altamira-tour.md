@@ -64,6 +64,20 @@ imagenAlt: "Collegiate church of Santa Juliana in Santillana del Mar"
 galeria:
 - src: "/images/actividades/santander/santillana/santillana-del-mar.webp"
   alt: "View of Santillana del Mar and its surroundings"
+- src: "/images/actividades/santander/altamira/altamira-w00.webp"
+  alt: "Altamira Museum"
+- src: "/images/actividades/santander/santillana/santillana-w06.webp"
+  alt: "Santillana del Mar"
+- src: "/images/actividades/santander/altamira/altamira-w01.webp"
+  alt: "Altamira Museum"
+- src: "/images/actividades/santander/santillana/santillana-w08.webp"
+  alt: "Santillana del Mar"
+- src: "/images/actividades/santander/altamira/neocueva-acceso.webp"
+  alt: "Entrance to the Altamira Neocave"
+- src: "/images/actividades/santander/santillana/santillana-w07.webp"
+  alt: "Santillana del Mar"
+- src: "/images/actividades/santander/altamira/neocueva.webp"
+  alt: "Neocave at the Altamira Museum"
 ratingProveedor: 4.8
 numeroOpiniones: 162
 atraccionesRelacionadas:
