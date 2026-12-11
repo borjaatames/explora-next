@@ -22,6 +22,10 @@ keywords:
 slugs:
   es: santillana-del-mar-y-altamira
   en: santillana-del-mar-and-altamira
+  de: santillana-del-mar-und-altamira
+  fr: santillana-del-mar-et-altamira
+  it: santillana-del-mar-e-altamira
+  pt: santillana-del-mar-e-altamira
 reservasArriba: true
 actividades:
   - santander-excursion-santillana-del-mar-altamira

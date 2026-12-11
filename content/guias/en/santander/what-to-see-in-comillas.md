@@ -22,6 +22,10 @@ keywords:
 slugs:
   es: que-ver-en-comillas
   en: what-to-see-in-comillas
+  de: comillas-sehenswuerdigkeiten
+  fr: que-voir-a-comillas
+  it: cosa-vedere-a-comillas
+  pt: o-que-ver-em-comillas
 reservasArriba: true
 actividades:
   - santander-comillas-modernismo-capricho-gaudi

@@ -22,6 +22,10 @@ keywords:
 slugs:
   es: parque-de-cabarceno-entradas-consejos
   en: cabarceno-park-tickets-tips
+  de: cabarceno-naturpark-tickets-tipps
+  fr: parc-de-cabarceno-billets-conseils
+  it: parco-di-cabarceno-biglietti-consigli
+  pt: parque-de-cabarceno-bilhetes-conselhos
 reservasArriba: true
 actividades:
   - entrada-parque-naturaleza-cabarceno

@@ -22,6 +22,10 @@ keywords:
 slugs:
   es: que-ver-en-santander
   en: what-to-see-in-santander
+  de: santander-sehenswuerdigkeiten
+  fr: que-voir-a-santander
+  it: cosa-vedere-a-santander
+  pt: o-que-ver-em-santander
 reservasArriba: true
 actividades:
   - santander-tour-a-pie-grupo-reducido
