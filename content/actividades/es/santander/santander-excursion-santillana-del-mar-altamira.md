@@ -2,21 +2,21 @@
 titulo: "Desde Santander: Santillana del Mar y Museo de Altamira con guía"
 slug: santander-excursion-santillana-del-mar-altamira
 ciudad: santander
-descripcion: "Excursión de 4,5 horas desde Santander a Santillana del Mar y al Museo de Altamira, con visita guiada a la réplica de la cueva. Recogida incluida. 4,8/5 en GetYourGuide."
+descripcion: "Excursión de 4,5 horas desde Santander a Santillana del Mar y al Museo de Altamira, con visita guiada a la réplica de la cueva. Recogida incluida. Valoración de 4,8/5."
 slugs:
   es: santander-excursion-santillana-del-mar-altamira
   en: santander-santillana-del-mar-altamira-tour
 duracion: "4,5 horas"
 duracionMinutos: 270
-precioDesde: 68
+precioDesde: 60
 moneda: EUR
 idiomas:
 - "es"
 - "en"
-proveedor: getyourguide
-urlReserva: https://www.getyourguide.com/es-es/santander-l95/desde-santander-tour-por-santillana-del-mar-y-el-museo-de-altamira-t192417/?partner_id=C71NOAW
+proveedor: bokun
+bokunProductId: 814081
+urlReserva: ''
 cancelacionGratuita: true
-reservaSinPagar: true
 horasCancelacion: 24
 highlights:
 - "Recogida en Santander"
@@ -48,7 +48,7 @@ accesibilidad: "Consulta la accesibilidad con el operador antes de reservar."
 politicaCancelacion: "Cancelación gratuita hasta 24 horas antes, con reembolso íntegro."
 preguntasFrecuentes:
 - pregunta: "¿Cuánto cuesta?"
-  respuesta: "Desde 68 € por persona en GetYourGuide."
+  respuesta: "Desde 60 € por persona."
 - pregunta: "¿En qué idioma es?"
   respuesta: "Español, inglés."
 - pregunta: "¿Puedo cancelar?"
@@ -86,7 +86,7 @@ atraccionesRelacionadas:
 publicada: true
 destacada: false
 fecha: '2026-12-10'
-fecha_actualizacion: '2026-12-10'
+fecha_actualizacion: '2026-12-12'
 ---
 
 ## Qué vas a ver

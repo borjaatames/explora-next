@@ -13,10 +13,10 @@ moneda: EUR
 idiomas:
 - "es"
 - "en"
-proveedor: getyourguide
-urlReserva: https://www.getyourguide.com/es-es/aviles-l99159/tour-por-cudillero-aviles-y-el-faro-de-cabo-penas-desde-oviedo-t936993/?partner_id=C71NOAW
+proveedor: bokun
+bokunProductId: 992042
+urlReserva: ''
 cancelacionGratuita: true
-reservaSinPagar: true
 horasCancelacion: 24
 highlights:
 - "Cudillero"
@@ -40,12 +40,12 @@ informacionImportante:
   - "Your booking on your phone"
   noAptoPara: []
   aTenerEnCuenta:
-  - "Check times and available options on GetYourGuide before booking."
+  - "Check times and available options in the booking calendar."
 accesibilidad: "Check accessibility with the operator before booking."
 politicaCancelacion: "Free cancellation up to 24 hours before, with a full refund."
 preguntasFrecuentes:
 - pregunta: "How much does it cost?"
-  respuesta: "From €65 per person on GetYourGuide."
+  respuesta: "From €65 per person."
 - pregunta: "Which language is it in?"
   respuesta: "Spanish, English."
 - pregunta: "Can I cancel?"
@@ -81,7 +81,7 @@ atraccionesRelacionadas:
 publicada: true
 destacada: false
 fecha: '2026-12-10'
-fecha_actualizacion: '2026-12-10'
+fecha_actualizacion: '2026-12-12'
 ---
 
 ## What you will see

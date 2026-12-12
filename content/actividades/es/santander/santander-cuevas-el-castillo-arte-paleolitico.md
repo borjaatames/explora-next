@@ -13,10 +13,10 @@ moneda: EUR
 idiomas:
 - "es"
 - "en"
-proveedor: getyourguide
-urlReserva: https://www.getyourguide.com/es-es/santander-l95/santander-tour-por-las-cuevas-de-el-castillo-y-arte-paleolitico-t397181/?partner_id=C71NOAW
+proveedor: bokun
+bokunProductId: 991488
+urlReserva: ''
 cancelacionGratuita: true
-reservaSinPagar: true
 horasCancelacion: 24
 highlights:
 - "Cueva de El Castillo, Patrimonio Mundial"
@@ -49,7 +49,7 @@ accesibilidad: "Consulta la accesibilidad con el operador antes de reservar."
 politicaCancelacion: "Cancelación gratuita hasta 24 horas antes, con reembolso íntegro."
 preguntasFrecuentes:
 - pregunta: "¿Cuánto cuesta?"
-  respuesta: "Desde 110 € por persona en GetYourGuide."
+  respuesta: "Desde 110 € por persona."
 - pregunta: "¿En qué idioma es?"
   respuesta: "Español, inglés."
 - pregunta: "¿Puedo cancelar?"
@@ -80,7 +80,7 @@ atraccionesRelacionadas:
 publicada: true
 destacada: false
 fecha: '2026-12-10'
-fecha_actualizacion: '2026-12-10'
+fecha_actualizacion: '2026-12-12'
 ---
 
 ## Qué vas a ver

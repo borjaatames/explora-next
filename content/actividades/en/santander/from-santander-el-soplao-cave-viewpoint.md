@@ -8,15 +8,15 @@ slugs:
   en: from-santander-el-soplao-cave-viewpoint
 duracion: "4.5 hours"
 duracionMinutos: 270
-precioDesde: 82
+precioDesde: 75
 moneda: EUR
 idiomas:
 - "es"
 - "en"
-proveedor: getyourguide
-urlReserva: https://www.getyourguide.com/es-es/santander-l95/desde-santander-o-torrelavega-excursion-a-la-cueva-el-soplao-t397289/?partner_id=C71NOAW
+proveedor: bokun
+bokunProductId: 814078
+urlReserva: ''
 cancelacionGratuita: true
-reservaSinPagar: true
 horasCancelacion: 24
 highlights:
 - "El Soplao cave"
@@ -40,12 +40,12 @@ informacionImportante:
   - "Your booking on your phone"
   noAptoPara: []
   aTenerEnCuenta:
-  - "Check times and available options on GetYourGuide before booking."
+  - "Check times and available options in the booking calendar."
 accesibilidad: "Wheelchair accessible, according to the operator."
 politicaCancelacion: "Free cancellation up to 24 hours before, with a full refund."
 preguntasFrecuentes:
 - pregunta: "How much does it cost?"
-  respuesta: "From €82 per person on GetYourGuide."
+  respuesta: "From €75 per person."
 - pregunta: "Which language is it in?"
   respuesta: "Spanish, English."
 - pregunta: "Can I cancel?"
@@ -81,7 +81,7 @@ atraccionesRelacionadas:
 publicada: true
 destacada: false
 fecha: '2026-12-10'
-fecha_actualizacion: '2026-12-10'
+fecha_actualizacion: '2026-12-12'
 ---
 
 ## What you will see

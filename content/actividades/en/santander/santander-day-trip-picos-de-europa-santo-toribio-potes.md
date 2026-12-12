@@ -8,15 +8,15 @@ slugs:
   en: santander-day-trip-picos-de-europa-santo-toribio-potes
 duracion: "9 hours"
 duracionMinutos: 540
-precioDesde: 90
+precioDesde: 85
 moneda: EUR
 idiomas:
 - "es"
 - "en"
-proveedor: getyourguide
-urlReserva: https://www.getyourguide.com/es-es/santander-l95/santander-tour-de-1-dia-a-picos-monasterio-de-santo-toribio-y-potes-t192429/?partner_id=C71NOAW
+proveedor: bokun
+bokunProductId: 978735
+urlReserva: ''
 cancelacionGratuita: true
-reservaSinPagar: true
 horasCancelacion: 24
 highlights:
 - "Pickup in Santander"
@@ -48,7 +48,7 @@ accesibilidad: "Check accessibility with the operator before booking."
 politicaCancelacion: "Free cancellation up to 24 hours before, with a full refund."
 preguntasFrecuentes:
 - pregunta: "How much does it cost?"
-  respuesta: "From €90 per person on GetYourGuide."
+  respuesta: "From €85 per person."
 - pregunta: "Which language is it in?"
   respuesta: "Spanish, English."
 - pregunta: "Can I cancel?"
@@ -85,7 +85,7 @@ atraccionesRelacionadas:
 publicada: true
 destacada: false
 fecha: '2026-12-10'
-fecha_actualizacion: '2026-12-10'
+fecha_actualizacion: '2026-12-12'
 ---
 
 ## What you will see

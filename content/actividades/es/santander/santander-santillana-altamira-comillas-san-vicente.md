@@ -8,15 +8,15 @@ slugs:
   en: santander-santillana-altamira-comillas-san-vicente-tour
 duracion: "9,5 horas"
 duracionMinutos: 570
-precioDesde: 90
+precioDesde: 72
 moneda: EUR
 idiomas:
 - "es"
 - "en"
-proveedor: getyourguide
-urlReserva: https://www.getyourguide.com/es-es/santander-l95/santillana-altamira-comillas-y-san-vicente-grupo-reducido-t546582/?partner_id=C71NOAW
+proveedor: bokun
+bokunProductId: 839476
+urlReserva: ''
 cancelacionGratuita: true
-reservaSinPagar: true
 horasCancelacion: 24
 highlights:
 - "Tres de los pueblos más bonitos de Cantabria"
@@ -48,7 +48,7 @@ accesibilidad: "Consulta la accesibilidad con el operador antes de reservar."
 politicaCancelacion: "Cancelación gratuita hasta 24 horas antes, con reembolso íntegro."
 preguntasFrecuentes:
 - pregunta: "¿Cuánto cuesta?"
-  respuesta: "Desde 90 € por persona en GetYourGuide."
+  respuesta: "Desde 72 € por persona."
 - pregunta: "¿En qué idioma es?"
   respuesta: "Español, inglés."
 - pregunta: "¿Puedo cancelar?"
@@ -89,7 +89,7 @@ atraccionesRelacionadas:
 publicada: true
 destacada: false
 fecha: '2026-12-10'
-fecha_actualizacion: '2026-12-10'
+fecha_actualizacion: '2026-12-12'
 ---
 
 ## Qué vas a ver

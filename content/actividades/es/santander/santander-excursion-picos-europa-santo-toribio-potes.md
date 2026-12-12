@@ -2,21 +2,21 @@
 titulo: "Desde Santander: excursión a Picos de Europa, Santo Toribio y Potes"
 slug: santander-excursion-picos-europa-santo-toribio-potes
 ciudad: santander
-descripcion: "Excursión de 9 horas desde Santander a los Picos de Europa, el monasterio de Santo Toribio de Liébana y el pueblo de Potes, con recogida incluida. 4,8/5 en GetYourGuide."
+descripcion: "Excursión de 9 horas desde Santander a los Picos de Europa, el monasterio de Santo Toribio de Liébana y el pueblo de Potes, con recogida incluida. Valoración de 4,8/5."
 slugs:
   es: santander-excursion-picos-europa-santo-toribio-potes
   en: santander-day-trip-picos-de-europa-santo-toribio-potes
 duracion: "9 horas"
 duracionMinutos: 540
-precioDesde: 90
+precioDesde: 85
 moneda: EUR
 idiomas:
 - "es"
 - "en"
-proveedor: getyourguide
-urlReserva: https://www.getyourguide.com/es-es/santander-l95/santander-tour-de-1-dia-a-picos-monasterio-de-santo-toribio-y-potes-t192429/?partner_id=C71NOAW
+proveedor: bokun
+bokunProductId: 978735
+urlReserva: ''
 cancelacionGratuita: true
-reservaSinPagar: true
 horasCancelacion: 24
 highlights:
 - "Recogida en Santander"
@@ -48,7 +48,7 @@ accesibilidad: "Consulta la accesibilidad con el operador antes de reservar."
 politicaCancelacion: "Cancelación gratuita hasta 24 horas antes, con reembolso íntegro."
 preguntasFrecuentes:
 - pregunta: "¿Cuánto cuesta?"
-  respuesta: "Desde 90 € por persona en GetYourGuide."
+  respuesta: "Desde 85 € por persona."
 - pregunta: "¿En qué idioma es?"
   respuesta: "Español, inglés."
 - pregunta: "¿Puedo cancelar?"
@@ -85,7 +85,7 @@ atraccionesRelacionadas:
 publicada: true
 destacada: false
 fecha: '2026-12-10'
-fecha_actualizacion: '2026-12-10'
+fecha_actualizacion: '2026-12-12'
 ---
 
 ## Qué vas a ver

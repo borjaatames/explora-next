@@ -8,15 +8,15 @@ slugs:
   en: santander-comillas-modernism-gaudi-capricho
 duracion: "4,5 horas"
 duracionMinutos: 270
-precioDesde: 69
+precioDesde: 67
 moneda: EUR
 idiomas:
 - "es"
 - "en"
-proveedor: getyourguide
-urlReserva: https://www.getyourguide.com/es-es/santander-l95/santander-comillas-y-el-capricho-de-gaudi-t328971/?partner_id=C71NOAW
+proveedor: bokun
+bokunProductId: 814079
+urlReserva: ''
 cancelacionGratuita: true
-reservaSinPagar: true
 horasCancelacion: 24
 highlights:
 - "Capricho de Gaudí"
@@ -40,12 +40,12 @@ informacionImportante:
   - "La reserva en el móvil"
   noAptoPara: []
   aTenerEnCuenta:
-  - "Revisa en GetYourGuide los horarios y las opciones disponibles antes de reservar."
+  - "Revisa en el calendario de reserva los horarios y las opciones disponibles."
 accesibilidad: "Consulta la accesibilidad con el operador antes de reservar."
 politicaCancelacion: "Cancelación gratuita hasta 24 horas antes, con reembolso íntegro."
 preguntasFrecuentes:
 - pregunta: "¿Cuánto cuesta?"
-  respuesta: "Desde 69 € por persona en GetYourGuide."
+  respuesta: "Desde 67 € por persona."
 - pregunta: "¿En qué idioma es?"
   respuesta: "Español, inglés."
 - pregunta: "¿Puedo cancelar?"
@@ -83,7 +83,7 @@ atraccionesRelacionadas:
 publicada: true
 destacada: false
 fecha: '2026-12-10'
-fecha_actualizacion: '2026-12-10'
+fecha_actualizacion: '2026-12-12'
 ---
 
 ## Qué vas a ver

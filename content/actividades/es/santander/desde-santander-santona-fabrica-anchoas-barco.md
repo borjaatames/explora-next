@@ -8,15 +8,15 @@ slugs:
   en: from-santander-santona-anchovy-factory-boat
 duracion: "4,5 horas"
 duracionMinutos: 270
-precioDesde: 62
+precioDesde: 56
 moneda: EUR
 idiomas:
 - "es"
 - "en"
-proveedor: getyourguide
-urlReserva: https://www.getyourguide.com/es-es/santander-l95/santona-visita-a-una-fabrica-de-anchoas-y-crucero-t192252/?partner_id=C71NOAW
+proveedor: bokun
+bokunProductId: 814080
+urlReserva: ''
 cancelacionGratuita: true
-reservaSinPagar: true
 horasCancelacion: 24
 highlights:
 - "Fábrica de anchoas"
@@ -40,12 +40,12 @@ informacionImportante:
   - "La reserva en el móvil"
   noAptoPara: []
   aTenerEnCuenta:
-  - "Revisa en GetYourGuide los horarios y las opciones disponibles antes de reservar."
+  - "Revisa en el calendario de reserva los horarios y las opciones disponibles."
 accesibilidad: "Consulta la accesibilidad con el operador antes de reservar."
 politicaCancelacion: "Cancelación gratuita hasta 24 horas antes, con reembolso íntegro."
 preguntasFrecuentes:
 - pregunta: "¿Cuánto cuesta?"
-  respuesta: "Desde 62 € por persona en GetYourGuide."
+  respuesta: "Desde 56 € por persona."
 - pregunta: "¿En qué idioma es?"
   respuesta: "Español, inglés."
 - pregunta: "¿Puedo cancelar?"
@@ -83,7 +83,7 @@ atraccionesRelacionadas:
 publicada: true
 destacada: false
 fecha: '2026-12-10'
-fecha_actualizacion: '2026-12-10'
+fecha_actualizacion: '2026-12-12'
 ---
 
 ## Qué vas a ver
