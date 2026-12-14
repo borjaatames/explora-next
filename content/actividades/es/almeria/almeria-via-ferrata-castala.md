@@ -67,6 +67,14 @@ galeria:
   alt: "Laujar de Andarax, Alpujarra almeriense"
 - src: "/images/actividades/almeria/alpujarra/alpujarra-w52.webp"
   alt: "Laujar de Andarax, Alpujarra almeriense"
+- src: "/images/actividades/almeria/castala/castala-fundicion-1.webp"
+  alt: "Sierra de Gádor y restos de la antigua fundición de Castala"
+- src: "/images/actividades/almeria/castala/castala-fundicion-2.webp"
+  alt: "Ladera de Castala, en la Alpujarra almeriense"
+- src: "/images/actividades/almeria/castala/castala-fundicion-3.webp"
+  alt: "Paisaje de la sierra de Gádor junto a Castala"
+- src: "/images/actividades/almeria/castala/castala-fundicion-4.webp"
+  alt: "Ruinas mineras de Castala, en Berja"
 atraccionesRelacionadas:
 - "castala"
 publicada: true

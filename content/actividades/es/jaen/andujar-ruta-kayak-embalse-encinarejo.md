@@ -73,6 +73,8 @@ galeria:
   alt: "Sierra de Andújar"
 - src: "/images/actividades/jaen/andujar/andujar-w09.webp"
   alt: "Sierra de Andújar"
+- src: "/images/actividades/jaen/andujar/jandula-desembocadura.webp"
+  alt: "Río Jándula en la sierra de Andújar"
 atraccionesRelacionadas:
 - "encinarejo"
 publicada: true

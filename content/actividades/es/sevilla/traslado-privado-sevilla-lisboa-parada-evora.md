@@ -66,6 +66,16 @@ galeria:
   alt: "Templo romano de Évora (2)"
 - src: "https://imgcdn.bokun.tools/e439f40a-c7ac-479d-aeb3-42bb8617b095.jpeg"
   alt: "Templo romano de Évora (3)"
+- src: "/images/actividades/sevilla/evora/evora-templo-romano.webp"
+  alt: "Templo romano de Évora"
+- src: "/images/actividades/sevilla/evora/evora-catedral.webp"
+  alt: "Catedral de Évora"
+- src: "/images/actividades/sevilla/lisboa/lisboa-torre-belem.webp"
+  alt: "Torre de Belém, en Lisboa"
+- src: "/images/actividades/sevilla/lisboa/lisboa-alfama-mirador.webp"
+  alt: "Alfama desde el mirador de Santa Luzia, en Lisboa"
+- src: "/images/actividades/sevilla/plaza-espana/plaza-espana-pexels-28989039.webp"
+  alt: "Galería de la Plaza de España de Sevilla, ciudad de salida"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

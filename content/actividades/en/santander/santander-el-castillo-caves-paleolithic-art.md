@@ -73,6 +73,10 @@ galeria:
   alt: "Puente Viesgo, Monte Castillo"
 - src: "/images/actividades/santander/puente-viesgo/puente-viesgo-w53.webp"
   alt: "Puente Viesgo, Monte Castillo"
+- src: "/images/actividades/santander/puente-viesgo/acceso-cuevas-monte-castillo.webp"
+  alt: "Entrance to the caves of Monte El Castillo"
+- src: "/images/actividades/santander/puente-viesgo/puente-viesgo-pueblo.webp"
+  alt: "Puente Viesgo and the River Pas"
 ratingProveedor: 4.9
 numeroOpiniones: 76
 atraccionesRelacionadas:

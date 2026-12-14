@@ -63,6 +63,21 @@ imagen: "/images/actividades/almeria/castala/via-ferrata.webp"
 imagenAlt: "Kletterer an einem Klettersteig"
 atraccionesRelacionadas:
 - "castala"
+galeria:
+- src: "/images/actividades/almeria/alpujarra/alpujarra-w50.webp"
+  alt: "Laujar de Andarax in der Alpujarra von Almería"
+- src: "/images/actividades/almeria/alpujarra/alpujarra-w51.webp"
+  alt: "Laujar de Andarax in der Alpujarra von Almería"
+- src: "/images/actividades/almeria/alpujarra/alpujarra-w52.webp"
+  alt: "Laujar de Andarax in der Alpujarra von Almería"
+- src: "/images/actividades/almeria/castala/castala-fundicion-1.webp"
+  alt: "Sierra de Gádor mit den Resten der alten Schmelzhütte von Castala"
+- src: "/images/actividades/almeria/castala/castala-fundicion-2.webp"
+  alt: "Hang bei Castala in der Alpujarra von Almería"
+- src: "/images/actividades/almeria/castala/castala-fundicion-3.webp"
+  alt: "Landschaft der Sierra de Gádor bei Castala"
+- src: "/images/actividades/almeria/castala/castala-fundicion-4.webp"
+  alt: "Bergbauruinen von Castala in Berja"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

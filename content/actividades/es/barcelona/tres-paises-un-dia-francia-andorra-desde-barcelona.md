@@ -70,6 +70,12 @@ galeria:
   alt: "tres países en un día, Francia, Andorra y España (4)"
 - src: "https://imgcdn.bokun.tools/11b4ffda-6511-4477-b650-7d86b461117b.jpeg"
   alt: "tres países en un día, Francia, Andorra y España (5)"
+- src: "/images/actividades/barcelona/andorra/andorra-la-vella-vista.webp"
+  alt: "Andorra la Vella entre montañas"
+- src: "/images/actividades/barcelona/andorra/ax-les-thermes.webp"
+  alt: "Casas junto al río en Ax-les-Thermes, en el Pirineo francés"
+- src: "/images/actividades/barcelona/andorra/pas-de-la-casa.webp"
+  alt: "Valle de Pas de la Casa, en la frontera de Andorra con Francia"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

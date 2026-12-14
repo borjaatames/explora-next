@@ -68,6 +68,10 @@ galeria:
   alt: "Cultivo de setas"
 - src: "/images/actividades/menorca/setas/setas-w53.webp"
   alt: "Cultivo de setas"
+- src: "/images/actividades/menorca/setas/cultivo-setas-ostra-1.webp"
+  alt: "Cultivo de setas de ostra en estanterías (imagen ilustrativa)"
+- src: "/images/actividades/menorca/setas/cultivo-setas-ostra-2.webp"
+  alt: "Racimo de setas de ostra (imagen ilustrativa)"
 ratingProveedor: 4.9
 numeroOpiniones: 74
 atraccionesRelacionadas:

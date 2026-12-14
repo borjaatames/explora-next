@@ -63,6 +63,21 @@ imagen: "/images/actividades/almeria/castala/via-ferrata.webp"
 imagenAlt: "Escaladores numa via ferrata"
 atraccionesRelacionadas:
 - "castala"
+galeria:
+- src: "/images/actividades/almeria/alpujarra/alpujarra-w50.webp"
+  alt: "Laujar de Andarax, na Alpujarra de Almería"
+- src: "/images/actividades/almeria/alpujarra/alpujarra-w51.webp"
+  alt: "Laujar de Andarax, na Alpujarra de Almería"
+- src: "/images/actividades/almeria/alpujarra/alpujarra-w52.webp"
+  alt: "Laujar de Andarax, na Alpujarra de Almería"
+- src: "/images/actividades/almeria/castala/castala-fundicion-1.webp"
+  alt: "Serra de Gádor e restos da antiga fundição de Castala"
+- src: "/images/actividades/almeria/castala/castala-fundicion-2.webp"
+  alt: "Encosta de Castala, na Alpujarra de Almería"
+- src: "/images/actividades/almeria/castala/castala-fundicion-3.webp"
+  alt: "Paisagem da serra de Gádor junto a Castala"
+- src: "/images/actividades/almeria/castala/castala-fundicion-4.webp"
+  alt: "Ruínas mineiras de Castala, em Berja"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

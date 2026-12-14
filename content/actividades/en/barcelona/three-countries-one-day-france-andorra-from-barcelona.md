@@ -74,6 +74,12 @@ galeria:
   alt: "Three Countries in One Day, France, Andorra and Spain (4)"
 - src: "https://imgcdn.bokun.tools/11b4ffda-6511-4477-b650-7d86b461117b.jpeg"
   alt: "Three Countries in One Day, France, Andorra and Spain (5)"
+- src: "/images/actividades/barcelona/andorra/andorra-la-vella-vista.webp"
+  alt: "Andorra la Vella among the mountains"
+- src: "/images/actividades/barcelona/andorra/ax-les-thermes.webp"
+  alt: "Riverside houses in Ax-les-Thermes, in the French Pyrenees"
+- src: "/images/actividades/barcelona/andorra/pas-de-la-casa.webp"
+  alt: "Pas de la Casa valley, on the border between Andorra and France"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

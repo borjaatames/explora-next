@@ -68,6 +68,10 @@ galeria:
   alt: "Mushroom growing"
 - src: "/images/actividades/menorca/setas/setas-w53.webp"
   alt: "Mushroom growing"
+- src: "/images/actividades/menorca/setas/cultivo-setas-ostra-1.webp"
+  alt: "Oyster mushrooms growing on shelves (illustrative image)"
+- src: "/images/actividades/menorca/setas/cultivo-setas-ostra-2.webp"
+  alt: "Cluster of oyster mushrooms (illustrative image)"
 ratingProveedor: 4.9
 numeroOpiniones: 74
 atraccionesRelacionadas:
