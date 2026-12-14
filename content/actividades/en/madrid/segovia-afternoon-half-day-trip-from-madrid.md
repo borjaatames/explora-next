@@ -82,8 +82,8 @@ galeria:
   alt: "The aqueduct of Segovia (6)"
 - src: "/images/actividades/segovia/acueducto/acueducto-arcos.webp"
   alt: "Arches of the Segovia Aqueduct"
-- src: "/images/actividades/segovia/catedral/catedral-segovia-coro.webp"
-  alt: "Choir of Segovia Cathedral"
+- src: "/images/actividades/segovia/catedral/catedral-exterior-2.webp"
+  alt: "Pinnacles of Segovia Cathedral"
 publicada: true
 destacada: false
 fecha: '2026-12-14'

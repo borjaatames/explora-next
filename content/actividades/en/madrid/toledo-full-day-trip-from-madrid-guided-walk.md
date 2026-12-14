@@ -83,8 +83,8 @@ galeria:
   alt: "Toledo and its cathedral seen from across the Tagus (6)"
 - src: "https://imgcdn.bokun.tools/ce726836-f2c5-4ffe-b2f5-0c4afa7cfd72.jpg"
   alt: "Toledo and its cathedral seen from across the Tagus (7)"
-- src: "/images/actividades/toledo/zocodover/zocodover-w00.webp"
-  alt: "Plaza de Zocodover, Toledo"
+- src: "/images/actividades/toledo/zocodover/plaza-zocodover.webp"
+  alt: "Plaza de Zocodover in Toledo"
 publicada: true
 destacada: false
 fecha: '2026-12-14'
