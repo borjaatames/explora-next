@@ -58,6 +58,21 @@ keywords:
 - "madrid sommelier tour"
 imagen: "https://imgcdn.bokun.tools/6365db86-3b4c-4469-8789-c031c9d70db7.jpeg"
 imagenAlt: "Wine and tapas in Madrid"
+galeria:
+- src: "/images/actividades/madrid/vinos-madrid/barricas-bodega.webp"
+  alt: "Oak wine barrels stacked in a winery cellar"
+- src: "/images/actividades/madrid/bodegas-vino/bodegas-vino-madrid-pexels-emanuele-nuccilli-1919977143-28826629-hero.webp"
+  alt: "Red wine being poured during the winery tasting"
+- src: "/images/actividades/madrid/tapas/tapas-madrid-20250720-croquetas-jamon-hero.webp"
+  alt: "Ham croquettes and traditional Madrid tapas"
+- src: "/images/actividades/madrid/la-latina/brindis-vino-tinto.webp"
+  alt: "Toasting with glasses of red wine at a bar"
+- src: "/images/actividades/madrid/plaza-mayor/plaza-mayor-madrid-crowds-gather-historic-espana-its-hero.webp"
+  alt: "Plaza Mayor, in the heart of the old town"
+- src: "/images/actividades/madrid/santa-ana/cana-tapa-sardina.webp"
+  alt: "Small beer with a sardine tapa on a Madrid bar counter"
+- src: "/images/actividades/madrid/vinos-madrid/cata-vino-blanco.webp"
+  alt: "White wine being poured at a tasting"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

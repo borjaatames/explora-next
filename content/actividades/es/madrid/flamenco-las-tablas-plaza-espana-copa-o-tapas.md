@@ -68,6 +68,18 @@ imagenAlt: "Bailaora con bata de cola turquesa en Las Tablas"
 galeria:
 - src: "https://imgcdn.bokun.tools/07849bb0-225a-42ba-af0c-90c8a5dfb892.jpeg"
   alt: "Bailaora con bata de cola turquesa en Las Tablas (2)"
+- src: "/images/actividades/madrid/gran-via/gran-via-callao-noche.webp"
+  alt: "Plaza del Callao y la Gran Vía de noche"
+- src: "/images/actividades/madrid/palacio-real/palacio-real-madrid-clear-day-royal-palace-tourists-hero.webp"
+  alt: "Fachada del Palacio Real de Madrid"
+- src: "/images/actividades/madrid/almudena/catedral-almudena-130826-211731-hero-hero.webp"
+  alt: "Catedral de la Almudena al atardecer iluminada, Madrid"
+- src: "/images/actividades/madrid/debod/templo-debod-brown-concrete-building-near-body-hero.webp"
+  alt: "Templo de Debod reflejado en su estanque"
+- src: "/images/actividades/madrid/plaza-mayor/plaza-mayor-madrid-crowds-gather-historic-espana-its-hero.webp"
+  alt: "La Plaza Mayor, en el corazón del Madrid de los Austrias"
+- src: "/images/actividades/madrid/gran-via/gran-via-madrid-52108703031-hero.webp"
+  alt: "La Gran Vía de Madrid con sus edificios históricos y el tráfico de la avenida"
 publicada: true
 destacada: false
 fecha: '2026-12-14'

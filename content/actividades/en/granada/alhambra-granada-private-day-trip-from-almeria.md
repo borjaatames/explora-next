@@ -85,6 +85,10 @@ galeria:
   alt: "Alhambra and Granada from Almería: private day trip (5)"
 - src: "https://imgcdn.bokun.tools/10f13173-a0ad-414e-abb8-236953ac83a8.jpg"
   alt: "Alhambra and Granada from Almería: private day trip (6)"
+- src: "/images/actividades/granada/alhambra/alhambra-granada-aerial-photography-brown-castle-hero.webp"
+  alt: "Aerial view of the Alhambra in Granada with the Sierra Nevada behind"
+- src: "/images/actividades/granada/palacios-nazaries/pexels-11049684-hero.webp"
+  alt: "The Partal of the Alhambra and its pool"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

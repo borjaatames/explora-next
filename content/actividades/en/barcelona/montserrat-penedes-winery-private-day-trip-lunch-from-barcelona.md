@@ -87,6 +87,10 @@ galeria:
   alt: "Montserrat and Penedès Winery: private day trip (5)"
 - src: "https://imgcdn.bokun.tools/436243a8-777d-46bc-a470-4b99f4a3ae57.jpg"
   alt: "Montserrat and Penedès Winery: private day trip (6)"
+- src: "/images/actividades/barcelona/penedes/codorniu-arcos-ladrillo.webp"
+  alt: "Brick arches of the Codorníu cellars, designed by Puig i Cadafalch"
+- src: "/images/actividades/barcelona/montserrat/basilica-montserrat-nave.webp"
+  alt: "Nave of the Montserrat Basilica with the altar at the end"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

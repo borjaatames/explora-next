@@ -73,6 +73,10 @@ galeria:
   alt: "Aceite de oliva en una almazara (5)"
 - src: "https://imgcdn.bokun.tools/73096209-d5dc-4662-b7a7-ed296de83e52.jpeg"
   alt: "Aceite de oliva en una almazara (6)"
+- src: "/images/actividades/sevilla/almazara/aceitunas-cosecha.webp"
+  alt: "Aceitunas recién cosechadas en las manos"
+- src: "/images/actividades/cordoba/olivar/fvc-mirador-olivares.webp"
+  alt: "Mirador sobre un mar de olivares en Andalucía"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

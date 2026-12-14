@@ -74,6 +74,12 @@ galeria:
   alt: "Barcelona, una de las paradas de la audioguía (4)"
 - src: "https://imgcdn.bokun.tools/4e9eba5e-452c-4a73-bcb2-0f1d9631a5ee.jpeg"
   alt: "Barcelona, una de las paradas de la audioguía (5)"
+- src: "/images/actividades/barcelona/gotico/barrio-gotico-barcelona-cathedral-spain-architecture-hero-hero.webp"
+  alt: "Calles medievales del Barrio Gótico de Barcelona con la catedral al fondo"
+- src: "/images/actividades/barcelona/sagrada-familia/cripta-sagrada-familia.webp"
+  alt: "Cripta de la Sagrada Familia, donde está enterrado Gaudí"
+- src: "/images/actividades/barcelona/park-guell/park-guell-50030738571-hero-hero.webp"
+  alt: "Terraza con el banco ondulado de mosaico de Park Guell y vistas de Barcelona y el mar al fondo"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

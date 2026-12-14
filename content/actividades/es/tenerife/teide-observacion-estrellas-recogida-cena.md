@@ -57,6 +57,21 @@ keywords:
 - "estrellas teide con recogida"
 imagen: "https://imgcdn.bokun.tools/b1371368-e621-4f90-8557-800ec40f1b7e.jpeg"
 imagenAlt: "Cielo estrellado sobre el Teide"
+galeria:
+- src: "/images/actividades/tenerife/estrellas/atardecer-islas.webp"
+  alt: "Puesta de sol con islas vecinas en el horizonte"
+- src: "/images/actividades/tenerife/observatorio/observatorio-teide-01.webp"
+  alt: "Observatorio del Teide en Izaña, con sus telescopios sobre la montaña"
+- src: "/images/actividades/tenerife/teide/canadas-lava.webp"
+  alt: "Paisaje volcánico de las Cañadas del Teide al atardecer"
+- src: "/images/actividades/tenerife/teleferico/canadas-desde-arriba.webp"
+  alt: "La caldera de Las Cañadas desde las alturas"
+- src: "/images/actividades/tenerife/estrellas/atardecer-observadores.webp"
+  alt: "Observadores del atardecer sobre las nubes en el Teide"
+- src: "/images/actividades/tenerife/observatorio/observatorio-teide-02.webp"
+  alt: "Cúpulas blancas de los telescopios del Observatorio del Teide"
+- src: "/images/actividades/tenerife/teide/canadas-panoramica.webp"
+  alt: "Las Cañadas del Teide"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

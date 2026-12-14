@@ -59,6 +59,18 @@ imagenAlt: "Tuk-tuk eléctrico en Madrid"
 galeria:
 - src: "https://imgcdn.bokun.tools/47b11225-f426-4a94-8023-3f0235a548b4.jpeg"
   alt: "Tuk-tuk eléctrico en Madrid (2)"
+- src: "/images/actividades/madrid/tuk-tuk-vive-madriz/tuk-tuk-madrid-arco-clientes.webp"
+  alt: "Clientes en el tuk tuk bajo un arco del centro de Madrid"
+- src: "/images/actividades/madrid/retiro/parque-del-retiro-capture-beautiful-palacio-cristal-hero.webp"
+  alt: "Palacio de Cristal en el Retiro"
+- src: "/images/actividades/madrid/plaza-cibeles/plaza-cibeles-busy-street-scene-spanish-flags-hero.webp"
+  alt: "Plaza de Cibeles con el Palacio de Comunicaciones"
+- src: "/images/actividades/madrid/puerta-alcala/puerta-alcala-madrid-monument-madrid-center-hero.webp"
+  alt: "Puerta de Alcalá"
+- src: "/images/actividades/madrid/gran-via/gran-via-callao-noche.webp"
+  alt: "Plaza del Callao y la Gran Vía de noche"
+- src: "/images/actividades/madrid/tuk-tuk-vive-madriz/tuk-tuk-madrid-bernabeu-familia.webp"
+  alt: "Familia junto al tuk tuk frente al estadio Santiago Bernabéu"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

@@ -80,6 +80,12 @@ galeria:
   alt: "Granada, one of the audio guide stops (4)"
 - src: "https://imgcdn.bokun.tools/20518a75-3561-4a82-97d2-4bcafd6fd3a2.jpeg"
   alt: "Granada, one of the audio guide stops (5)"
+- src: "/images/actividades/granada/alhambra-granada/alhambra-granada-aerial-view-fortress-showcasing-hero-hero.webp"
+  alt: "Aerial view of Alhambra fortress in Granada with palace grounds and surrounding walls"
+- src: "/images/actividades/granada/albaicin/albaicin-granada-calle-empedrada-hero.webp"
+  alt: "Mirador de San Nicolás in the Albaicín with views of the Alhambra at sunset"
+- src: "/images/actividades/granada/catedral/fachada-principal-alonso-cano.webp"
+  alt: "Main facade of Granada Cathedral, by Alonso Cano"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

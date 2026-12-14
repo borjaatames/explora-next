@@ -82,6 +82,10 @@ galeria:
   alt: "Private football tour in Madrid: Bernabéu and Legends museum (4)"
 - src: "https://imgcdn.bokun.tools/bd37fc31-6968-4a73-990e-ed54a064cf07.jpeg"
   alt: "Private football tour in Madrid: Bernabéu and Legends museum (5)"
+- src: "/images/actividades/madrid/bernabeu-nuevo/bernabeu-aerea-atardecer.webp"
+  alt: "Aerial view of the new Bernabéu at sunset with the roof closed"
+- src: "/images/actividades/madrid/santiago-bernabeu/YRL5ANY7DA7VLVE6CQAJQXCOXA-hero.webp"
+  alt: "Real Madrid dressing room at the Santiago Bernabéu Stadium"
 publicada: true
 destacada: false
 fecha: '2026-12-02'

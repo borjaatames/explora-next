@@ -71,6 +71,10 @@ galeria:
   alt: "Montserrat Abbey (5)"
 - src: "https://imgcdn.bokun.tools/10b57cef-2f26-4b86-bc21-325883c9242e.jpeg"
   alt: "Montserrat Abbey (6)"
+- src: "/images/actividades/barcelona/montserrat/basilica-montserrat-nave.webp"
+  alt: "Nave of the Montserrat Basilica with the altar at the end"
+- src: "/images/actividades/barcelona/montserrat-nuevas/montserrat-basilica-02.webp"
+  alt: "The Montserrat basilica facade from the atrium"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

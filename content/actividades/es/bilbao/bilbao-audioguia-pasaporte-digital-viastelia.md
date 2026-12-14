@@ -74,6 +74,12 @@ galeria:
   alt: "Bilbao, una de las paradas de la audioguía (4)"
 - src: "https://imgcdn.bokun.tools/05aae4dc-9e7e-4ce0-b3d0-b13636eb9baf.jpeg"
   alt: "Bilbao, una de las paradas de la audioguía (5)"
+- src: "/images/actividades/bilbao/guggenheim/fbi-bilbao-vista-guggenheim.webp"
+  alt: "Vista de Bilbao desde lo alto con el Guggenheim junto a la ría"
+- src: "/images/actividades/bilbao/casco-viejo/bilbao-artxanda.webp"
+  alt: "Bilbao visto desde el monte Artxanda"
+- src: "/images/actividades/bilbao/ria/barco-ria.webp"
+  alt: "Barco turístico navegando por la ría de Bilbao"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

@@ -58,6 +58,21 @@ keywords:
 - "tour vinos madrid sumiller"
 imagen: "https://imgcdn.bokun.tools/6365db86-3b4c-4469-8789-c031c9d70db7.jpeg"
 imagenAlt: "Vinos y tapas en Madrid"
+galeria:
+- src: "/images/actividades/madrid/vinos-madrid/barricas-bodega.webp"
+  alt: "Barricas de roble apiladas en una bodega"
+- src: "/images/actividades/madrid/bodegas-vino/bodegas-vino-madrid-pexels-emanuele-nuccilli-1919977143-28826629-hero.webp"
+  alt: "Un sumiller sirve vino tinto en la bodega"
+- src: "/images/actividades/madrid/tapas/tapas-madrid-20250720-croquetas-jamon-hero.webp"
+  alt: "Ración de croquetas de jamón"
+- src: "/images/actividades/madrid/la-latina/brindis-vino-tinto.webp"
+  alt: "Brindis con copas de vino tinto en una barra"
+- src: "/images/actividades/madrid/plaza-mayor/plaza-mayor-madrid-crowds-gather-historic-espana-its-hero.webp"
+  alt: "La Plaza Mayor, en el corazón del Madrid de los Austrias"
+- src: "/images/actividades/madrid/santa-ana/cana-tapa-sardina.webp"
+  alt: "Caña de cerveza con tapa de sardina en la barra de un bar madrileño"
+- src: "/images/actividades/madrid/vinos-madrid/cata-vino-blanco.webp"
+  alt: "Servicio de vino blanco en una cata"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

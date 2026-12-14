@@ -74,6 +74,12 @@ galeria:
   alt: "Private Day Trip to Montserrat by Car with Driver (4)"
 - src: "https://imgcdn.bokun.tools/852b21d8-f855-4408-9a07-ed03cc0f40aa.jpeg"
   alt: "Private Day Trip to Montserrat by Car with Driver (5)"
+- src: "/images/actividades/barcelona/montserrat/basilica-montserrat-nave.webp"
+  alt: "Nave of the Montserrat Basilica with the altar at the end"
+- src: "/images/actividades/barcelona/montserrat-nuevas/montserrat-basilica-02.webp"
+  alt: "The Montserrat basilica facade from the atrium"
+- src: "/images/actividades/barcelona/montserrat/cremallera-estacion-monasterio.webp"
+  alt: "Rack railway train at the upper station, next to Montserrat monastery"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

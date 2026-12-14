@@ -81,6 +81,8 @@ galeria:
   alt: "Tenerife, a stop on the mobile tour (6)"
 - src: "https://imgcdn.bokun.tools/b77c6c33-a258-445b-b207-13d56e15301d.jpg"
   alt: "Tenerife, a stop on the mobile tour (7)"
+- src: "/images/actividades/tenerife/santa-cruz/auditorio-tenerife-dia.webp"
+  alt: "Auditorio de Tenerife by the sea"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

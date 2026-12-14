@@ -77,6 +77,8 @@ galeria:
   alt: "Private Car Tour with Driver (6)"
 - src: "https://imgcdn.bokun.tools/ed90c682-5d88-4f97-999a-3fe7772ae43c.jpeg"
   alt: "Private Car Tour with Driver (7)"
+- src: "/images/actividades/madrid/gran-via/gran-via-callao-noche.webp"
+  alt: "Plaza del Callao and Gran Vía at night"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

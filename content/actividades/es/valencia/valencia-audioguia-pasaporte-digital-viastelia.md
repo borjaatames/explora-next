@@ -74,6 +74,12 @@ galeria:
   alt: "Valencia, una de las paradas de la audioguía (4)"
 - src: "https://imgcdn.bokun.tools/f9837409-f714-489e-a9a7-74d1740e2fbe.jpeg"
   alt: "Valencia, una de las paradas de la audioguía (5)"
+- src: "/images/actividades/valencia/centro/catedral-nave-central.webp"
+  alt: "Nave central de la catedral de Valencia"
+- src: "/images/actividades/valencia/ciudad-artes-ciencias/arquitectura-moderna-ciudad-artes.webp"
+  alt: "Arquitectura moderna simétrica de la Ciudad de las Artes y Ciencias"
+- src: "/images/actividades/valencia/albufera/albufera-cielo-naranja-barca.webp"
+  alt: "Albufera de Valencia al atardecer"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

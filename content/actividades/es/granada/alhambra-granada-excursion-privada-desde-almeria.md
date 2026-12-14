@@ -85,6 +85,10 @@ galeria:
   alt: "Alhambra y Granada desde Almería: excursión privada (5)"
 - src: "https://imgcdn.bokun.tools/10f13173-a0ad-414e-abb8-236953ac83a8.jpg"
   alt: "Alhambra y Granada desde Almería: excursión privada (6)"
+- src: "/images/actividades/granada/alhambra/alhambra-granada-aerial-photography-brown-castle-hero.webp"
+  alt: "Vista aérea de la Alhambra de Granada con Sierra Nevada al fondo"
+- src: "/images/actividades/granada/palacios-nazaries/pexels-11049684-hero.webp"
+  alt: "Arco de mocarabes con inscripciones arabes en los Palacios Nazaries"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

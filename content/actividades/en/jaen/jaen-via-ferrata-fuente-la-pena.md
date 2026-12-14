@@ -61,6 +61,21 @@ keywords:
 - "fuente la peña"
 imagen: "/images/actividades/jaen/fuente-la-pena/via-ferrata-escalador.webp"
 imagenAlt: "Climber on a via ferrata"
+galeria:
+- src: "/images/actividades/jaen/castillo/castillo-w00.webp"
+  alt: "Santa Catalina Castle, Jaén"
+- src: "/images/actividades/jaen/catedral/catedral-jaen-noche.webp"
+  alt: "Jaén Cathedral lit up at night"
+- src: "/images/actividades/jaen/castillo-santa-catalina/puerta-castillo.webp"
+  alt: "Gate of Santa Catalina Castle"
+- src: "/images/actividades/jaen/catedral-jaen/catedral-jaen-498573-2.webp"
+  alt: "Jaén Cathedral"
+- src: "/images/actividades/jaen/olivar/olivar-549399-2.webp"
+  alt: "Olive groves of Jaén"
+- src: "/images/actividades/jaen/castillo/castillo-w02.webp"
+  alt: "Santa Catalina Castle, Jaén"
+- src: "/images/actividades/jaen/catedral/catedral-w00.webp"
+  alt: "Jaén Cathedral"
 atraccionesRelacionadas:
 - "fuente-la-pena"
 publicada: true

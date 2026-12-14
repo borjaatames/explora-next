@@ -57,6 +57,21 @@ keywords:
 - "stargazing tenerife pickup"
 imagen: "https://imgcdn.bokun.tools/b1371368-e621-4f90-8557-800ec40f1b7e.jpeg"
 imagenAlt: "Starry sky over Mount Teide"
+galeria:
+- src: "/images/actividades/tenerife/estrellas/atardecer-islas.webp"
+  alt: "Sunset with neighbouring islands on the horizon"
+- src: "/images/actividades/tenerife/observatorio/observatorio-teide-01.webp"
+  alt: "The domes of the Izaña Observatory"
+- src: "/images/actividades/tenerife/teide/canadas-lava.webp"
+  alt: "Lava flows in Las Cañadas del Teide"
+- src: "/images/actividades/tenerife/teleferico/canadas-desde-arriba.webp"
+  alt: "The Las Cañadas caldera from above"
+- src: "/images/actividades/tenerife/estrellas/atardecer-observadores.webp"
+  alt: "Sunset watchers above the clouds on Teide"
+- src: "/images/actividades/tenerife/observatorio/observatorio-teide-02.webp"
+  alt: "White telescope domes at the Teide Observatory"
+- src: "/images/actividades/tenerife/teide/canadas-panoramica.webp"
+  alt: "Panorama of Las Cañadas del Teide"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

@@ -83,6 +83,8 @@ galeria:
   alt: "Private tour of the Royal Palace of Madrid (5)"
 - src: "https://imgcdn.bokun.tools/45d949c4-1c22-4e51-879d-dfe3d0212d5d.jpeg"
   alt: "Private tour of the Royal Palace of Madrid (6)"
+- src: "/images/actividades/madrid/palacio-real-privado/pexels-fachada-detalle.webp"
+  alt: "Corner of the Royal Palace façade against a blue sky"
 publicada: true
 destacada: false
 fecha: '2026-12-02'

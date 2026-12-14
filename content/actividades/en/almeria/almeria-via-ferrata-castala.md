@@ -61,6 +61,13 @@ keywords:
 - "via ferrata almeria"
 imagen: "/images/actividades/almeria/castala/via-ferrata.webp"
 imagenAlt: "Climbers on a via ferrata"
+galeria:
+- src: "/images/actividades/almeria/alpujarra/alpujarra-w50.webp"
+  alt: "Laujar de Andarax, Alpujarra almeriense"
+- src: "/images/actividades/almeria/alpujarra/alpujarra-w51.webp"
+  alt: "Laujar de Andarax, Alpujarra almeriense"
+- src: "/images/actividades/almeria/alpujarra/alpujarra-w52.webp"
+  alt: "Laujar de Andarax, Alpujarra almeriense"
 atraccionesRelacionadas:
 - "castala"
 publicada: true

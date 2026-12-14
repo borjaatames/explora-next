@@ -72,6 +72,12 @@ galeria:
   alt: "The Rock of Gibraltar (4)"
 - src: "https://imgcdn.bokun.tools/1a55433a-829b-42dc-9a8c-3303ea8b7a35.jpeg"
   alt: "The Rock of Gibraltar (5)"
+- src: "/images/actividades/malaga/gibraltar/cueva-san-miguel-auditorio.webp"
+  alt: "The natural auditorium of St Michael's Cave in the Rock of Gibraltar"
+- src: "/images/actividades/jerez-de-la-frontera/gibraltar/ciudad-puerto-desde-penon.webp"
+  alt: "Gibraltar town and harbour seen from the Rock"
+- src: "/images/actividades/malaga/gibraltar/cueva-san-miguel-estalactitas.webp"
+  alt: "Stalactite formations in St Michael's Cave, Gibraltar"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

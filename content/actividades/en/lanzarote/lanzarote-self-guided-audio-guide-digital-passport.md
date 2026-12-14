@@ -80,6 +80,12 @@ galeria:
   alt: "Lanzarote, one of the audio guide stops (4)"
 - src: "https://imgcdn.bokun.tools/d4f726a4-c842-4131-873c-78d8dd0e5e3e.jpeg"
   alt: "Lanzarote, one of the audio guide stops (5)"
+- src: "/images/actividades/lanzarote/zonas/arrecife-barcas.webp"
+  alt: "Fishing boats in Arrecife, Lanzarote's capital"
+- src: "/images/actividades/lanzarote/timanfaya/flz-colada-lava.webp"
+  alt: "Solidified lava flow in Timanfaya"
+- src: "/images/actividades/lanzarote/papagayo/flz-acantilados-playa.webp"
+  alt: "Cliffs and beach at Playas de Papagayo"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

@@ -87,6 +87,8 @@ galeria:
   alt: "Roman remains in Andalusia (6)"
 - src: "https://imgcdn.bokun.tools/93ac67c7-7256-4e80-92d4-fec87be1876c.jpeg"
   alt: "Roman remains in Andalusia (7)"
+- src: "/images/actividades/cadiz/baelo-claudia/baelo-claudia-01.webp"
+  alt: "Roman ruins of Baelo Claudia by the sea"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

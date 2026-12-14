@@ -74,6 +74,8 @@ galeria:
   alt: "Park Güell (6)"
 - src: "https://imgcdn.bokun.tools/b0b9a9e7-c555-4e3f-a14d-ed288339cc2e.jpg"
   alt: "Park Güell (7)"
+- src: "/images/actividades/barcelona/park-guell/park-guell-50030738571-hero-hero.webp"
+  alt: "Terrace with Park Guell's wavy mosaic bench and views of Barcelona and the sea in the background"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

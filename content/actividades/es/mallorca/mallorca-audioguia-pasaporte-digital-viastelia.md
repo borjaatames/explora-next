@@ -74,6 +74,12 @@ galeria:
   alt: "Mallorca, una de las paradas de la audioguía (4)"
 - src: "https://imgcdn.bokun.tools/a9d2f1e1-2324-4eab-80d6-f0c7ea3f97c7.jpeg"
   alt: "Mallorca, una de las paradas de la audioguía (5)"
+- src: "/images/actividades/mallorca/catedral-palma/baldaquino-gaudi.webp"
+  alt: "Baldaquino de Gaudí sobre el altar mayor de La Seu"
+- src: "/images/actividades/mallorca/soller/port-de-soller-bahia.webp"
+  alt: "Bahía de Port de Sóller desde donde sale el barco"
+- src: "/images/actividades/mallorca/valldemossa/valldemossa-01.webp"
+  alt: "Iglesia de la Real Cartuja de Valldemossa"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

@@ -68,6 +68,18 @@ imagenAlt: "Dancer with a turquoise bata de cola at Las Tablas"
 galeria:
 - src: "https://imgcdn.bokun.tools/07849bb0-225a-42ba-af0c-90c8a5dfb892.jpeg"
   alt: "Dancer with a turquoise bata de cola at Las Tablas (2)"
+- src: "/images/actividades/madrid/gran-via/gran-via-callao-noche.webp"
+  alt: "Plaza del Callao and Gran Vía at night"
+- src: "/images/actividades/madrid/palacio-real/palacio-real-madrid-clear-day-royal-palace-tourists-hero.webp"
+  alt: "Façade of the Royal Palace of Madrid"
+- src: "/images/actividades/madrid/almudena/catedral-almudena-130826-211731-hero-hero.webp"
+  alt: "Almudena Cathedral illuminated at dusk with ornate white facade and blue dome in Madrid"
+- src: "/images/actividades/madrid/debod/templo-debod-brown-concrete-building-near-body-hero.webp"
+  alt: "Temple of Debod reflected in its pool"
+- src: "/images/actividades/madrid/plaza-mayor/plaza-mayor-madrid-crowds-gather-historic-espana-its-hero.webp"
+  alt: "Plaza Mayor, in the heart of the old town"
+- src: "/images/actividades/madrid/gran-via/gran-via-madrid-52108703031-hero.webp"
+  alt: "Madrid's Gran Vía with its historic buildings and avenue traffic"
 publicada: true
 destacada: false
 fecha: '2026-12-14'

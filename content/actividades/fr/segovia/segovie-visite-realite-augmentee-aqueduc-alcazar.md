@@ -85,6 +85,16 @@ galeria:
   alt: "Arches de l'aqueduc de Ségovie"
 - src: "https://imgcdn.bokun.tools/afd98c46-a199-48db-9570-edc0a6e53a2a.jpg"
   alt: "Jardins et tour de la cathédrale de Ségovie sur le parcours"
+- src: "/images/actividades/madrid/acueducto-segovia/acueducto-segovia-aqueduct-01-hero.webp"
+  alt: "Aqueduc de Ségovie"
+- src: "/images/actividades/segovia/panoramica/panoramica-w00.webp"
+  alt: "Vue de Ségovie"
+- src: "/images/actividades/segovia/catedral/catedral-segovia-coro.webp"
+  alt: "Chœur de la cathédrale de Ségovie"
+- src: "/images/actividades/segovia/plaza-mayor/plaza-mayor-w00.webp"
+  alt: "Plaza Mayor, Ségovie"
+- src: "/images/actividades/madrid/alcazar-segovia/alcazar-segovia-alcazar-05-2017-10-22-hero.webp"
+  alt: "L'Alcázar de Ségovie au coucher du soleil"
 publicada: true
 destacada: false
 fecha: '2026-12-14'

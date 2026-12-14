@@ -74,6 +74,8 @@ galeria:
   alt: "Royal Palace of Madrid and Gardens (6)"
 - src: "https://imgcdn.bokun.tools/4cd7bbcf-118e-44f3-b89d-4e2d89ddd59d.jpeg"
   alt: "Royal Palace of Madrid and Gardens (7)"
+- src: "/images/actividades/madrid/palacio-real/palacio-real-madrid-clear-day-royal-palace-tourists-hero.webp"
+  alt: "Façade of the Royal Palace of Madrid"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

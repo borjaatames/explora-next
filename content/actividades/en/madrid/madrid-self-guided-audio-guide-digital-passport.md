@@ -84,6 +84,8 @@ galeria:
   alt: "Madrid, one of the audio guide stops (6)"
 - src: "https://imgcdn.bokun.tools/7d9b91b6-03d5-4dfb-851f-1e61a135be4e.jpeg"
   alt: "Madrid, one of the audio guide stops (7)"
+- src: "/images/actividades/madrid/plaza-mayor/plaza-mayor-madrid-crowds-gather-historic-espana-its-hero.webp"
+  alt: "Plaza Mayor, in the heart of the old town"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

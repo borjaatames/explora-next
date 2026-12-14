@@ -71,6 +71,14 @@ galeria:
   alt: "Traslado privado de Granada a Sevilla (3)"
 - src: "https://imgcdn.bokun.tools/cc4d003b-3a94-4030-a6c3-048b7cbf31ab.jpg"
   alt: "Traslado privado de Granada a Sevilla (4)"
+- src: "/images/actividades/granada/alhambra/alhambra-granada-aerial-photography-brown-castle-hero.webp"
+  alt: "Vista aérea de la Alhambra de Granada con Sierra Nevada al fondo"
+- src: "/images/actividades/sevilla/catedral-giralda/catedral-giralda-pexels-27548551.webp"
+  alt: "La Giralda vista desde los muros del Real Alcázar"
+- src: "/images/actividades/sevilla/plaza-espana/plaza-espana-pexels-28989039.webp"
+  alt: "Galería de la Plaza de España con sus bancos de azulejos"
+- src: "/images/actividades/granada/albaicin/albaicin-granada-calle-empedrada-hero.webp"
+  alt: "Mirador de San Nicolás del Albaicín con vistas a la Alhambra al atardecer"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

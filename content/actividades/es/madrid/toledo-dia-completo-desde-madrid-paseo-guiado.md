@@ -83,6 +83,8 @@ galeria:
   alt: "Toledo y su catedral vistos desde el otro lado del Tajo (6)"
 - src: "https://imgcdn.bokun.tools/ce726836-f2c5-4ffe-b2f5-0c4afa7cfd72.jpg"
   alt: "Toledo y su catedral vistos desde el otro lado del Tajo (7)"
+- src: "/images/actividades/toledo/zocodover/plaza-zocodover.webp"
+  alt: "Plaza de Zocodover en Toledo"
 publicada: true
 destacada: false
 fecha: '2026-12-14'

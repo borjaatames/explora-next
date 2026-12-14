@@ -82,6 +82,10 @@ galeria:
   alt: "Gran Canaria, one of the audio guide stops (5)"
 - src: "https://imgcdn.bokun.tools/7044a6be-bb34-4634-9759-41372ac2ecbe.jpeg"
   alt: "Gran Canaria, one of the audio guide stops (6)"
+- src: "/images/actividades/gran-canaria/norte/agaete-iglesia-hero.webp"
+  alt: "Chapel by the port of Agaete"
+- src: "/images/actividades/gran-canaria/roque-nublo/fgc-caminantes-meseta-roque-nublo.webp"
+  alt: "Hikers on the Roque Nublo plateau"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

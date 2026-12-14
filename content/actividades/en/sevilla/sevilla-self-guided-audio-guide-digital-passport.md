@@ -80,6 +80,12 @@ galeria:
   alt: "Seville, one of the audio guide stops (4)"
 - src: "https://imgcdn.bokun.tools/815b3a16-0ecd-4e94-a807-6fe476a55728.jpeg"
   alt: "Seville, one of the audio guide stops (5)"
+- src: "/images/actividades/sevilla/catedral-giralda/catedral-giralda-pexels-27548551.webp"
+  alt: "Seville Cathedral and the Giralda"
+- src: "/images/actividades/sevilla/plaza-espana/plaza-espana-pexels-28989039.webp"
+  alt: "Plaza de España arcade with its tiled benches"
+- src: "/images/actividades/sevilla/real-alcazar/real-alcazar-pexels-16627228.webp"
+  alt: "Facade of the Palace of Pedro I in the Royal Alcázar of Seville"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

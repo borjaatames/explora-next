@@ -74,6 +74,12 @@ galeria:
   alt: "Private Day Trip to Figueres and the Dalí Museum (4)"
 - src: "https://imgcdn.bokun.tools/6eb10307-1954-4b86-aa40-183aa67db4e4.jpeg"
   alt: "Private Day Trip to Figueres and the Dalí Museum (5)"
+- src: "/images/actividades/girona/dali-figueres/dali-figueres-hero.webp"
+  alt: "Dalí Theatre-Museum in Figueres"
+- src: "/images/actividades/girona/cadaques/cadaques-bahia.webp"
+  alt: "Cadaqués bay with boats and the white village"
+- src: "/images/actividades/girona/catedral-girona/catedral-girona-01.webp"
+  alt: "Girona Cathedral at the top of its steps"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

@@ -86,6 +86,16 @@ galeria:
   alt: "Personaje de don Juan Tenorio visto con las gafas de realidad aumentada junto a la Hostería del Laurel"
 - src: "/images/actividades/sevilla/santa-cruz/barrio-santa-cruz-sevilla-callejon-agua-2023an002-hero.webp"
   alt: "Callejón del Agua, en el barrio de Santa Cruz"
+- src: "/images/actividades/sevilla/real-alcazar/real-alcazar-pexels-16627228.webp"
+  alt: "Fachada del Palacio de Pedro I en el Real Alcázar de Sevilla"
+- src: "/images/actividades/sevilla/catedral-giralda/catedral-giralda-pexels-27548551.webp"
+  alt: "La Giralda vista desde los muros del Real Alcázar"
+- src: "/images/actividades/sevilla/real-alcazar/real-alcazar-pexels-31538422.webp"
+  alt: "Arcos mudéjares del Palacio de Pedro I"
+- src: "/images/actividades/sevilla/catedral-giralda/catedral-giralda-pexels-30643235.webp"
+  alt: "Fachada de la Catedral de Sevilla entre palmeras"
+- src: "/images/actividades/sevilla/real-alcazar/real-alcazar-pexels-31538426.webp"
+  alt: "Detalle de las yeserías mudéjares del Alcázar"
 publicada: true
 destacada: false
 fecha: '2026-12-14'

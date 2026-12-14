@@ -71,6 +71,10 @@ galeria:
   alt: "excursión privada a Segovia en coche con conductor (5)"
 - src: "https://imgcdn.bokun.tools/e126e910-3b55-4110-8fa3-877a101c45fc.jpeg"
   alt: "excursión privada a Segovia en coche con conductor (6)"
+- src: "/images/actividades/segovia/acueducto/acueducto-arcos.webp"
+  alt: "Arcos del Acueducto de Segovia"
+- src: "/images/actividades/segovia/alcazar-segovia/alcazar-segovia-alcazar-22-2017-10-24-hero-hero.webp"
+  alt: "Castillo del Alcázar de Segovia, fortaleza medieval de piedra clara en lo alto de la ciudad"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

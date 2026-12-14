@@ -87,6 +87,12 @@ galeria:
   alt: "Columnas del Templo Romano de Córdoba al anochecer"
 - src: "https://imgcdn.bokun.tools/ab25daa6-984b-4947-8ed5-f232f3693fd9.jpeg"
   alt: "Flores de Pascua rojas con luces desenfocadas al fondo"
+- src: "/images/actividades/cordoba/mezquita/arcos-ampliacion.webp"
+  alt: "Arcos de la ampliación de Alhakén II"
+- src: "/images/actividades/cordoba/juderia/alcazar-estanques.webp"
+  alt: "Estanques y almenas del Alcázar"
+- src: "/images/actividades/cordoba/patios/patio-arcos.webp"
+  alt: "Patio con arcos y flores"
 publicada: true
 destacada: false
 fecha: '2026-12-09'

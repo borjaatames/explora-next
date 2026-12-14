@@ -80,6 +80,12 @@ galeria:
   alt: "Barcelona, one of the audio guide stops (4)"
 - src: "https://imgcdn.bokun.tools/4e9eba5e-452c-4a73-bcb2-0f1d9631a5ee.jpeg"
   alt: "Barcelona, one of the audio guide stops (5)"
+- src: "/images/actividades/barcelona/gotico/barrio-gotico-barcelona-cathedral-spain-architecture-hero-hero.webp"
+  alt: "Medieval streets of Barcelona's Gothic Quarter with the cathedral behind"
+- src: "/images/actividades/barcelona/sagrada-familia/cripta-sagrada-familia.webp"
+  alt: "The Sagrada Família in Barcelona"
+- src: "/images/actividades/barcelona/park-guell/park-guell-50030738571-hero-hero.webp"
+  alt: "Terrace with Park Guell's wavy mosaic bench and views of Barcelona and the sea in the background"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

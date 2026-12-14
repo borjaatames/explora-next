@@ -71,6 +71,14 @@ galeria:
   alt: "Private transfer from Granada to Seville (3)"
 - src: "https://imgcdn.bokun.tools/cc4d003b-3a94-4030-a6c3-048b7cbf31ab.jpg"
   alt: "Private transfer from Granada to Seville (4)"
+- src: "/images/actividades/granada/alhambra/alhambra-granada-aerial-photography-brown-castle-hero.webp"
+  alt: "Aerial view of the Alhambra in Granada with the Sierra Nevada behind"
+- src: "/images/actividades/sevilla/catedral-giralda/catedral-giralda-pexels-27548551.webp"
+  alt: "Seville Cathedral and the Giralda"
+- src: "/images/actividades/sevilla/plaza-espana/plaza-espana-pexels-28989039.webp"
+  alt: "Plaza de España arcade with its tiled benches"
+- src: "/images/actividades/granada/albaicin/albaicin-granada-calle-empedrada-hero.webp"
+  alt: "Mirador de San Nicolás in the Albaicín with views of the Alhambra at sunset"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

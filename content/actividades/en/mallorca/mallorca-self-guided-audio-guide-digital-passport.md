@@ -80,6 +80,12 @@ galeria:
   alt: "Mallorca, one of the audio guide stops (4)"
 - src: "https://imgcdn.bokun.tools/a9d2f1e1-2324-4eab-80d6-f0c7ea3f97c7.jpeg"
   alt: "Mallorca, one of the audio guide stops (5)"
+- src: "/images/actividades/mallorca/catedral-palma/baldaquino-gaudi.webp"
+  alt: "Gaudí's canopy over the main altar of La Seu"
+- src: "/images/actividades/mallorca/soller/port-de-soller-bahia.webp"
+  alt: "Port de Sóller bay, where the boat departs from"
+- src: "/images/actividades/mallorca/valldemossa/valldemossa-01.webp"
+  alt: "Church of the Royal Charterhouse of Valldemossa"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

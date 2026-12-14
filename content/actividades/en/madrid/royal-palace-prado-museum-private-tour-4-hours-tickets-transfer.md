@@ -86,6 +86,8 @@ galeria:
   alt: "Private tour of the Royal Palace and the Prado Museum (6)"
 - src: "https://imgcdn.bokun.tools/c4a30748-90bc-4419-a7f2-b82c92d153bb.jpg"
   alt: "Private tour of the Royal Palace and the Prado Museum (7)"
+- src: "/images/actividades/madrid/palacio-real/palacio-real-madrid-clear-day-royal-palace-tourists-hero.webp"
+  alt: "Façade of the Royal Palace of Madrid"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

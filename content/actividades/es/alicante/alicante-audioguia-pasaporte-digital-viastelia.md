@@ -74,6 +74,12 @@ galeria:
   alt: "Alicante, una de las paradas de la audioguía (4)"
 - src: "https://imgcdn.bokun.tools/2b3236cb-c474-487c-8ac3-3119b783b506.jpeg"
   alt: "Alicante, una de las paradas de la audioguía (5)"
+- src: "/images/actividades/alicante/centro/ayuntamiento.webp"
+  alt: "Ayuntamiento de Alicante"
+- src: "/images/actividades/alicante/costa/cabo-huertas-atardecer.webp"
+  alt: "El Cabo de las Huertas al atardecer"
+- src: "/images/actividades/alicante/tabarca/faro-tabarca-campo.webp"
+  alt: "Faro de la isla de Tabarca, Alicante"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

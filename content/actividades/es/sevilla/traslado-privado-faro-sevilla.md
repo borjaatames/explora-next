@@ -78,6 +78,10 @@ galeria:
   alt: "Traslado privado de Faro a Sevilla (5)"
 - src: "https://imgcdn.bokun.tools/b19afcb6-1fc0-4e93-a3a1-da4477460a66.jpg"
   alt: "Traslado privado de Faro a Sevilla (6)"
+- src: "/images/actividades/huelva/faro/faro-w00.webp"
+  alt: "Faro, Algarve"
+- src: "/images/actividades/sevilla/plaza-espana/plaza-espana-pexels-28989039.webp"
+  alt: "Galería de la Plaza de España con sus bancos de azulejos"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

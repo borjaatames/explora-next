@@ -74,6 +74,12 @@ galeria:
   alt: "Ibiza y Formentera, una de las paradas de la audioguía (4)"
 - src: "https://imgcdn.bokun.tools/90acdd60-2374-4764-bda2-bbc0eaf29fad.jpeg"
   alt: "Ibiza y Formentera, una de las paradas de la audioguía (5)"
+- src: "/images/actividades/ibiza/calas/bano-desde-barco-excursion.webp"
+  alt: "Bañistas en el agua junto a un barco de excursión fondeado cerca de la costa"
+- src: "/images/actividades/ibiza/formentera/estacion-maritima.webp"
+  alt: "Estación marítima de Formentera en el puerto de Ibiza"
+- src: "/images/actividades/ibiza/vedra/es-vedra-acantilados.webp"
+  alt: "Acantilados de Es Vedrà"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

@@ -59,6 +59,18 @@ imagenAlt: "Electric tuk-tuk in Madrid"
 galeria:
 - src: "https://imgcdn.bokun.tools/47b11225-f426-4a94-8023-3f0235a548b4.jpeg"
   alt: "Electric tuk-tuk in Madrid (2)"
+- src: "/images/actividades/madrid/tuk-tuk-vive-madriz/tuk-tuk-madrid-arco-clientes.webp"
+  alt: "Guests in the tuk tuk under an arch in central Madrid"
+- src: "/images/actividades/madrid/retiro/parque-del-retiro-capture-beautiful-palacio-cristal-hero.webp"
+  alt: "Crystal Palace in the Retiro"
+- src: "/images/actividades/madrid/plaza-cibeles/plaza-cibeles-busy-street-scene-spanish-flags-hero.webp"
+  alt: "Plaza de Cibeles and the Palacio de Comunicaciones"
+- src: "/images/actividades/madrid/puerta-alcala/puerta-alcala-madrid-monument-madrid-center-hero.webp"
+  alt: "Puerta de Alcalá"
+- src: "/images/actividades/madrid/gran-via/gran-via-callao-noche.webp"
+  alt: "Plaza del Callao and Gran Vía at night"
+- src: "/images/actividades/madrid/tuk-tuk-vive-madriz/tuk-tuk-madrid-bernabeu-familia.webp"
+  alt: "Family by the tuk tuk outside the Santiago Bernabéu stadium"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

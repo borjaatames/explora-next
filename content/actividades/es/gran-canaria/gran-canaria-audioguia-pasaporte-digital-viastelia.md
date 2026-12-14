@@ -76,6 +76,10 @@ galeria:
   alt: "Gran Canaria, una de las paradas de la audioguía (5)"
 - src: "https://imgcdn.bokun.tools/7044a6be-bb34-4634-9759-41372ac2ecbe.jpeg"
   alt: "Gran Canaria, una de las paradas de la audioguía (6)"
+- src: "/images/actividades/gran-canaria/norte/agaete-iglesia-hero.webp"
+  alt: "Ermita junto al puerto de Agaete"
+- src: "/images/actividades/gran-canaria/roque-nublo/fgc-caminantes-meseta-roque-nublo.webp"
+  alt: "Caminantes en la meseta del Roque Nublo"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

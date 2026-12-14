@@ -81,6 +81,10 @@ galeria:
   alt: "Alcázar de Segovia entre árboles (5)"
 - src: "https://imgcdn.bokun.tools/e89296ca-6d24-4fee-9698-9b3f89b5dc56.jpg"
   alt: "Alcázar de Segovia entre árboles (6)"
+- src: "/images/actividades/toledo/panoramica/panoramica-pe-11829276.webp"
+  alt: "Vista de Toledo y el Tajo"
+- src: "/images/actividades/segovia/acueducto/acueducto-arcos.webp"
+  alt: "Arcos del Acueducto de Segovia"
 publicada: true
 destacada: false
 fecha: '2026-12-14'

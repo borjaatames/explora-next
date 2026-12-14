@@ -75,6 +75,8 @@ galeria:
   alt: "Montserrat (6)"
 - src: "https://imgcdn.bokun.tools/59f179c7-5186-4452-9cff-1326e01c0109"
   alt: "Montserrat (7)"
+- src: "/images/actividades/barcelona/montserrat-nuevas/montserrat-basilica-02.webp"
+  alt: "The Montserrat basilica facade from the atrium"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

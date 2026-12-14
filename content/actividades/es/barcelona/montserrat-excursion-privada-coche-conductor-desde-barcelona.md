@@ -70,6 +70,12 @@ galeria:
   alt: "excursión privada a Montserrat en coche con conductor (4)"
 - src: "https://imgcdn.bokun.tools/852b21d8-f855-4408-9a07-ed03cc0f40aa.jpeg"
   alt: "excursión privada a Montserrat en coche con conductor (5)"
+- src: "/images/actividades/barcelona/montserrat/basilica-montserrat-nave.webp"
+  alt: "Nave de la basílica de Montserrat con el altar al fondo"
+- src: "/images/actividades/barcelona/montserrat-nuevas/montserrat-basilica-02.webp"
+  alt: "Fachada de la basílica de Montserrat desde el atrio"
+- src: "/images/actividades/barcelona/montserrat/cremallera-estacion-monasterio.webp"
+  alt: "Tren cremallera en la estación superior, junto al monasterio de Montserrat"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

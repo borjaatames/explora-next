@@ -75,6 +75,10 @@ galeria:
   alt: "Private Day Trip to Ávila by Car with Driver (5)"
 - src: "https://imgcdn.bokun.tools/2566e80d-40ea-4a31-943d-ce34f77d9266.jpeg"
   alt: "Private Day Trip to Ávila by Car with Driver (6)"
+- src: "/images/actividades/madrid/avila/avila-24-8-2002-hero.webp"
+  alt: "The walls and towers of Ávila, the best-preserved medieval fortification in Spain"
+- src: "/images/actividades/madrid/muralla-avila/muralla-avila-murallas-06-hero.webp"
+  alt: "The medieval walls of Ávila with their stone towers"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

@@ -80,6 +80,10 @@ galeria:
   alt: "The aqueduct of Segovia (5)"
 - src: "https://imgcdn.bokun.tools/e7205eda-3d0f-4f02-91f9-50dded05a845.jpg"
   alt: "The aqueduct of Segovia (6)"
+- src: "/images/actividades/segovia/acueducto/acueducto-arcos.webp"
+  alt: "Arches of the Segovia Aqueduct"
+- src: "/images/actividades/segovia/catedral/catedral-segovia-coro.webp"
+  alt: "Choir of Segovia Cathedral"
 publicada: true
 destacada: false
 fecha: '2026-12-14'

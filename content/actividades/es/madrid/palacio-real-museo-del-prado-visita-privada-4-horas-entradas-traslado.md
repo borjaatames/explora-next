@@ -86,6 +86,8 @@ galeria:
   alt: "Visita privada al Palacio Real y al Museo del Prado (6)"
 - src: "https://imgcdn.bokun.tools/c4a30748-90bc-4419-a7f2-b82c92d153bb.jpg"
   alt: "Visita privada al Palacio Real y al Museo del Prado (7)"
+- src: "/images/actividades/madrid/palacio-real/palacio-real-madrid-clear-day-royal-palace-tourists-hero.webp"
+  alt: "Fachada del Palacio Real de Madrid"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

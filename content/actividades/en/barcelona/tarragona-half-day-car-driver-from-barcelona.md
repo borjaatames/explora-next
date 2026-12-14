@@ -74,6 +74,10 @@ galeria:
   alt: "Half-Day Trip to Tarragona by Car with Driver (5)"
 - src: "https://imgcdn.bokun.tools/6335defa-baa8-467c-a784-554afff9bf6f.jpg"
   alt: "Half-Day Trip to Tarragona by Car with Driver (6)"
+- src: "/images/actividades/tarragona/romana/anfiteatro-gradas.webp"
+  alt: "Amphitheatre stands during a historical re-enactment"
+- src: "/images/actividades/tarragona/catedral/capilla.webp"
+  alt: "Dome of a cathedral chapel"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

@@ -81,6 +81,8 @@ galeria:
   alt: "Palma, a stop on the mobile tour (6)"
 - src: "https://imgcdn.bokun.tools/f3612f0a-d655-4635-aadf-e85e5cdb2dd9.jpg"
   alt: "Palma, a stop on the mobile tour (7)"
+- src: "/images/actividades/mallorca/catedral-palma/baldaquino-gaudi.webp"
+  alt: "Gaudí's canopy over the main altar of La Seu"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

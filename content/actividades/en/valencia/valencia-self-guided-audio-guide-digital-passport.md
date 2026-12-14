@@ -80,6 +80,12 @@ galeria:
   alt: "Valencia, one of the audio guide stops (4)"
 - src: "https://imgcdn.bokun.tools/f9837409-f714-489e-a9a7-74d1740e2fbe.jpeg"
   alt: "Valencia, one of the audio guide stops (5)"
+- src: "/images/actividades/valencia/centro/catedral-nave-central.webp"
+  alt: "Central nave of Valencia Cathedral"
+- src: "/images/actividades/valencia/ciudad-artes-ciencias/arquitectura-moderna-ciudad-artes.webp"
+  alt: "Symmetrical modern architecture at the City of Arts and Sciences"
+- src: "/images/actividades/valencia/albufera/albufera-cielo-naranja-barca.webp"
+  alt: "Albufera of Valencia at sunset"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

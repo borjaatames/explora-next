@@ -80,6 +80,12 @@ galeria:
   alt: "Alicante, one of the audio guide stops (4)"
 - src: "https://imgcdn.bokun.tools/2b3236cb-c474-487c-8ac3-3119b783b506.jpeg"
   alt: "Alicante, one of the audio guide stops (5)"
+- src: "/images/actividades/alicante/centro/ayuntamiento.webp"
+  alt: "Ayuntamiento"
+- src: "/images/actividades/alicante/costa/cabo-huertas-atardecer.webp"
+  alt: "Cabo de las Huertas at dusk"
+- src: "/images/actividades/alicante/tabarca/faro-tabarca-campo.webp"
+  alt: "The lighthouse on Tabarca Island, Alicante"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

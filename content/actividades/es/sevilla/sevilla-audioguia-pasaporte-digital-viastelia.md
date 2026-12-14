@@ -74,6 +74,12 @@ galeria:
   alt: "Sevilla, una de las paradas de la audioguía (4)"
 - src: "https://imgcdn.bokun.tools/815b3a16-0ecd-4e94-a807-6fe476a55728.jpeg"
   alt: "Sevilla, una de las paradas de la audioguía (5)"
+- src: "/images/actividades/sevilla/catedral-giralda/catedral-giralda-pexels-27548551.webp"
+  alt: "La Giralda vista desde los muros del Real Alcázar"
+- src: "/images/actividades/sevilla/plaza-espana/plaza-espana-pexels-28989039.webp"
+  alt: "Galería de la Plaza de España con sus bancos de azulejos"
+- src: "/images/actividades/sevilla/real-alcazar/real-alcazar-pexels-16627228.webp"
+  alt: "Fachada del Palacio de Pedro I en el Real Alcázar de Sevilla"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

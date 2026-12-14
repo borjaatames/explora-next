@@ -71,6 +71,8 @@ galeria:
   alt: "Aracena"
 - src: "/images/actividades/huelva/aracena/aracena-w09.webp"
   alt: "Aracena"
+- src: "/images/actividades/huelva/niebla/niebla-w00.webp"
+  alt: "Murallas de Niebla"
 atraccionesRelacionadas:
 - "sierra-de-aracena"
 publicada: true

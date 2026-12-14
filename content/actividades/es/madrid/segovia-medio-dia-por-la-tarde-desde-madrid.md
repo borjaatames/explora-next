@@ -79,6 +79,10 @@ galeria:
   alt: "Acueducto de Segovia (5)"
 - src: "https://imgcdn.bokun.tools/e7205eda-3d0f-4f02-91f9-50dded05a845.jpg"
   alt: "Acueducto de Segovia (6)"
+- src: "/images/actividades/segovia/acueducto/acueducto-arcos.webp"
+  alt: "Arcos del Acueducto de Segovia"
+- src: "/images/actividades/segovia/catedral/catedral-exterior-2.webp"
+  alt: "Pináculos de la Catedral de Segovia"
 publicada: true
 destacada: false
 fecha: '2026-12-14'

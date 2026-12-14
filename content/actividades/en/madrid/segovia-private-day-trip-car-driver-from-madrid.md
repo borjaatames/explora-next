@@ -75,6 +75,10 @@ galeria:
   alt: "Private Day Trip to Segovia by Car with Driver (5)"
 - src: "https://imgcdn.bokun.tools/e126e910-3b55-4110-8fa3-877a101c45fc.jpeg"
   alt: "Private Day Trip to Segovia by Car with Driver (6)"
+- src: "/images/actividades/segovia/acueducto/acueducto-arcos.webp"
+  alt: "Arches of the Segovia Aqueduct"
+- src: "/images/actividades/segovia/alcazar-segovia/alcazar-segovia-alcazar-22-2017-10-24-hero-hero.webp"
+  alt: "Medieval fortress with towers and crenellated walls overlooking Segovia's landscape"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

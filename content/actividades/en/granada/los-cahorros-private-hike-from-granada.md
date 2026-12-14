@@ -72,6 +72,10 @@ galeria:
   alt: "Suspension bridge in Los Cahorros (5)"
 - src: "https://imgcdn.bokun.tools/114395ee-28db-4846-9797-618cbc8398ed.jpeg"
   alt: "Suspension bridge in Los Cahorros (6)"
+- src: "/images/actividades/granada/cahorros/cahorros-desfiladero.webp"
+  alt: "Los Cahorros gorge in the Sierra Nevada foothills"
+- src: "/images/actividades/granada/cahorros/cahorros-pexels-27097930.webp"
+  alt: "Hikers in a limestone gorge"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

@@ -85,6 +85,12 @@ galeria:
   alt: "Ángel de luces junto a un carrusel iluminado"
 - src: "https://imgcdn.bokun.tools/2ee06179-bfb3-42f8-8c38-9924dcf0ae8f.jpeg"
   alt: "Puesto con tabletas de turrón"
+- src: "/images/actividades/salamanca/plaza/plaza-mayor-ayuntamiento.webp"
+  alt: "Fachada del Ayuntamiento en la Plaza Mayor"
+- src: "/images/actividades/salamanca/centro/calle-noche.webp"
+  alt: "Calle del casco antiguo de Salamanca de noche con una torre iluminada al fondo"
+- src: "/images/actividades/salamanca/catedral/capilla-santa-barbara.webp"
+  alt: "Capilla de Santa Bárbara"
 publicada: true
 destacada: false
 fecha: '2026-12-09'

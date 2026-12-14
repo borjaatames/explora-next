@@ -81,6 +81,8 @@ galeria:
   alt: "Palma, parada de la visita con el móvil (6)"
 - src: "https://imgcdn.bokun.tools/f3612f0a-d655-4635-aadf-e85e5cdb2dd9.jpg"
   alt: "Palma, parada de la visita con el móvil (7)"
+- src: "/images/actividades/mallorca/catedral-palma/baldaquino-gaudi.webp"
+  alt: "Baldaquino de Gaudí sobre el altar mayor de La Seu"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

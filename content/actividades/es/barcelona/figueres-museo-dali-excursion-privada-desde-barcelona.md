@@ -69,6 +69,12 @@ galeria:
   alt: "excursión privada a Figueres y el Museo Dalí (4)"
 - src: "https://imgcdn.bokun.tools/6eb10307-1954-4b86-aa40-183aa67db4e4.jpeg"
   alt: "excursión privada a Figueres y el Museo Dalí (5)"
+- src: "/images/actividades/girona/dali-figueres/dali-figueres-hero.webp"
+  alt: "Teatro-Museo Dalí en Figueres"
+- src: "/images/actividades/girona/cadaques/cadaques-bahia.webp"
+  alt: "Bahía de Cadaqués con barcas y el pueblo blanco"
+- src: "/images/actividades/girona/catedral-girona/catedral-girona-01.webp"
+  alt: "Catedral de Girona sobre su escalinata"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

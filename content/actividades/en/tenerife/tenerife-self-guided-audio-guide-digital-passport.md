@@ -80,6 +80,12 @@ galeria:
   alt: "Tenerife, one of the audio guide stops (4)"
 - src: "https://imgcdn.bokun.tools/eb4cfcba-510c-4faf-8292-b10d356e4f52.jpeg"
   alt: "Tenerife, one of the audio guide stops (5)"
+- src: "/images/actividades/tenerife/teide/canadas-lava.webp"
+  alt: "Lava flows in Las Cañadas del Teide"
+- src: "/images/actividades/tenerife/ciudad/anaga-laurisilva.webp"
+  alt: "Laurel forest in Anaga"
+- src: "/images/actividades/tenerife/garachico/caleton-garachico.webp"
+  alt: "Natural volcanic rock pools on Tenerife's north coast"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

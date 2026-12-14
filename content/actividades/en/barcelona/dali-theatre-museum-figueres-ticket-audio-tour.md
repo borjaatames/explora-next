@@ -73,6 +73,8 @@ galeria:
   alt: "Figueres (6)"
 - src: "https://imgcdn.bokun.tools/3e7895e3-bb40-4ed8-9e9b-fa09097e92a5.jpeg"
   alt: "Figueres (7)"
+- src: "/images/actividades/girona/dali-figueres/dali-figueres-hero.webp"
+  alt: "Dalí Theatre-Museum in Figueres"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

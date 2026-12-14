@@ -80,6 +80,10 @@ galeria:
   alt: "The Alcázar of Segovia on its rock (5)"
 - src: "https://imgcdn.bokun.tools/8eede40a-61dc-41d5-862a-379f80fa8bb7.jpg"
   alt: "The Alcázar of Segovia on its rock (6)"
+- src: "/images/actividades/segovia/alcazar-segovia/alcazar-segovia-alcazar-22-2017-10-24-hero-hero.webp"
+  alt: "Medieval fortress with towers and crenellated walls overlooking Segovia's landscape"
+- src: "/images/actividades/madrid/avila/avila-24-8-2002-hero.webp"
+  alt: "The walls and towers of Ávila, the best-preserved medieval fortification in Spain"
 publicada: true
 destacada: false
 fecha: '2026-12-14'

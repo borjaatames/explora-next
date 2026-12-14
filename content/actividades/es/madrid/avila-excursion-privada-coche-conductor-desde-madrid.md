@@ -71,6 +71,10 @@ galeria:
   alt: "excursión privada a Ávila en coche con conductor (5)"
 - src: "https://imgcdn.bokun.tools/2566e80d-40ea-4a31-943d-ce34f77d9266.jpeg"
   alt: "excursión privada a Ávila en coche con conductor (6)"
+- src: "/images/actividades/madrid/avila/avila-24-8-2002-hero.webp"
+  alt: "Murallas y torreones de Ávila, la fortificación medieval mejor conservada de España"
+- src: "/images/actividades/madrid/muralla-avila/muralla-avila-murallas-06-hero.webp"
+  alt: "Las murallas medievales de Ávila con sus torreones de piedra"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

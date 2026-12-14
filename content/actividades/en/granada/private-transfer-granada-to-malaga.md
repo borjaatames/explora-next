@@ -71,6 +71,14 @@ galeria:
   alt: "Private transfer from Granada to Málaga (3)"
 - src: "https://imgcdn.bokun.tools/f53fad0d-827f-4acf-82e5-5daca713b854.jpg"
   alt: "Private transfer from Granada to Málaga (4)"
+- src: "/images/actividades/granada/alhambra/alhambra-granada-aerial-photography-brown-castle-hero.webp"
+  alt: "Aerial view of the Alhambra in Granada with the Sierra Nevada behind"
+- src: "/images/actividades/malaga/alcazaba/alcazaba-malaga-vista-hero.webp"
+  alt: "Alcazaba and Gibralfaro in Málaga"
+- src: "/images/actividades/malaga/catedral-malaga/catedral-malaga-01.webp"
+  alt: "Main facade of Málaga Cathedral"
+- src: "/images/actividades/granada/albaicin/albaicin-granada-calle-empedrada-hero.webp"
+  alt: "Mirador de San Nicolás in the Albaicín with views of the Alhambra at sunset"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

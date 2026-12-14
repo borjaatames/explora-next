@@ -75,6 +75,10 @@ galeria:
   alt: "Private Car Tour with Driver (5)"
 - src: "https://imgcdn.bokun.tools/341aa004-e115-4c90-bda1-e2d9396b562e.jpeg"
   alt: "Private Car Tour with Driver (6)"
+- src: "/images/actividades/madrid/gran-via/gran-via-callao-noche.webp"
+  alt: "Plaza del Callao and Gran Vía at night"
+- src: "/images/actividades/madrid/plaza-cibeles/plaza-cibeles-busy-street-scene-spanish-flags-hero.webp"
+  alt: "Plaza de Cibeles and the Palacio de Comunicaciones"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

@@ -75,6 +75,10 @@ galeria:
   alt: "Private Day Trip to Cuenca by Car with Driver (5)"
 - src: "https://imgcdn.bokun.tools/2d8eae97-9b2a-4933-a12c-a20a6586fdcc.jpeg"
   alt: "Private Day Trip to Cuenca by Car with Driver (6)"
+- src: "/images/actividades/cuenca/casas-colgadas/pexels-33292998-hero.webp"
+  alt: "Cuenca's old town on the hillside"
+- src: "/images/actividades/cuenca/ciudad-encantada/ciudad-encantada-seta-visitantes.webp"
+  alt: "Large mushroom-shaped rock in the Ciudad Encantada of Cuenca, with visitors at its base"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

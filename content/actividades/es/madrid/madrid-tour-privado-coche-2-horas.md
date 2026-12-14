@@ -73,6 +73,8 @@ galeria:
   alt: "tour privado en coche con conductor (6)"
 - src: "https://imgcdn.bokun.tools/ed90c682-5d88-4f97-999a-3fe7772ae43c.jpeg"
   alt: "tour privado en coche con conductor (7)"
+- src: "/images/actividades/madrid/gran-via/gran-via-callao-noche.webp"
+  alt: "Plaza del Callao y la Gran Vía de noche"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

@@ -75,6 +75,8 @@ galeria:
   alt: "Private Car Tour with Driver (6)"
 - src: "https://imgcdn.bokun.tools/3be2e3d9-04b7-4c5b-b346-87996095457e.jpeg"
   alt: "Private Car Tour with Driver (7)"
+- src: "/images/actividades/sevilla/plaza-espana/plaza-espana-pexels-28989039.webp"
+  alt: "Plaza de España arcade with its tiled benches"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

@@ -85,6 +85,16 @@ galeria:
   alt: "Bögen des Aquädukts von Segovia"
 - src: "https://imgcdn.bokun.tools/afd98c46-a199-48db-9570-edc0a6e53a2a.jpg"
   alt: "Gärten und Turm der Kathedrale von Segovia auf dem Weg"
+- src: "/images/actividades/madrid/acueducto-segovia/acueducto-segovia-aqueduct-01-hero.webp"
+  alt: "Aquädukt von Segovia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w00.webp"
+  alt: "Blick auf Segovia"
+- src: "/images/actividades/segovia/catedral/catedral-segovia-coro.webp"
+  alt: "Chorgestühl der Kathedrale von Segovia"
+- src: "/images/actividades/segovia/plaza-mayor/plaza-mayor-w00.webp"
+  alt: "Plaza Mayor, Segovia"
+- src: "/images/actividades/madrid/alcazar-segovia/alcazar-segovia-alcazar-05-2017-10-22-hero.webp"
+  alt: "Alcázar von Segovia bei Sonnenuntergang"
 publicada: true
 destacada: false
 fecha: '2026-12-14'

@@ -74,6 +74,12 @@ galeria:
   alt: "Fuerteventura, una de las paradas de la audioguía (4)"
 - src: "https://imgcdn.bokun.tools/c91301d1-6430-4916-bc54-e9b333393fc9.jpeg"
   alt: "Fuerteventura, una de las paradas de la audioguía (5)"
+- src: "/images/actividades/fuerteventura/zonas/bahia-corralejo.webp"
+  alt: "Bahía de Corralejo"
+- src: "/images/actividades/fuerteventura/dunas-corralejo/ffv-dunas-corralejo-1.webp"
+  alt: "Horizonte de las Dunas de Corralejo"
+- src: "/images/actividades/fuerteventura/betancuria/ffv-betancuria-1.webp"
+  alt: "Iglesia y plaza de Betancuria, en el interior de Fuerteventura"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

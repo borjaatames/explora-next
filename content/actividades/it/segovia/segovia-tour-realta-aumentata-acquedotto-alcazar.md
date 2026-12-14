@@ -85,6 +85,16 @@ galeria:
   alt: "Archi dell'Acquedotto di Segovia"
 - src: "https://imgcdn.bokun.tools/afd98c46-a199-48db-9570-edc0a6e53a2a.jpg"
   alt: "Giardini e torre della cattedrale di Segovia lungo il percorso"
+- src: "/images/actividades/madrid/acueducto-segovia/acueducto-segovia-aqueduct-01-hero.webp"
+  alt: "Acquedotto di Segovia"
+- src: "/images/actividades/segovia/panoramica/panoramica-w00.webp"
+  alt: "Vista di Segovia"
+- src: "/images/actividades/segovia/catedral/catedral-segovia-coro.webp"
+  alt: "Coro della Cattedrale di Segovia"
+- src: "/images/actividades/segovia/plaza-mayor/plaza-mayor-w00.webp"
+  alt: "Plaza Mayor, Segovia"
+- src: "/images/actividades/madrid/alcazar-segovia/alcazar-segovia-alcazar-05-2017-10-22-hero.webp"
+  alt: "L'Alcázar di Segovia al tramonto"
 publicada: true
 destacada: false
 fecha: '2026-12-14'

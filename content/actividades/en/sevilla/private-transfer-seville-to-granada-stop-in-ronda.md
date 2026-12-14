@@ -82,6 +82,10 @@ galeria:
   alt: "Private transfer from Seville to Granada with a stop in Ronda (5)"
 - src: "https://imgcdn.bokun.tools/0b7bf0fa-6fff-4c60-bd7b-05b59f1e6e5a.jpg"
   alt: "Private transfer from Seville to Granada with a stop in Ronda (6)"
+- src: "/images/actividades/granada/ronda/ronda-pexels-11829157.webp"
+  alt: "Ronda's Puente Nuevo and the houses above the gorge"
+- src: "/images/actividades/sevilla/ronda/puente-nuevo-ronda-casas.webp"
+  alt: "Ronda’s Puente Nuevo with houses on the edge of the gorge"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

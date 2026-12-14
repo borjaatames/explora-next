@@ -74,6 +74,12 @@ galeria:
   alt: "Tenerife, una de las paradas de la audioguía (4)"
 - src: "https://imgcdn.bokun.tools/eb4cfcba-510c-4faf-8292-b10d356e4f52.jpeg"
   alt: "Tenerife, una de las paradas de la audioguía (5)"
+- src: "/images/actividades/tenerife/teide/canadas-lava.webp"
+  alt: "Paisaje volcánico de las Cañadas del Teide al atardecer"
+- src: "/images/actividades/tenerife/ciudad/anaga-laurisilva.webp"
+  alt: "Bosque de laurisilva en Anaga"
+- src: "/images/actividades/tenerife/garachico/caleton-garachico.webp"
+  alt: "Piscinas naturales de roca volcánica en la costa norte de Tenerife"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

@@ -89,6 +89,8 @@ galeria:
   alt: "Private full-day tour of Madrid (6)"
 - src: "https://imgcdn.bokun.tools/889fa4b1-1858-4b5c-addf-704df629752e.jpg"
   alt: "Private full-day tour of Madrid (7)"
+- src: "/images/actividades/madrid/palacio-real/palacio-real-madrid-clear-day-royal-palace-tourists-hero.webp"
+  alt: "Façade of the Royal Palace of Madrid"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

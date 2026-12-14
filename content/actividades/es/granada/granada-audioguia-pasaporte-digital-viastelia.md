@@ -74,6 +74,12 @@ galeria:
   alt: "Granada, una de las paradas de la audioguía (4)"
 - src: "https://imgcdn.bokun.tools/20518a75-3561-4a82-97d2-4bcafd6fd3a2.jpeg"
   alt: "Granada, una de las paradas de la audioguía (5)"
+- src: "/images/actividades/granada/alhambra-granada/alhambra-granada-aerial-view-fortress-showcasing-hero-hero.webp"
+  alt: "Fortaleza de la Alhambra en Granada vista aérea, muros y torres medievales"
+- src: "/images/actividades/granada/albaicin/albaicin-granada-calle-empedrada-hero.webp"
+  alt: "Mirador de San Nicolás del Albaicín con vistas a la Alhambra al atardecer"
+- src: "/images/actividades/granada/catedral/fachada-principal-alonso-cano.webp"
+  alt: "Fachada principal de la Catedral de Granada, obra de Alonso Cano"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

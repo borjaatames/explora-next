@@ -71,6 +71,14 @@ galeria:
   alt: "Traslado privado de Granada a Málaga (3)"
 - src: "https://imgcdn.bokun.tools/f53fad0d-827f-4acf-82e5-5daca713b854.jpg"
   alt: "Traslado privado de Granada a Málaga (4)"
+- src: "/images/actividades/granada/alhambra/alhambra-granada-aerial-photography-brown-castle-hero.webp"
+  alt: "Vista aérea de la Alhambra de Granada con Sierra Nevada al fondo"
+- src: "/images/actividades/malaga/alcazaba/alcazaba-malaga-vista-hero.webp"
+  alt: "Alcazaba y Gibralfaro de Málaga"
+- src: "/images/actividades/malaga/catedral-malaga/catedral-malaga-01.webp"
+  alt: "Fachada principal de la catedral de Málaga"
+- src: "/images/actividades/granada/albaicin/albaicin-granada-calle-empedrada-hero.webp"
+  alt: "Mirador de San Nicolás del Albaicín con vistas a la Alhambra al atardecer"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

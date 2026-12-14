@@ -80,6 +80,12 @@ galeria:
   alt: "Bilbao, one of the audio guide stops (4)"
 - src: "https://imgcdn.bokun.tools/05aae4dc-9e7e-4ce0-b3d0-b13636eb9baf.jpeg"
   alt: "Bilbao, one of the audio guide stops (5)"
+- src: "/images/actividades/bilbao/guggenheim/fbi-bilbao-vista-guggenheim.webp"
+  alt: "View over Bilbao with the Guggenheim by the river"
+- src: "/images/actividades/bilbao/casco-viejo/bilbao-artxanda.webp"
+  alt: "Bilbao seen from Mount Artxanda"
+- src: "/images/actividades/bilbao/ria/barco-ria.webp"
+  alt: "Sightseeing boat on Bilbao's estuary"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

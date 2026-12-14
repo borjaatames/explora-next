@@ -80,6 +80,12 @@ galeria:
   alt: "Fuerteventura, one of the audio guide stops (4)"
 - src: "https://imgcdn.bokun.tools/c91301d1-6430-4916-bc54-e9b333393fc9.jpeg"
   alt: "Fuerteventura, one of the audio guide stops (5)"
+- src: "/images/actividades/fuerteventura/zonas/bahia-corralejo.webp"
+  alt: "Corralejo bay"
+- src: "/images/actividades/fuerteventura/dunas-corralejo/ffv-dunas-corralejo-1.webp"
+  alt: "Horizon over the Corralejo Dunes"
+- src: "/images/actividades/fuerteventura/betancuria/ffv-betancuria-1.webp"
+  alt: "Church of Santa María and square in Betancuria"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

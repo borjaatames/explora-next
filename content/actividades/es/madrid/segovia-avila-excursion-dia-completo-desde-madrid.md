@@ -79,6 +79,10 @@ galeria:
   alt: "Alcázar de Segovia sobre su peña (5)"
 - src: "https://imgcdn.bokun.tools/8eede40a-61dc-41d5-862a-379f80fa8bb7.jpg"
   alt: "Alcázar de Segovia sobre su peña (6)"
+- src: "/images/actividades/segovia/alcazar-segovia/alcazar-segovia-alcazar-22-2017-10-24-hero-hero.webp"
+  alt: "Castillo del Alcázar de Segovia, fortaleza medieval de piedra clara en lo alto de la ciudad"
+- src: "/images/actividades/madrid/avila/avila-24-8-2002-hero.webp"
+  alt: "Murallas y torreones de Ávila, la fortificación medieval mejor conservada de España"
 publicada: true
 destacada: false
 fecha: '2026-12-14'

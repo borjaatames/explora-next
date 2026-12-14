@@ -65,6 +65,16 @@ galeria:
   alt: "Tuk-tuk en Madrid (2)"
 - src: "https://imgcdn.bokun.tools/84877e7d-4628-48ff-8880-1946889f055d.jpeg"
   alt: "Tuk-tuk en Madrid (3)"
+- src: "/images/actividades/madrid/tuk-tuk-vive-madriz/tuk-tuk-madrid-arco-clientes.webp"
+  alt: "Clientes en el tuk tuk bajo un arco del centro de Madrid"
+- src: "/images/actividades/madrid/gran-via/gran-via-callao-noche.webp"
+  alt: "Plaza del Callao y la Gran Vía de noche"
+- src: "/images/actividades/madrid/plaza-cibeles/plaza-cibeles-busy-street-scene-spanish-flags-hero.webp"
+  alt: "Plaza de Cibeles con el Palacio de Comunicaciones"
+- src: "/images/actividades/madrid/palacio-real/palacio-real-madrid-clear-day-royal-palace-tourists-hero.webp"
+  alt: "Fachada del Palacio Real de Madrid"
+- src: "/images/actividades/madrid/puerta-sol/puerta-sol-madrid-building-spain-capital-city-hero.webp"
+  alt: "Fuente y estatua de Carlos III en la Puerta del Sol de Madrid"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

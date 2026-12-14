@@ -74,6 +74,12 @@ galeria:
   alt: "Lanzarote, una de las paradas de la audioguía (4)"
 - src: "https://imgcdn.bokun.tools/d4f726a4-c842-4131-873c-78d8dd0e5e3e.jpeg"
   alt: "Lanzarote, una de las paradas de la audioguía (5)"
+- src: "/images/actividades/lanzarote/zonas/arrecife-barcas.webp"
+  alt: "Barcas de pesca en Arrecife, la capital de Lanzarote"
+- src: "/images/actividades/lanzarote/timanfaya/flz-colada-lava.webp"
+  alt: "Colada de lava solidificada en Timanfaya"
+- src: "/images/actividades/lanzarote/papagayo/flz-acantilados-playa.webp"
+  alt: "Acantilados y playa en las Playas de Papagayo"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

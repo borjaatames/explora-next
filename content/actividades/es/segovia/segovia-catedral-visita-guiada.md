@@ -77,6 +77,16 @@ galeria:
   alt: "El acueducto romano de Segovia sobre la plaza del Azoguejo, con sus dos pisos de arcos de granito"
 - src: "/images/actividades/madrid/segovia/acueducto-arcos.webp"
   alt: "Arcos de granito del Acueducto de Segovia vistos desde abajo"
+- src: "/images/actividades/segovia/catedral/catedral-exterior-2.webp"
+  alt: "Pináculos de la Catedral de Segovia"
+- src: "/images/actividades/segovia/catedral-interior/catedral-interior-w06.webp"
+  alt: "Interior de la Catedral de Segovia"
+- src: "/images/actividades/segovia/plaza-mayor/catedral-desde-plaza-mayor.webp"
+  alt: "Catedral de Segovia desde la Plaza Mayor"
+- src: "/images/actividades/segovia/acueducto/acueducto-azoguejo.webp"
+  alt: "El Acueducto sobre la plaza del Azoguejo"
+- src: "/images/actividades/segovia/juderia/juderia-w00.webp"
+  alt: "Judería de Segovia"
 publicada: false
 destacada: false
 fecha: '2026-12-09'

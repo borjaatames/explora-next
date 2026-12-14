@@ -65,6 +65,16 @@ galeria:
   alt: "Tuk-tuk in Madrid (2)"
 - src: "https://imgcdn.bokun.tools/84877e7d-4628-48ff-8880-1946889f055d.jpeg"
   alt: "Tuk-tuk in Madrid (3)"
+- src: "/images/actividades/madrid/tuk-tuk-vive-madriz/tuk-tuk-madrid-arco-clientes.webp"
+  alt: "Guests in the tuk tuk under an arch in central Madrid"
+- src: "/images/actividades/madrid/gran-via/gran-via-callao-noche.webp"
+  alt: "Plaza del Callao and Gran Vía at night"
+- src: "/images/actividades/madrid/plaza-cibeles/plaza-cibeles-busy-street-scene-spanish-flags-hero.webp"
+  alt: "Plaza de Cibeles and the Palacio de Comunicaciones"
+- src: "/images/actividades/madrid/palacio-real/palacio-real-madrid-clear-day-royal-palace-tourists-hero.webp"
+  alt: "Façade of the Royal Palace of Madrid"
+- src: "/images/actividades/madrid/puerta-sol/puerta-sol-madrid-building-spain-capital-city-hero.webp"
+  alt: "Fountain and statue of Charles III in Madrid's Puerta del Sol"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

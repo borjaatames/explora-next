@@ -71,6 +71,10 @@ galeria:
   alt: "tour privado en coche con conductor (5)"
 - src: "https://imgcdn.bokun.tools/341aa004-e115-4c90-bda1-e2d9396b562e.jpeg"
   alt: "tour privado en coche con conductor (6)"
+- src: "/images/actividades/madrid/gran-via/gran-via-callao-noche.webp"
+  alt: "Plaza del Callao y la Gran Vía de noche"
+- src: "/images/actividades/madrid/plaza-cibeles/plaza-cibeles-busy-street-scene-spanish-flags-hero.webp"
+  alt: "Plaza de Cibeles con el Palacio de Comunicaciones"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

@@ -69,6 +69,12 @@ galeria:
   alt: "excursión privada a la Costa Brava en coche con conductor (4)"
 - src: "https://imgcdn.bokun.tools/4d41ae63-f5f5-4dbb-9be9-05d1ee5ca8d3.jpeg"
   alt: "excursión privada a la Costa Brava en coche con conductor (5)"
+- src: "/images/actividades/girona/tossa-de-mar/tossa-de-mar-01.webp"
+  alt: "La Vila Vella de Tossa de Mar sobre la playa"
+- src: "/images/actividades/girona/cadaques/cadaques-bahia.webp"
+  alt: "Bahía de Cadaqués con barcas y el pueblo blanco"
+- src: "/images/actividades/girona/calella-pals/calella-palafrugell-costa.webp"
+  alt: "Costa de Calella de Palafrugell con pinos sobre el mar"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

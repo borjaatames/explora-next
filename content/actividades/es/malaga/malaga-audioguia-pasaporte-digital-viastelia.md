@@ -74,6 +74,12 @@ galeria:
   alt: "Málaga, una de las paradas de la audioguía (4)"
 - src: "https://imgcdn.bokun.tools/26d5fd07-ece3-434c-99f5-a4975e7ca34c.jpeg"
   alt: "Málaga, una de las paradas de la audioguía (5)"
+- src: "/images/actividades/malaga/alcazaba/alcazaba-malaga-vista-hero.webp"
+  alt: "Alcazaba y Gibralfaro de Málaga"
+- src: "/images/actividades/malaga/catedral-malaga/catedral-malaga-01.webp"
+  alt: "Fachada principal de la catedral de Málaga"
+- src: "/images/actividades/malaga/calle-larios/calle-larios-unsplash-ZZEjI6yNxd0.webp"
+  alt: "La calle Larios, en el centro de Málaga"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

@@ -73,6 +73,10 @@ galeria:
   alt: "Private Day Trip to Córdoba by Car with Driver (5)"
 - src: "https://imgcdn.bokun.tools/50a83d56-0169-4fc4-804e-cd8ab970b051.jpeg"
   alt: "Private Day Trip to Córdoba by Car with Driver (6)"
+- src: "/images/actividades/sevilla/cordoba-mezquita/cordoba-mezquita-arcos-bosque-columnas.webp"
+  alt: "Forest of columns in the Mosque of Córdoba"
+- src: "/images/actividades/cordoba/mezquita/arcos-ampliacion.webp"
+  alt: "Arches of the al-Hakam II extension"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

@@ -78,6 +78,12 @@ galeria:
   alt: "The Alcázar of Segovia at sunset (4)"
 - src: "https://imgcdn.bokun.tools/92e0650d-838d-4aa7-a22e-1b73de34e441.jpg"
   alt: "The Alcázar of Segovia at sunset (5)"
+- src: "/images/actividades/segovia/acueducto/acueducto-arcos.webp"
+  alt: "Arches of the Segovia Aqueduct"
+- src: "/images/actividades/segovia/alcazar-segovia/alcazar-segovia-alcazar-22-2017-10-24-hero-hero.webp"
+  alt: "Medieval fortress with towers and crenellated walls overlooking Segovia's landscape"
+- src: "/images/actividades/madrid/avila/avila-24-8-2002-hero.webp"
+  alt: "The walls and towers of Ávila, the best-preserved medieval fortification in Spain"
 publicada: true
 destacada: false
 fecha: '2026-12-14'

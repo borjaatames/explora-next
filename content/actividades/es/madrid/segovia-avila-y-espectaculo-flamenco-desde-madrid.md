@@ -80,6 +80,12 @@ galeria:
   alt: "Alcázar de Segovia al atardecer (4)"
 - src: "https://imgcdn.bokun.tools/92e0650d-838d-4aa7-a22e-1b73de34e441.jpg"
   alt: "Alcázar de Segovia al atardecer (5)"
+- src: "/images/actividades/segovia/acueducto/acueducto-arcos.webp"
+  alt: "Arcos del Acueducto de Segovia"
+- src: "/images/actividades/segovia/alcazar-segovia/alcazar-segovia-alcazar-22-2017-10-24-hero-hero.webp"
+  alt: "Castillo del Alcázar de Segovia, fortaleza medieval de piedra clara en lo alto de la ciudad"
+- src: "/images/actividades/madrid/avila/avila-24-8-2002-hero.webp"
+  alt: "Murallas y torreones de Ávila, la fortificación medieval mejor conservada de España"
 publicada: true
 destacada: false
 fecha: '2026-12-14'

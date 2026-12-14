@@ -73,6 +73,10 @@ galeria:
   alt: "Olive oil at an oil mill (5)"
 - src: "https://imgcdn.bokun.tools/73096209-d5dc-4662-b7a7-ed296de83e52.jpeg"
   alt: "Olive oil at an oil mill (6)"
+- src: "/images/actividades/sevilla/almazara/aceitunas-cosecha.webp"
+  alt: "Freshly harvested olives in cupped hands"
+- src: "/images/actividades/cordoba/olivar/fvc-mirador-olivares.webp"
+  alt: "Viewpoint over a sea of olive groves in Andalusia"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

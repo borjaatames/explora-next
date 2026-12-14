@@ -87,6 +87,8 @@ galeria:
   alt: "Private tapas and history tour in Madrid (5)"
 - src: "https://imgcdn.bokun.tools/473ced67-4394-42c6-a677-33d324b66f87.jpeg"
   alt: "Private tapas and history tour in Madrid (6)"
+- src: "/images/actividades/madrid/tapas/tapas-madrid-20250720-croquetas-jamon-hero.webp"
+  alt: "Ham croquettes and traditional Madrid tapas"
 publicada: true
 destacada: false
 fecha: '2026-12-02'

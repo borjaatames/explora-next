@@ -72,6 +72,12 @@ galeria:
   alt: "El Peñón de Gibraltar (4)"
 - src: "https://imgcdn.bokun.tools/1a55433a-829b-42dc-9a8c-3303ea8b7a35.jpeg"
   alt: "El Peñón de Gibraltar (5)"
+- src: "/images/actividades/malaga/gibraltar/cueva-san-miguel-auditorio.webp"
+  alt: "El auditorio natural de la cueva de San Miguel, en el Peñón de Gibraltar"
+- src: "/images/actividades/jerez-de-la-frontera/gibraltar/ciudad-puerto-desde-penon.webp"
+  alt: "La ciudad y el puerto de Gibraltar vistos desde el Peñón"
+- src: "/images/actividades/malaga/gibraltar/cueva-san-miguel-estalactitas.webp"
+  alt: "Formaciones de estalactitas en la cueva de San Miguel de Gibraltar"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

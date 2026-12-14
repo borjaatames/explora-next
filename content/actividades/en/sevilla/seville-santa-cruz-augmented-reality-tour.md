@@ -83,6 +83,16 @@ galeria:
   alt: "Group with augmented reality glasses in a Santa Cruz alley"
 - src: "/images/actividades/sevilla/santa-cruz/barrio-santa-cruz-sevilla-callejon-agua-2023an002-hero.webp"
   alt: "Callejón del Agua, in the Santa Cruz quarter"
+- src: "/images/actividades/sevilla/catedral-giralda/catedral-giralda-pexels-27548551.webp"
+  alt: "Seville Cathedral and the Giralda"
+- src: "/images/actividades/sevilla/real-alcazar/real-alcazar-pexels-16627228.webp"
+  alt: "Facade of the Palace of Pedro I in the Royal Alcázar of Seville"
+- src: "/images/actividades/sevilla/catedral-giralda/catedral-giralda-pexels-30643235.webp"
+  alt: "Seville Cathedral façade among palm trees"
+- src: "/images/actividades/sevilla/real-alcazar/real-alcazar-pexels-31538422.webp"
+  alt: "Mudejar arches of the Palace of Pedro I"
+- src: "/images/actividades/sevilla/catedral-giralda/catedral-giralda-pexels-34521081.webp"
+  alt: "The Giralda among orange trees"
 publicada: true
 destacada: false
 fecha: '2026-12-14'

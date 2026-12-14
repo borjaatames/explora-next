@@ -75,6 +75,10 @@ galeria:
   alt: "Jerez de la Frontera (5)"
 - src: "https://imgcdn.bokun.tools/d2ce53db-a0a3-412c-ab3e-476c949c8da6"
   alt: "Jerez de la Frontera (6)"
+- src: "/images/actividades/jerez-de-la-frontera/centro/alcazar-banos-arabes-cupula.webp"
+  alt: "Star-shaped skylights in the dome of the Arab baths at the Alcazar of Jerez"
+- src: "/images/actividades/jerez-de-la-frontera/bodegas/bota-grifo-laton.webp"
+  alt: "Oak cask with a brass tap"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

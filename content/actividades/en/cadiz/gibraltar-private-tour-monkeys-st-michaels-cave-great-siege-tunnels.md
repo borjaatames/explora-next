@@ -94,6 +94,8 @@ galeria:
   alt: "Private tour of the Rock of Gibraltar (7)"
 - src: "https://imgcdn.bokun.tools/954a10d4-bd60-43d2-ba0e-ff2b800ccdb2.jpg"
   alt: "Private tour of the Rock of Gibraltar (8)"
+- src: "/images/actividades/malaga/gibraltar/cueva-san-miguel-auditorio.webp"
+  alt: "The natural auditorium of St Michael's Cave in the Rock of Gibraltar"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

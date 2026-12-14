@@ -94,6 +94,8 @@ galeria:
   alt: "Tour privado por el Peñón de Gibraltar (7)"
 - src: "https://imgcdn.bokun.tools/954a10d4-bd60-43d2-ba0e-ff2b800ccdb2.jpg"
   alt: "Tour privado por el Peñón de Gibraltar (8)"
+- src: "/images/actividades/malaga/gibraltar/cueva-san-miguel-auditorio.webp"
+  alt: "El auditorio natural de la cueva de San Miguel, en el Peñón de Gibraltar"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

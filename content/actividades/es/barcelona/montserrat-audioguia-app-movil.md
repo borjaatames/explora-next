@@ -73,6 +73,10 @@ galeria:
   alt: "Montserrat (5)"
 - src: "https://imgcdn.bokun.tools/10b57cef-2f26-4b86-bc21-325883c9242e.jpeg"
   alt: "Montserrat (6)"
+- src: "/images/actividades/barcelona/montserrat/basilica-montserrat-nave.webp"
+  alt: "Nave de la basílica de Montserrat con el altar al fondo"
+- src: "/images/actividades/barcelona/montserrat-nuevas/montserrat-basilica-02.webp"
+  alt: "Fachada de la basílica de Montserrat desde el atrio"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

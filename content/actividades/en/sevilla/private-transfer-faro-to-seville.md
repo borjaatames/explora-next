@@ -78,6 +78,10 @@ galeria:
   alt: "Private transfer from Faro to Seville (5)"
 - src: "https://imgcdn.bokun.tools/b19afcb6-1fc0-4e93-a3a1-da4477460a66.jpg"
   alt: "Private transfer from Faro to Seville (6)"
+- src: "/images/actividades/huelva/faro/faro-w00.webp"
+  alt: "Faro, Algarve"
+- src: "/images/actividades/sevilla/plaza-espana/plaza-espana-pexels-28989039.webp"
+  alt: "Plaza de España arcade with its tiled benches"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

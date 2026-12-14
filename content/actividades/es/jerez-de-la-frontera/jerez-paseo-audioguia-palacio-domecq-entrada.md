@@ -77,6 +77,10 @@ galeria:
   alt: "Jerez de la Frontera (5)"
 - src: "https://imgcdn.bokun.tools/d2ce53db-a0a3-412c-ab3e-476c949c8da6"
   alt: "Jerez de la Frontera (6)"
+- src: "/images/actividades/jerez-de-la-frontera/centro/alcazar-banos-arabes-cupula.webp"
+  alt: "Cúpula con lucernarios estrellados de los baños árabes del Alcázar de Jerez"
+- src: "/images/actividades/jerez-de-la-frontera/bodegas/bota-grifo-laton.webp"
+  alt: "Bota de roble con grifo de latón"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

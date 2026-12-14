@@ -86,6 +86,16 @@ galeria:
   alt: "Personnage de don Juan Tenorio vu avec les lunettes de réalité augmentée près de la Hostería del Laurel"
 - src: "/images/actividades/sevilla/santa-cruz/barrio-santa-cruz-sevilla-callejon-agua-2023an002-hero.webp"
   alt: "Callejón del Agua, dans le quartier de Santa Cruz"
+- src: "/images/actividades/sevilla/real-alcazar/real-alcazar-pexels-16627228.webp"
+  alt: "Façade du palais de Pierre Ier au Real Alcázar de Séville"
+- src: "/images/actividades/sevilla/catedral-giralda/catedral-giralda-pexels-27548551.webp"
+  alt: "La cathédrale et la Giralda de Séville"
+- src: "/images/actividades/sevilla/real-alcazar/real-alcazar-pexels-31538422.webp"
+  alt: "Le Real Alcázar de Séville"
+- src: "/images/actividades/sevilla/catedral-giralda/catedral-giralda-pexels-30643235.webp"
+  alt: "Façade de la cathédrale de Séville entre les palmiers"
+- src: "/images/actividades/sevilla/real-alcazar/real-alcazar-pexels-31538426.webp"
+  alt: "Détail des stucs mudéjars de l'Alcázar"
 publicada: true
 destacada: false
 fecha: '2026-12-14'

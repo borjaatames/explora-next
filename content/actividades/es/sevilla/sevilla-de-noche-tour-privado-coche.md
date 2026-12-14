@@ -74,6 +74,8 @@ galeria:
   alt: "tour privado en coche con conductor (6)"
 - src: "https://imgcdn.bokun.tools/7a9b120e-30e8-4d6a-84bc-8b59639f2278.jpeg"
   alt: "tour privado en coche con conductor (7)"
+- src: "/images/actividades/sevilla/plaza-espana/plaza-espana-pexels-28989039.webp"
+  alt: "Galería de la Plaza de España con sus bancos de azulejos"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

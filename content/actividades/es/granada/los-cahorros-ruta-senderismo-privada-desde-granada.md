@@ -72,6 +72,10 @@ galeria:
   alt: "Puente colgante de Los Cahorros (5)"
 - src: "https://imgcdn.bokun.tools/114395ee-28db-4846-9797-618cbc8398ed.jpeg"
   alt: "Puente colgante de Los Cahorros (6)"
+- src: "/images/actividades/granada/cahorros/cahorros-desfiladero.webp"
+  alt: "Desfiladero de Los Cahorros en las faldas de Sierra Nevada"
+- src: "/images/actividades/granada/cahorros/cahorros-pexels-27097930.webp"
+  alt: "Senderistas en un desfiladero de roca caliza"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

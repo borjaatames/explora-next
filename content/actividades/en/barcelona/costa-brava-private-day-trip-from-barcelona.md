@@ -74,6 +74,12 @@ galeria:
   alt: "Private Day Trip to the Costa Brava by Car with Driver (4)"
 - src: "https://imgcdn.bokun.tools/4d41ae63-f5f5-4dbb-9be9-05d1ee5ca8d3.jpeg"
   alt: "Private Day Trip to the Costa Brava by Car with Driver (5)"
+- src: "/images/actividades/girona/tossa-de-mar/tossa-de-mar-01.webp"
+  alt: "Tossa de Mar beach and Vila Vella"
+- src: "/images/actividades/girona/cadaques/cadaques-bahia.webp"
+  alt: "Cadaqués bay with boats and the white village"
+- src: "/images/actividades/girona/calella-pals/calella-palafrugell-costa.webp"
+  alt: "Calella de Palafrugell coastline with pines above the sea"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

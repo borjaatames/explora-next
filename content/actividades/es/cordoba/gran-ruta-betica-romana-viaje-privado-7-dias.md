@@ -87,6 +87,8 @@ galeria:
   alt: "Restos romanos en Andalucía (6)"
 - src: "https://imgcdn.bokun.tools/93ac67c7-7256-4e80-92d4-fec87be1876c.jpeg"
   alt: "Restos romanos en Andalucía (7)"
+- src: "/images/actividades/cadiz/baelo-claudia/baelo-claudia-01.webp"
+  alt: "Ruinas romanas de Baelo Claudia junto al mar"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

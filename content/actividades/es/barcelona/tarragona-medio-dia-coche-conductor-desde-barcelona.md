@@ -72,6 +72,10 @@ galeria:
   alt: "medio día en Tarragona en coche con conductor (5)"
 - src: "https://imgcdn.bokun.tools/6335defa-baa8-467c-a784-554afff9bf6f.jpg"
   alt: "medio día en Tarragona en coche con conductor (6)"
+- src: "/images/actividades/tarragona/romana/anfiteatro-gradas.webp"
+  alt: "Gradas del anfiteatro durante una recreación histórica"
+- src: "/images/actividades/tarragona/catedral/capilla.webp"
+  alt: "Cúpula de una capilla de la catedral"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

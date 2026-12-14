@@ -80,6 +80,10 @@ galeria:
   alt: "Private tour of El Escorial from Madrid (4)"
 - src: "https://imgcdn.bokun.tools/904296e9-c657-42df-96df-e0ff3f000ef6.jpeg"
   alt: "Private tour of El Escorial from Madrid (5)"
+- src: "/images/actividades/madrid/escorial/escorial-tour-01.webp"
+  alt: "Facade of the Royal Monastery of San Lorenzo de El Escorial"
+- src: "/images/actividades/madrid/valle-caidos/valle-caidos-by-forcy-cruz-piedad-hero.webp"
+  alt: "The Pietà sculpture at the foot of the Cuelgamuros cross"
 publicada: true
 destacada: false
 fecha: '2026-12-02'

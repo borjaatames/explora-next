@@ -82,6 +82,10 @@ galeria:
   alt: "The Alcázar of Segovia among trees (5)"
 - src: "https://imgcdn.bokun.tools/e89296ca-6d24-4fee-9698-9b3f89b5dc56.jpg"
   alt: "The Alcázar of Segovia among trees (6)"
+- src: "/images/actividades/toledo/panoramica/panoramica-pe-11829276.webp"
+  alt: "View of Toledo and the Tagus"
+- src: "/images/actividades/segovia/acueducto/acueducto-arcos.webp"
+  alt: "Arches of the Segovia Aqueduct"
 publicada: true
 destacada: false
 fecha: '2026-12-14'

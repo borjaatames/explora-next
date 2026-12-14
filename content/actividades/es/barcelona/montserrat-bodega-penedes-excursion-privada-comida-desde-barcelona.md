@@ -87,6 +87,10 @@ galeria:
   alt: "Montserrat y bodega del Penedès: excursión privada (5)"
 - src: "https://imgcdn.bokun.tools/436243a8-777d-46bc-a470-4b99f4a3ae57.jpg"
   alt: "Montserrat y bodega del Penedès: excursión privada (6)"
+- src: "/images/actividades/barcelona/penedes/codorniu-arcos-ladrillo.webp"
+  alt: "Arcos de ladrillo de las cavas Codorníu, obra de Puig i Cadafalch"
+- src: "/images/actividades/barcelona/montserrat/basilica-montserrat-nave.webp"
+  alt: "Nave de la basílica de Montserrat con el altar al fondo"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

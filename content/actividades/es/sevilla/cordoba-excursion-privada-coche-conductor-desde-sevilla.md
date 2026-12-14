@@ -72,6 +72,10 @@ galeria:
   alt: "excursión privada a Córdoba en coche con conductor (5)"
 - src: "https://imgcdn.bokun.tools/50a83d56-0169-4fc4-804e-cd8ab970b051.jpeg"
   alt: "excursión privada a Córdoba en coche con conductor (6)"
+- src: "/images/actividades/sevilla/cordoba-mezquita/cordoba-mezquita-arcos-bosque-columnas.webp"
+  alt: "Bosque de columnas de la Mezquita de Córdoba"
+- src: "/images/actividades/cordoba/mezquita/arcos-ampliacion.webp"
+  alt: "Arcos de la ampliación de Alhakén II"
 publicada: true
 destacada: false
 fecha: '2026-12-10'

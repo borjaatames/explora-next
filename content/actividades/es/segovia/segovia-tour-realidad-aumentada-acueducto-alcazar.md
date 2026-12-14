@@ -85,6 +85,16 @@ galeria:
   alt: "Arcos del Acueducto de Segovia"
 - src: "https://imgcdn.bokun.tools/afd98c46-a199-48db-9570-edc0a6e53a2a.jpg"
   alt: "Jardines y torre de la catedral de Segovia en el recorrido"
+- src: "/images/actividades/madrid/acueducto-segovia/acueducto-segovia-aqueduct-01-hero.webp"
+  alt: "Acueducto romano de Segovia con su doble hilera de arcos de granito"
+- src: "/images/actividades/segovia/panoramica/panoramica-w00.webp"
+  alt: "Vista de Segovia"
+- src: "/images/actividades/segovia/catedral/catedral-exterior-2.webp"
+  alt: "Pináculos de la Catedral de Segovia"
+- src: "/images/actividades/segovia/plaza-mayor/catedral-desde-plaza-mayor.webp"
+  alt: "Catedral de Segovia desde la Plaza Mayor"
+- src: "/images/actividades/madrid/alcazar-segovia/alcazar-segovia-alcazar-05-2017-10-22-hero.webp"
+  alt: "Alcázar de Segovia al atardecer"
 publicada: true
 destacada: false
 fecha: '2026-12-14'

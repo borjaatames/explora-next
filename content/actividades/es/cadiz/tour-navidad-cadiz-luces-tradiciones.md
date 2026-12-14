@@ -85,6 +85,12 @@ galeria:
   alt: "Dulces fritos navideños cubiertos de azúcar"
 - src: "https://imgcdn.bokun.tools/dfa154e5-f7b4-418f-a744-bea5b5bb9266.jpeg"
   alt: "Plaza con puestos y farolas encendidas de noche"
+- src: "/images/actividades/cadiz/centro/arco-blanco-populo.webp"
+  alt: "Arco de los Blancos, en el barrio del Pópulo"
+- src: "/images/actividades/cadiz/torre-tavira/torre-tavira-01.webp"
+  alt: "Vista de Cádiz desde la Torre Tavira"
+- src: "/images/actividades/cadiz/campo-del-sur/paseo-playa-unsplash-IWV0-oq5ziE.webp"
+  alt: "Paseo marítimo de Cádiz"
 publicada: true
 destacada: false
 fecha: '2026-12-09'

@@ -82,6 +82,10 @@ galeria:
   alt: "Traslado privado de Sevilla a Granada con parada en Ronda (5)"
 - src: "https://imgcdn.bokun.tools/0b7bf0fa-6fff-4c60-bd7b-05b59f1e6e5a.jpg"
   alt: "Traslado privado de Sevilla a Granada con parada en Ronda (6)"
+- src: "/images/actividades/granada/ronda/ronda-pexels-11829157.webp"
+  alt: "Puente Nuevo de Ronda y las casas sobre el Tajo"
+- src: "/images/actividades/sevilla/ronda/puente-nuevo-ronda-casas.webp"
+  alt: "El Puente Nuevo de Ronda con las casas al borde del Tajo"
 publicada: true
 destacada: false
 fecha: '2026-12-10'
