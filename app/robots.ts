@@ -15,14 +15,11 @@ const SITE_URL =
  * Las landings SEM van con noindex en todos los idiomas activos: una entrada
  * `/<idioma>/sem/` por idioma (sin prefijo en español).
  *
- * `meta-externalagent` (rastreador de Meta para entrenar IA) queda excluido:
- * no trae visitas y llegó a ser el 40 % de las peticiones (nov. 2026).
- *
- * `meta-webindexer` (indexador de Meta AI) y `GPTBot` (rastreador de OpenAI)
- * estuvieron excluidos del 23-24 nov. al 15 dic. 2026 por volumen (42k y
- * 17k peticiones/día). Se reabren el 15 dic. 2026 por decisión de Borja para
- * comprobar si su bloqueo restaba recomendaciones de asistentes de IA; se
- * mide durante 7 días por número de reservas.
+ * Rastreadores de IA: no se excluye ninguno. `meta-externalagent`,
+ * `meta-webindexer` y `GPTBot` estuvieron excluidos entre el 22 nov. y el
+ * 15 dic. 2026 por volumen de peticiones; se reabrieron el 15 dic. 2026 por
+ * decisión de Borja (pueden traer recomendaciones de asistentes de IA).
+ * Norma: no añadir exclusiones de rastreadores sin que Borja lo pida.
  */
 export default function robots(): MetadataRoute.Robots {
   const allowIndexing = process.env.NEXT_PUBLIC_ALLOW_INDEXING === "true";
@@ -47,7 +44,6 @@ export default function robots(): MetadataRoute.Robots {
           "/*?*utm_",
         ],
       },
-      { userAgent: "meta-externalagent", disallow: "/" },
     ],
     sitemap: `${SITE_URL}/sitemap.xml`,
     host: SITE_URL,
