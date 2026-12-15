@@ -18,14 +18,11 @@ const SITE_URL =
  * `meta-externalagent` (rastreador de Meta para entrenar IA) queda excluido:
  * no trae visitas y llegó a ser el 40 % de las peticiones (nov. 2026).
  *
- * `meta-webindexer` (indexador de Meta AI) también: al cerrar el anterior
- * pasó de 10k a 42k peticiones/día, casi todas a `/_next/image` (24 nov.
- * 2026). Ninguno de los dos afecta a `facebookexternalhit` (vistas previas
- * de enlaces en Facebook, Instagram y WhatsApp).
- *
- * `GPTBot` (rastreador de OpenAI para entrenar modelos) también queda fuera:
- * ~17k peticiones/día sin traer visitas (nov. 2026). No afecta a
- * `OAI-SearchBot` (buscador de ChatGPT) ni a `ChatGPT-User`.
+ * `meta-webindexer` (indexador de Meta AI) y `GPTBot` (rastreador de OpenAI)
+ * estuvieron excluidos del 23-24 nov. al 15 dic. 2026 por volumen (42k y
+ * 17k peticiones/día). Se reabren el 15 dic. 2026 por decisión de Borja para
+ * comprobar si su bloqueo restaba recomendaciones de asistentes de IA; se
+ * mide durante 7 días por número de reservas.
  */
 export default function robots(): MetadataRoute.Robots {
   const allowIndexing = process.env.NEXT_PUBLIC_ALLOW_INDEXING === "true";
@@ -51,8 +48,6 @@ export default function robots(): MetadataRoute.Robots {
         ],
       },
       { userAgent: "meta-externalagent", disallow: "/" },
-      { userAgent: "meta-webindexer", disallow: "/" },
-      { userAgent: "GPTBot", disallow: "/" },
     ],
     sitemap: `${SITE_URL}/sitemap.xml`,
     host: SITE_URL,
