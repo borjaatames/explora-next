@@ -2,6 +2,8 @@
 
 import { useEffect } from "react";
 import { track } from "@vercel/analytics";
+import { urlWhatsApp } from "@/lib/contacto";
+import { mensajeConReferencia, referenciaDesdeUrl } from "@/lib/referenciaAnuncio";
 
 type Proveedor = "getyourguide" | "viator" | "bokun" | "whatsapp" | "ficha";
 
@@ -24,6 +26,13 @@ type Proveedor = "getyourguide" | "viator" | "bokun" | "whatsapp" | "ficha";
  * «Ficha clic», para no inflar «Reserva clic». Propiedades:
  *   - origen: portada | listado | atraccion | ciudad | privados | ficha | guia | otro
  *   - posicion: «barra» si el enlace está en un elemento fijo; si no, «pagina».
+ *
+ * Los clics de WhatsApp van además a GA4 como `click_whatsapp` (conversión
+ * de Google Ads para las privadas, que se venden hablando) y el mensaje
+ * lleva la referencia de la campaña de llegada, si la hay. Se hace en fase
+ * de burbuja, después de que el botón flotante reescriba su enlace. La
+ * primera interacción con el calendario de Bókun va a GA4 como
+ * `inicio_reserva_bokun`.
  *
  * Un único listener delegado en captura: no toca ningún componente ni la
  * composición de la página. Las visitas internas y los robots de medición
@@ -83,6 +92,13 @@ function origenDe(ruta: string): OrigenFicha {
   return "otro";
 }
 
+type Gtag = (comando: "event", nombre: string, parametros: Record<string, unknown>) => void;
+
+function enviarAGa4(nombre: string, parametros: Record<string, unknown>): void {
+  const gtag = (window as unknown as { gtag?: Gtag }).gtag;
+  if (typeof gtag === "function") gtag("event", nombre, parametros);
+}
+
 function estaEnElementoFijo(elemento: Element): boolean {
   let actual: Element | null = elemento;
   while (actual && actual !== document.body) {
@@ -116,6 +132,25 @@ export default function MedicionReservas() {
       const posicion = marcado?.dataset.reserva ?? (estaEnElementoFijo(enlace) ? "barra" : "pagina");
       track("Reserva clic", { proveedor, posicion });
     }
+    // Campaña de llegada: se lee una vez, en la primera página de la visita.
+    const referencia = referenciaDesdeUrl(window.location.search);
+    function alClickWhatsApp(evento: MouseEvent) {
+      const objetivo = evento.target;
+      if (!(objetivo instanceof Element)) return;
+      const enlace = objetivo.closest<HTMLAnchorElement>("a[href]");
+      if (!enlace || proveedorDe(enlace.getAttribute("href") ?? "") !== "whatsapp") return;
+      const url = new URL(enlace.href, window.location.href);
+      const mensaje = url.searchParams.get("text");
+      if (url.hostname === "wa.me" && mensaje) {
+        enlace.href = urlWhatsApp(mensajeConReferencia(mensaje, referencia));
+      }
+      const marcado = enlace.closest<HTMLElement>("[data-reserva]");
+      enviarAGa4("click_whatsapp", {
+        posicion: marcado?.dataset.reserva ?? (estaEnElementoFijo(enlace) ? "flotante" : "pagina"),
+        pagina: window.location.pathname,
+        ...(referencia ? { referencia } : {}),
+      });
+    }
     const widgetsTocados = new Set<HTMLIFrameElement>();
     function alPerderFoco() {
       // El foco pasa al iframe justo después del blur.
@@ -131,13 +166,21 @@ export default function MedicionReservas() {
         if (!proveedor) return;
         widgetsTocados.add(activo);
         track("Widget interaccion", { proveedor, posicion: "widget" });
+        if (proveedor === "bokun") {
+          enviarAGa4("inicio_reserva_bokun", {
+            pagina: window.location.pathname,
+            ...(referencia ? { referencia } : {}),
+          });
+        }
       }, 0);
     }
 
     document.addEventListener("click", alClick, { capture: true });
+    document.addEventListener("click", alClickWhatsApp);
     window.addEventListener("blur", alPerderFoco);
     return () => {
       document.removeEventListener("click", alClick, { capture: true });
+      document.removeEventListener("click", alClickWhatsApp);
       window.removeEventListener("blur", alPerderFoco);
     };
   }, []);

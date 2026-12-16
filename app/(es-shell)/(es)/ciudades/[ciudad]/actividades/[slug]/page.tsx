@@ -572,6 +572,7 @@ export default async function ActividadPage({ params }: Props) {
                   />
                   <ConfianzaReservaBokun
                     idioma="es"
+                    privada={actividad.privada === true}
                     titulo={actividad.titulo}
                     confirmacionInmediata={actividad.detallesPracticos?.confirmacionInmediata}
                     cancelacionGratuita={actividad.cancelacionGratuita}
