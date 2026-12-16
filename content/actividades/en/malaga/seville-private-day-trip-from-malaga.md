@@ -71,7 +71,7 @@ keywords:
 - seville guided tour from malaga
 - seville full day from malaga
 - private seville trip
-imagen: /images/actividades/sevilla/acuario-sevilla/boveda-mudejar-arcos-sevilla.webp
+imagen: "https://imgcdn.bokun.tools/2201e4ce-7bc0-42f0-90f4-8d0702b7edb5.jpg"
 imagenAlt: 'Baths of Doña María de Padilla in the Royal Alcázar of Seville'
 publicada: true
 destacada: false

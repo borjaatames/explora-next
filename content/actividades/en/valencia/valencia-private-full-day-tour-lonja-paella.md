@@ -78,7 +78,7 @@ keywords:
 - valencia in a day
 - silk exchange and san nicolas
 - valencia guided tour with lunch
-imagen: /images/actividades/valencia/lonja-paella/lonja-fachada.webp
+imagen: "/images/actividades/valencia/lonja-paella/paella-fuego-lena.webp"
 imagenAlt: 'Gothic facade of the Silk Exchange in Valencia'
 publicada: true
 indexar: false

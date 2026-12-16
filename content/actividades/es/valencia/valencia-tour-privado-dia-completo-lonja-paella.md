@@ -78,7 +78,7 @@ keywords:
 - valencia en un dia
 - lonja de la seda y san nicolas
 - visita guiada valencia con comida
-imagen: /images/actividades/valencia/lonja-paella/lonja-fachada.webp
+imagen: "/images/actividades/valencia/lonja-paella/paella-fuego-lena.webp"
 imagenAlt: 'Fachada gótica de la Lonja de la Seda de Valencia'
 publicada: true
 indexar: false
