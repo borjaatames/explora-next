@@ -57,8 +57,8 @@ categoria: traslados
 keywords:
 - "private transfer from valencia airport to central valencia"
 - "private transfer valencia airport"
-imagen: "https://imgcdn.bokun.tools/75133e7d-4acf-4ae9-8cd2-afd141760e6e.jpg"
-imagenAlt: "Private transfer car"
+imagen: "/images/actividades/valencia/centro/torres-serranos-palmeras.webp"
+imagenAlt: "Valencia: Serranos Towers"
 galeria:
 - src: "https://imgcdn.bokun.tools/40fb14c7-b51b-464e-a575-0c3fec4c622a.jpg"
   alt: "Private transfer car (2)"

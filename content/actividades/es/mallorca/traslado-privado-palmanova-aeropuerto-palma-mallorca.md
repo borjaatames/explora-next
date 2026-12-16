@@ -58,8 +58,8 @@ keywords:
 - "traslado privado de palmanova al aeropuerto de palma de mallorca"
 - "traslado privado palmanova"
 - "transfer aeropuerto palma mallorca"
-imagen: "https://imgcdn.bokun.tools/a538e739-4889-42ba-8376-34e21c8d149f.jpg"
-imagenAlt: "Coche de traslado privado"
+imagen: "/images/actividades/mallorca/fma-palma/catedral-palma-atardecer-rosa.webp"
+imagenAlt: "Palma de Mallorca: catedral al atardecer"
 galeria:
 - src: "https://imgcdn.bokun.tools/c89727a0-0f72-4f57-a402-496df16aeda6.jpg"
   alt: "Coche de traslado privado (2)"

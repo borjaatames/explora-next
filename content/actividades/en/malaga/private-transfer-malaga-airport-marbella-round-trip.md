@@ -57,8 +57,8 @@ categoria: traslados
 keywords:
 - "private transfer from málaga airport to marbella (round trip)"
 - "private transfer malaga airport"
-imagen: "https://imgcdn.bokun.tools/94cbc4b1-747a-4706-b94d-a038786e7fc0.jpg"
-imagenAlt: "Private transfer car"
+imagen: "/images/actividades/malaga/marbella/marbella-fuente-plaza.webp"
+imagenAlt: "Marbella: old town square"
 galeria:
 - src: "https://imgcdn.bokun.tools/a843e7c9-8fa7-4eb6-b649-ded2c562d4ff.jpg"
   alt: "Private transfer car (2)"

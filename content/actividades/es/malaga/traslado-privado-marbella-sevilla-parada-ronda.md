@@ -69,8 +69,8 @@ keywords:
 - "traslado privado marbella sevilla"
 - "traslado marbella sevilla con parada en ronda"
 - "transfer privado marbella a sevilla"
-imagen: "https://imgcdn.bokun.tools/59dd541d-902a-439e-8f01-2a466c538bdb.jpg"
-imagenAlt: "Traslado privado de Marbella a Sevilla con parada en Ronda"
+imagen: "/images/actividades/malaga/marbella/marbella-calle-buganvilla.webp"
+imagenAlt: "Marbella: calle del casco antiguo"
 galeria:
 - src: "https://imgcdn.bokun.tools/484a1319-0da4-4875-8bf3-e6d9b3fa10a6.jpg"
   alt: "Traslado privado de Marbella a Sevilla con parada en Ronda (2)"

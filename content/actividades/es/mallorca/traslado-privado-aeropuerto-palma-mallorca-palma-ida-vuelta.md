@@ -58,8 +58,8 @@ keywords:
 - "traslado privado del aeropuerto de palma de mallorca a palma (ida y vuelta)"
 - "traslado privado aeropuerto palma mallorca"
 - "transfer palma"
-imagen: "https://imgcdn.bokun.tools/ee20e46b-3621-446f-af0e-f7b3403cb8e1.jpg"
-imagenAlt: "Coche de traslado privado"
+imagen: "/images/actividades/mallorca/fma-palma/paseo-maritimo-palma-atardecer.webp"
+imagenAlt: "Palma de Mallorca: paseo marítimo"
 galeria:
 - src: "https://imgcdn.bokun.tools/3fbb89e5-6008-48ba-a43e-f3f0515337d4.jpg"
   alt: "Coche de traslado privado (2)"

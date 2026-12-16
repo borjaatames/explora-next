@@ -58,8 +58,8 @@ keywords:
 - "traslado privado de marbella al aeropuerto de málaga"
 - "traslado privado marbella"
 - "transfer aeropuerto malaga"
-imagen: "https://imgcdn.bokun.tools/6fdf0eb6-9a8f-490f-a2c6-dc4953ef46f2.jpg"
-imagenAlt: "Coche de traslado privado"
+imagen: "/images/actividades/malaga/mijas-marbella/puerto-banus-01.webp"
+imagenAlt: "Marbella: Puerto Banús"
 galeria:
 - src: "https://imgcdn.bokun.tools/71f8973c-7574-43ea-a129-8ab707bdb704.jpg"
   alt: "Coche de traslado privado (2)"

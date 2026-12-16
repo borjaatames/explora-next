@@ -58,8 +58,8 @@ keywords:
 - "traslado privado de magaluf al aeropuerto de palma de mallorca"
 - "traslado privado magaluf"
 - "transfer aeropuerto palma mallorca"
-imagen: "https://imgcdn.bokun.tools/fb694d3d-22e4-4e25-960a-15112217ae8a.jpg"
-imagenAlt: "Coche de traslado privado"
+imagen: "/images/actividades/mallorca/fma-palma/catedral-palma-desde-mar.webp"
+imagenAlt: "Palma de Mallorca: catedral vista desde el mar"
 galeria:
 - src: "https://imgcdn.bokun.tools/6e285de1-9779-4664-9679-9264d0b5e6ff.jpg"
   alt: "Coche de traslado privado (2)"

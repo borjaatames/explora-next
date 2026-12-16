@@ -58,8 +58,8 @@ keywords:
 - "traslado privado del puerto de las palmas a las palmas (ida y vuelta)"
 - "traslado privado puerto las palmas"
 - "transfer las palmas"
-imagen: "https://imgcdn.bokun.tools/147f0a15-6900-4f4a-90be-9438b37d0fc7.jpg"
-imagenAlt: "Coche de traslado privado"
+imagen: "/images/actividades/gran-canaria/canteras/canteras-panoramica.webp"
+imagenAlt: "Las Palmas de Gran Canaria: playa de Las Canteras"
 galeria:
 - src: "https://imgcdn.bokun.tools/55758c00-c61b-4612-9dc1-18de44a84c89.jpg"
   alt: "Coche de traslado privado (2)"

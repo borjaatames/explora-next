@@ -61,8 +61,8 @@ categoria: traslados
 keywords:
 - "traslado privado con 1 hora de tour por la ciudad"
 - "alicante traslado privado tour 1 hora"
-imagen: "https://imgcdn.bokun.tools/2b93388f-1448-43f2-99bd-10eb1c39e842.jpg"
-imagenAlt: "traslado privado con 1 hora de tour por la ciudad"
+imagen: "/images/actividades/alicante/costa/postiguet-castillo.webp"
+imagenAlt: "Alicante: playa del Postiguet y castillo de Santa Bárbara"
 galeria:
 - src: "https://imgcdn.bokun.tools/b405254d-efa7-4e4e-baa5-7d98ebb22e38.jpg"
   alt: "traslado privado con 1 hora de tour por la ciudad (2)"

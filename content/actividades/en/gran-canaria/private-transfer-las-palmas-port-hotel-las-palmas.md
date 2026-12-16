@@ -57,8 +57,8 @@ categoria: traslados
 keywords:
 - "private transfer from las palmas port to your hotel in las palmas"
 - "private transfer las palmas port"
-imagen: "https://imgcdn.bokun.tools/49458bb7-d03c-4d71-81fe-4774d7156679.jpg"
-imagenAlt: "Private transfer car"
+imagen: "/images/actividades/gran-canaria/canteras/canteras-paseo.webp"
+imagenAlt: "Las Palmas de Gran Canaria: Las Canteras promenade"
 galeria:
 - src: "https://imgcdn.bokun.tools/154f0254-b200-4957-9172-039ed3cf1f83.jpg"
   alt: "Private transfer car (2)"

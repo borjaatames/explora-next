@@ -65,8 +65,8 @@ categoria: excursionesDia
 keywords:
 - "private tour to cap de formentor and the north coast"
 - "cap formentor north coast private tour from palma"
-imagen: "https://imgcdn.bokun.tools/62d790f2-39de-428b-897c-62e9da726642.jpg"
-imagenAlt: "Private Tour to Cap de Formentor and the North Coast"
+imagen: "/images/actividades/mallorca/formentor/formentor-acantilados-es-colomer.webp"
+imagenAlt: "Mallorca: Formentor cliffs and Es Colomer"
 galeria:
 - src: "https://imgcdn.bokun.tools/75d5922a-8a99-41a7-9d69-456cddd62354.jpg"
   alt: "Private Tour to Cap de Formentor and the North Coast (2)"

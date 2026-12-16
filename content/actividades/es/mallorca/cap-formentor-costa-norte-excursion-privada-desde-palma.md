@@ -61,8 +61,8 @@ categoria: excursionesDia
 keywords:
 - "excursión privada al cap de formentor y la costa norte"
 - "cap formentor costa norte excursion privada desde palma"
-imagen: "https://imgcdn.bokun.tools/62d790f2-39de-428b-897c-62e9da726642.jpg"
-imagenAlt: "excursión privada al Cap de Formentor y la costa norte"
+imagen: "/images/actividades/mallorca/formentor/formentor-acantilados-es-colomer.webp"
+imagenAlt: "Mallorca: acantilados de Formentor y Es Colomer"
 galeria:
 - src: "https://imgcdn.bokun.tools/75d5922a-8a99-41a7-9d69-456cddd62354.jpg"
   alt: "excursión privada al Cap de Formentor y la costa norte (2)"

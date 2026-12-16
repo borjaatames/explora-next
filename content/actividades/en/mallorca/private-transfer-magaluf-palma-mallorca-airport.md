@@ -57,8 +57,8 @@ categoria: traslados
 keywords:
 - "private transfer from magaluf to palma de mallorca airport"
 - "private transfer magaluf"
-imagen: "https://imgcdn.bokun.tools/fb694d3d-22e4-4e25-960a-15112217ae8a.jpg"
-imagenAlt: "Private transfer car"
+imagen: "/images/actividades/mallorca/fma-palma/catedral-palma-desde-mar.webp"
+imagenAlt: "Palma de Mallorca: cathedral seen from the sea"
 galeria:
 - src: "https://imgcdn.bokun.tools/6e285de1-9779-4664-9679-9264d0b5e6ff.jpg"
   alt: "Private transfer car (2)"

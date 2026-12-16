@@ -57,8 +57,8 @@ categoria: traslados
 keywords:
 - "private transfer from central valencia to valencia airport"
 - "private transfer central valencia"
-imagen: "https://imgcdn.bokun.tools/d51bc610-da8e-45fb-aa2c-b75b3e6b68bd.jpg"
-imagenAlt: "Private transfer car"
+imagen: "/images/actividades/valencia/turia/fvc-jardin-turia-palau-arts.webp"
+imagenAlt: "Valencia: Turia Gardens"
 galeria:
 - src: "https://imgcdn.bokun.tools/972f95e4-ac8d-4264-a9bb-955825b9ce50.jpg"
   alt: "Private transfer car (2)"

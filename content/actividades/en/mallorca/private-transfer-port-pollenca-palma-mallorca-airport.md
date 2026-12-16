@@ -57,8 +57,8 @@ categoria: traslados
 keywords:
 - "private transfer from port de pollença to palma de mallorca airport"
 - "private transfer port pollenca"
-imagen: "https://imgcdn.bokun.tools/f404fd84-3f06-4dea-bf1b-b439b51f11f1.jpg"
-imagenAlt: "Private transfer car"
+imagen: "/images/actividades/mallorca/fma-formentor/carretera-formentor-curvas.webp"
+imagenAlt: "Mallorca: the road to Formentor"
 galeria:
 - src: "https://imgcdn.bokun.tools/a86a2f2d-1db5-486a-b9f4-a98b671a3124.jpg"
   alt: "Private transfer car (2)"

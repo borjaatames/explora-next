@@ -58,8 +58,8 @@ keywords:
 - "traslado privado de palma al aeropuerto de palma de mallorca"
 - "traslado privado palma"
 - "transfer aeropuerto palma mallorca"
-imagen: "https://imgcdn.bokun.tools/9deb51ac-997e-4703-946c-330743508b05.jpg"
-imagenAlt: "Coche de traslado privado"
+imagen: "/images/actividades/mallorca/catedral-palma/catedral-palma-parc-de-la-mar.webp"
+imagenAlt: "Palma de Mallorca: catedral y Parc de la Mar"
 galeria:
 - src: "https://imgcdn.bokun.tools/16a0c173-1cfd-485a-82d7-79d6b693847d.jpg"
   alt: "Coche de traslado privado (2)"

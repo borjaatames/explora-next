@@ -57,8 +57,8 @@ categoria: traslados
 keywords:
 - "private transfer from palma de mallorca airport to palma (round trip)"
 - "private transfer palma mallorca airport"
-imagen: "https://imgcdn.bokun.tools/ee20e46b-3621-446f-af0e-f7b3403cb8e1.jpg"
-imagenAlt: "Private transfer car"
+imagen: "/images/actividades/mallorca/fma-palma/paseo-maritimo-palma-atardecer.webp"
+imagenAlt: "Palma de Mallorca: seafront promenade"
 galeria:
 - src: "https://imgcdn.bokun.tools/3fbb89e5-6008-48ba-a43e-f3f0515337d4.jpg"
   alt: "Private transfer car (2)"

@@ -57,8 +57,8 @@ categoria: traslados
 keywords:
 - "private transfer from tenerife south airport to santa cruz cruise port"
 - "private transfer tenerife south airport"
-imagen: "https://imgcdn.bokun.tools/b1c20653-eba8-4f83-92da-27856f448800.jpg"
-imagenAlt: "Private transfer car"
+imagen: "/images/actividades/tenerife/ciudad/auditorio-tenerife.webp"
+imagenAlt: "Santa Cruz de Tenerife: Auditorium"
 galeria:
 - src: "https://imgcdn.bokun.tools/f800b119-ebd2-4a5e-bab6-1a20d33b1516.jpg"
   alt: "Private transfer car (2)"

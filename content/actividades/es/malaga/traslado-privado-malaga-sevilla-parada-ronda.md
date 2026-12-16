@@ -70,8 +70,8 @@ keywords:
 - "traslado privado málaga sevilla"
 - "traslado málaga sevilla con parada en ronda"
 - "transfer privado málaga a sevilla"
-imagen: "https://imgcdn.bokun.tools/c9737922-1491-452c-a519-b91cc51d7daa.jpg"
-imagenAlt: "Traslado privado de Málaga a Sevilla con parada en Ronda"
+imagen: "/images/actividades/malaga/ronda/plaza-toros-ronda-ruedo.webp"
+imagenAlt: "Ronda: plaza de toros"
 galeria:
 - src: "https://imgcdn.bokun.tools/509a8c12-8ee5-4f64-91de-1f669a49db79.jpg"
   alt: "Traslado privado de Málaga a Sevilla con parada en Ronda (2)"

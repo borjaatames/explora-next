@@ -57,8 +57,8 @@ categoria: traslados
 keywords:
 - "private transfer from palma de mallorca airport to magaluf (round trip)"
 - "private transfer palma mallorca airport"
-imagen: "https://imgcdn.bokun.tools/d18e9dd0-734f-46e4-abdb-237869c83bb3.jpg"
-imagenAlt: "Private transfer car"
+imagen: "/images/actividades/mallorca/fma-barco-bahia/catamaran-mar-abierto.webp"
+imagenAlt: "Mallorca: catamaran on open water"
 galeria:
 - src: "https://imgcdn.bokun.tools/3af44524-ded1-46ce-a339-cd185e53e30e.jpg"
   alt: "Private transfer car (2)"

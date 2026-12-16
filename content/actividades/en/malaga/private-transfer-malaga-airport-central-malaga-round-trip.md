@@ -60,8 +60,8 @@ categoria: traslados
 keywords:
 - "private transfer from málaga airport to central málaga (round trip)"
 - "private transfer malaga airport"
-imagen: "https://imgcdn.bokun.tools/c143f3fc-3496-4003-a932-13bc8a5971e2.jpg"
-imagenAlt: "Private transfer car"
+imagen: "/images/actividades/malaga/muelle-uno/paseo-farola.webp"
+imagenAlt: "Málaga: buildings by the port"
 galeria:
 - src: "https://imgcdn.bokun.tools/c2b0b4bf-637c-4364-8cc3-39f94bdc955f.jpg"
   alt: "Private transfer car (2)"

@@ -58,8 +58,8 @@ keywords:
 - "traslado privado del aeropuerto de málaga al centro de málaga (ida y vuelta)"
 - "traslado privado aeropuerto malaga"
 - "transfer centro malaga"
-imagen: "https://imgcdn.bokun.tools/c143f3fc-3496-4003-a932-13bc8a5971e2.jpg"
-imagenAlt: "Coche de traslado privado"
+imagen: "/images/actividades/malaga/muelle-uno/paseo-farola.webp"
+imagenAlt: "Málaga: edificios junto al puerto"
 galeria:
 - src: "https://imgcdn.bokun.tools/c2b0b4bf-637c-4364-8cc3-39f94bdc955f.jpg"
   alt: "Coche de traslado privado (2)"

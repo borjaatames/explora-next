@@ -58,8 +58,8 @@ keywords:
 - "traslado privado del centro de málaga al aeropuerto de málaga"
 - "traslado privado centro malaga"
 - "transfer aeropuerto malaga"
-imagen: "https://imgcdn.bokun.tools/a5a76ddd-61c1-4e60-a68d-afa4e4594d40.jpg"
-imagenAlt: "Coche de traslado privado"
+imagen: "/images/actividades/malaga/malagueta/malagueta-pixabay-4773414.webp"
+imagenAlt: "Málaga: plaza de toros de La Malagueta"
 galeria:
 - src: "https://imgcdn.bokun.tools/9df3ad00-0296-48d2-a748-3b7f3aaa9615.jpg"
   alt: "Coche de traslado privado (2)"

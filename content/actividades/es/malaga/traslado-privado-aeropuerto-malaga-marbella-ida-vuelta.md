@@ -58,8 +58,8 @@ keywords:
 - "traslado privado del aeropuerto de málaga a marbella (ida y vuelta)"
 - "traslado privado aeropuerto malaga"
 - "transfer marbella"
-imagen: "https://imgcdn.bokun.tools/94cbc4b1-747a-4706-b94d-a038786e7fc0.jpg"
-imagenAlt: "Coche de traslado privado"
+imagen: "/images/actividades/malaga/marbella/marbella-fuente-plaza.webp"
+imagenAlt: "Marbella: plaza del casco antiguo"
 galeria:
 - src: "https://imgcdn.bokun.tools/a843e7c9-8fa7-4eb6-b649-ded2c562d4ff.jpg"
   alt: "Coche de traslado privado (2)"

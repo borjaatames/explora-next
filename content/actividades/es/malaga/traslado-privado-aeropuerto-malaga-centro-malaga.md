@@ -58,8 +58,8 @@ keywords:
 - "traslado privado del aeropuerto de málaga al centro de málaga"
 - "traslado privado aeropuerto malaga"
 - "transfer centro malaga"
-imagen: "https://imgcdn.bokun.tools/5cde3110-824b-40b8-8121-0378f20ed1b4.jpg"
-imagenAlt: "Coche de traslado privado"
+imagen: "/images/actividades/malaga/teatro-romano/gradas-2.webp"
+imagenAlt: "Málaga: teatro romano"
 galeria:
 - src: "https://imgcdn.bokun.tools/2c9e5dbe-dcbb-4370-b451-fc0677801845.jpg"
   alt: "Coche de traslado privado (2)"

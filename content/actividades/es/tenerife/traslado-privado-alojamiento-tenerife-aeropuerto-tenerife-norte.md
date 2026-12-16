@@ -58,8 +58,8 @@ keywords:
 - "traslado privado de tu alojamiento en tenerife al aeropuerto de tenerife norte"
 - "traslado privado alojamiento tenerife"
 - "transfer aeropuerto tenerife norte"
-imagen: "https://imgcdn.bokun.tools/1a2ec427-ea54-4123-b874-b97cca2c4332.jpg"
-imagenAlt: "Coche de traslado privado"
+imagen: "/images/actividades/tenerife/ciudad/la-laguna-calle.webp"
+imagenAlt: "Tenerife: calle de La Laguna"
 galeria:
 - src: "https://imgcdn.bokun.tools/dcd8d92c-1e7a-417e-9dc6-82e037f10b0c.jpg"
   alt: "Coche de traslado privado (2)"

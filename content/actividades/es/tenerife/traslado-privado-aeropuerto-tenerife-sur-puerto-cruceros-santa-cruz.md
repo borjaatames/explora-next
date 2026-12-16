@@ -58,8 +58,8 @@ keywords:
 - "traslado privado del aeropuerto de tenerife sur al puerto de cruceros de santa cruz"
 - "traslado privado aeropuerto tenerife sur"
 - "transfer puerto cruceros santa cruz"
-imagen: "https://imgcdn.bokun.tools/b1c20653-eba8-4f83-92da-27856f448800.jpg"
-imagenAlt: "Coche de traslado privado"
+imagen: "/images/actividades/tenerife/ciudad/auditorio-tenerife.webp"
+imagenAlt: "Santa Cruz de Tenerife: Auditorio"
 galeria:
 - src: "https://imgcdn.bokun.tools/f800b119-ebd2-4a5e-bab6-1a20d33b1516.jpg"
   alt: "Coche de traslado privado (2)"

@@ -69,8 +69,8 @@ keywords:
 - "private transfer marbella to seville"
 - "marbella to seville transfer with stop in ronda"
 - "private driver marbella to seville"
-imagen: "https://imgcdn.bokun.tools/59dd541d-902a-439e-8f01-2a466c538bdb.jpg"
-imagenAlt: "Private transfer from Marbella to Seville with a stop in Ronda"
+imagen: "/images/actividades/malaga/marbella/marbella-calle-buganvilla.webp"
+imagenAlt: "Marbella: old town street"
 galeria:
 - src: "https://imgcdn.bokun.tools/484a1319-0da4-4875-8bf3-e6d9b3fa10a6.jpg"
   alt: "Private transfer from Marbella to Seville with a stop in Ronda (2)"

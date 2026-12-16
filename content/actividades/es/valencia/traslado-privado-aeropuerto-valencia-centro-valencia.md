@@ -58,8 +58,8 @@ keywords:
 - "traslado privado del aeropuerto de valencia al centro de valencia"
 - "traslado privado aeropuerto valencia"
 - "transfer centro valencia"
-imagen: "https://imgcdn.bokun.tools/75133e7d-4acf-4ae9-8cd2-afd141760e6e.jpg"
-imagenAlt: "Coche de traslado privado"
+imagen: "/images/actividades/valencia/centro/torres-serranos-palmeras.webp"
+imagenAlt: "Valencia: Torres de Serranos"
 galeria:
 - src: "https://imgcdn.bokun.tools/40fb14c7-b51b-464e-a575-0c3fec4c622a.jpg"
   alt: "Coche de traslado privado (2)"

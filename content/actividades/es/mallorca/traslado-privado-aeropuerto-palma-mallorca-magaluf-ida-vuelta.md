@@ -58,8 +58,8 @@ keywords:
 - "traslado privado del aeropuerto de palma de mallorca a magaluf (ida y vuelta)"
 - "traslado privado aeropuerto palma mallorca"
 - "transfer magaluf"
-imagen: "https://imgcdn.bokun.tools/d18e9dd0-734f-46e4-abdb-237869c83bb3.jpg"
-imagenAlt: "Coche de traslado privado"
+imagen: "/images/actividades/mallorca/fma-barco-bahia/catamaran-mar-abierto.webp"
+imagenAlt: "Mallorca: catamarán en mar abierto"
 galeria:
 - src: "https://imgcdn.bokun.tools/3af44524-ded1-46ce-a339-cd185e53e30e.jpg"
   alt: "Coche de traslado privado (2)"

@@ -62,8 +62,8 @@ keywords:
 - "private transfer málaga to granada"
 - "málaga to granada private driver"
 - "car service málaga to granada"
-imagen: "https://imgcdn.bokun.tools/1c9cca9c-8e6f-4ef5-bad1-896a93ae828a.jpg"
-imagenAlt: "Private transfer from Málaga to Granada"
+imagen: "/images/actividades/malaga/muelle-uno/muelle-uno-vista.webp"
+imagenAlt: "Málaga: Muelle Uno"
 galeria:
 - src: "https://imgcdn.bokun.tools/81d2cad5-31bb-495b-ac54-0e79dae76260.jpg"
   alt: "Private transfer from Málaga to Granada (2)"

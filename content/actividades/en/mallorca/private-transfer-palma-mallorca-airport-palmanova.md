@@ -57,8 +57,8 @@ categoria: traslados
 keywords:
 - "private transfer from palma de mallorca airport to palmanova"
 - "private transfer palma mallorca airport"
-imagen: "https://imgcdn.bokun.tools/dc2fefec-846d-466a-b6a5-6b626fd03f87.jpg"
-imagenAlt: "Private transfer car"
+imagen: "/images/actividades/mallorca/fma-barco-bahia/catamaran-lancha-agua-verde.webp"
+imagenAlt: "Mallorca: sailing boat anchored in turquoise water"
 galeria:
 - src: "https://imgcdn.bokun.tools/01016c75-fbfd-4f86-8819-ab020bd34047.jpg"
   alt: "Private transfer car (2)"

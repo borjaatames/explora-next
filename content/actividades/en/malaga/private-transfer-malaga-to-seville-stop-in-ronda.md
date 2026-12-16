@@ -70,8 +70,8 @@ keywords:
 - "private transfer málaga to seville"
 - "málaga to seville transfer with stop in ronda"
 - "private driver málaga to seville"
-imagen: "https://imgcdn.bokun.tools/c9737922-1491-452c-a519-b91cc51d7daa.jpg"
-imagenAlt: "Private transfer from Málaga to Seville with a stop in Ronda"
+imagen: "/images/actividades/malaga/ronda/plaza-toros-ronda-ruedo.webp"
+imagenAlt: "Ronda: bullring"
 galeria:
 - src: "https://imgcdn.bokun.tools/509a8c12-8ee5-4f64-91de-1f669a49db79.jpg"
   alt: "Private transfer from Málaga to Seville with a stop in Ronda (2)"

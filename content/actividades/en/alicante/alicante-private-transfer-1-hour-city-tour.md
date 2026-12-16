@@ -65,8 +65,8 @@ categoria: traslados
 keywords:
 - "private transfer with a 1-hour city tour"
 - "alicante private transfer 1 hour city tour"
-imagen: "https://imgcdn.bokun.tools/2b93388f-1448-43f2-99bd-10eb1c39e842.jpg"
-imagenAlt: "Private Transfer with a 1-Hour City Tour"
+imagen: "/images/actividades/alicante/costa/postiguet-castillo.webp"
+imagenAlt: "Alicante: Postiguet beach and Santa Bárbara Castle"
 galeria:
 - src: "https://imgcdn.bokun.tools/b405254d-efa7-4e4e-baa5-7d98ebb22e38.jpg"
   alt: "Private Transfer with a 1-Hour City Tour (2)"

@@ -58,8 +58,8 @@ keywords:
 - "traslado privado del aeropuerto de palma de mallorca a palmanova (ida y vuelta)"
 - "traslado privado aeropuerto palma mallorca"
 - "transfer palmanova"
-imagen: "https://imgcdn.bokun.tools/27de0b1b-05c3-4896-ac8a-a7479fcfe505.jpg"
-imagenAlt: "Coche de traslado privado"
+imagen: "/images/actividades/mallorca/fma-almudaina/almudaina-palmeras-cielo-naranja.webp"
+imagenAlt: "Palma de Mallorca: La Almudaina y la catedral al atardecer"
 galeria:
 - src: "https://imgcdn.bokun.tools/2627e71f-560d-4775-93c4-4b39533f83f8.jpg"
   alt: "Coche de traslado privado (2)"

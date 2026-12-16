@@ -57,8 +57,8 @@ categoria: traslados
 keywords:
 - "private transfer from las palmas to las palmas port"
 - "private transfer las palmas"
-imagen: "https://imgcdn.bokun.tools/24019765-c8d8-4a78-a89c-0c03f5680eb0.jpg"
-imagenAlt: "Private transfer car"
+imagen: "/images/actividades/gran-canaria/las-palmas/fgc-puerto-las-palmas-palmeras.webp"
+imagenAlt: "Las Palmas de Gran Canaria: the port"
 galeria:
 - src: "https://imgcdn.bokun.tools/f0b0d803-3053-4f36-8b7a-55089bcf66a4.jpg"
   alt: "Private transfer car (2)"

@@ -66,8 +66,8 @@ categoria: excursionesDia
 keywords:
 - "private trip to the drach caves and the east coast"
 - "drach caves east coast private trip from palma"
-imagen: "https://imgcdn.bokun.tools/bcd99d12-1bce-4ffc-8aa5-71ebfc59bc64.jpg"
-imagenAlt: "Private Trip to the Drach Caves and the East Coast"
+imagen: "/images/actividades/mallorca/cuevas-drach/lago-martel-reflejos.webp"
+imagenAlt: "Mallorca: Lake Martel in the Drach Caves"
 galeria:
 - src: "https://imgcdn.bokun.tools/db04bc18-9f88-4f11-ab1c-20a2b0743db2.jpg"
   alt: "Private Trip to the Drach Caves and the East Coast (2)"

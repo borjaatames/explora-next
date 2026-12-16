@@ -58,8 +58,8 @@ keywords:
 - "traslado privado del centro de valencia al aeropuerto de valencia"
 - "traslado privado centro valencia"
 - "transfer aeropuerto valencia"
-imagen: "https://imgcdn.bokun.tools/d51bc610-da8e-45fb-aa2c-b75b3e6b68bd.jpg"
-imagenAlt: "Coche de traslado privado"
+imagen: "/images/actividades/valencia/turia/fvc-jardin-turia-palau-arts.webp"
+imagenAlt: "Valencia: jardín del Turia"
 galeria:
 - src: "https://imgcdn.bokun.tools/972f95e4-ac8d-4264-a9bb-955825b9ce50.jpg"
   alt: "Coche de traslado privado (2)"

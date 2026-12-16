@@ -61,8 +61,8 @@ categoria: excursionesDia
 keywords:
 - "excursión privada a las cuevas del drach y la costa este"
 - "cuevas del drach costa este excursion privada desde palma"
-imagen: "https://imgcdn.bokun.tools/bcd99d12-1bce-4ffc-8aa5-71ebfc59bc64.jpg"
-imagenAlt: "excursión privada a las Cuevas del Drach y la costa este"
+imagen: "/images/actividades/mallorca/cuevas-drach/lago-martel-reflejos.webp"
+imagenAlt: "Mallorca: lago Martel en las Cuevas del Drach"
 galeria:
 - src: "https://imgcdn.bokun.tools/db04bc18-9f88-4f11-ab1c-20a2b0743db2.jpg"
   alt: "excursión privada a las Cuevas del Drach y la costa este (2)"

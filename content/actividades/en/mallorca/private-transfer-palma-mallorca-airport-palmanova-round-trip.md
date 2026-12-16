@@ -57,8 +57,8 @@ categoria: traslados
 keywords:
 - "private transfer from palma de mallorca airport to palmanova (round trip)"
 - "private transfer palma mallorca airport"
-imagen: "https://imgcdn.bokun.tools/27de0b1b-05c3-4896-ac8a-a7479fcfe505.jpg"
-imagenAlt: "Private transfer car"
+imagen: "/images/actividades/mallorca/fma-almudaina/almudaina-palmeras-cielo-naranja.webp"
+imagenAlt: "Palma de Mallorca: La Almudaina and the cathedral at sunset"
 galeria:
 - src: "https://imgcdn.bokun.tools/2627e71f-560d-4775-93c4-4b39533f83f8.jpg"
   alt: "Private transfer car (2)"

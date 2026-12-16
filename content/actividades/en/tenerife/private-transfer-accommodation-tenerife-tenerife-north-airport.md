@@ -57,8 +57,8 @@ categoria: traslados
 keywords:
 - "private transfer from your accommodation in tenerife to tenerife north airport"
 - "private transfer accommodation tenerife"
-imagen: "https://imgcdn.bokun.tools/1a2ec427-ea54-4123-b874-b97cca2c4332.jpg"
-imagenAlt: "Private transfer car"
+imagen: "/images/actividades/tenerife/ciudad/la-laguna-calle.webp"
+imagenAlt: "Tenerife: street in La Laguna"
 galeria:
 - src: "https://imgcdn.bokun.tools/dcd8d92c-1e7a-417e-9dc6-82e037f10b0c.jpg"
   alt: "Private transfer car (2)"

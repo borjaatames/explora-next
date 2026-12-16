@@ -60,8 +60,8 @@ categoria: traslados
 keywords:
 - "private transfer from málaga airport to central málaga"
 - "private transfer malaga airport"
-imagen: "https://imgcdn.bokun.tools/5cde3110-824b-40b8-8121-0378f20ed1b4.jpg"
-imagenAlt: "Private transfer car"
+imagen: "/images/actividades/malaga/teatro-romano/gradas-2.webp"
+imagenAlt: "Málaga: Roman theatre"
 galeria:
 - src: "https://imgcdn.bokun.tools/2c9e5dbe-dcbb-4370-b451-fc0677801845.jpg"
   alt: "Private transfer car (2)"

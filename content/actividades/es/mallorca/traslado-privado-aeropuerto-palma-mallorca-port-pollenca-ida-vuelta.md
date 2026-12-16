@@ -58,8 +58,8 @@ keywords:
 - "traslado privado del aeropuerto de palma de mallorca al port de pollença (ida y vuelta)"
 - "traslado privado aeropuerto palma mallorca"
 - "transfer port pollenca"
-imagen: "https://imgcdn.bokun.tools/b0d3363e-fe54-4d3a-a56a-6a43f1363e76.jpg"
-imagenAlt: "Coche de traslado privado"
+imagen: "/images/actividades/mallorca/formentor/platja-formentor-agua-turquesa.webp"
+imagenAlt: "Mallorca: playa de Formentor"
 galeria:
 - src: "https://imgcdn.bokun.tools/9d886291-a24a-4feb-b132-ffd5b4fa29d0.jpg"
   alt: "Coche de traslado privado (2)"

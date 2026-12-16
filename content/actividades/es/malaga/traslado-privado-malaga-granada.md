@@ -62,8 +62,8 @@ keywords:
 - "traslado privado málaga granada"
 - "transfer málaga a granada"
 - "coche con conductor málaga granada"
-imagen: "https://imgcdn.bokun.tools/1c9cca9c-8e6f-4ef5-bad1-896a93ae828a.jpg"
-imagenAlt: "Traslado privado de Málaga a Granada"
+imagen: "/images/actividades/malaga/muelle-uno/muelle-uno-vista.webp"
+imagenAlt: "Málaga: Muelle Uno"
 galeria:
 - src: "https://imgcdn.bokun.tools/81d2cad5-31bb-495b-ac54-0e79dae76260.jpg"
   alt: "Traslado privado de Málaga a Granada (2)"

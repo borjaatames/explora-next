@@ -58,8 +58,8 @@ keywords:
 - "traslado privado de las palmas al puerto de las palmas"
 - "traslado privado las palmas"
 - "transfer puerto las palmas"
-imagen: "https://imgcdn.bokun.tools/24019765-c8d8-4a78-a89c-0c03f5680eb0.jpg"
-imagenAlt: "Coche de traslado privado"
+imagen: "/images/actividades/gran-canaria/las-palmas/fgc-puerto-las-palmas-palmeras.webp"
+imagenAlt: "Las Palmas de Gran Canaria: puerto"
 galeria:
 - src: "https://imgcdn.bokun.tools/f0b0d803-3053-4f36-8b7a-55089bcf66a4.jpg"
   alt: "Coche de traslado privado (2)"
