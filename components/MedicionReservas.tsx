@@ -3,7 +3,7 @@
 import { useEffect } from "react";
 import { track } from "@vercel/analytics";
 import { urlWhatsApp } from "@/lib/contacto";
-import { mensajeConReferencia, referenciaDesdeUrl } from "@/lib/referenciaAnuncio";
+import { llegadaDeLaVisita, mensajeConReferencia } from "@/lib/referenciaAnuncio";
 
 type Proveedor = "getyourguide" | "viator" | "bokun" | "whatsapp" | "ficha";
 
@@ -133,7 +133,7 @@ export default function MedicionReservas() {
       track("Reserva clic", { proveedor, posicion });
     }
     // Campaña de llegada: se lee una vez, en la primera página de la visita.
-    const referencia = referenciaDesdeUrl(window.location.search);
+    const { referencia } = llegadaDeLaVisita();
     function alClickWhatsApp(evento: MouseEvent) {
       const objetivo = evento.target;
       if (!(objetivo instanceof Element)) return;

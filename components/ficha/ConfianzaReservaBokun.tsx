@@ -2,6 +2,7 @@ import type { Idioma } from "@/lib/i18n/types";
 import Link from "next/link";
 import { urlWhatsApp } from "@/lib/contacto";
 import { urlCondiciones } from "@/lib/i18n/utils";
+import WhatsAppPrivadaAnuncio from "@/components/ficha/WhatsAppPrivadaAnuncio";
 
 type Props = {
   idioma: Idioma;
@@ -9,7 +10,7 @@ type Props = {
   confirmacionInmediata?: boolean;
   cancelacionGratuita?: boolean;
   horasCancelacion?: number;
-  /** Excursión privada: botón de WhatsApp visible bajo el calendario. */
+  /** Excursión privada: botón de WhatsApp bajo el calendario, solo para visitas de anuncio. */
   privada?: boolean;
 };
 
@@ -120,17 +121,7 @@ export default function ConfianzaReservaBokun({
   return (
     <>
       {privada && (
-        <div className="mt-4" data-reserva="whatsapp-privada">
-          <a
-            href={enlaceWhatsApp}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex w-full items-center justify-center rounded-lg bg-piedra-900 hover:bg-piedra-800 px-6 py-3 text-center text-sm font-semibold text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-anil-500 focus-visible:ring-offset-2"
-          >
-            {t.botonPrivada}
-          </a>
-          <p className="mt-2 text-xs text-piedra-500">{t.notaPrivada}</p>
-        </div>
+        <WhatsAppPrivadaAnuncio href={enlaceWhatsApp} texto={t.botonPrivada} nota={t.notaPrivada} />
       )}
       <div className="mt-4 rounded-lg border border-piedra-200 bg-white p-4">
         <p className="text-sm font-semibold text-piedra-900 mb-2">{t.cabecera}</p>
@@ -144,16 +135,14 @@ export default function ConfianzaReservaBokun({
             </li>
           ))}
         </ul>
-        {!privada && (
-          <a
-            href={enlaceWhatsApp}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-3 inline-flex items-center text-sm font-semibold text-anil-600 hover:text-anil-700 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-anil-500 focus-visible:ring-offset-2 rounded"
-          >
-            {t.dudas} →
-          </a>
-        )}
+        <a
+          href={enlaceWhatsApp}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-3 inline-flex items-center text-sm font-semibold text-anil-600 hover:text-anil-700 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-anil-500 focus-visible:ring-offset-2 rounded"
+        >
+          {t.dudas} →
+        </a>
         <p className="mt-2 text-xs text-piedra-500">
           <Link href={urlCondiciones(idioma)} prefetch={false} className="underline hover:text-anil-700">
             {t.condiciones}

@@ -20,6 +20,30 @@ export function referenciaDesdeUrl(busqueda: string): string | null {
   return esClicDeGoogle ? "ads" : null;
 }
 
+/** La visita llegó desde un anuncio de Google (identificador de clic o etiquetas cpc). */
+export function esLlegadaDeAnuncio(busqueda: string): boolean {
+  const parametros = new URLSearchParams(busqueda);
+  if (["gclid", "gbraid", "wbraid"].some((clave) => parametros.has(clave))) return true;
+  return parametros.get("utm_source") === "google" && parametros.get("utm_medium") === "cpc";
+}
+
+type Llegada = { referencia: string | null; deAnuncio: boolean };
+
+let llegada: Llegada | undefined;
+
+/**
+ * Datos de la primera página de la visita. La primera llamada la hace
+ * MedicionReservas al cargar; después se conserva al navegar por la web.
+ * Solo en cliente.
+ */
+export function llegadaDeLaVisita(): Llegada {
+  if (!llegada) {
+    const busqueda = window.location.search;
+    llegada = { referencia: referenciaDesdeUrl(busqueda), deAnuncio: esLlegadaDeAnuncio(busqueda) };
+  }
+  return llegada;
+}
+
 const MARCA = "(Ref. ";
 
 /** Añade la referencia al final del mensaje, una sola vez. */
