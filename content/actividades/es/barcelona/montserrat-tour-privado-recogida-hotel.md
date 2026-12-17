@@ -74,7 +74,6 @@ preguntasFrecuentes:
 variantes:
 - montserrat-funicular-caminata-panoramica
 - montserrat-teleferico-y-caminata-grupo-pequeno
-- montserrat-masia-bages-almuerzo-vinos
 opinionEditorial: 'Es la opción premium de nuestra selección y la única realmente privada. 5,0 estrellas con 658 reseñas no se construyen sin entregar mucho — y la diferencia se nota cuando vas: vehículo solo para ti, guía exclusivo, ritmo a tu medida, paradas donde quieras.
 
 

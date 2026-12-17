@@ -41,12 +41,9 @@ faq:
   - pregunta: "¿Es mejor la excursión del barco o ir por libre en Palma?"
     respuesta: "En Palma, ir por libre es fácil y mucho más barato: el centro está cerca y el transporte es sencillo. La excursión del barco solo compensa para ir lejos (Sóller, Formentor) si tu escala es corta, porque el barco espera a sus propias excursiones si se retrasan."
 actividades:
-  - palma-visita-guiada-casco-antiguo
   - catedral-palma-mallorca-entrada
   - palma-tour-catedral-ensaimada-grupo-reducido
   - cuevas-del-drach-concierto-barca-desde-palma
-  - valldemossa-soller-port-soller-autobus-tranvia
-  - palma-tour-gastronomico-casco-antiguo
   - cartuja-valldemossa-entrada-audioguia
 ---
 
@@ -89,8 +86,6 @@ Cuenta siempre el tiempo real en tierra: desde que bajas del barco hasta una hor
 
 - **Casco antiguo.** Detrás de la Catedral empiezan los patios señoriales, los Baños Árabes y las calles hacia la plaza Mayor y el Born. Con un guía lo entiendes en menos de dos horas.
 
-[actividad: palma-visita-guiada-casco-antiguo]
-
 - **Castell de Bellver.** El castillo circular con vistas a la bahía cuesta **4 €**, **cierra los lunes** y los domingos abre de 10:00 a 15:00 con entrada gratuita. De martes a sábado, de 10:00 a 18:00. Ningún bus urbano sube hasta la puerta: lo práctico desde el puerto es un taxi.
 
 ### El tren de Sóller durante la escala
@@ -103,8 +98,6 @@ El tren de madera sale de la **Plaça d'Espanya**, la última parada de la EMT l
 - **Invierno:** el tren para unas semanas por mantenimiento. En 2025-2026 no circuló del 24 de noviembre al 1 de febrero, y para 2026-2027 se anuncia el cierre desde el 22 de noviembre hasta principios de febrero.
 
 Si prefieres no depender de horarios, la excursión en autobús y tranvía por Valldemossa y Sóller dura 6 horas; comprueba al reservar que el punto de recogida te viene bien desde el puerto.
-
-[actividad: valldemossa-soller-port-soller-autobus-tranvia]
 
 ### Valldemossa por libre
 
@@ -120,12 +113,9 @@ La **línea 203 del TIB** sale de la Estació Intermodal (Plaça d'Espanya) haci
 
 | Excursión | Duración | Precio desde |
 | --- | --- | --- |
-| [Visita guiada a pie por el casco antiguo](/ciudades/mallorca/actividades/palma-visita-guiada-casco-antiguo), 4,9★ (914) | 1 h 45 min | 39 € |
 | [Tour a pie con entrada a la Catedral y ensaimada](/ciudades/mallorca/actividades/palma-tour-catedral-ensaimada-grupo-reducido), 4,8★ (237) | 2 h 30 min | 39 € |
-| [Tour gastronómico por el casco antiguo](/ciudades/mallorca/actividades/palma-tour-gastronomico-casco-antiguo), 4,6★ (663) | 3 h | 65 € |
 | [Cuevas del Drach con concierto, desde Palma](/ciudades/mallorca/actividades/cuevas-del-drach-concierto-barca-desde-palma), 4,4★ (1.489) | 5 h, sale a las 9:30 | 54 € |
 | [Mallorca: vuelta a la isla en tren de Sóller, tranvía y barco](/ciudades/mallorca/actividades/mallorca-vuelta-isla-tren-soller-tranvia-barco), 4,4★ (4.540) | 8 h | 103 € |
-| [Valldemossa, Sóller y Port de Sóller en autobús y tranvía](/ciudades/mallorca/actividades/valldemossa-soller-port-soller-autobus-tranvia) (solo en inglés y alemán), 4,7★ (829) | 6 h | 49 € |
 
 Las Cuevas del Drach salen a las 9:30 del centro de Palma y vuelven a primera hora de la tarde: solo te sirven si desembarcas pronto y zarpas por la tarde.
 

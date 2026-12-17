@@ -45,7 +45,7 @@ actividades:
   - flamenco-torres-bermejas-cena
   - flamenco-tablao-las-carboneras
   - cerveza-artesana-tapas-malasana-madrid
-  - tour-tapas-madrid-tres-tabernas-santa-ana
+  - madrid-tour-tapas-tabernas-historia
   - bodega-familiar-madrid-cata-sumiller-medio-dia
 ---
 A good hen or stag do in Madrid has three parts: something fun in the afternoon, dinner with a show or a tapas crawl, and, if the group is up for it, a late night. Below is everything we sell that fits, with real prices, plus the local rules worth knowing before you send the group chat a plan.
@@ -60,7 +60,7 @@ A good hen or stag do in Madrid has three parts: something fun in the afternoon,
 | [Flamenco at Torres Bermejas](/en/cities/madrid/activities/flamenco-torres-bermejas-dining-options) | 1 h | From €31 per person | Dinner and a show by Gran Vía |
 | [Flamenco at Las Carboneras](/en/cities/madrid/activities/flamenco-tablao-las-carboneras) | 1 h | €45 per person, drink included | Groups who prefer a small, intimate venue |
 | [Craft beer and tapas in Malasaña](/en/cities/madrid/activities/craft-beer-tapas-tour-malasana-madrid) | 3 h | €85.50 per person | Beer lovers; in English, up to 15 per booking |
-| [Tapas in three taverns from Santa Ana](/en/cities/madrid/activities/madrid-tapas-tour-three-taverns-santa-ana) | 3 h | €69.99 per person | Guided tapas dinner; starts at 5 pm |
+| [Tapas, taverns and history tour](/en/cities/madrid/activities/madrid-tapas-taverns-history-tour) | 3 h 30 min | from €63 per person | Guided tapas dinner through historic bars in the centre; in English or Spanish |
 | [Family winery with a sommelier](/en/cities/madrid/activities/madrid-family-winery-half-day-sommelier-tasting) | 4 h 30 min | €110 per person | A relaxed daytime plan; maximum 8 |
 
 "From" prices on each activity page as of 1 November 2026; they can change by date and option.

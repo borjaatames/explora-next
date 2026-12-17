@@ -2,7 +2,7 @@
 titulo: 'Picasso Museum Barcelona: ticket and audio tour with Born walk'
 slug: picasso-museum-barcelona-ticket-audio-tour-born
 ciudad: barcelona
-descripcion: Picasso Museum Barcelona ticket with an audio tour in English of the main collection, then a self-guided walk through the Born and Santa Maria del Mar. From €26.30.
+descripcion: Picasso Museum Barcelona ticket with an audio tour in English of the main collection, then a self-guided walk through the Born and Santa Maria del Mar. From €29.
 slugs:
   en: picasso-museum-barcelona-ticket-audio-tour-born
   es: museo-picasso-barcelona-entrada-audioguia-born
@@ -12,12 +12,12 @@ slugs:
   pt: museu-picasso-barcelona-bilhete-audioguia-born
 duracion: 3 hours
 duracionMinutos: 180
-precioDesde: 26.3
+precioDesde: 29
 moneda: EUR
 idiomas:
 - en
 proveedor: bokun
-bokunProductId: 707701
+bokunProductId: 434484
 urlReserva: ''
 cancelacionGratuita: true
 horasCancelacion: 24
@@ -53,7 +53,7 @@ politicaCancelacion: Free cancellation up to 24 hours before the start, with a f
 opinionEditorial: 'The museum is much easier to understand with an explanation, because it shows how Picasso learned to paint. Good value: the price is close to the ticket alone. Ideal for a morning in the Born.'
 preguntasFrecuentes:
 - pregunta: How much does it cost?
-  respuesta: From €26.3 per person.
+  respuesta: From €29 per person.
 - pregunta: Is the entry ticket included?
   respuesta: 'Yes: entry ticket to the Picasso Museum Barcelona (main collection).'
 - pregunta: Is there a guide?

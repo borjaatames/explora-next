@@ -81,7 +81,7 @@ galeria:
   alt: 'Visitante fotografiando la fachada de la Casa Batlló'
 - src: /images/actividades/barcelona/proveedor-ble/sagrada-familia/ble-sagrada-familia-02.webp
   alt: 'Guía explicando al grupo frente a la Sagrada Familia'
-publicada: true
+publicada: false
 indexar: false
 destacada: false
 fecha: '2026-11-05'

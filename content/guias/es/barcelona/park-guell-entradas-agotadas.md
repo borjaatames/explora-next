@@ -35,8 +35,6 @@ webOficial:
 actividades:
   - park-guell-entrada-zona-monumental
   - park-guell-entrada-museo-casa-gaudi
-  - sagrada-familia-park-guell-tour-guiado
-  - barcelona-un-dia-sagrada-familia-park-guell
 faq:
 - pregunta: ¿Se pueden comprar entradas del Park Güell en la puerta?
   respuesta: 'Las normas oficiales mencionan cajeros y taquillas en los accesos, pero el aforo es el mismo que en la web: si allí está agotado, en la puerta tampoco quedará. Sin entrada previa no se garantiza el acceso.'
@@ -51,8 +49,6 @@ opciones:
     etiqueta: La más barata
   - ficha: park-guell-entrada-museo-casa-gaudi
     etiqueta: Con Casa Gaudí
-  - ficha: sagrada-familia-park-guell-tour-guiado
-    etiqueta: Con guía
 ---
 
 El Park Güell vende sus entradas con hora y con un aforo fijo de **700 personas cada media hora**, y en verano, Semana Santa y puentes las franjas buenas se agotan con días o semanas de antelación. Que la web oficial diga «agotado» no te deja sin Gaudí: hay varias opciones, unas oficiales y otras de pago, y conviene probarlas en este orden.
@@ -63,8 +59,6 @@ El Park Güell vende sus entradas con hora y con un aforo fijo de **700 personas
 | --- | --- | --- |
 | Solo la entrada | [Entrada sin colas a la zona monumental](/ciudades/barcelona/actividades/park-guell-entrada-zona-monumental), 4,4★ (81.572) | 21,5 € |
 | Entrada y casa de Gaudí | [Park Güell + Casa Museo Gaudí](/ciudades/barcelona/actividades/park-guell-entrada-museo-casa-gaudi), 4,5★ (7.565) | 28 € |
-| Con guía dentro | [Tour de la Sagrada Familia y el Park Güell](/ciudades/barcelona/actividades/sagrada-familia-park-guell-tour-guiado), 4,8★ (6.776) | 104 € |
-| Barcelona en un día | [Sagrada Familia, Park Güell y centro](/ciudades/barcelona/actividades/barcelona-un-dia-sagrada-familia-park-guell), 4,9★ (15.762) | 129 € |
 
 ## 1. Vuelve a mirar la web oficial (y cómo)
 
@@ -90,8 +84,6 @@ Si quieres además que alguien te explique el parque, los tours guiados llevan l
 Antes de pagar, comprueba en la ficha que diga **«entrada al Park Güell incluida»** y que la visita sea a la **zona monumental**: hay paseos que solo recorren la parte gratuita.
 
 Las visitas guiadas oficiales del parque (desde 17 €) no te sirven en este caso: se pagan aparte y también exigen tener la entrada.
-
-[actividad: sagrada-familia-park-guell-tour-guiado]
 
 ## 4. Lo que ves sin entrada
 

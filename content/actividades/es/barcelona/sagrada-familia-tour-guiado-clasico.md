@@ -67,7 +67,6 @@ preguntasFrecuentes:
   respuesta: La fachada del Nacimiento, el interior de la basílica, la fachada de la Pasión y la escuela de la Sagrada Familia. Al terminar puedes quedarte dentro y visitar el Museo Gaudí, con dibujos, maquetas y fotografías de la construcción.
 variantes:
 - sagrada-familia-visita-guiada-sin-colas
-- sagrada-familia-visita-guiada-grupo-reducido
 - sagrada-familia-tour-guiado-tiempo-libre
 - entrada-sagrada-familia-audioguia
 opinionEditorial: 'Es el operador veterano de la Sagrada Familia: más de 5.500 reseñas y, sobre todo, el catálogo de formatos más amplio de nuestra selección. Si tienes claro que quieres un grupo en español y nada más —no bilingüe—, aquí lo eliges expresamente, y también está la opción de grupo reducido si prefieres pagar algo más por menos gente.
@@ -163,7 +162,6 @@ El recorrido dura entre **1,5 y 2 horas** con guía local y sistema de audio. La
 
 - Si buscas la mejor relación calidad-precio: su nota de valor (3,9) es la más baja de las guiadas. Mira la [visita guiada sin colas](/ciudades/barcelona/actividades/sagrada-familia-visita-guiada-sin-colas).
 - Si no quieres arriesgarte a un grupo bilingüe: tienes que acordarte de elegir la opción monolingüe al reservar.
-- Si quieres un grupo pequeño de verdad: te encaja más la [visita guiada en grupo reducido](/ciudades/barcelona/actividades/sagrada-familia-visita-guiada-grupo-reducido).
 - Si necesitas accesibilidad en silla de ruedas: el operador no la declara para esta visita.
 
 Antes de reservar, nuestra guía [Sagrada Familia: cómo visitarla bien](/guias/barcelona/sagrada-familia-como-visitar) te ayuda a decidir formato y horario.

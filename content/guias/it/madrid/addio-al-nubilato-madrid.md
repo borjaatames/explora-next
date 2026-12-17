@@ -45,7 +45,7 @@ actividades:
   - flamenco-torres-bermejas-cena
   - flamenco-tablao-las-carboneras
   - cerveza-artesana-tapas-malasana-madrid
-  - tour-tapas-madrid-tres-tabernas-santa-ana
+  - madrid-tour-tapas-tabernas-historia
   - bodega-familiar-madrid-cata-sumiller-medio-dia
 ---
 Un addio al nubilato o al celibato a Madrid si risolve bene con tre elementi: qualcosa di divertente nel pomeriggio, una cena con spettacolo o a base di tapas e, se il gruppo vuole, una lunga notte. Qui trovi ciò che vendiamo e che si adatta, con il prezzo reale, e le regole da conoscere prima di mandare il messaggio al gruppo.
@@ -62,7 +62,7 @@ Un addio al nubilato o al celibato a Madrid si risolve bene con tre elementi: qu
 | [Flamenco a Las Carboneras](/en/cities/madrid/activities/flamenco-tablao-las-carboneras) | 1 h | 45 € a persona, con bevanda | Gruppi che preferiscono un tablao piccolo |
 | [Tour privato delle taverne più antiche di Madrid](/it/cities/madrid/activities/madrid-tour-privato-taverne-storiche) | 2 h 10 min | 127 € a persona | Passeggiata privata di 2 h 10 min tra taverne con oltre 100 e 200 anni di storia |
 | [Birra artigianale e tapas a Malasaña](/en/cities/madrid/activities/craft-beer-tapas-tour-malasana-madrid) (solo in inglese) | 3 h | 85,50 € a persona | Amanti della birra; in inglese, fino a 15 per prenotazione |
-| [Tapas in tre taverne da Santa Ana](/en/cities/madrid/activities/madrid-tapas-tour-three-taverns-santa-ana) | 3 h | 69,99 € a persona | Cena di tapas guidata; in inglese, parte alle 17:00 |
+| [Tour di tapas, taverne e storia](/en/cities/madrid/activities/madrid-tapas-taverns-history-tour) | 3 h 30 min | da 63 € a persona | Cena di tapas guidata nei bar storici del centro; in inglese o spagnolo |
 | [Cantina di famiglia con sommelier](/en/cities/madrid/activities/madrid-family-winery-half-day-sommelier-tasting) | 4 h 30 min | 110 € a persona | Addio tranquillo di giorno; massimo 8 |
 
 Prezzi «da» di ogni scheda al 1° novembre 2026; possono variare in base alla data e all'opzione.

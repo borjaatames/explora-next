@@ -61,7 +61,6 @@ preguntasFrecuentes:
 - pregunta: ¿Cuánto dura y qué se ve?
   respuesta: Dos horas. El guía recorre contigo las fachadas de la Natividad, la Pasión y la Gloria, el interior con las columnas y las vidrieras, y te explica el diseño, la construcción y el simbolismo del templo desde la perspectiva de Gaudí.
 variantes:
-- sagrada-familia-visita-guiada-grupo-reducido
 - sagrada-familia-visita-guiada-sin-colas
 - sagrada-familia-tour-guiado-tiempo-libre
 - entrada-sagrada-familia-audioguia
@@ -130,7 +129,7 @@ El tour requiere caminar de forma moderada y el operador lo declara **accesible 
 
 ## A quién NO se lo recomiendo
 
-- Si esperabas que la entrada estuviera incluida: aquí no lo está. Si quieres todo en una reserva, mira la [visita guiada en grupo reducido](/ciudades/barcelona/actividades/sagrada-familia-visita-guiada-grupo-reducido).
+- Si esperabas que la entrada estuviera incluida: aquí no lo está.
 - Si el presupuesto es ajustado: 160 € por persona más el ticket oficial. La [visita guiada sin colas](/ciudades/barcelona/actividades/sagrada-familia-visita-guiada-sin-colas) da guía oficial por mucho menos.
 - Si vas con poco margen de planificación: tienes que comprar la entrada y reservar el guía con antelación, en orden.
 - Si te vale recorrer la basílica a tu aire: te encaja más la [entrada con audioguía](/ciudades/barcelona/actividades/entrada-sagrada-familia-audioguia).

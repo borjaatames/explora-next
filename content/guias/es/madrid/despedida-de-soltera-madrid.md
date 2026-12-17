@@ -44,8 +44,7 @@ actividades:
   - pub-crawl-madrid-bares-chupitos
   - flamenco-torres-bermejas-cena
   - flamenco-tablao-las-carboneras
-  - cerveza-artesana-tapas-malasana-madrid
-  - tour-tapas-madrid-tres-tabernas-santa-ana
+  - madrid-tour-tapas-tabernas-historia
   - bodega-familiar-madrid-cata-sumiller-medio-dia
 ---
 Una despedida en Madrid se resuelve bien con tres piezas: algo divertido por la tarde, una cena con espectáculo o de tapas y, si el grupo quiere, noche larga. Aquí tienes lo que vendemos que encaja, con su precio real, y las normas que conviene conocer antes de mandar el mensaje al grupo.
@@ -89,7 +88,7 @@ Si preferís salir de la ciudad, la **bodega familiar con sumiller** es media jo
 
 - **Flamenco en Torres Bermejas:** tablao abierto en 1960 junto a la Gran Vía, con opciones de bebida, tapas o cena de tres platos. Si queréis cenar allí, reserva el menú con la entrada: pedir en el momento no siempre funciona.
 - **Flamenco en Las Carboneras:** tablao pequeño en un palacio del Madrid de los Austrias, con una bebida incluida y accesible en silla de ruedas. Las mesas se asignan por orden de llegada: id 15-20 minutos antes.
-- **Rutas de tapas guiadas:** la de las tres tabernas sale a las 17:00 desde la plaza de Santa Ana y la de cerveza artesana, a las 19:00 en Malasaña. Las dos son en inglés.
+- **Tour de tapas guiado:** el de tapas, tabernas e historia recorre bares históricos del centro durante tres horas y media y se puede reservar con guía en español.
 
 Para elegir tablao con más detalle, mira nuestra guía de [flamenco en Madrid](/guias/madrid/flamenco-madrid-que-tablao-elegir); para tapas, [qué tour de tapas elegir](/guias/madrid/tapas-madrid-que-tour-elegir).
 
@@ -123,6 +122,6 @@ La ruta recorre **tres bares y una discoteca** del centro durante cinco horas, c
 ## Errores típicos
 
 - **Presentarse al pub crawl en chanclas o con pantalón corto:** os quedáis fuera del primer local.
-- **Reservar una ruta en inglés sin avisar al grupo:** las de tapas de Santa Ana y Malasaña son en inglés.
+- **Reservar sin mirar el idioma:** el tour de tapas tiene salidas en español y en inglés; elige la vuestra al reservar.
 - **Dejar la reserva para la semana anterior** con un grupo de 12 un sábado: es fácil que no haya plazas juntas.
 - **Llegar ya bebidos a una cata:** los operadores pueden dejar fuera a quien llegue ebrio.

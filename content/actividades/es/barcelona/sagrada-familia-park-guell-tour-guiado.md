@@ -67,7 +67,6 @@ preguntasFrecuentes:
 - pregunta: ¿Incluye subir a las torres de la Sagrada Familia?
   respuesta: No. La subida a las torres no entra en esta visita.
 variantes:
-- barcelona-un-dia-sagrada-familia-park-guell
 - sagrada-familia-visita-guiada-sin-colas
 avisoReserva: En temporada alta, la Sagrada Familia se agota con semanas de antelación
 opinionEditorial: 'Es el combo limpio: las dos obras maestras de Gaudí —Park Güell y Sagrada Familia— en una visita guiada de medio día, con entradas sin colas a las dos y transporte entre ellas. Frente a los tours de día completo, este tiene una ventaja clara: el guía **sí entra contigo** a los dos monumentos y explica dentro, no solo te deja en la puerta. Buena nota (4,8) y mucho volumen (más de 6.700 reseñas).
@@ -90,7 +89,7 @@ imagen: "/images/actividades/barcelona/proveedor-ble/park-guell/ble-park-guell-0
 imagenAlt: "Guía haciendo una foto al grupo en el banco de trencadís del Park Güell"
 ratingProveedor: 4.8
 numeroOpiniones: 6776
-publicada: true
+publicada: false
 destacada: false
 fecha: '2026-05-15'
 galeria:

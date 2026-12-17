@@ -86,7 +86,7 @@ galeria:
   alt: "Brindis con cava en una bodega con paredes de madera"
 - src: /images/actividades/barcelona/gotico/barrio-gotico-barcelona-explore-narrow-historic-street-hero.webp
   alt: Calle estrecha del Barrio Gótico de Barcelona al atardecer
-publicada: true
+publicada: false
 indexar: false
 destacada: false
 fecha: '2026-06-18'

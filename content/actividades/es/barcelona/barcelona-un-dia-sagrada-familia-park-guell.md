@@ -70,7 +70,6 @@ preguntasFrecuentes:
 - pregunta: ¿Para quién tiene sentido un día completo así?
   respuesta: 'Para quien tiene poco tiempo en Barcelona y quiere ver lo máximo en un día sin organizar nada: punto de encuentro céntrico, transporte privado entre puntos, las entradas a la Sagrada Familia y al Park Güell ya resueltas y un guía que hila la ciudad.'
 variantes:
-- sagrada-familia-park-guell-tour-guiado
 - entrada-sagrada-familia-audioguia
 - sagrada-familia-visita-guiada-sin-colas
 avisoReserva: En temporada alta, la Sagrada Familia se agota con semanas de antelación
@@ -95,7 +94,7 @@ imagen: "/images/actividades/barcelona/proveedor-ble/sagrada-familia/ble-sagrada
 imagenAlt: "Guía explicando al grupo frente a la Sagrada Familia"
 ratingProveedor: 4.9
 numeroOpiniones: 15762
-publicada: true
+publicada: false
 destacada: false
 fecha: '2026-05-15'
 galeria:

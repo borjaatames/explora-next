@@ -71,7 +71,7 @@ ratingProveedor: 4.8
 numeroOpiniones: 76
 atraccionesRelacionadas:
 - casco-viejo
-publicada: true
+publicada: false
 indexar: false
 destacada: false
 fecha: '2026-10-31'

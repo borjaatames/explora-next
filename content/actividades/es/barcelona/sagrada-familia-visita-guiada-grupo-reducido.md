@@ -92,7 +92,7 @@ imagen: /images/actividades/barcelona/proveedor-ble/sagrada-familia/ble-sagrada-
 imagenAlt: "Fachada del Nacimiento de la Sagrada Familia entre árboles"
 ratingProveedor: 4.7
 numeroOpiniones: 3690
-publicada: true
+publicada: false
 destacada: false
 fecha: '2026-05-15'
 galeria:

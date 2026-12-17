@@ -28,7 +28,6 @@ slugs:
 reservasArriba: true
 actividades:
   - tour-pintxos-bilbao-vino
-  - clase-cocina-pintxos-bilbao
 ---
 
 **Comer pintxos en Bilbao es un ritual, no solo una comida.** No se trata de sentarse en un sitio, sino de ir de barra en barra —el **txikiteo** o **poteo**— tomando un pintxo y un txikito (vino) o un zurito (caña pequeña) en cada local. Esta guía te dice dónde ir, qué pedir y cómo hacerlo como un bilbaíno y no como un turista despistado.
@@ -38,7 +37,6 @@ actividades:
 | Actividad | Valoración | Desde |
 | --- | --- | --- |
 | [Tour de pintxos con vino](/ciudades/bilbao/actividades/tour-pintxos-bilbao-vino) | 4,9★ (1.041) | 95 € |
-| [Clase de cocina de pintxos (en inglés)](/ciudades/bilbao/actividades/clase-cocina-pintxos-bilbao) | 4,8★ (70) | 80 € |
 
 La regla número uno: **muévete**. La gracia es probar la especialidad de cada bar, no quedarte en uno. Y los mejores pintxos muchas veces no están en la barra a la vista: se piden en caliente.
 
@@ -85,8 +83,6 @@ La regla número uno: **muévete**. La gracia es probar la especialidad de cada 
 - **Cómo pedir:** di cuántos y cuáles, y la bebida; lo caliente se pide expresamente. Se paga al irte, de palabra: el camarero recuerda lo que has tomado. No se deja propina, o como mucho las monedas del cambio.
 - **De pie es lo normal:** las mesas, si las hay, son para comer con carta. Si quieres sentarte a comer pintxos, pide permiso y, en muchos sitios, te cobrarán algo más.
 - **Semana Grande** (la Aste Nagusia, a mediados de agosto) y los días de partido en San Mamés: todo a rebosar y algunos bares con precios de fiesta. Divertido, pero no es el día para el txikiteo tranquilo.
-
-[actividad: clase-cocina-pintxos-bilbao]
 
 ## Lo que NO recomendamos
 

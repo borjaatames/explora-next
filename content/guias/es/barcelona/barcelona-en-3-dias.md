@@ -31,7 +31,6 @@ actividades:
   - entrada-sagrada-familia-audioguia
   - casa-batllo-entrada-con-audioguia
   - park-guell-entrada-zona-monumental
-  - montserrat-medio-dia-grupo-pequeno
   - tour-casco-antiguo-barri-gotico-a-pie
   - museo-picasso-tour-guiado-sin-colas
   - sagrada-familia-tour-con-torre

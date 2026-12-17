@@ -42,7 +42,6 @@ actividades:
   - sagrada-familia-visita-privada-guia-entradas
   - tour-privado-tapas-y-vino
   - montserrat-tour-privado-recogida-hotel
-  - barcelona-cata-cerveza-grupos-privados-azotea
   - tour-privado-lo-mejor-de-barcelona-sagrada-familia
   - tapas-vino-y-flamenco-tour-privado-barcelona
   - montserrat-cavas-codorniu-privado-desde-barcelona
@@ -101,8 +100,6 @@ Vehículo y guía solo para vuestro grupo, con **recogida y regreso al hotel**, 
 ## Team building: cata de cerveza solo para vuestro grupo
 
 Es el plan más pensado para empresas: una **cata de seis cervezas artesanas** con un guía cervecero en una azotea del Passeig de Gràcia, solo para grupos privados, y después barra de vuestras favoritas. Hay pases cada media hora entre las 14:00 y las 16:00, la explicación es en inglés y **no es reembolsable**. Para algo más movido, la **clase de salsa con sangría** en otra azotea del mismo paseo (48,60 €), en grupo compartido.
-
-[actividad: barcelona-cata-cerveza-grupos-privados-azotea]
 
 ## Un día entero resuelto
 

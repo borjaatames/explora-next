@@ -44,7 +44,6 @@ actividades:
   - guggenheim-bilbao-visita-privada-guia-entrada
   - bilbao-tour-privado-a-pie-casco-viejo-ribera
   - guggenheim-bilbao-visita-guiada-entrada
-  - getxo-bici-costa-pintxos-grupo-reducido
   - gaztelugatxe-mundaka-gernika-excursion-privada-desde-bilbao
   - tour-gastronomico-pintxos-bebidas-casco-viejo-bilbao
   - tour-a-pie-casco-viejo-bilbao
@@ -97,8 +96,6 @@ El **Puente Bizkaia** (Puente Colgante), Patrimonio de la Humanidad, une Getxo y
 
 Si prefieres no ir a Bilbao, la ruta en bici por la costa de Getxo sale de Algorta, muy cerca de la terminal, e incluye el puente, el Puerto Viejo y un pintxo.
 
-[actividad: getxo-bici-costa-pintxos-grupo-reducido]
-
 ### ¿Y San Sebastián?
 
 San Sebastián está a algo más de una hora por carretera desde Bilbao. Para estar allí 3-4 horas con margen necesitas **9-10 horas en tierra**. Las excursiones en grupo que vendemos desde Bilbao duran 9-10 horas y salen del centro a primera hora, así que no encajan con una escala. Si tu barco está todo el día, la opción es un coche con conductor; si no, quédate en Bilbao.
@@ -116,7 +113,6 @@ San Sebastián está a algo más de una hora por carretera desde Bilbao. Para es
 | [Guggenheim: visita privada con guía y entrada](/ciudades/bilbao/actividades/guggenheim-bilbao-visita-privada-guia-entrada) | 1,5 h (o 4 h con la ciudad) | 320 € por grupo |
 | [Tour privado a pie por el centro y el Casco Viejo](/ciudades/bilbao/actividades/bilbao-tour-privado-a-pie-casco-viejo-ribera), 4,6★ (133) | 2 h | 36 € |
 | [Guggenheim: visita guiada en español con entrada](/ciudades/bilbao/actividades/guggenheim-bilbao-visita-guiada-entrada), 4,9★ (182) | 2 h | 49 € |
-| [Getxo: ruta en bici por la costa con pintxo](/ciudades/bilbao/actividades/getxo-bici-costa-pintxos-grupo-reducido), 4,8★ (46) | 2 h 30 min | 60 € |
 | [Tour de pintxos y bebidas por el Casco Viejo](/ciudades/bilbao/actividades/tour-gastronomico-pintxos-bebidas-casco-viejo-bilbao), 4,7★ (62) | 3 h 30 min | 89 € |
 | [Gaztelugatxe, Mundaka y Gernika en privado](/ciudades/bilbao/actividades/gaztelugatxe-mundaka-gernika-excursion-privada-desde-bilbao) | 7 h | 920 € por grupo (1-2 personas) |
 

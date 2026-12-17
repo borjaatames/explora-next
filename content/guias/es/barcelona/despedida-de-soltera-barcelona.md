@@ -39,7 +39,6 @@ faq:
   - pregunta: "¿Con cuánta antelación hay que reservar?"
     respuesta: "Para un fin de semana de primavera o verano, dos o tres semanas, sobre todo la boat party. Tened en cuenta que la boat party, la cata de cerveza privada y la clase de salsa no son reembolsables: confirmad antes quién va."
 actividades:
-  - barcelona-cata-cerveza-grupos-privados-azotea
   - barcelona-sip-and-paint-sangria
   - fiesta-en-barco-barcelona-catamaran-dj
   - barcelona-clase-de-salsa-y-sangria-azotea
@@ -76,8 +75,6 @@ Nada de esto afecta a una cata, un barco o una clase en un solo local.
 ## El plan más redondo: cata de cerveza solo para vuestro grupo
 
 Es una cata de **seis cervezas artesanas** con un guía cervecero en una azotea del Passeig de Gràcia, pensada para despedidas, cumpleaños y empresas: no compartís la sesión con desconocidos. Después de la cata, os servís vuestras favoritas. Hay pases cada media hora **entre las 14:00 y las 16:00**, la explicación es en inglés y la reserva **no es reembolsable**.
-
-[actividad: barcelona-cata-cerveza-grupos-privados-azotea]
 
 ## Para reírse sin acabar de madrugada
 

@@ -46,7 +46,7 @@ actividades:
   - tuk-tuk-centro-historico-gran-via-madrid
   - palacio-real-tour-premium-skip-line
   - museo-prado-visita-privada-guia-oficial
-  - tour-tapas-madrid-tres-tabernas-santa-ana
+  - madrid-tour-tapas-tabernas-historia
   - flamenco-tablao-las-carboneras
 ---
 
@@ -108,7 +108,7 @@ Se preferisci che qualcuno ti porti dritto alle opere chiave e te le spieghi, un
 
 [actividad: tuk-tuk-centro-historico-gran-via-madrid]
 
-**21:00 — Cena a La Latina**: Cava Baja e Cava Alta, tapas classiche e huevos rotos. A Madrid non si cena prima delle 21. Se preferisci andare con una guida, c'è un giro di tapas in tre taverne che parte da Plaza de Santa Ana; e per chiudere la giornata con il flamenco, il Tablao Las Carboneras è a pochi passi dalla Plaza Mayor (da 45 €):
+**21:00 — Cena a La Latina**: Cava Baja e Cava Alta, tapas classiche e huevos rotos. A Madrid non si cena prima delle 21. Se preferisci andare con una guida, c'è un tour di tapas, taverne e storia tra i bar storici del centro (in inglese o spagnolo); e per chiudere la giornata con il flamenco, il Tablao Las Carboneras è a pochi passi dalla Plaza Mayor (da 45 €):
 
 [actividad: flamenco-tablao-las-carboneras]
 

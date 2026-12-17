@@ -76,7 +76,7 @@ galeria:
   alt: "Gradas del anfiteatro durante una recreación histórica"
 - src: "/images/actividades/tarragona/catedral/capilla.webp"
   alt: "Cúpula de una capilla de la catedral"
-publicada: true
+publicada: false
 destacada: false
 fecha: '2026-12-10'
 fecha_actualizacion: '2026-12-10'

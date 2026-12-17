@@ -99,7 +99,7 @@ galeria:
   alt: Puesto de marisco fresco con mariscos y bogavante en el mercado de La Boqueria
 - src: /images/actividades/barcelona/boqueria/mercat-boqueria-olives-oil-market-flavors-spain-hero.webp
   alt: Variedad de aceitunas a granel en un puesto del Mercado de la Boqueria
-publicada: true
+publicada: false
 indexar: false
 destacada: false
 fecha: '2026-06-18'

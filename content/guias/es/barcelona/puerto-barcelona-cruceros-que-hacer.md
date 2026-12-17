@@ -42,9 +42,7 @@ faq:
     respuesta: "La Boquería cierra los domingos y la Sagrada Família abre a las 10:30. Las tiendas de Ciutat Vella y el Eixample solo pueden abrir los domingos del 15 de mayo al 15 de septiembre, de 12:00 a 20:00; el resto del año, la mayoría cierra salvo los domingos autorizados."
 actividades:
   - sagrada-familia-visita-privada-guia-entradas
-  - barcelona-y-montserrat-grupo-reducido-recogida-hotel
   - entrada-sagrada-familia-audioguia
-  - sagrada-familia-visita-guiada-guia-oficial
   - barcelona-tour-privado-2-horas-gotico-born
   - sagrada-familia-park-guell-dia-completo-privado
 ---
@@ -101,8 +99,6 @@ Más detalles en [cómo visitar la Sagrada Família](/guias/barcelona/sagrada-fa
 ## ¿Montserrat desde el barco?
 
 Montserrat está a **1 hora por carretera**. Ida, vuelta y visita al monasterio suman unas 5 horas como mínimo, así que solo tiene sentido con **8-9 horas en puerto**. La excursión **Barcelona y Montserrat en grupo reducido** (máximo 12 personas, guía en inglés) recoge en el puerto de cruceros, dura 8 horas y cuesta **desde 149 € por persona**. La Sagrada Família se ve por fuera; entrar cuesta 25 € más y hay que pedirlo al operador.
-
-[actividad: barcelona-y-montserrat-grupo-reducido-recogida-hotel]
 
 Para comparar formas de ir, lee [qué excursión a Montserrat elegir](/guias/barcelona/montserrat-que-excursion-elegir).
 

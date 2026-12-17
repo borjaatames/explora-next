@@ -23,9 +23,7 @@ slugs:
   fr: ou-manger-a-malaga
   it: dove-mangiare-a-malaga
   pt: onde-comer-em-malaga
-actividades:
-  - malaga-tour-vino-tapas
-  - malaga-taller-tapas-mercado-atarazanas
+actividades: []
 imagen_portada: "/images/guias/comer-en-malaga.jpg"
 imagen_alt: "Espetos de sardinas asándose en la brasa"
 ---

@@ -45,7 +45,7 @@ actividades:
   - flamenco-torres-bermejas-cena
   - flamenco-tablao-las-carboneras
   - cerveza-artesana-tapas-malasana-madrid
-  - tour-tapas-madrid-tres-tabernas-santa-ana
+  - madrid-tour-tapas-tabernas-historia
   - bodega-familiar-madrid-cata-sumiller-medio-dia
 ---
 Uma boa despedida de solteira ou solteiro em Madrid tem três partes: algo divertido à tarde, jantar com espetáculo ou uma ronda de tapas e, se o grupo estiver para isso, uma noite longa. Abaixo está tudo o que vendemos que se encaixa, com preços reais, mais as regras locais que convém conhecer antes de enviar um plano para o grupo de mensagens.
@@ -60,7 +60,7 @@ Uma boa despedida de solteira ou solteiro em Madrid tem três partes: algo diver
 | [Flamenco no Torres Bermejas](/en/cities/madrid/activities/flamenco-torres-bermejas-dining-options) | 1 h | Desde 31 € por pessoa | Jantar e espetáculo junto à Gran Vía |
 | [Flamenco no Las Carboneras](/en/cities/madrid/activities/flamenco-tablao-las-carboneras) | 1 h | 45 € por pessoa, bebida incluída | Grupos que preferem um espaço pequeno e intimista |
 | [Cerveja artesanal e tapas em Malasaña](/en/cities/madrid/activities/craft-beer-tapas-tour-malasana-madrid) | 3 h | 85,50 € por pessoa | Amantes de cerveja; em inglês, até 15 por reserva |
-| [Tapas em três tabernas a partir de Santa Ana](/en/cities/madrid/activities/madrid-tapas-tour-three-taverns-santa-ana) | 3 h | 69,99 € por pessoa | Jantar de tapas guiado; começa às 17h00 |
+| [Tour de tapas, tabernas e história](/en/cities/madrid/activities/madrid-tapas-taverns-history-tour) | 3 h 30 min | desde 63 € por pessoa | Jantar de tapas guiado pelos bares históricos do centro; em inglês ou espanhol |
 | [Adega familiar com sommelier](/en/cities/madrid/activities/madrid-family-winery-half-day-sommelier-tasting) | 4h30 | 110 € por pessoa | Um plano diurno descontraído; máximo 8 |
 
 Preços «desde» na página de cada atividade a 1 de novembro de 2026; podem variar consoante a data e a opção.

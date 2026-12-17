@@ -125,12 +125,6 @@ export const PROVEEDORES_LOCALES: ReadonlyArray<ProveedorLocal> = [
       },
       {
         ciudad: "barcelona",
-        slugEs: "barcelona-tour-en-bici-y-tapas",
-        slugEn: "barcelona-social-bike-tour-and-tapas",
-        nombre: { es: "Bici y tapas", en: "Bike and tapas", de: "Rad und Tapas", fr: "Vélo et tapas", it: "Bici e tapas", pt: "Bicicleta e tapas" },
-      },
-      {
-        ciudad: "barcelona",
         slugEs: "barcelona-sip-and-paint-sangria",
         slugEn: "barcelona-sip-and-paint-with-sangria",
         nombre: { es: "Sip & Paint", en: "Sip & Paint", de: "Sip & Paint", fr: "Sip & Paint", it: "Sip & Paint", pt: "Sip & Paint" },

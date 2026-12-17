@@ -75,7 +75,6 @@ preguntasFrecuentes:
 variantes:
 - montserrat-cremallera-bodega-castlexperience
 - montserrat-dia-completo-con-audioguia
-- montserrat-medio-dia-grupo-pequeno
 - montserrat-teleferico-y-caminata-grupo-pequeno
 opinionEditorial: 'La opción más barata de nuestra selección (41 € con oferta) y la más limpia: sin extras, sin cremallera, solo bus + monasterio + basílica + 3 horas para ti. Para quien quiere ver Montserrat con presupuesto ajustado y aprovechar el tiempo libre a su manera, es difícil hacer mejor por ese precio.
 

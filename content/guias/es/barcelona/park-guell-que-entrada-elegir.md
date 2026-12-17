@@ -31,14 +31,11 @@ respuestaCorta: 'Si solo quieres ver la zona monumental (el dragón, la Sala Hip
 actividades:
   - park-guell-entrada-zona-monumental
   - park-guell-entrada-museo-casa-gaudi
-  - sagrada-familia-park-guell-tour-guiado
 opciones:
   - ficha: park-guell-entrada-zona-monumental
     etiqueta: La más barata
   - ficha: park-guell-entrada-museo-casa-gaudi
     etiqueta: Con Casa Gaudí
-  - ficha: sagrada-familia-park-guell-tour-guiado
-    etiqueta: Con guía
 ---
 
 Park Güell tiene dos entradas reservables por separado: la entrada básica a la zona monumental y la entrada combinada con la Casa Museo Gaudí. Las dos son sin guía y con hora concertada. Si además quieres combinarlo con la Sagrada Família, hay más opciones pensadas para eso en nuestra [guía comparativa de la Sagrada Família](/guias/barcelona/sagrada-familia-que-entrada-elegir).
@@ -77,9 +74,7 @@ Park Güell tiene dos entradas reservables por separado: la entrada básica a la
 
 ## Si prefieres ir con guía
 
-La señalización dentro del parque es escasa. Si quieres contexto, el [tour de la Sagrada Familia y el Park Güell](/ciudades/barcelona/actividades/sagrada-familia-park-guell-tour-guiado) (desde 104 €, 4 horas, 4,8/5 con más de 6.700 opiniones) incluye las dos entradas sin colas, guía dentro de ambos monumentos y el traslado entre ellos. Empieza a las 10:00 en una de las puertas del parque (Carrer d'Olot, 24), en grupos de hasta 16 personas, y sí tiene cancelación gratuita hasta 24 horas antes. No incluye las torres de la Sagrada Família ni está adaptado para silla de ruedas.
-
-[actividad: sagrada-familia-park-guell-tour-guiado]
+La señalización dentro del parque es escasa. Si quieres contexto, la [visita guiada con acceso prioritario](/ciudades/barcelona/actividades/park-guell-visita-guiada-acceso-prioritario) (desde 22 €) recorre el parque con guía.
 
 ## Cosas a tener en cuenta al reservar
 

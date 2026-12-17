@@ -67,10 +67,6 @@ recomendaciones:
     ficha: park-guell-entrada-zona-monumental
   - busca: "Con la casa de Gaudí"
     ficha: park-guell-entrada-museo-casa-gaudi
-  - busca: "Con guía y la Sagrada Familia"
-    ficha: sagrada-familia-park-guell-tour-guiado
-  - busca: "La mejor valorada"
-    ficha: barcelona-un-dia-sagrada-familia-park-guell
   - busca: "Ir solo vosotros"
     ficha: sagrada-familia-park-guell-dia-completo-privado
 faq:

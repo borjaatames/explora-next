@@ -73,7 +73,7 @@ ratingProveedor: 4.9
 numeroOpiniones: 384
 atraccionesRelacionadas:
 - gastronomia
-publicada: true
+publicada: false
 indexar: false
 destacada: false
 fecha: '2026-10-31'

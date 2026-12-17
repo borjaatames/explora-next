@@ -66,12 +66,8 @@ guias:
 recomendaciones:
   - busca: "La más elegida"
     ficha: entrada-sagrada-familia-audioguia
-  - busca: "Con guía en grupo reducido"
-    ficha: sagrada-familia-visita-guiada-grupo-reducido
   - busca: "Subir a una torre"
     ficha: sagrada-familia-tour-con-torre
-  - busca: "Junto con el Park Güell"
-    ficha: sagrada-familia-park-guell-tour-guiado
   - busca: "Ir solo vosotros"
     ficha: sagrada-familia-visita-privada-guia-entradas
 faq:

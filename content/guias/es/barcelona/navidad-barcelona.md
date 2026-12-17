@@ -42,12 +42,9 @@ faq:
     respuesta: "Es un tronco con cara y barretina que los niños catalanes alimentan durante el Adviento y golpean con un palo el 24 o el 25 de diciembre, cantando, para que «cague» dulces y regalos. Se compra en la Fira de Santa Llúcia, donde en 2025 hubo un tió gigante para menores de 12 años del 29 de noviembre al 20 de diciembre."
 actividades:
   - tapas-vino-y-flamenco-tour-privado-barcelona
-  - tour-tapas-y-vino-noche
   - tablao-flamenco-cordobes-cena-show-las-ramblas
   - barcelona-tour-privado-familias-churros-juegos
-  - sagrada-familia-visita-guiada-guia-oficial
   - palau-dalmases-flamenco-show-palacio-siglo-xvii
-  - montserrat-medio-dia-grupo-pequeno
 ---
 ## El calendario de un vistazo
 
@@ -112,8 +109,6 @@ Si quieres que alguien lo organice por ti, el tour privado de tapas, vino y flam
 
 Con horarios recortados, una visita guiada con entrada incluida evita perder la mañana en colas.
 
-[actividad: sagrada-familia-visita-guiada-guia-oficial]
-
 ## Nochevieja y Reyes
 
 - **Campanadas en Montjuïc:** el espectáculo de 2025, en la avenida de la Reina Maria Cristina, empezó a las 22:00 y mezcló música, drones y fuegos artificiales. Gratis y sin aforo. Los alrededores de la Plaça d'Espanya se cortan al tráfico: ve en metro.
@@ -122,8 +117,6 @@ Con horarios recortados, una visita guiada con entrada incluida evita perder la 
 ## Si tienes un día libre
 
 En invierno, **Montserrat** se ve con mucha menos gente y la luz es limpia. La excursión de medio día en grupo pequeño cabe en una mañana y vuelves a tiempo para las luces.
-
-[actividad: montserrat-medio-dia-grupo-pequeno]
 
 ## Errores típicos
 

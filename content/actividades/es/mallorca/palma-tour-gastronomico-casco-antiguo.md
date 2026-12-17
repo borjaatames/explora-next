@@ -100,7 +100,7 @@ numeroOpiniones: 663
 atraccionesRelacionadas:
 - palma
 - gastronomia
-publicada: true
+publicada: false
 indexar: false
 destacada: false
 fecha: '2026-10-23'

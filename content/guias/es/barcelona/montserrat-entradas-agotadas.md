@@ -29,7 +29,6 @@ slugs:
 reservasArriba: true
 respuestaCorta: 'La basílica de Montserrat es gratis; lo que se satura es **subir**: la cremallera, el teleférico, el parking y los combinados Trans/Tot Montserrat los fines de semana. Si no hay plazas, una **excursión desde Barcelona con transporte y traslados incluidos** te sube sin depender de ellos.'
 actividades:
-  - montserrat-medio-dia-grupo-pequeno
   - montserrat-privado-o-semiprivado-entradas-basilica
   - montserrat-cremallera-bodega-castlexperience
   - montserrat-tour-privado-recogida-hotel
@@ -45,8 +44,6 @@ faq:
 opciones:
   - ficha: montserrat-cremallera-bodega-castlexperience
     etiqueta: En cremallera
-  - ficha: montserrat-medio-dia-grupo-pequeno
-    etiqueta: Medio día, grupo pequeño
   - ficha: montserrat-privado-o-semiprivado-entradas-basilica
     etiqueta: Con entrada a la basílica
 ---
@@ -58,7 +55,6 @@ El monasterio de Montserrat está a una hora de Barcelona, encaramado en la mont
 | Si buscas… | Opción | Desde |
 | --- | --- | --- |
 | Cremallera y una bodega | [Montserrat con cremallera y bodega del s. X](/ciudades/barcelona/actividades/montserrat-cremallera-bodega-castlexperience), 4,8★ (6.154) | 47 € |
-| Medio día, en grupo pequeño | [Montserrat en medio día, grupo pequeño](/ciudades/barcelona/actividades/montserrat-medio-dia-grupo-pequeno), 4,9★ (6.372) | 59 € |
 | En coche, con entrada a la basílica | [Montserrat en coche con guía, privado o semiprivado](/ciudades/barcelona/actividades/montserrat-privado-o-semiprivado-entradas-basilica), 4,8★ (311) | 121 € |
 | A tu aire, privado | [Tour privado a Montserrat con recogida](/ciudades/barcelona/actividades/montserrat-tour-privado-recogida-hotel), 5,0★ (658) | 838 € |
 

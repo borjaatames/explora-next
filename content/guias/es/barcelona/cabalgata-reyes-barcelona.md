@@ -39,7 +39,6 @@ faq:
     respuesta: "No. Es gratuita y se ve desde la acera. Si el Ayuntamiento instala gradas o zonas reservadas, lo anuncia en su web en diciembre."
 actividades:
   - barcelona-tour-privado-familias-churros-juegos
-  - sagrada-familia-visita-guiada-guia-oficial
   - palau-dalmases-flamenco-show-palacio-siglo-xvii
 ---
 
@@ -50,7 +49,6 @@ En Barcelona los Reyes Magos llegan por mar. Desembarcan en el puerto, el alcald
 | Plan | Duración | Precio desde |
 | --- | --- | --- |
 | [Barcelona en familia: tour privado con juegos y churros](/ciudades/barcelona/actividades/barcelona-tour-privado-familias-churros-juegos), 4,40★ (90) | 3 h | 76 € por persona |
-| [Sagrada Familia con guía oficial](/ciudades/barcelona/actividades/sagrada-familia-visita-guiada-guia-oficial) | 1 h 30 min | 95 € |
 | [Flamenco en el Palau Dalmases](/ciudades/barcelona/actividades/palau-dalmases-flamenco-show-palacio-siglo-xvii), 4,60★ (1.429) | 50-55 min | 30 € |
 
 **Ojo con el 5 de enero:** por la tarde se corta el tráfico junto al puerto, en el Paral·lel y en la plaza de España. Deja las visitas para la mañana y comprueba el horario de la Sagrada Familia esos días.

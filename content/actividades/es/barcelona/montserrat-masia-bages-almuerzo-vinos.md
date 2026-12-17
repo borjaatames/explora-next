@@ -69,7 +69,6 @@ preguntasFrecuentes:
 - pregunta: ¿En qué idiomas habla el guía?
   respuesta: Inglés y español según la reserva. Selecciona idioma al reservar. El operador opera en grupos pequeños (máximo 22 viajeros) con guía único en el idioma elegido.
 variantes:
-- montserrat-medio-dia-grupo-pequeno
 - montserrat-tour-privado-recogida-hotel
 opinionEditorial: 'El producto premium gastronómico de nuestra selección. Si tu motivo principal para hacer la excursión es la enología y la gastronomía catalana de calidad, esta es la opción top: masía del siglo XII gestionada por la familia, sommelier que cura el maridaje plato a plato, vino servido con criterio.
 
@@ -130,7 +129,7 @@ galeria:
   alt: Esculturas de la fachada de la basílica de Montserrat
 ratingProveedor: 4.9
 numeroOpiniones: 1130
-publicada: true
+publicada: false
 destacada: false
 fecha: '2026-05-15'
 bokunProductId: 850193

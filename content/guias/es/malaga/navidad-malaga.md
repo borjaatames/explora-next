@@ -41,7 +41,6 @@ faq:
   - pregunta: "¿A qué hora es la Cabalgata de Reyes de Málaga?"
     respuesta: "El 5 de enero. En 2026 los Reyes llegaron al Ayuntamiento a las 17:30 y la Cabalgata salió de allí a las 18:00. Antes, el 2 de enero a las 17:30, el Heraldo Real sale desde la Alcazaba, y del 2 al 4 de enero el Cartero Real recoge cartas en la Plaza de la Constitución."
 actividades:
-  - malaga-tour-vino-tapas
   - tour-privado-tapas-malaga-atarazanas
   - malaga-esencial-tour-privado
   - ruta-picasso-malaga-visita-privada
@@ -86,8 +85,6 @@ Málaga monta uno de los alumbrados más vistos de España. En 2026-27 repite el
 5. **20:30, de tapas:** el centro tiene tabernas de vino dulce y bodegas de barril de siempre.
 
 Para no tener que elegir bar, el **tour de vino y tapas** recorre cuatro locales con 8 tapas y 4 vinos en tres horas y media, en inglés. Si vais en familia o preferís ir solos, el **tour privado de tapas** empieza en el mercado de Atarazanas.
-
-[actividad: malaga-tour-vino-tapas]
 
 [actividad: tour-privado-tapas-malaga-atarazanas]
 

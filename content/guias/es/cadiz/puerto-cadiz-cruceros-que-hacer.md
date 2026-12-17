@@ -41,7 +41,6 @@ faq:
   - pregunta: "¿Qué cierra en Cádiz el domingo?"
     respuesta: "El Mercado Central no abre los domingos y la Catedral solo se visita por la tarde. En Sevilla, la Catedral abre el domingo de 14:30 a 19:00. El Teatro Romano y el Museo de Cádiz cierran los lunes, no los domingos."
 actividades:
-  - sevilla-excursion-cruceristas-puerto-cadiz
   - sevilla-excursion-privada-desde-cadiz
   - sevilla-alcazar-catedral-excursion-privada-desde-cadiz
   - cadiz-tour-privado-a-pie-casco-antiguo
@@ -95,8 +94,6 @@ Más ideas para la ruta a pie en [Cádiz en un día](/guias/cadiz/cadiz-en-un-di
 Sevilla está a **unos 90 minutos por la AP-4**. Allí necesitas como mínimo 4 horas para la Catedral, el Alcázar y Santa Cruz, así que el día completo se va a 7-8 horas. Tienes tres formas de hacerlo:
 
 **1. Excursión para cruceristas (desde 119 € por persona).** Recoge y devuelve en el puerto, dura 8 horas e incluye paseo guiado en inglés por Santa Cruz, el Archivo de Indias, la Catedral y el Alcázar, en grupo de 10 a 18 personas. El viaje se hace en autocar grande y **la entrada al Alcázar no va incluida**: pídela al operador en cuanto reserves. La duración se ajusta a la hora real de atraque e incluye garantía de regreso al barco del operador.
-
-[actividad: sevilla-excursion-cruceristas-puerto-cadiz]
 
 **2. Excursión privada (desde unos 600 € por grupo).** Conductor solo para vosotros, recogida en el muelle (indica el nombre del barco al reservar), 2 horas de paseo guiado y tiempo libre; dura 8 h 30. Para 4 personas sale por unos 880 €. Si queréis entrar en el **Alcázar y la Catedral con guía oficial**, la versión con entradas cuesta unos 598 € para 2 y 840 € para 4, pero **no admite cancelación**.
 

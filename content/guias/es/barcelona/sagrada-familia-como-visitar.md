@@ -49,8 +49,6 @@ opciones:
     etiqueta: La más barata
   - ficha: sagrada-familia-tour-con-torre
     etiqueta: Con torre
-  - ficha: sagrada-familia-visita-guiada-grupo-reducido
-    etiqueta: Grupo reducido
 ---
 
 La Sagrada Família recibe 4,5 millones de visitantes al año y la mayoría sale con la sensación de haber visto algo importante sin entenderlo. Pocos edificios recompensan tanto ir preparado: las vidrieras orientadas a propósito, las columnas copiadas de los árboles y las decisiones que Gaudí dejó escritas. Aquí, qué entrada comprar, si subir a las torres, cómo funciona la Hora del Silencio y los errores de cada semana.

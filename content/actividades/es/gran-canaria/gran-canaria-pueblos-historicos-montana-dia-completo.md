@@ -77,7 +77,7 @@ galeria:
   alt: "excursión privada de día completo por pueblos históricos y montaña (7)"
 - src: "https://imgcdn.bokun.tools/7fe51e99-988b-4be8-a625-249f2ea50606.jpg"
   alt: "excursión privada de día completo por pueblos históricos y montaña (8)"
-publicada: true
+publicada: false
 destacada: false
 fecha: '2026-12-10'
 fecha_actualizacion: '2026-12-10'

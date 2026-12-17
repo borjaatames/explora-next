@@ -74,7 +74,7 @@ ratingProveedor: 4.7
 numeroOpiniones: 22
 atraccionesRelacionadas:
 - ria-miradores
-publicada: true
+publicada: false
 indexar: false
 destacada: false
 fecha: '2026-10-31'

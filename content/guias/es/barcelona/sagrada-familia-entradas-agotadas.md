@@ -35,9 +35,6 @@ webOficial:
 actividades:
   - sagrada-familia-visita-privada-guia-entradas
   - entrada-sagrada-familia-audioguia
-  - sagrada-familia-visita-guiada-grupo-reducido
-  - sagrada-familia-park-guell-tour-guiado
-  - barcelona-un-dia-sagrada-familia-park-guell
   - sagrada-familia-tour-con-torre
 faq:
 - pregunta: ¿Se pueden comprar entradas de la Sagrada Familia en la puerta?
@@ -53,8 +50,6 @@ opciones:
     etiqueta: La más barata
   - ficha: sagrada-familia-tour-con-torre
     etiqueta: Con torre
-  - ficha: sagrada-familia-visita-guiada-grupo-reducido
-    etiqueta: Grupo reducido
 ---
 
 La Sagrada Familia vende sus entradas **solo online y con hora**, aproximadamente **con dos meses de antelación**, y en verano, Semana Santa y puentes las franjas buenas se van en cuanto salen. Si la web oficial dice «agotado», todavía hay opciones, y conviene probarlas en este orden.
@@ -64,8 +59,6 @@ La Sagrada Familia vende sus entradas **solo online y con hora**, aproximadament
 | Si buscas… | Opción | Desde |
 | --- | --- | --- |
 | Entrada suelta de reventa | [Entrada con audioguía](/ciudades/barcelona/actividades/entrada-sagrada-familia-audioguia), 4,6★ (113.748) | 34 € |
-| Con guía y grupo pequeño | [Visita guiada en grupo reducido](/ciudades/barcelona/actividades/sagrada-familia-visita-guiada-grupo-reducido), 4,7★ (3.690) | 99 € |
-| Sagrada Familia y Park Güell | [Tour de los dos sin colas](/ciudades/barcelona/actividades/sagrada-familia-park-guell-tour-guiado), 4,8★ (6.776) | 104 € |
 | Con subida a una torre | [Tour guiado con torre](/ciudades/barcelona/actividades/sagrada-familia-tour-con-torre), 4,4★ (5.518) | 75 € |
 
 ## 1. Vuelve a mirar la web y la app oficiales
@@ -86,8 +79,6 @@ No hay taquilla, pero alrededor de la basílica hay **códigos QR de compra dire
 Los operadores autorizados compran sus cupos con antelación, así que suelen tener plazas cuando la web oficial ya no. Cuestan más que la entrada oficial, pero incluyen la entrada con hora y, en los guiados, la explicación del simbolismo de las fachadas y las vidrieras.
 
 Antes de pagar, comprueba que la ficha diga **«entrada incluida»** y que la visita sea **al interior**: hay paseos que solo ven las fachadas desde fuera.
-
-[actividad: sagrada-familia-visita-guiada-grupo-reducido]
 
 ## 4. Las misas internacionales
 

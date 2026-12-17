@@ -27,9 +27,7 @@ slugs:
   it: dove-mangiare-a-barcellona
   pt: onde-comer-em-barcelona
 reservasArriba: true
-actividades:
-  - tour-gastronomico-mediodia-boqueria-vinos
-  - tour-tapas-y-vino-noche
+actividades: []
 ---
 
 Comer mal en Barcelona es muy fácil: tres décadas de turismo masivo han llenado la ciudad de menús plastificados en seis idiomas, paellas mediocres a 25 € y «tapas mixtas» que no existen en la cultura local. La ciudad que comen los barceloneses está al lado, pero hay que saber dónde mirar. Aquí van sitios con dirección, platos con nombre y las trampas que te ahorran disgustos.
@@ -47,8 +45,6 @@ Comer mal en Barcelona es muy fácil: tres décadas de turismo masivo han llenad
 | Cena | 20:30-23:00, antes que en Madrid |
 
 Si quieres comer a las 17:00 o cenar a las 19:30, te toca bar de turistas.
-
-[actividad: tour-gastronomico-mediodia-boqueria-vinos]
 
 ## Tapas, barra y vermut
 
@@ -90,8 +86,6 @@ Si quieres comer a las 17:00 o cenar a las 19:30, te toca bar de turistas.
 ## Los cuatro platos
 
 **Pa amb tomàquet** (el tomate se frota; si viene en rodajas encima, mal sitio), **bomba de la Barceloneta**, **butifarra amb mongetes** y **crema catalana**.
-
-[actividad: tour-tapas-y-vino-noche]
 
 ## Errores típicos
 

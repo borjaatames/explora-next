@@ -41,7 +41,6 @@ faq:
   - pregunta: "¿Excursión del barco o por libre en Fuerteventura?"
     respuesta: "Puerto del Rosario se ve por libre. Para Corralejo, la guagua es barata pero dependes de sus horarios; con escala justa, mejor una excursión que salga del puerto y vuelva a una hora fija. Muchas excursiones de la isla no recogen en la terminal de cruceros: compruébalo antes de reservar."
 actividades:
-  - excursion-crucero-dunas-corralejo-puerto-del-rosario
   - ferry-isla-lobos-corralejo-entrada
   - tour-a-pie-corralejo-degustaciones
   - catamaran-isla-lobos-corralejo
@@ -54,7 +53,6 @@ Fuerteventura es la isla más alargada de Canarias y el crucero atraca en su cap
 
 | Excursión | Duración | Precio desde |
 | --- | --- | --- |
-| [Excursión de crucero a las Dunas de Corralejo desde el puerto](/ciudades/fuerteventura/actividades/excursion-crucero-dunas-corralejo-puerto-del-rosario), 4,6★ (352) | 5 h | 22 € |
 | [Ferri de ida y vuelta a la isla de Lobos desde Corralejo](/ciudades/fuerteventura/actividades/ferry-isla-lobos-corralejo-entrada), 4,7★ (1.425) | Billete de 1 día | 17 € |
 | [Tour a pie por Corralejo con degustaciones](/ciudades/fuerteventura/actividades/tour-a-pie-corralejo-degustaciones), 4,9★ (515) | 2 h 30 min | 18 € |
 | [Catamarán a la isla de Lobos con comida y esnórquel](/ciudades/fuerteventura/actividades/catamaran-isla-lobos-corralejo), 4,8★ (1.183) | 4 h | 75 € |
@@ -83,8 +81,6 @@ La capital es pequeña y llana. Sigue el **paseo marítimo** desde el muelle, bu
 ### Corralejo y las dunas
 
 El **Parque Natural de Corralejo** son kilómetros de arena blanca que llegan hasta el agua, con la isla de Lobos y Lanzarote al fondo. La guagua 6 para en la zona de las Grandes Playas; diez minutos después llega a **Corralejo**, con paseo marítimo, terrazas y el muelle de los ferris. Si prefieres no depender de horarios, esta excursión sale del control policial del puerto y vuelve a las 15:00 (guía solo en alemán):
-
-[actividad: excursion-crucero-dunas-corralejo-puerto-del-rosario]
 
 ### Isla de Lobos, solo con escala larga
 

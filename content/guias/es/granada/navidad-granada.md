@@ -47,7 +47,6 @@ actividades:
   - flamenco-cueva-la-rocio-sacromonte
   - tour-privado-tapas-granada
   - albaicin-sacromonte-tour-privado
-  - tour-gastronomico-granada-a-pie
   - alpujarra-pueblos-montana
 ---
 ## El calendario de un vistazo

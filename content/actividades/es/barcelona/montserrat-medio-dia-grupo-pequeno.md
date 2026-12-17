@@ -73,7 +73,6 @@ preguntasFrecuentes:
 variantes:
 - montserrat-cremallera-bodega-castlexperience
 - montserrat-basilica-y-traslados
-- montserrat-masia-bages-almuerzo-vinos
 opinionEditorial: 'Si quieres ver el monasterio con calma (antes de las multitudes turísticas) y tener libertad para elegir extras según tu interés (Moreneta, Escolanía, bodega), esta variante es muy versátil. 4,9 estrellas con 6.300+ reseñas avalan al operador.
 
 
@@ -132,7 +131,7 @@ galeria:
   alt: Detalle de los frescos religiosos pintados en las bovedas de Montserrat
 ratingProveedor: 4.9
 numeroOpiniones: 6372
-publicada: true
+publicada: false
 destacada: false
 fecha: '2026-05-15'
 bokunProductId: 866982

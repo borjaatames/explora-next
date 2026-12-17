@@ -46,7 +46,7 @@ actividades:
   - tuk-tuk-centro-historico-gran-via-madrid
   - palacio-real-tour-premium-skip-line
   - museo-prado-visita-privada-guia-oficial
-  - tour-tapas-madrid-tres-tabernas-santa-ana
+  - madrid-tour-tapas-tabernas-historia
   - flamenco-tablao-las-carboneras
 ---
 
@@ -110,7 +110,7 @@ Si quieres que alguien te lleve directo a las obras clave y te las explique, la 
 
 [actividad: tuk-tuk-centro-historico-gran-via-madrid]
 
-**21:00 — Cena en La Latina**: Cava Baja y Cava Alta, tapas clásicas y huevos rotos. Madrid no cena antes de las 21:00. Si prefieres ir con guía, la [ruta de tapas por tres tabernas](/ciudades/madrid/actividades/tour-tapas-madrid-tres-tabernas-santa-ana) empieza en Santa Ana; y para cerrar el día con flamenco, el [Tablao Las Carboneras](/ciudades/madrid/actividades/flamenco-tablao-las-carboneras), a dos pasos de la Plaza Mayor (desde 45 €).
+**21:00 — Cena en La Latina**: Cava Baja y Cava Alta, tapas clásicas y huevos rotos. Madrid no cena antes de las 21:00. Si prefieres ir con guía, el [tour de tapas, tabernas e historia](/ciudades/madrid/actividades/madrid-tour-tapas-tabernas-historia) recorre bares históricos del centro, en español o en inglés (desde 63 €); y para cerrar el día con flamenco, el [Tablao Las Carboneras](/ciudades/madrid/actividades/flamenco-tablao-las-carboneras), a dos pasos de la Plaza Mayor (desde 45 €).
 
 ## Presupuesto orientativo por persona
 

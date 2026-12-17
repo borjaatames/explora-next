@@ -37,7 +37,6 @@ actividades:
   - malaga-esencial-tour-privado
   - catamaran-malaga-atardecer
   - tour-privado-tapas-malaga-atarazanas
-  - malaga-tour-vino-tapas
 faq:
   - pregunta: ¿Se puede ver Málaga en un día?
     respuesta: 'Sí, el centro histórico sí. La Alcazaba, Gibralfaro, el Teatro Romano, la Catedral, el Museo Picasso y el Muelle Uno están a menos de 2 km entre sí y se recorren a pie. Lo que no entra en un día son las excursiones: el Caminito del Rey, Ronda o Nerja necesitan otro día cada una.'

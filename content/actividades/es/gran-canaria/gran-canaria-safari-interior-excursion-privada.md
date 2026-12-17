@@ -77,7 +77,7 @@ galeria:
   alt: "safari privado por el interior salvaje (7)"
 - src: "https://imgcdn.bokun.tools/f87df564-8da1-49aa-9e96-48b8ae5f0c6b.jpg"
   alt: "safari privado por el interior salvaje (8)"
-publicada: true
+publicada: false
 destacada: false
 fecha: '2026-12-10'
 fecha_actualizacion: '2026-12-10'

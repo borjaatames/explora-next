@@ -46,7 +46,6 @@ actividades:
   - valencia-tour-privado-casco-antiguo-lonja-horchata
   - valencia-tour-privado-familias-churros-museo-ciencias
   - flamenco-cena-la-buleria-valencia
-  - taller-paella-tapas-bebidas-noche-valencia
   - flamenco-espai-inestable-centro-valencia
   - oceanografic-valencia-entrada
 ---

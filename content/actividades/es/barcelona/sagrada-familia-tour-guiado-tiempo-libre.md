@@ -66,7 +66,6 @@ preguntasFrecuentes:
 - pregunta: ¿En qué idiomas es la visita?
   respuesta: El guía trabaja en español e inglés. Eliges el idioma al reservar; comprueba la disponibilidad en tu fecha.
 variantes:
-- sagrada-familia-visita-guiada-grupo-reducido
 - sagrada-familia-visita-guiada-sin-colas
 - sagrada-familia-tour-guiado-clasico
 - entrada-sagrada-familia-audioguia
@@ -155,7 +154,7 @@ Ten en cuenta que algunas zonas de la basílica pueden cerrar por actos religios
 
 ## A quién NO se lo recomiendo
 
-- Si necesitas accesibilidad: el operador NO recomienda el recorrido para movilidad reducida. Mira la [visita guiada en grupo reducido](/ciudades/barcelona/actividades/sagrada-familia-visita-guiada-grupo-reducido).
+- Si necesitas accesibilidad: el operador NO recomienda el recorrido para movilidad reducida.
 - Si quieres la parte guiada lo más larga posible: aquí a veces se queda algo corta. Quizá te encaje más la [visita guiada sin colas](/ciudades/barcelona/actividades/sagrada-familia-visita-guiada-sin-colas).
 - Si quieres subir a una torre: no entra. Para eso está el [tour con acceso a la torre](/ciudades/barcelona/actividades/sagrada-familia-tour-con-torre).
 - Si prefieres ir totalmente a tu aire sin parte guiada: te encaja la [entrada con audioguía](/ciudades/barcelona/actividades/entrada-sagrada-familia-audioguia).

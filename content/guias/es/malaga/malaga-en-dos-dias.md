@@ -38,7 +38,6 @@ actividades:
   - caminito-del-rey-entrada-guia-oficial
   - cuevas-nerja-entrada
   - centre-pompidou-malaga-entrada
-  - malaga-tour-vino-tapas
 imagen_portada: "/images/guias/malaga-en-dos-dias.jpg"
 imagen_alt: "Vista de Málaga desde la Alcazaba"
 ---

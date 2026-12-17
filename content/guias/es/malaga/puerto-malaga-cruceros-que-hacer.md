@@ -41,7 +41,6 @@ faq:
   - pregunta: "¿Qué abre en Málaga un domingo de crucero?"
     respuesta: "La Alcazaba, el Gibralfaro y el Museo Picasso abren, y la Alcazaba y el Gibralfaro son gratis desde las 14:00. La Catedral solo abre a la visita de 14:00 a 18:00 y el mercado de Atarazanas cierra. Más de 40 tiendas del centro abren los domingos y festivos con crucero en puerto."
 actividades:
-  - alhambra-granada-excursion-cruceristas-puerto-malaga
   - malaga-esencial-catedral-alcazaba-teatro
   - malaga-esencial-tour-privado
   - alcazaba-teatro-romano-malaga-visita-guiada
@@ -96,8 +95,6 @@ Si preferís un guía solo para vosotros, el **tour privado de Málaga esencial*
 Granada está a **1 h 30 por carretera** y la visita a la Alhambra lleva unas 3 horas. Con el trayecto de ida y vuelta, son 6 horas como mínimo, así que no lo intentes con menos de 8 horas en puerto.
 
 La **excursión para cruceristas** que vendemos dura 8 horas, recoge y devuelve en el puerto, lleva guía en inglés y grupo de hasta 18 personas en la Alhambra. Cuesta **119 € por persona**, pero **la entrada no va incluida**: nada más reservar, manda al operador el nombre, el pasaporte y la fecha de nacimiento de cada viajero para que te la consiga (23 €). Las de los Palacios Nazaríes se agotan, así que hazlo con semanas de margen.
-
-[actividad: alhambra-granada-excursion-cruceristas-puerto-malaga]
 
 La alternativa es la **excursión privada a Granada** (397 € por persona, mínimo 2), con entradas y paseo por el Albaicín. Dura 9 horas y la ficha habla de recogida en el alojamiento: si vas en crucero, escribe al operador antes de reservar con el nombre del barco y la hora de salida.
 

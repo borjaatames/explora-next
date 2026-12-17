@@ -38,7 +38,6 @@ faq:
   - pregunta: "¿Hay que pagar entrada?"
     respuesta: "Solo para las galas del escenario de Santa Catalina. La cabalgata, los Carnavales de Día, las noches de carnaval y el Entierro de la Sardina son gratis."
 actividades:
-  - tour-isla-gran-canaria-desde-las-palmas-bandama-dunas
   - roque-nublo-pico-nieves-desde-las-palmas
   - las-palmas-tour-privado-casco-antiguo-tapa
   - poema-del-mar-entrada-sin-colas
@@ -50,7 +49,6 @@ Más de un mes de fiesta junto al mar, con el escenario a cinco minutos de la pl
 
 | Plan | Duración | Precio desde |
 | --- | --- | --- |
-| [Vuelta a la isla desde Las Palmas: Bandama y dunas](/ciudades/gran-canaria/actividades/tour-isla-gran-canaria-desde-las-palmas-bandama-dunas), 4,90★ (1.019) | 8 h 30 min | 46 € |
 | [Roque Nublo y Pico de las Nieves desde Las Palmas](/ciudades/gran-canaria/actividades/roque-nublo-pico-nieves-desde-las-palmas), 4,70★ (1.283) | 8 h | 48 € |
 | [Vegueta y Triana: tour privado con tapa](/ciudades/gran-canaria/actividades/las-palmas-tour-privado-casco-antiguo-tapa), 4,70★ (219) | 2 h 30 min | 55 € |
 | [Acuario Poema del Mar: entrada sin colas](/ciudades/gran-canaria/actividades/poema-del-mar-entrada-sin-colas), 4,80★ (4.610) | 1 día | 29 € |
@@ -97,7 +95,5 @@ Son las fechas del programa oficial de lpacarnaval.com. Los recorridos, las hora
 ## ¿Y el resto de la isla?
 
 El carnaval es de tarde y de noche. Las mañanas dan para una vuelta a la isla que sale de Las Palmas, con la caldera de Bandama y las dunas de Maspalomas:
-
-[actividad: tour-isla-gran-canaria-desde-las-palmas-bandama-dunas]
 
 Para el resto del viaje, mira nuestra guía de [qué ver en Gran Canaria](/guias/gran-canaria/que-ver-en-gran-canaria) y, si llegas en barco, la del [puerto de cruceros de Las Palmas](/guias/gran-canaria/puerto-las-palmas-cruceros-que-hacer).

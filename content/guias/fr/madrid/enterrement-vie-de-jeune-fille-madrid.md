@@ -45,7 +45,7 @@ actividades:
   - flamenco-torres-bermejas-cena
   - flamenco-tablao-las-carboneras
   - cerveza-artesana-tapas-malasana-madrid
-  - tour-tapas-madrid-tres-tabernas-santa-ana
+  - madrid-tour-tapas-tabernas-historia
   - bodega-familiar-madrid-cata-sumiller-medio-dia
 ---
 Un enterrement de vie de jeune fille ou de garçon à Madrid se règle bien en trois temps : quelque chose d'amusant l'après-midi, un dîner avec spectacle ou une tournée de tapas et, si le groupe le veut, une longue nuit. Voici ce que nous vendons et qui s'y prête, avec le prix réel, et les règles à connaître avant d'envoyer le message au groupe.
@@ -60,7 +60,7 @@ Un enterrement de vie de jeune fille ou de garçon à Madrid se règle bien en t
 | [Flamenco à Torres Bermejas](/en/cities/madrid/activities/flamenco-torres-bermejas-dining-options) | 1 h | À partir de 31 € par personne | Dîner-spectacle près de la Gran Vía |
 | [Flamenco à Las Carboneras](/en/cities/madrid/activities/flamenco-tablao-las-carboneras) | 1 h | 45 € par personne, boisson incluse | Groupes qui préfèrent un petit tablao |
 | [Bière artisanale et tapas à Malasaña](/en/cities/madrid/activities/craft-beer-tapas-tour-malasana-madrid) | 3 h | 85,50 € par personne | Amateurs de bière ; en anglais, jusqu'à 15 par réservation |
-| [Tapas dans trois tavernes depuis Santa Ana](/en/cities/madrid/activities/madrid-tapas-tour-three-taverns-santa-ana) | 3 h | 69,99 € par personne | Dîner de tapas guidé ; en anglais, départ à 17 h |
+| [Visite tapas, tavernes et histoire](/en/cities/madrid/activities/madrid-tapas-taverns-history-tour) | 3 h 30 | à partir de 63 € par personne | Dîner de tapas guidé dans les bars historiques du centre ; en anglais ou en espagnol |
 | [Bodega familiale avec sommelier](/en/cities/madrid/activities/madrid-family-winery-half-day-sommelier-tasting) | 4 h 30 min | 110 € par personne | EVJF/EVG tranquille en journée ; 8 maximum |
 
 Prix « à partir de » de chaque fiche au 1er novembre 2026 ; ils peuvent varier selon la date et l'option.

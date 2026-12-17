@@ -94,7 +94,7 @@ galeria:
   alt: Copa de vino blanco
 ratingProveedor: 4.8
 numeroOpiniones: 70
-publicada: true
+publicada: false
 indexar: false
 destacada: false
 fecha: '2026-10-04'

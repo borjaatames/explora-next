@@ -46,7 +46,7 @@ actividades:
   - tuk-tuk-centro-historico-gran-via-madrid
   - palacio-real-tour-premium-skip-line
   - museo-prado-visita-privada-guia-oficial
-  - tour-tapas-madrid-tres-tabernas-santa-ana
+  - madrid-tour-tapas-tabernas-historia
   - flamenco-tablao-las-carboneras
 ---
 
@@ -110,7 +110,7 @@ Wenn dich jemand direkt zu den Schlüsselwerken führen und sie erklären soll, 
 
 [actividad: tuk-tuk-centro-historico-gran-via-madrid]
 
-**21:00 — Abendessen in La Latina**: Cava Baja und Cava Alta, klassische Tapas und Huevos rotos. Madrid isst nicht vor 21:00 zu Abend. Möchtest du mit Guide, beginnt die [Tapas-Route durch drei Tavernen](/en/cities/madrid/activities/madrid-tapas-tour-three-taverns-santa-ana) (nur auf Spanisch und Englisch) an der Plaza de Santa Ana; und zum Abschluss mit Flamenco das [Tablao Las Carboneras](/de/cities/madrid/activities/flamenco-tablao-las-carboneras-madrid), wenige Schritte von der Plaza Mayor (ab 45 €).
+**21:00 — Abendessen in La Latina**: Cava Baja und Cava Alta, klassische Tapas und Huevos rotos. Madrid isst nicht vor 21:00 zu Abend. Möchtest du mit Guide, führt die [Tapas-, Tavernen- und Geschichtstour](/en/cities/madrid/activities/madrid-tapas-taverns-history-tour) (nur auf Spanisch und Englisch) durch historische Bars im Zentrum; und zum Abschluss mit Flamenco das [Tablao Las Carboneras](/de/cities/madrid/activities/flamenco-tablao-las-carboneras-madrid), wenige Schritte von der Plaza Mayor (ab 45 €).
 
 ## Richtwert-Budget pro Person
 

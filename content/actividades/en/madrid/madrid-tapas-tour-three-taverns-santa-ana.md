@@ -79,7 +79,8 @@ imagen: /images/actividades/madrid/santa-ana/plaza-santa-ana.webp
 imagenAlt: Plaza de Santa Ana with its terraces and the white hotel building behind
 ratingProveedor: 5.0
 numeroOpiniones: 5
-publicada: true
+publicada: false
+reemplazadaPor: madrid-tapas-taverns-history-tour
 destacada: false
 fecha: '2026-10-24'
 galeria:

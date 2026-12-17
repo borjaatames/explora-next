@@ -25,7 +25,6 @@ slugs:
   pt: cofete-villa-winter-como-chegar
 reservasArriba: true
 actividades:
-  - tour-cofete-villa-winter
   - barco-delfines-morro-jable
   - catamaran-comida-bebida-morro-jable
   - oasis-wildlife-fuerteventura-entrada
@@ -50,7 +49,6 @@ imagen_alt: "La playa de Cofete vista desde el mirador, con el macizo de Jandía
 
 | Actividad | Valoración | Desde |
 | --- | --- | --- |
-| [Tour a Cofete y la Villa Winter desde Jandía](/ciudades/fuerteventura/actividades/tour-cofete-villa-winter) | 4,8★ (1.952) | 57 € |
 | [Barco de delfines desde Morro Jable](/ciudades/fuerteventura/actividades/barco-delfines-morro-jable) | 4,2★ (5.490) | 49 € |
 | [Catamarán con comida y bebida desde Morro Jable](/ciudades/fuerteventura/actividades/catamaran-comida-bebida-morro-jable) | 4,4★ (1.786) | 79 € |
 
@@ -60,7 +58,7 @@ imagen_alt: "La playa de Cofete vista desde el mirador, con el macizo de Jandía
 | --- | --- | --- | --- |
 | Coche propio o de alquiler | Gasolina | Libertad de horario | Seguro del alquiler, polvo y pista estrecha |
 | Guagua 111 (Tiadhe) | Unos 8,70 € por trayecto | Barata y sin conducir | Dos salidas al día, sin reserva |
-| Excursión desde Jandía | Desde 57 € | Sin preocupaciones, con Villa Winter guiada | Unos 35 minutos en la playa |
+| Excursión desde Jandía | Desde 57 € | Sin preocupaciones, con Villa Winter guiada (en alemán, inglés o polaco) | Unos 35 minutos en la playa |
 
 ## En coche: la pista y el seguro del alquiler
 
@@ -85,9 +83,7 @@ Si quieres pasar varias horas en Cofete, ve en la salida de las 10:00 y vuelve e
 
 ## En excursión
 
-La opción más cómoda es el [tour a Cofete y la Villa Winter](/ciudades/fuerteventura/actividades/tour-cofete-villa-winter): grupo de máximo ocho personas, recogida en Jandía, mirador, visita guiada de 35 minutos a la Villa Winter y 35 minutos de playa, por 57 €. Ojo: el guía habla **alemán, inglés o polaco**, no español.
-
-[actividad: tour-cofete-villa-winter]
+Hay excursiones organizadas desde Jandía que suben a Cofete e incluyen la Villa Winter, pero las que conocemos se hacen en **alemán, inglés o polaco**, no en español, así que no las recomendamos aquí.
 
 ## La Villa Winter
 

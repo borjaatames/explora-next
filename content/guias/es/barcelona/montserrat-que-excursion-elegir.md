@@ -29,18 +29,12 @@ slugs:
 tiempo_lectura: 3
 reservasArriba: true
 actividades:
-  - montserrat-medio-dia-grupo-pequeno
   - montserrat-cremallera-bodega-castlexperience
-  - montserrat-masia-bages-almuerzo-vinos
   - montserrat-sesion-fotos-signature
   - montserrat-tour-privado-recogida-hotel
 opciones:
   - ficha: montserrat-cremallera-bodega-castlexperience
     etiqueta: La más barata
-  - ficha: montserrat-medio-dia-grupo-pequeno
-    etiqueta: Grupo pequeño
-  - ficha: montserrat-masia-bages-almuerzo-vinos
-    etiqueta: Con almuerzo y vino
 ---
 
 Montserrat se puede visitar desde Barcelona de cinco formas muy distintas entre sí — no es un caso de fichas casi idénticas compitiendo por lo mismo, sino de duraciones y presupuestos que van de una sesión de fotos de una hora a un día completo con almuerzo y maridaje de vinos.
@@ -49,9 +43,7 @@ Montserrat se puede visitar desde Barcelona de cinco formas muy distintas entre 
 
 | Opción | Precio desde | Duración | Formato | Ideal para |
 |---|---|---|---|---|
-| [Medio día en grupo pequeño personalizado](/ciudades/barcelona/actividades/montserrat-medio-dia-grupo-pequeno) | 59 € | 5h 30min | Grupo pequeño, 4 variantes a elegir | Quien tiene medio día y quiere llegar antes que las multitudes |
 | [Cremallera, Virgen Negra y bodega (CastlExperience)](/ciudades/barcelona/actividades/montserrat-cremallera-bodega-castlexperience) | 47 € | 6-10 h | Flexible, en grupo | Quien quiere el día completo más económico |
-| [Masía del Bages con almuerzo y maridaje](/ciudades/barcelona/actividades/montserrat-masia-bages-almuerzo-vinos) | 109 € | 9 h | Premium, en grupo | Quien quiere sumarle una experiencia gastronómica de nivel |
 | [Sesión de fotos Montserrat Signature](/ciudades/barcelona/actividades/montserrat-sesion-fotos-signature) | 180 € | 1 h | Privado, fotográfico | Quien busca fotos profesionales, no una visita guiada |
 | [Tour privado con recogida en hotel](/ciudades/barcelona/actividades/montserrat-tour-privado-recogida-hotel) | 838 € | 5 h | Privado, solo tu grupo | Quien quiere vehículo y guía en exclusiva, sin compartir con nadie |
 

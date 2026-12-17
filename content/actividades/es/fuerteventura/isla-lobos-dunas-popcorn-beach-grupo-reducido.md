@@ -81,7 +81,7 @@ numeroOpiniones: 30
 atraccionesRelacionadas:
 - isla-lobos
 - lobos
-publicada: true
+publicada: false
 indexar: false
 destacada: false
 fecha: '2026-10-31'

@@ -25,7 +25,6 @@ slugs:
 reservasArriba: true
 actividades:
   - granada-alhambra-excursion-privada-desde-malaga
-  - alhambra-granada-excursion-cruceristas-puerto-malaga
 imagen_portada: "/images/actividades/granada/alhambra/alhambra-granada-aerial-view-fortress-showcasing-hero.webp"
 imagen_alt: "Vista aérea de la Alhambra de Granada"
 faq:
@@ -48,8 +47,6 @@ La **Alhambra** es la visita más deseada de Andalucía y desde Málaga se hace 
 | Coche propio o de alquiler | 1 h 30 por trayecto | Las compras tú en la web oficial | Gasolina, aparcamiento y entrada |
 | Autobús de línea | algo menos de 2 h | Las compras tú | Billete y entrada |
 | [Excursión privada](/ciudades/malaga/actividades/granada-alhambra-excursion-privada-desde-malaga) | Recogida en tu alojamiento | Incluidas, con guía privado | 397 € por persona (mínimo 2) |
-
-Si llegas en crucero, hay una [excursión desde el puerto de Málaga](/ciudades/malaga/actividades/alhambra-granada-excursion-cruceristas-puerto-malaga) pensada para volver a tiempo al barco.
 
 ## Cómo organizar el día por libre
 

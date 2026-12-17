@@ -73,7 +73,6 @@ preguntasFrecuentes:
     Pasión, la escuela de la Sagrada Familia y el museo, donde se ven bocetos y maquetas originales de Gaudí.
 variantes:
 - sagrada-familia-tour-guiado-clasico
-- sagrada-familia-visita-guiada-grupo-reducido
 - sagrada-familia-tour-con-torre
 - entrada-sagrada-familia-audioguia
 opinionEditorial: 'Es la visita guiada que recomiendo por defecto. No por un argumento aislado, sino porque gana en los tres
@@ -160,7 +159,7 @@ La entrada es **nominativa**: lleva el documento de identidad. La Sagrada Famili
 
 ## A quién NO se lo recomiendo
 
-- Si quieres un grupo pequeño: aquí el grupo es estándar. Mira la [visita guiada en grupo reducido](/ciudades/barcelona/actividades/sagrada-familia-visita-guiada-grupo-reducido).
+- Si quieres un grupo pequeño: aquí el grupo es estándar.
 - Si quieres subir a una torre: no entra. Para eso está el [tour con acceso a la torre](/ciudades/barcelona/actividades/sagrada-familia-tour-con-torre).
 - Si prefieres ir a tu aire sin horario de guía: te encaja más la [entrada con audioguía](/ciudades/barcelona/actividades/entrada-sagrada-familia-audioguia).
 - Si buscas atención personalizada o un guía para ti solo: mira el [tour privado](/ciudades/barcelona/actividades/sagrada-familia-tour-privado).

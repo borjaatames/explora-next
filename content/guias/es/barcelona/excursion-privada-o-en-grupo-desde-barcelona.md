@@ -39,17 +39,13 @@ faq:
     respuesta: "Es un grupo reducido de 8 personas como máximo que sale de la plaza de España, en coche con guía y con entradas a la basílica y a la Moreneta, desde unos 121 € por persona. La versión privada de la misma ficha te recoge en el hotel."
 actividades:
   - montserrat-tour-privado-recogida-hotel
-  - montserrat-medio-dia-grupo-pequeno
   - montserrat-cremallera-bodega-castlexperience
-  - barcelona-y-montserrat-grupo-reducido-recogida-hotel
   - montserrat-cavas-codorniu-privado-desde-barcelona
   - girona-besalu-rupit-privado-desde-barcelona
   - tour-privado-lo-mejor-de-barcelona-sagrada-familia
 opciones:
   - ficha: montserrat-cremallera-bodega-castlexperience
     etiqueta: "Presupuesto ajustado: desde 47 €"
-  - ficha: montserrat-medio-dia-grupo-pequeno
-    etiqueta: "Pareja o primera vez: medio día en grupo pequeño"
   - ficha: montserrat-cavas-codorniu-privado-desde-barcelona
     etiqueta: "Familia de 4: privado con cavas, unos 206 € por persona"
   - ficha: montserrat-tour-privado-recogida-hotel
@@ -60,7 +56,7 @@ opciones:
 
 ## Respuesta rápida según quién viaja
 
-- **Pareja:** grupo. Montserrat en [grupo pequeño de medio día](/ciudades/barcelona/actividades/montserrat-medio-dia-grupo-pequeno) desde 59 € o [CastlExperience](/ciudades/barcelona/actividades/montserrat-cremallera-bodega-castlexperience) desde 47 €. En privado pagaríais 838 €.
+- **Pareja:** grupo. Montserrat con [CastlExperience](/ciudades/barcelona/actividades/montserrat-cremallera-bodega-castlexperience) desde 47 €. En privado pagaríais 838 €.
 - **Familia de 4:** depende de cuánto valoréis ir solos. Un privado con guía sale a 186-219 € por persona; el grupo, a 47-109 €.
 - **Grupo de 6:** privado. El [tour privado con recogida](/ciudades/barcelona/actividades/montserrat-tour-privado-recogida-hotel) sale a 149 € por persona, igual que el grupo reducido de 12.
 - **Primera vez:** medio día en grupo pequeño. Llega al monasterio antes que los autocares grandes y te deja la tarde libre en Barcelona.
@@ -70,14 +66,12 @@ opciones:
 
 | Excursión desde Barcelona | En grupo (por persona) | Privado, 2 personas | Privado, 4 personas | Privado, 6 personas |
 | --- | --- | --- | --- | --- |
-| Montserrat | [47 €](/ciudades/barcelona/actividades/montserrat-cremallera-bodega-castlexperience) · [59 €](/ciudades/barcelona/actividades/montserrat-medio-dia-grupo-pequeno) grupo pequeño · [109 €](/ciudades/barcelona/actividades/montserrat-masia-bages-almuerzo-vinos) con masía y almuerzo | [419 €](/ciudades/barcelona/actividades/montserrat-tour-privado-recogida-hotel) (838 € total) | 219 € (876 €) | 149 € (894 €) |
+| Montserrat | [47 €](/ciudades/barcelona/actividades/montserrat-cremallera-bodega-castlexperience) | [419 €](/ciudades/barcelona/actividades/montserrat-tour-privado-recogida-hotel) (838 € total) | 219 € (876 €) | 149 € (894 €) |
 | Montserrat en coche, máx. 8 | [121 €](/ciudades/barcelona/actividades/montserrat-privado-o-semiprivado-entradas-basilica) semiprivado | — | — | — |
-| Barcelona y Montserrat en un día | [149 €](/ciudades/barcelona/actividades/barcelona-y-montserrat-grupo-reducido-recogida-hotel) grupo de hasta 12, con recogida | — | — | — |
 | Montserrat y cavas Codorníu | — | [unos 317 €](/ciudades/barcelona/actividades/montserrat-cavas-codorniu-privado-desde-barcelona) | unos 206 € | — |
 | Montserrat y cripta Gaudí (Colonia Güell) | — | [unos 286 €](/ciudades/barcelona/actividades/montserrat-cripta-gaudi-colonia-guell-privado) | unos 186 € | — |
-| Montserrat y Sagrada Familia | — | [unos 270 €](/ciudades/barcelona/actividades/montserrat-y-sagrada-familia-en-un-dia) | unos 196 € | — |
 | Girona, Besalú y Rupit con comida | — | [unos 340 €](/ciudades/barcelona/actividades/girona-besalu-rupit-privado-desde-barcelona) | unos 207 € | — |
-| Día completo en Barcelona con Sagrada Familia | [129 €](/ciudades/barcelona/actividades/barcelona-un-dia-sagrada-familia-park-guell) grupo reducido | [329 €](/ciudades/barcelona/actividades/tour-privado-lo-mejor-de-barcelona-sagrada-familia) (658 €) | 209 € (836 €) | 169 € (1.014 €) |
+| Día completo en Barcelona con Sagrada Familia | — | [329 €](/ciudades/barcelona/actividades/tour-privado-lo-mejor-de-barcelona-sagrada-familia) (658 €) | 209 € (836 €) | 169 € (1.014 €) |
 
 Precios «desde» de nuestras fichas a 1 de noviembre de 2026; el importe final depende de la fecha y de la opción elegida. «—» indica que no tenemos esa versión o que la ficha no da precio para ese grupo.
 

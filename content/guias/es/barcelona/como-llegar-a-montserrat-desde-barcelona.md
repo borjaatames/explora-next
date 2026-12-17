@@ -31,10 +31,7 @@ slugs:
 reservasArriba: true
 respuestaCorta: 'Coge el **tren R5 de FGC en Plaça Espanya** (sale cada hora, aprox. 1 hora de trayecto) y sube al monasterio en el **Aeri** (teleférico, 5 minutos, **10 € ida / 15 € ida y vuelta**) o en el **Cremallera** (15 minutos, **9 € / 15 €**). En total, unos **1 h 30 de puerta a puerta**. El billete **Trans Montserrat (50 €)** junta metro, tren, subida, funicular de Sant Joan y audiovisual; en coche, aparca gratis en Monistrol Vila y sube en cremallera.'
 actividades:
-  - montserrat-medio-dia-grupo-pequeno
   - montserrat-cremallera-bodega-castlexperience
-  - barcelona-y-montserrat-grupo-reducido-recogida-hotel
-  - montserrat-masia-bages-almuerzo-vinos
   - montserrat-privado-o-semiprivado-entradas-basilica
   - montserrat-cripta-gaudi-colonia-guell-privado
   - montserrat-tour-privado-recogida-hotel
@@ -52,10 +49,6 @@ faq:
 opciones:
   - ficha: montserrat-cremallera-bodega-castlexperience
     etiqueta: La más barata
-  - ficha: montserrat-medio-dia-grupo-pequeno
-    etiqueta: Medio día
-  - ficha: barcelona-y-montserrat-grupo-reducido-recogida-hotel
-    etiqueta: Con recogida en hotel
 ---
 
 Montserrat está a unos 60 km de Barcelona y llegar por tu cuenta es fácil: **un tren desde Plaça Espanya y una subida final** en teleférico o en tren cremallera. La duda real es cuál de las dos subidas elegir, qué billete comprar y en qué estación bajarse, porque el mismo tren para en las dos. Esta guía va solo de **cómo llegar**. Si prefieres una excursión organizada, lee [qué excursión a Montserrat elegir](/guias/barcelona/montserrat-que-excursion-elegir).
@@ -116,11 +109,9 @@ Desde Barcelona es aproximadamente una hora por la **A-2** o la **AP-7** hasta M
 
 ## Excursión organizada
 
-Si prefieres no mirar horarios, una excursión te sube y te baja. La opción más económica es [Montserrat con Cremallera, Virgen Negra y bodega](/ciudades/barcelona/actividades/montserrat-cremallera-bodega-castlexperience) (desde 47 €). Con medio día, el [grupo pequeño de medio día](/ciudades/barcelona/actividades/montserrat-medio-dia-grupo-pequeno) (desde 59 €). Si quieres recogida en el hotel y ver también algo de Barcelona, [Barcelona y Montserrat en grupo reducido](/ciudades/barcelona/actividades/barcelona-y-montserrat-grupo-reducido-recogida-hotel) (desde 149 €). Y para ir solo con los tuyos, [Montserrat en coche, privado o semiprivado](/ciudades/barcelona/actividades/montserrat-privado-o-semiprivado-entradas-basilica) (desde 121 €). La comparativa completa está en [qué excursión a Montserrat elegir](/guias/barcelona/montserrat-que-excursion-elegir).
+Si prefieres no mirar horarios, una excursión te sube y te baja. La opción más económica es [Montserrat con Cremallera, Virgen Negra y bodega](/ciudades/barcelona/actividades/montserrat-cremallera-bodega-castlexperience) (desde 47 €). Y para ir solo con los tuyos, [Montserrat en coche, privado o semiprivado](/ciudades/barcelona/actividades/montserrat-privado-o-semiprivado-entradas-basilica) (desde 121 €). La comparativa completa está en [qué excursión a Montserrat elegir](/guias/barcelona/montserrat-que-excursion-elegir).
 
 [actividad: montserrat-cremallera-bodega-castlexperience]
-
-[actividad: montserrat-medio-dia-grupo-pequeno]
 
 ## Errores típicos
 

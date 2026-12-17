@@ -73,7 +73,7 @@ keywords:
 - tour privado gran canaria un dia
 atraccionesRelacionadas:
 - isla
-publicada: true
+publicada: false
 indexar: false
 destacada: false
 fecha: '2026-11-12'

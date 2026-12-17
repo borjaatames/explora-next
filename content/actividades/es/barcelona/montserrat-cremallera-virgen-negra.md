@@ -73,7 +73,6 @@ preguntasFrecuentes:
   respuesta: 65 minutos tras el tour guiado. Tiempo justo para entrar a la basílica, ver la Moreneta, pasear por la plaza y visitar el mercado. Si quieres más tiempo libre, considera variantes de día completo.
 variantes:
 - montserrat-cremallera-bodega-castlexperience
-- montserrat-medio-dia-grupo-pequeno
 - montserrat-dia-completo-con-audioguia
 opinionEditorial: 'Es el tour clásico de Montserrat: cremallera, basílica, Moreneta y vuelta. 7.700+ reseñas a 4,6 estrellas con un operador histórico (Julià Travel) que lleva décadas haciendo este recorrido. Para una primera visita a Montserrat con tiempo limitado en Barcelona, esta es la opción por defecto, sin sorpresas y a precio competitivo (50 € con la oferta puntual).
 

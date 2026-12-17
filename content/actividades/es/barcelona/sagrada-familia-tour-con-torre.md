@@ -70,7 +70,6 @@ preguntasFrecuentes:
   respuesta: La parte guiada dura unos 90 minutos e incluye el interior, la cripta y el Museo Gaudí. Después subes a la torre por tu cuenta, lo que añade unos 30 minutos.
 variantes:
 - sagrada-familia-visita-guiada-sin-colas
-- sagrada-familia-visita-guiada-grupo-reducido
 - sagrada-familia-tour-guiado-tiempo-libre
 - entrada-sagrada-familia-audioguia
 avisoReserva: En temporada alta, la Sagrada Familia se agota con semanas de antelación
@@ -124,9 +123,6 @@ galeria:
 guiasRelacionadas:
 - sagrada-familia-que-entrada-elegir
 fecha_actualizacion: '2026-10-25'
-alternativa:
-  slug: sagrada-familia-visita-guiada-grupo-reducido
-  motivo: 'Las entradas y los tours de la Sagrada Familia en GetYourGuide se agotan con una o dos semanas de antelación. Si no hay fecha para tu día, esta visita en grupo reducido (4,7 con más de 3.700 reseñas) incluye la entrada sin colas y tiene su propio cupo:'
 ---
 
 ## Qué vas a ver
@@ -153,7 +149,7 @@ Sobre la torre, lee la letra pequeña antes de reservar: la **subida es una opci
 
 ## A quién NO se lo recomiendo
 
-- Si necesitas accesibilidad: ni el recorrido ni la torre lo son. Mira la [visita guiada en grupo reducido](/ciudades/barcelona/actividades/sagrada-familia-visita-guiada-grupo-reducido).
+- Si necesitas accesibilidad: ni el recorrido ni la torre lo son.
 - Si vas con niños menores de 6 años y la torre es el motivo: no podrán subir.
 
 Nuestra guía [Sagrada Familia: cómo visitarla bien](/guias/barcelona/sagrada-familia-como-visitar) tiene un apartado sobre qué torre subir y cómo aprovechar la visita.
