@@ -21,7 +21,8 @@ idiomas:
 proveedor: bokun
 bokunProductId: 698893
 urlReserva: ''
-cancelacionGratuita: false
+cancelacionGratuita: true
+horasCancelacion: 24
 highlights:
 - 'Sunset above the clouds in Teide National Park'
 - 'Stargazing with professional telescopes: Moon, planets, nebulae and star clusters'
@@ -63,8 +64,8 @@ informacionImportante:
   - 'Tours run Tuesday to Sunday; pickup times change with the season'
   - 'The stargazing spot is chosen on the day according to weather and sky conditions'
 accesibilidad: 'Not wheelchair accessible.'
-politicaCancelacion: 'Non-refundable: once booked it cannot be cancelled or changed.'
-opinionEditorial: 'Teide is one of the best places in Europe to look at the stars, and this tour combines the sunset above the sea of clouds with real telescopes, not just binoculars. The dinner option adds a long evening (6.5 hours) but saves you looking for a restaurant. It is non-refundable, so book once your dates are fixed, and bring proper warm clothes: people underestimate the cold up there.'
+politicaCancelacion: "Free cancellation up to 24 hours before the start, with a full refund. No refund after that."
+opinionEditorial: 'Teide is one of the best places in Europe to look at the stars, and this tour combines the sunset above the sea of clouds with real telescopes, not just binoculars. The dinner option adds a long evening (6.5 hours) but saves you looking for a restaurant. Bring proper warm clothes: people underestimate the cold up there.'
 preguntasFrecuentes:
 - pregunta: 'How much does it cost?'
   respuesta: 'Per adult, €85 with pickup and dinner and €70 with pickup and no dinner. If you drive to the park yourself, from €40. The exact price shows in the calendar when you choose date and option.'
@@ -75,7 +76,7 @@ preguntasFrecuentes:
 - pregunta: 'What will we see through the telescopes?'
   respuesta: 'The Moon when it is visible, planets depending on the season, nebulae, star clusters and double stars, and the Andromeda Galaxy or the Milky Way when conditions allow.'
 - pregunta: 'Can I cancel?'
-  respuesta: 'No. The booking is non-refundable.'
+  respuesta: "Yes, free of charge up to 24 hours before, with a full refund. No refund after that."
 guiasRelacionadas:
 - climbing-mount-teide
 - what-to-see-in-tenerife
@@ -122,7 +123,7 @@ There are four options:
 - **With pickup, no dinner (6.5 h):** €70 per adult.
 - **Driving yourself, with or without dinner (3-4 h):** from €40 per adult. You meet the group in the park.
 
-Pickup is from **Costa Adeje, Playa de las Américas and Los Cristianos**. The operator sends you the exact time on the morning of the tour. Tours run **Tuesday to Sunday**. Bring **warm clothes**: at 2,000 metres the night is cold. The booking is **non-refundable**.
+Pickup is from **Costa Adeje, Playa de las Américas and Los Cristianos**. The operator sends you the exact time on the morning of the tour. Tours run **Tuesday to Sunday**. Bring **warm clothes**: at 2,000 metres the night is cold. Cancellation is **free up to 24 hours before**.
 
 ## Who I recommend it to
 

@@ -19,7 +19,7 @@ proveedor: bokun
 bokunProductId: 816157
 urlReserva: ''
 cancelacionGratuita: true
-horasCancelacion: 48
+horasCancelacion: 144
 highlights:
 - "Transporte privado desde Madrid"
 - "Desayunos, comidas y cenas incluidos"
@@ -48,14 +48,14 @@ informacionImportante:
   - "El precio es por grupo, no por persona: 3100 € para 2, 6200 € para 4 y 9300 € para 6"
   - "Precio por persona: 1.550 €"
 accesibilidad: "Si necesitas accesibilidad especial, escríbenos antes de reservar y lo consultamos con el operador."
-politicaCancelacion: "Cancelación gratuita con reembolso íntegro si cancelas con más de 48 horas de antelación. Dentro de las 48 horas previas no hay reembolso."
+politicaCancelacion: "Cancelación gratuita con reembolso íntegro hasta 6 días antes del inicio. Entre 6 días y 48 horas antes se devuelve el 50 %. Dentro de las 48 horas previas no hay reembolso."
 preguntasFrecuentes:
 - pregunta: "¿Cuánto cuesta?"
   respuesta: "Es un precio por grupo: 3100 € para 2, 6200 € para 4 y 9300 € para 6."
 - pregunta: "¿Dónde empieza?"
   respuesta: "Indica tu alojamiento al reservar y el operador te recogerá allí."
 - pregunta: "¿Puedo cancelar?"
-  respuesta: "Sí, gratis hasta 48 horas antes."
+  respuesta: "Sí. Gratis hasta 6 días antes del inicio; entre 6 días y 48 horas antes se devuelve el 50 %; dentro de las 48 horas previas no hay reembolso."
 opinionEditorial: "5 días, con guía y transporte solo para vuestro grupo y sin compartir con otros viajeros.\n\nSale desde 3100 € para 2 personas. Es un producto que acabamos de incorporar y aún no tiene opiniones publicadas."
 atraccionesRelacionadas:
 - asturias
@@ -163,4 +163,4 @@ Venga a descubrir Asturias de una manera que pocos tienen la oportunidad de expe
 
 - Duración: **5 días**.
 - Precio por grupo: 3100 € para 2, 6200 € para 4 y 9300 € para 6.
-- Cancelación: gratis hasta 48 horas antes.
+- Cancelación: gratis hasta 6 días antes; 50 % hasta 48 horas antes.

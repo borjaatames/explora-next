@@ -18,7 +18,8 @@ idiomas:
 proveedor: bokun
 bokunProductId: 1280888
 urlReserva: ''
-cancelacionGratuita: false
+cancelacionGratuita: true
+horasCancelacion: 24
 highlights:
 - Varias añadas del mismo vino, una al lado de la otra
 - 'A elegir: Reserva (5 añadas) o Gran Reserva (4 añadas)'
@@ -38,7 +39,7 @@ detallesPracticos:
   ticketMovil: true
   confirmacionInmediata: true
   accesibleSilla: false
-politicaCancelacion: Las condiciones de cancelación del proveedor se muestran en el calendario antes de pagar.
+politicaCancelacion: "Cancelación gratuita hasta 24 horas antes del inicio, con reembolso completo. Después no hay reembolso."
 informacionImportante:
   aTenerEnCuenta:
   - Precio por persona
@@ -48,7 +49,7 @@ preguntasFrecuentes:
 - pregunta: ¿Qué es una cata vertical?
   respuesta: Se prueban varias añadas del mismo vino para ver cómo cambia según el año.
 - pregunta: ¿Se puede cancelar?
-  respuesta: Las condiciones se muestran en el calendario antes de pagar.
+  respuesta: "Sí, gratis hasta 24 horas antes, con reembolso completo. Después no hay reembolso."
 - pregunta: '¿Dónde es el punto de encuentro?'
   respuesta: 'Bodega Es Fangar, carrer Son Colom 23, Felanitx (Mallorca).'
 - pregunta: '¿Qué incluye?'

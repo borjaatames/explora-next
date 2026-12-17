@@ -18,7 +18,8 @@ idiomas:
 proveedor: bokun
 bokunProductId: 1280908
 urlReserva: ''
-cancelacionGratuita: false
+cancelacionGratuita: true
+horasCancelacion: 24
 highlights:
 - La visita più completa della cantina, senza fretta
 - Degustazione seduta di 6 vini di tutta la gamma
@@ -38,7 +39,7 @@ detallesPracticos:
   ticketMovil: true
   confirmacionInmediata: true
   accesibleSilla: false
-politicaCancelacion: Le condizioni di cancellazione del fornitore sono indicate nel calendario prima del pagamento.
+politicaCancelacion: "Cancellazione gratuita fino a 24 ore prima dell’inizio, con rimborso completo. Dopo non è previsto alcun rimborso."
 informacionImportante:
   aTenerEnCuenta:
   - Prezzo a persona
@@ -48,7 +49,7 @@ preguntasFrecuentes:
 - pregunta: Che differenza c’è con la degustazione di 5 vini?
   respuesta: Questa copre tutta la gamma e la visita è più lunga; quella da 5 si concentra sui vini premium.
 - pregunta: Posso cancellare?
-  respuesta: Le condizioni sono indicate nel calendario prima del pagamento.
+  respuesta: "Sì, gratis fino a 24 ore prima, con rimborso completo. Dopo non è previsto alcun rimborso."
 - pregunta: 'Dov''è il punto d''incontro?'
   respuesta: 'Cantina Es Fangar, Carrer Son Colom 23, Felanitx (Maiorca).'
 - pregunta: 'Cosa è incluso?'

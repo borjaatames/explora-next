@@ -18,7 +18,8 @@ idiomas:
 proveedor: bokun
 bokunProductId: 1280846
 urlReserva: ''
-cancelacionGratuita: false
+cancelacionGratuita: true
+horasCancelacion: 24
 highlights:
 - Visita guidata in italiano a una cantina biologica di Maiorca
 - Degustazione seduta di 5 vini premium
@@ -38,7 +39,7 @@ detallesPracticos:
   ticketMovil: true
   confirmacionInmediata: true
   accesibleSilla: false
-politicaCancelacion: Le condizioni di cancellazione del fornitore sono indicate nel calendario prima del pagamento.
+politicaCancelacion: "Cancellazione gratuita fino a 24 ore prima dell’inizio, con rimborso completo. Dopo non è previsto alcun rimborso."
 informacionImportante:
   aTenerEnCuenta:
   - Prezzo a persona
@@ -48,7 +49,7 @@ preguntasFrecuentes:
 - pregunta: Dove si trova la cantina?
   respuesta: A Felanitx, nel centro-est di Maiorca, a circa 50 minuti d’auto da Palma.
 - pregunta: Posso cancellare?
-  respuesta: Le condizioni sono indicate nel calendario prima del pagamento.
+  respuesta: "Sì, gratis fino a 24 ore prima, con rimborso completo. Dopo non è previsto alcun rimborso."
 - pregunta: 'Dov''è il punto d''incontro?'
   respuesta: 'Cantina Es Fangar, Carrer Son Colom 23, Felanitx (Maiorca).'
 - pregunta: 'Cosa è incluso?'

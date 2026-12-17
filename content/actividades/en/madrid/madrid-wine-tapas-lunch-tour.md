@@ -17,7 +17,7 @@ bokunProductId: 77414
 bokunPedirPersonas: true
 urlReserva: ''
 cancelacionGratuita: true
-horasCancelacion: 24
+horasCancelacion: 48
 highlights:
 - Three family-run taverns in old Madrid and La Latina
 - 'Wine tasting: Rioja, Ribera del Duero and Rías Baixas'
@@ -44,10 +44,10 @@ detallesPracticos:
   confirmacionInmediata: true
   accesibleSilla: true
   edadMinima: 0
-politicaCancelacion: Free cancellation up to 24 hours before the start, with a full refund.
+politicaCancelacion: "Free cancellation up to 48 hours before the start, with a full refund. No refund after that."
 preguntasFrecuentes:
 - pregunta: 'What is the cancellation policy?'
-  respuesta: 'Free cancellation up to 24 hours before the start, with a full refund.'
+  respuesta: "Free cancellation up to 48 hours before the start, with a full refund. No refund after that."
 - pregunta: 'Where is the meeting point?'
   respuesta: 'Statue in the middle of Plaza de Isabel II (Ópera), Madrid, Spain.'
 - pregunta: 'What is included?'

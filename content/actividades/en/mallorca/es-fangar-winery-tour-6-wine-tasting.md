@@ -18,7 +18,8 @@ idiomas:
 proveedor: bokun
 bokunProductId: 1280908
 urlReserva: ''
-cancelacionGratuita: false
+cancelacionGratuita: true
+horasCancelacion: 24
 highlights:
 - The winery's most complete, unhurried visit
 - Seated tasting of 6 wines across the range
@@ -39,7 +40,7 @@ detallesPracticos:
   ticketMovil: true
   confirmacionInmediata: true
   accesibleSilla: false
-politicaCancelacion: The supplier’s cancellation terms are shown in the booking calendar before you pay.
+politicaCancelacion: "Free cancellation up to 24 hours before the start, with a full refund. No refund after that."
 informacionImportante:
   aTenerEnCuenta:
   - Price per person
@@ -49,7 +50,7 @@ preguntasFrecuentes:
 - pregunta: How is it different from the 5-wine tasting?
   respuesta: This one covers the full range and the visit is longer; the 5-wine one focuses on premium wines.
 - pregunta: Can I cancel?
-  respuesta: The terms are shown in the calendar before you pay.
+  respuesta: "Yes, free of charge up to 24 hours before, with a full refund. No refund after that."
 - pregunta: 'Where is the meeting point?'
   respuesta: 'Es Fangar winery, Carrer Son Colom 23, Felanitx (Mallorca).'
 - pregunta: 'What is included?'

@@ -18,7 +18,8 @@ idiomas:
 proveedor: bokun
 bokunProductId: 1280846
 urlReserva: ''
-cancelacionGratuita: false
+cancelacionGratuita: true
+horasCancelacion: 24
 highlights:
 - Guided tour of an organic Mallorcan winery
 - Seated tasting of 5 premium wines
@@ -39,7 +40,7 @@ detallesPracticos:
   ticketMovil: true
   confirmacionInmediata: true
   accesibleSilla: false
-politicaCancelacion: The supplier’s cancellation terms are shown in the booking calendar before you pay.
+politicaCancelacion: "Free cancellation up to 24 hours before the start, with a full refund. No refund after that."
 informacionImportante:
   aTenerEnCuenta:
   - Price per person
@@ -49,7 +50,7 @@ preguntasFrecuentes:
 - pregunta: Where is the winery?
   respuesta: In Felanitx, in central-eastern Mallorca, about 50 minutes' drive from Palma.
 - pregunta: Can I cancel?
-  respuesta: The terms are shown in the calendar before you pay.
+  respuesta: "Yes, free of charge up to 24 hours before, with a full refund. No refund after that."
 - pregunta: 'Where is the meeting point?'
   respuesta: 'Es Fangar winery, Carrer Son Colom 23, Felanitx (Mallorca).'
 - pregunta: 'What is included?'

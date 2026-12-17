@@ -18,8 +18,7 @@ idiomas:
 proveedor: bokun
 bokunProductId: 861843
 urlReserva: ''
-cancelacionGratuita: true
-horasCancelacion: 24
+cancelacionGratuita: false
 highlights:
 - "Boat just for your group, with skipper"
 - "Departs from Cala Jondal (Tropicana Eivissa)"
@@ -52,14 +51,14 @@ informacionImportante:
   - "Dates shown in the booking calendar (we found departures in May, July and September)"
   - "Season from May to September"
 accesibilidad: "If you need special accessibility, write to us before booking and we will check with the operator."
-politicaCancelacion: "Free cancellation with a full refund if you cancel more than 24 hours in advance. No refund within 24 hours of the start."
+politicaCancelacion: "Free cancellation up to 60 days before departure; no refund after that."
 preguntasFrecuentes:
 - pregunta: "How much does it cost?"
   respuesta: "It is a price per group: €950 for 2, €950 for 4 and €950 for 6."
 - pregunta: "Where does it start?"
   respuesta: "The starting point is: Tropicana Eivissa Cala Jondal, s/n Cala Jundal, PM Sant Josep de sa Talaia."
 - pregunta: "Can I cancel?"
-  respuesta: "Yes, free of charge up to 24 hours before."
+  respuesta: "Free up to 60 days before; no refund after that."
 opinionEditorial: "3 hours and 30 minutes, with a guide and transport just for your group and without sharing with other travellers.\n\nFrom €950 for 2 people. It is a product we have just added and it has no published reviews yet."
 atraccionesRelacionadas:
 - barco
@@ -128,4 +127,4 @@ The Nomad Sailing Trips Crew eagerly awaits your company on board!
 
 - Duration: **3 hours and 30 minutes**.
 - Price per group: €950 for 2, €950 for 4 and €950 for 6.
-- Cancellation: free up to 24 hours before.
+- Cancellation: free up to 60 days before departure; no refund after that.

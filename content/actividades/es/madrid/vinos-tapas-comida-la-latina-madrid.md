@@ -17,7 +17,7 @@ bokunProductId: 77414
 bokunPedirPersonas: true
 urlReserva: ''
 cancelacionGratuita: true
-horasCancelacion: 24
+horasCancelacion: 48
 highlights:
 - Tres tabernas familiares del Madrid antiguo y La Latina
 - 'Cata de vinos: Rioja, Ribera del Duero y Rías Baixas'
@@ -44,10 +44,10 @@ detallesPracticos:
   confirmacionInmediata: true
   accesibleSilla: true
   edadMinima: 0
-politicaCancelacion: Cancelación gratuita hasta 24 horas antes del inicio, con reembolso completo.
+politicaCancelacion: "Cancelación gratuita hasta 48 horas antes del inicio, con reembolso completo. Después no hay reembolso."
 preguntasFrecuentes:
 - pregunta: '¿Cuál es la política de cancelación?'
-  respuesta: 'Cancelación gratuita hasta 24 horas antes del inicio, con reembolso completo.'
+  respuesta: "Cancelación gratuita hasta 48 horas antes del inicio, con reembolso completo. Después no hay reembolso."
 - pregunta: '¿Dónde es el punto de encuentro?'
   respuesta: 'Estatua central de la Plaza de Isabel II (Ópera), Madrid.'
 - pregunta: '¿Qué incluye?'

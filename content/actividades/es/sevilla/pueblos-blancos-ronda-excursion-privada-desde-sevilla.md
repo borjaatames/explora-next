@@ -19,7 +19,7 @@ proveedor: bokun
 bokunProductId: 933448
 urlReserva: ''
 cancelacionGratuita: true
-horasCancelacion: 24
+horasCancelacion: 72
 minimoPersonas: 2
 highlights:
 - Excursión privada de 9 horas solo para tu grupo
@@ -52,7 +52,7 @@ detallesPracticos:
   ticketMovil: true
   confirmacionInmediata: true
   accesibleSilla: false
-politicaCancelacion: Cancelación gratuita hasta 24 horas antes del inicio, con reembolso completo.
+politicaCancelacion: "Cancelación gratuita hasta 72 horas antes del inicio, con reembolso completo. Después no hay reembolso."
 opinionEditorial: 'La ruta de los Pueblos Blancos se disfruta mucho más en coche propio que en autobús: paras donde quieres y no vas pendiente del grupo. Esta versión privada cuesta bastante más que un tour en grupo, pero para 3 a 6 personas compensa por la flexibilidad. Pide al reservar si queréis cambiar algún pueblo.'
 preguntasFrecuentes:
 - pregunta: ¿Cuánto cuesta para dos personas?
@@ -66,7 +66,7 @@ preguntasFrecuentes:
 - pregunta: ¿En qué idiomas se hace?
   respuesta: En español, inglés y alemán.
 - pregunta: ¿Puedo cancelar?
-  respuesta: Sí. La cancelación es gratuita hasta 24 horas antes del inicio, con reembolso completo.
+  respuesta: "Sí, gratis hasta 72 horas antes, con reembolso completo. Después no hay reembolso."
 atraccionesRelacionadas:
 - ronda-pueblos-blancos
 - excursiones

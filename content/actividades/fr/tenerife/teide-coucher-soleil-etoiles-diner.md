@@ -21,7 +21,8 @@ idiomas:
 proveedor: bokun
 bokunProductId: 698893
 urlReserva: ''
-cancelacionGratuita: false
+cancelacionGratuita: true
+horasCancelacion: 24
 highlights:
 - 'Coucher de soleil au-dessus de la mer de nuages dans le parc national du Teide'
 - 'Observation au télescope : Lune, planètes, nébuleuses et amas d’étoiles'
@@ -63,8 +64,8 @@ informacionImportante:
   - 'Excursions du mardi au dimanche ; l’heure de prise en charge change selon la saison'
   - 'Le lieu d’observation est choisi le jour même selon la météo et le ciel'
 accesibilidad: 'Non accessible en fauteuil roulant.'
-politicaCancelacion: 'Non remboursable : une fois réservée, l’excursion ne peut être ni annulée ni modifiée.'
-opinionEditorial: 'Le Teide est l’un des meilleurs endroits d’Europe pour observer le ciel, et cette excursion associe le coucher de soleil sur la mer de nuages à de vrais télescopes. Avec le dîner, la soirée est longue (6 h 30) mais vous n’avez pas à chercher de restaurant. C’est non remboursable : réservez quand vos dates sont sûres, et prévoyez de vrais vêtements chauds.'
+politicaCancelacion: "Annulation gratuite jusqu’à 24 heures avant le début, avec remboursement intégral. Aucun remboursement ensuite."
+opinionEditorial: 'Le Teide est l’un des meilleurs endroits d’Europe pour observer le ciel, et cette excursion associe le coucher de soleil sur la mer de nuages à de vrais télescopes. Avec le dîner, la soirée est longue (6 h 30) mais vous n’avez pas à chercher de restaurant. Prévoyez de vrais vêtements chauds.'
 preguntasFrecuentes:
 - pregunta: 'Combien ça coûte ?'
   respuesta: 'Par adulte, 85 € avec transfert et dîner et 70 € avec transfert sans dîner. En voiture personnelle, à partir de 40 €. Le prix exact s’affiche dans le calendrier quand vous choisissez la date et l’option.'
@@ -75,7 +76,7 @@ preguntasFrecuentes:
 - pregunta: 'Que voit-on au télescope ?'
   respuesta: 'La Lune quand elle est visible, des planètes selon la saison, des nébuleuses, des amas et des étoiles doubles, et la galaxie d’Andromède ou la Voie lactée quand les conditions le permettent.'
 - pregunta: 'Puis-je annuler ?'
-  respuesta: 'Non. La réservation n’est pas remboursable.'
+  respuesta: "Oui, gratuitement jusqu’à 24 heures avant, avec remboursement intégral. Aucun remboursement ensuite."
 guiasRelacionadas:
 - ascension-du-teide
 - que-voir-a-tenerife
@@ -122,7 +123,7 @@ Quatre options :
 - **Avec transfert, sans dîner (6 h 30) :** 70 € par adulte.
 - **En voiture personnelle, avec ou sans dîner (3-4 h) :** à partir de 40 € par adulte ; rendez-vous dans le parc.
 
-Prise en charge à **Costa Adeje, Playa de las Américas et Los Cristianos** ; l’heure exacte arrive le matin même. Départs **du mardi au dimanche**. Prévoyez des **vêtements chauds**. La réservation n’est **pas remboursable**.
+Prise en charge à **Costa Adeje, Playa de las Américas et Los Cristianos** ; l’heure exacte arrive le matin même. Départs **du mardi au dimanche**. Prévoyez des **vêtements chauds**. L’annulation est **gratuite jusqu’à 24 heures avant**.
 
 ## Pour qui
 

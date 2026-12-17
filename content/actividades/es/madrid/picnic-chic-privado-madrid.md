@@ -17,7 +17,7 @@ proveedor: bokun
 bokunProductId: 1183282
 urlReserva: ''
 cancelacionGratuita: true
-horasCancelacion: 12
+horasCancelacion: 24
 highlights:
 - Picnic gourmet privado de 2 horas en un rincón discreto de Madrid
 - Selección de Jamón Reserva Serrano, quesos artesanales y delicias españolas
@@ -38,15 +38,15 @@ informacionImportante:
   - Accesible con cochecito de bebé; se admiten animales de servicio
   - Sillas infantiles disponibles bajo petición previa
   - Ubicación bien comunicada por transporte público
-  - Cancelación gratuita hasta 12 horas antes (no 24, a diferencia de otras experiencias)
+  - Cancelación gratuita hasta 24 horas antes
 detallesPracticos:
   ticketMovil: true
   confirmacionInmediata: true
   edadMinima: 3
-politicaCancelacion: Cancelación gratuita hasta 12 horas antes del inicio, con reembolso completo (cargo del 100% si se cancela con menos antelación).
+politicaCancelacion: "Cancelación gratuita hasta 24 horas antes del inicio, con reembolso completo. Después no hay reembolso."
 preguntasFrecuentes:
 - pregunta: '¿Cuál es la política de cancelación?'
-  respuesta: 'Cancelación gratuita hasta 12 horas antes del inicio, con reembolso completo (cargo del 100% si se cancela con menos antelación).'
+  respuesta: "Cancelación gratuita hasta 24 horas antes del inicio, con reembolso completo. Después no hay reembolso."
 - pregunta: '¿Dónde es el punto de encuentro?'
   respuesta: 'Ubicación secreta y discreta en Madrid, revelada al confirmar la reserva; si el guía no te localiza al llegar, te llamará al teléfono facilitado.'
 - pregunta: '¿Qué incluye?'
@@ -95,7 +95,7 @@ Un picnic gourmet **totalmente privado** de 2 horas, montado en un rincón discr
 
 ## Cómo funciona
 
-La logística es de cinco estrellas: **tu único trabajo es llegar**. El equipo busca la ubicación, la monta antes de que llegues y la recoge todo al terminar, sin que tengas que ocuparte de nada. La ubicación es **secreta hasta el día de la reserva**, y si el guía no te localiza al llegar, te llama al teléfono que hayas facilitado. Ten en cuenta que la **cancelación gratuita es hasta 12 horas antes**, no 24 como en otras experiencias, y que el menú **no está pensado para intolerancias alimenticias severas**.
+La logística es de cinco estrellas: **tu único trabajo es llegar**. El equipo busca la ubicación, la monta antes de que llegues y la recoge todo al terminar, sin que tengas que ocuparte de nada. La ubicación es **secreta hasta el día de la reserva**, y si el guía no te localiza al llegar, te llama al teléfono que hayas facilitado. Ten en cuenta que la **cancelación gratuita es hasta 24 horas antes** y que el menú **no está pensado para intolerancias alimenticias severas**.
 
 ## A quién se lo recomiendo
 

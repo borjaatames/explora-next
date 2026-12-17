@@ -18,7 +18,8 @@ idiomas:
 proveedor: bokun
 bokunProductId: 1280888
 urlReserva: ''
-cancelacionGratuita: false
+cancelacionGratuita: true
+horasCancelacion: 24
 highlights:
 - Più annate dello stesso vino una accanto all’altra
 - 'A scelta: Reserva (5 annate) o Gran Reserva (4 annate)'
@@ -37,7 +38,7 @@ detallesPracticos:
   ticketMovil: true
   confirmacionInmediata: true
   accesibleSilla: false
-politicaCancelacion: Le condizioni di cancellazione del fornitore sono indicate nel calendario prima del pagamento.
+politicaCancelacion: "Cancellazione gratuita fino a 24 ore prima dell’inizio, con rimborso completo. Dopo non è previsto alcun rimborso."
 informacionImportante:
   aTenerEnCuenta:
   - Prezzo a persona
@@ -47,7 +48,7 @@ preguntasFrecuentes:
 - pregunta: Cos’è una degustazione verticale?
   respuesta: Si assaggiano più annate dello stesso vino per vedere come cambia di anno in anno.
 - pregunta: Posso cancellare?
-  respuesta: Le condizioni sono indicate nel calendario prima del pagamento.
+  respuesta: "Sì, gratis fino a 24 ore prima, con rimborso completo. Dopo non è previsto alcun rimborso."
 - pregunta: 'Dov''è il punto d''incontro?'
   respuesta: 'Cantina Es Fangar, Carrer Son Colom 23, Felanitx (Maiorca).'
 - pregunta: 'Cosa è incluso?'

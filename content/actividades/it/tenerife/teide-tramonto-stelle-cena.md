@@ -21,7 +21,8 @@ idiomas:
 proveedor: bokun
 bokunProductId: 698893
 urlReserva: ''
-cancelacionGratuita: false
+cancelacionGratuita: true
+horasCancelacion: 24
 highlights:
 - 'Tramonto sopra il mare di nuvole nel Parco Nazionale del Teide'
 - 'Osservazione al telescopio: Luna, pianeti, nebulose e ammassi stellari'
@@ -63,8 +64,8 @@ informacionImportante:
   - 'Escursioni da martedì a domenica; l’orario di prelievo cambia con la stagione'
   - 'Il punto di osservazione si sceglie il giorno stesso in base al meteo e al cielo'
 accesibilidad: 'Non accessibile in sedia a rotelle.'
-politicaCancelacion: 'Non rimborsabile: una volta prenotata, l’escursione non si può cancellare né modificare.'
-opinionEditorial: 'Il Teide è uno dei posti migliori d’Europa per guardare le stelle, e questa escursione unisce il tramonto sopra il mare di nuvole a veri telescopi. Con la cena la serata è lunga (6 ore e mezza), ma non devi cercare un ristorante. Non è rimborsabile: prenota quando le date sono sicure e porta vestiti davvero caldi.'
+politicaCancelacion: "Cancellazione gratuita fino a 24 ore prima dell’inizio, con rimborso completo. Dopo non è previsto alcun rimborso."
+opinionEditorial: 'Il Teide è uno dei posti migliori d’Europa per guardare le stelle, e questa escursione unisce il tramonto sopra il mare di nuvole a veri telescopi. Con la cena la serata è lunga (6 ore e mezza), ma non devi cercare un ristorante. Porta vestiti davvero caldi.'
 preguntasFrecuentes:
 - pregunta: 'Quanto costa?'
   respuesta: 'Per adulto, 85 € con trasferimento e cena e 70 € con trasferimento senza cena. Con l’auto propria, da 40 €. Il prezzo esatto appare nel calendario quando scegli data e opzione.'
@@ -75,7 +76,7 @@ preguntasFrecuentes:
 - pregunta: 'Cosa si vede al telescopio?'
   respuesta: 'La Luna quando è visibile, pianeti a seconda della stagione, nebulose, ammassi e stelle doppie, e la galassia di Andromeda o la Via Lattea quando le condizioni lo permettono.'
 - pregunta: 'Posso cancellare?'
-  respuesta: 'No. La prenotazione non è rimborsabile.'
+  respuesta: "Sì, gratis fino a 24 ore prima, con rimborso completo. Dopo non è previsto alcun rimborso."
 guiasRelacionadas:
 - salire-sul-teide
 - cosa-vedere-a-tenerife
@@ -122,7 +123,7 @@ Ci sono quattro opzioni:
 - **Con trasferimento, senza cena (6 h 30):** 70 € per adulto.
 - **Con auto propria, con o senza cena (3-4 h):** da 40 € per adulto; appuntamento nel parco.
 
-Il prelievo è a **Costa Adeje, Playa de las Américas e Los Cristianos**; l’orario esatto arriva la mattina stessa. Escursioni **da martedì a domenica**. Porta **vestiti caldi**. La prenotazione **non è rimborsabile**.
+Il prelievo è a **Costa Adeje, Playa de las Américas e Los Cristianos**; l’orario esatto arriva la mattina stessa. Escursioni **da martedì a domenica**. Porta **vestiti caldi**. La cancellazione è **gratuita fino a 24 ore prima**.
 
 ## A chi lo consiglio
 

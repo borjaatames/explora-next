@@ -21,7 +21,8 @@ idiomas:
 proveedor: bokun
 bokunProductId: 698893
 urlReserva: ''
-cancelacionGratuita: false
+cancelacionGratuita: true
+horasCancelacion: 24
 highlights:
 - 'Sonnenuntergang über dem Wolkenmeer im Teide-Nationalpark'
 - 'Sternbeobachtung mit professionellen Teleskopen: Mond, Planeten, Nebel und Sternhaufen'
@@ -63,8 +64,8 @@ informacionImportante:
   - 'Touren von Dienstag bis Sonntag; die Abholzeit hängt von der Jahreszeit ab'
   - 'Der Beobachtungsort wird am Tag je nach Wetter und Himmel gewählt'
 accesibilidad: 'Nicht rollstuhlgerecht.'
-politicaCancelacion: 'Nicht erstattbar: Nach der Buchung kann nicht storniert oder geändert werden.'
-opinionEditorial: 'Der Teide gehört zu den besten Orten Europas für den Sternenhimmel, und diese Tour verbindet den Sonnenuntergang über dem Wolkenmeer mit echten Teleskopen. Mit Abendessen wird es ein langer Abend (6,5 Stunden), dafür musst du kein Restaurant suchen. Die Buchung ist nicht erstattbar: Buche erst, wenn dein Termin feststeht, und nimm wirklich warme Kleidung mit.'
+politicaCancelacion: "Kostenlose Stornierung bis 24 Stunden vor Beginn, mit voller Rückerstattung. Danach keine Erstattung."
+opinionEditorial: 'Der Teide gehört zu den besten Orten Europas für den Sternenhimmel, und diese Tour verbindet den Sonnenuntergang über dem Wolkenmeer mit echten Teleskopen. Mit Abendessen wird es ein langer Abend (6,5 Stunden), dafür musst du kein Restaurant suchen. Nimm wirklich warme Kleidung mit.'
 preguntasFrecuentes:
 - pregunta: 'Was kostet die Tour?'
   respuesta: 'Pro Erwachsenem 85 € mit Abholung und Abendessen und 70 € mit Abholung ohne Abendessen. Mit eigenem Auto ab 40 €. Den genauen Preis siehst du im Kalender, wenn du Datum und Option wählst.'
@@ -75,7 +76,7 @@ preguntasFrecuentes:
 - pregunta: 'Was sieht man durch die Teleskope?'
   respuesta: 'Den Mond, wenn er sichtbar ist, Planeten je nach Jahreszeit, Nebel, Sternhaufen und Doppelsterne, bei guten Bedingungen auch die Andromeda-Galaxie oder die Milchstraße.'
 - pregunta: 'Kann ich stornieren?'
-  respuesta: 'Nein. Die Buchung ist nicht erstattbar.'
+  respuesta: "Ja, kostenlos bis 24 Stunden vorher, mit voller Rückerstattung. Danach keine Erstattung."
 guiasRelacionadas:
 - teide-besteigen
 - was-sehen-auf-teneriffa
@@ -120,7 +121,7 @@ Es gibt vier Optionen:
 - **Mit Abholung, ohne Abendessen (6,5 Std.):** 70 € pro Erwachsenem.
 - **Mit eigenem Auto, mit oder ohne Abendessen (3-4 Std.):** ab 40 € pro Erwachsenem; Treffpunkt im Park.
 
-Abgeholt wirst du in **Costa Adeje, Playa de las Américas und Los Cristianos**; die genaue Uhrzeit kommt am Morgen der Tour. Touren gibt es **von Dienstag bis Sonntag**. Nimm **warme Kleidung** mit. Die Buchung ist **nicht erstattbar**.
+Abgeholt wirst du in **Costa Adeje, Playa de las Américas und Los Cristianos**; die genaue Uhrzeit kommt am Morgen der Tour. Touren gibt es **von Dienstag bis Sonntag**. Nimm **warme Kleidung** mit. Die Stornierung ist **bis 24 Stunden vorher kostenlos**.
 
 ## Für wen ich es empfehle
 

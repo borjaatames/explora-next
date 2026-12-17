@@ -19,7 +19,7 @@ proveedor: bokun
 bokunProductId: 816157
 urlReserva: ''
 cancelacionGratuita: true
-horasCancelacion: 48
+horasCancelacion: 144
 highlights:
 - "Private transport from Madrid"
 - "Breakfasts, lunches and dinners included"
@@ -46,14 +46,14 @@ informacionImportante:
   - "The price is per group, not per person: €3,100 for 2, €6,200 for 4 and €9,300 for 6"
   - "Price per person: €1,550"
 accesibilidad: "If you need special accessibility, write to us before booking and we will check with the operator."
-politicaCancelacion: "Free cancellation with a full refund if you cancel more than 48 hours in advance. No refund within 48 hours of the start."
+politicaCancelacion: "Free cancellation with a full refund up to 6 days before the start. Between 6 days and 48 hours before, 50% is refunded. No refund within 48 hours of the start."
 preguntasFrecuentes:
 - pregunta: "How much does it cost?"
   respuesta: "It is a price per group: €3,100 for 2, €6,200 for 4 and €9,300 for 6."
 - pregunta: "Where does it start?"
   respuesta: "Give your accommodation when booking and the operator will pick you up there."
 - pregunta: "Can I cancel?"
-  respuesta: "Yes, free of charge up to 48 hours before."
+  respuesta: "Yes. Free up to 6 days before the start; between 6 days and 48 hours before, 50% is refunded; no refund within 48 hours of the start."
 opinionEditorial: "5 days, with a guide and transport just for your group and without sharing with other travellers.\n\nFrom €3,100 for 2 people. It is a product we have just added and it has no published reviews yet."
 atraccionesRelacionadas:
 - asturias
@@ -161,4 +161,4 @@ Come and discover Asturias in a way that few have the opportunity to experience.
 
 - Duration: **5 days**.
 - Price per group: €3,100 for 2, €6,200 for 4 and €9,300 for 6.
-- Cancellation: free up to 48 hours before.
+- Cancellation: free up to 6 days before; 50% up to 48 hours before.

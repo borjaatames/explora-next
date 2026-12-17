@@ -18,7 +18,8 @@ idiomas:
 proveedor: bokun
 bokunProductId: 1280908
 urlReserva: ''
-cancelacionGratuita: false
+cancelacionGratuita: true
+horasCancelacion: 24
 highlights:
 - La visita más completa de la bodega, sin prisas
 - Cata sentada de 6 vinos de toda la gama
@@ -39,7 +40,7 @@ detallesPracticos:
   ticketMovil: true
   confirmacionInmediata: true
   accesibleSilla: false
-politicaCancelacion: Las condiciones de cancelación del proveedor se muestran en el calendario antes de pagar.
+politicaCancelacion: "Cancelación gratuita hasta 24 horas antes del inicio, con reembolso completo. Después no hay reembolso."
 informacionImportante:
   aTenerEnCuenta:
   - Precio por persona
@@ -49,7 +50,7 @@ preguntasFrecuentes:
 - pregunta: ¿Qué diferencia hay con la cata de 5 vinos?
   respuesta: Esta recorre toda la gama de la bodega y la visita es más larga; la de 5 se centra en los vinos premium.
 - pregunta: ¿Se puede cancelar?
-  respuesta: Las condiciones se muestran en el calendario antes de pagar.
+  respuesta: "Sí, gratis hasta 24 horas antes, con reembolso completo. Después no hay reembolso."
 - pregunta: '¿Dónde es el punto de encuentro?'
   respuesta: 'Bodega Es Fangar, carrer Son Colom 23, Felanitx (Mallorca).'
 - pregunta: '¿Qué incluye?'

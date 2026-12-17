@@ -17,7 +17,7 @@ proveedor: bokun
 bokunProductId: 1183282
 urlReserva: ''
 cancelacionGratuita: true
-horasCancelacion: 12
+horasCancelacion: 24
 highlights:
 - 2-hour private gourmet picnic at a discreet Madrid spot
 - Curated selection of Reserva Serrano ham, artisan cheeses and Spanish delicacies
@@ -38,15 +38,15 @@ informacionImportante:
   - Stroller accessible; service animals are welcome
   - Child seats available on request
   - Location well served by public transport
-  - Free cancellation up to 12 hours before, not 24 as with other experiences
+  - Free cancellation up to 24 hours before
 detallesPracticos:
   ticketMovil: true
   confirmacionInmediata: true
   edadMinima: 3
-politicaCancelacion: Free cancellation up to 12 hours before the start, with a full refund (100% charge if cancelled with less notice).
+politicaCancelacion: "Free cancellation up to 24 hours before the start, with a full refund. No refund after that."
 preguntasFrecuentes:
 - pregunta: 'What is the cancellation policy?'
-  respuesta: 'Free cancellation up to 12 hours before the start, with a full refund (100% charge if cancelled with less notice).'
+  respuesta: "Free cancellation up to 24 hours before the start, with a full refund. No refund after that."
 - pregunta: 'Where is the meeting point?'
   respuesta: 'A discreet, secret location in Madrid, revealed once your booking is confirmed; if the host can''t find you on arrival, they''ll call the phone number you provide.'
 - pregunta: 'What is included?'
@@ -94,7 +94,7 @@ A **fully private** gourmet picnic lasting 2 hours, set up at a discreet spot in
 
 ## How it works
 
-The logistics are five-star: **all you have to do is show up**. The team scouts the location, sets everything up before you arrive, and clears it all away when you're done, so you don't have to lift a finger. The location stays **secret until your booking is confirmed**, and if the host can't find you on arrival, they'll call the phone number you provided. Keep in mind that **free cancellation runs up to 12 hours before**, not 24 as with other experiences, and the menu **isn't designed for severe food intolerances**.
+The logistics are five-star: **all you have to do is show up**. The team scouts the location, sets everything up before you arrive, and clears it all away when you're done, so you don't have to lift a finger. The location stays **secret until your booking is confirmed**, and if the host can't find you on arrival, they'll call the phone number you provided. Keep in mind that **free cancellation runs up to 24 hours before** and the menu **isn't designed for severe food intolerances**.
 
 ## Who I'd recommend it to
 

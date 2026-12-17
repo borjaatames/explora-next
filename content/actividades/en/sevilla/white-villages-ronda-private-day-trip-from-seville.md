@@ -19,7 +19,7 @@ proveedor: bokun
 bokunProductId: 933448
 urlReserva: ''
 cancelacionGratuita: true
-horasCancelacion: 24
+horasCancelacion: 72
 minimoPersonas: 2
 highlights:
 - Private 9-hour trip just for your group
@@ -52,7 +52,7 @@ detallesPracticos:
   ticketMovil: true
   confirmacionInmediata: true
   accesibleSilla: false
-politicaCancelacion: Free cancellation up to 24 hours before the start, with a full refund.
+politicaCancelacion: "Free cancellation up to 72 hours before the start, with a full refund. No refund after that."
 opinionEditorial: 'The White Villages route is far more enjoyable by car than by coach: you stop where you like and aren''t tied to a group. This private version costs a good deal more than a group tour, but for 3 to 6 people the flexibility is worth it. Ask when booking if you''d like to swap any of the villages.'
 preguntasFrecuentes:
 - pregunta: How much does it cost for two people?
@@ -66,7 +66,7 @@ preguntasFrecuentes:
 - pregunta: What languages is it available in?
   respuesta: English, Spanish and German.
 - pregunta: Can I cancel?
-  respuesta: Yes. Cancellation is free up to 24 hours before the start, with a full refund.
+  respuesta: "Yes, free of charge up to 72 hours before, with a full refund. No refund after that."
 atraccionesRelacionadas:
 - ronda-pueblos-blancos
 - excursiones

@@ -18,8 +18,7 @@ idiomas:
 proveedor: bokun
 bokunProductId: 861839
 urlReserva: ''
-cancelacionGratuita: true
-horasCancelacion: 24
+cancelacionGratuita: false
 highlights:
 - "Barco solo para tu grupo, con patrón"
 - "Sale de Cala Jondal (Tropicana Eivissa)"
@@ -52,14 +51,14 @@ informacionImportante:
   - "Fechas disponibles en el calendario de reserva (hemos visto salidas en mayo, julio y septiembre)"
   - "Temporada de mayo a septiembre"
 accesibilidad: "Si necesitas accesibilidad especial, escríbenos antes de reservar y lo consultamos con el operador."
-politicaCancelacion: "Cancelación gratuita con reembolso íntegro si cancelas con más de 24 horas de antelación. Dentro de las 24 horas previas no hay reembolso."
+politicaCancelacion: "Cancelación gratuita hasta 60 días antes de la salida; después no hay reembolso."
 preguntasFrecuentes:
 - pregunta: "¿Cuánto cuesta?"
   respuesta: "Es un precio por grupo: 560 € para 2, 560 € para 4 y 560 € para 6."
 - pregunta: "¿Dónde empieza?"
   respuesta: "El punto de salida es: Tropicana Eivissa Cala Jondal, s/n Cala Jundal, PM Sant Josep de sa Talaia."
 - pregunta: "¿Puedo cancelar?"
-  respuesta: "Sí, gratis hasta 24 horas antes."
+  respuesta: "Gratis hasta 60 días antes; después no hay reembolso."
 opinionEditorial: "3 horas y 30 minutos, con guía y transporte solo para vuestro grupo y sin compartir con otros viajeros.\n\nSale desde 560 € para 2 personas. Es un producto que acabamos de incorporar y aún no tiene opiniones publicadas."
 atraccionesRelacionadas:
 - barco
@@ -118,4 +117,4 @@ Sale del club Tropicana Eivissa, en Cala Jondal (Sant Josep).
 
 - Duración: **3 horas y 30 minutos**.
 - Precio por grupo: 560 € para 2, 560 € para 4 y 560 € para 6.
-- Cancelación: gratis hasta 24 horas antes.
+- Cancelación: gratis hasta 60 días antes de la salida; después no hay reembolso.

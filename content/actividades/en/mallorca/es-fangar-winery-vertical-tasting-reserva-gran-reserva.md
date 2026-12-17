@@ -18,7 +18,8 @@ idiomas:
 proveedor: bokun
 bokunProductId: 1280888
 urlReserva: ''
-cancelacionGratuita: false
+cancelacionGratuita: true
+horasCancelacion: 24
 highlights:
 - Several vintages of the same wine side by side
 - Choose Reserva (5 vintages) or Gran Reserva (4 vintages)
@@ -38,7 +39,7 @@ detallesPracticos:
   ticketMovil: true
   confirmacionInmediata: true
   accesibleSilla: false
-politicaCancelacion: The supplier’s cancellation terms are shown in the booking calendar before you pay.
+politicaCancelacion: "Free cancellation up to 24 hours before the start, with a full refund. No refund after that."
 informacionImportante:
   aTenerEnCuenta:
   - Price per person
@@ -48,7 +49,7 @@ preguntasFrecuentes:
 - pregunta: What is a vertical tasting?
   respuesta: You taste several vintages of the same wine to see how it changes from year to year.
 - pregunta: Can I cancel?
-  respuesta: The terms are shown in the calendar before you pay.
+  respuesta: "Yes, free of charge up to 24 hours before, with a full refund. No refund after that."
 - pregunta: 'Where is the meeting point?'
   respuesta: 'Es Fangar winery, Carrer Son Colom 23, Felanitx (Mallorca).'
 - pregunta: 'What is included?'

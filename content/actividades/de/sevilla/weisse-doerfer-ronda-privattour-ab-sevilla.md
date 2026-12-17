@@ -19,7 +19,7 @@ proveedor: bokun
 bokunProductId: 933448
 urlReserva: ''
 cancelacionGratuita: true
-horasCancelacion: 24
+horasCancelacion: 72
 minimoPersonas: 2
 highlights:
 - Privater Ausflug von 9 Stunden nur für deine Gruppe
@@ -52,7 +52,7 @@ detallesPracticos:
   ticketMovil: true
   confirmacionInmediata: true
   accesibleSilla: false
-politicaCancelacion: Kostenlose Stornierung bis 24 Stunden vor Beginn, mit voller Rückerstattung.
+politicaCancelacion: "Kostenlose Stornierung bis 72 Stunden vor Beginn, mit voller Rückerstattung. Danach keine Erstattung."
 opinionEditorial: 'Die Route der Weißen Dörfer macht mit dem Auto viel mehr Spaß als im Reisebus: Du hältst, wo du willst, und bist an keine Gruppe gebunden. Diese private Variante kostet deutlich mehr als eine Gruppentour, aber für 3 bis 6 Personen lohnt sich die Flexibilität. Frag bei der Buchung, wenn du eines der Dörfer austauschen möchtest.'
 preguntasFrecuentes:
 - pregunta: Was kostet die Tour für zwei Personen?
@@ -66,7 +66,7 @@ preguntasFrecuentes:
 - pregunta: In welchen Sprachen wird die Tour angeboten?
   respuesta: Englisch, Spanisch und Deutsch.
 - pregunta: Kann ich stornieren?
-  respuesta: Ja. Die Stornierung ist bis 24 Stunden vor Beginn kostenlos, mit voller Rückerstattung.
+  respuesta: "Ja, kostenlos bis 72 Stunden vorher, mit voller Rückerstattung. Danach keine Erstattung."
 atraccionesRelacionadas:
 - ronda-pueblos-blancos
 - excursiones
