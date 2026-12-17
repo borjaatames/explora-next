@@ -2,14 +2,14 @@
 titulo: 'Sevilla misteriosa: tour privado de leyendas al atardecer'
 slug: sevilla-misteriosa-tour-privado-atardecer
 ciudad: sevilla
-descripcion: 'Tour privado a pie de 1 h 30 por el centro histórico de Sevilla al atardecer, con guía local solo para tu grupo: leyendas, crímenes y misterios de la ciudad. Precio por grupo: 125 € de 1 a 4 personas.'
+descripcion: 'Tour privado a pie de 1 h 30 por el centro histórico de Sevilla al atardecer, con guía local solo para tu grupo: leyendas, crímenes y misterios de la ciudad. Precio por grupo: 145 € de 1 a 4 personas.'
 slugs:
   es: sevilla-misteriosa-tour-privado-atardecer
   en: mysterious-seville-private-tour-sunset
   it: siviglia-misteriosa-tour-privato-tramonto
 duracion: 1 hora y 30 minutos
 duracionMinutos: 90
-precioDesde: 125
+precioDesde: 145
 moneda: EUR
 idiomas:
 - es
@@ -23,7 +23,7 @@ highlights:
 - Paseo al atardecer por el centro histórico
 - Leyendas, crímenes y misterios de Sevilla
 - Guía local privado, solo para tu grupo, en español o inglés
-- 'Precio por grupo: 125 € de 1 a 4 personas y 175 € de 5 a 10'
+- 'Precio por grupo: 145 € de 1 a 4 personas y 175 € de 5 a 10'
 incluye:
 - Guía local privado (español o inglés; italiano bajo petición)
 - Paseo a pie por el centro histórico
@@ -44,12 +44,12 @@ detallesPracticos:
 informacionImportante:
   aTenerEnCuenta:
   - Es por exteriores, al atardecer
-  - 'Precio por grupo: 125 € hasta 4 personas, 175 € de 5 a 10'
+  - 'Precio por grupo: 145 € hasta 4 personas, 175 € de 5 a 10'
 accesibilidad: Recorrido a pie por calles del centro, algunas empedradas.
 politicaCancelacion: Cancelación gratuita con reembolso íntegro si cancelas con 24 horas de antelación. Dentro de las 24 horas previas no hay reembolso.
 preguntasFrecuentes:
 - pregunta: ¿El precio es por persona o por grupo?
-  respuesta: 'Por grupo: 125 € para 1 a 4 personas y 175 € para 5 a 10.'
+  respuesta: 'Por grupo: 145 € para 1 a 4 personas y 175 € para 5 a 10.'
 - pregunta: ¿Da miedo? ¿Pueden ir niños?
   respuesta: Es un paseo de historias y leyendas, no un pasaje del terror. Los niños pueden ir; tú decides si el tema les encaja.
 - pregunta: ¿A qué hora empieza?
@@ -97,9 +97,9 @@ privada: true
 precioPorGrupo: true
 preciosGrupo:
 - personas: 2
-  total: 125
+  total: 145
 - personas: 4
-  total: 125
+  total: 145
 - personas: 6
   total: 175
 ---
@@ -110,9 +110,9 @@ Quedas con el guía en las **escaleras de las Setas** al caer la tarde y durante
 
 ## Cómo funciona
 
-Es **privado** y el precio es **por grupo**: 125 € de 1 a 4 personas y 175 € de 5 a 10. Es por exteriores, sin entradas.
+Es **privado** y el precio es **por grupo**: 145 € de 1 a 4 personas y 175 € de 5 a 10. Es por exteriores, sin entradas.
 
 ## A quién se lo recomiendo
 
 - A quien ya ha visto los monumentos y quiere otra Sevilla.
-- A parejas, familias y grupos de amigos: para 4 personas sale a unos 31 € por cabeza.
+- A parejas, familias y grupos de amigos: para 4 personas sale a unos 36 € por cabeza.

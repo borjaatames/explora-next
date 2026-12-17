@@ -138,7 +138,7 @@ Se non sciate, l'**Alpujarra** in inverno, con i camini accesi e la neve sulle c
 
 ## Flamenco al Sacromonte
 
-Le grotte del Sacromonte sono il programma serale per eccellenza. La **Cueva La Rocío** ha uno spettacolo di un'ora e mezza da 35 €; a dicembre conviene prenotare, e porta un cappotto per la salita e il ritorno.
+Le grotte del Sacromonte sono il programma serale per eccellenza. La **Cueva La Rocío** ha uno spettacolo di un'ora e mezza da 38 €; a dicembre conviene prenotare, e porta un cappotto per la salita e il ritorno.
 
 [actividad: flamenco-cueva-la-rocio-sacromonte]
 

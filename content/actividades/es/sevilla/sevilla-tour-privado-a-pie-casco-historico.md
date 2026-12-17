@@ -2,14 +2,14 @@
 titulo: 'Sevilla: tour privado a pie por el casco histórico'
 slug: sevilla-tour-privado-a-pie-casco-historico
 ciudad: sevilla
-descripcion: 'Tour privado a pie de 2 horas y media por el casco histórico de Sevilla con guía local solo para tu grupo: la Catedral y el Alcázar por fuera, rincones escondidos y leyendas. Precio por grupo: 160 € de 1 a 4 personas.'
+descripcion: 'Tour privado a pie de 2 horas y media por el casco histórico de Sevilla con guía local solo para tu grupo: la Catedral y el Alcázar por fuera, rincones escondidos y leyendas. Precio por grupo: 180 € de 1 a 4 personas.'
 slugs:
   es: sevilla-tour-privado-a-pie-casco-historico
   en: seville-private-walking-tour-old-town
   it: siviglia-tour-privato-a-piedi-centro-storico
 duracion: 2 horas y 30 minutos
 duracionMinutos: 150
-precioDesde: 160
+precioDesde: 180
 moneda: EUR
 idiomas:
 - es
@@ -25,7 +25,7 @@ highlights:
 - Catedral y Real Alcázar por fuera, y rincones escondidos
 - De la Sevilla fenicia y romana a la andalusí
 - Ritmo y temas adaptados a lo que te interesa
-- 'Precio por grupo: 160 € de 1 a 4 personas'
+- 'Precio por grupo: 180 € de 1 a 4 personas'
 incluye:
 - Tour privado a pie con guía local
 noIncluye:
@@ -46,10 +46,10 @@ detallesPracticos:
   confirmacionInmediata: true
   accesibleSilla: false
 politicaCancelacion: Cancelación gratuita hasta 24 horas antes del inicio, con reembolso completo.
-opinionEditorial: A 160 € para hasta 4 personas, es de los tours privados más asequibles de Sevilla. Va por fuera de los monumentos, así que combínalo con la entrada al Alcázar o la Catedral.
+opinionEditorial: A 180 € para hasta 4 personas, es de los tours privados más asequibles de Sevilla. Va por fuera de los monumentos, así que combínalo con la entrada al Alcázar o la Catedral.
 preguntasFrecuentes:
 - pregunta: ¿El precio es por persona o por grupo?
-  respuesta: 'Por grupo: 160 € de 1 a 4 personas.'
+  respuesta: 'Por grupo: 180 € de 1 a 4 personas.'
 - pregunta: ¿Se entra en la Catedral o el Alcázar?
   respuesta: No, se ven por fuera. Es un paseo por el casco histórico.
 - pregunta: ¿Dónde empieza?
@@ -89,9 +89,9 @@ privada: true
 precioPorGrupo: true
 preciosGrupo:
 - personas: 2
-  total: 160
+  total: 180
 - personas: 4
-  total: 160
+  total: 180
 ---
 
 ## Cómo es el tour
@@ -100,9 +100,9 @@ Quedas con el guía en la **Plaza de San Francisco** o donde le digas y durante 
 
 ## Cómo funciona
 
-Es **privado** y el precio es **por grupo**: 160 € de 1 a 4 personas. No incluye entradas.
+Es **privado** y el precio es **por grupo**: 180 € de 1 a 4 personas. No incluye entradas.
 
 ## A quién se lo recomiendo
 
 - A quien llega a Sevilla y quiere situarse el primer día.
-- A familias y grupos de hasta 4: sale a 40 € por cabeza.
+- A familias y grupos de hasta 4: sale a 45 € por cabeza.

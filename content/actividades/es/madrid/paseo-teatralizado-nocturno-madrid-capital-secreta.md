@@ -8,7 +8,7 @@ slugs:
   en: madrid-theatrical-night-walk-capital-secreta
 duracion: 1 hora
 duracionMinutos: 60
-precioDesde: 28
+precioDesde: 35
 moneda: EUR
 idiomas:
 - es
@@ -52,7 +52,7 @@ preguntasFrecuentes:
   respuesta: 'No. Es una reserva no reembolsable: si cancelas o no vas, no se devuelve el importe.'
 - pregunta: ¿Dónde empieza?
   respuesta: En el centro de Madrid. El punto exacto te llega con la confirmación de la reserva.
-opinionEditorial: 'Es un plan corto y distinto para una noche en Madrid: una hora de paseo por el centro con capa de época y audioguía, escuchando historias y leyendas de la ciudad contadas como una pequeña obra. A 28 € por persona, encaja bien como primer plan antes de cenar.
+opinionEditorial: 'Es un plan corto y distinto para una noche en Madrid: una hora de paseo por el centro con capa de época y audioguía, escuchando historias y leyendas de la ciudad contadas como una pequeña obra. A 35 € por persona, encaja bien como primer plan antes de cenar.
 
 
   Dos cosas antes de reservar: no se puede cancelar con reembolso y el punto de encuentro te lo dan al confirmar. Si tus planes de viaje no están cerrados, espera a tenerlos claros.'

@@ -8,7 +8,7 @@ slugs:
   es: barcelona-un-dia-sagrada-familia-park-guell
 duracion: 7 hours
 duracionMinutos: 420
-precioDesde: 129
+precioDesde: 109
 moneda: EUR
 idiomas:
 - es

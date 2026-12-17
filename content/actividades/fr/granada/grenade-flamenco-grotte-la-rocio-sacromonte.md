@@ -2,7 +2,7 @@
 titulo: Flamenco dans la grotte La Rocío du Sacromonte
 slug: grenade-flamenco-grotte-la-rocio-sacromonte
 ciudad: granada
-descripcion: Spectacle de flamenco d'une heure et demie dans la grotte La Rocío, une grotte du Sacromonte de Grenade, avec une boisson incluse. Un flamenco pur et authentique, à partir de 35 € par personne.
+descripcion: Spectacle de flamenco d'une heure et demie dans la grotte La Rocío, une grotte du Sacromonte de Grenade, avec une boisson incluse. Un flamenco pur et authentique, à partir de 38 € par personne.
 slugs:
   es: flamenco-cueva-la-rocio-sacromonte
   en: flamenco-show-cueva-la-rocio-sacromonte
@@ -12,7 +12,7 @@ slugs:
   pt: flamenco-gruta-la-rocio-sacromonte-granada
 duracion: 1 heure 30 minutes
 duracionMinutos: 90
-precioDesde: 35
+precioDesde: 38
 moneda: EUR
 idiomas:
 - es
@@ -26,7 +26,7 @@ highlights:
 - Du flamenco dans une grotte du Sacromonte, berceau de la zambra de Grenade
 - Spectacle d'une heure et demie, de flamenco pur et authentique
 - Une boisson incluse
-- À partir de 35 € par personne, sans minimum de participants
+- À partir de 38 € par personne, sans minimum de participants
 incluye:
 - Spectacle de flamenco
 - Une boisson
@@ -51,10 +51,10 @@ detallesPracticos:
   accesibleSilla: false
   edadMinima: 10
 politicaCancelacion: Annulation gratuite jusqu'à 24 heures avant le début, avec remboursement intégral.
-opinionEditorial: 'Voir du flamenco dans une grotte du Sacromonte fait partie des choses à faire à Grenade : l''espace est petit, blanchi à la chaux, et les artistes sont à deux mètres de vous. La Rocío est l''une des grottes classiques du Camino del Sacromonte et, à 35 € avec boisson, son prix est raisonnable. Venez après avoir dîné ou réservez une table avant, car le dîner n''est pas compris.'
+opinionEditorial: 'Voir du flamenco dans une grotte du Sacromonte fait partie des choses à faire à Grenade : l''espace est petit, blanchi à la chaux, et les artistes sont à deux mètres de vous. La Rocío est l''une des grottes classiques du Camino del Sacromonte et, à 38 € avec boisson, son prix est raisonnable. Venez après avoir dîné ou réservez une table avant, car le dîner n''est pas compris.'
 preguntasFrecuentes:
 - pregunta: Combien ça coûte ?
-  respuesta: 35 € par personne, avec une boisson incluse. Réservation possible dès 1 personne.
+  respuesta: 38 € par personne, avec une boisson incluse. Réservation possible dès 1 personne.
 - pregunta: Où a lieu le spectacle ?
   respuesta: Dans la grotte La Rocío, Camino del Sacromonte 70, dans le quartier du Sacromonte à Grenade.
 - pregunta: Le dîner est-il inclus ?
@@ -101,7 +101,7 @@ Un **spectacle de flamenco d'une heure et demie** dans la **grotte La Rocío**, 
 
 ## Comment ça se passe
 
-Vous vous rendez par vos propres moyens à la grotte, au **Camino del Sacromonte 70**. Le prix, **35 € par personne**, comprend **une boisson**. Le dîner n'est pas inclus : le prestataire recommande de venir après avoir dîné, mais vous pouvez lui demander une table avant le spectacle. Les transferts ne sont pas compris non plus.
+Vous vous rendez par vos propres moyens à la grotte, au **Camino del Sacromonte 70**. Le prix, **38 € par personne**, comprend **une boisson**. Le dîner n'est pas inclus : le prestataire recommande de venir après avoir dîné, mais vous pouvez lui demander une table avant le spectacle. Les transferts ne sont pas compris non plus.
 
 ## Pour qui je le recommande
 

@@ -9,7 +9,7 @@ slugs:
   fr: jerez-visite-privee-a-pied-alcazar-cathedrale
 duracion: 2 hours 30 minutes
 duracionMinutos: 150
-precioDesde: 135
+precioDesde: 170
 moneda: EUR
 idiomas:
 - es
@@ -46,7 +46,7 @@ informacionImportante:
   - Comfortable shoes
   aTenerEnCuenta:
   - Minimum 2 people (maximum 9). Tuesday to Friday
-  - 'Price per person: about €135 for two and about €79 for four'
+  - 'Price per person: about €170 for two and about €89 for four'
   - Children must be accompanied by an adult
 accesibilidad: The operator does not state that it is wheelchair accessible.
 politicaCancelacion: Free cancellation with a full refund up to 24 hours before. No refund within 24 hours of the start.
@@ -58,11 +58,11 @@ preguntasFrecuentes:
 - pregunta: Which days does it run?
   respuesta: Tuesday to Friday.
 - pregunta: How much does it cost?
-  respuesta: 'It''s private: about €135 per person for two (€270 in total) and about €79 per person for four.'
+  respuesta: 'It''s private: about €170 per person for two (€340 in total) and about €89 per person for four.'
 opinionEditorial: 'Jerez is famous for sherry, but its old town hides much more: an Almohad fortress, a cathedral with spectacular flying buttresses and the palaces of the sherry dynasties. This private walk shows you the lot in two and a half hours, with Alcázar and Cathedral tickets included.
 
 
-  For two it''s about €135 per person; for four, about €79. No published reviews for this tour yet.'
+  For two it''s about €170 per person; for four, about €89. No published reviews for this tour yet.'
 categoria: toursCiudad
 atraccionesRelacionadas:
 - centro

@@ -8,7 +8,7 @@ slugs:
   en: baelo-claudia-tarifa-private-day-trip-from-seville
 duracion: 10 hours
 duracionMinutos: 600
-precioDesde: 369
+precioDesde: 379
 moneda: EUR
 idiomas: []
 proveedor: bokun
@@ -50,7 +50,7 @@ informacionImportante:
 politicaCancelacion: Free cancellation with a full refund up to 24 hours before. No refund within 24 hours of the start.
 preguntasFrecuentes:
 - pregunta: How much is it for two?
-  respuesta: From €369 per person, €738 in total for two. For 4 people it's €844 in total, €211 each.
+  respuesta: From €379 per person, €758 in total for two. For 4 people it's €900 in total, €225 each.
 - pregunta: What do you visit?
   respuesta: 'In the morning, the Roman city of Baelo Claudia with a guide, for about 90 minutes. Then Tarifa: San Mateo church, the Moorish quarter and Guzmán el Bueno castle.'
 - pregunta: Is lunch included?
@@ -60,7 +60,7 @@ preguntasFrecuentes:
 opinionEditorial: 'Baelo Claudia may be Spain''s most beautiful Roman site thanks to its setting: right on Bolonia beach, with the dune beside it and the sea in front. Combining it with Tarifa in one day from Seville is a lot of driving, and doing it privately with pickup from your accommodation makes it far easier.
 
 
-  For two it''s €369 each, dropping to €211 each for four. It suits anyone with a few days in Seville who wants to see the wilder Cádiz coast; if you''ll be staying on the coast, it''s better done from there.'
+  For two it''s €379 each, dropping to €225 each for four. It suits anyone with a few days in Seville who wants to see the wilder Cádiz coast; if you''ll be staying on the coast, it''s better done from there.'
 atraccionesRelacionadas:
 - excursiones
 categoria: excursionesDia

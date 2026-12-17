@@ -8,7 +8,7 @@ slugs:
   en: montserrat-and-sagrada-familia-day-trip
 duracion: 7 hours 15 minutes
 duracionMinutos: 435
-precioDesde: 270
+precioDesde: 295
 moneda: EUR
 idiomas:
 - en
@@ -53,7 +53,7 @@ informacionImportante:
   aTenerEnCuenta:
   - When booking you must give every participant's full name for the Sagrada Familia tickets
   - On last-minute bookings, if the Black Madonna is sold out you still visit the rest of the monastery
-  - 'Price for two: from about €270 per person with audio guide and about €310 with an official guide; with 4 people, from about €196'
+  - 'Price for two: from about €295 per person with audio guide and about €310 with an official guide; with 4 people, from about €211'
 accesibilidad: The operator states it is not wheelchair or stroller accessible.
 politicaCancelacion: Free cancellation with a full refund up to 24 hours before. No refund within 24 hours of the start.
 preguntasFrecuentes:
@@ -68,7 +68,7 @@ preguntasFrecuentes:
 opinionEditorial: 'For anyone with only a few days who wants to tick off two essentials at once: Montserrat in the morning by car, no trains, and the Sagrada Familia in the afternoon with your ticket sorted.
 
 
-  It''s a new activity with no reviews yet, and it''s in English only. From about €270 per person for two with the audio guide at the Sagrada Familia; about €196 each for four.'
+  It''s a new activity with no reviews yet, and it''s in English only. From about €295 per person for two with the audio guide at the Sagrada Familia; about €211 each for four.'
 atraccionesRelacionadas:
 - montserrat
 - sagrada-familia

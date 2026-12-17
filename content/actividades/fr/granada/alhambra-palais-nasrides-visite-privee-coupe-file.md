@@ -44,7 +44,7 @@ puntoEncuentro:
   zoom: 16
 informacionImportante:
   aTenerEnCuenta:
-  - 'Prix par groupe : de 278 € à 360 € pour 1 ou 2 personnes selon la date ; à partir de 3 personnes, environ 180 € par personne'
+  - 'Prix par groupe : 278 € pour 1 ou 2 personnes, 372 € pour 3 et 412 € pour 4'
   - 'Réservation non remboursable : les annulations ne sont pas acceptées'
   - 'Apportez votre passeport ou votre carte d''identité original : l''Alhambra le vérifie à l''entrée'
   - Non accessible en fauteuil roulant
@@ -58,7 +58,7 @@ avisoReserva: Les billets de l'Alhambra s'épuisent des semaines à l'avance
 opinionEditorial: 'Son point fort, c''est que le prix est par groupe : si vous voyagez seul ou en couple, c''est l''une des visites privées de l''Alhambra les plus abordables, et le guide peut la faire en cinq langues. Ce qu''il faut savoir avant de réserver : elle ne peut pas être annulée, alors assurez-vous que vos dates sont fixées.'
 preguntasFrecuentes:
 - pregunta: 'Combien coûte-t-elle ?'
-  respuesta: 'Pour 1 ou 2 personnes, le prix est par groupe, de 278 € à 360 € selon la date. À partir de 3 personnes, elle est facturée par personne, environ 180 € chacune (en novembre 2026, 540 € pour 3 et 720 € pour 4). Le prix exact s''affiche dans le calendrier lorsque vous choisissez la date et le nombre de personnes.'
+  respuesta: 'Le prix est par groupe : 278 € pour 1 ou 2 personnes, 372 € pour 3, 412 € pour 4, 495 € pour 5 et à partir de 564 € pour 6. Le prix exact s''affiche dans le calendrier lorsque vous choisissez la date et le nombre de personnes.'
 - pregunta: 'Puis-je la réserver si je voyage seul ?'
   respuesta: 'Oui. Il n''y a pas de minimum : un voyageur seul peut réserver la visite privée.'
 - pregunta: 'Les billets sont-ils inclus ?'
@@ -101,14 +101,14 @@ fecha: '2026-10-10'
 fecha_actualizacion: '2026-10-10'
 privada: true
 precioPorGrupo: true
-# Totales de Bókun (primera fecha libre de noviembre), comprobados el 28-10-2026
+# Totales de Bókun (tarifa de adulto, 2027), comprobados el 17-12-2026
 preciosGrupo:
 - personas: 2
-  total: 360
+  total: 278
 - personas: 4
-  total: 720
+  total: 412
 - personas: 6
-  total: 1080
+  total: 564
 ---
 
 ## Ce que vous verrez
@@ -117,7 +117,7 @@ Une **visite privée d'environ 3 heures** de toute l'Alhambra. Elle commence au 
 
 ## Comment ça se passe
 
-Vous retrouvez le guide au **restaurant La Mimbre**, à côté de l'entrée de l'Alhambra. Les **billets coupe-file** sont déjà inclus. Le prix est **par groupe** : un voyageur seul peut réserver, et pour 1 ou 2 personnes, il coûte entre 278 € et 360 € selon la date. **La réservation ne peut pas être annulée.** Apportez votre passeport ou votre carte d'identité original.
+Vous retrouvez le guide au **restaurant La Mimbre**, à côté de l'entrée de l'Alhambra. Les **billets coupe-file** sont déjà inclus. Le prix est **par groupe** : un voyageur seul peut réserver, et pour 1 ou 2 personnes, il coûte 278 €. **La réservation ne peut pas être annulée.** Apportez votre passeport ou votre carte d'identité original.
 
 ## Pour qui je la recommande
 

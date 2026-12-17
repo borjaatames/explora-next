@@ -2,7 +2,7 @@
 titulo: Flamenco na Cueva La Rocío do Sacromonte
 slug: flamenco-gruta-la-rocio-sacromonte-granada
 ciudad: granada
-descripcion: Espetáculo de flamenco de 1 hora e meia na Cueva La Rocío, uma gruta do Sacromonte de Granada, com uma bebida incluída. Flamenco puro e de raiz, desde 35 € por pessoa.
+descripcion: Espetáculo de flamenco de 1 hora e meia na Cueva La Rocío, uma gruta do Sacromonte de Granada, com uma bebida incluída. Flamenco puro e de raiz, desde 38 € por pessoa.
 slugs:
   es: flamenco-cueva-la-rocio-sacromonte
   en: flamenco-show-cueva-la-rocio-sacromonte
@@ -12,7 +12,7 @@ slugs:
   pt: flamenco-gruta-la-rocio-sacromonte-granada
 duracion: 1 hora e 30 minutos
 duracionMinutos: 90
-precioDesde: 35
+precioDesde: 38
 moneda: EUR
 idiomas:
 - es
@@ -26,7 +26,7 @@ highlights:
 - Flamenco numa gruta do Sacromonte, o berço da zambra granadina
 - Espetáculo de 1 hora e meia, de flamenco puro e de raiz
 - Uma bebida incluída
-- Desde 35 € por pessoa, sem mínimo de pessoas
+- Desde 38 € por pessoa, sem mínimo de pessoas
 incluye:
 - Espetáculo de flamenco
 - Uma bebida
@@ -51,10 +51,10 @@ detallesPracticos:
   accesibleSilla: false
   edadMinima: 10
 politicaCancelacion: Cancelamento gratuito até 24 horas antes do início, com reembolso total.
-opinionEditorial: 'Ver flamenco numa gruta do Sacromonte é das coisas que tem de fazer em Granada: o espaço é pequeno, caiado e os artistas estão a um par de metros. A La Rocío é uma das grutas clássicas do Camino del Sacromonte e, a 35 € com bebida, tem um preço razoável. Vá já jantado ou reserve mesa antes, porque o jantar não está incluído.'
+opinionEditorial: 'Ver flamenco numa gruta do Sacromonte é das coisas que tem de fazer em Granada: o espaço é pequeno, caiado e os artistas estão a um par de metros. A La Rocío é uma das grutas clássicas do Camino del Sacromonte e, a 38 € com bebida, tem um preço razoável. Vá já jantado ou reserve mesa antes, porque o jantar não está incluído.'
 preguntasFrecuentes:
 - pregunta: Quanto custa?
-  respuesta: 35 € por pessoa, com uma bebida incluída. É possível reservar a partir de 1 pessoa.
+  respuesta: 38 € por pessoa, com uma bebida incluída. É possível reservar a partir de 1 pessoa.
 - pregunta: Onde é o espetáculo?
   respuesta: Na Cueva La Rocío, no Camino del Sacromonte 70, no bairro do Sacromonte, em Granada.
 - pregunta: Inclui jantar?
@@ -101,7 +101,7 @@ Um **espetáculo de flamenco de 1 hora e meia** na **Cueva La Rocío**, uma das 
 
 ## Como funciona
 
-Chega pelos seus próprios meios à gruta, no **Camino del Sacromonte 70**. O preço, **35 € por pessoa**, inclui **uma bebida**. O jantar não está incluído: o fornecedor recomenda ir já jantado, embora possa consultá-lo se quiser mesa antes do espetáculo. Os transferes também não estão incluídos.
+Chega pelos seus próprios meios à gruta, no **Camino del Sacromonte 70**. O preço, **38 € por pessoa**, inclui **uma bebida**. O jantar não está incluído: o fornecedor recomenda ir já jantado, embora possa consultá-lo se quiser mesa antes do espetáculo. Os transferes também não estão incluídos.
 
 ## A quem o recomendo
 

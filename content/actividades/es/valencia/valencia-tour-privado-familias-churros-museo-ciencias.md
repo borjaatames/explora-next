@@ -8,7 +8,7 @@ slugs:
   en: valencia-private-family-tour-churros-science-museum
 duracion: 3 horas
 duracionMinutos: 180
-precioDesde: 82
+precioDesde: 90
 moneda: EUR
 idiomas:
 - es
@@ -47,7 +47,7 @@ informacionImportante:
   noAptoPara:
   - Mascotas
   aTenerEnCuenta:
-  - 'Es privado: con 2 adultos sale desde unos 82 € por persona y baja a unos 59 € si sois 4'
+  - 'Es privado: con 2 adultos sale desde unos 90 € por persona y baja a unos 59 € si sois 4'
   - Del centro a la Ciudad de las Artes y las Ciencias se va en taxi, incluido
 accesibilidad: El operador indica que es accesible en silla de ruedas y con carrito de bebé.
 politicaCancelacion: Cancelación gratuita con reembolso íntegro si cancelas con 24 horas de antelación. Dentro de las 24 horas previas no hay reembolso.
@@ -63,7 +63,7 @@ preguntasFrecuentes:
 opinionEditorial: 'Un plan redondo para familias en Valencia: subir a las Torres de Serranos, buscar la Casa de los Gatos, merendar horchata y churros y terminar en el Museo de las Ciencias, el más interactivo de la ciudad. Todo con un guía solo para vosotros que mantiene a los niños entretenidos con juegos.
 
 
-  Es una actividad nueva, sin opiniones aún. Con 2 adultos sale desde unos 82 € por persona; en grupo de 4, unos 59 €.'
+  Es una actividad nueva, sin opiniones aún. Con 2 adultos sale desde unos 90 € por persona; en grupo de 4, unos 59 €.'
 atraccionesRelacionadas:
 - centro-historico
 - ciudad-artes

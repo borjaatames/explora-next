@@ -2,14 +2,14 @@
 titulo: 'Judería de Sevilla y barrio de Santa Cruz: tour privado a pie'
 slug: juderia-santa-cruz-sevilla-tour-privado
 ciudad: sevilla
-descripcion: 'Tour privado a pie de 1 h 30 por la antigua judería de Sevilla, hoy barrio de Santa Cruz, con guía local solo para tu grupo: historia, leyendas y rincones escondidos. Precio por grupo: 125 € de 1 a 4 personas.'
+descripcion: 'Tour privado a pie de 1 h 30 por la antigua judería de Sevilla, hoy barrio de Santa Cruz, con guía local solo para tu grupo: historia, leyendas y rincones escondidos. Precio por grupo: 145 € de 1 a 4 personas.'
 slugs:
   es: juderia-santa-cruz-sevilla-tour-privado
   en: seville-jewish-quarter-santa-cruz-private-tour
   it: siviglia-quartiere-ebraico-santa-cruz-tour-privato
 duracion: 1 hora y 30 minutos
 duracionMinutos: 90
-precioDesde: 125
+precioDesde: 145
 moneda: EUR
 idiomas:
 - es
@@ -23,7 +23,7 @@ highlights:
 - Guía local privado, solo para tu grupo, en español o inglés
 - La historia de la judería medieval de Sevilla
 - Leyendas, personajes y rincones escondidos de Santa Cruz
-- 'Precio por grupo: 125 € de 1 a 4 personas y 175 € de 5 a 10'
+- 'Precio por grupo: 145 € de 1 a 4 personas y 175 € de 5 a 10'
 incluye:
 - Guía local privado (español o inglés; italiano bajo petición)
 - Paseo guiado por el barrio de Santa Cruz
@@ -44,19 +44,19 @@ detallesPracticos:
 informacionImportante:
   aTenerEnCuenta:
   - 'Es un paseo a pie por exteriores: no entra en monumentos'
-  - 'Precio por grupo: 125 € hasta 4 personas, 175 € de 5 a 10'
+  - 'Precio por grupo: 145 € hasta 4 personas, 175 € de 5 a 10'
 accesibilidad: Calles estrechas y empedradas; con silla de ruedas o carrito es incómodo en algunos tramos.
 politicaCancelacion: Cancelación gratuita con reembolso íntegro si cancelas con 24 horas de antelación. Dentro de las 24 horas previas no hay reembolso.
 preguntasFrecuentes:
 - pregunta: ¿El precio es por persona o por grupo?
-  respuesta: 'Por grupo: 125 € para 1 a 4 personas y 175 € para 5 a 10.'
+  respuesta: 'Por grupo: 145 € para 1 a 4 personas y 175 € para 5 a 10.'
 - pregunta: ¿Se entra en algún monumento?
   respuesta: No, es un paseo por las calles y plazas del barrio. Es buena idea combinarlo con el Alcázar, que está al lado.
 - pregunta: ¿En qué idiomas es?
   respuesta: En español o en inglés; en italiano, bajo petición.
 - pregunta: ¿Puedo cancelar?
   respuesta: Sí, gratis hasta 24 horas antes, con reembolso íntegro. Después no hay reembolso.
-opinionEditorial: Santa Cruz se recorre en diez minutos sin enterarse de nada, y es el barrio con más historia por metro cuadrado de Sevilla. En privado y a 125 € para hasta 4 personas, es de los tours privados más asequibles de la ciudad.
+opinionEditorial: Santa Cruz se recorre en diez minutos sin enterarse de nada, y es el barrio con más historia por metro cuadrado de Sevilla. En privado y a 145 € para hasta 4 personas, es de los tours privados más asequibles de la ciudad.
 atraccionesRelacionadas:
 - santa-cruz
 - tours-a-pie
@@ -92,9 +92,9 @@ privada: true
 precioPorGrupo: true
 preciosGrupo:
 - personas: 2
-  total: 125
+  total: 145
 - personas: 4
-  total: 125
+  total: 145
 - personas: 6
   total: 175
 ---
@@ -105,10 +105,10 @@ Quedas con el guía en la **Plaza del Triunfo** y en **1 h 30** recorréis, solo
 
 ## Cómo funciona
 
-Es **privado** y el precio es **por grupo**: 125 € de 1 a 4 personas y 175 € de 5 a 10. Es un paseo exterior, sin entradas.
+Es **privado** y el precio es **por grupo**: 145 € de 1 a 4 personas y 175 € de 5 a 10. Es un paseo exterior, sin entradas.
 
 ## A quién se lo recomiendo
 
 - A quien quiere conocer la historia judía de Sevilla.
-- A familias y grupos pequeños: para 4 personas sale a unos 31 € por cabeza.
+- A familias y grupos pequeños: para 4 personas sale a unos 36 € por cabeza.
 - Para combinar con el Alcázar, que está justo al lado.

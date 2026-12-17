@@ -2,7 +2,7 @@
 titulo: 'Sagrada Familia: fast-track ticket and audio tour app'
 slug: sagrada-familia-fast-track-ticket-audio-tour-app
 ciudad: barcelona
-descripcion: 'Fast-track entry to the Sagrada Familia with a self-guided audio tour in English on the WeGoTrip app: Gaudí''s story, the façades and the forest of columns. From €60.04.'
+descripcion: 'Fast-track entry to the Sagrada Familia with a self-guided audio tour in English on the WeGoTrip app: Gaudí''s story, the façades and the forest of columns. From €69.'
 slugs:
   en: sagrada-familia-fast-track-ticket-audio-tour-app
   es: sagrada-familia-entrada-rapida-audioguia-app
@@ -11,7 +11,7 @@ slugs:
   it: sagrada-familia-biglietto-salta-fila-audioguida-app
 duracion: 2 hours
 duracionMinutos: 120
-precioDesde: 60.04
+precioDesde: 69
 moneda: EUR
 idiomas:
 - en
@@ -54,7 +54,7 @@ politicaCancelacion: 'Non-refundable: once booked, it cannot be cancelled or cha
 opinionEditorial: 'It is the cheapest way to see the Sagrada Familia with explanations, and the audio covers the essentials without rushing you. The catch: it is non-refundable and it does not include the towers. If you want to ask questions or go up a tower, a guided tour is worth the extra money.'
 preguntasFrecuentes:
 - pregunta: How much does it cost?
-  respuesta: From €60.04 per person.
+  respuesta: From €69 per person.
 - pregunta: Is the entry ticket included?
   respuesta: 'Yes: fast-track entry to the Sagrada Familia (basilica and museum).'
 - pregunta: Is there a guide?

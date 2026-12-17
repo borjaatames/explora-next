@@ -138,7 +138,7 @@ Si vous ne skiez pas, l'**Alpujarra** en hiver, avec ses cheminées allumées et
 
 ## Flamenco au Sacromonte
 
-Les grottes du Sacromonte sont la sortie nocturne par excellence. La **Cueva La Rocío** propose un spectacle d'une heure et demie à partir de 35 € ; en décembre, mieux vaut réserver, et prenez un manteau pour la montée et le retour.
+Les grottes du Sacromonte sont la sortie nocturne par excellence. La **Cueva La Rocío** propose un spectacle d'une heure et demie à partir de 38 € ; en décembre, mieux vaut réserver, et prenez un manteau pour la montée et le retour.
 
 [actividad: flamenco-cueva-la-rocio-sacromonte]
 

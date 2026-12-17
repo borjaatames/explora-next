@@ -8,7 +8,7 @@ slugs:
   en: baelo-claudia-tarifa-private-day-trip-from-seville
 duracion: 10 horas
 duracionMinutos: 600
-precioDesde: 369
+precioDesde: 379
 moneda: EUR
 idiomas: []
 proveedor: bokun
@@ -50,7 +50,7 @@ informacionImportante:
 politicaCancelacion: Cancelación gratuita con reembolso íntegro si cancelas con 24 horas de antelación. Dentro de las 24 horas previas no hay reembolso.
 preguntasFrecuentes:
 - pregunta: ¿Cuánto cuesta para dos personas?
-  respuesta: Desde 369 € por persona, 738 € en total para dos. Para 4 personas sale a 844 € en total, 211 € por persona.
+  respuesta: Desde 379 € por persona, 758 € en total para dos. Para 4 personas sale a 900 € en total, 225 € por persona.
 - pregunta: ¿Qué se visita?
   respuesta: 'Por la mañana, la ciudad romana de Baelo Claudia con guía, durante hora y media. Después, Tarifa: la iglesia de San Mateo, el barrio musulmán y el castillo de Guzmán el Bueno.'
 - pregunta: ¿Está incluida la comida?
@@ -60,7 +60,7 @@ preguntasFrecuentes:
 opinionEditorial: 'Baelo Claudia es probablemente la ciudad romana más bonita de España por su sitio: junto a la playa de Bolonia, con la duna al lado y el mar delante. Combinarla con Tarifa en un solo día desde Sevilla es mucho viaje, y en privado, con recogida en tu alojamiento, se hace bastante más llevadero.
 
 
-  Para dos sale a 369 € por persona y con cuatro baja a 211 €. Encaja con quien tiene unos días en Sevilla y quiere ver la costa de Cádiz más salvaje; si vas a pasar noches en la costa, mejor hacerlo desde allí.'
+  Para dos sale a 379 € por persona y con cuatro baja a 225 €. Encaja con quien tiene unos días en Sevilla y quiere ver la costa de Cádiz más salvaje; si vas a pasar noches en la costa, mejor hacerlo desde allí.'
 atraccionesRelacionadas:
 - excursiones
 categoria: excursionesDia

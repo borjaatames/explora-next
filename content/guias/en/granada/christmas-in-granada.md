@@ -138,7 +138,7 @@ If you don't ski, the **Alpujarra** in winter, with wood fires lit and snow on t
 
 ## Flamenco in the Sacromonte
 
-The Sacromonte caves are the night out in Granada. **Cueva La Rocío** has a 90-minute show from €35; book ahead in December, and bring a coat for the walk up and back.
+The Sacromonte caves are the night out in Granada. **Cueva La Rocío** has a 90-minute show from €38; book ahead in December, and bring a coat for the walk up and back.
 
 [actividad: flamenco-cueva-la-rocio-sacromonte]
 

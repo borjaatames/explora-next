@@ -42,7 +42,7 @@ puntoEncuentro:
   zoom: 16
 informacionImportante:
   aTenerEnCuenta:
-  - 'Price per group: €278 to €360 for 1 or 2 people depending on the date; from 3 people, about €180 per person'
+  - 'Price per group: €278 for 1 or 2 people, €372 for 3 and €412 for 4'
   - 'Non-refundable booking: cancellations are not accepted'
   - 'Bring your original passport or ID card: the Alhambra checks it at the entrance'
   - Not wheelchair accessible
@@ -56,7 +56,7 @@ avisoReserva: Alhambra tickets sell out weeks in advance
 opinionEditorial: 'Its strong point is that the price is per group: if you''re travelling solo or as a couple, it''s one of the more affordable private Alhambra tours, and the guide can do it in English, Spanish or Italian. What you need to know before booking is that it can''t be cancelled, so make sure your dates are fixed.'
 preguntasFrecuentes:
 - pregunta: How much does it cost?
-  respuesta: For 1 or 2 people the price is per group, from €278 to €360 depending on the date. From 3 people it is charged per person, about €180 each (in November 2026, €540 for 3 and €720 for 4). The exact price shows in the calendar when you choose the date and number of people.
+  respuesta: "The price is per group: €278 for 1 or 2 people, €372 for 3, €412 for 4, €495 for 5 and from €564 for 6. The exact price shows in the calendar when you choose the date and number of people."
 - pregunta: Can I book it if I'm travelling alone?
   respuesta: 'Yes. There''s no minimum: a single traveller can book the private tour.'
 - pregunta: Are tickets included?
@@ -97,14 +97,14 @@ fecha: '2026-10-10'
 fecha_actualizacion: '2026-10-10'
 privada: true
 precioPorGrupo: true
-# Totales de Bókun (primera fecha libre de noviembre), comprobados el 28-10-2026
+# Totales de Bókun (tarifa de adulto, 2027), comprobados el 17-12-2026
 preciosGrupo:
 - personas: 2
-  total: 360
+  total: 278
 - personas: 4
-  total: 720
+  total: 412
 - personas: 6
-  total: 1080
+  total: 564
 ---
 
 ## What you'll see
@@ -113,7 +113,7 @@ A **private tour of about 3 hours** around the whole Alhambra. It starts at the 
 
 ## How it works
 
-You meet the guide at **La Mimbre restaurant**, next to the Alhambra entrance. The **skip-the-line tickets** are already included. The price is **per group**: a single traveller can book, and for 1 or 2 people it costs between €278 and €360 depending on the date. **The booking can't be cancelled.** Bring your original passport or ID card.
+You meet the guide at **La Mimbre restaurant**, next to the Alhambra entrance. The **skip-the-line tickets** are already included. The price is **per group**: a single traveller can book, and for 1 or 2 people it costs €278. **The booking can't be cancelled.** Bring your original passport or ID card.
 
 ## Who I recommend it for
 

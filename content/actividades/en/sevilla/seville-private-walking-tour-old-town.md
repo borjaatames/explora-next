@@ -2,14 +2,14 @@
 titulo: 'Seville: private walking tour of the old town'
 slug: seville-private-walking-tour-old-town
 ciudad: sevilla
-descripcion: 'Private 2.5-hour walking tour of Seville’s old town with a local guide just for your group: the Cathedral and the Alcázar from outside, hidden corners and legends. Price per group: €160 for 1 to 4 people.'
+descripcion: 'Private 2.5-hour walking tour of Seville’s old town with a local guide just for your group: the Cathedral and the Alcázar from outside, hidden corners and legends. Price per group: €180 for 1 to 4 people.'
 slugs:
   es: sevilla-tour-privado-a-pie-casco-historico
   en: seville-private-walking-tour-old-town
   it: siviglia-tour-privato-a-piedi-centro-storico
 duracion: 2 hours and 30 minutes
 duracionMinutos: 150
-precioDesde: 160
+precioDesde: 180
 moneda: EUR
 idiomas:
 - es
@@ -25,7 +25,7 @@ highlights:
 - The Cathedral and Royal Alcázar from outside, plus hidden corners
 - From Phoenician and Roman Seville to Moorish Seville
 - Pace and topics tailored to your interests
-- 'Price per group: €160 for 1 to 4 people'
+- 'Price per group: €180 for 1 to 4 people'
 incluye:
 - Private walking tour with a local guide
 noIncluye:
@@ -46,10 +46,10 @@ detallesPracticos:
   confirmacionInmediata: true
   accesibleSilla: false
 politicaCancelacion: Free cancellation up to 24 hours before the start, with a full refund.
-opinionEditorial: At €160 for up to 4 people, it is one of the most affordable private tours in Seville. It stays outside the monuments, so combine it with a ticket to the Alcázar or the Cathedral.
+opinionEditorial: At €180 for up to 4 people, it is one of the most affordable private tours in Seville. It stays outside the monuments, so combine it with a ticket to the Alcázar or the Cathedral.
 preguntasFrecuentes:
 - pregunta: Is the price per person or per group?
-  respuesta: 'Per group: €160 for 1 to 4 people.'
+  respuesta: 'Per group: €180 for 1 to 4 people.'
 - pregunta: Do you go inside the Cathedral or the Alcázar?
   respuesta: No, you see them from outside. It is a walk through the old town.
 - pregunta: Where does it start?
@@ -89,9 +89,9 @@ privada: true
 precioPorGrupo: true
 preciosGrupo:
 - personas: 2
-  total: 160
+  total: 180
 - personas: 4
-  total: 160
+  total: 180
 ---
 
 ## What the tour looks like
@@ -100,9 +100,9 @@ You meet your guide at **Plaza de San Francisco**, or wherever you choose, and f
 
 ## How it works
 
-It is **private** and the price is **per group**: €160 for 1 to 4 people. Tickets are not included.
+It is **private** and the price is **per group**: €180 for 1 to 4 people. Tickets are not included.
 
 ## Who I recommend it to
 
 - Anyone arriving in Seville who wants to get their bearings on day one.
-- Families and groups of up to 4: it works out at €40 each.
+- Families and groups of up to 4: it works out at €45 each.

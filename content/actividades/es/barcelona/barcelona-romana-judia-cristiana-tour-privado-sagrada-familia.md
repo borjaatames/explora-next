@@ -8,7 +8,7 @@ slugs:
   en: barcelona-roman-jewish-heritage-private-tour-sagrada-familia
 duracion: 4 horas
 duracionMinutos: 240
-precioDesde: 121
+precioDesde: 131
 moneda: EUR
 idiomas:
 - es
@@ -51,7 +51,7 @@ informacionImportante:
   aTenerEnCuenta:
   - 'La sinagoga cierra los sábados: ese día no se entra'
   - Dentro de la Sagrada Familia vas por tu cuenta con audioguía
-  - 'Es privado: en pareja sale desde unos 121 € por persona y baja a unos 99 € si sois 4'
+  - 'Es privado: en pareja sale desde unos 131 € por persona y baja a unos 105 € si sois 4'
 accesibilidad: El operador indica que es accesible en silla de ruedas y con carrito de bebé.
 politicaCancelacion: Cancelación gratuita con reembolso íntegro si cancelas con 24 horas de antelación. Dentro de las 24 horas previas no hay reembolso.
 preguntasFrecuentes:
@@ -66,7 +66,7 @@ preguntasFrecuentes:
 opinionEditorial: 'Un enfoque distinto de Barcelona: la ciudad contada a través de sus tres capas religiosas, de los templos romanos al Call judío y su sinagoga, para terminar en la Sagrada Familia con la entrada ya resuelta. La nota es perfecta: 5 sobre 5 con 16 opiniones.
 
 
-  En pareja sale desde unos 121 € por persona; en grupo de 4, unos 99 €. Evita el sábado si quieres entrar en la sinagoga.'
+  En pareja sale desde unos 131 € por persona; en grupo de 4, unos 105 €. Evita el sábado si quieres entrar en la sinagoga.'
 atraccionesRelacionadas:
 - gotico
 - sagrada-familia

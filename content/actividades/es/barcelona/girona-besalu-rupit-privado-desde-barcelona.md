@@ -8,7 +8,7 @@ slugs:
   en: girona-besalu-rupit-private-day-trip-from-barcelona
 duracion: 10 horas
 duracionMinutos: 600
-precioDesde: 340
+precioDesde: 313
 moneda: EUR
 idiomas:
 - es
@@ -47,7 +47,7 @@ informacionImportante:
   - 'Personas en silla de ruedas o con carrito: el operador indica que no es accesible'
   aTenerEnCuenta:
   - Es un día largo, de unas 10 horas, con bastante coche entre pueblos
-  - 'Es privado: en pareja sale desde unos 340 € por persona y baja a unos 207 € por persona si sois 4'
+  - 'Es privado: en pareja sale desde unos 313 € por persona y baja a unos 183 € por persona si sois 4'
 accesibilidad: El operador indica que no es accesible en silla de ruedas ni con carrito.
 politicaCancelacion: Cancelación gratuita con reembolso íntegro si cancelas con 24 horas de antelación. Dentro de las 24 horas previas no hay reembolso.
 preguntasFrecuentes:
@@ -62,7 +62,7 @@ preguntasFrecuentes:
 opinionEditorial: 'Es una forma cómoda de ver la Cataluña medieval en un día desde Barcelona sin conducir: Rupit, Besalú y Girona, más la comida frente al lago de Banyoles, con coche y guía solo para vosotros. Muy a favor: la recogida en el hotel y que la comida va incluida.
 
 
-  En contra, el precio en pareja (desde unos 340 € por persona). Compensa sobre todo en grupos de 3 o 4.'
+  En contra, el precio en pareja (desde unos 313 € por persona). Compensa sobre todo en grupos de 3 o 4.'
 categoria: excursionesDia
 keywords:
 - excursion girona desde barcelona

@@ -2,12 +2,12 @@
 titulo: 'Casa Milà (La Pedrera): skip-the-line ticket and audio tour'
 slug: casa-mila-pedrera-skip-the-line-ticket-audio-tour
 ciudad: barcelona
-descripcion: Skip-the-line ticket to Casa Milà, La Pedrera, with a self-guided audio tour and quiz in English on the WeGoTrip app. Ends on Passeig de Gràcia. From €48.
+descripcion: Skip-the-line ticket to Casa Milà, La Pedrera, with a self-guided audio tour and quiz in English on the WeGoTrip app. Ends on Passeig de Gràcia. From €77.
 slugs:
   en: casa-mila-pedrera-skip-the-line-ticket-audio-tour
 duracion: 1 h 30 min
 duracionMinutos: 90
-precioDesde: 48
+precioDesde: 77
 moneda: EUR
 idiomas:
 - en
@@ -48,7 +48,7 @@ politicaCancelacion: 'Non-refundable: once booked, it cannot be cancelled or cha
 opinionEditorial: 'A good option if you want La Pedrera at your own speed: the quiz keeps it light for families. It is non-refundable, and the price is close to the official ticket with an audio guide, so the advantage is mainly convenience.'
 preguntasFrecuentes:
 - pregunta: How much does it cost?
-  respuesta: From €48 per person.
+  respuesta: From €77 per person.
 - pregunta: Is the entry ticket included?
   respuesta: 'Yes: skip-the-line ticket to Casa Milà (La Pedrera).'
 - pregunta: Is there a guide?

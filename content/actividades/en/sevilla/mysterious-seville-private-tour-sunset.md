@@ -2,14 +2,14 @@
 titulo: 'Mysterious Seville: Private Legends Tour at Sunset'
 slug: mysterious-seville-private-tour-sunset
 ciudad: sevilla
-descripcion: 'Private 1 h 30 walking tour of Seville''s historic centre at sunset, with a local guide just for your group: the city''s legends, crimes and mysteries. Price per group: €125 for 1 to 4 people.'
+descripcion: 'Private 1 h 30 walking tour of Seville''s historic centre at sunset, with a local guide just for your group: the city''s legends, crimes and mysteries. Price per group: €145 for 1 to 4 people.'
 slugs:
   es: sevilla-misteriosa-tour-privado-atardecer
   en: mysterious-seville-private-tour-sunset
   it: siviglia-misteriosa-tour-privato-tramonto
 duracion: 1 hour 30 minutes
 duracionMinutos: 90
-precioDesde: 125
+precioDesde: 145
 moneda: EUR
 idiomas:
 - es
@@ -23,7 +23,7 @@ highlights:
 - A sunset walk through the historic centre
 - Seville's legends, crimes and mysteries
 - Private local guide, just for your group, in Spanish or English
-- 'Price per group: €125 for 1 to 4 people and €175 for 5 to 10'
+- 'Price per group: €145 for 1 to 4 people and €175 for 5 to 10'
 incluye:
 - Private local guide (Spanish or English; Italian on request)
 - Walk through the historic centre
@@ -44,12 +44,12 @@ detallesPracticos:
 informacionImportante:
   aTenerEnCuenta:
   - It's outdoors, at sunset
-  - 'Price per group: €125 for up to 4 people, €175 for 5 to 10'
+  - 'Price per group: €145 for up to 4 people, €175 for 5 to 10'
 accesibilidad: A walk through central streets, some of them cobbled.
 politicaCancelacion: Free cancellation with a full refund if you cancel at least 24 hours in advance. No refund within the last 24 hours.
 preguntasFrecuentes:
 - pregunta: Is the price per person or per group?
-  respuesta: 'Per group: €125 for 1 to 4 people and €175 for 5 to 10.'
+  respuesta: 'Per group: €145 for 1 to 4 people and €175 for 5 to 10.'
 - pregunta: Is it scary? Can children come?
   respuesta: It's a walk of stories and legends, not a horror attraction. Children can come; you decide whether the theme suits them.
 - pregunta: What time does it start?
@@ -96,9 +96,9 @@ privada: true
 precioPorGrupo: true
 preciosGrupo:
 - personas: 2
-  total: 125
+  total: 145
 - personas: 4
-  total: 125
+  total: 145
 - personas: 6
   total: 175
 ---
@@ -109,9 +109,9 @@ You meet your guide at the **stairs of the Setas** as evening falls and for **1 
 
 ## How it works
 
-It's **private** and priced **per group**: €125 for 1 to 4 people and €175 for 5 to 10. It's outdoors, with no tickets.
+It's **private** and priced **per group**: €145 for 1 to 4 people and €175 for 5 to 10. It's outdoors, with no tickets.
 
 ## Who I recommend it to
 
 - Anyone who has seen the monuments and wants a different Seville.
-- Couples, families and groups of friends: for 4 people it's about €31 a head.
+- Couples, families and groups of friends: for 4 people it's about €36 a head.

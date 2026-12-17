@@ -9,7 +9,7 @@ slugs:
   fr: jerez-bodega-xeres-visite-privee-degustation
 duracion: 2 horas
 duracionMinutos: 120
-precioDesde: 188
+precioDesde: 177
 moneda: EUR
 idiomas:
 - es
@@ -44,7 +44,7 @@ detallesPracticos:
 informacionImportante:
   aTenerEnCuenta:
   - Mínimo 2 personas (máximo 10)
-  - 'Precio por persona: unos 188 € en pareja, unos 155 € si sois 3 y unos 122 € si sois 4'
+  - 'Precio por persona: unos 177 € en pareja, unos 125 € si sois 3 y unos 105 € si sois 4'
   - El traslado hasta la bodega no está incluido
   - Los menores deben ir acompañados de un adulto
 accesibilidad: El operador no indica que sea accesible en silla de ruedas.
@@ -57,11 +57,11 @@ preguntasFrecuentes:
 - pregunta: ¿Cómo llego?
   respuesta: 'Por tu cuenta: la bodega está en la carretera N-IV, a las afueras de Jerez.'
 - pregunta: ¿Cuánto cuesta?
-  respuesta: Unos 188 € por persona en pareja (376 € en total), unos 155 € si sois 3 y unos 122 € si sois 4.
+  respuesta: Unos 177 € por persona en pareja (354 € en total), unos 125 € si sois 3 y unos 105 € si sois 4.
 opinionEditorial: 'Visitar una bodega es casi obligatorio en Jerez, y hacerlo en privado tiene ventajas: el guía es para vosotros, en vuestro idioma (español, inglés o francés) y al ritmo que queráis. Esta tiene además un extra curioso: una colección privada de Picasso y Botero entre las botas.
 
 
-  En pareja sale caro, unos 188 € por persona; el precio por persona baja con el grupo (unos 122 € si sois 4). El traslado va por tu cuenta. Aún no tiene opiniones publicadas.'
+  En pareja sale caro, unos 177 € por persona; el precio por persona baja con el grupo (unos 105 € si sois 4). El traslado va por tu cuenta. Aún no tiene opiniones publicadas.'
 categoria: toursGastronomicos
 atraccionesRelacionadas:
 - bodegas

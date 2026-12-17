@@ -8,7 +8,7 @@ slugs:
   en: madrid-wine-tour-two-wineries-sommelier
 duracion: 5 hours 30 minutes
 duracionMinutos: 330
-precioDesde: 200
+precioDesde: 220
 moneda: EUR
 idiomas:
 - en
@@ -69,7 +69,7 @@ preguntasFrecuentes:
 opinionEditorial: 'Madrid''s wines are the great unknown, and this half-day introduces them well: two different wineries, a walk through the vines, traditional and modern winemaking and at least six wines with a sommelier happy to answer anything. Eight guests at most, no rush.
 
 
-  It costs about €200 per person. Lunch isn''t included, so you''re back in Madrid in time to eat on your own. If you already know Rioja or Ribera and want something different close to the capital, it''s a good pick.'
+  It costs about €220 per person. Lunch isn''t included, so you''re back in Madrid in time to eat on your own. If you already know Rioja or Ribera and want something different close to the capital, it''s a good pick.'
 atraccionesRelacionadas:
 - excursiones-desde-madrid
 categoria: toursGastronomicos

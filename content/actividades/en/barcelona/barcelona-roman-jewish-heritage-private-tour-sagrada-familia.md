@@ -8,7 +8,7 @@ slugs:
   en: barcelona-roman-jewish-heritage-private-tour-sagrada-familia
 duracion: 4 hours
 duracionMinutos: 240
-precioDesde: 121
+precioDesde: 131
 moneda: EUR
 idiomas:
 - es
@@ -51,7 +51,7 @@ informacionImportante:
   aTenerEnCuenta:
   - 'The synagogue is closed on Saturdays: no visit inside that day'
   - Inside the Sagrada Familia you explore on your own with an audio guide
-  - 'It''s private: from about €121 per person for two, dropping to about €99 each for four'
+  - 'It''s private: from about €131 per person for two, dropping to about €105 each for four'
 accesibilidad: The operator states it is wheelchair and stroller accessible.
 politicaCancelacion: Free cancellation with a full refund up to 24 hours before. No refund within 24 hours of the start.
 preguntasFrecuentes:
@@ -66,7 +66,7 @@ preguntasFrecuentes:
 opinionEditorial: 'A different take on Barcelona: the city told through its three religious layers, from Roman temples to the Jewish Quarter and its synagogue, ending at the Sagrada Familia with your ticket sorted. The rating is perfect: 5 out of 5 from 16 reviews.
 
 
-  From about €121 per person for two; about €99 each for four. Avoid Saturdays if you want to go inside the synagogue.'
+  From about €131 per person for two; about €105 each for four. Avoid Saturdays if you want to go inside the synagogue.'
 atraccionesRelacionadas:
 - gotico
 - sagrada-familia

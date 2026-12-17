@@ -8,7 +8,7 @@ slugs:
   en: sagrada-familia-small-group-tour
 duracion: 1h 45min
 duracionMinutos: 105
-precioDesde: 99
+precioDesde: 59
 moneda: EUR
 idiomas:
 - es

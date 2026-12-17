@@ -2,14 +2,14 @@
 titulo: 'Quartiere ebraico di Siviglia e Santa Cruz: tour privato a piedi'
 slug: siviglia-quartiere-ebraico-santa-cruz-tour-privato
 ciudad: sevilla
-descripcion: 'Tour privato a piedi di 1 h 30 nell’antico quartiere ebraico di Siviglia, oggi barrio di Santa Cruz, con una guida locale solo per il tuo gruppo: storia, leggende e angoli nascosti. Prezzo per gruppo: 125 € da 1 a 4 persone.'
+descripcion: 'Tour privato a piedi di 1 h 30 nell’antico quartiere ebraico di Siviglia, oggi barrio di Santa Cruz, con una guida locale solo per il tuo gruppo: storia, leggende e angoli nascosti. Prezzo per gruppo: 145 € da 1 a 4 persone.'
 slugs:
   es: juderia-santa-cruz-sevilla-tour-privado
   en: seville-jewish-quarter-santa-cruz-private-tour
   it: siviglia-quartiere-ebraico-santa-cruz-tour-privato
 duracion: 1 ora e 30 minuti
 duracionMinutos: 90
-precioDesde: 125
+precioDesde: 145
 moneda: EUR
 idiomas:
 - es
@@ -24,7 +24,7 @@ highlights:
 - Guida locale privata, solo per il tuo gruppo
 - La storia del quartiere ebraico medievale di Siviglia
 - Leggende, personaggi e angoli nascosti di Santa Cruz
-- 'Prezzo per gruppo: 125 € da 1 a 4 persone e 175 € da 5 a 10'
+- 'Prezzo per gruppo: 145 € da 1 a 4 persone e 175 € da 5 a 10'
 incluye:
 - Guida locale privata
 - Passeggiata guidata nel barrio di Santa Cruz
@@ -45,20 +45,20 @@ detallesPracticos:
 informacionImportante:
   aTenerEnCuenta:
   - 'È una passeggiata all’aperto: non si entra nei monumenti'
-  - 'Prezzo per gruppo: 125 € fino a 4 persone, 175 € da 5 a 10'
+  - 'Prezzo per gruppo: 145 € fino a 4 persone, 175 € da 5 a 10'
 avisoReserva: 'La guida in italiano è disponibile su richiesta: quando prenoti, scrivi nelle note che vuoi il tour in italiano. Se in quella data non ci fosse una guida italiana, il fornitore te lo comunica prima e il tour si fa in spagnolo o in inglese.'
 accesibilidad: Vicoli stretti e lastricati; con sedia a rotelle o passeggino alcuni tratti sono scomodi.
 politicaCancelacion: Cancellazione gratuita con rimborso completo fino a 24 ore prima. Nelle 24 ore precedenti non è previsto alcun rimborso.
 preguntasFrecuentes:
 - pregunta: Il prezzo è a persona o a gruppo?
-  respuesta: 'A gruppo: 125 € da 1 a 4 persone e 175 € da 5 a 10.'
+  respuesta: 'A gruppo: 145 € da 1 a 4 persone e 175 € da 5 a 10.'
 - pregunta: Si entra in qualche monumento?
   respuesta: No, è una passeggiata tra le vie e le piazze del quartiere. Conviene abbinarla all’Alcázar, che è proprio accanto.
 - pregunta: È in italiano?
   respuesta: Sì, su richiesta. Il tour si fa normalmente in spagnolo o in inglese; indica nelle note della prenotazione che lo vuoi in italiano.
 - pregunta: Posso cancellare?
   respuesta: Sì, gratis fino a 24 ore prima, con rimborso completo. Dopo non è previsto alcun rimborso.
-opinionEditorial: Santa Cruz si attraversa in dieci minuti senza capire niente, ed è il quartiere con più storia per metro quadrato di Siviglia. In privato e a 125 € fino a 4 persone, è uno dei tour privati più accessibili della città.
+opinionEditorial: Santa Cruz si attraversa in dieci minuti senza capire niente, ed è il quartiere con più storia per metro quadrato di Siviglia. In privato e a 145 € fino a 4 persone, è uno dei tour privati più accessibili della città.
 atraccionesRelacionadas:
 - santa-cruz
 - tours-a-pie
@@ -94,9 +94,9 @@ privada: true
 precioPorGrupo: true
 preciosGrupo:
 - personas: 2
-  total: 125
+  total: 145
 - personas: 4
-  total: 125
+  total: 145
 - personas: 6
   total: 175
 ---
@@ -107,10 +107,10 @@ Incontri la guida in **Plaza del Triunfo** e in **1 h 30** percorrete, solo con 
 
 ## Come funziona
 
-È **privato** e il prezzo è **per gruppo**: 125 € da 1 a 4 persone e 175 € da 5 a 10. È una passeggiata all’aperto, senza ingressi.
+È **privato** e il prezzo è **per gruppo**: 145 € da 1 a 4 persone e 175 € da 5 a 10. È una passeggiata all’aperto, senza ingressi.
 
 ## A chi lo consiglio
 
 - A chi vuole conoscere la storia ebraica di Siviglia.
-- A famiglie e piccoli gruppi: in 4 persone costa circa 31 € a testa.
+- A famiglie e piccoli gruppi: in 4 persone costa circa 36 € a testa.
 - Da abbinare all’Alcázar, che è proprio accanto.

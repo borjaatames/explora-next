@@ -8,7 +8,7 @@ slugs:
   en: seville-rooftops-sunset-private-tour-setas
 duracion: 2 horas y 30 minutos
 duracionMinutos: 150
-precioDesde: 192
+precioDesde: 172
 moneda: EUR
 idiomas:
 - es
@@ -54,7 +54,7 @@ accesibilidad: No es accesible en silla de ruedas ni con carrito de bebé.
 politicaCancelacion: Cancelación gratuita con reembolso íntegro si cancelas con 24 horas de antelación. Dentro de las 24 horas previas no hay reembolso.
 preguntasFrecuentes:
 - pregunta: ¿Cuánto cuesta para dos personas?
-  respuesta: Desde 192 € por persona, 384 € en total para dos. Para 4 personas sale a 368 € en total, unos 92 € por persona.
+  respuesta: Desde 172 € por persona, 344 € en total para dos. Para 4 personas sale a 368 € en total, unos 92 € por persona.
 - pregunta: ¿A qué hora empieza?
   respuesta: 'Depende de la estación, para llegar arriba con el atardecer: 17:00 en invierno, 17:30 en otoño, 18:30 en primavera y 20:00 en verano.'
 - pregunta: ¿Qué incluye?
@@ -64,7 +64,7 @@ preguntasFrecuentes:
 opinionEditorial: 'Ver Sevilla desde los tejados al atardecer es de esas cosas que cambian la idea que tienes de la ciudad: la Giralda, las cúpulas y los campanarios encendiéndose a la vez, con alguien que te cuenta qué es cada cosa. Acabar en las Setas con una copa es un buen cierre.
 
 
-  Para dos personas sale caro, 192 € cada una, porque es privado. Con cuatro baja a unos 92 € por persona. Si vais en grupo pequeño y buscáis una tarde distinta, merece la pena; si solo queréis las vistas, la entrada a las Setas por libre es mucho más barata.'
+  Para dos personas sale caro, 172 € cada una, porque es privado. Con cuatro baja a unos 92 € por persona. Si vais en grupo pequeño y buscáis una tarde distinta, merece la pena; si solo queréis las vistas, la entrada a las Setas por libre es mucho más barata.'
 atraccionesRelacionadas:
 - tours-a-pie
 categoria: toursCiudad

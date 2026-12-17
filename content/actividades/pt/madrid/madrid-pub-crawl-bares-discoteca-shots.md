@@ -12,7 +12,7 @@ slugs:
   it: madrid-pub-crawl-bar-discoteca-shot
 duracion: 5 horas
 duracionMinutos: 300
-precioDesde: 19
+precioDesde: 17
 moneda: EUR
 idiomas:
 - es

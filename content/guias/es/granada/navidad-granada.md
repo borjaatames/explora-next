@@ -137,7 +137,7 @@ Si no esquiáis, la **Alpujarra** en invierno, con chimeneas encendidas y nieve 
 
 ## Flamenco en el Sacromonte
 
-Las cuevas del Sacromonte son el plan nocturno por excelencia. La **Cueva La Rocío** tiene espectáculo de hora y media desde 35 €; en diciembre conviene reservar, y lleva abrigo para la subida y la vuelta.
+Las cuevas del Sacromonte son el plan nocturno por excelencia. La **Cueva La Rocío** tiene espectáculo de hora y media desde 38 €; en diciembre conviene reservar, y lleva abrigo para la subida y la vuelta.
 
 [actividad: flamenco-cueva-la-rocio-sacromonte]
 

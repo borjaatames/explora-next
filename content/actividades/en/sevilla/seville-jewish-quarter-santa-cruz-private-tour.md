@@ -2,14 +2,14 @@
 titulo: 'Seville Jewish Quarter and Santa Cruz: Private Walking Tour'
 slug: seville-jewish-quarter-santa-cruz-private-tour
 ciudad: sevilla
-descripcion: 'Private 1 h 30 walking tour of Seville''s old Jewish Quarter, today the Santa Cruz neighbourhood, with a local guide just for your group: history, legends and hidden corners. Price per group: €125 for 1 to 4 people.'
+descripcion: 'Private 1 h 30 walking tour of Seville''s old Jewish Quarter, today the Santa Cruz neighbourhood, with a local guide just for your group: history, legends and hidden corners. Price per group: €145 for 1 to 4 people.'
 slugs:
   es: juderia-santa-cruz-sevilla-tour-privado
   en: seville-jewish-quarter-santa-cruz-private-tour
   it: siviglia-quartiere-ebraico-santa-cruz-tour-privato
 duracion: 1 hour 30 minutes
 duracionMinutos: 90
-precioDesde: 125
+precioDesde: 145
 moneda: EUR
 idiomas:
 - es
@@ -23,7 +23,7 @@ highlights:
 - Private local guide, just for your group, in Spanish or English
 - The story of Seville's medieval Jewish Quarter
 - Legends, characters and hidden corners of Santa Cruz
-- 'Price per group: €125 for 1 to 4 people and €175 for 5 to 10'
+- 'Price per group: €145 for 1 to 4 people and €175 for 5 to 10'
 incluye:
 - Private local guide (Spanish or English; Italian on request)
 - Guided walk through the Santa Cruz neighbourhood
@@ -44,19 +44,19 @@ detallesPracticos:
 informacionImportante:
   aTenerEnCuenta:
   - 'It''s an outdoor walk: it doesn''t go into monuments'
-  - 'Price per group: €125 for up to 4 people, €175 for 5 to 10'
+  - 'Price per group: €145 for up to 4 people, €175 for 5 to 10'
 accesibilidad: Narrow cobbled streets; uncomfortable in places with a wheelchair or pushchair.
 politicaCancelacion: Free cancellation with a full refund if you cancel at least 24 hours in advance. No refund within the last 24 hours.
 preguntasFrecuentes:
 - pregunta: Is the price per person or per group?
-  respuesta: 'Per group: €125 for 1 to 4 people and €175 for 5 to 10.'
+  respuesta: 'Per group: €145 for 1 to 4 people and €175 for 5 to 10.'
 - pregunta: Do you go into any monuments?
   respuesta: No, it's a walk through the streets and squares of the neighbourhood. It pairs well with the Alcázar, right next door.
 - pregunta: What languages is it in?
   respuesta: Spanish or English; Italian on request.
 - pregunta: Can I cancel?
   respuesta: Yes, free of charge up to 24 hours before, with a full refund. After that there is no refund.
-opinionEditorial: You can walk through Santa Cruz in ten minutes and learn nothing, yet it's the neighbourhood with the most history per square metre in Seville. Private and at €125 for up to 4 people, it's one of the most affordable private tours in the city.
+opinionEditorial: You can walk through Santa Cruz in ten minutes and learn nothing, yet it's the neighbourhood with the most history per square metre in Seville. Private and at €145 for up to 4 people, it's one of the most affordable private tours in the city.
 atraccionesRelacionadas:
 - santa-cruz
 - tours-a-pie
@@ -91,9 +91,9 @@ privada: true
 precioPorGrupo: true
 preciosGrupo:
 - personas: 2
-  total: 125
+  total: 145
 - personas: 4
-  total: 125
+  total: 145
 - personas: 6
   total: 175
 ---
@@ -104,10 +104,10 @@ You meet your guide in **Plaza del Triunfo** and in **1 h 30**, with your group 
 
 ## How it works
 
-It's **private** and priced **per group**: €125 for 1 to 4 people and €175 for 5 to 10. It's an outdoor walk with no tickets.
+It's **private** and priced **per group**: €145 for 1 to 4 people and €175 for 5 to 10. It's an outdoor walk with no tickets.
 
 ## Who I recommend it to
 
 - Anyone interested in Seville's Jewish history.
-- Families and small groups: for 4 people it's about €31 a head.
+- Families and small groups: for 4 people it's about €36 a head.
 - To combine with the Alcázar, right next door.

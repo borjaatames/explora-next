@@ -9,7 +9,7 @@ slugs:
   fr: jerez-visite-privee-a-pied-alcazar-cathedrale
 duracion: 2 horas y 30 minutos
 duracionMinutos: 150
-precioDesde: 135
+precioDesde: 170
 moneda: EUR
 idiomas:
 - es
@@ -46,7 +46,7 @@ informacionImportante:
   - Calzado cómodo
   aTenerEnCuenta:
   - Mínimo 2 personas (máximo 9). De martes a viernes
-  - 'Precio por persona: unos 135 € en pareja y unos 79 € si sois 4'
+  - 'Precio por persona: unos 170 € en pareja y unos 89 € si sois 4'
   - Los menores deben ir acompañados de un adulto
 accesibilidad: El operador no indica que sea accesible en silla de ruedas.
 politicaCancelacion: Cancelación gratuita con reembolso íntegro si cancelas con 24 horas de antelación. Dentro de las 24 horas previas no hay reembolso.
@@ -58,11 +58,11 @@ preguntasFrecuentes:
 - pregunta: ¿Qué días se hace?
   respuesta: De martes a viernes.
 - pregunta: ¿Cuánto cuesta?
-  respuesta: 'Es privado: unos 135 € por persona en pareja (270 € en total) y unos 79 € por persona si sois 4.'
+  respuesta: 'Es privado: unos 170 € por persona en pareja (340 € en total) y unos 89 € por persona si sois 4.'
 opinionEditorial: 'Jerez se conoce por el vino, pero su casco antiguo esconde mucho más: un alcázar almohade, una catedral con arbotantes espectaculares y palacios de las familias bodegueras. Este paseo privado te lo enseña todo en dos horas y media, con las entradas al Alcázar y a la Catedral incluidas.
 
 
-  En pareja sale por unos 135 € por persona; en grupo de 4, unos 79 €. Aún no tiene opiniones publicadas en este tour.'
+  En pareja sale por unos 170 € por persona; en grupo de 4, unos 89 €. Aún no tiene opiniones publicadas en este tour.'
 categoria: toursCiudad
 atraccionesRelacionadas:
 - centro

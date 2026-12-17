@@ -2,14 +2,14 @@
 titulo: 'Siviglia: tour privato a piedi nel centro storico'
 slug: siviglia-tour-privato-a-piedi-centro-storico
 ciudad: sevilla
-descripcion: 'Tour privato a piedi di 2 ore e 30 nel centro storico di Siviglia con una guida locale solo per il tuo gruppo: la Cattedrale e l’Alcázar dall’esterno, angoli nascosti e leggende. Prezzo per gruppo: 160 € da 1 a 4 persone.'
+descripcion: 'Tour privato a piedi di 2 ore e 30 nel centro storico di Siviglia con una guida locale solo per il tuo gruppo: la Cattedrale e l’Alcázar dall’esterno, angoli nascosti e leggende. Prezzo per gruppo: 180 € da 1 a 4 persone.'
 slugs:
   es: sevilla-tour-privado-a-pie-casco-historico
   en: seville-private-walking-tour-old-town
   it: siviglia-tour-privato-a-piedi-centro-storico
 duracion: 2 ore e 30 minuti
 duracionMinutos: 150
-precioDesde: 160
+precioDesde: 180
 moneda: EUR
 idiomas:
 - es
@@ -25,7 +25,7 @@ highlights:
 - Cattedrale e Real Alcázar dall’esterno, e angoli nascosti
 - Dalla Siviglia fenicia e romana a quella andalusa
 - Ritmo e temi adattati ai tuoi interessi
-- 'Prezzo per gruppo: 160 € da 1 a 4 persone'
+- 'Prezzo per gruppo: 180 € da 1 a 4 persone'
 incluye:
 - Tour privato a piedi con guida locale
 noIncluye:
@@ -47,10 +47,10 @@ detallesPracticos:
   accesibleSilla: false
 politicaCancelacion: Cancellazione gratuita fino a 24 ore prima dell’inizio, con rimborso completo.
 avisoReserva: 'La guida in italiano è disponibile su richiesta: quando prenoti, scrivi nelle note che vuoi il tour in italiano. Se in quella data non ci fosse una guida italiana, il fornitore te lo comunica prima e il tour si fa in spagnolo o in inglese.'
-opinionEditorial: A 160 € fino a 4 persone, è uno dei tour privati più accessibili di Siviglia. Resta all’esterno dei monumenti, quindi abbinalo all’ingresso all’Alcázar o alla Cattedrale.
+opinionEditorial: A 180 € fino a 4 persone, è uno dei tour privati più accessibili di Siviglia. Resta all’esterno dei monumenti, quindi abbinalo all’ingresso all’Alcázar o alla Cattedrale.
 preguntasFrecuentes:
 - pregunta: Il prezzo è a persona o a gruppo?
-  respuesta: 'A gruppo: 160 € da 1 a 4 persone.'
+  respuesta: 'A gruppo: 180 € da 1 a 4 persone.'
 - pregunta: Si entra nella Cattedrale o nell’Alcázar?
   respuesta: No, si vedono dall’esterno. È una passeggiata nel centro storico.
 - pregunta: È in italiano?
@@ -89,9 +89,9 @@ privada: true
 precioPorGrupo: true
 preciosGrupo:
 - personas: 2
-  total: 160
+  total: 180
 - personas: 4
-  total: 160
+  total: 180
 ---
 
 ## Com’è il tour
@@ -100,9 +100,9 @@ Incontri la guida in **Plaza de San Francisco**, o dove preferisci, e per 2 ore 
 
 ## Come funziona
 
-È **privato** e il prezzo è **per gruppo**: 160 € da 1 a 4 persone. Non include ingressi.
+È **privato** e il prezzo è **per gruppo**: 180 € da 1 a 4 persone. Non include ingressi.
 
 ## A chi lo consiglio
 
 - A chi arriva a Siviglia e vuole orientarsi il primo giorno.
-- A famiglie e gruppi fino a 4: costa 40 € a testa.
+- A famiglie e gruppi fino a 4: costa 45 € a testa.

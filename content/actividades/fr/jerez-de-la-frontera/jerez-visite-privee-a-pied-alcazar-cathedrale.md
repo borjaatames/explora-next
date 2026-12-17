@@ -9,7 +9,7 @@ slugs:
   fr: jerez-visite-privee-a-pied-alcazar-cathedrale
 duracion: 2 h 30 min
 duracionMinutos: 150
-precioDesde: 135
+precioDesde: 170
 moneda: EUR
 idiomas:
 - es
@@ -46,7 +46,7 @@ informacionImportante:
   - Chaussures confortables
   aTenerEnCuenta:
   - Minimum 2 personnes (maximum 9). Du mardi au vendredi
-  - 'Prix par personne : environ 135 € à deux et environ 79 € à quatre'
+  - 'Prix par personne : environ 170 € à deux et environ 89 € à quatre'
   - Les enfants doivent être accompagnés d'un adulte
 accesibilidad: L'opérateur n'indique pas que la visite est accessible en fauteuil roulant.
 politicaCancelacion: Annulation gratuite avec remboursement intégral jusqu'à 24 heures avant. Aucun remboursement dans les 24 heures précédant le début.
@@ -58,11 +58,11 @@ preguntasFrecuentes:
 - pregunta: Quels jours a-t-elle lieu ?
   respuesta: Du mardi au vendredi.
 - pregunta: Combien coûte-t-elle ?
-  respuesta: 'C''est une visite privée : environ 135 € par personne à deux (270 € au total) et environ 79 € par personne à quatre.'
+  respuesta: 'C''est une visite privée : environ 170 € par personne à deux (340 € au total) et environ 89 € par personne à quatre.'
 opinionEditorial: 'Jerez est célèbre pour son xérès, mais sa vieille ville cache bien plus : une forteresse almohade, une cathédrale aux arcs-boutants spectaculaires et les palais des dynasties du xérès. Cette promenade privée vous montre tout cela en deux heures et demie, billets pour l''Alcázar et la cathédrale inclus.
 
 
-  À deux, comptez environ 135 € par personne ; à quatre, environ 79 €. Pas encore d''avis publiés pour cette visite.'
+  À deux, comptez environ 170 € par personne ; à quatre, environ 89 €. Pas encore d''avis publiés pour cette visite.'
 categoria: toursCiudad
 atraccionesRelacionadas:
 - centro

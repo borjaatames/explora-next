@@ -2,7 +2,7 @@
 titulo: Flamenco Show at Cueva La Rocío in Sacromonte
 slug: flamenco-show-cueva-la-rocio-sacromonte
 ciudad: granada
-descripcion: A 1.5-hour flamenco show at Cueva La Rocío, a cave in Granada's Sacromonte, with a drink included. Pure, traditional flamenco, from €35 per person.
+descripcion: A 1.5-hour flamenco show at Cueva La Rocío, a cave in Granada's Sacromonte, with a drink included. Pure, traditional flamenco, from €38 per person.
 slugs:
   es: flamenco-cueva-la-rocio-sacromonte
   en: flamenco-show-cueva-la-rocio-sacromonte
@@ -12,7 +12,7 @@ slugs:
   pt: flamenco-gruta-la-rocio-sacromonte-granada
 duracion: 1 hour 30 minutes
 duracionMinutos: 90
-precioDesde: 35
+precioDesde: 38
 moneda: EUR
 idiomas:
 - es
@@ -26,7 +26,7 @@ highlights:
 - Flamenco in a Sacromonte cave, the home of Granada's zambra
 - 1.5-hour show of pure, traditional flamenco
 - One drink included
-- From €35 per person, no minimum group size
+- From €38 per person, no minimum group size
 incluye:
 - Flamenco show
 - One drink
@@ -51,10 +51,10 @@ detallesPracticos:
   accesibleSilla: false
   edadMinima: 10
 politicaCancelacion: Free cancellation up to 24 hours before the start, with a full refund.
-opinionEditorial: 'Watching flamenco in a Sacromonte cave is one of those things you have to do in Granada: the space is small and whitewashed, and the artists are a couple of metres away. La Rocío is one of the classic caves on Camino del Sacromonte, and at €35 with a drink the price is reasonable. Eat beforehand or book a table, because dinner isn''t included.'
+opinionEditorial: 'Watching flamenco in a Sacromonte cave is one of those things you have to do in Granada: the space is small and whitewashed, and the artists are a couple of metres away. La Rocío is one of the classic caves on Camino del Sacromonte, and at €38 with a drink the price is reasonable. Eat beforehand or book a table, because dinner isn''t included.'
 preguntasFrecuentes:
 - pregunta: How much does it cost?
-  respuesta: €35 per person, with one drink included. It can be booked from 1 person.
+  respuesta: €38 per person, with one drink included. It can be booked from 1 person.
 - pregunta: Where is the show?
   respuesta: At Cueva La Rocío, Camino del Sacromonte 70, in Granada's Sacromonte quarter.
 - pregunta: Is dinner included?
@@ -107,7 +107,7 @@ A **1.5-hour flamenco show** at **Cueva La Rocío**, one of the caves on Camino 
 
 ## How it works
 
-You make your own way to the cave at **Camino del Sacromonte 70**. The price, **€35 per person**, includes **one drink**. Dinner isn't included: the supplier recommends eating beforehand, although you can ask about a table before the show. Transfers aren't included either.
+You make your own way to the cave at **Camino del Sacromonte 70**. The price, **€38 per person**, includes **one drink**. Dinner isn't included: the supplier recommends eating beforehand, although you can ask about a table before the show. Transfers aren't included either.
 
 ## Who I recommend it for
 

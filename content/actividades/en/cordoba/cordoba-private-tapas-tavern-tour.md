@@ -8,7 +8,7 @@ slugs:
   en: cordoba-private-tapas-tavern-tour
 duracion: 3 hours
 duracionMinutos: 180
-precioDesde: 225
+precioDesde: 198
 moneda: EUR
 idiomas: []
 proveedor: bokun
@@ -43,7 +43,7 @@ informacionImportante:
   - Comfortable shoes
   aTenerEnCuenta:
   - Minimum 2 people per booking (maximum 9)
-  - 'Price per person: about €225 for two and about €151 for four'
+  - 'Price per person: about €198 for two and about €115 for four'
   - Tell the operator about allergies, intolerances or if you want the vegetarian option when booking
   - Children must be accompanied by an adult
 accesibilidad: The operator does not state that it is wheelchair accessible.
@@ -52,7 +52,7 @@ preguntasFrecuentes:
 - pregunta: What will we eat and drink?
   respuesta: 'Three tapas and drinks per person across three traditional taverns: some well-known Córdoba dishes and others most visitors never come across.'
 - pregunta: How much does it cost?
-  respuesta: 'It''s private, so the price per person drops as your group grows: about €225 per person for two (€450 in total) and about €151 per person for four.'
+  respuesta: 'It''s private, so the price per person drops as your group grows: about €198 per person for two (€396 in total) and about €115 per person for four.'
 - pregunta: Is there a vegetarian option?
   respuesta: Yes. Ask for it when booking, along with any allergies or intolerances.
 - pregunta: Where does it start and end?
@@ -60,7 +60,7 @@ preguntasFrecuentes:
 opinionEditorial: 'A good way to eat in Córdoba without falling into tourist traps: three old-school taverns, with a guide explaining what you''re eating and why. It works well alongside a day of sightseeing, at lunchtime or in the evening.
 
 
-  Being private, it''s pricey for two (about €225 each) and much better value in a group: for four it drops to about €151 per head. No published reviews yet.'
+  Being private, it''s pricey for two (about €198 each) and much better value in a group: for four it drops to about €115 per head. No published reviews yet.'
 categoria: toursGastronomicos
 keywords:
 - cordoba tapas tour

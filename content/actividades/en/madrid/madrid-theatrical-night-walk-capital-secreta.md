@@ -8,7 +8,7 @@ slugs:
   en: madrid-theatrical-night-walk-capital-secreta
 duracion: 1 hour
 duracionMinutos: 60
-precioDesde: 28
+precioDesde: 35
 moneda: EUR
 idiomas: []
 proveedor: bokun
@@ -51,7 +51,7 @@ preguntasFrecuentes:
   respuesta: 'No. The booking is non-refundable: no refund if you cancel or don''t turn up.'
 - pregunta: Where does it start?
   respuesta: In central Madrid. The exact spot comes with your booking confirmation.
-opinionEditorial: 'It''s a short, different way to spend an evening in Madrid: an hour''s walk through the centre in a period cloak, with an audio guide and the city''s stories and legends played out like a small show. At €28 per person it works well as a first plan before dinner.
+opinionEditorial: 'It''s a short, different way to spend an evening in Madrid: an hour''s walk through the centre in a period cloak, with an audio guide and the city''s stories and legends played out like a small show. At €35 per person it works well as a first plan before dinner.
 
 
   Two things before you book: it can''t be cancelled for a refund, and the meeting point is only given on confirmation. If your plans aren''t fixed yet, wait until they are.'

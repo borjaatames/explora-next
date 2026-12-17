@@ -137,7 +137,7 @@ Wer nicht Ski fährt: Die **Alpujarra** im Winter, mit Kaminfeuer und Schnee auf
 
 ## Flamenco im Sacromonte
 
-Die Höhlen des Sacromonte sind das Abendprogramm in Granada schlechthin. Die **Cueva La Rocío** bietet eine anderthalbstündige Show ab 35 €; im Dezember reservieren und für den Weg hinauf und zurück eine Jacke mitnehmen.
+Die Höhlen des Sacromonte sind das Abendprogramm in Granada schlechthin. Die **Cueva La Rocío** bietet eine anderthalbstündige Show ab 38 €; im Dezember reservieren und für den Weg hinauf und zurück eine Jacke mitnehmen.
 
 [actividad: flamenco-cueva-la-rocio-sacromonte]
 

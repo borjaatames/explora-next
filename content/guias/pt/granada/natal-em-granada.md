@@ -138,7 +138,7 @@ Se não esquiarem, a **Alpujarra** no inverno, com lareiras acesas e neve nos cu
 
 ## Flamenco no Sacromonte
 
-As grutas do Sacromonte são o programa noturno por excelência. A **Cueva La Rocío** tem espetáculo de hora e meia desde 35 €; em dezembro convém reservar, e leve agasalho para a subida e o regresso.
+As grutas do Sacromonte são o programa noturno por excelência. A **Cueva La Rocío** tem espetáculo de hora e meia desde 38 €; em dezembro convém reservar, e leve agasalho para a subida e o regresso.
 
 [actividad: flamenco-cueva-la-rocio-sacromonte]
 

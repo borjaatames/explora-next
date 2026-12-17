@@ -2,14 +2,14 @@
 titulo: 'Siviglia misteriosa: tour privato delle leggende al tramonto'
 slug: siviglia-misteriosa-tour-privato-tramonto
 ciudad: sevilla
-descripcion: 'Tour privato a piedi di 1 h 30 nel centro storico di Siviglia al tramonto, con una guida locale solo per il tuo gruppo: leggende, delitti e misteri della città. Prezzo per gruppo: 125 € da 1 a 4 persone.'
+descripcion: 'Tour privato a piedi di 1 h 30 nel centro storico di Siviglia al tramonto, con una guida locale solo per il tuo gruppo: leggende, delitti e misteri della città. Prezzo per gruppo: 145 € da 1 a 4 persone.'
 slugs:
   es: sevilla-misteriosa-tour-privado-atardecer
   en: mysterious-seville-private-tour-sunset
   it: siviglia-misteriosa-tour-privato-tramonto
 duracion: 1 ora e 30 minuti
 duracionMinutos: 90
-precioDesde: 125
+precioDesde: 145
 moneda: EUR
 idiomas:
 - es
@@ -24,7 +24,7 @@ highlights:
 - Passeggiata al tramonto nel centro storico
 - Leggende, delitti e misteri di Siviglia
 - Guida locale privata, solo per il tuo gruppo
-- 'Prezzo per gruppo: 125 € da 1 a 4 persone e 175 € da 5 a 10'
+- 'Prezzo per gruppo: 145 € da 1 a 4 persone e 175 € da 5 a 10'
 incluye:
 - Guida locale privata
 - Passeggiata a piedi nel centro storico
@@ -45,13 +45,13 @@ detallesPracticos:
 informacionImportante:
   aTenerEnCuenta:
   - Si svolge all’aperto, al tramonto
-  - 'Prezzo per gruppo: 125 € fino a 4 persone, 175 € da 5 a 10'
+  - 'Prezzo per gruppo: 145 € fino a 4 persone, 175 € da 5 a 10'
 avisoReserva: 'La guida in italiano è disponibile su richiesta: quando prenoti, scrivi nelle note che vuoi il tour in italiano. Se in quella data non ci fosse una guida italiana, il fornitore te lo comunica prima e il tour si fa in spagnolo o in inglese.'
 accesibilidad: Percorso a piedi per le vie del centro, alcune lastricate.
 politicaCancelacion: Cancellazione gratuita con rimborso completo fino a 24 ore prima. Nelle 24 ore precedenti non è previsto alcun rimborso.
 preguntasFrecuentes:
 - pregunta: Il prezzo è a persona o a gruppo?
-  respuesta: 'A gruppo: 125 € da 1 a 4 persone e 175 € da 5 a 10.'
+  respuesta: 'A gruppo: 145 € da 1 a 4 persone e 175 € da 5 a 10.'
 - pregunta: Fa paura? Possono venire i bambini?
   respuesta: È una passeggiata fatta di storie e leggende, non un percorso horror. I bambini possono venire; decidi tu se il tema fa per loro.
 - pregunta: A che ora inizia?
@@ -99,9 +99,9 @@ privada: true
 precioPorGrupo: true
 preciosGrupo:
 - personas: 2
-  total: 125
+  total: 145
 - personas: 4
-  total: 125
+  total: 145
 - personas: 6
   total: 175
 ---
@@ -112,9 +112,9 @@ Incontri la guida sulla **scalinata delle Setas** al calar della sera e per **1 
 
 ## Come funziona
 
-È **privato** e il prezzo è **per gruppo**: 125 € da 1 a 4 persone e 175 € da 5 a 10. Si svolge all’aperto, senza ingressi.
+È **privato** e il prezzo è **per gruppo**: 145 € da 1 a 4 persone e 175 € da 5 a 10. Si svolge all’aperto, senza ingressi.
 
 ## A chi lo consiglio
 
 - A chi ha già visto i monumenti e vuole un’altra Siviglia.
-- A coppie, famiglie e gruppi di amici: in 4 persone costa circa 31 € a testa.
+- A coppie, famiglie e gruppi di amici: in 4 persone costa circa 36 € a testa.

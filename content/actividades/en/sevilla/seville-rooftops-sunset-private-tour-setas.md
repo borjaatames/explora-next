@@ -8,7 +8,7 @@ slugs:
   en: seville-rooftops-sunset-private-tour-setas
 duracion: 2 hours 30 minutes
 duracionMinutos: 150
-precioDesde: 192
+precioDesde: 172
 moneda: EUR
 idiomas:
 - es
@@ -54,7 +54,7 @@ accesibilidad: Not wheelchair or pushchair accessible.
 politicaCancelacion: Free cancellation with a full refund up to 24 hours before. No refund within 24 hours of the start.
 preguntasFrecuentes:
 - pregunta: How much is it for two?
-  respuesta: From €192 per person, €384 in total for two. For 4 people it's €368 in total, about €92 each.
+  respuesta: From €172 per person, €344 in total for two. For 4 people it's €368 in total, about €92 each.
 - pregunta: What time does it start?
   respuesta: 'It depends on the season, so you''re up top at sunset: 17:00 in winter, 17:30 in autumn, 18:30 in spring and 20:00 in summer.'
 - pregunta: What's included?
@@ -64,7 +64,7 @@ preguntasFrecuentes:
 opinionEditorial: 'Seeing Seville from its rooftops at sunset changes how you see the city: the Giralda, domes and bell towers lighting up together, with someone telling you what each one is. Finishing at Las Setas with a drink is a fine way to end.
 
 
-  For two it''s pricey, €192 each, because it''s private. With four it drops to about €92 per person. For a small group after a different kind of evening it''s worth it; if you just want the views, a Las Setas ticket on your own is far cheaper.'
+  For two it''s pricey, €172 each, because it''s private. With four it drops to about €92 per person. For a small group after a different kind of evening it''s worth it; if you just want the views, a Las Setas ticket on your own is far cheaper.'
 atraccionesRelacionadas:
 - tours-a-pie
 categoria: toursCiudad

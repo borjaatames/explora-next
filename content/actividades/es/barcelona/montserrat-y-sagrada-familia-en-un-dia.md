@@ -8,7 +8,7 @@ slugs:
   en: montserrat-and-sagrada-familia-day-trip
 duracion: 7 horas y 15 minutos
 duracionMinutos: 435
-precioDesde: 270
+precioDesde: 295
 moneda: EUR
 idiomas:
 - en
@@ -53,7 +53,7 @@ informacionImportante:
   aTenerEnCuenta:
   - Al reservar hay que dar el nombre completo de todos los participantes para las entradas a la Sagrada Familia
   - Si reservas a última hora y la Moreneta está agotada, visitas el resto del monasterio igualmente
-  - 'Precio en pareja: desde unos 270 € por persona con audioguía y unos 310 € con guía oficial; con 4 personas, desde unos 196 €'
+  - 'Precio en pareja: desde unos 295 € por persona con audioguía y unos 310 € con guía oficial; con 4 personas, desde unos 211 €'
 accesibilidad: El operador indica que no es accesible en silla de ruedas ni con carrito.
 politicaCancelacion: Cancelación gratuita con reembolso íntegro si cancelas con 24 horas de antelación. Dentro de las 24 horas previas no hay reembolso.
 preguntasFrecuentes:
@@ -68,7 +68,7 @@ preguntasFrecuentes:
 opinionEditorial: 'Para quien tiene pocos días y quiere tachar dos imprescindibles de una vez: Montserrat por la mañana en coche, sin trenes, y la Sagrada Familia por la tarde con la entrada ya resuelta.
 
 
-  Es una actividad nueva, sin opiniones aún, y solo en inglés. En pareja sale desde unos 270 € por persona con audioguía en la Sagrada Familia; si sois 4, baja a unos 196 €.'
+  Es una actividad nueva, sin opiniones aún, y solo en inglés. En pareja sale desde unos 295 € por persona con audioguía en la Sagrada Familia; si sois 4, baja a unos 211 €.'
 atraccionesRelacionadas:
 - montserrat
 - sagrada-familia

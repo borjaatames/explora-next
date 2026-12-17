@@ -2,12 +2,12 @@
 titulo: 'Montjuïc cable car: return ticket and audio tour'
 slug: montjuic-cable-car-ticket-audio-tour
 ciudad: barcelona
-descripcion: 'Return ticket on the Montjuïc cable car with an audio tour in English: views of the city and the port, plus the Cactus and Laribal gardens. From €30.'
+descripcion: 'Return ticket on the Montjuïc cable car with an audio tour in English: views of the city and the port, plus the Cactus and Laribal gardens. From €35.'
 slugs:
   en: montjuic-cable-car-ticket-audio-tour
 duracion: 2 hours
 duracionMinutos: 120
-precioDesde: 30
+precioDesde: 35
 moneda: EUR
 idiomas:
 - en
@@ -51,7 +51,7 @@ politicaCancelacion: 'Non-refundable: once booked, it cannot be cancelled or cha
 opinionEditorial: 'The cable car is short, but the views are among the best in Barcelona. Watch out for the classic mistake: this is the Montjuïc cable car, not the one from the port. It is non-refundable.'
 preguntasFrecuentes:
 - pregunta: How much does it cost?
-  respuesta: From €30 per person.
+  respuesta: From €35 per person.
 - pregunta: Is the entry ticket included?
   respuesta: 'Yes: return ticket on the Montjuïc cable car.'
 - pregunta: Is there a guide?
