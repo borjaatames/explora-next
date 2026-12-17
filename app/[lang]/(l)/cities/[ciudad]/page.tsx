@@ -15,6 +15,8 @@ import MasActividadesEnIngles, {
   esIdiomaCatalogoParcial,
 } from "@/components/ciudad/MasActividadesEnIngles";
 import GuiasDeCiudadLista from "@/components/ciudad/GuiasDeCiudadLista";
+import HotelesCiudad from "@/components/ciudad/HotelesCiudad";
+import { obtenerHotelesDeCiudad, urlHotelesSiExiste } from "@/lib/hoteles";
 import { slugParejaCiudad } from "@/lib/i18n/slugs";
 import { esIdiomaActivo, IDIOMA_LOCALE } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/getDictionary";
@@ -340,6 +342,14 @@ export default async function CiudadPage({ params }: Props) {
         urlTodas={urlGuias}
         textoVerTodas={strings.guiasVerTodas}
         textoMinLectura={strings.minLectura}
+      />
+
+      <HotelesCiudad
+        idioma={lang}
+        nombreCiudad={ciudad.nombre}
+        hoteles={obtenerHotelesDeCiudad(lang, params.ciudad)}
+        urlHoteles={urlHotelesSiExiste(lang, params.ciudad)}
+        urlGuia={guiasDeCiudad.find((g) => (g.slugs?.es ?? g.slug).startsWith("donde-alojarse-en"))?.url ?? null}
       />
 
       <DatosClaveCiudad idioma={lang} datos={ciudad.datosClave ?? []} />

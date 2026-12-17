@@ -12,6 +12,8 @@ import { obtenerActividadesParaPaginaCiudad, obtenerListaActividadesPorCiudad } 
 import EscaparateActividades from "@/components/ciudad/EscaparateActividades";
 import CtaCiudadCard from "@/components/ciudad/CtaCiudadCard";
 import GuiasDeCiudadLista from "@/components/ciudad/GuiasDeCiudadLista";
+import HotelesCiudad from "@/components/ciudad/HotelesCiudad";
+import { obtenerHotelesDeCiudad, urlHotelesSiExiste } from "@/lib/hoteles";
 import { slugParejaCiudad } from "@/lib/i18n/slugs";
 import {
   hreflangAlternates,
@@ -177,6 +179,14 @@ export default async function CiudadPage({ params }: Props) {
         urlTodas={urlGuias}
         textoVerTodas={"Ver todas las guías de " + ciudad.nombre}
         textoMinLectura="min lectura"
+      />
+
+      <HotelesCiudad
+        idioma={"es"}
+        nombreCiudad={ciudad.nombre}
+        hoteles={obtenerHotelesDeCiudad("es", params.ciudad)}
+        urlHoteles={urlHotelesSiExiste("es", params.ciudad)}
+        urlGuia={guiasDeCiudad.find((g) => (g.slugs?.es ?? g.slug).startsWith("donde-alojarse-en"))?.url ?? null}
       />
 
       <DatosClaveCiudad idioma={"es"} datos={ciudad.datosClave ?? []} />
