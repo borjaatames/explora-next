@@ -16,8 +16,7 @@ idiomas:
 proveedor: bokun
 bokunProductId: 1106450
 urlReserva: ''
-cancelacionGratuita: true
-horasCancelacion: 24
+cancelacionGratuita: false
 highlights:
 - Transporte privado ida y vuelta desde tu alojamiento en Marbella
 - Visita guiada privada de 2 horas en Sevilla
@@ -42,7 +41,7 @@ detallesPracticos:
   ticketMovil: true
   confirmacionInmediata: true
   accesibleSilla: false
-politicaCancelacion: Cancelación gratuita hasta 24 horas antes del inicio, con reembolso completo.
+politicaCancelacion: "No reembolsable: una vez hecha la reserva no se devuelve el importe."
 opinionEditorial: Sevilla desde Marbella es un día largo, pero en coche privado se lleva bien. El guía enseña los monumentos por fuera; si quieres entrar en la Catedral o el Alcázar, compra las entradas antes y aprovecha el tiempo libre.
 preguntasFrecuentes:
 - pregunta: ¿El precio es por persona o por grupo?
@@ -52,7 +51,7 @@ preguntasFrecuentes:
 - pregunta: ¿Está incluida la comida?
   respuesta: No, la comida se paga aparte. Hay tiempo para comer durante el día.
 - pregunta: ¿Puedo cancelar?
-  respuesta: Sí. La cancelación es gratuita hasta 24 horas antes del inicio, con reembolso completo.
+  respuesta: "No. Esta excursión no es reembolsable: una vez confirmada la reserva no se devuelve el importe."
 atraccionesRelacionadas:
 - excursiones
 categoria: excursionesDia

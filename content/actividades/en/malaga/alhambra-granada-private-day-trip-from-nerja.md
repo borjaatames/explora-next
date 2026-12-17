@@ -18,8 +18,7 @@ idiomas:
 proveedor: bokun
 bokunProductId: 1005871
 urlReserva: ''
-cancelacionGratuita: true
-horasCancelacion: 24
+cancelacionGratuita: false
 highlights:
 - Private return transport from your accommodation in Nerja
 - Private skip-the-line guided visit to the Alhambra
@@ -47,7 +46,7 @@ detallesPracticos:
   ticketMovil: true
   confirmacionInmediata: true
   accesibleSilla: false
-politicaCancelacion: Free cancellation up to 24 hours before the start, with a full refund.
+politicaCancelacion: "Non-refundable: once booked, the amount is not returned."
 opinionEditorial: From Nerja, Granada is an hour and a half away and the Alhambra needs tickets well in advance. This format takes care of everything and leaves the afternoon free for the Albaicín.
 preguntasFrecuentes:
 - pregunta: How much does it cost?
@@ -57,7 +56,7 @@ preguntasFrecuentes:
 - pregunta: Do you pick us up at our accommodation?
   respuesta: Yes, at your hotel or apartment in Nerja, and you are dropped back there at the end of the day.
 - pregunta: Can I cancel?
-  respuesta: Yes. Cancellation is free up to 24 hours before the start, with a full refund.
+  respuesta: "No. This trip is non-refundable: once the booking is confirmed, the amount is not returned."
 atraccionesRelacionadas:
 - alhambra
 - excursiones

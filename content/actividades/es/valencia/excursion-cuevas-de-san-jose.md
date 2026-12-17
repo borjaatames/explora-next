@@ -15,7 +15,7 @@ idiomas:
 - en
 proveedor: bokun
 urlReserva: ''
-cancelacionGratuita: true
+cancelacionGratuita: false
 highlights:
 - Navega el río subterráneo navegable más largo de Europa
 - Paseo en barca por galerías y lagos dentro de la cueva
@@ -33,14 +33,14 @@ detallesPracticos:
   ticketMovil: true
   confirmacionInmediata: true
   edadMinima: 0
-politicaCancelacion: Cancelación gratuita hasta 24 horas antes para recibir el reembolso completo.
+politicaCancelacion: "No reembolsable: una vez hecha la reserva no se devuelve el importe."
 preguntasFrecuentes:
 - pregunta: ¿Dónde están las Cuevas de San José?
   respuesta: En La Vall d'Uixó, en la provincia de Castellón, a algo menos de una hora de Valencia. El tour incluye el transporte, así que no necesitas coche.
 - pregunta: ¿Es apto para niños o personas con movilidad reducida?
   respuesta: Para niños sí, y suele encantarles el paseo en barca. La cueva tiene tramos con escalones y techos bajos, así que para movilidad reducida conviene consultar al operador antes de reservar.
 - pregunta: '¿Cuál es la política de cancelación?'
-  respuesta: 'Cancelación gratuita hasta 24 horas antes para recibir el reembolso completo.'
+  respuesta: "No reembolsable: una vez hecha la reserva no se devuelve el importe."
 - pregunta: '¿Dónde es el punto de encuentro?'
   respuesta: 'Punto de recogida en el centro de Valencia; la ubicación exacta se confirma en la reserva.'
 - pregunta: '¿Qué incluye?'

@@ -15,8 +15,7 @@ idiomas:
 proveedor: bokun
 bokunProductId: 1034927
 urlReserva: ''
-cancelacionGratuita: true
-horasCancelacion: 24
+cancelacionGratuita: false
 highlights:
 - Beach day at Cala Granadella in Jávea
 - Crystal-clear water ideal for swimming and snorkelling
@@ -34,10 +33,10 @@ puntoEncuentro:
 detallesPracticos:
   ticketMovil: true
   confirmacionInmediata: true
-politicaCancelacion: Free cancellation up to 24 hours before the start, with a full refund.
+politicaCancelacion: "Non-refundable: once booked, the amount is not returned."
 preguntasFrecuentes:
 - pregunta: 'What is the cancellation policy?'
-  respuesta: 'Free cancellation up to 24 hours before the start, with a full refund.'
+  respuesta: "Non-refundable: once booked, the amount is not returned."
 - pregunta: 'Where is the meeting point?'
   respuesta: 'Meeting point in Valencia (confirmed when booking).'
 - pregunta: 'What is included?'

@@ -16,8 +16,7 @@ idiomas:
 proveedor: bokun
 bokunProductId: 1106450
 urlReserva: ''
-cancelacionGratuita: true
-horasCancelacion: 24
+cancelacionGratuita: false
 highlights:
 - Private return transport from your accommodation in Marbella
 - 2-hour private guided tour of Seville
@@ -42,7 +41,7 @@ detallesPracticos:
   ticketMovil: true
   confirmacionInmediata: true
   accesibleSilla: false
-politicaCancelacion: Free cancellation up to 24 hours before the start, with a full refund.
+politicaCancelacion: "Non-refundable: once booked, the amount is not returned."
 opinionEditorial: Seville from Marbella is a long day, but by private car it is comfortable. The guide shows the monuments from the outside; if you want to go inside the Cathedral or the Alcázar, buy tickets in advance and use your free time.
 preguntasFrecuentes:
 - pregunta: Is the price per person or per group?
@@ -52,7 +51,7 @@ preguntasFrecuentes:
 - pregunta: Is lunch included?
   respuesta: No, lunch is paid separately. There is time to eat during the day.
 - pregunta: Can I cancel?
-  respuesta: Yes. Cancellation is free up to 24 hours before the start, with a full refund.
+  respuesta: "No. This trip is non-refundable: once the booking is confirmed, the amount is not returned."
 atraccionesRelacionadas:
 - excursiones
 categoria: excursionesDia

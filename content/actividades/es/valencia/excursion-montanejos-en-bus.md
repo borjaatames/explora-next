@@ -15,8 +15,7 @@ idiomas:
 proveedor: bokun
 bokunProductId: 1031892
 urlReserva: ''
-cancelacionGratuita: true
-horasCancelacion: 24
+cancelacionGratuita: false
 highlights:
 - Excursión en bus a Montanejos (Castellón)
 - Fuentes de aguas termales y pozas turquesa
@@ -33,10 +32,10 @@ puntoEncuentro:
 detallesPracticos:
   ticketMovil: true
   confirmacionInmediata: true
-politicaCancelacion: Cancelación gratuita hasta 24 horas antes del inicio, con reembolso completo.
+politicaCancelacion: "No reembolsable: una vez hecha la reserva no se devuelve el importe."
 preguntasFrecuentes:
 - pregunta: '¿Cuál es la política de cancelación?'
-  respuesta: 'Cancelación gratuita hasta 24 horas antes del inicio, con reembolso completo.'
+  respuesta: "No reembolsable: una vez hecha la reserva no se devuelve el importe."
 - pregunta: '¿Dónde es el punto de encuentro?'
   respuesta: 'El punto de encuentro está en Valencia; el lugar exacto se indica al confirmar la reserva.'
 - pregunta: '¿Qué incluye?'
@@ -85,7 +84,7 @@ Un día en **Montanejos** (Castellón), famoso por sus **fuentes de aguas termal
 
 ## Cómo funciona
 
-Excursión de **día completo** en bus desde Valencia, con transporte de ida y vuelta incluido. Reserva y pago aquí mismo; cancelación gratuita hasta 24 horas antes.
+Excursión de **día completo** en bus desde Valencia, con transporte de ida y vuelta incluido. Reserva y pago aquí mismo.
 
 ## A quién se lo recomiendo
 

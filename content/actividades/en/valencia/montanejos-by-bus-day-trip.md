@@ -15,8 +15,7 @@ idiomas:
 proveedor: bokun
 bokunProductId: 1031892
 urlReserva: ''
-cancelacionGratuita: true
-horasCancelacion: 24
+cancelacionGratuita: false
 highlights:
 - Bus day trip to Montanejos (Castellón)
 - Thermal springs and turquoise pools
@@ -33,10 +32,10 @@ puntoEncuentro:
 detallesPracticos:
   ticketMovil: true
   confirmacionInmediata: true
-politicaCancelacion: Free cancellation up to 24 hours before the start, with a full refund.
+politicaCancelacion: "Non-refundable: once booked, the amount is not returned."
 preguntasFrecuentes:
 - pregunta: 'What is the cancellation policy?'
-  respuesta: 'Free cancellation up to 24 hours before the start, with a full refund.'
+  respuesta: "Non-refundable: once booked, the amount is not returned."
 - pregunta: 'Where is the meeting point?'
   respuesta: 'The meeting point is in Valencia; the exact spot is given when your booking is confirmed.'
 - pregunta: 'What is included?'
@@ -85,7 +84,7 @@ A day in **Montanejos** (Castellón), famous for its **thermal springs** and tur
 
 ## How it works
 
-A **full-day** bus trip from Valencia, with round-trip transport included. Booking and payment happen right here; free cancellation up to 24 hours before.
+A **full-day** bus trip from Valencia, with round-trip transport included. Booking and payment happen right here.
 
 ## Who it's for
 

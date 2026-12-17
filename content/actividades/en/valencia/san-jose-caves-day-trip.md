@@ -15,7 +15,7 @@ idiomas:
 - en
 proveedor: bokun
 urlReserva: ''
-cancelacionGratuita: true
+cancelacionGratuita: false
 highlights:
 - Sail the longest navigable underground river in Europe
 - Boat ride through galleries and lakes inside the cave
@@ -33,14 +33,14 @@ detallesPracticos:
   ticketMovil: true
   confirmacionInmediata: true
   edadMinima: 0
-politicaCancelacion: Free cancellation up to 24 hours in advance for a full refund.
+politicaCancelacion: "Non-refundable: once booked, the amount is not returned."
 preguntasFrecuentes:
 - pregunta: Where are the San José Caves?
   respuesta: In La Vall d'Uixó, in the province of Castellón, just under an hour from Valencia. The tour includes transport, so you don't need a car.
 - pregunta: Is it suitable for children or people with reduced mobility?
   respuesta: For children, yes —they usually love the boat ride. The cave has sections with steps and low ceilings, so for reduced mobility it's best to check with the operator before booking.
 - pregunta: 'What is the cancellation policy?'
-  respuesta: 'Free cancellation up to 24 hours in advance for a full refund.'
+  respuesta: "Non-refundable: once booked, the amount is not returned."
 - pregunta: 'Where is the meeting point?'
   respuesta: 'Pickup point in central Valencia; the exact location is confirmed on booking.'
 - pregunta: 'What is included?'

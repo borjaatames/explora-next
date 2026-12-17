@@ -16,8 +16,7 @@ idiomas:
 proveedor: bokun
 bokunProductId: 993477
 urlReserva: ''
-cancelacionGratuita: true
-horasCancelacion: 24
+cancelacionGratuita: false
 highlights:
 - Private return transport from your accommodation in Marbella
 - 2-hour private guided tour of Cádiz and Jerez
@@ -45,7 +44,7 @@ detallesPracticos:
   ticketMovil: true
   confirmacionInmediata: true
   accesibleSilla: false
-politicaCancelacion: Free cancellation up to 24 hours before the start, with a full refund.
+politicaCancelacion: "Non-refundable: once booked, the amount is not returned."
 opinionEditorial: 'Two cities and a bodega in one day: the way to see the province of Cádiz from the Costa del Sol without driving. It is a lot of time in the car, so it suits people who really want that combination.'
 preguntasFrecuentes:
 - pregunta: Is the price per person or per group?
@@ -55,7 +54,7 @@ preguntasFrecuentes:
 - pregunta: Is lunch included?
   respuesta: No, lunch is paid separately. There is time to eat during the day.
 - pregunta: Can I cancel?
-  respuesta: Yes. Cancellation is free up to 24 hours before the start, with a full refund.
+  respuesta: "No. This trip is non-refundable: once the booking is confirmed, the amount is not returned."
 atraccionesRelacionadas:
 - excursiones
 categoria: excursionesDia

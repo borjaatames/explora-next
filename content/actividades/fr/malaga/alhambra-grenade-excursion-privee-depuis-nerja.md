@@ -18,8 +18,7 @@ idiomas:
 proveedor: bokun
 bokunProductId: 1005871
 urlReserva: ''
-cancelacionGratuita: true
-horasCancelacion: 24
+cancelacionGratuita: false
 highlights:
 - Transport privé aller-retour depuis votre logement à Nerja
 - Visite guidée privée de l’Alhambra sans file d’attente
@@ -48,7 +47,7 @@ detallesPracticos:
   ticketMovil: true
   confirmacionInmediata: true
   accesibleSilla: false
-politicaCancelacion: Annulation gratuite jusqu’à 24 heures avant le début, avec remboursement intégral.
+politicaCancelacion: "Non remboursable : une fois la réservation effectuée, le montant n’est pas restitué."
 opinionEditorial: Depuis Nerja, Grenade est à une heure et demie et l’Alhambra exige des billets réservés longtemps à l’avance. Cette formule règle tout et laisse l’après-midi libre pour l’Albaicín.
 preguntasFrecuentes:
 - pregunta: Combien ça coûte ?
@@ -58,7 +57,7 @@ preguntasFrecuentes:
 - pregunta: Venez-vous nous chercher à notre logement ?
   respuesta: Oui, à votre hôtel ou appartement à Nerja, et vous y êtes ramenés en fin de journée.
 - pregunta: Puis-je annuler ?
-  respuesta: Oui. L’annulation est gratuite jusqu’à 24 heures avant le début, avec remboursement intégral.
+  respuesta: "Non. Cette excursion n’est pas remboursable : une fois la réservation confirmée, le montant n’est pas restitué."
 atraccionesRelacionadas:
 - alhambra
 - excursiones
