@@ -10,6 +10,7 @@ direccion: "Calle Londres, 15, 38660 Costa Adeje"
 lat: 28.089518
 lng: -16.738816
 iberostar: "tenerife/joia-salome-by-iberostar"
+cjAid: "17410603"
 titulo: "JOIA Salomé: adults-only boutique hotel in Adeje"
 descripcion: "Adults-only 5-star boutique hotel inside the Anthelia resort in Costa Adeje: all suites with sea views, a 24-hour butler and two private pools."
 resumen: "An adults-only 5-star boutique hotel inside the Anthelia resort, facing Fañabé beach: all sea-view suites with terraces, a 24-hour butler and two pools of its own."

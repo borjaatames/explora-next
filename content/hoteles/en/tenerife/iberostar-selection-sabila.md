@@ -10,6 +10,7 @@ direccion: "Avenida Ernesto Sarti, 5, 38679 Costa Adeje"
 lat: 28.084418
 lng: -16.733768
 iberostar: "tenerife/iberostar-selection-sabila"
+cjAid: "17410599"
 titulo: "Iberostar Selection Sábila: 5★ adults-only, Adeje"
 descripcion: "Adults-only 5-star seafront hotel in Costa Adeje, with a seven-kitchen food market and an aloe vera spa. Who it suits and what's nearby."
 resumen: "An adults-only 5-star hotel on the seafront in Costa Adeje, modern and bright, with a food market of seven kitchens and a spa offering aloe vera treatments."

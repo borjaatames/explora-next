@@ -10,6 +10,7 @@ direccion: "Avenida Ferrara, s/n, 29793 Torrox Costa"
 lat: 36.73317
 lng: -3.97139
 iberostar: "malaga/iberostar-waves-malaga-playa"
+cjAid: "17410597"
 titulo: "Iberostar Waves Málaga Playa: family hotel, Torrox"
 descripcion: "4-star family hotel with direct beach access in Torrox Costa: apartments, Star Camp, spa, a winter indoor pool, and close to Nerja and Frigiliana."
 resumen: "A 4-star family hotel in Andalusian style with gardens and direct beach access in Torrox Costa, offering rooms and apartments for families, the Star Camp club, a spa and an all-inclusive option."

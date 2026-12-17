@@ -10,6 +10,7 @@ direccion: "Avenida América, 2, 07600 Playa de Palma"
 lat: 39.513611
 lng: 2.751454
 iberostar: "mallorca/iberostar-selection-llaut-palma"
+cjAid: "17250287"
 titulo: "Iberostar Selection Llaut Palma: 5★ con spa en Palma"
 descripcion: "Hotel de 5 estrellas en Playa de Palma, a 4 minutos a pie de la playa y 4 km del aeropuerto: spa de 1.300 m², restaurante asiático Katagi Blau y zona solo adultos."
 resumen: "Hotel de 5 estrellas entre pinos en Playa de Palma, a menos de 4 minutos andando de la playa, con un spa de 1.300 m², piscina climatizada, restaurante de fusión asiática y opción de todo incluido."

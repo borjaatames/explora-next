@@ -10,6 +10,7 @@ direccion: "Calle Gran Bretaña, 1, 38660 Costa Adeje"
 lat: 28.076416
 lng: -16.731105
 iberostar: "tenerife/iberostar-waves-las-dalias"
+cjAid: "17410601"
 titulo: "Iberostar Waves Las Dalias: todo incluido en Adeje"
 descripcion: "Hotel de 4 estrellas con todo incluido en Costa Adeje, a 10 minutos a pie de la playa de El Bobo: habitaciones familiares, Star Camp y piscina climatizada en invierno."
 resumen: "Hotel familiar de 4 estrellas con todo incluido en Costa Adeje, a 10 minutos andando de la playa de El Bobo, con habitaciones familiares, club Star Camp y un jacuzzi solo para adultos."

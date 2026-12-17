@@ -10,6 +10,7 @@ direccion: "Avenida Archipiélago, 7, 35580 Playa Blanca (Yaiza)"
 lat: 28.856728
 lng: -13.83922
 iberostar: "lanzarote/iberostar-selection-lanzarote-park"
+cjAid: "17410009"
 titulo: "Iberostar Selection Lanzarote Park: 5★ en Playa Blanca"
 descripcion: "Hotel de 5 estrellas en primera línea de Playa Blanca, con diseño supervisado por César Manrique: piscinas climatizadas, Star Camp, spa y todo incluido. Abierto todo el año."
 resumen: "Hotel de 5 estrellas en primera línea de Playa Blanca cuyo proyecto supervisó César Manrique, con cuatro piscinas climatizadas (dos infantiles) y una cubierta, club Star Camp, spa y opción de todo incluido."

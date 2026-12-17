@@ -10,6 +10,7 @@ direccion: "Pasaje Playas, 1, Las Gaviotas, 35626 Jandía"
 lat: 28.056055
 lng: -14.320577
 iberostar: "fuerteventura/iberostar-selection-fuerteventura-palace"
+cjAid: "17410004"
 titulo: "Iberostar Selection Fuerteventura Palace: 5★ en Jandía"
 descripcion: "Hotel de 5 estrellas renovado, con acceso directo a la playa de Jandía: cuatro piscinas, piscina cubierta, spa, yoga y opción de todo incluido. Pensado para parejas."
 resumen: "Hotel de 5 estrellas recién renovado, frente a la playa de Jandía y con acceso directo a ella, con cuatro piscinas (una cubierta climatizada), spa, yoga y opción de todo incluido. Pensado sobre todo para parejas."

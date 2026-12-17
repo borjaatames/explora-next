@@ -10,6 +10,7 @@ direccion: "Avenida Archipiélago, 7, 35580 Playa Blanca (Yaiza)"
 lat: 28.856728
 lng: -13.83922
 iberostar: "lanzarote/iberostar-selection-lanzarote-park"
+cjAid: "17410009"
 titulo: "Iberostar Selection Lanzarote Park: 5★ Playa Blanca"
 descripcion: "5-star seafront hotel in Playa Blanca, with a design overseen by César Manrique: heated pools, Star Camp, spa and all-inclusive. Open all year."
 resumen: "A 5-star on the Playa Blanca seafront whose design was overseen by César Manrique, with four heated pools (two for children) plus an indoor one, the Star Camp club, a spa and an all-inclusive option."

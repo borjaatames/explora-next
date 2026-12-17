@@ -10,6 +10,7 @@ direccion: "Avinguda Canyamel, 33, 07589 Capdepera"
 lat: 39.683264
 lng: 3.452292
 iberostar: "mallorca/iberostar-waves-pinos-park"
+cjAid: "17259002"
 titulo: "Iberostar Waves Pinos Park: family hotel, Capdepera"
 descripcion: "4-star family hotel in a pine forest on Font de sa Cala beach (Capdepera): Aquafun with slides, Star Camp and an all-inclusive option."
 resumen: "A 4-star family hotel set in a large pine forest, right on Font de sa Cala beach in eastern Mallorca, with an Aquafun slide area, the Star Camp club and an all-inclusive option."

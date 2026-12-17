@@ -10,6 +10,7 @@ direccion: "Pasaje Playas, 3, Las Gaviotas, 35626 Jandía"
 lat: 28.058255
 lng: -14.320154
 iberostar: "fuerteventura/iberostar-waves-gaviotas-park"
+cjAid: "17410005"
 titulo: "Iberostar Waves Gaviotas Park: family hotel, Jandía"
 descripcion: "Renovated 4-star family hotel by the sea in Jandía: all suites, all-inclusive, five pools (kids' pool with slide), Star Camp and loan of children's equipment."
 resumen: "A renovated 4-star family hotel on the seafront in Jandía, with spacious suites (some with pool access), all-inclusive, five pools, the Star Camp club and loans of baby and children's equipment."

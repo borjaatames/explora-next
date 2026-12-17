@@ -10,6 +10,7 @@ direccion: "Avenida Albufera, 30, 07458 Playa de Muro"
 lat: 39.81193
 lng: 3.115975
 iberostar: "mallorca/iberostar-waves-alcudia-park"
+cjAid: "17258995"
 titulo: "Iberostar Waves Alcudia Park: family beach hotel"
 descripcion: "4-star family hotel right on Playa de Muro beach, Alcudia Bay: Aquafun, indoor pool, Star Camp, spa and a rooftop for Star Prestige guests."
 resumen: "A bright, modern 4-star family hotel right on Playa de Muro beach, with Aquafun, a heated indoor pool, the Star Camp club, a spa and an all-inclusive option."

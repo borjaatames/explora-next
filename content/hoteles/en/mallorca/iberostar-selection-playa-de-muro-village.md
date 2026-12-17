@@ -10,6 +10,7 @@ direccion: "Calle Albufera, 6, 07458 Playa de Muro"
 lat: 39.805851
 lng: 3.117743
 iberostar: "mallorca/iberostar-selection-playa-de-muro-village"
+cjAid: "17258993"
 titulo: "Iberostar Playa de Muro Village: 5★ for families"
 descripcion: "5-star family hotel with direct access to Playa de Muro beach: family suites, a water park with slides, indoor pool, spa and all-inclusive."
 resumen: "A 5-star family hotel with direct access to Playa de Muro beach, with family suites, a water park with slides, an indoor pool, a spa and an all-inclusive option with 3 restaurants."

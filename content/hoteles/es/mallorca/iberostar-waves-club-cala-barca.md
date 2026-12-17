@@ -10,6 +10,7 @@ direccion: "Sa Barca Trencada, s/n, 07560 Santanyí"
 lat: 39.353461
 lng: 3.198725
 iberostar: "mallorca/iberostar-waves-club-cala-barca"
+cjAid: "17250296"
 titulo: "Iberostar Waves Club Cala Barca: resort familiar"
 descripcion: "Resort familiar de 4 estrellas con todo incluido junto a una cala de arena en Santanyí: 10 piscinas (5 infantiles con barco pirata), Star Camp y apartamentos."
 resumen: "Resort familiar enorme de 4 estrellas con todo incluido, con acceso directo a una cala de arena entre pinos en Santanyí, 10 piscinas (5 infantiles con barco pirata) y apartamentos para familias grandes."

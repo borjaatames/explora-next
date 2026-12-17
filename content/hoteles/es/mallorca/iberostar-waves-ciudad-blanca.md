@@ -10,6 +10,7 @@ direccion: "Carretera Puerto Alcudia-Artà, 43, 07408 Alcúdia"
 lat: 39.832491
 lng: 3.117823
 iberostar: "mallorca/iberostar-waves-ciudad-blanca"
+cjAid: "17250295"
 titulo: "Iberostar Waves Ciudad Blanca: apartamentos en Alcudia"
 descripcion: "Hotel de 4 estrellas con estudios y apartamentos a pie de playa en la bahía de Alcudia, a 5 km del casco antiguo: tres piscinas, Star Camp, todo incluido y mascotas."
 resumen: "Hotel de 4 estrellas con estudios y apartamentos en primera línea de la bahía de Alcudia, a menos de 5 km de la ciudad amurallada, con tres piscinas, club Star Camp, opción de todo incluido y admite mascotas."

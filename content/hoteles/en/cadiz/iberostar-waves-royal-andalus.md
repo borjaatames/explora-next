@@ -10,6 +10,7 @@ direccion: "Calle Amílcar Barca, s/n, Novo Sancti Petri, 11130 Chiclana de la F
 lat: 36.349042
 lng: -6.166411
 iberostar: "cadiz/iberostar-waves-royal-andalus"
+cjAid: "17410003"
 titulo: "Iberostar Waves Royal Andalus: family & golf, Chiclana"
 descripcion: "4-star all-inclusive family hotel on La Barrosa beach (Chiclana): Aquafun, Star Camp, spa and its own golf course designed by Seve Ballesteros."
 resumen: "A 4-star all-inclusive family hotel with direct access to La Barrosa beach, with Aquafun, the Star Camp club, a spa and the 36-hole Novo Sancti Petri golf course designed by Seve Ballesteros."

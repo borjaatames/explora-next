@@ -10,6 +10,7 @@ direccion: "Pasaje Playas, 2, Las Gaviotas, 35626 Jandía"
 lat: 28.056608
 lng: -14.318729
 iberostar: "fuerteventura/iberostar-waves-playa-gaviotas"
+cjAid: "17410006"
 titulo: "Iberostar Waves Playa Gaviotas: todo incluido en Jandía"
 descripcion: "Hotel de 4 estrellas con todo incluido en primera línea de Jandía: acceso directo a la playa, 5 bares, bolera, Star Camp y zona Star Prestige para mayores de 15."
 resumen: "Hotel de 4 estrellas con todo incluido en primera línea de las playas de Jandía, con acceso directo a la arena, varios bares (incluido un bar de tapas), bolera, club Star Camp y zona Star Prestige para mayores de 15 años."

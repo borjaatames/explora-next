@@ -10,6 +10,7 @@ direccion: "Calle Huguet des Far, s/n, 07180 Costa de la Calma"
 lat: 39.519369
 lng: 2.469156
 iberostar: "mallorca/iberostar-selection-jardin-del-sol-suites"
+cjAid: "17258991"
 titulo: "Iberostar Jardín del Sol Suites: adults only"
 descripcion: "Adults-only seafront suite hotel in Costa de la Calma, on Santa Ponsa Bay: a small cove, three pools, a spa and an all-inclusive option."
 resumen: "An adults-only suite hotel on the seafront in a quiet part of Santa Ponsa Bay, beside a small cove, with three pools, an indoor pool, a spa and an all-inclusive option."

@@ -10,6 +10,7 @@ direccion: "Plaza Cristòfol Colom, s/n, 07638 Colonia de Sant Jordi"
 lat: 39.318318
 lng: 2.986271
 iberostar: "mallorca/iberostar-selection-es-trenc"
+cjAid: "17250285"
 titulo: "Iberostar Selection Es Trenc: 5★ frente al mar"
 descripcion: "Hotel de 5 estrellas renovado en 2025 frente al mar en Colonia de Sant Jordi, cerca de Es Trenc: todas las habitaciones con vistas al mar, dos piscinas y azotea."
 resumen: "Hotel de 5 estrellas frente al mar en Colonia de Sant Jordi, renovado por completo en 2025, con vistas al mar desde todas las habitaciones, dos piscinas, azotea y traslado gratis a la playa en verano."

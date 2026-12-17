@@ -10,6 +10,7 @@ direccion: "Calle Marbella, 36, 07610 Playa de Palma"
 lat: 39.523209
 lng: 2.73843
 iberostar: "mallorca/iberostar-selection-playa-de-palma"
+cjAid: "17258994"
 titulo: "Iberostar Selection Playa de Palma: 5★ beachfront"
 descripcion: "5-star hotel a minute from Playa de Palma beach, 5 minutes from the airport and 15 from the centre: spa, adults-only rooftop infinity pool and wine cellar."
 resumen: "A 5-star hotel right on Playa de Palma, 5 minutes from the airport and 15 from the city centre, with a spa and an adults-only rooftop with an infinity pool over the sea."

@@ -10,6 +10,7 @@ direccion: "Calle Marbella, 32, 07610 Playa de Palma"
 lat: 39.524235
 lng: 2.736864
 iberostar: "mallorca/iberostar-waves-bahia-de-palma"
+cjAid: "17250292"
 titulo: "Iberostar Waves Bahía de Palma: solo adultos"
 descripcion: "Hotel de 4 estrellas solo para adultos en primera línea de la Playa de Palma, a 3 km del aeropuerto: piscina en la azotea con bar, spa y restaurante frente al mar."
 resumen: "Hotel de 4 estrellas solo para adultos en primera línea del paseo marítimo de Playa de Palma, con piscina en la azotea con bar y vistas a la bahía, spa y restaurante frente al mar."

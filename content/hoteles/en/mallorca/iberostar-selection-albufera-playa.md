@@ -10,6 +10,7 @@ direccion: "Avenida Playa de Muro, s/n, 07458 Playa de Muro"
 lat: 39.786893
 lng: 3.128376
 iberostar: "mallorca/iberostar-selection-albufera-playa"
+cjAid: "17258989"
 titulo: "Iberostar Selection Albufera Playa: on Playa de Muro"
 descripcion: "Renovated 4-star hotel on the Playa de Muro seafront, next to S'Albufera: all-inclusive with 6 restaurants, swim-up rooms and an adults-only rooftop."
 resumen: "A renovated 4-star right on Playa de Muro beach, surrounded by S'Albufera Natural Park, with an all-inclusive of 6 restaurants, swim-up rooms and an adults-only rooftop."

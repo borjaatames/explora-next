@@ -10,6 +10,7 @@ direccion: "Calle Bartomeu Xamena, s/n, 07610 Playa de Palma"
 lat: 39.523878
 lng: 2.739072
 iberostar: "mallorca/iberostar-waves-cristina"
+cjAid: "17250297"
 titulo: "Iberostar Waves Cristina: familias en Playa de Palma"
 descripcion: "Hotel familiar de 4 estrellas a 5 minutos de la Playa de Palma y a 3 km del aeropuerto: todo incluido, piscina cubierta, Star Camp, tenis, pádel y huerto propio."
 resumen: "Hotel familiar de 4 estrellas a unos 5 minutos de la Playa de Palma, con todo incluido, piscina cubierta climatizada, club infantil Star Camp y mucha oferta deportiva."

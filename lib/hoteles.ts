@@ -57,6 +57,8 @@ export type HotelFrontmatter = {
   iberostar: string;
   /** URL completa de Iberostar cuando la que sale de `iberostar` no funciona en ese idioma. */
   urlIberostar?: string;
+  /** AID del anuncio «Hotel Deep Link» de este hotel en CJ: lleva directo a su página en iberostar.com. */
+  cjAid?: string;
   titulo: string;
   descripcion: string;
   resumen: string;
@@ -250,13 +252,20 @@ export const ZONAS_HOTELES: Record<string, CiudadHoteles> = {
 const DESTINO_EN: Record<string, string> = { mallorca: "majorca", cadiz: "cadis" };
 
 /**
- * Enlace de afiliado CJ (IBEROSTAR EMEA & UK, 6306984), sacado de CJ › Enlaces y productos
- * el 28 nov 2026. Formato de enlace profundo: https://www.tkqlhce.com/click-{PID}-{AID}?url={destino}.
- * PID 101938226 = web «ExploraSpain - Travel guide to Spain» en CJ.
- * AID = anuncio «Deeplink … Market»: España 15539607 (páginas ES) y Reino Unido 15539613 (páginas EN).
+ * Enlace de afiliado CJ (IBEROSTAR EMEA & UK, 6306984). PID 101938226 = web
+ * «ExploraSpain - Travel guide to Spain» en CJ.
+ *
+ * Cada hotel tiene su anuncio «Hotel Deep Link» (campo `cjAid` de la ficha), que lleva
+ * a su página en iberostar.com: https://www.anrdoezrs.net/click-{PID}-{AID}. Los de
+ * Mallorca existen en ES y EN; los del resto (subidos por CJ el 16-17 dic 2026) solo
+ * en ES, así que la ficha EN usa el mismo AID. Comprobado el 17 dic 2026.
+ *
+ * Sin `cjAid` se usa el anuncio genérico de mercado (España 15539607, Reino Unido
+ * 15539613), que atribuye la visita pero cae en la portada de Iberostar.
  */
 const CJ_PID = "101938226";
-const CJ_AID: Record<IdiomaHotel, string> = { es: "15539607", en: "15539613" };
+const CJ_AID_GENERICO: Record<IdiomaHotel, string> = { es: "15539607", en: "15539613" };
+const CJ_HOST = "https://www.anrdoezrs.net";
 
 export function urlIberostar(idioma: IdiomaHotel, ruta: string): string {
   const [destino, slug] = ruta.split("/");
@@ -265,11 +274,10 @@ export function urlIberostar(idioma: IdiomaHotel, ruta: string): string {
     : `https://www.iberostar.com/en/hotels/${DESTINO_EN[destino] ?? destino}/${slug}/`;
 }
 
-export function urlReservaHotel(idioma: IdiomaHotel, ruta: string, urlPropia?: string): string {
+export function urlReservaHotel(idioma: IdiomaHotel, ruta: string, urlPropia?: string, cjAid?: string): string {
+  if (cjAid) return `${CJ_HOST}/click-${CJ_PID}-${cjAid}`;
   const destino = urlPropia ?? urlIberostar(idioma, ruta);
-  const aid = CJ_AID[idioma];
-  if (!CJ_PID || !aid) return destino;
-  return `https://www.tkqlhce.com/click-${CJ_PID}-${aid}?url=${encodeURIComponent(destino)}`;
+  return `${CJ_HOST}/click-${CJ_PID}-${CJ_AID_GENERICO[idioma]}?url=${encodeURIComponent(destino)}`;
 }
 
 export function urlFotoHotel(src: string): string {
@@ -298,7 +306,7 @@ function leer(idioma: IdiomaHotel, ciudad: string, archivo: string): { hotel: Ho
       ...fm,
       slug,
       url: urlHotel(idioma, ciudad, slug),
-      urlReserva: urlReservaHotel(idioma, fm.iberostar, fm.urlIberostar),
+      urlReserva: urlReservaHotel(idioma, fm.iberostar, fm.urlIberostar, fm.cjAid),
     },
     contenido: content,
   };

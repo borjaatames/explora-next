@@ -10,6 +10,7 @@ direccion: "Cala Domingos, s/n, 07689 Calas de Mallorca"
 lat: 39.456942
 lng: 3.275733
 iberostar: "mallorca/iberostar-waves-cala-domingos"
+cjAid: "17250293"
 titulo: "Iberostar Waves Cala Domingos: bungalows en la cala"
 descripcion: "Resort de 4 estrellas con todo incluido en Calas de Mallorca, con acceso directo a Cala Domingos: habitaciones tipo bungalow entre jardines, tres piscinas y Star Camp."
 resumen: "Resort de 4 estrellas con todo incluido en la costa sureste, con acceso directo a Cala Domingos y habitaciones tipo bungalow repartidas por un complejo amplio rodeado de campo."

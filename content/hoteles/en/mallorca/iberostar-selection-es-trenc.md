@@ -10,6 +10,7 @@ direccion: "Plaza Cristòfol Colom, s/n, 07638 Colonia de Sant Jordi"
 lat: 39.318318
 lng: 2.986271
 iberostar: "mallorca/iberostar-selection-es-trenc"
+cjAid: "17258990"
 titulo: "Iberostar Selection Es Trenc: 5★ on the sea"
 descripcion: "5-star seafront hotel in Colonia de Sant Jordi, fully renovated in 2025, near Es Trenc beach: every room has a sea view, two pools and a rooftop."
 resumen: "A 5-star seafront hotel in Colonia de Sant Jordi, fully renovated in 2025, with sea views from every room, two pools, a rooftop and a free beach shuttle in summer."

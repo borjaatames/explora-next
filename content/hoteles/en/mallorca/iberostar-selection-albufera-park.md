@@ -10,6 +10,7 @@ direccion: "Avenida Playas de Muro, s/n, 07458 Playa de Muro"
 lat: 39.7875
 lng: 3.127813
 iberostar: "mallorca/iberostar-selection-albufera-park"
+cjAid: "17258988"
 titulo: "Iberostar Selection Albufera Park: family resort"
 descripcion: "4-star family resort on the Playa de Muro seafront: all-inclusive with 6 restaurants, 7 pools, a rooftop pool, Star Camp, and pets welcome."
 resumen: "A 4-star family resort on the Playa de Muro seafront, with an all-inclusive of 6 restaurants and 3 bars, seven pools, a rooftop pool with sea views and 46 m² family rooms."

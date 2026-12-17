@@ -10,6 +10,7 @@ direccion: "Calle Doctor José Naveiras, 38, 38004 Santa Cruz de Tenerife"
 lat: 28.474542
 lng: -16.253231
 iberostar: "tenerife/iberostar-grand-mencey"
+cjAid: "17410604"
 titulo: "Iberostar Grand Mencey: hotel 5★ en Santa Cruz de Tenerife"
 descripcion: "El único 5 estrellas de Santa Cruz de Tenerife, a 10 minutos a pie del centro: spa de más de 4.500 m², jardines y piscina. Para quién es y qué hay cerca."
 resumen: "Hotel histórico de más de 75 años, el único 5 estrellas de Santa Cruz, con jardines, piscina exterior climatizada y un spa de más de 4.500 m², a 10 minutos andando del centro."

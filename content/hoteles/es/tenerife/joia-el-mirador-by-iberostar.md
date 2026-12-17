@@ -10,6 +10,7 @@ direccion: "Avenida Bruselas, s/n, 38660 Costa Adeje"
 lat: 28.092506
 lng: -16.744514
 iberostar: "tenerife/joia-el-mirador-by-iberostar"
+cjAid: "17410602"
 titulo: "JOIA El Mirador: lujo solo adultos en Playa del Duque"
 descripcion: "Hotel de lujo solo para adultos en la Playa del Duque, Costa Adeje: solo suites, piscina infinita con vistas a La Gomera, spa y mayordomía. Para quién es."
 resumen: "El antiguo Iberostar Grand El Mirador, ahora en la colección de lujo JOIA: solo adultos, solo suites, con acceso directo a la Playa del Duque, piscina infinita y spa."

@@ -10,6 +10,7 @@ direccion: "Calle Londres, 15, 38660 Costa Adeje"
 lat: 28.089373
 lng: -16.738757
 iberostar: "tenerife/iberostar-selection-anthelia"
+cjAid: "17410598"
 titulo: "Iberostar Selection Anthelia: 5★ frente a Fañabé"
 descripcion: "Resort de 5 estrellas frente a la playa de Fañabé, en Costa Adeje: todo incluido, piscinas infantiles con barco pirata, spa y club infantil. Para quién es."
 resumen: "Resort de 5 estrellas a pie de la playa de Fañabé, con jardines, seis piscinas (tres para niños, con toboganes y barco pirata), spa y opción de todo incluido."

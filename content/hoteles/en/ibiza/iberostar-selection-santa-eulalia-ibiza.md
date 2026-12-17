@@ -10,6 +10,7 @@ direccion: "Calle Mestral, 42, urb. s'Argamassa, 07849 Santa Eulària des Riu"
 lat: 38.99322
 lng: 1.567019
 iberostar: "ibiza/iberostar-selection-santa-eulalia-ibiza"
+cjAid: "17410007"
 titulo: "Iberostar Selection Santa Eulalia: adults-only, Ibiza"
 descripcion: "Adults-only 4-star hotel on s'Argamassa beach in Santa Eulària, Ibiza: spa, chill-out area, Star Prestige and an all-inclusive option."
 resumen: "An adults-only 4-star facing s'Argamassa beach in Santa Eulària, among pine woods, with a spa, chill-out area, gym and an all-inclusive option."

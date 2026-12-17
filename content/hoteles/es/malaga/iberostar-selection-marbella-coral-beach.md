@@ -10,6 +10,7 @@ direccion: "Calle Alonso de Quijada, 1 (A-7, km 176), 29602 Marbella"
 lat: 36.4977
 lng: -4.941359
 iberostar: "malaga/iberostar-selection-marbella-coral-beach"
+cjAid: "17410595"
 titulo: "Iberostar Selection Marbella Coral Beach: playa en Marbella"
 descripcion: "Hotel de 4 estrellas frente al mar en Marbella, a minutos de Puerto Banús y a 5 km del centro: beach club, spa, gimnasio 24 h y opción de todo incluido."
 resumen: "Hotel de 4 estrellas frente a una playa de arena en Marbella, a pocos minutos de Puerto Banús y a 5 km del centro, con beach club, spa con sauna, gimnasio 24 horas y opción de todo incluido."

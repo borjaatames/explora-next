@@ -10,6 +10,7 @@ direccion: "Calle Albufera, 8, 07458 Playa de Muro"
 lat: 39.807296
 lng: 3.11728
 iberostar: "mallorca/iberostar-waves-playa-de-muro"
+cjAid: "17250299"
 titulo: "Iberostar Waves Playa de Muro: familias junto al mar"
 descripcion: "Hotel familiar de 4 estrellas con acceso directo a Playa de Muro: piscina climatizada, piscina de juegos, Star Camp, spa, tenis e instalaciones para ciclistas."
 resumen: "Hotel familiar de 4 estrellas con acceso directo a los casi 6 km de Playa de Muro, con piscina cubierta climatizada, piscina de juegos, club Star Camp, spa y opción de todo incluido."

@@ -10,6 +10,7 @@ direccion: "Calle Amílcar Barca, s/n, Novo Sancti Petri, 11130 Chiclana de la F
 lat: 36.347655
 lng: -6.165938
 iberostar: "cadiz/iberostar-selection-andalucia-playa"
+cjAid: "17410002"
 titulo: "Iberostar Selection Andalucía Playa: 5★ La Barrosa"
 descripcion: "5-star hotel with direct access to La Barrosa beach (Chiclana): three pools, an indoor pool, spa, Star Camp, golf with free shuttle and all-inclusive."
 resumen: "A 5-star with direct access to La Barrosa beach in Novo Sancti Petri, with gardens, three outdoor pools and an indoor one, a spa, the Star Camp club, golf next door and an all-inclusive option."

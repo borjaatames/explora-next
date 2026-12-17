@@ -10,6 +10,7 @@ direccion: "San Eugenio, 38679 Costa Adeje"
 lat: 28.074418
 lng: -16.732332
 iberostar: "tenerife/iberostar-waves-bouganville-playa"
+cjAid: "17410600"
 titulo: "Iberostar Waves Bouganville Playa: 4★ en Costa Adeje"
 descripcion: "Hotel de 4 estrellas en el paseo marítimo de San Eugenio, a 20 m de la playa de El Bobo y junto a Puerto Colón: piscinas infantiles, todo incluido y Star Camp."
 resumen: "Hotel de 4 estrellas en el paseo marítimo de San Eugenio, a 20 metros de la playa de El Bobo y junto a Puerto Colón, con tres piscinas infantiles con toboganes y opción de todo incluido."
