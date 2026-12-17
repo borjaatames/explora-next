@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import type { ActividadListItem } from "@/lib/actividades";
 import type { Hotel, HotelCompleto, IdiomaHotel } from "@/lib/hoteles";
@@ -7,6 +6,7 @@ import { aCardData } from "@/lib/cardActividad";
 import { CardActividad } from "@/components/ciudad/ActividadesFiltradas";
 import FaqActividad from "@/components/FaqActividad";
 import Estrellas from "@/components/hoteles/Estrellas";
+import GaleriaActividad from "@/components/GaleriaActividad";
 import { TEXTOS_HOTELES } from "@/components/hoteles/textos";
 import type { Miga } from "@/components/hoteles/PaginaHotelesCiudad";
 
@@ -39,7 +39,6 @@ export default function PaginaHotel({ idioma, hotel, nombreCiudad, migas, otros,
   const zona = ZONAS_HOTELES[hotel.ciudad]?.zonas.find((z) => z.id === hotel.zona);
   const mapa = `https://www.google.com/maps/search/?api=1&query=${hotel.lat},${hotel.lng}`;
   const [principal, ...resto] = hotel.fotos;
-  const mosaico = resto.slice(0, 4);
 
   const hotelLd = {
     "@context": "https://schema.org",
@@ -116,16 +115,12 @@ export default function PaginaHotel({ idioma, hotel, nombreCiudad, migas, otros,
 
       {principal ? (
         <div className="mx-auto mt-6 max-w-6xl px-4">
-          <div className="grid grid-cols-1 gap-2 md:grid-cols-[2fr_1fr_1fr] md:grid-rows-2">
-            <div className="relative aspect-[16/9] overflow-hidden rounded-lg md:row-span-2 md:aspect-auto">
-              <Image src={urlFotoHotel(principal.src)} alt={principal.alt} fill priority sizes="(min-width: 768px) 560px, 100vw" className="object-cover" />
-            </div>
-            {mosaico.map((f) => (
-              <div key={f.src} className="relative hidden aspect-[16/9] overflow-hidden rounded-lg md:block">
-                <Image src={urlFotoHotel(f.src)} alt={f.alt} fill sizes="280px" className="object-cover" />
-              </div>
-            ))}
-          </div>
+          {/* Misma galería que las fichas de actividad: carrusel en móvil y visor a pantalla completa al pulsar. */}
+          <GaleriaActividad
+            idioma={idioma}
+            principal={{ src: urlFotoHotel(principal.src), alt: principal.alt }}
+            galeria={resto.map((f) => ({ src: urlFotoHotel(f.src), alt: f.alt }))}
+          />
         </div>
       ) : null}
 
