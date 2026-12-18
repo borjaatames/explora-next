@@ -286,6 +286,11 @@ export default async function CiudadPage({ params }: Props) {
       ? "grid grid-cols-1 md:grid-cols-2 gap-6"
       : "grid grid-cols-1 gap-6";
 
+  const hotelesCiudad = obtenerHotelesDeCiudad(lang, params.ciudad);
+  const urlHotelesCiudad = urlHotelesSiExiste(lang, params.ciudad);
+  const urlGuiaAlojamiento =
+    guiasDeCiudad.find((g) => (g.slugs?.es ?? g.slug).startsWith("donde-alojarse-en"))?.url ?? null;
+
   return (
     <main className="min-h-screen bg-white">
       <script
@@ -313,6 +318,7 @@ export default async function CiudadPage({ params }: Props) {
         urlPrivados={obtenerCiudadesConPrivadas(lang).some((c) => c.ciudad === params.ciudad) ? urlPrivadasDeCiudad(lang, params.ciudad) : undefined}
         urlGuias={hayGuias ? urlGuias : undefined}
         urlAtracciones={hayAtracciones ? urlAtracciones : undefined}
+        urlDondeDormir={(hotelesCiudad.length > 0 ? urlHotelesCiudad : null) ?? urlGuiaAlojamiento ?? undefined}
       />
 
 
@@ -347,9 +353,9 @@ export default async function CiudadPage({ params }: Props) {
       <HotelesCiudad
         idioma={lang}
         nombreCiudad={ciudad.nombre}
-        hoteles={obtenerHotelesDeCiudad(lang, params.ciudad)}
-        urlHoteles={urlHotelesSiExiste(lang, params.ciudad)}
-        urlGuia={guiasDeCiudad.find((g) => (g.slugs?.es ?? g.slug).startsWith("donde-alojarse-en"))?.url ?? null}
+        hoteles={hotelesCiudad}
+        urlHoteles={urlHotelesCiudad}
+        urlGuia={urlGuiaAlojamiento}
       />
 
       <DatosClaveCiudad idioma={lang} datos={ciudad.datosClave ?? []} />

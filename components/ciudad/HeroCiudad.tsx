@@ -6,12 +6,12 @@ export type MigaCiudad = { label: string; href?: string };
 export type DatoClave = { etiqueta: string; valor: string };
 
 const DICT = {
-  es: { resumen: "Resumen", actividades: "Actividades", privadas: "Privadas", guias: "Guías", atracciones: "Atracciones", secciones: "Secciones de", migas: "Migas de pan", datos: "Datos clave" },
-  en: { resumen: "Overview", actividades: "Activities", privadas: "Private tours", guias: "Guides", atracciones: "Attractions", secciones: "Sections of", migas: "Breadcrumb", datos: "Key facts" },
-  de: { resumen: "Überblick", actividades: "Aktivitäten", privadas: "Privattouren", guias: "Reiseführer", atracciones: "Sehenswürdigkeiten", secciones: "Bereiche von", migas: "Brotkrümel", datos: "Eckdaten" },
-  fr: { resumen: "Aperçu", actividades: "Activités", privadas: "Visites privées", guias: "Guides", atracciones: "Sites à voir", secciones: "Rubriques de", migas: "Fil d'Ariane", datos: "Chiffres clés" },
-  it: { resumen: "Panoramica", actividades: "Attività", privadas: "Tour privati", guias: "Guide", atracciones: "Attrazioni", secciones: "Sezioni di", migas: "Percorso di navigazione", datos: "Dati principali" },
-  pt: { resumen: "Resumo", actividades: "Atividades", privadas: "Tours privados", guias: "Guias", atracciones: "Atrações", secciones: "Secções de", migas: "Navegação estrutural", datos: "Dados principais" },
+  es: { resumen: "Resumen", actividades: "Actividades", privadas: "Privadas", guias: "Guías", atracciones: "Atracciones", dormir: "Dónde dormir", secciones: "Secciones de", migas: "Migas de pan", datos: "Datos clave" },
+  en: { resumen: "Overview", actividades: "Activities", privadas: "Private tours", guias: "Guides", atracciones: "Attractions", dormir: "Where to stay", secciones: "Sections of", migas: "Breadcrumb", datos: "Key facts" },
+  de: { resumen: "Überblick", actividades: "Aktivitäten", privadas: "Privattouren", guias: "Reiseführer", atracciones: "Sehenswürdigkeiten", dormir: "Wo übernachten", secciones: "Bereiche von", migas: "Brotkrümel", datos: "Eckdaten" },
+  fr: { resumen: "Aperçu", actividades: "Activités", privadas: "Visites privées", guias: "Guides", atracciones: "Sites à voir", dormir: "Où dormir", secciones: "Rubriques de", migas: "Fil d'Ariane", datos: "Chiffres clés" },
+  it: { resumen: "Panoramica", actividades: "Attività", privadas: "Tour privati", guias: "Guide", atracciones: "Attrazioni", dormir: "Dove dormire", secciones: "Sezioni di", migas: "Percorso di navigazione", datos: "Dati principali" },
+  pt: { resumen: "Resumo", actividades: "Atividades", privadas: "Tours privados", guias: "Guias", atracciones: "Atrações", dormir: "Onde ficar", secciones: "Secções de", migas: "Navegação estrutural", datos: "Dados principais" },
 } as const satisfies Record<Idioma, Record<string, string>>;
 
 type Props = {
@@ -27,6 +27,8 @@ type Props = {
   urlPrivados?: string;
   urlGuias?: string;
   urlAtracciones?: string;
+  /** Listado de hoteles (ES/EN) o guía de alojamiento por zonas, si la ciudad la tiene. */
+  urlDondeDormir?: string;
 };
 
 /**
@@ -47,6 +49,7 @@ export default function HeroCiudad({
   urlPrivados,
   urlGuias,
   urlAtracciones,
+  urlDondeDormir,
 }: Props) {
   const t = DICT[idioma];
   type Pestana = { label: string; href: string };
@@ -55,6 +58,7 @@ export default function HeroCiudad({
     urlPrivados ? { label: t.privadas as string, href: urlPrivados } : null,
     urlGuias ? { label: t.guias as string, href: urlGuias } : null,
     urlAtracciones ? { label: t.atracciones as string, href: urlAtracciones } : null,
+    urlDondeDormir ? { label: t.dormir as string, href: urlDondeDormir } : null,
   ].filter((p): p is Pestana => p !== null);
 
   return (
