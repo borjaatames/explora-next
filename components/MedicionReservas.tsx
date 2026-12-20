@@ -25,7 +25,7 @@ type Proveedor = "getyourguide" | "viator" | "bokun" | "whatsapp" | "iberostar" 
  * Los enlaces a una ficha que no son de reserva (portada, listados, páginas
  * de ciudad y de atracción, fichas relacionadas) se cuentan aparte, como
  * «Ficha clic», para no inflar «Reserva clic». Propiedades:
- *   - origen: portada | listado | atraccion | ciudad | privados | ficha | guia | otro
+ *   - origen: portada | listado | atraccion | ciudad | privados | anuncio | ficha | guia | otro
  *   - posicion: «barra» si el enlace está en un elemento fijo; si no, «pagina».
  *
  * Los clics de WhatsApp van además a GA4 como `click_whatsapp` (conversión
@@ -68,6 +68,7 @@ type OrigenFicha =
   | "atraccion"
   | "ciudad"
   | "privados"
+  | "anuncio"
   | "ficha"
   | "guia"
   | "otro";
@@ -88,6 +89,8 @@ function origenDe(ruta: string): OrigenFicha {
   if (/^\/(?:ciudades|cities)\/[^/]+\/(?:excursiones-privadas|private-tours)(?:\/|$)/.test(sinIdioma)) {
     return "privados";
   }
+  // Páginas de destino de Google Ads (lib/landingPrivados).
+  if (/^\/(?:excursiones-privadas|private-tours)\/[^/]+\/?$/.test(sinIdioma)) return "anuncio";
   if (esRutaFicha(sinIdioma)) return "ficha";
   if (/^\/(?:ciudades|cities)\/[^/]+\/(?:actividades|activities)(?:\/|$)/.test(sinIdioma)) {
     return "listado";
