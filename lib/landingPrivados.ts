@@ -9,9 +9,10 @@ import {
  * Páginas de destino de Google Ads para los tours privados (solo ES y EN).
  * Cada página enseña TODOS los privados de Bókun publicados en la carpeta de
  * la ciudad (decisión de Borja, 21-12-2026), menos traslados y viajes de
- * varios días. Primero van los elegidos a mano en CONFIG, en su orden; detrás,
- * el resto: primero los de precio por grupo, luego los de más opiniones y por
- * último los más baratos para 2. Son `noindex`: existen para los anuncios y
+ * varios días. Primero van los elegidos a mano en CONFIG y detrás el resto;
+ * dentro de cada bloque, primero los de precio por grupo, luego los de más
+ * opiniones de Tripadvisor del propio tour y por último los más baratos para 2
+ * (así, entre dos tours iguales, sale antes el que tiene opiniones y mejor precio). Son `noindex`: existen para los anuncios y
  * no compiten con las páginas de privados de cada ciudad.
  */
 export const IDIOMAS_LANDING = ["es", "en"] as const;
@@ -229,10 +230,12 @@ export function obtenerLandingPrivados(idioma: IdiomaLanding, ciudad: string): S
   const elegidos = new Set(config.flatMap((s) => s.ids));
   const secciones: SeccionLanding[] = config.map((s) => ({
     tipo: s.tipo,
-    tours: s.ids.flatMap((id) => {
-      const ficha = indice.get(id);
-      return ficha ? [aTourLanding(ficha, id)] : [];
-    }),
+    tours: s.ids
+      .flatMap((id) => {
+        const ficha = indice.get(id);
+        return ficha ? [aTourLanding(ficha, id)] : [];
+      })
+      .sort(ordenarResto),
   }));
 
   const vistos = new Set<number>();
