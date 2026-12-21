@@ -25,7 +25,14 @@ export const MIN_TOURS_LANDING = 3;
 const CONFIG: Readonly<Record<string, ReadonlyArray<SeccionConfig>>> = {
   madrid: [
     { tipo: "ciudad", ids: [1037573, 827441, 863950, 857139, 884701, 1105243, 1066698] },
-    { tipo: "excursiones", ids: [592598, 860686, 932533, 1176920, 592599, 1053243, 1263516, 932851] },
+    {
+      tipo: "excursiones",
+      ids: [
+        592598, 860686, 932533, 1176920, 592599, 1053243, 1263516, 932851,
+        // Spanish Heritage Express Tours (contrato del 21-12-2026, 25 %)
+        842082, 820795, 932310, 929044, 999561, 842083, 867420, 820794,
+      ],
+    },
   ],
   barcelona: [
     { tipo: "ciudad", ids: [1111975, 860154, 857523, 867340, 879770, 892578, 1064886, 1065162] },
@@ -64,6 +71,8 @@ export type Opinion = {
  */
 const OPINIONES: Readonly<Record<number, Opinion>> = {
   1037573: { nota: 5, total: 19, ambito: "tour" },
+  842082: { nota: 5, total: 15, ambito: "tour" },
+  842083: { nota: 5, total: 7, ambito: "tour" },
   827441: { nota: 5, total: 75, ambito: "tour" },
   857139: { nota: 5, total: 19, ambito: "tour" },
   860686: { nota: 5, total: 21, ambito: "tour" },
@@ -110,6 +119,8 @@ const CON_RECOGIDA: ReadonlySet<number> = new Set([
   1053263, 1060448, 1062820, 1063256, 1063362, 1065162, 1065678, 1066698, 1067013, 1075575, 1076595,
   1076669, 1077434, 1082209, 1083868, 1083869, 1084359, 1088153, 1111975, 1116475, 1136170, 1136411,
   1160070, 1166612, 1174708, 1175039, 1176920, 1263516, 1269261, 1284764,
+  // Spanish Heritage Express Tours
+  820794, 820795, 842082, 842083, 867420, 929044, 932310, 999561,
 ]);
 
 export type TourLanding = {
