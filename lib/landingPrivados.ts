@@ -7,10 +7,12 @@ import {
 
 /**
  * Páginas de destino de Google Ads para los tours privados (solo ES y EN).
- * Selección a mano por ciudad, por id de producto de Bókun: cada página
- * enseña solo privados reservables con precio total por grupo, sin
- * traslados, tuk-tuks ni viajes de varios días. Son `noindex`: existen para
- * los anuncios y no compiten con las páginas de privados de cada ciudad.
+ * Cada página enseña TODOS los privados de Bókun publicados en la carpeta de
+ * la ciudad (decisión de Borja, 21-12-2026), menos traslados y viajes de
+ * varios días. Primero van los elegidos a mano en CONFIG, en su orden; detrás,
+ * el resto: primero los de precio por grupo, luego los de más opiniones y por
+ * último los más baratos para 2. Son `noindex`: existen para los anuncios y
+ * no compiten con las páginas de privados de cada ciudad.
  */
 export const IDIOMAS_LANDING = ["es", "en"] as const;
 export type IdiomaLanding = (typeof IDIOMAS_LANDING)[number];
@@ -199,19 +201,61 @@ function aTourLanding(a: ActividadListItem, bokunId: number): TourLanding {
   };
 }
 
+const RE_VARIOS_DIAS = /\b([2-9]|1\d)\s*(días|dias|days)\b/i;
+
+/** Traslados y viajes de varios días no son tours para la página. */
+function entraEnLanding(a: ActividadListItem): boolean {
+  if (a.categoria === "traslados") return false;
+  if (typeof a.duracionMinutos === "number" && a.duracionMinutos >= 24 * 60) return false;
+  return !RE_VARIOS_DIAS.test(a.titulo) && !RE_VARIOS_DIAS.test(a.duracion ?? "");
+}
+
+function ordenarResto(a: TourLanding, b: TourLanding): number {
+  const grupoA = a.totalDos !== null ? 0 : 1;
+  const grupoB = b.totalDos !== null ? 0 : 1;
+  if (grupoA !== grupoB) return grupoA - grupoB;
+  const opA = a.opinion?.ambito === "tour" ? a.opinion.total : 0;
+  const opB = b.opinion?.ambito === "tour" ? b.opinion.total : 0;
+  if (opA !== opB) return opB - opA;
+  const precioA = a.totalDos ?? a.precioDesde * 2;
+  const precioB = b.totalDos ?? b.precioDesde * 2;
+  return precioA - precioB;
+}
+
 export function obtenerLandingPrivados(idioma: IdiomaLanding, ciudad: string): SeccionLanding[] {
   const config = CONFIG[ciudad];
   if (!config) return [];
   const indice = indicePorBokun(idioma);
-  return config
-    .map((s) => ({
-      tipo: s.tipo,
-      tours: s.ids.flatMap((id) => {
-        const ficha = indice.get(id);
-        return ficha ? [aTourLanding(ficha, id)] : [];
-      }),
-    }))
-    .filter((s) => s.tours.length > 0);
+  const elegidos = new Set(config.flatMap((s) => s.ids));
+  const secciones: SeccionLanding[] = config.map((s) => ({
+    tipo: s.tipo,
+    tours: s.ids.flatMap((id) => {
+      const ficha = indice.get(id);
+      return ficha ? [aTourLanding(ficha, id)] : [];
+    }),
+  }));
+
+  const vistos = new Set<number>();
+  const resto = new Map<TipoSeccion, TourLanding[]>();
+  for (const a of obtenerListaActividadesPorCiudad(idioma, ciudad)) {
+    const id = a.bokunProductId;
+    if (a.proveedor !== "bokun" || a.privada !== true || typeof id !== "number") continue;
+    if (elegidos.has(id) || vistos.has(id) || !entraEnLanding(a)) continue;
+    vistos.add(id);
+    const tipo: TipoSeccion = config.some((s) => s.tipo === "isla")
+      ? "isla"
+      : a.categoria === "excursionesDia"
+        ? "excursiones"
+        : "ciudad";
+    resto.set(tipo, [...(resto.get(tipo) ?? []), aTourLanding(a, id)]);
+  }
+  for (const [tipo, tours] of resto) {
+    tours.sort(ordenarResto);
+    const seccion = secciones.find((s) => s.tipo === tipo);
+    if (seccion) seccion.tours.push(...tours);
+    else secciones.push({ tipo, tours });
+  }
+  return secciones.filter((s) => s.tours.length > 0);
 }
 
 /** Ciudades con página de destino en ese idioma (con el mínimo de tours). */

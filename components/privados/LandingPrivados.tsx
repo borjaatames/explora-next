@@ -52,10 +52,10 @@ const TEXTOS: Record<IdiomaLanding, Textos> = {
     locale: "en-GB",
     titulo: (lugar) => `Private tours in ${lugar}`,
     intro:
-      "Your own guide, just your group. The prices you see are the total for your group, not per person, and you can book online in a couple of minutes.",
+      "Your own guide, just your group. Each card shows whether the price is the total for your group or per person, and you can book online in a couple of minutes.",
     ventajas: [
       "Just your group, no strangers",
-      "Total price per group, shown upfront",
+      "Clear price before you pay",
       "Secure card payment through Bókun",
       "Questions? Real people on WhatsApp",
     ],
@@ -138,10 +138,10 @@ const TEXTOS: Record<IdiomaLanding, Textos> = {
     locale: "es-ES",
     titulo: (lugar) => `Tours privados en ${lugar}`,
     intro:
-      "Tu propio guía y solo vuestro grupo. Los precios que ves son el total para el grupo, no por persona, y se reserva por internet en un par de minutos.",
+      "Tu propio guía y solo vuestro grupo. Cada tarjeta dice si el precio es el total para el grupo o por persona, y se reserva por internet en un par de minutos.",
     ventajas: [
       "Solo vuestro grupo, sin desconocidos",
-      "Precio total por grupo, a la vista",
+      "Precio claro antes de pagar",
       "Pago con tarjeta en la pasarela segura de Bókun",
       "¿Dudas? Te atendemos por WhatsApp",
     ],
