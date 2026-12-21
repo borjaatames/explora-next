@@ -30,7 +30,7 @@ imagen_portada: "/images/guias/comer-en-valencia-paella.jpg"
 imagen_alt: "Valencian paella in its pan"
 ---
 
-**You eat very well in Valencia, but it's also easy to eat badly.** The city invented paella and is ringed by farmland and sea, so the bar is sky-high; the problem is the tourist traps opposite the monuments. This guide gives you the rules to eat a real rice dish and avoid the reheated paella on Plaza de la Reina.
+**You eat very well in Valencia, but it's also easy to eat badly.** The city invented [paella](https://airecrujiente.com/menu/paella) and is ringed by farmland and sea, so the bar is sky-high; the problem is the tourist traps opposite the monuments. This guide gives you the rules to eat a real rice dish and avoid the reheated paella on Plaza de la Reina.
 
 ## Food experiences
 
@@ -54,11 +54,11 @@ The original **Valencian paella** has **chicken, rabbit, garrofó (a flat butter
 
 | Rice | What it is |
 | --- | --- |
-| Arroz a banda | Dry, made with fish stock; pure sea flavour |
+| [Arroz a banda](https://airecrujiente.com/menu/arroz-a-banda) | Dry, made with fish stock; pure sea flavour |
 | Arroz del senyoret | Everything pre-peeled, "for gentlemen" |
 | Baked rice | With chickpeas, blood sausage and potato; hearty |
 | Arroz a la marinera / caldoso | With seafood, in its proper version |
-| Fideuà | Like paella but with noodles instead of rice |
+| [Fideuà](https://airecrujiente.com/menu/fideua) | Like paella but with noodles instead of rice |
 
 ## How to order paella
 

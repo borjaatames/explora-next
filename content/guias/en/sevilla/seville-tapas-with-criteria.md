@@ -45,7 +45,7 @@ In Seville it's hard to eat badly and just as hard to eat really well; the lamin
 
 ## Centro and Alfalfa
 
-**Casa Morales** (García de Vinuesa, 11; Monday to Saturday noon–4 PM and 8 PM–midnight). An 1850 wine cellar turned tavern, clay vats still in the back room. Order the **Iberian pork cheek (carrillada)** stew and, in winter, the **chickpea potaje**; the day's stews are chalked on the vats. The front bar is for cold tapas; spoon dishes are eaten in the back. It's full by 2 PM and takes no bookings: go at 12:30.
+**Casa Morales** (García de Vinuesa, 11; Monday to Saturday noon–4 PM and 8 PM–midnight). An 1850 wine cellar turned tavern, clay vats still in the back room. Order the **Iberian pork cheek ([carrillada](https://airecrujiente.com/menu/carrillada))** stew and, in winter, the **chickpea potaje**; the day's stews are chalked on the vats. The front bar is for cold tapas; spoon dishes are eaten in the back. It's full by 2 PM and takes no bookings: go at 12:30.
 
 **Taberna Manolo Cateca** (Santa María de Gracia, 13; Monday to Friday 11 AM–4:30 PM and 7:30–11:30 PM, Saturdays lunchtime only, closed Sundays). A sherry temple with 200–300 wines and the 2023 Solera prize for Seville's best wine tavern. Have **chilled manzanilla** or **fino en rama** with montaditos, cured meats and **papas aliñás** (dressed potatoes). Standing only, and the owner is famously direct.
 
@@ -53,7 +53,7 @@ In Seville it's hard to eat badly and just as hard to eat really well; the lamin
 
 Almost everything is honest here; Sevillians eat on San Jacinto and Pagés del Corro rather than Calle Betis.
 
-**Casa Diego** (Esperanza de Triana, 19). Seville's **snail** temple since 1962, reopened in 2023. From April to June order **caracoles** or the larger **cabrillas** (a bowl is €12–15, also to take away); expect a queue in May. Otherwise: croquettes, pickled mussels, ensaladilla. A quick stop.
+**Casa Diego** (Esperanza de Triana, 19). Seville's **snail** temple since 1962, reopened in 2023. From April to June order **caracoles** or the larger **cabrillas** (a bowl is €12–15, also to take away); expect a queue in May. Otherwise: [croquettes](https://airecrujiente.com/menu/croquetas), pickled mussels, [ensaladilla](https://airecrujiente.com/menu/ensaladilla-rusa). A quick stop.
 
 **Trianilla** (Manuel Pareja Obregón, 2; closed Mondays and Sunday evenings; hours vary, so check). Market cooking with flamenco-themed names. The **Carcelera** (marinated grilled Iberian *presa*) is the one to order; then the Niño de Barbate (shredded tuna) or the Mantón de Manila (soy noodles with vegetables, chicken and prawns). Small, a few streets off the tourist strip. Book.
 
