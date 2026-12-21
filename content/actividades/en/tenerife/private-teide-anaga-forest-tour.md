@@ -2,13 +2,13 @@
 titulo: 'Private Teide and Anaga forest tour with La Laguna'
 slug: private-teide-anaga-forest-tour
 ciudad: tenerife
-descripcion: 'Relaxed private 8-hour tour from the volcanic heights of Teide to the misty laurel forest of Anaga, with the old town of La Laguna, a black-sand beach and a tasting of local wine. Very little walking. Pickup included. Guide in English or Spanish. From €129 per person.'
+descripcion: 'Relaxed private 8-hour tour from the volcanic heights of Teide to the misty laurel forest of Anaga, with the old town of La Laguna, a black-sand beach and a tasting of local wine. Very little walking. Pickup included. Guide in English or Spanish. From €376 in total for 2 people.'
 slugs:
   en: private-teide-anaga-forest-tour
   es: teide-y-bosque-de-anaga-tour-privado
 duracion: '8 hours'
 duracionMinutos: 480
-precioDesde: 129
+precioDesde: 376
 moneda: EUR
 idiomas:
 - 'en'
@@ -99,6 +99,16 @@ atraccionesRelacionadas:
 publicada: true
 destacada: false
 fecha: '2026-11-27'
+privada: true
+precioPorGrupo: true
+# Totales de Bókun (enero de 2027), comprobados el 21-12-2026
+preciosGrupo:
+- personas: 2
+  total: 376
+- personas: 4
+  total: 516
+- personas: 6
+  total: 714
 ---
 
 ## What you will do

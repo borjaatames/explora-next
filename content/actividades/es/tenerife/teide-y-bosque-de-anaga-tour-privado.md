@@ -2,13 +2,13 @@
 titulo: 'Teide y bosque de Anaga en privado, con La Laguna'
 slug: teide-y-bosque-de-anaga-tour-privado
 ciudad: tenerife
-descripcion: 'Tour privado y tranquilo de 8 horas desde las alturas volcánicas del Teide hasta la laurisilva de Anaga, con el casco histórico de La Laguna, una playa de arena negra y una cata de vino local. Apenas se camina. Recogida incluida. Guía en español o inglés. Desde 129 € por persona.'
+descripcion: 'Tour privado y tranquilo de 8 horas desde las alturas volcánicas del Teide hasta la laurisilva de Anaga, con el casco histórico de La Laguna, una playa de arena negra y una cata de vino local. Apenas se camina. Recogida incluida. Guía en español o inglés. Desde 376 € en total para 2 personas.'
 slugs:
   en: private-teide-anaga-forest-tour
   es: teide-y-bosque-de-anaga-tour-privado
 duracion: '8 horas'
 duracionMinutos: 480
-precioDesde: 129
+precioDesde: 376
 moneda: EUR
 idiomas:
 - 'es'
@@ -99,6 +99,16 @@ atraccionesRelacionadas:
 publicada: true
 destacada: false
 fecha: '2026-11-27'
+privada: true
+precioPorGrupo: true
+# Totales de Bókun (enero de 2027), comprobados el 21-12-2026
+preciosGrupo:
+- personas: 2
+  total: 376
+- personas: 4
+  total: 516
+- personas: 6
+  total: 714
 ---
 
 ## Qué vas a hacer

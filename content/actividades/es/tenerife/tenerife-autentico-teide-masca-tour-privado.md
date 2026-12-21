@@ -2,13 +2,13 @@
 titulo: 'Tenerife auténtico: Teide y Masca en tour privado'
 slug: tenerife-autentico-teide-masca-tour-privado
 ciudad: tenerife
-descripcion: 'Tour privado de 8 horas por tres zonas de Tenerife: el Parque Nacional del Teide a 2.200 m, el pueblo de Masca, los acantilados y playas del norte y una parada para probar vino y productos locales. Recogida incluida. Guía en español o inglés. Desde 118 € por persona.'
+descripcion: 'Tour privado de 8 horas por tres zonas de Tenerife: el Parque Nacional del Teide a 2.200 m, el pueblo de Masca, los acantilados y playas del norte y una parada para probar vino y productos locales. Recogida incluida. Guía en español o inglés. Desde 396 € en total para 2 personas.'
 slugs:
   en: authentic-tenerife-teide-masca-private-tour
   es: tenerife-autentico-teide-masca-tour-privado
 duracion: '8 horas'
 duracionMinutos: 480
-precioDesde: 118
+precioDesde: 396
 moneda: EUR
 idiomas:
 - 'es'
@@ -101,6 +101,14 @@ atraccionesRelacionadas:
 publicada: true
 destacada: false
 fecha: '2026-11-27'
+privada: true
+precioPorGrupo: true
+# Totales de Bókun (enero de 2027), comprobados el 21-12-2026
+preciosGrupo:
+- personas: 2
+  total: 396
+- personas: 4
+  total: 472
 ---
 
 ## Qué vas a hacer
