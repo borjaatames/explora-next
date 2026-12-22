@@ -6,6 +6,7 @@ descripcion: "Visita privada de 2 horas y media al Museo del Prado con guía, en
 slugs:
   es: museo-del-prado-visita-privada-con-entradas-incluidas
   en: prado-museum-private-tour-tickets-included
+  fr: musee-du-prado-visite-privee-billets-inclus
 duracion: "2 horas y 30 minutos"
 duracionMinutos: 150
 precioDesde: 198

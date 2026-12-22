@@ -6,6 +6,7 @@ descripcion: "A private 7-hour trip to Toledo from Madrid: hotel pick-up, Merced
 slugs:
   es: toledo-desde-madrid-tour-privado-en-furgoneta-con-guia-y-entradas
   en: toledo-private-day-trip-from-madrid-by-mercedes-van-with-guide
+  fr: tolede-depuis-madrid-excursion-privee-van-mercedes-guide
 duracion: "7 hours"
 duracionMinutos: 420
 precioDesde: 740

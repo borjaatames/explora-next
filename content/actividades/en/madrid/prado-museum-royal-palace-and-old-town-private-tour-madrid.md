@@ -6,6 +6,7 @@ descripcion: "A private 5-hour tour with a guide: the Prado Museum, a walk throu
 slugs:
   es: museo-del-prado-palacio-real-y-centro-historico-tour-privado
   en: prado-museum-royal-palace-and-old-town-private-tour-madrid
+  fr: prado-palais-royal-centre-historique-visite-privee-madrid
 duracion: "5 hours"
 duracionMinutos: 300
 precioDesde: 315

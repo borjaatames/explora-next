@@ -6,6 +6,7 @@ descripcion: "Tour privado de 5 horas con guía: Museo del Prado, paseo por el B
 slugs:
   es: museo-del-prado-palacio-real-y-centro-historico-tour-privado
   en: prado-museum-royal-palace-and-old-town-private-tour-madrid
+  fr: prado-palais-royal-centre-historique-visite-privee-madrid
 duracion: "5 horas"
 duracionMinutos: 300
 precioDesde: 315

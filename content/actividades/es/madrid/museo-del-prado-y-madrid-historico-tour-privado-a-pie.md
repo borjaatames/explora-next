@@ -6,6 +6,7 @@ descripcion: "Tour privado de 4 horas con guía oficial: visita al Museo del Pra
 slugs:
   es: museo-del-prado-y-madrid-historico-tour-privado-a-pie
   en: prado-museum-and-historic-madrid-private-walking-tour
+  fr: musee-du-prado-et-madrid-historique-visite-privee-a-pied
 duracion: "4 horas"
 duracionMinutos: 240
 precioDesde: 255

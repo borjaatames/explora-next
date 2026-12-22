@@ -6,6 +6,7 @@ descripcion: "A private 9-hour day: the Prado Museum with a guide and skip-the-l
 slugs:
   es: museo-del-prado-y-toledo-en-un-dia-tour-privado-desde-madrid
   en: prado-museum-and-toledo-private-day-tour-from-madrid
+  fr: prado-et-tolede-en-une-journee-visite-privee-depuis-madrid
 duracion: "9 hours"
 duracionMinutos: 540
 precioDesde: 780

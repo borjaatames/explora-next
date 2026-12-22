@@ -6,6 +6,7 @@ descripcion: "A private 4-hour tour with a guide: a walk through Puerta del Sol,
 slugs:
   es: palacio-real-y-madrid-historico-tour-privado-a-pie-con-entradas
   en: royal-palace-and-historic-madrid-private-walking-tour-with-tickets
+  fr: palais-royal-et-madrid-historique-visite-privee-a-pied-billets
 duracion: "4 hours"
 duracionMinutos: 240
 precioDesde: 260
