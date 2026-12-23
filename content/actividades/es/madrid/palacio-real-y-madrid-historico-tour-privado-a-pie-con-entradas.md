@@ -2,14 +2,14 @@
 titulo: "Palacio Real y Madrid histórico: tour privado a pie con entradas"
 slug: palacio-real-y-madrid-historico-tour-privado-a-pie-con-entradas
 ciudad: madrid
-descripcion: "Tour privado de 4 horas con guía: paseo por la Puerta del Sol, la Plaza Mayor y el Madrid de los Austrias, la catedral de la Almudena y visita al interior del Palacio Real con entradas sin colas. Desde 260 €."
+descripcion: "Tour privado de 4 horas con guía: paseo por la Puerta del Sol, la Plaza Mayor y el Madrid de los Austrias, la catedral de la Almudena y visita al interior del Palacio Real con entradas sin colas. Desde 385,86 € en total para 2 personas."
 slugs:
   es: palacio-real-y-madrid-historico-tour-privado-a-pie-con-entradas
   en: royal-palace-and-historic-madrid-private-walking-tour-with-tickets
   fr: palais-royal-et-madrid-historique-visite-privee-a-pied-billets
 duracion: "4 horas"
 duracionMinutos: 240
-precioDesde: 260
+precioDesde: 385.86
 moneda: EUR
 idiomas:
 - es
@@ -41,7 +41,7 @@ puntoEncuentro:
   zoom: 16
 informacionImportante:
   aTenerEnCuenta:
-  - "El precio depende del número de personas; lo ves al elegir fecha"
+  - "Precio total por grupo: 358,97 € para 1 persona, 385,86 € para 2, 439,60 € para 4 y 493,38 € para 6"
   - "Guía en español, inglés o francés"
   - "El Palacio Real puede cerrar salas o días completos por actos oficiales"
 detallesPracticos:
@@ -52,6 +52,8 @@ detallesPracticos:
 accesibilidad: "No accesible en silla de ruedas ni con carrito, según el operador."
 politicaCancelacion: "Cancelación gratuita si avisas con más de un día de antelación. Si cancelas el día anterior o el mismo día, el operador cobra el 100 %."
 preguntasFrecuentes:
+- pregunta: "¿El precio es por persona o por grupo?"
+  respuesta: "Es por grupo: 385,86 € en total para 2 personas, 439,60 € para 4 y 493,38 € para 6. El precio exacto aparece en el calendario al elegir fecha y número de personas."
 - pregunta: "¿Se entra en el Palacio Real?"
   respuesta: "Sí. La visita al interior está incluida, con entradas sin colas."
 - pregunta: "¿Dónde empieza?"
@@ -95,6 +97,17 @@ destacada: false
 fecha: '2026-12-02'
 fecha_actualizacion: '2026-12-02'
 privada: true
+precioPorGrupo: true
+# Totales de Bókun (abril 2027), comprobados el 23-12-2026
+preciosGrupo:
+- personas: 1
+  total: 358.97
+- personas: 2
+  total: 385.86
+- personas: 4
+  total: 439.6
+- personas: 6
+  total: 493.38
 ---
 
 ## Qué vas a ver

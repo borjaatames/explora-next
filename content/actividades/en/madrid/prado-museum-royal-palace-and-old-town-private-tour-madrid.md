@@ -2,14 +2,14 @@
 titulo: "Prado Museum, Royal Palace and Old Town: Private 5-Hour Tour of Madrid"
 slug: prado-museum-royal-palace-and-old-town-private-tour-madrid
 ciudad: madrid
-descripcion: "A private 5-hour tour with a guide: the Prado Museum, a walk through the Literary Quarter, Puerta del Sol, Plaza Mayor and the Habsburg district, and a visit inside the Royal Palace. Skip-the-line tickets to both included. From €315."
+descripcion: "A private 5-hour tour with a guide: the Prado Museum, a walk through the Literary Quarter, Puerta del Sol, Plaza Mayor and the Habsburg district, and a visit inside the Royal Palace. Skip-the-line tickets to both included. From €501.48 in total for 2 people."
 slugs:
   es: museo-del-prado-palacio-real-y-centro-historico-tour-privado
   en: prado-museum-royal-palace-and-old-town-private-tour-madrid
   fr: prado-palais-royal-centre-historique-visite-privee-madrid
 duracion: "5 hours"
 duracionMinutos: 300
-precioDesde: 315
+precioDesde: 501.48
 moneda: EUR
 idiomas:
 - es
@@ -42,7 +42,7 @@ puntoEncuentro:
   zoom: 16
 informacionImportante:
   aTenerEnCuenta:
-  - "The price depends on the number of people; you see it when you choose the date"
+  - "Total price per group: €440.97 for 1 person, €501.48 for 2, €622.48 for 4 and €743.52 for 6"
   - "Book at least 2 days in advance"
   - "Guide in English, Spanish or French"
   - "It is 5 hours in a row with a fair amount of walking"
@@ -55,6 +55,8 @@ detallesPracticos:
 accesibilidad: "Not accessible for wheelchairs or strollers, according to the operator."
 politicaCancelacion: "Free cancellation more than 7 days before. Between 7 and 3 days before, the operator charges 50%; with 3 days or less, 100%."
 preguntasFrecuentes:
+- pregunta: "Is the price per person or per group?"
+  respuesta: "It is per group: €501.48 in total for 2 people, €622.48 for 4 and €743.52 for 6. The exact price appears in the calendar when you choose the date and number of people."
 - pregunta: "Which tickets are included?"
   respuesta: "The Prado Museum and the Royal Palace, both skip-the-line."
 - pregunta: "Where does it start and end?"
@@ -99,6 +101,17 @@ destacada: false
 fecha: '2026-12-02'
 fecha_actualizacion: '2026-12-02'
 privada: true
+precioPorGrupo: true
+# Totales de Bókun (abril 2027), comprobados el 23-12-2026
+preciosGrupo:
+- personas: 1
+  total: 440.97
+- personas: 2
+  total: 501.48
+- personas: 4
+  total: 622.48
+- personas: 6
+  total: 743.52
 ---
 
 ## What you will see

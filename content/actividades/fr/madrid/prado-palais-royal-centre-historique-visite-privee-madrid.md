@@ -2,14 +2,14 @@
 titulo: 'Prado, Palais royal et centre historique : visite privée de 5 heures à Madrid'
 slug: prado-palais-royal-centre-historique-visite-privee-madrid
 ciudad: madrid
-descripcion: 'Visite privée de 5 heures avec un guide : le musée du Prado, le quartier des Lettres, la Puerta del Sol, la Plaza Mayor et le Madrid des Habsbourg, puis l''intérieur du Palais royal. Billets coupe-file inclus pour les deux. Guide en français. À partir de 315 €.'
+descripcion: 'Visite privée de 5 heures avec un guide : le musée du Prado, le quartier des Lettres, la Puerta del Sol, la Plaza Mayor et le Madrid des Habsbourg, puis l''intérieur du Palais royal. Billets coupe-file inclus pour les deux. Guide en français. À partir de 501,48 € au total pour 2 personnes.'
 slugs:
   es: museo-del-prado-palacio-real-y-centro-historico-tour-privado
   en: prado-museum-royal-palace-and-old-town-private-tour-madrid
   fr: prado-palais-royal-centre-historique-visite-privee-madrid
 duracion: 5 heures
 duracionMinutos: 300
-precioDesde: 315
+precioDesde: 501.48
 moneda: EUR
 idiomas:
 - es
@@ -42,7 +42,7 @@ puntoEncuentro:
   zoom: 16
 informacionImportante:
   aTenerEnCuenta:
-  - Le prix dépend du nombre de personnes ; vous le voyez en choisissant la date
+  - "Prix total par groupe : 440,97 € pour 1 personne, 501,48 € pour 2, 622,48 € pour 4 et 743,52 € pour 6"
   - Réservez au moins 2 jours à l'avance
   - Guide en français, anglais ou espagnol
   - Ce sont 5 heures d'affilée avec pas mal de marche
@@ -55,6 +55,8 @@ detallesPracticos:
 accesibilidad: Non accessible en fauteuil roulant ni en poussette, selon le prestataire.
 politicaCancelacion: Annulation gratuite plus de 7 jours avant. Entre 7 et 3 jours avant, le prestataire facture 50 % ; à 3 jours ou moins, 100 %.
 preguntasFrecuentes:
+- pregunta: "Le prix est-il par personne ou par groupe ?"
+  respuesta: "Il est par groupe : 501,48 € au total pour 2 personnes, 622,48 € pour 4 et 743,52 € pour 6. Le prix exact apparaît dans le calendrier quand vous choisissez la date et le nombre de personnes."
 - pregunta: Quels billets sont inclus ?
   respuesta: Le musée du Prado et le Palais royal, tous deux coupe-file.
 - pregunta: Où commence et où se termine la visite ?
@@ -100,6 +102,17 @@ destacada: false
 fecha: '2026-12-22'
 fecha_actualizacion: '2026-12-22'
 privada: true
+precioPorGrupo: true
+# Totales de Bókun (abril 2027), comprobados el 23-12-2026
+preciosGrupo:
+- personas: 1
+  total: 440.97
+- personas: 2
+  total: 501.48
+- personas: 4
+  total: 622.48
+- personas: 6
+  total: 743.52
 ---
 
 ## Ce que vous verrez

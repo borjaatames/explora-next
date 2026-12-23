@@ -2,14 +2,14 @@
 titulo: 'Musée du Prado et Madrid historique : visite privée à pied avec billets'
 slug: musee-du-prado-et-madrid-historique-visite-privee-a-pied
 ciudad: madrid
-descripcion: 'Visite privée de 4 heures avec un guide officiel : le musée du Prado avec billets coupe-file, puis une promenade par le quartier des Lettres, la Puerta del Sol et la Plaza Mayor jusqu''au Palais royal. Guide en français. À partir de 255 €.'
+descripcion: 'Visite privée de 4 heures avec un guide officiel : le musée du Prado avec billets coupe-file, puis une promenade par le quartier des Lettres, la Puerta del Sol et la Plaza Mayor jusqu''au Palais royal. Guide en français. À partir de 372,42 € au total pour 2 personnes.'
 slugs:
   es: museo-del-prado-y-madrid-historico-tour-privado-a-pie
   en: prado-museum-and-historic-madrid-private-walking-tour
   fr: musee-du-prado-et-madrid-historique-visite-privee-a-pied
 duracion: 4 heures
 duracionMinutos: 240
-precioDesde: 255
+precioDesde: 372.42
 moneda: EUR
 idiomas:
 - es
@@ -42,7 +42,7 @@ puntoEncuentro:
   zoom: 16
 informacionImportante:
   aTenerEnCuenta:
-  - Le prix dépend du nombre de personnes ; vous le voyez en choisissant la date
+  - "Prix total par groupe : 352,24 € pour 1 personne, 372,42 € pour 2, 412,76 € pour 4 et 453,12 € pour 6"
   - Réservez au moins 2 jours à l'avance
   - Guide en français, anglais ou espagnol
   - La visite se termine devant le Palais royal ; on n'y entre pas
@@ -54,6 +54,8 @@ detallesPracticos:
 accesibilidad: Non accessible en fauteuil roulant ni en poussette, selon le prestataire.
 politicaCancelacion: Annulation gratuite plus de 7 jours avant. Entre 7 et 3 jours avant, le prestataire facture 50 % ; à 3 jours ou moins, 100 %.
 preguntasFrecuentes:
+- pregunta: "Le prix est-il par personne ou par groupe ?"
+  respuesta: "Il est par groupe : 372,42 € au total pour 2 personnes, 412,76 € pour 4 et 453,12 € pour 6. Le prix exact apparaît dans le calendrier quand vous choisissez la date et le nombre de personnes."
 - pregunta: Les billets du Prado sont-ils inclus ?
   respuesta: Oui. Les billets coupe-file du musée du Prado sont inclus.
 - pregunta: Entre-t-on dans le Palais royal ?
@@ -98,6 +100,17 @@ destacada: false
 fecha: '2026-12-22'
 fecha_actualizacion: '2026-12-22'
 privada: true
+precioPorGrupo: true
+# Totales de Bókun (abril 2027), comprobados el 23-12-2026
+preciosGrupo:
+- personas: 1
+  total: 352.24
+- personas: 2
+  total: 372.42
+- personas: 4
+  total: 412.76
+- personas: 6
+  total: 453.12
 ---
 
 ## Ce que vous verrez

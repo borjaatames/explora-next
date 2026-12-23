@@ -2,14 +2,14 @@
 titulo: 'Tolède depuis Madrid : excursion privée en van Mercedes avec guide et billets'
 slug: tolede-depuis-madrid-excursion-privee-van-mercedes-guide
 ciudad: madrid
-descripcion: 'Excursion privée de 7 heures à Tolède depuis Madrid : prise en charge à l''hôtel, van Mercedes avec chauffeur, guide officiel, mirador, promenade dans la ville médiévale, cathédrale et quartier juif, tous les billets inclus. Guide en français. À partir de 740 €.'
+descripcion: 'Excursion privée de 7 heures à Tolède depuis Madrid : prise en charge à l''hôtel, van Mercedes avec chauffeur, guide officiel, mirador, promenade dans la ville médiévale, cathédrale et quartier juif, tous les billets inclus. Guide en français. À partir de 990,86 € au total pour 2 personnes.'
 slugs:
   es: toledo-desde-madrid-tour-privado-en-furgoneta-con-guia-y-entradas
   en: toledo-private-day-trip-from-madrid-by-mercedes-van-with-guide
   fr: tolede-depuis-madrid-excursion-privee-van-mercedes-guide
 duracion: 7 heures
 duracionMinutos: 420
-precioDesde: 740
+precioDesde: 990.86
 moneda: EUR
 idiomas:
 - es
@@ -40,7 +40,7 @@ puntoEncuentro:
   descripcionGuia: Le guide et le chauffeur privé viennent vous chercher à votre hôtel ou logement à Madrid à l'heure convenue et vous y ramènent.
 informacionImportante:
   aTenerEnCuenta:
-  - Le prix dépend du nombre de personnes ; vous le voyez en choisissant la date
+  - "Prix total par groupe : 963,97 € pour 1 personne, 990,86 € pour 2, 1 044,60 € pour 4 et 1 098,42 € pour 6"
   - Réservez au moins 2 jours à l'avance
   - Guide en français, anglais ou espagnol
   - Pas de sièges pour bébés
@@ -53,6 +53,8 @@ detallesPracticos:
 accesibilidad: Non accessible en fauteuil roulant ni en poussette, selon le prestataire.
 politicaCancelacion: Annulation gratuite plus de 7 jours avant. Entre 7 et 3 jours avant, le prestataire facture 50 % ; à 3 jours ou moins, 100 %.
 preguntasFrecuentes:
+- pregunta: "Le prix est-il par personne ou par groupe ?"
+  respuesta: "Il est par groupe : 990,86 € au total pour 2 personnes, 1 044,60 € pour 4 et 1 098,42 € pour 6. Le prix exact apparaît dans le calendrier quand vous choisissez la date et le nombre de personnes."
 - pregunta: Quels billets sont inclus ?
   respuesta: Les billets coupe-file de la cathédrale primatiale et ceux des autres monuments visités sur le parcours.
 - pregunta: Le déjeuner est-il inclus ?
@@ -97,6 +99,17 @@ destacada: false
 fecha: '2026-12-22'
 fecha_actualizacion: '2026-12-22'
 privada: true
+precioPorGrupo: true
+# Totales de Bókun (abril 2027), comprobados el 23-12-2026
+preciosGrupo:
+- personas: 1
+  total: 963.97
+- personas: 2
+  total: 990.86
+- personas: 4
+  total: 1044.6
+- personas: 6
+  total: 1098.42
 ---
 
 ## Ce que vous verrez

@@ -2,14 +2,14 @@
 titulo: "Museo del Prado: visita privada con guía y entradas incluidas"
 slug: museo-del-prado-visita-privada-con-entradas-incluidas
 ciudad: madrid
-descripcion: "Visita privada de 2 horas y media al Museo del Prado con guía, entradas incluidas y una selección de obras de Velázquez, Goya, El Bosco y Rubens explicadas a tu ritmo. Desde 198 €."
+descripcion: "Visita privada de 2 horas y media al Museo del Prado con guía, entradas incluidas y una selección de obras de Velázquez, Goya, El Bosco y Rubens explicadas a tu ritmo. Desde 301,16 € en total para 2 personas."
 slugs:
   es: museo-del-prado-visita-privada-con-entradas-incluidas
   en: prado-museum-private-tour-tickets-included
   fr: musee-du-prado-visite-privee-billets-inclus
 duracion: "2 horas y 30 minutos"
 duracionMinutos: 150
-precioDesde: 198
+precioDesde: 301.16
 moneda: EUR
 idiomas:
 - es
@@ -41,7 +41,7 @@ puntoEncuentro:
   zoom: 16
 informacionImportante:
   aTenerEnCuenta:
-  - "El precio depende del número de personas; lo ves al elegir fecha"
+  - "Precio total por grupo: 276,96 € para 1 persona, 301,16 € para 2, 349,56 € para 4 y 397,98 € para 6"
   - "Hay que reservar con al menos 2 días de antelación"
   - "Guía en español, inglés o francés"
   - "Edad mínima indicada por el operador: 1 año"
@@ -54,6 +54,8 @@ detallesPracticos:
 accesibilidad: "Accesible en silla de ruedas, según el operador. No apto para carritos."
 politicaCancelacion: "Cancelación gratuita con más de 7 días de antelación. Entre 7 y 3 días antes el operador cobra el 50 %; con 3 días o menos, el 100 %."
 preguntasFrecuentes:
+- pregunta: "¿El precio es por persona o por grupo?"
+  respuesta: "Es por grupo: 301,16 € en total para 2 personas, 349,56 € para 4 y 397,98 € para 6. El precio exacto aparece en el calendario al elegir fecha y número de personas."
 - pregunta: "¿Están incluidas las entradas?"
   respuesta: "Sí. Las entradas al Museo del Prado están incluidas."
 - pregunta: "¿Hace falta saber de arte?"
@@ -96,6 +98,17 @@ destacada: false
 fecha: '2026-12-02'
 fecha_actualizacion: '2026-12-02'
 privada: true
+precioPorGrupo: true
+# Totales de Bókun (abril 2027), comprobados el 23-12-2026
+preciosGrupo:
+- personas: 1
+  total: 276.96
+- personas: 2
+  total: 301.16
+- personas: 4
+  total: 349.56
+- personas: 6
+  total: 397.98
 ---
 
 ## Qué vas a ver

@@ -2,14 +2,14 @@
 titulo: 'Musée du Prado : visite privée avec guide et billets inclus'
 slug: musee-du-prado-visite-privee-billets-inclus
 ciudad: madrid
-descripcion: Visite privée de 2 h 30 du musée du Prado avec un guide, billets inclus, et une sélection d'œuvres de Velázquez, Goya, Bosch et Rubens expliquées à votre rythme. Guide en français. À partir de 198 €.
+descripcion: Visite privée de 2 h 30 du musée du Prado avec un guide, billets inclus, et une sélection d'œuvres de Velázquez, Goya, Bosch et Rubens expliquées à votre rythme. Guide en français. À partir de 301,16 € au total pour 2 personnes.
 slugs:
   es: museo-del-prado-visita-privada-con-entradas-incluidas
   en: prado-museum-private-tour-tickets-included
   fr: musee-du-prado-visite-privee-billets-inclus
 duracion: 2 heures 30 minutes
 duracionMinutos: 150
-precioDesde: 198
+precioDesde: 301.16
 moneda: EUR
 idiomas:
 - es
@@ -41,7 +41,7 @@ puntoEncuentro:
   zoom: 16
 informacionImportante:
   aTenerEnCuenta:
-  - Le prix dépend du nombre de personnes ; vous le voyez en choisissant la date
+  - "Prix total par groupe : 276,96 € pour 1 personne, 301,16 € pour 2, 349,56 € pour 4 et 397,98 € pour 6"
   - Réservez au moins 2 jours à l'avance
   - Guide en français, anglais ou espagnol
   - 'Âge minimum indiqué par le prestataire : 1 an'
@@ -54,6 +54,8 @@ detallesPracticos:
 accesibilidad: Accessible en fauteuil roulant, selon le prestataire. Ne convient pas aux poussettes.
 politicaCancelacion: Annulation gratuite plus de 7 jours avant. Entre 7 et 3 jours avant, le prestataire facture 50 % ; à 3 jours ou moins, 100 %.
 preguntasFrecuentes:
+- pregunta: "Le prix est-il par personne ou par groupe ?"
+  respuesta: "Il est par groupe : 301,16 € au total pour 2 personnes, 349,56 € pour 4 et 397,98 € pour 6. Le prix exact apparaît dans le calendrier quand vous choisissez la date et le nombre de personnes."
 - pregunta: Les billets sont-ils inclus ?
   respuesta: Oui. Les billets du musée du Prado sont inclus.
 - pregunta: Faut-il s'y connaître en art ?
@@ -97,6 +99,17 @@ destacada: false
 fecha: '2026-12-22'
 fecha_actualizacion: '2026-12-22'
 privada: true
+precioPorGrupo: true
+# Totales de Bókun (abril 2027), comprobados el 23-12-2026
+preciosGrupo:
+- personas: 1
+  total: 276.96
+- personas: 2
+  total: 301.16
+- personas: 4
+  total: 349.56
+- personas: 6
+  total: 397.98
 ---
 
 ## Ce que vous verrez

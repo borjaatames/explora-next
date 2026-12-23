@@ -2,14 +2,14 @@
 titulo: "Prado Museum and Toledo in One Day: Private Tour from Madrid"
 slug: prado-museum-and-toledo-private-day-tour-from-madrid
 ciudad: madrid
-descripcion: "A private 9-hour day: the Prado Museum with a guide and skip-the-line tickets, then a Mercedes van to Toledo for the viewpoint, the medieval town, the cathedral and the Jewish quarter. All tickets included. From €780."
+descripcion: "A private 9-hour day: the Prado Museum with a guide and skip-the-line tickets, then a Mercedes van to Toledo for the viewpoint, the medieval town, the cathedral and the Jewish quarter. All tickets included. From €1,127.98 in total for 2 people."
 slugs:
   es: museo-del-prado-y-toledo-en-un-dia-tour-privado-desde-madrid
   en: prado-museum-and-toledo-private-day-tour-from-madrid
   fr: prado-et-tolede-en-une-journee-visite-privee-depuis-madrid
 duracion: "9 hours"
 duracionMinutos: 540
-precioDesde: 780
+precioDesde: 1127.98
 moneda: EUR
 idiomas:
 - es
@@ -43,7 +43,7 @@ puntoEncuentro:
   zoom: 16
 informacionImportante:
   aTenerEnCuenta:
-  - "The price depends on the number of people; you see it when you choose the date"
+  - "Total price per group: €1,074.21 for 1 person, €1,127.98 for 2, €1,235.56 for 4 and €1,343.10 for 6"
   - "Book at least 2 days in advance"
   - "Guide in English, Spanish or French"
   - "It is a long day, about 9 hours"
@@ -56,6 +56,8 @@ detallesPracticos:
 accesibilidad: "Not accessible for wheelchairs or strollers, according to the operator."
 politicaCancelacion: "Free cancellation more than 7 days before. Between 7 and 3 days before, the operator charges 50%; with 3 days or less, 100%."
 preguntasFrecuentes:
+- pregunta: "Is the price per person or per group?"
+  respuesta: "It is per group: €1,127.98 in total for 2 people, €1,235.56 for 4 and €1,343.10 for 6. The exact price appears in the calendar when you choose the date and number of people."
 - pregunta: "Which tickets are included?"
   respuesta: "The Prado Museum, the Primate Cathedral of Toledo and the other monuments on the route."
 - pregunta: "Is lunch included?"
@@ -100,6 +102,17 @@ destacada: false
 fecha: '2026-12-02'
 fecha_actualizacion: '2026-12-02'
 privada: true
+precioPorGrupo: true
+# Totales de Bókun (abril 2027), comprobados el 23-12-2026
+preciosGrupo:
+- personas: 1
+  total: 1074.21
+- personas: 2
+  total: 1127.98
+- personas: 4
+  total: 1235.56
+- personas: 6
+  total: 1343.1
 ---
 
 ## What you will see

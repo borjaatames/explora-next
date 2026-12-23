@@ -2,14 +2,14 @@
 titulo: 'Palais royal et Madrid historique : visite privée à pied avec billets'
 slug: palais-royal-et-madrid-historique-visite-privee-a-pied-billets
 ciudad: madrid
-descripcion: 'Visite privée de 4 heures avec un guide : la Puerta del Sol, la Plaza Mayor et le Madrid des Habsbourg, la cathédrale de l''Almudena et la visite intérieure du Palais royal avec billets coupe-file. Guide en français. À partir de 260 €.'
+descripcion: 'Visite privée de 4 heures avec un guide : la Puerta del Sol, la Plaza Mayor et le Madrid des Habsbourg, la cathédrale de l''Almudena et la visite intérieure du Palais royal avec billets coupe-file. Guide en français. À partir de 385,86 € au total pour 2 personnes.'
 slugs:
   es: palacio-real-y-madrid-historico-tour-privado-a-pie-con-entradas
   en: royal-palace-and-historic-madrid-private-walking-tour-with-tickets
   fr: palais-royal-et-madrid-historique-visite-privee-a-pied-billets
 duracion: 4 heures
 duracionMinutos: 240
-precioDesde: 260
+precioDesde: 385.86
 moneda: EUR
 idiomas:
 - es
@@ -41,7 +41,7 @@ puntoEncuentro:
   zoom: 16
 informacionImportante:
   aTenerEnCuenta:
-  - Le prix dépend du nombre de personnes ; vous le voyez en choisissant la date
+  - "Prix total par groupe : 358,97 € pour 1 personne, 385,86 € pour 2, 439,60 € pour 4 et 493,38 € pour 6"
   - Guide en français, anglais ou espagnol
   - Le Palais royal peut fermer des salles ou des journées entières pour des actes officiels
 detallesPracticos:
@@ -52,6 +52,8 @@ detallesPracticos:
 accesibilidad: Non accessible en fauteuil roulant ni en poussette, selon le prestataire.
 politicaCancelacion: Annulation gratuite avec plus d'un jour de préavis. Si vous annulez la veille ou le jour même, le prestataire facture 100 %.
 preguntasFrecuentes:
+- pregunta: "Le prix est-il par personne ou par groupe ?"
+  respuesta: "Il est par groupe : 385,86 € au total pour 2 personnes, 439,60 € pour 4 et 493,38 € pour 6. Le prix exact apparaît dans le calendrier quand vous choisissez la date et le nombre de personnes."
 - pregunta: Entre-t-on dans le Palais royal ?
   respuesta: Oui. La visite intérieure est incluse, avec billets coupe-file.
 - pregunta: Où commence la visite ?
@@ -96,6 +98,17 @@ destacada: false
 fecha: '2026-12-22'
 fecha_actualizacion: '2026-12-22'
 privada: true
+precioPorGrupo: true
+# Totales de Bókun (abril 2027), comprobados el 23-12-2026
+preciosGrupo:
+- personas: 1
+  total: 358.97
+- personas: 2
+  total: 385.86
+- personas: 4
+  total: 439.6
+- personas: 6
+  total: 493.38
 ---
 
 ## Ce que vous verrez

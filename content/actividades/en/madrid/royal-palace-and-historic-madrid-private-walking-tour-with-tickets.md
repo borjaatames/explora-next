@@ -2,14 +2,14 @@
 titulo: "Royal Palace and Historic Madrid: Private Walking Tour with Tickets"
 slug: royal-palace-and-historic-madrid-private-walking-tour-with-tickets
 ciudad: madrid
-descripcion: "A private 4-hour tour with a guide: a walk through Puerta del Sol, Plaza Mayor and the Habsburg district, the Almudena Cathedral and a visit inside the Royal Palace with skip-the-line tickets. From €260."
+descripcion: "A private 4-hour tour with a guide: a walk through Puerta del Sol, Plaza Mayor and the Habsburg district, the Almudena Cathedral and a visit inside the Royal Palace with skip-the-line tickets. From €385.86 in total for 2 people."
 slugs:
   es: palacio-real-y-madrid-historico-tour-privado-a-pie-con-entradas
   en: royal-palace-and-historic-madrid-private-walking-tour-with-tickets
   fr: palais-royal-et-madrid-historique-visite-privee-a-pied-billets
 duracion: "4 hours"
 duracionMinutos: 240
-precioDesde: 260
+precioDesde: 385.86
 moneda: EUR
 idiomas:
 - es
@@ -41,7 +41,7 @@ puntoEncuentro:
   zoom: 16
 informacionImportante:
   aTenerEnCuenta:
-  - "The price depends on the number of people; you see it when you choose the date"
+  - "Total price per group: €358.97 for 1 person, €385.86 for 2, €439.60 for 4 and €493.38 for 6"
   - "Guide in English, Spanish or French"
   - "The Royal Palace can close rooms or whole days for official events"
 detallesPracticos:
@@ -52,6 +52,8 @@ detallesPracticos:
 accesibilidad: "Not accessible for wheelchairs or strollers, according to the operator."
 politicaCancelacion: "Free cancellation with more than one day of notice. If you cancel the day before or on the day, the operator charges 100%."
 preguntasFrecuentes:
+- pregunta: "Is the price per person or per group?"
+  respuesta: "It is per group: €385.86 in total for 2 people, €439.60 for 4 and €493.38 for 6. The exact price appears in the calendar when you choose the date and number of people."
 - pregunta: "Do we go inside the Royal Palace?"
   respuesta: "Yes. The interior visit is included, with skip-the-line tickets."
 - pregunta: "Where does it start?"
@@ -95,6 +97,17 @@ destacada: false
 fecha: '2026-12-02'
 fecha_actualizacion: '2026-12-02'
 privada: true
+precioPorGrupo: true
+# Totales de Bókun (abril 2027), comprobados el 23-12-2026
+preciosGrupo:
+- personas: 1
+  total: 358.97
+- personas: 2
+  total: 385.86
+- personas: 4
+  total: 439.6
+- personas: 6
+  total: 493.38
 ---
 
 ## What you will see

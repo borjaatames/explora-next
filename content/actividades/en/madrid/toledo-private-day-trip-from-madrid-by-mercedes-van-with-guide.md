@@ -2,14 +2,14 @@
 titulo: "Toledo from Madrid: Private Day Trip by Mercedes Van with Guide and Tickets"
 slug: toledo-private-day-trip-from-madrid-by-mercedes-van-with-guide
 ciudad: madrid
-descripcion: "A private 7-hour trip to Toledo from Madrid: hotel pick-up, Mercedes van with driver, licensed guide, viewpoint, walk through the medieval town, cathedral and Jewish quarter, with all tickets included. From €740."
+descripcion: "A private 7-hour trip to Toledo from Madrid: hotel pick-up, Mercedes van with driver, licensed guide, viewpoint, walk through the medieval town, cathedral and Jewish quarter, with all tickets included. From €990.86 in total for 2 people."
 slugs:
   es: toledo-desde-madrid-tour-privado-en-furgoneta-con-guia-y-entradas
   en: toledo-private-day-trip-from-madrid-by-mercedes-van-with-guide
   fr: tolede-depuis-madrid-excursion-privee-van-mercedes-guide
 duracion: "7 hours"
 duracionMinutos: 420
-precioDesde: 740
+precioDesde: 990.86
 moneda: EUR
 idiomas:
 - es
@@ -40,7 +40,7 @@ puntoEncuentro:
   descripcionGuia: "The guide and private driver pick you up at your hotel or accommodation in Madrid at the agreed time and bring you back there."
 informacionImportante:
   aTenerEnCuenta:
-  - "The price depends on the number of people; you see it when you choose the date"
+  - "Total price per group: €963.97 for 1 person, €990.86 for 2, €1,044.60 for 4 and €1,098.42 for 6"
   - "Book at least 2 days in advance"
   - "Guide in English, Spanish or French"
   - "Infant seats are not available"
@@ -53,6 +53,8 @@ detallesPracticos:
 accesibilidad: "Not accessible for wheelchairs or strollers, according to the operator."
 politicaCancelacion: "Free cancellation more than 7 days before. Between 7 and 3 days before, the operator charges 50%; with 3 days or less, 100%."
 preguntasFrecuentes:
+- pregunta: "Is the price per person or per group?"
+  respuesta: "It is per group: €990.86 in total for 2 people, €1,044.60 for 4 and €1,098.42 for 6. The exact price appears in the calendar when you choose the date and number of people."
 - pregunta: "Which tickets are included?"
   respuesta: "Skip-the-line tickets to the Primate Cathedral and tickets to the other monuments visited on the route."
 - pregunta: "Is lunch included?"
@@ -96,6 +98,17 @@ destacada: false
 fecha: '2026-12-02'
 fecha_actualizacion: '2026-12-02'
 privada: true
+precioPorGrupo: true
+# Totales de Bókun (abril 2027), comprobados el 23-12-2026
+preciosGrupo:
+- personas: 1
+  total: 963.97
+- personas: 2
+  total: 990.86
+- personas: 4
+  total: 1044.6
+- personas: 6
+  total: 1098.42
 ---
 
 ## What you will see

@@ -2,14 +2,14 @@
 titulo: "Museo del Prado y Toledo en un día: tour privado desde Madrid"
 slug: museo-del-prado-y-toledo-en-un-dia-tour-privado-desde-madrid
 ciudad: madrid
-descripcion: "Día completo privado de 9 horas: visita al Museo del Prado con guía y entradas sin colas, y traslado en furgoneta Mercedes a Toledo para ver el mirador, el casco medieval, la catedral y la judería. Todas las entradas incluidas. Desde 780 €."
+descripcion: "Día completo privado de 9 horas: visita al Museo del Prado con guía y entradas sin colas, y traslado en furgoneta Mercedes a Toledo para ver el mirador, el casco medieval, la catedral y la judería. Todas las entradas incluidas. Desde 1.127,98 € en total para 2 personas."
 slugs:
   es: museo-del-prado-y-toledo-en-un-dia-tour-privado-desde-madrid
   en: prado-museum-and-toledo-private-day-tour-from-madrid
   fr: prado-et-tolede-en-une-journee-visite-privee-depuis-madrid
 duracion: "9 horas"
 duracionMinutos: 540
-precioDesde: 780
+precioDesde: 1127.98
 moneda: EUR
 idiomas:
 - es
@@ -43,7 +43,7 @@ puntoEncuentro:
   zoom: 16
 informacionImportante:
   aTenerEnCuenta:
-  - "El precio depende del número de personas; lo ves al elegir fecha"
+  - "Precio total por grupo: 1.074,21 € para 1 persona, 1.127,98 € para 2, 1.235,56 € para 4 y 1.343,10 € para 6"
   - "Hay que reservar con al menos 2 días de antelación"
   - "Guía en español, inglés o francés"
   - "Es un día largo, de unas 9 horas"
@@ -56,6 +56,8 @@ detallesPracticos:
 accesibilidad: "No accesible en silla de ruedas ni con carrito, según el operador."
 politicaCancelacion: "Cancelación gratuita con más de 7 días de antelación. Entre 7 y 3 días antes el operador cobra el 50 %; con 3 días o menos, el 100 %."
 preguntasFrecuentes:
+- pregunta: "¿El precio es por persona o por grupo?"
+  respuesta: "Es por grupo: 1.127,98 € en total para 2 personas, 1.235,56 € para 4 y 1.343,10 € para 6. El precio exacto aparece en el calendario al elegir fecha y número de personas."
 - pregunta: "¿Qué entradas incluye?"
   respuesta: "Las del Museo del Prado, las de la Catedral Primada de Toledo y las de los demás monumentos del recorrido."
 - pregunta: "¿Incluye la comida?"
@@ -100,6 +102,17 @@ destacada: false
 fecha: '2026-12-02'
 fecha_actualizacion: '2026-12-02'
 privada: true
+precioPorGrupo: true
+# Totales de Bókun (abril 2027), comprobados el 23-12-2026
+preciosGrupo:
+- personas: 1
+  total: 1074.21
+- personas: 2
+  total: 1127.98
+- personas: 4
+  total: 1235.56
+- personas: 6
+  total: 1343.1
 ---
 
 ## Qué vas a ver

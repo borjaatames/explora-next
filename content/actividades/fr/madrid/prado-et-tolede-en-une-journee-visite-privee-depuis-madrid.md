@@ -2,14 +2,14 @@
 titulo: 'Musée du Prado et Tolède en une journée : visite privée depuis Madrid'
 slug: prado-et-tolede-en-une-journee-visite-privee-depuis-madrid
 ciudad: madrid
-descripcion: 'Journée privée de 9 heures : le musée du Prado avec un guide et billets coupe-file, puis un van Mercedes jusqu''à Tolède pour le mirador, la ville médiévale, la cathédrale et le quartier juif. Tous les billets inclus. Guide en français. À partir de 780 €.'
+descripcion: 'Journée privée de 9 heures : le musée du Prado avec un guide et billets coupe-file, puis un van Mercedes jusqu''à Tolède pour le mirador, la ville médiévale, la cathédrale et le quartier juif. Tous les billets inclus. Guide en français. À partir de 1 127,98 € au total pour 2 personnes.'
 slugs:
   es: museo-del-prado-y-toledo-en-un-dia-tour-privado-desde-madrid
   en: prado-museum-and-toledo-private-day-tour-from-madrid
   fr: prado-et-tolede-en-une-journee-visite-privee-depuis-madrid
 duracion: 9 heures
 duracionMinutos: 540
-precioDesde: 780
+precioDesde: 1127.98
 moneda: EUR
 idiomas:
 - es
@@ -43,7 +43,7 @@ puntoEncuentro:
   zoom: 16
 informacionImportante:
   aTenerEnCuenta:
-  - Le prix dépend du nombre de personnes ; vous le voyez en choisissant la date
+  - "Prix total par groupe : 1 074,21 € pour 1 personne, 1 127,98 € pour 2, 1 235,56 € pour 4 et 1 343,10 € pour 6"
   - Réservez au moins 2 jours à l'avance
   - Guide en français, anglais ou espagnol
   - C'est une longue journée, environ 9 heures
@@ -56,6 +56,8 @@ detallesPracticos:
 accesibilidad: Non accessible en fauteuil roulant ni en poussette, selon le prestataire.
 politicaCancelacion: Annulation gratuite plus de 7 jours avant. Entre 7 et 3 jours avant, le prestataire facture 50 % ; à 3 jours ou moins, 100 %.
 preguntasFrecuentes:
+- pregunta: "Le prix est-il par personne ou par groupe ?"
+  respuesta: "Il est par groupe : 1 127,98 € au total pour 2 personnes, 1 235,56 € pour 4 et 1 343,10 € pour 6. Le prix exact apparaît dans le calendrier quand vous choisissez la date et le nombre de personnes."
 - pregunta: Quels billets sont inclus ?
   respuesta: Le musée du Prado, la cathédrale primatiale de Tolède et les autres monuments du parcours.
 - pregunta: Le déjeuner est-il inclus ?
@@ -101,6 +103,17 @@ destacada: false
 fecha: '2026-12-22'
 fecha_actualizacion: '2026-12-22'
 privada: true
+precioPorGrupo: true
+# Totales de Bókun (abril 2027), comprobados el 23-12-2026
+preciosGrupo:
+- personas: 1
+  total: 1074.21
+- personas: 2
+  total: 1127.98
+- personas: 4
+  total: 1235.56
+- personas: 6
+  total: 1343.1
 ---
 
 ## Ce que vous verrez

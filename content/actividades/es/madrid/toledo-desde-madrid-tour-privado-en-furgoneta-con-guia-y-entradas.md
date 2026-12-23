@@ -2,14 +2,14 @@
 titulo: "Toledo desde Madrid: excursión privada en furgoneta Mercedes con guía y entradas"
 slug: toledo-desde-madrid-tour-privado-en-furgoneta-con-guia-y-entradas
 ciudad: madrid
-descripcion: "Excursión privada de 7 horas a Toledo desde Madrid: recogida en el hotel, furgoneta Mercedes con conductor, guía oficial, mirador, paseo por el casco medieval, catedral y judería, con todas las entradas incluidas. Desde 740 €."
+descripcion: "Excursión privada de 7 horas a Toledo desde Madrid: recogida en el hotel, furgoneta Mercedes con conductor, guía oficial, mirador, paseo por el casco medieval, catedral y judería, con todas las entradas incluidas. Desde 990,86 € en total para 2 personas."
 slugs:
   es: toledo-desde-madrid-tour-privado-en-furgoneta-con-guia-y-entradas
   en: toledo-private-day-trip-from-madrid-by-mercedes-van-with-guide
   fr: tolede-depuis-madrid-excursion-privee-van-mercedes-guide
 duracion: "7 horas"
 duracionMinutos: 420
-precioDesde: 740
+precioDesde: 990.86
 moneda: EUR
 idiomas:
 - es
@@ -40,7 +40,7 @@ puntoEncuentro:
   descripcionGuia: "El guía y el conductor privado te recogen en tu hotel o alojamiento de Madrid a la hora acordada y te dejan allí al volver."
 informacionImportante:
   aTenerEnCuenta:
-  - "El precio depende del número de personas; lo ves al elegir fecha"
+  - "Precio total por grupo: 963,97 € para 1 persona, 990,86 € para 2, 1.044,60 € para 4 y 1.098,42 € para 6"
   - "Hay que reservar con al menos 2 días de antelación"
   - "Guía en español, inglés o francés"
   - "No hay sillas infantiles para el vehículo"
@@ -53,6 +53,8 @@ detallesPracticos:
 accesibilidad: "No accesible en silla de ruedas ni con carrito, según el operador."
 politicaCancelacion: "Cancelación gratuita con más de 7 días de antelación. Entre 7 y 3 días antes el operador cobra el 50 %; con 3 días o menos, el 100 %."
 preguntasFrecuentes:
+- pregunta: "¿El precio es por persona o por grupo?"
+  respuesta: "Es por grupo: 990,86 € en total para 2 personas, 1.044,60 € para 4 y 1.098,42 € para 6. El precio exacto aparece en el calendario al elegir fecha y número de personas."
 - pregunta: "¿Qué entradas incluye?"
   respuesta: "Las de la Catedral Primada, sin colas, y las de los demás monumentos que se visitan en el recorrido."
 - pregunta: "¿Incluye la comida?"
@@ -96,6 +98,17 @@ destacada: false
 fecha: '2026-12-02'
 fecha_actualizacion: '2026-12-02'
 privada: true
+precioPorGrupo: true
+# Totales de Bókun (abril 2027), comprobados el 23-12-2026
+preciosGrupo:
+- personas: 1
+  total: 963.97
+- personas: 2
+  total: 990.86
+- personas: 4
+  total: 1044.6
+- personas: 6
+  total: 1098.42
 ---
 
 ## Qué vas a ver

@@ -2,14 +2,14 @@
 titulo: "Museo del Prado y Madrid histórico: tour privado a pie con entradas"
 slug: museo-del-prado-y-madrid-historico-tour-privado-a-pie
 ciudad: madrid
-descripcion: "Tour privado de 4 horas con guía oficial: visita al Museo del Prado con entradas sin colas y paseo por el Barrio de las Letras, la Puerta del Sol y la Plaza Mayor hasta el Palacio Real. Desde 255 €."
+descripcion: "Tour privado de 4 horas con guía oficial: visita al Museo del Prado con entradas sin colas y paseo por el Barrio de las Letras, la Puerta del Sol y la Plaza Mayor hasta el Palacio Real. Desde 372,42 € en total para 2 personas."
 slugs:
   es: museo-del-prado-y-madrid-historico-tour-privado-a-pie
   en: prado-museum-and-historic-madrid-private-walking-tour
   fr: musee-du-prado-et-madrid-historique-visite-privee-a-pied
 duracion: "4 horas"
 duracionMinutos: 240
-precioDesde: 255
+precioDesde: 372.42
 moneda: EUR
 idiomas:
 - es
@@ -42,7 +42,7 @@ puntoEncuentro:
   zoom: 16
 informacionImportante:
   aTenerEnCuenta:
-  - "El precio depende del número de personas; lo ves al elegir fecha"
+  - "Precio total por grupo: 352,24 € para 1 persona, 372,42 € para 2, 412,76 € para 4 y 453,12 € para 6"
   - "Hay que reservar con al menos 2 días de antelación"
   - "Guía en español, inglés o francés"
   - "El tour termina frente al Palacio Real; no se entra"
@@ -54,6 +54,8 @@ detallesPracticos:
 accesibilidad: "No accesible en silla de ruedas ni con carrito, según el operador."
 politicaCancelacion: "Cancelación gratuita con más de 7 días de antelación. Entre 7 y 3 días antes el operador cobra el 50 %; con 3 días o menos, el 100 %."
 preguntasFrecuentes:
+- pregunta: "¿El precio es por persona o por grupo?"
+  respuesta: "Es por grupo: 372,42 € en total para 2 personas, 412,76 € para 4 y 453,12 € para 6. El precio exacto aparece en el calendario al elegir fecha y número de personas."
 - pregunta: "¿Están incluidas las entradas al Prado?"
   respuesta: "Sí. Las entradas sin colas al Museo del Prado están incluidas."
 - pregunta: "¿Se entra en el Palacio Real?"
@@ -97,6 +99,17 @@ destacada: false
 fecha: '2026-12-02'
 fecha_actualizacion: '2026-12-02'
 privada: true
+precioPorGrupo: true
+# Totales de Bókun (abril 2027), comprobados el 23-12-2026
+preciosGrupo:
+- personas: 1
+  total: 352.24
+- personas: 2
+  total: 372.42
+- personas: 4
+  total: 412.76
+- personas: 6
+  total: 453.12
 ---
 
 ## Qué vas a ver

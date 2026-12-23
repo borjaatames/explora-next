@@ -2,14 +2,14 @@
 titulo: "Museo del Prado, Palacio Real y centro histórico: tour privado de 5 horas"
 slug: museo-del-prado-palacio-real-y-centro-historico-tour-privado
 ciudad: madrid
-descripcion: "Tour privado de 5 horas con guía: Museo del Prado, paseo por el Barrio de las Letras, la Puerta del Sol, la Plaza Mayor y el Madrid de los Austrias, y visita al interior del Palacio Real. Entradas sin colas a los dos incluidas. Desde 315 €."
+descripcion: "Tour privado de 5 horas con guía: Museo del Prado, paseo por el Barrio de las Letras, la Puerta del Sol, la Plaza Mayor y el Madrid de los Austrias, y visita al interior del Palacio Real. Entradas sin colas a los dos incluidas. Desde 501,48 € en total para 2 personas."
 slugs:
   es: museo-del-prado-palacio-real-y-centro-historico-tour-privado
   en: prado-museum-royal-palace-and-old-town-private-tour-madrid
   fr: prado-palais-royal-centre-historique-visite-privee-madrid
 duracion: "5 horas"
 duracionMinutos: 300
-precioDesde: 315
+precioDesde: 501.48
 moneda: EUR
 idiomas:
 - es
@@ -42,7 +42,7 @@ puntoEncuentro:
   zoom: 16
 informacionImportante:
   aTenerEnCuenta:
-  - "El precio depende del número de personas; lo ves al elegir fecha"
+  - "Precio total por grupo: 440,97 € para 1 persona, 501,48 € para 2, 622,48 € para 4 y 743,52 € para 6"
   - "Hay que reservar con al menos 2 días de antelación"
   - "Guía en español, inglés o francés"
   - "Son 5 horas seguidas y bastante a pie"
@@ -55,6 +55,8 @@ detallesPracticos:
 accesibilidad: "No accesible en silla de ruedas ni con carrito, según el operador."
 politicaCancelacion: "Cancelación gratuita con más de 7 días de antelación. Entre 7 y 3 días antes el operador cobra el 50 %; con 3 días o menos, el 100 %."
 preguntasFrecuentes:
+- pregunta: "¿El precio es por persona o por grupo?"
+  respuesta: "Es por grupo: 501,48 € en total para 2 personas, 622,48 € para 4 y 743,52 € para 6. El precio exacto aparece en el calendario al elegir fecha y número de personas."
 - pregunta: "¿Qué entradas incluye?"
   respuesta: "Las del Museo del Prado y las del Palacio Real, las dos sin colas."
 - pregunta: "¿Dónde empieza y dónde termina?"
@@ -99,6 +101,17 @@ destacada: false
 fecha: '2026-12-02'
 fecha_actualizacion: '2026-12-02'
 privada: true
+precioPorGrupo: true
+# Totales de Bókun (abril 2027), comprobados el 23-12-2026
+preciosGrupo:
+- personas: 1
+  total: 440.97
+- personas: 2
+  total: 501.48
+- personas: 4
+  total: 622.48
+- personas: 6
+  total: 743.52
 ---
 
 ## Qué vas a ver
