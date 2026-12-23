@@ -9,7 +9,7 @@ slugs:
   it: palazzo-reale-madrid-tour-privato-guida-ufficiale
 duracion: 2 h 30 min
 duracionMinutos: 150
-precioDesde: 141
+precioDesde: 148.44
 moneda: EUR
 idiomas:
 - es
@@ -59,7 +59,7 @@ preguntasFrecuentes:
 - pregunta: Possiamo scegliere l'orario di inizio?
   respuesta: 'Sì. Scegli tu l''orario di inizio entro l''orario di apertura del palazzo: dalle 10:00 alle 15:00 in inverno (da ottobre a marzo) e dalle 10:00 alle 17:00 in estate (da aprile a settembre).'
 - pregunta: Quanto costa per due persone?
-  respuesta: Il prezzo è a persona, da 141 €, con un minimo di 2 persone per prenotazione. Il prezzo finale per il tuo gruppo compare nel calendario quando scegli la data e il numero di persone.
+  respuesta: Il prezzo è a persona, da 148,44 €, con un minimo di 2 persone per prenotazione. Il prezzo finale per il tuo gruppo compare nel calendario quando scegli la data e il numero di persone.
 - pregunta: Il prelievo in hotel è incluso?
   respuesta: Sì, il prelievo in hotel è incluso. Dopo la prenotazione ricevi i contatti della guida; inviale il nome del tuo hotel, oppure incontratevi in Plaza de la Armería, davanti all'ingresso del palazzo.
 - pregunta: È adatto a sedie a rotelle o passeggini?
