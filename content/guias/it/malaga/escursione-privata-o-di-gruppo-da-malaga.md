@@ -76,4 +76,4 @@ Prezzi «da» delle schede alla data di questa guida; possono variare in base al
 2. **Siete in 3 o 4:** fai il conto. Per Ronda o Cordova, la privata costa circa 180-230 € a persona: più cara, ma la giornata è un'altra cosa.
 3. **Siete in 5 o più, o viaggiate con bambini piccoli:** la privata è di solito l'opzione migliore per comodità.
 
-Altre idee di destinazioni in [gite da Malaga](/it/guides/malaga/gite-da-malaga) e tutte le private in [escursioni private da Malaga](/it/cities/malaga/private-tours).
+Altre idee di destinazioni in [gite da Malaga](/it/guides/malaga/gite-da-malaga) e tutte le attività in [cosa fare a Malaga](/it/cities/malaga/activities).

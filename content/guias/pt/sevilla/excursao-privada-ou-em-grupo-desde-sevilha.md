@@ -119,4 +119,4 @@ O caso que mais se aproxima é **Córdova de comboio com 6 pessoas**: mais 37 �
 4. **Esquecer o mínimo de idioma dos tours em grupo.** Se não se chegar a 4 pessoas, o operador oferece outra língua, outra data ou o reembolso.
 5. **Ir a Córdova de carro privado sendo 2.** Por pessoa fica em 379 €; a versão de comboio custa 216 €.
 
-Se ainda não sabe para onde ir, em [excursões a partir de Sevilha](/pt/guides/sevilla/excursoes-a-partir-de-sevilha) comparamos destinos, tempos e como chegar por conta própria. Todas as privadas estão em [excursões privadas a partir de Sevilha](/pt/cities/sevilla/private-tours).
+Se ainda não sabe para onde ir, em [excursões a partir de Sevilha](/pt/guides/sevilla/excursoes-a-partir-de-sevilha) comparamos destinos, tempos e como chegar por conta própria. Todas as atividades estão em [o que fazer em Sevilha](/pt/cities/sevilla/activities).

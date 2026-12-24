@@ -91,7 +91,7 @@ O autocarro direto demora cerca de 1 h 20 min; o Euskotren, cerca de 2 h 35 min.
 
 ## 5. La Rioja (1 h 30 min - 2 h)
 
-As adegas da **Rioja Alta e da Rioja Alavesa** ficam a menos de duas horas. Como se vai de carro e se prova, o mais cómodo é um tour com transporte. Se ficar com vontade de mais, [em La Rioja temos mais adegas](/pt/cities/logrono/activities).
+As adegas da **Rioja Alta e da Rioja Alavesa** ficam a menos de duas horas. Como se vai de carro e se prova, o mais cómodo é um tour com transporte.
 
 ## Como se organizar
 

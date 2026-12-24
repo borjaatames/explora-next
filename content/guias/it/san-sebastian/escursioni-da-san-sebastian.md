@@ -91,7 +91,7 @@ L'autobus diretto impiega circa 1 h 20 min; l'Euskotren, circa 2 h 35 min. C'è 
 
 ## 5. La Rioja (1 h 30 min - 2 h)
 
-Le cantine della **Rioja Alta e della Rioja Alavesa** sono a meno di due ore. Dato che si va in auto e si degusta, la cosa più comoda è un tour con trasporto. Se ti resta la voglia, [in Rioja abbiamo altre cantine](/it/cities/logrono/activities).
+Le cantine della **Rioja Alta e della Rioja Alavesa** sono a meno di due ore. Dato che si va in auto e si degusta, la cosa più comoda è un tour con trasporto.
 
 ## Come organizzarti
 

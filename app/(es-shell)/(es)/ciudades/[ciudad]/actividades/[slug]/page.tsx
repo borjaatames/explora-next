@@ -873,7 +873,7 @@ function buildProductLd(
     description: actividad.descripcion,
     image: actividad.imagen ? [imagenAbsoluta] : undefined,
     category: getDictionary("es").actividades.categorias[actividad.categoria] ?? actividad.categoria,
-    inLanguage: "es",
+    // Sin inLanguage: Product no lo admite (Google lo marca como no reconocido).
     url,
     offers: {
       "@type": "Offer",

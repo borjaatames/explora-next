@@ -91,7 +91,7 @@ Der Direktbus braucht etwa 1 Std. 20 Min., der Euskotren rund 2 Std. 35 Min. Die
 
 ## 5. La Rioja (1 Std. 30 Min. – 2 Std.)
 
-Die Weingüter der **Rioja Alta und Rioja Alavesa** liegen weniger als zwei Stunden entfernt. Da man mit dem Auto fährt und verkostet, ist eine Tour mit Transport am bequemsten. Wenn du Lust auf mehr hast: [In La Rioja haben wir weitere Weingüter](/de/cities/logrono/activities).
+Die Weingüter der **Rioja Alta und Rioja Alavesa** liegen weniger als zwei Stunden entfernt. Da man mit dem Auto fährt und verkostet, ist eine Tour mit Transport am bequemsten.
 
 ## So planst du
 

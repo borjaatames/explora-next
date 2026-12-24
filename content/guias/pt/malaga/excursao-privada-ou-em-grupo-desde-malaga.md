@@ -76,4 +76,4 @@ Preços «desde» das fichas à data deste guia; podem variar conforme a data. A
 2. **São 3 ou 4:** façam as contas. Para Ronda ou Córdova, a privada fica a cerca de 180-230 € por pessoa: mais cara, mas o dia é outro.
 3. **São 5 ou mais, ou vão com crianças pequenas:** a privada costuma ser a melhor opção pelo conforto.
 
-Mais ideias de destinos em [escapadinhas a partir de Málaga](/pt/guides/malaga/escapadinhas-desde-malaga) e todas as privadas em [excursões privadas a partir de Málaga](/pt/cities/malaga/private-tours).
+Mais ideias de destinos em [escapadinhas a partir de Málaga](/pt/guides/malaga/escapadinhas-desde-malaga) e todas as atividades em [o que fazer em Málaga](/pt/cities/malaga/activities).

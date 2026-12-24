@@ -91,7 +91,7 @@ Le bus direct met environ 1 h 20 ; l'Euskotren, environ 2 h 35. On a largement l
 
 ## 5. La Rioja (1 h 30 - 2 h)
 
-Les caves de la **Rioja Alta et de la Rioja Alavesa** sont à moins de deux heures. Comme on y va en voiture et que l'on déguste, le plus pratique est un circuit avec transport. Si vous en voulez davantage, [nous avons d'autres caves en Rioja](/fr/cities/logrono/activities).
+Les caves de la **Rioja Alta et de la Rioja Alavesa** sont à moins de deux heures. Comme on y va en voiture et que l'on déguste, le plus pratique est un circuit avec transport.
 
 ## Comment s'organiser
 

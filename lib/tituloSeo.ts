@@ -14,7 +14,12 @@ export type TituloSeo = string | { absolute: string };
 
 function cortarPalabra(texto: string, max: number): string {
   if (texto.length <= max) return texto;
-  return texto.slice(0, max).replace(/[\s,;:(–—-]+\S*$/, "").replace(/[\s,;:(–—-]+$/, "");
+  return texto
+    .slice(0, max)
+    .replace(/[\s,;:(–—-]+\S*$/, "")
+    // Sin palabras de enlace colgando al final («… con», «… and», «… mit»).
+    .replace(/(\s+(y|e|o|con|de|del|la|el|en|a|al|para|por|and|with|of|the|to|from|in|et|avec|du|des|le|les|au|und|mit|von|zum|zur|der|die|das|ed|il|lo|da|di|com|do|dos))+$/i, "")
+    .replace(/[\s,;:(–—-]+$/, "");
 }
 
 export function tituloSeoGuia(titulo: string, metaTitle?: string): TituloSeo {
@@ -33,7 +38,12 @@ export function tituloSeoGuia(titulo: string, metaTitle?: string): TituloSeo {
       if (prueba.length + SUFIJO > MAX) break;
       conIdeas = prueba;
     }
-    if (conIdeas.length + SUFIJO <= MAX) return conIdeas;
+    if (conIdeas !== principal && conIdeas.length + SUFIJO <= MAX) return conIdeas;
+    // Si no cabe ninguna idea entera, mejor el título recortado que solo la
+    // parte principal: «Las Galletas» a secas se repetía en varias fichas
+    // (Semrush: 401 títulos duplicados, 24-12-2026).
+    const recortado = cortarPalabra(base, MAX - SUFIJO);
+    if (recortado.length > principal.length + 8) return recortado;
     if (principal.length + SUFIJO <= MAX) return principal;
   }
   return { absolute: cortarPalabra(base, MAX) };
