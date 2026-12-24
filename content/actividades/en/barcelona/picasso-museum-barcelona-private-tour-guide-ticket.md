@@ -80,6 +80,10 @@ galeria:
   alt: "Courtyard of Palau Berenguer d’Aguilar, part of the Picasso Museum"
 - src: "/images/actividades/barcelona/museu-picasso/museu-picasso-cola-carrer-montcada.webp"
   alt: "Queue for the Picasso Museum on Carrer de Montcada"
+- src: "/images/actividades/barcelona/born/passeig-del-born.webp"
+  alt: "Passeig del Born"
+- src: "/images/actividades/barcelona/born/santa-maria-del-mar-fachada.webp"
+  alt: "Santa Maria del Mar basilica in the Born"
 publicada: true
 destacada: false
 fecha: '2026-12-24'

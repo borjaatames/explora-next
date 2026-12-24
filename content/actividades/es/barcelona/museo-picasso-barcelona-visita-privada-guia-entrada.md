@@ -80,6 +80,10 @@ galeria:
   alt: "Patio del Palau Berenguer d’Aguilar, parte del Museo Picasso"
 - src: "/images/actividades/barcelona/museu-picasso/museu-picasso-cola-carrer-montcada.webp"
   alt: "Cola para entrar al Museo Picasso en la calle Montcada"
+- src: "/images/actividades/barcelona/born/passeig-del-born.webp"
+  alt: "El Passeig del Born"
+- src: "/images/actividades/barcelona/born/santa-maria-del-mar-fachada.webp"
+  alt: "Basílica de Santa Maria del Mar, en el Born"
 publicada: true
 destacada: false
 fecha: '2026-12-24'
