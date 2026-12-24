@@ -1,0 +1,129 @@
+---
+titulo: "Park Güell: visita privada con guía oficial y entrada sin colas"
+slug: park-guell-visita-privada-guia-oficial-entrada
+ciudad: barcelona
+descripcion: "Visita privada de 1 hora y media al Park Güell con un guía oficial solo para tu grupo y la entrada a la Zona Monumental incluida. Desde 370 € en total para 2 personas."
+slugs:
+  es: park-guell-visita-privada-guia-oficial-entrada
+  en: park-guell-private-tour-licensed-guide-tickets
+duracion: "1 hora y 30 minutos"
+duracionMinutos: 90
+precioDesde: 370
+moneda: EUR
+idiomas:
+- es
+- en
+proveedor: bokun
+bokunProductId: 1180612
+urlReserva: ''
+cancelacionGratuita: true
+highlights:
+- "Guía oficial solo para tu grupo"
+- "Entrada a la Zona Monumental sin colas"
+- "La escalinata del dragón y la Sala Hipóstila"
+- "El banco ondulado con vistas a Barcelona y al mar"
+- "La historia de la ciudad jardín que nunca se terminó"
+incluye:
+- "Guía local oficial solo para tu grupo"
+- "Entrada al Park Güell (Zona Monumental)"
+noIncluye:
+- "Propinas"
+puntoEncuentro:
+  texto: "Entrada del Park Güell, Carretera del Carmel 23 (Barcelona)"
+  latitud: 41.4152811
+  longitud: 2.1547554
+  zoom: 16
+  descripcionGuia: "Quedas con el guía en la entrada de la Carretera del Carmel, 23. Al reservar, indica tu hotel: el operador lo pide por si organiza la recogida."
+detallesPracticos:
+  ticketMovil: true
+  confirmacionInmediata: false
+  accesibleSilla: false
+informacionImportante:
+  queTraer:
+  - "Calzado cómodo: hay cuestas y escaleras"
+  - "Agua, gorra y protección solar en verano"
+  aTenerEnCuenta:
+  - "Precio total por grupo: 230 € para 1 persona, 370 € para 2, 560 € para 4 y 720 € para 6"
+  - "Salidas cada hora de 10:00 a 17:00"
+  - "Guía en español o inglés"
+  - "No hay que imprimir ni canjear nada"
+  - "No recomendado para personas con problemas de corazón: el parque está en una colina"
+accesibilidad: "Según el operador, no es accesible en silla de ruedas: hay cuestas y escaleras."
+politicaCancelacion: "Cancelación gratuita con reembolso íntegro hasta 24 horas antes. Si cancelas con menos de 24 horas, no se devuelve el dinero."
+preguntasFrecuentes:
+- pregunta: "¿Cuánto cuesta?"
+  respuesta: "Es privada y el precio va por grupo: 230 € para una persona, 370 € para 2, 560 € para 4 y 720 € para 6."
+- pregunta: "¿Está incluida la entrada?"
+  respuesta: "Sí, la entrada a la Zona Monumental, sin colas."
+- pregunta: "¿Dónde quedamos?"
+  respuesta: "En la entrada de la Carretera del Carmel, 23. Indica tu hotel al reservar."
+- pregunta: "¿En qué idiomas se hace?"
+  respuesta: "En español o en inglés."
+- pregunta: "¿Puedo cancelar?"
+  respuesta: "Sí, gratis hasta 24 horas antes, con reembolso íntegro."
+opinionEditorial: "El Park Güell se disfruta más con alguien que te explique qué hay detrás del mosaico: era un barrio de lujo que nunca llegó a construirse, y cada rincón tiene su historia. En privado no tienes que seguir el paso de un grupo grande.\n\nLa pega es el precio, 370 € para dos, frente a la entrada sola. BCN Private Tours tiene una nota de 5 sobre 5 en Tripadvisor con 70 opiniones."
+atraccionesRelacionadas:
+- park-guell
+categoria: visitasGuiadas
+keywords:
+- "park guell visita privada"
+- "guia privado park guell"
+- "park guell con guia oficial"
+- "tour privado park guell"
+- "park guell entrada y guia"
+imagen: "/images/actividades/barcelona/park-guell/park-guell-view-barcelona-from-showcasing-hero.webp"
+imagenAlt: "Banco ondulado de trencadís del Park Güell con Barcelona al fondo"
+galeria:
+- src: "/images/actividades/barcelona/park-guell/park-guell-gaudi-barcelona-multicoloured-art-hero.webp"
+  alt: "Vista de Barcelona desde el Park Güell, con la torre de la casa del guarda"
+- src: "/images/actividades/barcelona/park-guell/park-guell-barcelona-parc-drac-hero.webp"
+  alt: "El dragón de trencadís de la escalinata del Park Güell"
+- src: "/images/actividades/barcelona/park-guell/park-guell-gaudi-architecture-barcelona-spain-hero.webp"
+  alt: "Escalinata de entrada y Sala Hipóstila del Park Güell"
+- src: "/images/actividades/barcelona/park-guell/park-guell-gaudi-barcelona-landmark-monument-hero.webp"
+  alt: "Plaza de la Naturaleza con el banco de mosaico y palmeras"
+- src: "/images/actividades/barcelona/park-guell/wikimedia-8790292-hero.webp"
+  alt: "Pabellón de la entrada del Park Güell"
+- src: "/images/actividades/barcelona/park-guell/park-guell-gaudi-barcelona-europe-spain-hero.webp"
+  alt: "Pórtico de columnas de piedra del Park Güell"
+- src: "/images/actividades/barcelona/park-guell/park-guell-mosaic-table-sun-design-it-hero.webp"
+  alt: "Medallón de mosaico en el techo de la Sala Hipóstila"
+publicada: true
+destacada: false
+fecha: '2026-12-24'
+fecha_actualizacion: '2026-12-24'
+privada: true
+precioPorGrupo: true
+# Totales de Bókun (mayo 2027), comprobados el 24-12-2026
+preciosGrupo:
+- personas: 1
+  total: 230
+- personas: 2
+  total: 370
+- personas: 4
+  total: 560
+- personas: 6
+  total: 720
+---
+
+## El recorrido
+
+Durante **1 hora y media** recorres la **Zona Monumental del Park Güell** con un **guía oficial** solo para tu grupo. Subes por la **escalinata del dragón**, entras en la **Sala Hipóstila**, con sus columnas como un bosque de piedra, y terminas en el **banco ondulado** de la plaza, uno de los mejores miradores de Barcelona. El guía te cuenta la historia del conde Güell y la ciudad jardín que nunca llegó a ser.
+
+## Cómo funciona
+
+- La **entrada sin colas** está incluida.
+- Quedas en la entrada de la **Carretera del Carmel, 23**.
+- Hay salidas **cada hora de 10:00 a 17:00**.
+- Se paga **por grupo**: 370 € en total para 2 personas, 560 € para 4.
+- **Cancelación gratis** hasta 24 horas antes.
+
+## A quién se lo recomiendo
+
+- A quien quiere entender el parque y no solo hacerse la foto.
+- A parejas y familias que prefieren ir a su ritmo.
+
+## A quién no
+
+- A quien busca lo más barato: la entrada sola cuesta mucho menos.
+- A quien tiene problemas para subir cuestas.
