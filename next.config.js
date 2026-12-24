@@ -229,6 +229,11 @@ const nextConfig = {
     // Solo WebP: AVIF duplicaba las transformaciones (y el coste) para un ahorro
     // de peso pequeño, porque las fotos locales ya son WebP 1600×1200.
     formats: ["image/webp"],
+    // Menos anchos = menos transformaciones que cobra Vercel (24-12-2026). Las
+    // fotos originales miden 1600 px, así que 2048 y 3840 eran la misma foto
+    // ampliada. Por defecto Next genera 16 anchos; con esto, 8.
+    deviceSizes: [640, 828, 1080, 1200, 1920],
+    imageSizes: [96, 256, 384],
     // 30 días en la caché de imágenes optimizadas (el valor por defecto de Next 14
     // es 60 s y obliga a re-transformar). Las fotos nuevas usan nombres nuevos.
     minimumCacheTTL: 2592000,
