@@ -2,12 +2,12 @@
 titulo: "Madrid Football Private Tour: Bernabéu Stadium and Legends Museum"
 slug: madrid-football-private-tour-bernabeu-stadium-and-legends-museum
 ciudad: madrid
-descripcion: "A private 4-hour tour for football fans with a licensed guide: LEGENDS, The Home of Football museum near Puerta del Sol, and the Santiago Bernabéu Stadium tour, with tickets to both and private transfer between them. From €320."
+descripcion: "A private 4-hour tour for football fans with a licensed guide: LEGENDS, The Home of Football museum near Puerta del Sol, and the Santiago Bernabéu Stadium tour, with tickets to both and private transfer between them. From €520.30 in total for 2 people."
 slugs:
   en: madrid-football-private-tour-bernabeu-stadium-and-legends-museum
 duracion: "4 hours"
 duracionMinutos: 240
-precioDesde: 320
+precioDesde: 520.3
 moneda: EUR
 idiomas:
 - en
@@ -91,6 +91,16 @@ destacada: false
 fecha: '2026-12-02'
 fecha_actualizacion: '2026-12-02'
 privada: true
+precioPorGrupo: true
+preciosGrupo:
+- personas: 1
+  total: 439.63
+- personas: 2
+  total: 520.3
+- personas: 4
+  total: 695.08
+- personas: 6
+  total: 856.38
 ---
 
 ## What you will see
