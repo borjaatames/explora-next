@@ -85,7 +85,7 @@ galeria:
   alt: "Pont de San Martín, Tolède"
 - src: "/images/actividades/toledo/bisagra/puerta-nueva-bisagra.webp"
   alt: "Porte de Bisagra, Tolède"
-- src: "/images/actividades/toledo/catedral-interior/catedral-interior-w04.webp"
+- src: "/images/actividades/toledo/catedral-interior/catedral-interior-w06.webp"
   alt: "Intérieur de la cathédrale de Tolède"
 - src: "/images/actividades/toledo/alcazar/alcazar-de-toledo.webp"
   alt: "L'Alcázar de Tolède"

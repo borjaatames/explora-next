@@ -93,7 +93,7 @@ galeria:
   alt: "Image from the «Shadows of the Summer Court» route in Santander (Red Thread), photo 6"
 - src: "/images/actividades/santander/sardinero/sardinero-w00.webp"
   alt: "El Sardinero beach, Santander"
-- src: "/images/actividades/santander/magdalena/magdalena-w00.webp"
+- src: "/images/actividades/santander/magdalena/palacio-magdalena.webp"
   alt: "Magdalena Palace, Santander"
 - src: "/images/actividades/santander/puertochico/puertochico-w00.webp"
   alt: "Puertochico, Santander"

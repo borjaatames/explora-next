@@ -75,7 +75,7 @@ imagenAlt: "La façade de l'Alcázar de Tolède"
 galeria:
 - src: "/images/actividades/toledo/alcazar/alcazar-de-toledo.webp"
   alt: "L'Alcázar de Tolède"
-- src: "/images/actividades/toledo/catedral-interior/catedral-interior-w04.webp"
+- src: "/images/actividades/toledo/catedral-interior/catedral-interior-w06.webp"
   alt: "Intérieur de la cathédrale de Tolède"
 - src: "/images/actividades/toledo/zocodover/zocodover-w00.webp"
   alt: "Place de Zocodover, Tolède"

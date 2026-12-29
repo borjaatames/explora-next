@@ -93,7 +93,7 @@ galeria:
   alt: "Bild der Route „Schatten des Sommerhofs“ in Santander (Red Thread), Foto 6"
 - src: "/images/actividades/santander/sardinero/sardinero-w00.webp"
   alt: "Strand El Sardinero, Santander"
-- src: "/images/actividades/santander/magdalena/magdalena-w00.webp"
+- src: "/images/actividades/santander/magdalena/palacio-magdalena.webp"
   alt: "Magdalena-Palast, Santander"
 - src: "/images/actividades/santander/puertochico/puertochico-w00.webp"
   alt: "Puertochico, Santander"

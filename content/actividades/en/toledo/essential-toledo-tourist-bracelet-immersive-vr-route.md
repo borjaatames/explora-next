@@ -85,7 +85,7 @@ galeria:
   alt: "San Martín bridge, Toledo"
 - src: "/images/actividades/toledo/bisagra/puerta-nueva-bisagra.webp"
   alt: "Bisagra Gate, Toledo"
-- src: "/images/actividades/toledo/catedral-interior/catedral-interior-w04.webp"
+- src: "/images/actividades/toledo/catedral-interior/catedral-interior-w06.webp"
   alt: "Inside Toledo Cathedral"
 - src: "/images/actividades/toledo/alcazar/alcazar-de-toledo.webp"
   alt: "The Alcázar of Toledo"

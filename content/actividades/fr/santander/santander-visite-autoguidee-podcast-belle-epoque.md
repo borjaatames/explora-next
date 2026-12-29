@@ -93,7 +93,7 @@ galeria:
   alt: "Image du parcours « Ombres de la cour d'été » à Santander (Red Thread), photo 6"
 - src: "/images/actividades/santander/sardinero/sardinero-w00.webp"
   alt: "La plage du Sardinero, Santander"
-- src: "/images/actividades/santander/magdalena/magdalena-w00.webp"
+- src: "/images/actividades/santander/magdalena/palacio-magdalena.webp"
   alt: "Le palais de la Magdalena, Santander"
 - src: "/images/actividades/santander/puertochico/puertochico-w00.webp"
   alt: "Puertochico, Santander"

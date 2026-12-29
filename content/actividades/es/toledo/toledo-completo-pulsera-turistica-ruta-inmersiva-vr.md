@@ -83,7 +83,7 @@ galeria:
   alt: "Puerta de Bisagra, Toledo"
 - src: "/images/actividades/toledo/alcazar/alcazar-de-toledo.webp"
   alt: "El Alcázar de Toledo"
-- src: "/images/actividades/toledo/catedral-interior/catedral-interior-w04.webp"
+- src: "/images/actividades/toledo/catedral-interior/catedral-interior-w06.webp"
   alt: "Interior de la Catedral de Toledo"
 publicada: true
 destacada: false

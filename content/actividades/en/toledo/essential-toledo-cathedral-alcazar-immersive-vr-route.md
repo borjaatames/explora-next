@@ -71,7 +71,7 @@ keywords:
 imagen: "/images/actividades/toledo/catedral/catedral-pe-39574818.webp"
 imagenAlt: "Toledo Cathedral"
 galeria:
-- src: "/images/actividades/toledo/catedral-interior/catedral-interior-w04.webp"
+- src: "/images/actividades/toledo/catedral-interior/catedral-interior-w06.webp"
   alt: "Inside Toledo Cathedral"
 - src: "/images/actividades/toledo/alcazar/alcazar-de-toledo.webp"
   alt: "The Alcázar of Toledo"

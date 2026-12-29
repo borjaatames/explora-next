@@ -75,7 +75,7 @@ imagenAlt: "The Alcázar of Toledo façade"
 galeria:
 - src: "/images/actividades/toledo/alcazar/alcazar-de-toledo.webp"
   alt: "The Alcázar of Toledo"
-- src: "/images/actividades/toledo/catedral-interior/catedral-interior-w04.webp"
+- src: "/images/actividades/toledo/catedral-interior/catedral-interior-w06.webp"
   alt: "Inside Toledo Cathedral"
 - src: "/images/actividades/toledo/zocodover/zocodover-w00.webp"
   alt: "Plaza de Zocodover, Toledo"

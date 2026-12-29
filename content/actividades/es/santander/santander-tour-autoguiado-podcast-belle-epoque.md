@@ -93,7 +93,7 @@ galeria:
   alt: "Imagen del recorrido «Sombras de la corte de verano» por Santander (Red Thread), foto 6"
 - src: "/images/actividades/santander/sardinero/sardinero-w00.webp"
   alt: "Playa del Sardinero, Santander"
-- src: "/images/actividades/santander/magdalena/magdalena-w00.webp"
+- src: "/images/actividades/santander/magdalena/palacio-magdalena.webp"
   alt: "Palacio de la Magdalena, Santander"
 - src: "/images/actividades/santander/puertochico/puertochico-w00.webp"
   alt: "Puertochico, Santander"
