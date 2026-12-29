@@ -42,6 +42,7 @@ import {
 } from "@/lib/i18n/config";
 import type { Idioma } from "@/lib/i18n/types";
 import { rutaIndexable } from "@/lib/i18n/indexacion";
+import { enNucleoGoogle } from "@/lib/i18n/nucleoGoogle";
 
 /**
  * Excluye assets, API y archivos estáticos del middleware.
@@ -149,6 +150,9 @@ export function middleware(req: NextRequest) {
     // Páginas DE fuera del índice (ver lib/i18n/indexacion.ts).
     if (!rutaIndexable(pathname)) {
       res.headers.set("X-Robots-Tag", "noindex, follow");
+    } else if (!enNucleoGoogle(pathname)) {
+      // Fuera del núcleo para Google, pero visible para Bing e IA.
+      res.headers.set("X-Robots-Tag", "googlebot: noindex, follow");
     }
     return res;
   }
@@ -159,7 +163,12 @@ export function middleware(req: NextRequest) {
   // se aplica en la home. Cualquier otra URL ES sin prefijo es intención
   // explícita y se sirve tal cual.
   if (pathname !== "/") {
-    return NextResponse.next();
+    const res = NextResponse.next();
+    // Fuera del núcleo para Google (lib/i18n/nucleoGoogle.ts), visible para Bing e IA.
+    if (!enNucleoGoogle(pathname)) {
+      res.headers.set("X-Robots-Tag", "googlebot: noindex, follow");
+    }
+    return res;
   }
 
   // En home: respetar cookie explícita, después detectar por navegador.
