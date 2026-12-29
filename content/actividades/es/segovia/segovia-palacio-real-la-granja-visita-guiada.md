@@ -1,5 +1,6 @@
 ---
 titulo: "La Granja de San Ildefonso: visita guiada al Palacio Real y jardines"
+metaTitle: "La Granja: visita guiada al Palacio Real y jardines"
 slug: segovia-palacio-real-la-granja-visita-guiada
 ciudad: segovia
 descripcion: "Visita guiada de 2 horas al Palacio Real de La Granja de San Ildefonso y sus jardines, a 11 km de Segovia. Desde 26 €."

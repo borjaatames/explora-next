@@ -1,5 +1,6 @@
 ---
 titulo: "Toledo Esencial: ruta inmersiva con gafas de realidad virtual con entrada a la Catedral"
+metaTitle: "Toledo Esencial en realidad virtual + entrada Catedral"
 slug: toledo-esencial-ruta-inmersiva-entrada-catedral
 ciudad: toledo
 descripcion: "Ruta autoguiada por el casco histórico de Toledo con gafas de realidad virtual y tu móvil, y entrada a la Catedral Primada para visitarla después por libre. 1 hora y 45 minutos de ruta, en español o inglés. Desde 28 €."

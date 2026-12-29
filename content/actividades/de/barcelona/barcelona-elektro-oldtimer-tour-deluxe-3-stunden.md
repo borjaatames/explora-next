@@ -1,5 +1,6 @@
 ---
 titulo: "Barcelona im elektrischen Oldtimer mit Fahrer: Barcelona Deluxe in 3 Stunden"
+metaTitle: "Barcelona im Elektro-Oldtimer: Deluxe-Tour in 3 Std."
 slug: barcelona-elektro-oldtimer-tour-deluxe-3-stunden
 ciudad: barcelona
 descripcion: "Private Tour (3 Stunden) durch Barcelona in einem Elektroauto im Stil der 1920er-Jahre mit Fahrer, für bis zu 3 Personen: Passeig de Gràcia, Plaça de Catalunya, Plaça Universitat, Plaça d'Espanya, Montjuïc, Port Vell, Barceloneta, Parc de la Ciutadella, Arc de Triomf, Torre Glòries, Hospital de Sant Pau, Sagrada Família, Casa de les Punxes. 349 € pro Fahrzeug."

@@ -1,5 +1,6 @@
 ---
 titulo: 'From Barcelona: Dalí Museum, Cadaqués and Portlligat in a small group with hotel pickup'
+metaTitle: "Dalí Triangle & Cadaqués with Hotel Pickup"
 slug: dali-triangle-cadaques-small-group-hotel-pickup-barcelona
 ciudad: barcelona
 ciudadesAdicionales:

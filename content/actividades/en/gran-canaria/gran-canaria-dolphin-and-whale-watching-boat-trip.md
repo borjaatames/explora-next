@@ -1,5 +1,6 @@
 ---
 titulo: 'Gran Canaria: Dolphin and Whale-Watching Boat Trip'
+metaTitle: "Gran Canaria: 2-Hour Dolphin & Whale-Watching Trip"
 slug: gran-canaria-dolphin-and-whale-watching-boat-trip
 ciudad: gran-canaria
 descripcion: Two-hour guided boat trip off the south of Gran Canaria to see dolphins and whales, with a multilingual marine guide on board, soft drinks and water, and pick-up available from the south of the island. Rated 4.4/5 from 629 reviews. From €36.

@@ -1,5 +1,6 @@
 ---
 titulo: "Toledo Completo: ruta inmersiva con gafas de realidad virtual con entrada al Alcázar"
+metaTitle: "Toledo Completo en realidad virtual + entrada Alcázar"
 slug: toledo-completo-ruta-inmersiva-entrada-alcazar
 ciudad: toledo
 descripcion: "Ruta autoguiada por el casco histórico de Toledo con gafas de realidad virtual y tu móvil, y entrada a el Alcázar para visitarlo después por libre. 2 horas y 15 minutos de ruta, en español o inglés. Desde 29 €."

@@ -1,5 +1,6 @@
 ---
 titulo: 'Granada y la Alhambra desde Málaga: excursión privada con el Albaicín'
+metaTitle: "Alhambra y Albaicín desde Málaga: excursión privada"
 slug: granada-alhambra-excursion-privada-desde-malaga
 ciudad: malaga
 descripcion: 'Excursión privada de 9 horas desde Málaga: visita guiada de unas 3 horas a la Alhambra con entradas (Palacios Nazaríes, Generalife, Palacio de Carlos V) y paseo guiado por el Albaicín. Recogida en tu alojamiento.'

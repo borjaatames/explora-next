@@ -1,5 +1,6 @@
 ---
 titulo: 'Los Cristianos: Kajak- und Schnorcheltour mit kostenlosen Fotos und Videos'
+metaTitle: "Los Cristianos: Kajak und Schnorcheln mit Fotos & Video"
 slug: los-cristianos-kajak-schnorcheln-fotos
 ciudad: tenerife
 descripcion: 3-stündige geführte Kajaktour an der Vulkanküste von Los Cristianos, vorbei an der Cueva de los Enamorados, mit Schnorchelstopp in einer abgelegenen Bucht, Neoprenanzügen und kostenlosen Fotos und Videos. Bewertet mit 4,7/5 bei über 12.000 Bewertungen.

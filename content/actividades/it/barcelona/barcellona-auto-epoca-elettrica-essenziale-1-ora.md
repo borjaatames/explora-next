@@ -1,5 +1,6 @@
 ---
 titulo: "Barcellona in auto d'epoca elettrica con autista: Barcellona Essenziale in 1 ora"
+metaTitle: "Barcellona in auto d'epoca elettrica: Essenziale 1 ora"
 slug: barcellona-auto-epoca-elettrica-essenziale-1-ora
 ciudad: barcelona
 descripcion: "Tour privato di 1 ora per Barcellona in un'auto elettrica in stile anni Venti con autista, fino a 3 persone: Passeig de Gràcia, Rambla de Catalunya, Plaça de Catalunya, Casa Calvet, Arc de Triomf, Torre Glòries, Sagrada Família, Casa de les Punxes. 159 € per veicolo."

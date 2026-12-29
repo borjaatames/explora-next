@@ -1,5 +1,6 @@
 ---
 titulo: "Essential Toledo: immersive route with VR headset with Alcázar ticket"
+metaTitle: "Essential Toledo VR Route + Alcázar Ticket"
 slug: essential-toledo-immersive-vr-route-alcazar-ticket
 ciudad: toledo
 descripcion: "Self-guided route through Toledo's old town with a VR headset and your phone, plus a ticket to the Alcázar to visit on your own afterwards. 1 hour 45 minutes route, in Spanish or English. From €21."

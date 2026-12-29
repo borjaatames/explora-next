@@ -1,5 +1,6 @@
 ---
 titulo: "Seville: Private Half-Day Car Tour with Driver"
+metaDescription: "Seville half day by private car with driver: 4 hours for Plaza de España, the cathedral and Triana at your own pace, with hotel pickup. From €636 per group."
 slug: seville-private-car-tour-half-day
 ciudad: sevilla
 descripcion: "Private Half-Day Car Tour with Driver. 4 hours, with an English-speaking driver and pickup at your accommodation."

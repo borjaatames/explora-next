@@ -1,5 +1,6 @@
 ---
 titulo: 'Puerto Rico, Gran Canaria: Boat Trip with Tapas and Drinks'
+metaTitle: "Puerto Rico Boat Trip with Tapas & Drinks"
 slug: puerto-rico-gran-canaria-boat-trip-with-tapas-and-drinks
 ciudad: gran-canaria
 descripcion: Four-hour boat trip along the south-west coast from Puerto Rico, with sangria and beer, tapas of cheese and cold cuts, snorkelling and paddleboard, and pick-up from selected hotels in the south. Rated 4.6/5 from 392 reviews. From €59.

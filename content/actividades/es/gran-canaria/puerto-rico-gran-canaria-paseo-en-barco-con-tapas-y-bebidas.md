@@ -1,5 +1,6 @@
 ---
 titulo: 'Puerto Rico, Gran Canaria: paseo en barco con tapas y bebidas'
+metaTitle: "Puerto Rico: paseo en barco con tapas y bebidas"
 slug: puerto-rico-gran-canaria-paseo-en-barco-con-tapas-y-bebidas
 ciudad: gran-canaria
 descripcion: Paseo en barco de cuatro horas por la costa suroeste desde Puerto Rico, con sangría y cerveza, tapas de queso y embutido, esnórquel y paddle surf, y recogida en hoteles seleccionados del sur. Valoración de 4,6/5 en 392 opiniones. Desde 59 €.

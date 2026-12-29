@@ -1,5 +1,6 @@
 ---
 titulo: "Barcelona in an electric classic car with driver: Barcelona Essential in 1 hour"
+metaTitle: "Barcelona Electric Classic Car: Essential 1-Hour Tour"
 slug: barcelona-electric-classic-car-tour-essential-1-hour
 ciudad: barcelona
 descripcion: "Private 1 hour tour of Barcelona in a 1920s-style electric car with a driver, for up to 3 people: Passeig de Gràcia, Rambla de Catalunya, Plaça de Catalunya, Casa Calvet, Arc de Triomf, Torre Glòries, Sagrada Família, Casa de les Punxes. €159 per vehicle."

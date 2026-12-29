@@ -1,5 +1,6 @@
 ---
 titulo: 'Puerto Rico, Gran Canaria: paseo en barco con tapas y esnórquel'
+metaTitle: "Puerto Rico: paseo en barco con tapas y esnórquel"
 slug: puerto-rico-gran-canaria-paseo-en-barco-con-tapas-y-esnorquel
 ciudad: gran-canaria
 descripcion: Cuatro horas en un barco clásico desde Puerto Rico por la costa suroeste, con hamacas, sombra y aseo a bordo, baño, esnórquel y paddle surf, y tapas y bebidas incluidas. Valoración de 4,5/5 en 704 opiniones. Desde 48 €.

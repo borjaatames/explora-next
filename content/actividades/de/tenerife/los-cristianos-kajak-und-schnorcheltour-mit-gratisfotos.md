@@ -1,5 +1,6 @@
 ---
 titulo: 'Los Cristianos: Kajak- und Schnorcheltour mit Gratisfotos'
+metaTitle: "Los Cristianos: Kajak-Schnorcheltour mit Gratisfotos"
 slug: los-cristianos-kajak-und-schnorcheltour-mit-gratisfotos
 ciudad: tenerife
 descripcion: Drei Stunden im Kajak in kleiner Gruppe ab Los Cristianos auf der Suche nach Delfinen und Schildkröten, mit Schnorchelstopp zwischen bunten Fischen, Einweisung für Anfänger und Gratisfotos. 4,4/5 bei 1.243 Bewertungen. Ab 21 €.

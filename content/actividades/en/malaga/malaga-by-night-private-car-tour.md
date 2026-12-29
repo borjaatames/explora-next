@@ -1,5 +1,6 @@
 ---
 titulo: "Málaga by Night: Private Car Tour with Driver"
+metaDescription: "Málaga by night in a private car with driver: 2 hours to Gibralfaro, the Alcazaba and the port all lit up, with hotel pickup. From €258 per group."
 slug: malaga-by-night-private-car-tour
 ciudad: malaga
 descripcion: "Private Car Tour with Driver. 2 hours, with an English-speaking driver and pickup at your accommodation."

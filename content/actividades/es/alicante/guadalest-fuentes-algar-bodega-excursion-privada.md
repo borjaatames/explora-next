@@ -1,5 +1,6 @@
 ---
 titulo: "Desde Alicante: excursión privada a Guadalest, las Fuentes del Algar y una bodega"
+metaTitle: "Guadalest, Fuentes del Algar y bodega: tour privado"
 slug: guadalest-fuentes-algar-bodega-excursion-privada
 ciudad: alicante
 descripcion: "Excursión privada de 7 horas desde Alicante a Guadalest, las Fuentes del Algar y una bodega en coche con conductor de habla inglesa."

@@ -1,5 +1,6 @@
 ---
 titulo: "Granada and the Alhambra from Málaga: Private Day Trip with Driver, Guide and Tickets"
+metaTitle: "Alhambra from Málaga: Private Trip, Guide & Tickets"
 slug: granada-alhambra-private-day-trip-from-malaga-driver-guide-tickets
 ciudad: malaga
 descripcion: "A private day trip from Málaga to Granada: private transport, a 3-hour guided visit to the Alhambra with tickets included and 3 hours of free time in the city. From €800 for 2 people."

@@ -1,5 +1,6 @@
 ---
 titulo: "Private Transfer from Palma de Mallorca Airport to Port de Pollença (Round Trip)"
+metaTitle: "Palma Airport–Port de Pollença Transfer, Round Trip"
 slug: private-transfer-palma-mallorca-airport-port-pollenca-round-trip
 ciudad: mallorca
 descripcion: "Private Transfer from Palma de Mallorca Airport to Port de Pollença (Round Trip) by private car with a driver, return trip included. Fixed price per vehicle, taxes included."

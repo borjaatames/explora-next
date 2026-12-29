@@ -1,5 +1,6 @@
 ---
 titulo: "From Alicante: Private Tour to Guadalest, Polop and the Canelobre Caves"
+metaTitle: "Guadalest, Polop & Canelobre Caves: Private Tour"
 slug: guadalest-polop-canelobre-caves-private-tour-from-alicante
 ciudad: alicante
 descripcion: "Private Tour to Guadalest, Polop and the Canelobre Caves. 6 hours, with an English-speaking driver and pickup at your accommodation."

@@ -1,5 +1,6 @@
 ---
 titulo: 'Los Cristianos : observation des baleines et des dauphins en éco-yacht'
+metaTitle: "Los Cristianos : baleines et dauphins en éco-yacht"
 slug: los-cristianos-observation-baleines-dauphins-eco-yacht
 ciudad: tenerife
 descripcion: Sortie d'1 h 30 depuis Los Cristianos à bord du Travelin' Lady, un éco-yacht conçu pour l'observation éthique des globicéphales et des dauphins (sans les poursuivre), avec passage par la Cueva del Amor et arrêt baignade. Note de 4,7/5 sur plus de 19 000 avis.

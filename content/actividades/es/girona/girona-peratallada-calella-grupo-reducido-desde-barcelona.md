@@ -1,5 +1,6 @@
 ---
 titulo: 'Desde Barcelona: Girona, Peratallada y Calella de Palafrugell en grupo reducido'
+metaTitle: "Girona, Peratallada y Calella en grupo reducido"
 slug: girona-peratallada-calella-grupo-reducido-desde-barcelona
 ciudad: girona
 descripcion: Excursión de 9 horas en minivan desde Barcelona, con un máximo de 7 personas, para recorrer con guía Girona y el pueblo medieval de Peratallada y terminar con tiempo libre en Calella de Palafrugell. 4,9/5 con 456 reseñas.

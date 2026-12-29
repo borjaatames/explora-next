@@ -1,5 +1,6 @@
 ---
 titulo: "Barcelone en voiture classique électrique avec chauffeur : Barcelone Deluxe en 3 heures"
+metaTitle: "Barcelone en voiture classique électrique : Deluxe 3 h"
 slug: barcelone-voiture-classique-electrique-deluxe-3-heures
 ciudad: barcelona
 descripcion: "Visite privée de 3 heures dans Barcelone en voiture électrique style années 1920 avec chauffeur, jusqu'à 3 personnes : Passeig de Gràcia, Plaça de Catalunya, Plaça Universitat, Plaça d'Espanya, Montjuïc, Port Vell, Barceloneta, Parc de la Ciutadella, Arc de Triomf, Torre Glòries, Hospital de Sant Pau, Sagrada Família, Casa de les Punxes. 349 € par véhicule."

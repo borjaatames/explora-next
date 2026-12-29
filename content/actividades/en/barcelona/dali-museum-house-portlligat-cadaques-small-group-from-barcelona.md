@@ -1,5 +1,6 @@
 ---
 titulo: 'From Barcelona: Dalí Museum, Dalí''s House in Portlligat and Cadaqués, small-group day trip'
+metaTitle: "Dalí Museum, Portlligat House & Cadaqués Day Trip"
 slug: dali-museum-house-portlligat-cadaques-small-group-from-barcelona
 ciudad: barcelona
 ciudadesAdicionales:

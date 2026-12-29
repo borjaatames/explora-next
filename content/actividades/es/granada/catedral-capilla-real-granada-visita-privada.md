@@ -1,5 +1,6 @@
 ---
 titulo: 'Catedral y Capilla Real de Granada: visita guiada privada con entradas'
+metaTitle: "Catedral y Capilla Real de Granada: visita privada"
 slug: catedral-capilla-real-granada-visita-privada
 ciudad: granada
 descripcion: Visita privada de 2 horas con guía oficial por la Catedral de la Encarnación y la Capilla Real, donde están enterrados los Reyes Católicos. Entradas completas incluidas. Precio por grupo.

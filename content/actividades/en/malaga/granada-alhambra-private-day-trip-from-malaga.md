@@ -1,5 +1,6 @@
 ---
 titulo: 'Granada and the Alhambra from Málaga: Private Day Trip with the Albaicín'
+metaTitle: "Alhambra & Albaicín from Málaga: Private Day Trip"
 slug: granada-alhambra-private-day-trip-from-malaga
 ciudad: malaga
 descripcion: 'A 9-hour private trip from Málaga: guided visit of about 3 hours to the Alhambra with tickets (Nasrid Palaces, Generalife, Palace of Charles V) and a guided walk through the Albaicín. Pickup from your accommodation.'

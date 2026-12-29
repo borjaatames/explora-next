@@ -1,5 +1,6 @@
 ---
 titulo: 'Gran Canaria: Dolphin and Whale-Watching Boat Trip'
+metaTitle: "Gran Canaria Whale Watching with Líneas Salmón"
 slug: gran-canaria-dolphin-whale-watching-boat-trip-lineas-salmon
 ciudad: gran-canaria
 descripcion: Two-and-a-half-hour cruise with Líneas Salmón off the south of Gran Canaria to see dolphins and whales up close, with a bar on board and a free voucher to come back if no cetaceans are seen. Rated 4.2/5 from 3,296 reviews. From €38.

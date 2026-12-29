@@ -1,5 +1,6 @@
 ---
 titulo: 'Playa de las Américas: lezione di surf in piccolo gruppo da Ika Ika'
+metaTitle: "Playa de las Américas: surf in piccolo gruppo Ika Ika"
 slug: playa-de-las-americas-lezione-di-surf-in-piccolo-gruppo-da-ika-ika
 ciudad: tenerife
 descripcion: 'Una lezione di surf di 2 ore con Ika Ika Surf School, direttamente sulla spiaggia di Playa de las Américas: teoria e riscaldamento sulla sabbia, poi pratica in acqua con istruttori certificati ISA, tavola e muta incluse. 4,7/5 su 250 recensioni. Da 40 €.'

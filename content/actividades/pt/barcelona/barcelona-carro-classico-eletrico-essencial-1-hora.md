@@ -1,5 +1,6 @@
 ---
 titulo: "Barcelona num carro clássico elétrico com motorista: Barcelona Essencial em 1 hora"
+metaTitle: "Barcelona num carro clássico elétrico: Essencial 1 hora"
 slug: barcelona-carro-classico-eletrico-essencial-1-hora
 ciudad: barcelona
 descripcion: "Tour privado de 1 hora por Barcelona num carro elétrico ao estilo dos anos 20 com motorista, até 3 pessoas: Passeig de Gràcia, Rambla de Catalunya, Plaça de Catalunya, Casa Calvet, Arc de Triomf, Torre Glòries, Sagrada Família, Casa de les Punxes. 159 € por veículo."

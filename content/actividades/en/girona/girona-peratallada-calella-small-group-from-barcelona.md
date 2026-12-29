@@ -1,5 +1,6 @@
 ---
 titulo: 'From Barcelona: Girona, Peratallada and Calella de Palafrugell small-group tour'
+metaTitle: "Girona, Peratallada & Calella: Small-Group Tour"
 slug: girona-peratallada-calella-small-group-from-barcelona
 ciudad: girona
 descripcion: 9-hour minivan day trip from Barcelona with up to 7 people, with guided walks in Girona and the medieval village of Peratallada and free time in Calella de Palafrugell. Rated 4.9/5 from 456 reviews.

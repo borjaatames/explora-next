@@ -1,5 +1,6 @@
 ---
 titulo: "Essential Toledo: immersive route with VR headset"
+metaTitle: "Essential Toledo: VR Immersive Route"
 slug: essential-toledo-immersive-vr-route
 ciudad: toledo
 descripcion: "Self-guided route through Toledo's old town with a VR headset and your phone. 1 hour 45 minutes route, in Spanish or English. From €17."

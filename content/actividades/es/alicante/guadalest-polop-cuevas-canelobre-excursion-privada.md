@@ -1,5 +1,6 @@
 ---
 titulo: "Desde Alicante: excursión privada a Guadalest, Polop y las Cuevas del Canelobre"
+metaTitle: "Guadalest, Polop y Cuevas del Canelobre: privada"
 slug: guadalest-polop-cuevas-canelobre-excursion-privada
 ciudad: alicante
 descripcion: "Excursión privada de 6 horas desde Alicante a Guadalest, Polop y las Cuevas del Canelobre en coche con conductor de habla inglesa."

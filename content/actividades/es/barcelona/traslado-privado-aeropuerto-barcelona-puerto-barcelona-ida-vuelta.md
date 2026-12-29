@@ -1,5 +1,6 @@
 ---
 titulo: "Traslado privado del aeropuerto de Barcelona al puerto de Barcelona (ida y vuelta)"
+metaTitle: "Traslado aeropuerto–puerto de Barcelona, ida y vuelta"
 slug: traslado-privado-aeropuerto-barcelona-puerto-barcelona-ida-vuelta
 ciudad: barcelona
 descripcion: "Traslado privado del aeropuerto de Barcelona al puerto de Barcelona (ida y vuelta) en coche privado con conductor, con la vuelta incluida. Precio cerrado por vehículo, con impuestos incluidos."

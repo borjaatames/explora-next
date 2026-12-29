@@ -1,5 +1,6 @@
 ---
 titulo: "Catedral y Capilla Real de Granada: visita guiada con la Madraza y la Alcaicería"
+metaTitle: "Catedral, Capilla Real y Madraza de Granada: visita"
 slug: catedral-capilla-real-madraza-visita-guiada-entradas
 ciudad: granada
 descripcion: "Visita guiada de 2 horas y media por el centro de Granada: Bib-Rambla, la Alcaicería, el Corral del Carbón, la Madraza, la Capilla Real de los Reyes Católicos y la Catedral, con entradas incluidas. Desde 36 € por persona."

@@ -1,5 +1,6 @@
 ---
 titulo: "Barcelona num carro clássico elétrico com motorista: Barcelona Deluxe em 3 horas"
+metaTitle: "Barcelona num carro clássico elétrico: Deluxe 3 horas"
 slug: barcelona-carro-classico-eletrico-deluxe-3-horas
 ciudad: barcelona
 descripcion: "Tour privado de 3 horas por Barcelona num carro elétrico ao estilo dos anos 20 com motorista, até 3 pessoas: Passeig de Gràcia, Plaça de Catalunya, Plaça Universitat, Plaça d'Espanya, Montjuïc, Port Vell, Barceloneta, Parc de la Ciutadella, Arc de Triomf, Torre Glòries, Hospital de Sant Pau, Sagrada Família, Casa de les Punxes. 349 € por veículo."

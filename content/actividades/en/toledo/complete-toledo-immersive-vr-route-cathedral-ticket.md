@@ -1,5 +1,6 @@
 ---
 titulo: "Complete Toledo: immersive route with VR headset with Cathedral ticket"
+metaTitle: "Complete Toledo VR Route + Cathedral Ticket"
 slug: complete-toledo-immersive-vr-route-cathedral-ticket
 ciudad: toledo
 descripcion: "Self-guided route through Toledo's old town with a VR headset and your phone, plus a ticket to Toledo Cathedral to visit on your own afterwards. 2 hours 15 minutes route, in Spanish or English. From €36."

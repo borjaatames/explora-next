@@ -1,5 +1,6 @@
 ---
 titulo: "Traslado privado del aeropuerto de Barcelona al puerto de Barcelona"
+metaTitle: "Traslado privado aeropuerto–puerto de Barcelona"
 slug: traslado-privado-aeropuerto-barcelona-puerto-barcelona
 ciudad: barcelona
 descripcion: "Traslado privado del aeropuerto de Barcelona al puerto de Barcelona en coche privado con conductor. Precio cerrado por vehículo, con impuestos incluidos."

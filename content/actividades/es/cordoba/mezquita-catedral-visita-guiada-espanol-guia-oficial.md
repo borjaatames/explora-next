@@ -69,8 +69,6 @@ publicada: true
 destacada: false
 fecha: '2026-11-10'
 galeria:
-- src: "https://imgcdn.bokun.tools/13abee70-ccf3-4bd8-922c-0dcde69565a5.jpg"
-  alt: "Interior de la Mezquita-Catedral de Córdoba"
 - src: "https://imgcdn.bokun.tools/23cdc2c9-d9b7-4639-b1e5-64c011f494c9.jpg"
   alt: "Guía oficial durante la visita a la Mezquita"
 - src: "/images/actividades/cordoba/mezquita/torre-campanario.webp"

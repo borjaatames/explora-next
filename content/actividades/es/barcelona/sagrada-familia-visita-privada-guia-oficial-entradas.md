@@ -1,5 +1,6 @@
 ---
 titulo: "Sagrada Familia: visita privada con guía oficial y entradas sin colas"
+metaTitle: "Sagrada Familia privada con guía y entradas sin colas"
 slug: sagrada-familia-visita-privada-guia-oficial-entradas
 ciudad: barcelona
 descripcion: "Visita privada de 1 hora y media a la Sagrada Familia con un guía oficial solo para tu grupo y entradas sin colas incluidas. Desde 560 € en total para 2 personas."

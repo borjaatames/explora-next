@@ -1,5 +1,6 @@
 ---
 titulo: "Traslado privado del aeropuerto de Madrid-Barajas al centro de Madrid (ida y vuelta)"
+metaTitle: "Traslado Barajas–centro de Madrid, ida y vuelta"
 slug: traslado-privado-aeropuerto-madrid-barajas-centro-madrid-ida-vuelta
 ciudad: madrid
 descripcion: "Traslado privado del aeropuerto de Madrid-Barajas al centro de Madrid (ida y vuelta) en coche privado con conductor, con la vuelta incluida. Precio cerrado por vehículo, con impuestos incluidos."

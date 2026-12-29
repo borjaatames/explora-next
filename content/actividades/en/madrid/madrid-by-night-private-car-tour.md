@@ -1,5 +1,6 @@
 ---
 titulo: "Madrid by Night: Private Car Tour with Driver"
+metaDescription: "Madrid by night in a private car with driver: 3 hours past Gran Vía, the Royal Palace and Cibeles all lit up, with hotel pickup. From €229 per group."
 slug: madrid-by-night-private-car-tour
 ciudad: madrid
 descripcion: "Private Car Tour with Driver. 3 hours, with an English-speaking driver and pickup at your accommodation."

@@ -1,5 +1,6 @@
 ---
 titulo: "The Best of Seville in 2 Hours: Private Car Tour with Driver"
+metaDescription: "The best of Seville in 2 hours by private car with driver: Plaza de España, the cathedral, Triana and the river, with hotel pickup. From €129 per group."
 slug: seville-private-car-tour-2-hours
 ciudad: sevilla
 descripcion: "Private Car Tour with Driver. 2 hours, with an English-speaking driver and pickup at your accommodation."

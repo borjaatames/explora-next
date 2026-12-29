@@ -1,5 +1,6 @@
 ---
 titulo: 'Puerto Rico, Gran Canaria: Boat Trip with Tapas and Snorkelling'
+metaTitle: "Puerto Rico Boat Trip with Tapas & Snorkelling"
 slug: puerto-rico-gran-canaria-boat-trip-with-tapas-and-snorkelling
 ciudad: gran-canaria
 descripcion: Four hours on a classic boat from Puerto Rico along the south-west coast, with hammocks, shade and a toilet on board, swimming, snorkelling and paddleboarding, and tapas and drinks included. Rated 4.5/5 from 704 reviews. From €48.

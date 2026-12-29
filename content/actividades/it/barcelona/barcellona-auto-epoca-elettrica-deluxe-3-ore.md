@@ -1,5 +1,6 @@
 ---
 titulo: "Barcellona in auto d'epoca elettrica con autista: Barcellona Deluxe in 3 ore"
+metaTitle: "Barcellona in auto d'epoca elettrica: Deluxe 3 ore"
 slug: barcellona-auto-epoca-elettrica-deluxe-3-ore
 ciudad: barcelona
 descripcion: "Tour privato di 3 ore per Barcellona in un'auto elettrica in stile anni Venti con autista, fino a 3 persone: Passeig de Gràcia, Plaça de Catalunya, Plaça Universitat, Plaça d'Espanya, Montjuïc, Port Vell, Barceloneta, Parc de la Ciutadella, Arc de Triomf, Torre Glòries, Hospital de Sant Pau, Sagrada Família, Casa de les Punxes. 349 € per veicolo."

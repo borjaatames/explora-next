@@ -1,5 +1,6 @@
 ---
 titulo: 'Desde Lanzarote: excursión de un día a Fuerteventura en ferry'
+metaTitle: "Fuerteventura desde Lanzarote en ferry: excursión"
 slug: desde-lanzarote-excursion-de-un-dia-a-fuerteventura-en-ferry
 ciudad: lanzarote
 descripcion: Excursión de un día desde Lanzarote con traslado al ferry, catamarán moderno hasta Corralejo y vuelta, y cinco horas libres en Fuerteventura para las dunas de Corralejo, un baño en el mar turquesa y las callejuelas del pueblo. Valoración de 4,3/5 en 302 opiniones. Desde 65 €.

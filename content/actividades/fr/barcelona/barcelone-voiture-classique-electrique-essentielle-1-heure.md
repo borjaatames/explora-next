@@ -1,5 +1,6 @@
 ---
 titulo: "Barcelone en voiture classique électrique avec chauffeur : Barcelone essentielle en 1 heure"
+metaTitle: "Barcelone en voiture classique électrique : 1 h"
 slug: barcelone-voiture-classique-electrique-essentielle-1-heure
 ciudad: barcelona
 descripcion: "Visite privée de 1 heure dans Barcelone en voiture électrique style années 1920 avec chauffeur, jusqu'à 3 personnes : Passeig de Gràcia, Rambla de Catalunya, Plaça de Catalunya, Casa Calvet, Arc de Triomf, Torre Glòries, Sagrada Família, Casa de les Punxes. 159 € par véhicule."

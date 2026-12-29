@@ -1,5 +1,6 @@
 ---
 titulo: "Traslado privado del aeropuerto de Palma de Mallorca al Port de Pollença"
+metaTitle: "Traslado privado aeropuerto de Palma–Port de Pollença"
 slug: traslado-privado-aeropuerto-palma-mallorca-port-pollenca
 ciudad: mallorca
 descripcion: "Traslado privado del aeropuerto de Palma de Mallorca al Port de Pollença en coche privado con conductor. Precio cerrado por vehículo, con impuestos incluidos."

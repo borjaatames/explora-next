@@ -1,5 +1,6 @@
 ---
 titulo: "The Best of Madrid in 2 Hours: Private Car Tour with Driver"
+metaDescription: "The best of Madrid in 2 hours by private car with driver: Gran Vía, the Royal Palace, Cibeles and the Bernabéu, with hotel pickup. From €150 per group."
 slug: madrid-private-car-tour-2-hours
 ciudad: madrid
 descripcion: "Private Car Tour with Driver. 2 hours, with an English-speaking driver and pickup at your accommodation."

@@ -1,5 +1,6 @@
 ---
 titulo: "Madrid: Private Half-Day Car Tour with Driver"
+metaDescription: "Madrid half day by private car with driver: 4 hours for the Royal Palace, Retiro and the Bernabéu at your own pace, with hotel pickup. From €300 per group."
 slug: madrid-private-car-tour-half-day
 ciudad: madrid
 descripcion: "Private Half-Day Car Tour with Driver. 4 hours, with an English-speaking driver and pickup at your accommodation."

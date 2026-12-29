@@ -1,5 +1,6 @@
 ---
 titulo: "Seville by Night: Private Car Tour with Driver"
+metaDescription: "Seville by night in a private car with driver: 3 hours past the lit-up Plaza de España, Giralda and Triana, with hotel pickup. From €172 per group."
 slug: seville-by-night-private-car-tour
 ciudad: sevilla
 descripcion: "Private Car Tour with Driver. 3 hours, with an English-speaking driver and pickup at your accommodation."

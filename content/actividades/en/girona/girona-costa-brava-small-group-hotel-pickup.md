@@ -1,5 +1,6 @@
 ---
 titulo: 'From Barcelona: Girona, Pals and Calella de Palafrugell small-group tour'
+metaTitle: "Girona, Pals & Calella: Small-Group Tour"
 slug: girona-costa-brava-small-group-hotel-pickup
 ciudad: girona
 ciudadesAdicionales:

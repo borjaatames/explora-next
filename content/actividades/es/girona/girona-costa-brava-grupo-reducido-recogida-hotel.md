@@ -1,5 +1,6 @@
 ---
 titulo: 'Desde Barcelona: Girona, Pals y Calella de Palafrugell en grupo reducido'
+metaTitle: "Girona, Pals y Calella en grupo reducido"
 slug: girona-costa-brava-grupo-reducido-recogida-hotel
 ciudad: girona
 ciudadesAdicionales:

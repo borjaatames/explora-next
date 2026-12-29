@@ -1,5 +1,6 @@
 ---
 titulo: "Toledo Completo: ruta inmersiva con gafas de realidad virtual"
+metaTitle: "Toledo Completo: ruta inmersiva en realidad virtual"
 slug: toledo-completo-ruta-inmersiva-gafas-vr
 ciudad: toledo
 descripcion: "Ruta autoguiada por el casco histórico de Toledo con gafas de realidad virtual y tu móvil. 2 horas y 15 minutos de ruta, en español o inglés. Desde 23 €."

@@ -1,5 +1,6 @@
 ---
 titulo: "Madrid: Private Full-Day Car Tour with Driver"
+metaDescription: "Madrid full day by private car with driver: 8 hours for the Royal Palace, museums, Retiro and more at your pace, with hotel pickup. From €565 per group."
 slug: madrid-private-car-tour-full-day
 ciudad: madrid
 descripcion: "Private Full-Day Car Tour with Driver. 8 hours, with an English-speaking driver and pickup at your accommodation."

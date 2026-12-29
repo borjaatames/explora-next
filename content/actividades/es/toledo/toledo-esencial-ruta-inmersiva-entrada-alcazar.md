@@ -1,5 +1,6 @@
 ---
 titulo: "Toledo Esencial: ruta inmersiva con gafas de realidad virtual con entrada al Alcázar"
+metaTitle: "Toledo Esencial en realidad virtual + entrada Alcázar"
 slug: toledo-esencial-ruta-inmersiva-entrada-alcazar
 ciudad: toledo
 descripcion: "Ruta autoguiada por el casco histórico de Toledo con gafas de realidad virtual y tu móvil, y entrada a el Alcázar para visitarlo después por libre. 1 hora y 45 minutos de ruta, en español o inglés. Desde 21 €."

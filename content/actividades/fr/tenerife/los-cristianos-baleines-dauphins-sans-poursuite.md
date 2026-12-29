@@ -1,5 +1,6 @@
 ---
 titulo: 'Los Cristianos : observation des baleines et des dauphins sans poursuite'
+metaTitle: "Los Cristianos : baleines et dauphins sans poursuite"
 slug: los-cristianos-baleines-dauphins-sans-poursuite
 ciudad: tenerife
 descripcion: Sortie de 90 minutes depuis Los Cristianos en catamaran avec vision sous-marine pour observer globicéphales et dauphins sans les poursuivre, avec passage par la Cueva del Amor. 4,6/5.

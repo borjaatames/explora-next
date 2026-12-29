@@ -1,5 +1,6 @@
 ---
 titulo: "Granada y la Alhambra desde Málaga: excursión privada con conductor, guía y entradas"
+metaTitle: "Alhambra desde Málaga: privada con guía y entradas"
 slug: granada-alhambra-excursion-privada-desde-malaga-conductor-guia-entradas
 ciudad: malaga
 descripcion: "Excursión privada de un día desde Málaga a Granada: transporte privado, 3 horas de visita guiada a la Alhambra con entradas incluidas y 3 horas libres en la ciudad. Desde 800 € para 2 personas."

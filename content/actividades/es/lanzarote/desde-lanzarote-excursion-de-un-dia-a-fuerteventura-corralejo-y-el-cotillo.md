@@ -1,5 +1,6 @@
 ---
 titulo: 'Desde Lanzarote: excursión de un día a Fuerteventura, Corralejo y El Cotillo'
+metaTitle: "Fuerteventura desde Lanzarote: Corralejo y El Cotillo"
 slug: desde-lanzarote-excursion-de-un-dia-a-fuerteventura-corralejo-y-el-cotillo
 ciudad: lanzarote
 descripcion: 'Excursión de 9 horas desde Lanzarote en ferry a Fuerteventura con guía multilingüe: las dunas del Parque Natural de Corralejo, el pueblo pesquero de El Cotillo y tiempo libre para tomar el sol, con traslado en autobús desde el punto de encuentro más cercano a tu hotel. Valoración de 4,2/5 en 1.087 opiniones. Desde 62 €.'

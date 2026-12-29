@@ -1,5 +1,6 @@
 ---
 titulo: "Toledo Esencial: ruta inmersiva con gafas de realidad virtual"
+metaTitle: "Toledo Esencial: ruta inmersiva en realidad virtual"
 slug: toledo-esencial-ruta-inmersiva-gafas-vr
 ciudad: toledo
 descripcion: "Ruta autoguiada por el casco histórico de Toledo con gafas de realidad virtual y tu móvil. 1 hora y 45 minutos de ruta, en español o inglés. Desde 17 €."

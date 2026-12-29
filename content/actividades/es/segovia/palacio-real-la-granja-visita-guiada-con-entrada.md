@@ -1,5 +1,6 @@
 ---
 titulo: "La Granja de San Ildefonso: visita guiada al Palacio Real con entrada"
+metaTitle: "Palacio Real de La Granja: visita guiada con entrada"
 slug: palacio-real-la-granja-visita-guiada-con-entrada
 ciudad: segovia
 descripcion: "Visita guiada de 1 hora y 45 minutos en español al Palacio Real de La Granja y la Real Colegiata, con las entradas incluidas: Escalera Principal, Dormitorio Real, Salón de Lacas y Gabinete de Espejos. 24 €."

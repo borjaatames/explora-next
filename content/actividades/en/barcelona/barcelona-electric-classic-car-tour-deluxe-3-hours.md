@@ -1,5 +1,6 @@
 ---
 titulo: "Barcelona in an electric classic car with driver: Barcelona Deluxe in 3 hours"
+metaTitle: "Barcelona Electric Classic Car: Deluxe 3-Hour Tour"
 slug: barcelona-electric-classic-car-tour-deluxe-3-hours
 ciudad: barcelona
 descripcion: "Private 3 hours tour of Barcelona in a 1920s-style electric car with a driver, for up to 3 people: Passeig de Gràcia, Plaça de Catalunya, Plaça Universitat, Plaça d'Espanya, Montjuïc, Port Vell, Barceloneta, Parc de la Ciutadella, Arc de Triomf, Torre Glòries, Hospital de Sant Pau, Sagrada Família, Casa de les Punxes. €349 per vehicle."

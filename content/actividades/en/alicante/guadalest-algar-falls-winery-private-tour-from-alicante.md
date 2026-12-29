@@ -1,5 +1,6 @@
 ---
 titulo: "From Alicante: Private Tour to Guadalest, the Algar Falls and a Winery"
+metaTitle: "Guadalest, Algar Falls & Winery: Private Tour"
 slug: guadalest-algar-falls-winery-private-tour-from-alicante
 ciudad: alicante
 descripcion: "Private Tour to Guadalest, the Algar Falls and a Winery. 7 hours, with an English-speaking driver and pickup at your accommodation."

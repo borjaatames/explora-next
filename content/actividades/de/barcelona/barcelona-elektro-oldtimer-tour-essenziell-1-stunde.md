@@ -1,5 +1,6 @@
 ---
 titulo: "Barcelona im elektrischen Oldtimer mit Fahrer: Barcelona Essenziell in 1 Stunde"
+metaTitle: "Barcelona im Elektro-Oldtimer: Essenziell in 1 Std."
 slug: barcelona-elektro-oldtimer-tour-essenziell-1-stunde
 ciudad: barcelona
 descripcion: "Private Tour (1 Stunde) durch Barcelona in einem Elektroauto im Stil der 1920er-Jahre mit Fahrer, für bis zu 3 Personen: Passeig de Gràcia, Rambla de Catalunya, Plaça de Catalunya, Casa Calvet, Arc de Triomf, Torre Glòries, Sagrada Família, Casa de les Punxes. 159 € pro Fahrzeug."

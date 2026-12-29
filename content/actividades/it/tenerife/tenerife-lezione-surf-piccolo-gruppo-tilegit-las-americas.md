@@ -1,5 +1,6 @@
 ---
 titulo: "Playa de las Américas: lezione di surf in piccolo gruppo (massimo 8)"
+metaTitle: "Playa de las Américas: lezione di surf, massimo 8"
 slug: tenerife-lezione-surf-piccolo-gruppo-tilegit-las-americas
 ciudad: tenerife
 descripcion: "Lezione di due ore in gruppo ridotto, massimo 8 persone, con tavola e muta incluse e istruttori che ti seguono in acqua. Luogo e orario esatti possono cambiare secondo le onde. 4,9/5 su 112 recensioni. Da 44 €."
