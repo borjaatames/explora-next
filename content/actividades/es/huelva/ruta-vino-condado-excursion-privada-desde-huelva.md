@@ -100,11 +100,13 @@ preciosGrupo:
 
 ## El recorrido
 
-A la hora establecida, recogida en un hotel/apartamento en Huelva o en la zona costera para ingresar a la región de El Condado. La región del Condado es famosa por su producción de vinos con Denominación de Origen. Pero este no es el único atractivo que encierran los 17 municipios que la componen. Pero nos centraremos en las áreas de producción familiares más auténticas.
+El Condado de Huelva es una comarca de 17 municipios con vinos de Denominación de Origen. Esta excursión privada de 5 horas te recoge en tu alojamiento de Huelva o de la costa y se centra en bodegas familiares.
 
-Visitaremos las bodegas de Bollullos del Condado y Palma del Condado. Ambas ciudades son una referencia en la producción de vinos con Denominación de Origen. En Bollullos del Condado, visitaremos previamente el Centro del Vino, un lugar para comprender y aprender previamente sobre la historia y la evolución de una región vinícola. Una visita imprescindible donde también descubriremos detalles y curiosidades históricas sobre toda la región. Continuamos visitando una bodega familiar, auténtica y artesanal, donde se producen diferentes tipos de vinos. Por supuesto, haremos una degustación de los diferentes vinos.
+La primera parada es Bollullos del Condado. Allí se visita el Centro del Vino, que explica la historia y la evolución de la comarca vinícola, y después una bodega familiar y artesanal, con visita al viñedo y degustación de sus distintos vinos.
 
-Después de la visita, almorzamos en un restaurante local para disfrutar de la cocina de la región, rica en carnes de las montañas y pescado de la costa. Al final del almuerzo, nos trasladamos a La Palma del Condado para visitar una bodega única y exclusiva, donde elaboran uno de los brandies más caros del mundo, con aprobación internacional. Su visita nos aporta más conocimientos sobre la riqueza de la tierra y sus variados vinos.
+Se para a almorzar en un restaurante local, con cocina de carnes de la sierra y pescado de la costa (el almuerzo no figura entre los servicios incluidos). Por la tarde se sigue a La Palma del Condado para conocer una bodega dedicada al brandy.
+
+Incluye transporte y guía privados.
 
 ## Cómo funciona
 

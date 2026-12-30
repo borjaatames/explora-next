@@ -91,32 +91,13 @@ precioPorGrupo: false
 
 ## El recorrido
 
-PUNTOS DESTACADOS
+Un día entero probando tres productos de Cantabria allí donde se hacen: anchoas, vino y sobaos. Se viaja en minivan, en grupos de hasta 8 personas, con guía local y recogida en tu hotel.
 
-• Visita una fábrica de anchoas y saborea las famosas anchoas de Santoña
+La salida es a las 9:00 hacia Santoña, el puerto conocido por sus anchoas. Se visita por dentro la Conservera Emilia, una fábrica tradicional, para ver cómo se elaboran a mano, y después se da una vuelta por el puerto, el paseo marítimo y la bahía.
 
-• Visite una bodega familiar y disfrute de una degustación de vinos
+La segunda parada es Bodegas Vidular, una bodega familiar de vinos blancos. Se pasea por el viñedo, se explica la elaboración y se termina con una cata acompañada de un aperitivo.
 
-• Conozca la historia del sobao y visite a un fabricante de sobao en Selaya.
-
-• Disfrute de una degustación de productos después de cada visita.
-
-• Descubre el hermoso pueblo pesquero de Santoña y los tranquilos valles de Pasiego
-
-RESUMEN
-
-Sabores y paisajes de Cantabria: anchoas, vino y bollería
-
-Embárcate en un viaje de día completo a través de las ricas tradiciones, sabores e impresionantes paisajes de Cantabria. Desde pueblos pesqueros costeros a viñedos y valles montañosos, este recorrido ofrece una combinación perfecta de gastronomía, cultura y paisajes impresionantes.
-
-🦐 Parada 1: Santoña — El corazón de la anchoa del Cantábrico
-
-Partiremos a las 9:00 a.m. A Santoña, uno de los más importantes pueblos pesqueros de Cantabria , famoso mundialmente por sus conocidas anchoas. Nuestra visita incluye un recorrido entre bastidores por la Conservera Emilia, una fábrica tradicional de anchoas donde podrás presenciar el intrincado proceso de su producción artesanal eso hace que estos manjares sean tan especiales. Después, disfruta de un breve recorrido panorámico alrededor del puerto, el paseo marítimo, y su hermosa bahía.
-
-🍷 Parada 2: Bodegas Vidular: una muestra de los mejores vinos de Cantabria
-
-A continuación, nos dirigimos a Bodegas Vidular, una bodega familiar conocida por producir algunos de los mejores vinos blancos de Cantabria. Pasea por el viñedo, infórmate sobre el proceso de vinificación, y concluya su visita con una sesión de degustación, acompañado de un pequeño aperitivo.
-
+La tercera parada está en los valles pasiegos: se visita un obrador de sobaos en Selaya y se cuenta la historia de este dulce. Después de cada visita hay degustación.
 
 ## Cómo funciona
 

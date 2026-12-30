@@ -98,15 +98,11 @@ preciosGrupo:
 
 ## El recorrido
 
-Descubrir Almería a través de su cocina es sumergirse en la esencia del Mediterráneo. Este tour gastronómico privado por la ciudad de Almería está diseñado para viajeros que buscan experiencias auténticas, sabores locales y el contacto directo con la cultura andaluza más pura.
+En Almería la tapa forma parte de la vida diaria, y esta ruta privada de 3 horas la usa para enseñar el centro histórico. Va un guía conocedor de la cocina local solo con tu grupo.
 
-Durante el recorrido, un guía experto en gastronomía local acompaña a los visitantes por el centro histórico de Almería, explorando sus mercados, calles llenas de vida y las tabernas más emblemáticas de la ciudad. A lo largo del tour se visitan tres tabernas tradicionales, donde se disfruta de una tapa y una bebida en cada parada, tal y como lo hacen los almerienses: compartiendo, conversando y celebrando la vida frente al mar.
+El recorrido a pie pasa por el Mercado Central, donde se junta el producto del mar de Alborán con el de la huerta, y por las calles del centro. Por el camino se para en tres tabernas tradicionales. En cada una se toma una tapa y una bebida, así que el precio incluye 3 tapas y 3 bebidas por persona.
 
-El itinerario combina historia, arquitectura y degustaciones en lugares donde los productos frescos del Mar de Alborán son los verdaderos protagonistas. En cada taberna, el visitante podrá saborear pescados recién capturados, conservas artesanales, mariscos y elaboraciones típicas que reflejan la fusión entre tradición marinera y creatividad contemporánea.
-
-La experiencia incluye también una visita al Mercado Central de Almería, donde los aromas del mar y la huerta se entrelazan, mostrando el corazón gastronómico de la ciudad y su conexión con el Mediterráneo.
-
-En cada parada, el viajero descubre cómo Almería ha sabido convertir la sencillez de sus ingredientes en alta cocina mediterránea. Su luz, su cercanía al mar y el carácter abierto de su gente han inspirado a generaciones de cocineros que hoy posicionan la ciudad como un referente gastronómico en el sur de España.
+Lo que se sirve depende de cada casa, pero manda el producto del mar: pescado fresco, marisco y conservas artesanas. Entre parada y parada el guía cuenta la historia de la ciudad y de los edificios que se van viendo.
 
 ## Cómo funciona
 

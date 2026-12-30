@@ -92,15 +92,13 @@ preciosGrupo:
 
 ## The itinerary
 
-Enjoy a private transfer from Seville to Lisbon with an exclusive stop in Évora, a UNESCO World Heritage city and one of Portugal’s most charming destinations. This journey combines comfort, culture, and the pleasure of discovering the heart of the Alentejo region along the way.
+A private transfer from Seville to Lisbon that uses the journey to stop in Évora, the Alentejo city listed as a World Heritage Site.
 
-After your private pick-up from your hotel in Seville, travel through the rolling countryside towards Évora for a guided walking tour of its beautifully preserved historic center. Discover iconic landmarks such as the impressive Évora Cathedral, the ancient Roman Temple of Diana, and the fascinating Chapel of Bones, each revealing a different layer of the city’s rich heritage and timeless beauty.
+The driver picks you up at your hotel in Seville. On arrival in Évora a private guide is waiting to walk you through the historic centre, with three main stops: the cathedral, the Roman temple and the Chapel of Bones.
 
-Following the visit, enjoy a leisurely lunch in Évora, where you’ll have time to relax, explore local shops, or simply soak in the authentic atmosphere of this picturesque Portuguese town.
+After the visit you have time to eat in the centre, on your own or with an arranged booking, and to stroll through the cobbled streets and craft shops. The meal is not included.
 
-In the afternoon, your journey continues comfortably to Lisbon, arriving directly at your hotel after a day filled with history, scenic landscapes, and cultural discovery.
-
-Perfect for travelers seeking a cultural route between Spain and Portugal, this private Seville to Lisbon transfer with stop in Évora transforms a simple journey into an unforgettable travel experience through the heart of the Iberian Peninsula.
+In the afternoon you continue to Lisbon and the car drops you at your hotel. It takes about 7 hours in all. Tolls are included and your luggage travels with you all day.
 
 ## How it works
 

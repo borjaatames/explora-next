@@ -85,23 +85,13 @@ precioPorGrupo: false
 
 ## El recorrido
 
-PUNTOS DESTACADOS
+Medio día por dos pueblos del interior de Cantabria, ambos declarados Conjunto Histórico-Artístico e incluidos entre los pueblos más bonitos de España.
 
-DESCRIPCIÓN DEL RECORRIDO
+Carmona, en el valle del Nansa, es la primera parada. Conserva calles empedradas y casas de piedra con solana y tejado a dos aguas, la arquitectura montañesa de la zona, además de la iglesia de San Roque y el palacio de los Mier.
 
-En esta excursión de medio día, te invitamos a visitar dos de los pueblos con más encanto de Cantabria, Carmona y Bárcena Mayor. Su belleza y el enclave en el que se encuentran también les han llevado a estar reconocidos entre los pueblos más bonitos de España y figurar en la lista de Conjunto Histórico-Artístico.
+Bárcena Mayor está dentro del Parque Natural Saja-Besaya, rodeado de bosque. Aquí se recorren con el guía el puente, las casonas y las calles principales, y después queda tiempo libre para probar la cocina local o pasear por tu cuenta.
 
-​
-
-Primero visitaremos el pueblo de Carmona, que está enclavado en el valle del Nansa y rodeado de un impresionante paisaje verde, te cautivará por ser un pueblo que conserva su esencia histórica, con calles empedradas, casas de piedra, solanas y tejados a dos aguas que parecen sacados de otra época. Su rica historia y tradiciones se reflejan en la arquitectura montañesa de sus edificios emblemáticos, como la iglesia parroquial de San Roque, el palacio de la familia Mier y otros monumentos.
-
-​
-
-Más tarde nos dirigiremos a Bárcena Mayor, que se encuentra en un entorno casi mágico en el Parque Natural Saja-Besaya y rodeado de bosques y montañas, es uno de los mejores ejemplos de arquitectura rural cántabra. Su icónico puente, sus pequeños palacios y sus casas de piedra, algunas con techos de pizarra, te transportarán a un cuento de hadas. Aquí, el contacto con la naturaleza es absoluto, ofreciéndole un ambiente puro y sereno que, junto con su paisaje único, parece salido de un cuento de hadas.
-
-​
-
-En Bárcena Mayor pasearemos por sus calles y casas más emblemáticas, para por fin tener algo de tiempo libre para disfrutar de su gastronomía local o de la tranquilidad y los paisajes que ofrece su entorno único.
+Se viaja en minivan con guía-conductor, con recogida y regreso en tu hotel de Santander. También hay un punto de encuentro opcional en Torrelavega.
 
 ## Paradas
 

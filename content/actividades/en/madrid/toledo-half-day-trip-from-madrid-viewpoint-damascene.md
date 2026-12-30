@@ -96,7 +96,13 @@ precioPorGrupo: false
 
 ## The itinerary
 
-Embark on an unforgettable half-day adventure from Madrid to Toledo, the enchanting “City of Three Cultures.” This tour offers the perfect blend of history, tradition, and scenic beauty. After setting off comfortably from Madrid, travelers enjoy a relaxing ride through the Castilian countryside, accompanied by engaging commentary about Toledo’s fascinating past. Upon arrival, a local expert leads a panoramic tour that unveils the city’s most breathtaking views from the Mirador del Valle—a picture-perfect spot to admire Toledo’s dramatic skyline framed by the river Tagus. The experience continues with a visit to a traditional damascening workshop, where artisans create delicate gold and silver inlays—a centuries-old craft unique to Toledo. Guests then have free time to stroll through cobbled medieval streets, discover landmarks like the Gothic Cathedral, Jewish Quarter, and the old town area, or simply soak up the city’s magical atmosphere while sampling its famous marzipan and local delicacies. With each corner echoing stories of art and heritage, Toledo promises travelers an inspiring glimpse of Spain’s timeless soul before returning to Madrid—an experience that lingers long after the journey ends
+The short way to see Toledo from Madrid: transport, a guided panoramic tour and the rest of the time at your own pace.
+
+On the bus ride the official bilingual guide tells the story of the city. On arrival, the panoramic tour is done on the bus itself up to the Mirador del Valle, with the view of Toledo wrapped by the Tagus. Next you visit a damascene workshop, where craftsmen inlay gold and silver thread.
+
+After that you have free time in the old town. Most people head for the Primate Cathedral, the Jewish quarter and the Alcázar, and try the marzipan. Monument tickets and food are at your own expense.
+
+It takes 6 and a half hours in total, including the journey both ways.
 
 ## Stops
 

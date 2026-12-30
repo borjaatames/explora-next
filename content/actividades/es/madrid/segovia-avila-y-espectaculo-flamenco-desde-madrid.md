@@ -96,13 +96,13 @@ precioPorGrupo: false
 
 ## El recorrido
 
-Iniciamos el recorrido en bus desde nuestras oficinas hasta Segovia. Al llegar, comenzaremos visitando la Plaza del Azoguejo donde admiraremos el impresionante Acueducto Romano, seguir la caminata por el casco antiguo de la ciudad para apreciar la Plaza del ayuntamiento y los exteriores de La Catedral de estilo gótico. Luego seguiremos de camino al Alcázar (Entrada NO incluída) del siglo XII, antigua residencia fortificada de los reyes de Castilla, acompañados de nuestro experto guía. Al medio día, se dispondrá de tiempo libre para almorzar.
+Un día muy completo: Segovia y Ávila en autocar con guía oficial bilingüe y, ya de vuelta en Madrid, un espectáculo flamenco por la noche.
 
-Posteriormente nos dirigiremos a Ávila donde realizaremos un recorrido a pie por los exteriores de la Catedral, Plaza Mayor, Basílica de San Vicente. y una breve ruta teresiana por la Iglesia de San Juan Bautista y la casa convento de Santa Teresa. Además de por supuesto admirar sus murallas.
+En Segovia el paseo empieza en la plaza del Azoguejo, bajo el acueducto romano, y sigue por el casco antiguo hasta la plaza del Ayuntamiento y el exterior de la catedral gótica. Termina ante el Alcázar, del siglo XII; su entrada no está incluida. A mediodía se para a comer, con almuerzo típico segoviano incluido.
 
-A nuestro regreso a Madrid la visita culminará cerca de nuestras oficinas (18:30hrs aprox.)
+Por la tarde, en Ávila, se recorren a pie los exteriores de la catedral, la Plaza Mayor y la basílica de San Vicente. Hay también una breve ruta teresiana, por la iglesia de San Juan Bautista y el convento de Santa Teresa, además de las murallas.
 
-Más tarde por la noche podrá disfrutar de un espectáculo flamenco en uno de los tablaos más importantes de la ciudad incluyendo una bebida.
+El autocar llega a Madrid sobre las 18:30. A las 19:00 es el espectáculo en un tablao flamenco, con una bebida incluida.
 
 ## Paradas
 

@@ -95,15 +95,13 @@ precioPorGrupo: false
 
 ## The itinerary
 
-Enjoy a stroll through Toledo, bathed by the Tagus River, for a true journey through time. Accompanied by our on-site guide, we’ll take a bus to the Mirador del Valle to admire the city from a unique vantage point. We’ll visit an authentic damascene workshop and then explore its cobblestone streets on foot, uncovering the fascinating blend of cultures that make it an open-air museum.
+A day in Toledo with transport from Madrid sorted and a guided walk before you are left to explore on your own.
 
-Our Toledo tour begins at the iconic Zocodover Square, the city’s heart since Moorish times. The square’s name, meaning “livestock market” in Arabic, has witnessed centuries of Toledan history. Admire its triangular layout and arcaded buildings, reminiscent of its commercial and social past.
+The coach first climbs to the Mirador del Valle, where you see the whole city wrapped by the Tagus. Next comes a visit to a damascene workshop, Toledo's craft of inlaying metals.
 
-Leaving Zocodover behind, we’ll briefly pause at the Pozo de El Salvador, a remnant of the ancient mosque beneath the current church. Continuing through medieval alleys, we’ll reach the Pasadizo de Balaguer, a picturesque passageway that transports us to Toledo’s bygone eras. Next, we’ll marvel at the Casa Consistorial (City Hall), its imposing façade blending Herrerian and Baroque elements.
+The walk with an official bilingual guide starts in Plaza de Zocodover, the centre of the city since Arab times, and continues past the Pozo de El Salvador, a remnant of the mosque the church was built on, and the Pasadizo de Balaguer. It ends in Plaza del Ayuntamiento, where the Town Hall, the Archbishop's Palace and the Courthouse stand together, opposite the cathedral.
 
-We’ll proceed to Plaza del Ayuntamiento, also known as Plaza de la Catedral, where the city’s three great powers converge: political (City Hall), religious (Archbishop’s Palace), and judicial (Courthouse).
-
-The tour culminates at the majestic Gothic Cathedral of Toledo. From the exterior, we’ll admire its Gothic façade and towering spire dominating the city’s skyline. This cathedral, a masterpiece of Spanish Gothic architecture, stands as a testament to Toledo’s historical and religious significance.
+From there you have free time to eat and go inside whatever interests you before the coach returns to Madrid.
 
 ## Stops
 

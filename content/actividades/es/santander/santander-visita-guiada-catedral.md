@@ -87,19 +87,13 @@ precioPorGrupo: false
 
 ## El recorrido
 
-PUNTOS DESTACADOS
+Una visita de una hora y tres cuartos a la catedral de Santander con guía local en español y la entrada incluida. El punto de partida es la plaza de la Asunción.
 
-DESCRIPCIÓN DE LA VISITA
+Se empieza por abajo, en la iglesia del Cristo, el templo gótico inferior sobre el que se apoya la catedral. Allí se ven restos romanos y las reliquias de san Emeterio y san Celedonio, patronos de la ciudad.
 
-Durante este recorrido, explore la Iglesia de Cristo, la iglesia gótica inferior que sostiene la catedral, donde encontrará restos romanos antiguos y las reliquias de los santos patrones de la ciudad, San Emeterio y San Celedonio.
+Después se sube al claustro, con las marcas de los canteros y las capillas de las antiguas familias nobles, y se entra en la nave gótica principal. Dentro están los retablos, las piezas de arte sacro y la tumba de Marcelino Menéndez Pelayo. Desde fuera se ve también el campanario, uno de los símbolos de Santander.
 
-Admire el imponente campanario, un símbolo de la ciudad, y camine por el histórico claustro, donde las huellas de los antiguos artesanos y las ubicaciones de las capillas de las familias nobles revelan el rico pasado de la catedral.
-
-Dentro de la gran nave gótica, maravíllate con los impresionantes retablos, las obras de arte sacro y la tumba del reconocido erudito Marcelino Menéndez Pelayo.
-
-Al final de la visita, disfrute de tiempo libre para explorar, tomar fotos y sumergirse en la belleza atemporal de la catedral.
-
-Ubicada en el corazón de Santander, esta visita es un viaje inolvidable a través de la historia, la cultura y la devoción de Santander y de Cantabria
+Al terminar queda tiempo libre para seguir por tu cuenta y hacer fotos.
 
 ## Paradas
 

@@ -94,19 +94,11 @@ precioPorGrupo: false
 
 ## The itinerary
 
-Unique Experience at Las Tablas Flamenco Tablao in Madrid
+Las Tablas is a flamenco venue next to Plaza de España in Madrid. The room is modern and L-shaped, with tables and chairs on several levels facing the stage, so the view is good from every seat. The walls usually carry exhibitions of flamenco-themed photography and painting.
 
-Imagine a night filled with passion and art in the heart of Madrid. Las Tablas Flamenco Tablao is a must-visit destination for any tourist seeking to immerse themselves in the authentic essence of Spanish flamenco. Located in the iconic Plaza de España, this tablao offers a unique experience that combines music, dance, and tradition in an intimate and exciting atmosphere.
+The show lasts around one hour and brings together singing, guitar and dance on a stage close to the audience.
 
-A Modern and Welcoming Space
-
-Las Tablas stands out for its modern decor and L-shaped layout, ensuring excellent visibility from every seat. The venue features tables and chairs on multiple levels facing the stage, creating a close and emotional ambiance. Additionally, flamenco-themed photography and painting exhibitions enrich the visitor's cultural experience.
-
-The show, lasting approximately one hour, is an explosion of energy and passion. The artists, including prominent figures from Madrid's flamenco scene, deliver a vibrant performance that transports the audience to the roots of flamenco. The perfect combination of singing, guitar, and dance creates an unforgettable experience.
-
-Options:
-
-To complete the evening, Las Tablas offers a variety of culinary options. You can enjoy the show with a drink included or book one of the available menus, which include tapas. The wine list is excellent, allowing you to savor the best Spanish wines while enjoying the flamenco.
+When booking you choose between two options: entry with one drink included, or entry with tapas. If you want something else, the venue's wine list is ordered separately.
 
 ## How it works
 

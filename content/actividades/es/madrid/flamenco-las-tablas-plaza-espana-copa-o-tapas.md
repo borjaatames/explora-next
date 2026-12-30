@@ -94,19 +94,11 @@ precioPorGrupo: false
 
 ## El recorrido
 
-Experiencia Única en el Tablao Flamenco Las Tablas de Madrid
+Las Tablas es un tablao junto a la plaza de España de Madrid. La sala es moderna y tiene forma de L, con mesas y sillas en varios niveles frente al escenario, de modo que se ve bien desde cualquier sitio. En las paredes suele haber exposiciones de fotografía y pintura de tema flamenco.
 
-Imagina una noche llena de pasión y arte en el corazón de Madrid. El Tablao Flamenco Las Tablas es un destino imperdible para cualquier turista que busque sumergirse en la auténtica esencia del flamenco español. Situado en la emblemática Plaza de España, este tablao ofrece una experiencia única que combina música, baile y tradición en un ambiente íntimo y emocionante.
+El espectáculo dura alrededor de una hora y reúne cante, guitarra y baile sobre un escenario cercano al público.
 
-Un Espacio Moderno y Acogedor
-
-Las Tablas se distingue por su decoración moderna y su disposición en forma de L, lo que garantiza una excelente visibilidad desde cualquier asiento. El local cuenta con mesas y sillas en varios niveles frente al escenario, creando un ambiente cercano y emocional. Además, las exposiciones de fotografía y pintura de temática flamenca enriquecen la experiencia cultural del visitante
-
-El espectáculo, que dura aproximadamente una hora, es una explosión de energía y pasión. Los artistas, entre los que se incluyen figuras destacadas del flamenco madrileño, ofrecen una actuación vibrante que transporta al público a las raíces del flamenco. La combinación perfecta de cante, guitarra y baile crea una experiencia inolvidable
-
-Opciones:
-
-Para completar la velada, Las Tablas ofrece una variedad de opciones gastronómicas. Puedes disfrutar del espectáculo con una consumición incluida o reservar uno de los menús disponibles, que incluyen tapas. La carta de vinos es excelente, lo que permite saborear los mejores vinos españoles mientras se disfruta del flamenco
+Al reservar eliges entre dos opciones: la entrada con una consumición incluida o la entrada con tapas. Si quieres algo más, la carta de vinos del local se pide aparte.
 
 ## Cómo funciona
 

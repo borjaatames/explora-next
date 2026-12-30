@@ -106,11 +106,11 @@ preciosGrupo:
 
 ## The itinerary
 
-From the 3rd century BC to the 5th century, Baetica was one of the territories annexed to the Roman Empire. Under its rule, this geographical area was renowned for its mining, olive oil and cereal production, and for the high level of Romanisation of its inhabitants. An example of the degree of Romanisation achieved by this province is the rise to imperial power, at the end of the 1st century and during the 2nd century, of two Baetic emperors: Trajan and Hadrian, both born in Italica.
+Baetica was a Roman province from the 3rd century BC to the 5th century AD. It was known for its mines, its oil and its grain, and it produced two emperors, Trajan and Hadrian, both born in Italica. This private 7-day trip follows that trail between Córdoba, Seville and Cádiz.
 
-The Roman Baetica Route includes landscape areas of great geographical and natural interest such as the Subbética Cordobesa Park, the Campiña, the Bahía de Cádiz Natural Park, the Sierra de Hornachuelos Natural Park, or the Guadalquivir Valley.
+The route links towns and archaeological sites with landscapes such as the Subbética of Córdoba, the Campiña, the Guadalquivir valley and the Bay of Cádiz. You travel in a V-class vehicle with a driver-guide; where a site requires it, the visit is led by a specialist guide. Tickets for the monuments on the itinerary are included.
 
-A trip to discover the heritage legacy that can be adapted depending on the number of days available for your trip. An ideal trip to delve deeper into the historical heritage of southern Spain and for groups of students or specialists. For a more in-depth look at the trip, please read the full itinerary.
+The itinerary can be adapted to the days you have. Its content suits travellers interested in ancient history, student groups and specialists. The day-by-day route is below.
 
 ## Day by day
 

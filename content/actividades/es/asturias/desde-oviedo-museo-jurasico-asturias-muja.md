@@ -89,15 +89,13 @@ precioPorGrupo: false
 
 ## El recorrido
 
-Visita el Museo Jurásico de Asturias (MUJA), un majestuoso edificio que se eleva sobre el nivel del mar, diseñado como una huella de dinosaurio gigante de tres dedos, que ofrece una de las exposiciones más completas y educativas sobre dinosaurios.
+Una salida de cuatro horas y media desde Oviedo a la costa de los dinosaurios, con transporte, guía local y la entrada al museo incluida.
 
-Durante el recorrido, disfrutará de impresionantes paisajes asturianos mientras el guía le presenta la historia del mundo jurásico en la región.
+La primera parada es la playa de La Griega. Tras un paseo corto se llega a las huellas fósiles de dinosaurio que se conservan en la roca, con el Cantábrico delante.
 
-El museo presenta réplicas de dinosaurios, fósiles auténticos y exhibiciones interactivas, junto con actividades como tocar réplicas de huesos y simular excavaciones. También puede relajarse libremente en el jardín, el patio de recreo o la tienda del museo.
+Después se visita el Museo del Jurásico de Asturias (MUJA), un edificio sobre el mar con planta en forma de huella de tres dedos. La visita guiada recorre las réplicas de dinosaurios, los fósiles originales y las salas interactivas, donde se pueden tocar réplicas de huesos y simular una excavación.
 
-Después de esta visita, daremos un paseo hasta Playa La Griega para ver huellas fósiles de dinosaurios reales mientras disfrutamos de impresionantes vistas del mar Cantábrico.
-
-¡Una experiencia única que no querrás perderte!
+Al acabar hay tiempo libre en el museo, que tiene jardín, zona de juegos y tienda, antes de volver a Oviedo. Funciona bien con niños.
 
 ## Paradas
 

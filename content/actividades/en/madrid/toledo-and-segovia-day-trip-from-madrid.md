@@ -96,21 +96,13 @@ precioPorGrupo: false
 
 ## The itinerary
 
-Enjoy a combined day trip visiting Toledo in the morning and Segovia in the afternoon.
+Two bus trips back to back on the same day: Toledo in the morning and Segovia in the afternoon, returning to Madrid in between.
 
-TOLEDO:
+In Toledo there is the panoramic bus tour up to the Mirador del Valle and a visit to a damascene workshop. Then you have free time to explore the old town on your own, with the Primate Cathedral, Plaza de Zocodover or the Jewish quarter, and to have lunch. You need to be at the El Granadal car park 15 minutes before departure, which is at 13:45.
 
-Discover Toledo on a captivating half-day excursion from Madrid. Enjoy panoramic views, traditional craftsmanship, and free time to explore its charming streets, historic monuments, and local cuisine.
+At 15:00 the bus leaves for Segovia, an hour away. The guided walk starts in Plaza del Azoguejo, beneath the Roman aqueduct, and continues through the old town to the Plaza del Ayuntamiento and the outside of the Alcázar. If you choose that option, you also go inside the cathedral.
 
-Embark on an unforgettable morning adventure to Toledo, the enchanting “City of Three Cultures.” This experience perfectly combines history, tradition, and scenic beauty. Begin with a panoramic tour showcasing the city’s most stunning views from Mirador del Valle, a perfect spot to admire Toledo’s spectacular skyline framed by the Tagus River.
-
-Visit a traditional damascene workshop, where artisans craft delicate gold and silver inlays—a centuries-old art form unique to Toledo. Afterwards, enjoy free time to explore the city at your own pace. Wander its picturesque cobblestone streets, discover landmarks such as the Primatial Cathedral, Zocodover Square, and the Jewish Quarter, and savor typical dishes in one of the city’s restaurants before returning to the meeting point (at least 15 minutes prior to departure) for your transfer back to Madrid.
-
-Return from Toledo at 13:45 hrs from El Granadal parking area, followed by a brief stop in Madrid to change buses before continuing to Segovia.
-
-SEGOVIA:
-
-At 15:00 hrs, depart by coach from our offices for a scenic one-hour journey to Segovia. Upon arrival, begin your guided walking tour at Plaza del Azoguejo, where you’ll marvel at the impressive Roman Aqueduct—a true architectural masterpiece. Continue through the old town to see City Hall Square, the interior of the Gothic Cathedral (if included), and the exterior of the magnificent 12th-century Alcázar, former fortified residence of the Kings of Castile. All visits are accompanied by our expert guide.
+Arrival back in Madrid is around 20:00. It is a long day, about 11 hours.
 
 ## Stops
 

@@ -94,13 +94,13 @@ precioPorGrupo: false
 
 ## The itinerary
 
-Embark on a full-day guided tour to the UNESCO-listed cities of Segovia and Avila from Madrid aboard an air-conditioned bus.
+A very full day: Segovia and Ávila by coach with an official bilingual guide and, back in Madrid, a flamenco show in the evening.
 
-Take a walking tour of Segovia, a city rich in historical monuments. See the magnificent Roman Aqueduct from the time of Emperor Augustus. Soak in its rich architectural heritage by following your guide to the Gothic-style Cathedral. Then, cross the Canonjías neighborhood until you come to the Alcazar of Segovia, one of the most spectacular fortresses in all of Spain. After admiring its exterior, step inside to discover its legends and glorious past. Time to get the lunch (white beans, Segovia style stew veal and dessert, drinks are not inlcuded).
+In Segovia the walk starts in Plaza del Azoguejo, beneath the Roman aqueduct, and continues through the old town to the Plaza del Ayuntamiento and the outside of the Gothic cathedral. It ends in front of the 12th-century Alcázar; its ticket is not included. At midday there is a stop to eat, with a typical Segovian lunch included.
 
-Finally, continue on to Avila, one of Spain’s oldest cities. Marvel at its well-preserved, castle-like walls dating from the 11th century. Enter the old quarters which house important Romanesque churches, Gothic palaces, and the city’s 12th-century Gothic cathedral. Walk by the exterior of the Avila Cathedral, admdire the Romanesque Basilica of San Vicente, and visit the central town square of Plaza Mayor. Take a short walk through the city’s old streets to the Convent of Saint Teresa.
+In the afternoon, in Ávila, you walk past the outside of the cathedral, the Plaza Mayor and the Basilica of San Vicente. There is also a short Saint Teresa route, taking in the church of San Juan Bautista and the Convent of Santa Teresa, as well as the walls.
 
-After exploring the rich history of both places with your guide, you will be returned to Madrid. Later that night, make your way to one of the most unique flamenco shows in the world, where you will enjoy a complimentary drink.
+The coach reaches Madrid around 18:30. At 19:00 comes the show at a flamenco venue, with one drink included.
 
 ## Stops
 

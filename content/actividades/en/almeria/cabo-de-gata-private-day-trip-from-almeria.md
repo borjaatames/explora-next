@@ -97,13 +97,11 @@ preciosGrupo:
 
 ## The itinerary
 
-The Cabo de Gata – Níjar Natural Park is one of the maritime-terrestrial parks in Spain affected by the largest number of protection figures, since in addition to being a Natural Park it is also a Biosphere Reserve, Geopark and Special Protection Area for Birds.
+The Cabo de Gata-Níjar Natural Park is one of the most protected areas on the Spanish coast: besides being a natural park it is a Biosphere Reserve, a Geopark and a Special Protection Area for Birds. It is an arid, volcanic landscape spread across the municipalities of Almería, Níjar and Carboneras.
 
-The large number of ecological values ​​have made this area one of the most representative ecosystems of the arid zones of the south-east of the Spanish peninsula. It constitutes one of the coastal strips with the greatest personality of the Mediterranean coast.
+This private 7-hour trip covers it with a guide and a vehicle just for your group. The route passes the beach of Cabo de Gata and the Arrecife de las Sirenas, and continues to Los Escullos, where erosion has shaped the rock into wave-like forms.
 
-The protection zone affects the municipal terms of Almería, Níjar and Carboneras.
-
-Our tour covers the most spectacular places such as the Cabo de Gata beach, the Arrecife de las Sirenas, continuing towards Los Escullos, where sinuous figures carved by time from limestone rock are located. Las Negras will be our place to enjoy a rich seafood cuisine. A beautiful fishing village that evokes Greek landscapes of the Mediterranean coast.
+Lunch is in Las Negras, a fishing village, with a traditional seafood meal that is included. Afterwards you return to the hotel along the park's roads.
 
 ## How it works
 

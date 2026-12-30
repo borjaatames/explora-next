@@ -95,15 +95,13 @@ precioPorGrupo: false
 
 ## El recorrido
 
-Disfrute de un paseo por Toledo, bañada por el río Tajo, un verdadero viaje a través del tiempo.
+Un día en Toledo con el transporte resuelto desde Madrid y una parte guiada a pie antes de dejarte tiempo por tu cuenta.
 
-Acompañados por nuestro guía en destino, subiremos en bus hasta el Mirador del Valle para contemplar la ciudad desde una perspectiva única. Visitaremos un auténtico taller de Damasquinados y posteriormente recorreremos a pie sus calles empedradas para descubrir la fascinante mezcla de culturas que la convierten en un museo al aire libre.
+El autocar sube primero al Mirador del Valle, desde donde se ve la ciudad entera rodeada por el Tajo. Después se visita un taller de damasquinado, la artesanía toledana de incrustación de metales.
 
-Nuestro recorrido por Toledo comienza en la emblemática Plaza de Zocodover, corazón de la ciudad desde tiempos árabes. Esta plaza, cuyo nombre significa "mercado de bestias" en árabe, ha sido testigo de siglos de historia toledana. Admiramos su trazado casi triangular y sus edificios porticados, que evocan su pasado como centro comercial y social.
+El paseo con guía oficial bilingüe empieza en la plaza de Zocodover, centro de la ciudad desde época árabe, y sigue por el pozo de El Salvador, resto de la mezquita sobre la que se levantó la iglesia, y el pasadizo de Balaguer. Termina en la plaza del Ayuntamiento, donde coinciden la Casa Consistorial, el Palacio Arzobispal y el Palacio de Justicia, frente a la catedral.
 
-Dejando atrás Zocodover, en el camino, nos detenemos brevemente en el Pozo de El Salvador, vestigio de la antigua mezquita sobre la que se construyó la iglesia. Continuamos por las estrechas calles medievales hasta llegar al Pasadizo de Balaguer, un pintoresco callejón que nos transporta a la Toledo de siglos pasados. A continuación apreciaremos la majestuosidad de la Casa Consistorial de Toledo, actual sede del Ayuntamiento, su imponente fachada combina elementos herrerianos con adiciones barrocas posteriores.
-
-Avanzamos hacia la Plaza del Ayuntamiento, también conocida como Plaza de la Catedral donde confluyen los tres grandes poderes de la ciudad: el político (Ayuntamiento), el religioso (Palacio Arzobispal) y el judicial (Palacio de Justicia)
+A partir de ahí tienes tiempo libre para comer y ver por dentro lo que te interese antes de volver a Madrid en el autocar.
 
 ## Paradas
 

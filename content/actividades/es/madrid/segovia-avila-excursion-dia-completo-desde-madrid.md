@@ -93,23 +93,13 @@ precioPorGrupo: false
 
 ## El recorrido
 
-Un viaje inolvidable para descubrir dos de las ciudades más emblemáticas de España, llenas de historia, cultura y belleza.
+Dos ciudades castellanas en un día, en autocar desde Madrid y con guía oficial bilingüe en ambas.
 
-Saldremos en un cómodo autobús hacia Segovia, una vez en destino realizaremos un recorrido por el centro histórico. Pasearemos por sus calles empedradas, admirando desde el exterior monumentos como la Plaza Mayor, la Casa de los Picos, la Iglesia de San Martín y por supuesto El Alcázar, antigua residencia fortificada de los reyes de España.
+Segovia va primero. El paseo a pie recorre el centro histórico viendo por fuera la Plaza Mayor, la Casa de los Picos, la iglesia de San Martín y el Alcázar. Después hay tiempo libre para comer por tu cuenta.
 
-Tiempo libre para comer: Disfrutaremos de un tiempo libre para degustar la gastronomía local, con la opción de probar el famoso cochinillo segoviano en un restaurante tradicional. Tras el almuerzo, nos dirigiremos en autobús hacia Ávila, la ciudad de las murallas.
+Por la tarde el autocar sigue hasta Ávila. Allí el guía enseña, también desde el exterior, la plaza del Mercado Chico, la basílica de San Vicente, el palacio de los Velada, la catedral y la muralla medieval, de más de 2 kilómetros.
 
-Al llegar y de la mano del guía, recorreremos su centro histórico, admirando los exteriores de la Plaza del Mercado Chico, la Basílica de San Vicente, el Palacio de los Velada, la Catedral de Ávila y por supuesto la Muralla de Ávila, un conjunto defensivo medieval de más de 2 kilómetros de longitud que se conserva en perfecto estado y disfrutar de unas vistas panorámicas impresionantes.
-
-Regreso a Madrid: Al finalizar la visita, regresaremos a Madrid en autobús, con la satisfacción de haber vivido una experiencia inolvidable.
-
-Opcional
-
-• Acceso a 2 monumentos (Catedral de Segovia y Muralla de Ávila)
-
-• Almuerzo Gastronómico
-
-Almuerzo gastronómico: Entrante judiones de la granja, Cochinillo asado, Tarta de ponche (postre típico Segoviano) y una bebida.
+La tarifa básica no incluye entradas ni comida. Al reservar puedes añadir dos opciones: el acceso a la catedral de Segovia y a la muralla de Ávila, y un almuerzo en Segovia con judiones de La Granja, cochinillo asado, ponche segoviano y una bebida.
 
 ## Paradas
 

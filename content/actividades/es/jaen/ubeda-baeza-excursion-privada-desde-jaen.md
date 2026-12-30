@@ -97,19 +97,11 @@ preciosGrupo:
 
 ## El recorrido
 
-Recorre con nosotros dos de las ciudades más monumentales de Andalucía a través de una ruta Patrimonio de la Humanidad llena de rincones renacentistas y callejas empedradas que te sorprenderán verlas en el Sur, ciudades con una influencia arquitectónica castellana muy visible.
+Úbeda y Baeza están a menos de 10 kilómetros una de otra y comparten la declaración de Patrimonio de la Humanidad. Sorprenden a quien llega esperando pueblos blancos: aquí mandan la piedra, los palacios renacentistas y un aire castellano poco habitual en Andalucía.
 
-Cuando uno viaja a Andalucía, esa imagen de pueblecitos blancos, encalados, de calles estrellas e iluminadas, parece ser el prototipo que todo viajero espera encontrar de pueblo andaluz. Un prototipo de pueblo de fachadas blancas que se rompe al llegar a Úbeda y Baeza ante la mirada sorprendida de sus visitantes.
+Sales de Jaén en vehículo privado y con guía. En Úbeda la visita se centra en la plaza Vázquez de Molina, donde se reúnen los grandes edificios de la ciudad: la Sacra Capilla del Salvador, obra de Diego de Siloé; la colegiata de Santa María de los Reales Alcázares, en cuyo interior han aparecido restos de la Edad del Bronce, de un templo romano y de una mezquita; y, enfrente, el palacio de las Cadenas, que hoy es el ayuntamiento.
 
-Dos ciudades emblemáticas de la provincia de Jaén, separadas entre sí por poco menos de 10 kilómetros, pero que juntas suponen un viaje en el tiempo por dos de las ciudades más monumentales de Andalucía que sin duda alguna os sorprenderán.
-
-En Úbeda visitaremos la plaza Vázquez de Molina. Una maravilla.
-
-La plaza en si misma es una obra de arte. Te bastará un simple giro de 360º para comprobar en menos de 1 minuto el por qué esta ciudad fue declarada Patrimonio de la Humanidad.
-
-Visitaremos la Sacra Capilla del Salvador, una obra maestra de Diego de Siloé cuyo resultado es una iglesia a la altura del mejor renacimiento italiano. Espectacular.
-
-La maravillosa Colegiata de Santa María de los Reales Alcázares es uno de los mejores ejemplos de cómo el paso del tiempo y la historia de la ciudad han ido cambiando su aspecto. Y es que dentro de ella se ha encontrado un antiguo templo romano en honor a la diosa Diana, restos de la Edad del Bronce y una mezquita musulmana. Y justo enfrente de esta, encontramos el popularmente conocido como Palacio de las Cadenas, a día de hoy Ayuntamiento de la ciudad.
+Baeza completa la excursión con su casco renacentista. Las entradas a los monumentos están incluidas; el almuerzo no.
 
 ## Cómo funciona
 

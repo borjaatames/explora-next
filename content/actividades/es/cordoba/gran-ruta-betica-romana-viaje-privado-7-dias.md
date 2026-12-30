@@ -106,11 +106,11 @@ preciosGrupo:
 
 ## El recorrido
 
-Desde el siglo III a.C. hasta el siglo V, la Bética fue uno de los territorios anexionados al Imperio Romano. Bajo su dominio, esta zona geográfica era famosa por su producción minera, de aceite de oliva y de cereales, y por el alto nivel de romanización de sus habitantes. Un ejemplo del grado de romanización alcanzado por esta provincia es el ascenso al poder imperial, a finales del siglo I y durante el siglo II, de dos emperadores béticos: Trajano y Adriano, ambos nacidos en Itálica.
+La Bética fue provincia romana desde el siglo III a. C. hasta el siglo V. Era conocida por sus minas, su aceite y su cereal, y de ella salieron dos emperadores, Trajano y Adriano, ambos nacidos en Itálica. Este viaje privado de 7 días sigue ese rastro entre Córdoba, Sevilla y Cádiz.
 
-La Ruta Bética Romana incluye áreas paisajísticas de gran interés geográfico y natural, como el Parque Subbética Cordobesa, la Campiña, el Parque Natural de la Bahía de Cádiz, el Parque Natural de la Sierra de Hornachuelos o el Valle del Guadalquivir.
+La ruta enlaza ciudades y yacimientos con paisajes como la Subbética cordobesa, la Campiña, el valle del Guadalquivir y la bahía de Cádiz. Se viaja en un vehículo de clase V con guía-conductor; en los lugares que lo requieren, la visita la hace un guía específico. Las entradas a los monumentos del itinerario están incluidas.
 
-Un viaje para descubrir el legado patrimonial que se puede adaptar según la cantidad de días disponibles para su viaje. Un viaje ideal para profundizar en el patrimonio histórico del sur de España y para grupos de estudiantes o especialistas. Para conocer más a fondo el viaje, lea el itinerario completo.
+El itinerario se puede adaptar a los días que tengas. Por su contenido encaja bien con viajeros interesados en la historia antigua, grupos de estudiantes o especialistas. Abajo tienes el recorrido día a día.
 
 ## Día a día
 

@@ -100,13 +100,13 @@ preciosGrupo:
 
 ## The itinerary
 
-At the established time, pick up at a hotel/apartment in Huelva or the coastal area to enter the El Condado region. The Condado Region is famous for its production of wines with Designation of Origin. But this is not the only attraction that the 17 municipalities that make up it contain. But we will focus on the most authentic, family-owned production areas.
+El Condado de Huelva is a district of 17 municipalities with Designation of Origin wines. This private 5-hour trip picks you up at your accommodation in Huelva or on the coast and focuses on family wineries.
 
-We will visit the wineries of Bollullos del Condado and Palma del Condado.Both towns are a reference in the production of Denomination of Origin wines. In Bollullos del Condado, we will previously visit the Wine Center, a place to previously understand and learn about the history and evolution of a wine region. An essential visit where we will also discover details and historical curiosities regarding the entire region.We continue visiting a family-owned, authentic and artisanal winery, where different types of wines are produced. Of course, we will do a tasting of the different wines.
+The first stop is Bollullos del Condado. There you visit the Wine Centre, which explains the history and development of the wine district, and then a small family winery, with a walk through the vineyard and a tasting of its different wines.
 
-After the visit, we have lunch at a local restaurant to enjoy the cuisine of the region, rich in meat from the mountains and fish from the coast.At the end of lunch, we move to La Palma del Condado to visit a unique and exclusive winery, where they make one of the most expensive brandies in the world, with international approval. Your visit adds more knowledge to us about the richness of the land and its varied wines.
+There is a lunch stop at a local restaurant serving meat from the hills and fish from the coast (lunch is not listed among the included services). In the afternoon the route continues to La Palma del Condado to visit a winery devoted to brandy.
 
-After the visit and tasting, we returned to Huelva.
+Private transport and guide are included.
 
 ## How it works
 

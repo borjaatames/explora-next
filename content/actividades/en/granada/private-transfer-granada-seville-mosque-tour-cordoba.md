@@ -92,13 +92,13 @@ preciosGrupo:
 
 ## The itinerary
 
-An alternative to make the most of our trip through Andalusia is when we have accommodation in two cities like Granada and Seville to be able to visit the immense Andalusian territory as much as possible.
+If your trip continues from Granada to Seville, this private transfer turns the day on the road into a visit to Córdoba, which lies on the way.
 
-One opportunity is to visit Córdoba on the way to Seville.First thing in the morning, we headed to Seville but making a stop to visit the city of Córdoba. Capital of the Caliphate, Córdoba is the Jewish city, but also Muslim and Christian.
+You leave Granada first thing in the morning. In Córdoba a private guided visit awaits, starting at the Mosque-Cathedral, a World Heritage Site, and continuing on foot through the Jewish quarter: the synagogue, the souk and the lanes and small squares of the district. Tickets for the Mosque and the synagogue are included.
 
-A city where it is necessary to visit to see the architectural splendor that has endured to this day. Upon arrival, we visited the Córdoba mosque, one of the most spectacular in the world, a World Heritage Site, which together with the Jewish quarter and the Córdoba patios, form the UNESCO heritage triangle. We will visit the synagogue, the souk, the Jewish quarter and the alleys and squares that get lost between winding streets.
+After the visit there is a stop for lunch (the meal is not listed among the included services) and the journey resumes towards Seville. You arrive in the afternoon, straight at your hotel or apartment.
 
-After lunch, we continue with our trip to Seville, arriving in the afternoon to be able to check-in at the hotel or apartment.
+It takes about 9 hours in all, with your luggage in the vehicle throughout the day.
 
 ## How it works
 

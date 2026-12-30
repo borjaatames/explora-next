@@ -91,13 +91,13 @@ precioPorGrupo: false
 
 ## The itinerary
 
-We will depart from Santander and head to the Cabezón de la Sal Sequoia Forest, declared a Natural Monument in 2003. Covering 2.5 hectares, it is one of the largest sequoia forests in Spain. Once we arrive, we’ll take a short walk along its network of trails, admiring the forest’s breathtaking beauty and enjoying the peace and quiet among its trees, some reaching up to 40 meters in height.
+A morning or an afternoon between an unusual forest and one of Cantabria's fishing towns, with transport and a local guide from Santander.
 
-Next, we will travel to the town of San Vicente de la Barquera, one of the most beautiful and iconic views in the entire Cantabrian coastline, where the sea and estuary blend with the backdrop of the Picos de Europa.
+The first stop is the sequoia forest of Cabezón de la Sal, declared a Natural Monument in 2003. It covers about 2.5 hectares and its trees reach 40 metres. You walk its paths for roughly an hour.
 
-In San Vicente, we willl explore its bridges and the historic old town, which has been declared a Cultural Heritage site of Cantabria due to its important monuments and the remains of an ancient defensive wall. Highlights include the Gothic Church of Santa María de los Ángeles and the Castillo del Rey, which we will also visit.
+Next comes San Vicente de la Barquera, where the estuary meets the sea with the Picos de Europa behind. The guided visit crosses the bridges and climbs to the Puebla Vieja, the walled old town, listed as a Site of Cultural Interest. You go inside the Gothic church of Santa María de los Ángeles and the Castillo del Rey, with both tickets included.
 
-Finally, you’ll have some free time to relax, grab a drink, or shop around the town before we return to Santander.
+Before heading back there is some free time for a drink or shopping.
 
 ## Stops
 

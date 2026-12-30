@@ -95,13 +95,13 @@ precioPorGrupo: false
 
 ## El recorrido
 
-Embárcate en una inolvidable aventura de medio día desde Madrid a Toledo, la encantadora «Ciudad de las Tres Culturas». Este recorrido ofrece la combinación perfecta de historia, tradición y belleza escénica. realizando un recorrido panorámico que revela las vistas más impresionantes de la ciudad desde el Mirador del Valle, un lugar perfecto para admirar el espectacular horizonte de Toledo enmarcado por el río Tajo. Visita a un taller tradicional de damasquinado, donde los artesanos crean delicadas incrustaciones de oro y plata, una artesanía centenaria exclusiva de Toledo.
+Dos excursiones en autobús encadenadas en el mismo día: Toledo por la mañana y Segovia por la tarde, volviendo a Madrid entre una y otra.
 
-Después, dispondrá de tiempo libre para explorar la ciudad por su cuenta. Déjese cautivar por sus calles empedradas, plazas históricas y rincones llenos de encanto. Podrá visitar lugares emblemáticos como la Catedral Primada, la Plaza de Zocodover o el pintoresco Barrio Judío, y aprovechar para degustar la gastronomía local en uno de sus restaurantes típicos antes de regresar al punto de encuentro (al menos 15 minutos antes de la hora acordada) para volver a Madrid.
+En Toledo se hace la panorámica en autobús hasta el Mirador del Valle y se visita un taller de damasquinado. Después tienes tiempo libre para recorrer el casco antiguo por tu cuenta: la Catedral Primada, la plaza de Zocodover o el barrio judío, y para comer. Hay que estar en el aparcamiento de El Granadal 15 minutos antes de la salida, que es a las 13:45.
 
-Hora de regreso desde Toledo 13:45 hrs desde el parking de El Granadal. Llegada a Madrid, breve parada y continuar hacia Segovia.
+A las 15:00 sale el autobús hacia Segovia, a una hora de camino. La visita guiada a pie empieza en la plaza del Azoguejo, bajo el acueducto romano, y sigue por el casco antiguo hasta la plaza del Ayuntamiento y el exterior del Alcázar. Si eliges esa opción, se entra también en la catedral.
 
-A las 15:00hrs, iniciamos el recorrido en bus desde nuestras oficinas hasta Segovia durante aproximadamente una hora. Al llegar comenzaremos visitando la Plaza del Azoguejo donde podremos admirar el impresionante Acueducto Romano, posteriormente continuaremos con la caminata por el casco antiguo de la ciudad para apreciar la Plaza del ayuntamiento, el interior de La Catedral de estilo gótico (si la opción es elegida) y por supuesto los exteriores del Alcázar del siglo XII, antigua residencia fortificada de los reyes de Castilla, todo ello acompañado de nuestro experto guía.
+La llegada a Madrid es sobre las 20:00. Es un día largo, de unas 11 horas.
 
 ## Paradas
 

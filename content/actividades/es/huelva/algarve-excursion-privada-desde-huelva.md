@@ -99,13 +99,13 @@ preciosGrupo:
 
 ## El recorrido
 
-El Algarve tiene mucho de Andalucía, sus inmensas playas, el carácter abierto de su gente y, por supuesto, su gusto por la cocina sin artificios. Muchos marineros también partieron de esta costa allá por el siglo XV en busca de tierras lejanas. Otra similitud con los residentes de Huelva y Extremadura.
+El Algarve queda muy cerca de la costa de Huelva y se le parece: playas largas y cocina sencilla. Esta excursión privada de 7 horas lo recorre de oeste a este con recogida en tu alojamiento de la costa onubense.
 
-La ruta comienza con la recogida de los clientes en el hotel o apartamento de la zona costera de Huelva. Nos trasladamos directamente a Lagos. Si hay algo que diferencia a Lagos de otras ciudades de Portugal, es la naturaleza que la rodea. El mejor ejemplo de ello es la Ponta da Piedade, un lugar que te dejará sin palabras. Es un conjunto de acantilados, cuevas y playas bañadas por un océano Atlántico de un intenso color turquesa.
+El primer destino es Lagos. Se empieza por la Ponta da Piedade, un tramo de acantilados, cuevas y calas sobre el Atlántico, y se sigue en la ciudad con el castillo de los Gobernadores, las murallas y el fuerte de Ponta da Bandeira.
 
-Continuamos en Lagos para visitar el Castillo del Gobernador, las murallas y el fuerte Ponta da Bandeira. Desde Lagos, continuamos la ruta hacia Carvoeiro para disfrutar de un almuerzo tradicional en la zona de la playa. Pero antes de continuar la ruta después del almuerzo, visitamos el pintoresco faro de Alfanzina. En el camino de regreso, paramos en Albufeira para visitar la iglesia de Sâo Sebastiâo y el pintoresco puerto marítimo con sus coloridos edificios.
+Se come en Carvoeiro, en la zona de la playa (el almuerzo no figura entre los servicios incluidos), y después se visita el faro de Alfanzina. Ya de vuelta se para en Albufeira, para ver la iglesia de São Sebastião y el puerto con sus edificios de colores, y en Faro, con su catedral y tiempo para un café.
 
-Nuestra parada será Faro, para descubrir la catedral de la ciudad y disfrutar de un delicioso café portugués antes de regresar al hotel o apartamento.
+Incluye transporte privado, guía y entradas.
 
 ## Cómo funciona
 

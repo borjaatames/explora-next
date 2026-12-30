@@ -98,15 +98,11 @@ preciosGrupo:
 
 ## El recorrido
 
-La producción de aceite de oliva ha dado forma al paisaje de la provincia a lo largo de la historia. El inmenso «bosque de olivos» que puebla todo el territorio de Jaén está salpicado de numerosas almazaras con una arquitectura específica, dedicados a la elaboración de aceite de oliva.
+Jaén es la provincia con más olivar y mayor producción de aceite de oliva virgen extra del mundo, y las almazaras forman parte de su paisaje. Esta salida de 3 horas te lleva a una de ellas con traslado privado desde tu alojamiento.
 
-Las almazaras son lugares, que se pueden visitar hoy en día. Muestran el proceso mecanizado mediante el cual el fruto del olivar se convierte en el zumo más saludable de todos, el aceite de oliva virgen extra. Aunque la actividad industrial de las almazaras está directamente relacionada con el período de cosecha (en el último trimestre del año y principios del siguiente), hay numerosas fábricas abiertas a los visitantes en cualquier época del año.
+La visita empieza en el olivar, entre los árboles de los que sale la aceituna. Después entras en una almazara tradicional centenaria para ver las instalaciones y seguir el proceso que convierte el fruto en aceite. La parte guiada dura unas dos horas y termina con una degustación de distintos aceites, en la que se explican sus propiedades y sus usos en la cocina y en la cosmética.
 
-Jaén tiene los olivares más grandes del planeta y la mayor producción de aceite de oliva virgen extra del mundo... y es el territorio que recibe más premios y reconocimientos por su calidad.
-
-Nuestra actividad comienza visitando parte del olivar donde se cultivan las aceitunas. Visitamos una almazara tradicional, centenaria y las instalaciones donde participan en el proceso de elaboración del «oro líquido». Conoceremos los diferentes aceites y podremos disfrutar de una degustación de aceites para conocer todas sus propiedades y usos en el mundo de la cocina y la cosmética. Su historia, sus beneficios,...
-
-Tras la visita, que dura aproximadamente dos horas, regresamos al hotel o apartamento.
+La molienda coincide con la cosecha, entre el último trimestre del año y el comienzo del siguiente. El resto del año la almazara se visita igual, aunque no esté en plena actividad.
 
 ## Cómo funciona
 

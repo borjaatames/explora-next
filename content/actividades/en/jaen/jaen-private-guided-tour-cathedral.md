@@ -99,9 +99,13 @@ preciosGrupo:
 
 ## The itinerary
 
-With a great historical wealth born from the coexistence of three cultures: Christian, Jewish and Muslim. It is a cultural legacy transmitted through the centuries by the different peoples who have settled in these lands: Iberians, Romans, Arabs, Jews and Christians. Those who walk through its historic center contemplate the unique beauty of its streets, where the "Jewish" neighborhood stands out; its excellent rosary of churches, some raised on old mosques,We will explore the treasures that Jaén holds, a city rich in historical and cultural heritage. We will begin by entering the Cathedral of Jaén, the jewel of the Spanish Renaissance.
+Iberians, Romans, Arabs, Jews and Christians have all passed through Jaén, and the old town shows it: churches built over former mosques, a Jewish quarter and steep neighbourhoods. This private visit of two and a half hours covers it on foot.
 
-We will continue through the San Juan neighborhood until we reach the largest Arab Baths in Spain and the Villardompardo Palace. We will visit the Magdalena neighborhood, the oldest neighborhood in Jaén, where the famous legend of the Lizard of Jaén was born. You will have to wait until the day of the tour to discover this curious story. We will also visit the Iberian Museum, the only one in the world that exists next to the Museum of Fine Arts.
+It starts inside the cathedral, the city's great Renaissance work, with the ticket included. From there you continue through the San Juan district to the Villardompardo Palace, which holds the Arab baths in its basement.
+
+The route goes on through La Magdalena, the oldest quarter of Jaén, where the guide tells the legend of the Lizard. You also pass the Iberian Museum and the Fine Arts Museum.
+
+As it is private, the guide adapts the pace and the stops to your group.
 
 ## How it works
 

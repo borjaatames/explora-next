@@ -93,15 +93,13 @@ precioPorGrupo: false
 
 ## El recorrido
 
-Embárcate en una fascinante escapada vespertina a Segovia, joya medieval y Patrimonio de la Humanidad UNESCO. Desde Madrid, un cómodo viaje en autobús te llevará a esta ciudad para disfrutar de un tour guiado por su centro histórico.
+Una tarde en Segovia para quien tiene la mañana ocupada en Madrid: autocar de ida y vuelta y paseo con guía oficial bilingüe por el casco histórico, Patrimonio de la Humanidad.
 
-El recorrido comienza con el imponente Acueducto Romano, obra maestra de ingeniería que ha perdurado casi dos milenios.Continuando hacia la peculiar Casa de los Picos y la románica Iglesia de San Martín, nos adentraremos en las estrechas callejuelas del antiguo barrio judío, testigo de una rica historia multicultural
+El recorrido a pie empieza en el acueducto romano, que lleva en pie casi dos mil años. Desde allí se sube por la Casa de los Picos y la iglesia románica de San Martín y se entra en las callejuelas de la antigua judería.
 
-El paseo continúa por las empedradas calles del centro histórico, hasta llegar a la Plaza Mayor, corazón de la vida segoviana para admirar desde el exterior la majestuosa Catedral gótica (entrada opcional), última de su estilo construida en España.
+El paseo continúa hasta la Plaza Mayor, donde se ve por fuera la catedral gótica, la última de ese estilo levantada en España. Si eliges la opción con entrada, se visita también por dentro. La ruta termina ante el Alcázar, la fortaleza que fue residencia real.
 
-Finalmente, contempla el Alcázar, fortaleza que sirvió como residencia real y que domina el paisaje urbano. Esta experiencia te sumergirá en la rica historia y belleza arquitectónica de Segovia, ofreciendo una perfecta combinación de cultura, arte y encanto medieval.
-
-A nuestra llegada a Madrid (20:00 hrs aprox.) la visita culminará cerca de nuestras oficinas.
+En total son unas 5 horas. La llegada a Madrid es sobre las 20:00, cerca de las oficinas del operador.
 
 ## Cómo funciona
 

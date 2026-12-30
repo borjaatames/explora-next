@@ -94,13 +94,13 @@ precioPorGrupo: false
 
 ## The itinerary
 
-Embark on a captivating evening escape to Segovia, a medieval gem and UNESCO World Heritage site. From Madrid, a comfortable bus journey will whisk you away to this enchanting city for a guided tour of its historic center.
+An afternoon in Segovia for anyone whose morning in Madrid is taken: return coach and a walk with an official bilingual guide through the historic centre, a World Heritage Site.
 
-The adventure begins at the awe-inspiring Roman Aqueduct, an engineering masterpiece that has stood for nearly two millennia. As you stroll through the narrow streets of the old Jewish quarter, you'll encounter the unique House of Peaks and the Romanesque Church of San Martin, each telling tales of a rich multicultural past.
+The walk starts at the Roman aqueduct, which has been standing for almost two thousand years. From there you go up past the Casa de los Picos and the Romanesque church of San Martín and into the lanes of the old Jewish quarter.
 
-Wander along cobblestone streets in the historic center, leading to the vibrant Plaza Mayor, the beating heart of Segovian life. Here, you'll marvel at the exterior of the majestic Gothic Cathedral (optional entry), the last of its kind built in Spain.
+It continues to the Plaza Mayor, where you see from outside the Gothic cathedral, the last of that style built in Spain. If you choose the option with a ticket, you also visit the inside. The route ends in front of the Alcázar, the fortress that served as a royal residence.
 
-The tour culminates with a view of the Alcázar, a fortress that once served as a royal residence and now dominates the urban landscape. This experience will immerse you in Segovia's rich history and architectural beauty, offering a perfect blend of culture, art, and medieval charm.
+It takes about 5 hours in all. Arrival in Madrid is around 20:00, near the operator's offices.
 
 ## How it works
 

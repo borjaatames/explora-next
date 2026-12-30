@@ -92,15 +92,13 @@ precioPorGrupo: false
 
 ## El recorrido
 
-Partiremos desde Santander en dirección al Bosque de Secuoyas de Cabezón de la Sal, que será nuestra primera parada. Este bosque, declarado Monumento Natural en 2003, tiene a penas 2,5 hectáreas pero es uno de los más grandes de su tipo en España.
+Una mañana o una tarde entre un bosque poco común y una de las villas marineras de Cantabria, con transporte y guía local desde Santander.
 
-Una vez allí, realizaremos un breve recorrido a pie por sus senderos, mientras admiramos su impresionante belleza y disfrutamos de la tranquilidad y el silencio que nos brindan los árboles, que pueden alcanzar los 40 metros de altura.
+La primera parada es el bosque de secuoyas de Cabezón de la Sal, declarado Monumento Natural en 2003. Ocupa unas 2,5 hectáreas y sus árboles llegan a los 40 metros. Se recorre a pie por sus senderos durante una hora aproximadamente.
 
-Después, nos dirigiremos a la villa de San Vicente de la Barquera, uno de los paisajes más bellos y representativos de la cornisa cantábrica, donde el mar y la ría se fusionan con el espectacular fondo de los Picos de Europa.
+Después se sigue hasta San Vicente de la Barquera, donde la ría y el mar se juntan con los Picos de Europa al fondo. La visita guiada pasa por los puentes y sube a la Puebla Vieja, el casco histórico amurallado, declarado Bien de Interés Cultural. Se entra en la iglesia gótica de Santa María de los Ángeles y en el castillo del Rey, con las dos entradas incluidas.
 
-En San Vicente, recorreremos sus puentes y el casco histórico de la Puebla Vieja, declarado Bien de Interés Cultural de Cantabria, gracias a sus monumentos y a los restos de una antigua muralla defensiva. Entre los principales puntos de interés, destacamos la Iglesia Gótica de Santa María de los Ángeles y el Castillo del Rey, que también visitaremos.
-
-Finalmente, disfrutarás de un tiempo libre para relajarte, tomar algo o hacer algunas compras en la ciudad antes de nuestro regreso a Santander.
+Antes de volver queda un rato libre para tomar algo o comprar.
 
 ## Paradas
 

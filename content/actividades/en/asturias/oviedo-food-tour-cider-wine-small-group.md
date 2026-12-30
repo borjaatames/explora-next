@@ -89,55 +89,11 @@ precioPorGrupo: false
 
 ## The itinerary
 
-Enjoy a culinary tour in Oviedo with a local guide and a small group where you'll taste the most representative flavors of Oviedo and Asturian cuisine.
+Three hours on foot through Oviedo's old town, in a small group with a local guide, stopping to eat at four traditional restaurants. The tastings add up to a full meal, with a glass of wine or cider at each stop.
 
-On this unique walk with your local guide, you'll visit four traditional restaurants in Oviedo. Sample typical Asturian dishes, from famous cider to delicious croquettes, cachopo, and fabada, while learning about the city’s culinary culture.
+Between restaurants you pass the main sights of old Oviedo: the Fontán market, the church of San Isidoro, the Town Hall, Plaza de Trascorrales, the former fish market, the Casa de la Rúa, the oldest house in the city, the Fine Arts Museum, the cathedral and San Tirso el Real.
 
-The relaxed tour also includes visits to key sights in the Old Town of Oviedo, such as the Fontán Market (former meat market), the San Isidoro Church, City Hall, the old fish market in Trascorrales, the Casa de la Rúa (the oldest house in Oviedo), the Asturias Fine Arts Museum, the Cathedral, San Tirso el Real, the San Pelayo Monastery, and the Cider Boulevard.
-
-Explore the favorite spots of the locals with authentic and traditional establishments that capture the essence of the local cuisine.
-
-Sample Menu
-
-Starter
-
-Local Cheese selection with nuts and quince jelly
-
-Iberian cured meat selection, including famous Jamón
-
-served with home-made bread
-
-Wine & Sidra
-
-Starter
-
-Cod and leek omelette
-
-Homemade "croquetas" ham and crab croquettes
-
-Parrochas with Jam
-
-Wine & Sidra
-
-Main dish
-
-Best cachopo in town served with fried chips
-
-Asturian fabada with its accompaniments.
-
-Good tomato with pickled onion and northern bonito
-
-Wine & Sidra
-
-Main dish
-
-Tortos with Jam
-
-Scorpion fish pie
-
-Chorizo with sidra
-
-Wine & Sidra
+As an example of what is served: Asturian cheeses with nuts and quince paste, cured meats with homemade bread, cod and leek omelette, homemade croquettes, small sardines, cachopo with chips and fabada bean stew. The menu may change depending on the day and the venues.
 
 ## Stops
 

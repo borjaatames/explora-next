@@ -96,7 +96,13 @@ precioPorGrupo: false
 
 ## El recorrido
 
-Embárcate en una inolvidable aventura de medio día desde Madrid a Toledo, la encantadora «Ciudad de las Tres Culturas». Este recorrido ofrece la combinación perfecta de historia, tradición y belleza escénica. Después de partir cómodamente de Madrid, los viajeros disfrutan de un relajante paseo por la campiña castellana, acompañado de interesantes comentarios sobre el fascinante pasado de Toledo. Al llegar, un experto local dirige un recorrido panorámico en bus, que revela las vistas más impresionantes de la ciudad desde el Mirador del Valle, un lugar perfecto para admirar el espectacular horizonte de Toledo enmarcado por el río Tajo. La experiencia continúa con una visita a un taller tradicional de damasquinado, donde los artesanos crean delicadas incrustaciones de oro y plata, una artesanía centenaria exclusiva de Toledo. Luego, los huéspedes tienen tiempo libre para pasear por las empedradas calles medievales, descubrir lugares emblemáticos como la Catedral Primada, el Barrio Judío y el Alcázar, o simplemente disfrutar de la mágica atmósfera de la ciudad mientras degustan su famoso mazapán y exquisiteces locales. Con cada esquina reflejando historias de arte y patrimonio, Toledo promete a los viajeros una visión inspiradora del alma atemporal de España antes de regresar a Madrid, una experiencia que perdura mucho después de que termine el viaje
+La forma corta de ver Toledo desde Madrid: transporte, una panorámica guiada y el resto del tiempo a tu aire.
+
+Durante el trayecto en autobús el guía oficial bilingüe cuenta la historia de la ciudad. Al llegar se hace el recorrido panorámico en el propio autobús hasta el Mirador del Valle, con la vista de Toledo rodeada por el Tajo. A continuación se visita un taller de damasquinado, donde los artesanos incrustan hilo de oro y plata.
+
+Después tienes tiempo libre en el casco histórico. Lo más habitual es acercarse a la Catedral Primada, al barrio judío y al Alcázar, y probar el mazapán. Las entradas a los monumentos y la comida van por tu cuenta.
+
+En total son 6 horas y media, contando la ida y la vuelta.
 
 ## Paradas
 

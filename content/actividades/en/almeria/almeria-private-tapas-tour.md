@@ -98,17 +98,11 @@ preciosGrupo:
 
 ## The itinerary
 
-Experience the true spirit of the Mediterranean with this private food tour in Almería, a journey created for international travelers passionate about local flavors, culinary heritage, and the relaxed lifestyle of southern Spain.
+In Almería tapas are part of daily life, and this private 3-hour route uses them to show you the historic centre. A guide who knows the local cooking goes with your group alone.
 
-Guided by a local gastronomy expert, you’ll stroll through the historic center of Almería, discovering vibrant markets, lively streets, and the city’s most beloved taverns. The experience includes three traditional tavern visits, where guests enjoy one tapa and one drink at each stop, immersing themselves in the authentic Andalusian way of tasting life — slowly, joyfully, and always by the sea.
+The walk passes through the Central Market, where produce from the Alboran Sea meets that of the market gardens, and through the streets of the centre. Along the way you stop at three traditional taverns. At each one you have a tapa and a drink, so the price includes 3 tapas and 3 drinks per person.
 
-The itinerary blends culture, history, and flavor, with tastings that highlight the best seafood from the Alboran Sea. Each stop offers freshly caught fish, artisanal preserves, and regional specialties that reflect the perfect harmony between traditional seafaring cuisine and modern Mediterranean innovation.
-
-You’ll also visit the Central Market of Almería, where the aromas of the ocean and local produce mingle in a feast for the senses, revealing the heart of the city’s gastronomy.
-
-Throughout the experience, you’ll discover how Almería transforms simple, honest ingredients into refined Mediterranean dishes, earning its place as one of southern Spain’s most exciting culinary destinations.
-
-This private Almería food tour is more than a tasting experience — it’s a cultural journey through the flavors, stories, and spirit of Andalusia. Perfect for food lovers seeking authenticity, connection, and a taste of the true Mediterranean lifestyle.
+What is served depends on each house, but seafood leads: fresh fish, shellfish and artisan preserves. Between stops the guide tells the story of the city and of the buildings you pass.
 
 ## How it works
 

@@ -98,11 +98,13 @@ preciosGrupo:
 
 ## El recorrido
 
-Musulmán y cristiana, europea y africana, marinera y montañosa, son solo algunos de los signos que definen el rico carácter de Almería. Veamos más de cerca este legado imborrable empezando por los lugares más importantes de la ciudad: la Plaza de la Constitución, mucho más que una plaza principal, escenario de los más importantes acontecimientos de la ciudad. la Alcazaba, la joya de la ciudad, y la Catedral, una obra formidable y única en su época.
+Almería ha sido musulmana y cristiana, y mira tanto al mar como a la sierra. Esta visita privada de 3 horas enlaza sus monumentos principales con un guía solo para tu grupo.
 
-Realizaremos una visita guiada privada por los principales monumentos de la ciudad, siendo la Alcazaba el monumento más importante desde donde podremos observar la inmensidad del mar y la ciudad desde sus torres.
+El paseo pasa por la plaza de la Constitución, escenario de buena parte de la historia local, y por la catedral. El centro de la visita es la Alcazaba, el monumento más importante de la ciudad, desde cuyas torres se ve Almería entera y el mar.
 
-Antes de terminar la visita, no podemos dejar de ver los famosos búnkeres de la Guerra Civil, los únicos de España y de los más grandes de Europa.
+Antes de terminar se baja a los refugios de la Guerra Civil, la red de galerías subterráneas que protegió a la población durante los bombardeos.
+
+Las entradas a la Alcazaba y a los refugios están incluidas.
 
 ## Cómo funciona
 

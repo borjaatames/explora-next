@@ -92,13 +92,13 @@ preciosGrupo:
 
 ## El recorrido
 
-Una alternativa ideal para aprovechar al máximo nuestro viaje por Andalucía es tener alojamiento en dos ciudades como Granada y Sevilla para poder visitar el inmenso territorio andaluz.
+Si tu viaje sigue de Granada a Sevilla, este traslado privado convierte el día de carretera en una visita a Córdoba, que queda de camino.
 
-Una oportunidad es visitar Córdoba de camino a Sevilla desde Granada. A primera hora de la mañana, nos dirigimos a Sevilla, pero haciendo una parada para visitar la ciudad de Córdoba. Capital del Califato, Córdoba es la ciudad judía, pero también musulmana y cristiana. Un legado patrimonial de los más importantes del mundo.
+Se sale de Granada a primera hora. En Córdoba te espera una visita guiada privada que empieza por la Mezquita-Catedral, Patrimonio de la Humanidad, y continúa a pie por la judería: la sinagoga, el zoco y las callejas y plazuelas del barrio. Las entradas a la Mezquita y a la sinagoga están incluidas.
 
-Una ciudad que es necesario visitar para ver el esplendor arquitectónico que ha perdurado hasta nuestros días. Al llegar, visitamos la mezquita de Córdoba, una de las más espectaculares del mundo, declarada Patrimonio de la Humanidad, que junto con el barrio judío y los patios de Córdoba, forman el triángulo del patrimonio de la UNESCO. Visitaremos la sinagoga, el zoco, el barrio judío y los callejones y plazas que se pierden entre calles sinuosas.
+Después de la visita hay una parada para almorzar (la comida no figura entre los servicios incluidos) y se retoma el camino hacia Sevilla. La llegada es por la tarde, directamente a tu hotel o apartamento.
 
-Después del almuerzo, continuamos con nuestro viaje a Sevilla, llegando por la tarde para poder registrarnos en el hotel o apartamento.
+En total son unas 9 horas, con el equipaje en el vehículo durante todo el día.
 
 ## Cómo funciona
 

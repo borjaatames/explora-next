@@ -93,17 +93,13 @@ preciosGrupo:
 
 ## El recorrido
 
-Disfruta de un traslado privado de Sevilla a Lisboa con una parada en la encantadora ciudad de Évora, una joya declarada Patrimonio de la Humanidad por la UNESCO. Este recorrido combina comodidad, cultura y la posibilidad de descubrir uno de los destinos más bellos del Alentejo portugués.
+Un traslado privado de Sevilla a Lisboa que aprovecha el camino para parar en Évora, la ciudad del Alentejo declarada Patrimonio de la Humanidad.
 
-Tras la recogida en tu hotel de Sevilla, viajarás en vehículo privado a través de paisajes rurales hasta llegar a Évora, donde realizarás una visita guiada privada por su centro histórico. Durante el recorrido conocerás la majestuosa Catedral de Évora, el Templo Romano de Diana y la sorprendente Capilla de los Huesos, tres lugares emblemáticos que reflejan la rica historia y diversidad cultural de la ciudad.
+El conductor te recoge en tu hotel de Sevilla. Al llegar a Évora te espera un guía privado para recorrer a pie el centro histórico, con tres paradas principales: la catedral, el templo romano y la Capilla de los Huesos.
 
-Después de la visita, disfrutarás de un almuerzo libre o concertado en el corazón de Évora, con tiempo para pasear entre sus calles empedradas y tiendas de artesanía local.
+Después de la visita tienes tiempo para comer en el centro, por libre o con una reserva concertada, y para pasear por las calles empedradas y las tiendas de artesanía. La comida no está incluida.
 
-Por la tarde, el viaje continúa hacia Lisboa, donde llegarás cómodamente a tu hotel tras un día lleno de historia, paisajes y experiencias únicas.
-
-Ideal para quienes buscan una ruta cultural entre España y Portugal, este tour privado une dos países en un solo viaje, con el encanto incomparable de Évora como punto intermedio.
-
-¿Deseas que te lo prepare también en inglés y formato Word como los anteriores?
+Por la tarde se continúa hasta Lisboa y el coche te deja en tu hotel. En total son unas 7 horas. Los peajes están incluidos y el equipaje viaja contigo todo el día.
 
 ## Cómo funciona
 

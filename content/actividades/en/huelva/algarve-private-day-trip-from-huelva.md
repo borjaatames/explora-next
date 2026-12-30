@@ -99,13 +99,13 @@ preciosGrupo:
 
 ## The itinerary
 
-The Algarve has a lot of Andalusia, its immense beaches, the open character of its people, and, of course, their taste for cuisine without artifice. Many sailors also set out from this coastline back in the 15th century in search of distant lands. Another similarity with the residents of Huelva and Extremadura.
+The Algarve is very close to the Huelva coast and resembles it: long beaches and simple cooking. This private 7-hour trip crosses it from west to east, with pickup at your accommodation on the Huelva coast.
 
-The route begins with the pick-up of clients at the hotel or apartment in the coastal area of Huelva. We move directly to Lagos. If there is something that differentiates Lagos from other cities in Portugal, it is the nature that surrounds it. The best example of this is the Ponta da Piedade, a place that will leave you speechless. It is a set of cliffs, caves and beaches bathed by an Atlantic Ocean of an intense turquoise color.
+The first destination is Lagos. You start at Ponta da Piedade, a stretch of cliffs, caves and coves above the Atlantic, and continue in town with the Governors' Castle, the walls and the Ponta da Bandeira fort.
 
-We continue in Lagos to visit the Governors Castle, the walls and the Ponta da Bandeira fort.From Lagos, we continue the route to Carvoeiro to enjoy a traditional lunch on the beach area. But before continuing the route after lunch, we visited the picturesque Alfanzina lighthouse.On the way back, we stop in Albufeira to visit the Sâo Sebastiâo church and the picturesque seaport with its colorful buildings.
+Lunch is in Carvoeiro, by the beach (it is not listed among the included services), followed by a visit to the Alfanzina lighthouse. On the way back you stop in Albufeira, to see the church of São Sebastião and the harbour with its coloured buildings, and in Faro, for its cathedral and time for a coffee.
 
-Our stop will be Faro, to discover the city's cathedral and enjoy a delicious Portuguese coffee before returning to the hotel or apartment.
+Private transport, guide and entrance tickets are included.
 
 ## How it works
 

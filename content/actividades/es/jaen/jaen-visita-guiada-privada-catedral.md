@@ -99,9 +99,13 @@ preciosGrupo:
 
 ## El recorrido
 
-Con una gran riqueza histórica nacida de la convivencia de tres culturas: la cristiana, la judía y la musulmana. Es un legado cultural transmitido a lo largo de los siglos por los diferentes pueblos que se han asentado en estas tierras: íberos, romanos, árabes, judíos y cristianos. Quienes paseen por su centro histórico contemplen la belleza única de sus calles, donde destaca el barrio «judío»; su excelente rosario de iglesias, algunas levantadas sobre antiguas mezquitas, exploraremos los tesoros que guarda Jaén, una ciudad rica en patrimonio histórico y cultural. Empezaremos por entrar en la Catedral de Jaén, la joya del renacimiento español.
+Por Jaén han pasado íberos, romanos, árabes, judíos y cristianos, y el casco histórico lo refleja: iglesias levantadas sobre antiguas mezquitas, una judería y barrios en cuesta. Esta visita privada de dos horas y media lo recorre a pie.
 
-Continuaremos por el barrio de San Juan hasta llegar a los baños árabes más grandes de España y al Palacio de Villardompardo. Visitaremos el barrio de la Magdalena, el barrio más antiguo de Jaén, donde nació la famosa leyenda del Lagarto de Jaén. Tendrás que esperar hasta el día del recorrido para descubrir esta curiosa historia. También visitaremos el Museo Ibérico, el único del mundo que existe junto al Museo de Bellas Artes.
+Se empieza entrando en la catedral, la gran obra del Renacimiento en la ciudad, con la entrada incluida. Desde allí se sigue por el barrio de San Juan hasta el palacio de Villardompardo, que guarda en su sótano los baños árabes.
+
+La ruta continúa por la Magdalena, el barrio más antiguo de Jaén, donde el guía cuenta la leyenda del Lagarto. También se pasa por el Museo Íbero y el Museo de Bellas Artes.
+
+Al ser privada, el guía ajusta el ritmo y las paradas a tu grupo.
 
 ## Cómo funciona
 

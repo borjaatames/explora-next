@@ -97,19 +97,11 @@ preciosGrupo:
 
 ## The itinerary
 
-Explore with us two of Andalusia's most monumental cities on a World Heritage route filled with Renaissance corners and cobblestone alleyways that will surprise you to see in the South.
+Úbeda and Baeza lie less than 10 kilometres apart and share a World Heritage listing. They surprise anyone expecting whitewashed villages: here it is all stone, Renaissance palaces and a Castilian look that is unusual in Andalusia.
 
-When you travel to Andalusia, that image of whitewashed villages, with brightly lit streets, seems to be the prototype every traveler hopes to find of an Andalusian town. A prototype of a town with white facades that shatters upon arriving in Úbeda and Baeza, before the astonished gaze of its visitors.
+You leave Jaén in a private vehicle with a guide. In Úbeda the visit centres on Plaza Vázquez de Molina, where the city's great buildings stand together: the Sacra Capilla del Salvador, designed by Diego de Siloé; the collegiate church of Santa María de los Reales Alcázares, where remains from the Bronze Age, a Roman temple and a mosque have been found; and, opposite, the Palacio de las Cadenas, now the town hall.
 
-Two emblematic cities in the province of Jaén, separated by just under 10 kilometers, but which together represent a journey back in time through two of Andalusia's most monumental cities that will undoubtedly surprise you.
-
-In Úbeda, we will visit Vázquez de Molina Square. A marvel.
-
-The square itself is a work of art. A simple 360-degree turn will take you through less than a minute to see why this city was declared a World Heritage Site.
-
-We'll visit the Sacred Chapel of the Savior, a masterpiece by Diego de Siloé, the result of which is a church worthy of the finest Italian Renaissance. Spectacular.
-
-The wonderful Collegiate Church of Santa María de los Reales Alcázares is one of the best examples of how the passage of time and the history of the city have changed its appearance. Within it, an ancient Roman temple honoring the goddess Diana, Bronze Age remains, and a Muslim mosque have been discovered. And right across from it, we find the popularly known Palacio de las Cadenas, now the city's town hall.
+Baeza rounds off the trip with its Renaissance old town. Monument tickets are included; lunch is not.
 
 ## How it works
 

@@ -92,41 +92,11 @@ precioPorGrupo: false
 
 ## El recorrido
 
-Disfruta de un recorrido gastronómico por el casco histórico de Oviedo con un guía local y un grupo reducido donde probarás los sabores más representativos de la cocina ovetense y asturiana.
+Tres horas a pie por el casco histórico de Oviedo, en grupo reducido y con guía local, parando a comer en cuatro restaurantes tradicionales. Las degustaciones suman una comida completa, con una copa de vino o sidra en cada parada.
 
-En este paseo único, visitarás cuatro restaurantes tradicionales de Oviedo donde degustarás platos típicos asturianos: desde la famosa sidra hasta la deliciosa croquetas, cachopo y fabada asturiana, mientras aprendes sobre la cultura culinaria de la ciudad.
+Entre un restaurante y otro se pasa por los sitios principales del Oviedo antiguo: el mercado del Fontán, la iglesia de San Isidoro, el Ayuntamiento, la plaza de Trascorrales, antigua lonja del pescado, la Casa de la Rúa, que es la más antigua de la ciudad, el Museo de Bellas Artes, la catedral y San Tirso el Real.
 
-Será un recorrido relajado que incluirá visita a los principales lugares de interés del casco antiguo de Oviedo, como son el mercado de Fontán (antiguo mercado de carnes), la iglesia de San Isidoro, el Ayuntamiento, la antigua lonja de pescado de Trascorrales, la Casa de la Rúa (la casa más antigua de Oviedo), el Museo de Bellas Artes de Asturias, la Catedral, San Tirso el Real entre otros.
-
-En definitiva, este tour a pie es una magnífica ocasión para conocer Oviedo y su gastronomía a la vez que disfrutas de una elada distendida y amena con un guía local en un grupo reducido.
-
-Ejemplo de menú
-
-Primera Parada.
-
-Selección de quesos locales con frutos secos y membrillo
-
-Selección de embutidos ibéricos, que incluye el famoso jamón
-
-servido con pan casero
-
-Vino y sidra
-
-Segunda Parada.
-
-Tortilla de bacalao y puerro
-
-Croquetas caseras de jamón y cangrejo
-
-Parrochas con mermelada
-
-Vino y sidra
-
-Tercera Parada.
-
-El mejor cachopo de la ciudad servido con patatas fritas
-
-Fabada asturiana con sus acompañamientos.
+Como ejemplo de lo que se sirve: quesos asturianos con frutos secos y membrillo, embutidos con pan casero, tortilla de bacalao y puerro, croquetas caseras, parrochas, cachopo con patatas y fabada. El menú puede cambiar según el día y los locales.
 
 ## Paradas
 

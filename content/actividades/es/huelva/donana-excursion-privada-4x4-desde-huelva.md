@@ -98,13 +98,13 @@ preciosGrupo:
 
 ## El recorrido
 
-El Parque Nacional de Doñana es uno de los espacios naturales más emblemáticos de Europa: un mosaico de ecosistemas —playas, dunas, marismas y bosques— que acogen una biodiversidad única. Este santuario natural, declarado Patrimonio de la Humanidad por la UNESCO, es punto de encuentro entre Europa y África, y refugio para miles de aves migratorias. Entre sus especies más valiosas destacan el águila imperial ibérica y el lince ibérico, dos joyas en peligro de extinción que encuentran aquí su hábitat.
+Doñana reúne playas, dunas, marismas y bosque en un mismo espacio protegido, Patrimonio de la Humanidad y parada de miles de aves migratorias. Es también territorio del lince ibérico y del águila imperial, aunque verlos depende de la suerte del día.
 
-A primera hora de la mañana, realizamos la recogida privada en vuestro hotel o apartamento, para dirigirnos hacia el centro de visitantes de Doñana, donde comienza nuestra visita guiada privada en vehículos 4x4. Durante el recorrido, de unas tres horas de duración, exploraremos los distintos ecosistemas del parque, descubriendo la riqueza de su flora y fauna y disfrutando de paisajes de belleza incomparable.
+La recogida es a primera hora en tu hotel o apartamento, en vehículo privado. Desde el centro de visitantes empieza el recorrido guiado en 4x4, de unas tres horas, por los distintos ecosistemas del parque.
 
-Al finalizar el recorrido, disfrutaremos de un almuerzo tradicional en la zona del Parque Natural, en un restaurante típico de estilo marismeño —antiguas cabañas de carboneros—, donde degustaremos la cocina local elaborada con productos del entorno.
+Al terminar se para a almorzar en un restaurante de estilo marismeño, en antiguas chozas de carboneros (la comida no figura entre los servicios incluidos). Por la tarde hay visita guiada a la aldea de El Rocío, con sus calles de arena y la ermita a la que llega cada año la romería.
 
-Tras el almuerzo, la experiencia continúa con la visita a la pintoresca aldea de El Rocío, epicentro de una de las peregrinaciones más famosas de España. Cada año, miles de devotos llegan hasta su ermita, entre marismas y caballos, creando una atmósfera única que forma parte esencial de la identidad andaluza.
+En total son unas 7 horas.
 
 ## Cómo funciona
 

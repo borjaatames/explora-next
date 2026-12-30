@@ -89,34 +89,13 @@ precioPorGrupo: false
 
 ## The itinerary
 
-HIGHLIGHTS
+A whole day tasting three Cantabrian products where they are made: anchovies, wine and sobao cakes. You travel by minivan, in groups of up to 8 people, with a local guide and pickup at your hotel.
 
-• Visit an anchovy factory and savor the famous Anchovy of Santoña
+Departure is at 9:00 for Santoña, the port known for its anchovies. You go inside Conservera Emilia, a traditional cannery, to see how they are prepared by hand, and then take a turn around the harbour, the promenade and the bay.
 
-• Visit a family-run wine cellar and enjoy a wine tasting
+The second stop is Bodegas Vidular, a family winery making white wines. You walk through the vineyard, hear how the wine is made and finish with a tasting served with a snack.
 
-• Learn about the history of the Sobao and visit a sobao maker in Selaya.
-
-• Enjoy a product tasting after each visit.
-
-• Discover the beautiful fishing town of Santoña and the peaceful Pasiego Valleys
-
-• Enjoy lunch in a local restaurant
-
-SUMMARY
-
-Flavors & Landscapes of Cantabria: Anchovies, Wine, and Pastries
-
-Embark on a full-day journey through Cantabria’s rich traditions, flavors, and stunning landscapes. From coastal fishing villages to vineyards and mountain valleys, this tour offers a perfect blend of gastronomy, culture, and breathtaking scenery.
-
-🦐 Stop 1: Santoña – The Heart of Cantabrian Anchovies
-
-We’ll depart at 9:00 a.m. for Santoña, one of Cantabria’s most important fishing villages, famous for its world-renowned anchovies. Our visit includes a behind-the-scenes tour of Conservas Emilia, a traditional anchovy factory where you’ll witness the intricate, handcrafted production process that makes these delicacies so special. Afterward, enjoy a short scenic drive around Santoña’s port, seafront promenade, and the beautiful bay.
-
-🍷 Stop 2: Bodegas Vidular – A Taste of Cantabria’s Finest Wines
-
-Next, we head to Bodegas Vidular or Bodegas Bahia de Santander, known for producing some of the region’s best white wines. Stroll through the vineyards, learn about the winemaking process, and conclude your visit with a tasting session, accompanied by a small snack.
-
+The third stop is in the Pas valleys: you visit a sobao bakery in Selaya and learn the story of this cake. There is a tasting after each visit.
 
 ## How it works
 

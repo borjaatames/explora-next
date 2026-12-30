@@ -87,11 +87,15 @@ precioPorGrupo: false
 
 ## El recorrido
 
-Saldremos de Santander temprano por la mañana para aprovechar al máximo este día, donde exploraremos las fascinantes ciudades de Bilbao y Castro Urdiales. Al llegar a Bilbao, realizaremos una visita guiada a pie de 2,5 horas por el encantador casco antiguo. Paseando por sus animadas calles, descubrirás joyas arquitectónicas como la catedral gótica de Santiago y la hermosa iglesia de San Nicolás. Continuando por el paseo del río Nervión llegaremos al Museo Guggenheim, un verdadero icono de la arquitectura contemporánea.
+Un día completo desde Santander con dos paradas muy distintas: una ciudad grande y una villa marinera.
 
-Después de la visita guiada, tendrá casi cuatro horas de tiempo libre en Bilbao para disfrutar de un almuerzo y explorar a su propio ritmo o realizar las actividades sugeridas, como visitar el Museo Guggenheim o dar un paseo en barco por el río Nerbión.
+Se sale temprano hacia Bilbao. Allí hay una visita guiada a pie de unas dos horas y media por el casco viejo, con la catedral gótica de Santiago y la iglesia de San Nicolás, que continúa por el paseo de la ría del Nervión hasta el Museo Guggenheim.
 
-Cuando nos reunamos después de este tiempo libre, nos dirigiremos hacia Castro Urdiales. Esta ciudad ofrece una impresionante mezcla de historia, cultura y belleza natural, con su encantador casco antiguo medieval y su impresionante iglesia gótica de Santa María. Te encantará su pintoresco puerto de la ciudad y su impresionante costa, que la convierten en un destino perfecto para los amantes de la playa y aquellos que aprecian las vistas panorámicas.
+Después tienes casi cuatro horas libres en Bilbao para comer y moverte a tu ritmo. Hay quien las dedica a entrar en el Guggenheim o a un paseo en barco por la ría; ninguna de las dos cosas está incluida.
+
+Por la tarde el grupo se reúne para ir a Castro Urdiales, ya en Cantabria, con su casco medieval, la iglesia gótica de Santa María y el puerto.
+
+Incluye guía y transporte en vehículo con aire acondicionado. Son unas 9 horas.
 
 ## Paradas
 

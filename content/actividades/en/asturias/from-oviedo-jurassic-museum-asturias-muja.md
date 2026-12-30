@@ -88,15 +88,13 @@ precioPorGrupo: false
 
 ## The itinerary
 
-Visit the Jurassic Museum of Asturias (MUJA), a majestic building rising above sea level, designed as a giant three-toed dinosaur footprint, offering one of the most comprehensive and educational exhibitions on dinosaurs.
+A four-and-a-half-hour outing from Oviedo to the dinosaur coast, with transport, a local guide and the museum ticket included.
 
-During the tour, you will enjoy breathtaking Asturian landscapes while the guide introduces you to the history of the Jurassic world in the region.
+The first stop is La Griega beach. After a short walk you reach the fossil dinosaur footprints preserved in the rock, with the Cantabrian Sea in front of you.
 
-The museum features dinosaur replicas, authentic fossils, and interactive exhibits, along with activities such as touching bone replicas and simulating excavations. You can also relax freely in the garden, playground, or museum shop.
+Next you visit the Jurassic Museum of Asturias (MUJA), a building above the sea with a floor plan shaped like a three-toed footprint. The guided visit covers the dinosaur replicas, the original fossils and the interactive rooms, where you can touch replica bones and simulate a dig.
 
-After this visit, we will go to take a walk to Playa La Griega to see real dinosaur fossil footprints while enjoying stunning views of the Cantabrian Sea.
-
-A unique experience you won’t want to miss!
+Afterwards there is free time at the museum, which has a garden, a play area and a shop, before returning to Oviedo. It works well with children.
 
 ## Stops
 

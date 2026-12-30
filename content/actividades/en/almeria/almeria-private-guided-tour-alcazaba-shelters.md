@@ -98,11 +98,13 @@ preciosGrupo:
 
 ## The itinerary
 
-Muslim and Christian, European and African, seafaring and mountainous, these are just some of the signs that define the rich character of Almería. Let's take a closer look at this indelible legacy starting with the most important landmarks of the historic centre: the Plaza de la Constitución, much more than a main square, the Alcazaba, the jewel of the city and the Cathedral, a formidable and unique work in its time.
+Almería has been Muslim and Christian, and looks both to the sea and to the mountains. This private 3-hour visit links its main monuments with a guide just for your group.
 
-We will make a private guided tour of the main monuments of the city, the Alcazaba being the most important monument from where we will be able to observe the immensity of the sea and the city from its towers.
+The walk passes through Plaza de la Constitución, the setting for much of the city's history, and the cathedral. The heart of the visit is the Alcazaba, the city's most important monument, whose towers give a view over all of Almería and the sea.
 
-Before finishing the visit, we cannot miss seeing the famous bunkers of the Civil War, the only ones in Spain and among the largest in Europe.
+Before finishing you go down into the Civil War shelters, the network of underground galleries that protected the population during the bombings.
+
+Tickets for the Alcazaba and the shelters are included.
 
 ## How it works
 

@@ -98,13 +98,11 @@ preciosGrupo:
 
 ## The itinerary
 
-Olive oil production has shaped the landscape of the province throughout history. The immense “olive forest” that populates the entire territory of Jaén is dotted with numerous buildings with a specific architecture, dedicated to the conversion of olives into oil.
+Jaén is the province with the most olive groves and the largest extra virgin olive oil output in the world, and oil mills are part of its landscape. This 3-hour outing takes you to one of them with a private transfer from your accommodation.
 
-These are the olive oil mills.Places, which can be visited today, show the mechanized process by which the fruit of the olive grove is converted into the healthiest juice of all, extra virgin olive oil. Although the industrial activity of the olive oil mills is directly related to the harvest period – in the last quarter of the year and the beginning of the next – there are numerous factories open to visitors at any time of the year.
+The visit starts in the grove, among the trees the olives come from. You then go into a century-old traditional mill to see the facilities and follow the process that turns the fruit into oil. The guided part lasts about two hours and ends with a tasting of several oils, with an explanation of their properties and their uses in cooking and cosmetics.
 
-Jaén has the largest olive groves on the planet and the largest production of extra virgin olive oil in the world... and it is the territory that receives the most awards and recognition for quality.Our activity begins by visiting part of the olive grove where the olives are grown. We visit the oil mill and the facilities where they participate in the process of making the "liquid gold". We will learn about the different oils and we will be able to enjoy an oil tasting to learn about all their properties and uses in the world of cooking and cosmetics. Their history, their benefits,...
-
-After the visit, which lasts approximately two hours, we return to the hotel or apartment.
+Milling coincides with the harvest, from the last quarter of the year into the start of the next. The rest of the year the mill can still be visited, although it is not in full operation.
 
 ## How it works
 

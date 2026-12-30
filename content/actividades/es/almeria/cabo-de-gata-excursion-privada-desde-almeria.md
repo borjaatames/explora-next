@@ -97,13 +97,11 @@ preciosGrupo:
 
 ## El recorrido
 
-El Parque Natural Cabo de Gata — Níjar es uno de los parques marítimo-terrestres de España en el que se incluye el mayor número de figuras de protección, ya que además de ser un Parque Natural también es Reserva de la Biosfera, Geoparque y Zona de Protección Especial para las Aves.
+El Parque Natural Cabo de Gata-Níjar es uno de los espacios más protegidos de la costa española: además de parque natural es Reserva de la Biosfera, Geoparque y Zona de Especial Protección para las Aves. Es un paisaje árido y volcánico que se reparte entre los municipios de Almería, Níjar y Carboneras.
 
-La gran cantidad de valores ecológicos han convertido a esta zona en uno de los ecosistemas más representativos de las zonas áridas del sureste de la península española. Constituye una de las franjas costeras con mayor personalidad de la costa mediterránea. La zona de protección afecta a los términos municipales de Almería, Níjar y Carboneras.
+Esta excursión privada de 7 horas lo recorre con guía y vehículo solo para tu grupo. La ruta pasa por la playa de Cabo de Gata y el arrecife de las Sirenas, y sigue hasta Los Escullos, donde la erosión ha modelado la roca en formas onduladas.
 
-Nuestro recorrido recorre los lugares más espectaculares, como la playa de Cabo de Gata, el Arrecife de las Sirenas, y continúa hacia Los Escullos, donde se encuentran sinuosas figuras talladas por el tiempo en roca caliza. Las Negras será nuestro lugar para disfrutar de una rica cocina marinera. Un precioso pueblo de pescadores que evoca los paisajes griegos de la costa mediterránea.
-
-Tras el almuerzo, de regreso iremos disfrutando de un paisaje único antes de regresar al hotel.
+Se come en Las Negras, un pueblo de pescadores, con un almuerzo tradicional de cocina marinera que está incluido. Después se regresa al hotel por las carreteras del parque.
 
 ## Cómo funciona
 

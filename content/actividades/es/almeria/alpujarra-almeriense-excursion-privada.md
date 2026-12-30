@@ -93,11 +93,11 @@ preciosGrupo:
 
 ## El recorrido
 
-Aunque la Alpujarra suele asociarse a Granada, lo cierto es que Almería también forma parte de esta mítica región. Situada en el extremo occidental de la provincia, con vistas al fértil valle del Andarax, que se extiende entre la Sierra de Gádor y Sierra Nevada, la Alpujarra de Almería forma un grupo homogéneo de 22 municipios, profundamente vinculados a la presencia histórica de las comunidades musulmanas en la región. El espectacular entorno montañoso, en muchos casos situado a más de 2.000 metros sobre el nivel del mar, contrasta extraordinariamente con la imagen asociada a Almería, basada, sobre todo, en desiertos interminables y vastos mares de plástico.
+La Alpujarra suele asociarse a Granada, pero una parte es almeriense: 22 municipios en el oeste de la provincia, sobre el valle del Andarax, entre la sierra de Gádor y Sierra Nevada. Es un paisaje de montaña, en algunos puntos por encima de los 2.000 metros, muy distinto de la Almería de desiertos e invernaderos.
 
-Nuestra ruta recorre algunas de las ciudades más importantes de la región. Visitaremos Laujar de Andarax, capital de la región donde el agua es la protagonista, y visitaremos el centro histórico en un paseo urbano para descubrir la singularidad de sus casas. Continuamos hacia Alhama de Almería. Esta ciudad tiene una historia fascinante, construida primero por los romanos y más tarde por los árabes. Así lo demuestra la gran cantidad de restos arqueológicos encontrados en la zona, como «La Puente», un viaducto romano excepcionalmente bien conservado.
+La excursión, de 7 horas con guía y vehículo privados, recorre tres pueblos. En Laujar de Andarax, capital de la comarca, se pasea por el casco histórico, donde el agua está muy presente. Alhama de Almería conserva huellas romanas y árabes, entre ellas «La Puente», un viaducto romano. La ruta acaba en Fondón, ante la casa palacio de los Godoya, de los siglos XVII y XVIII, encargada por una de las familias castellanas que repoblaron la zona tras la expulsión de los moriscos en 1571.
 
-Terminaremos en Fondón, famoso por albergar uno de los tesoros arquitectónicos más valiosos de la Alpujarra. Es la casa palacio de la familia Godoya, un suntuoso edificio construido entre los siglos XVII y XVIII, por encargo de una de las familias nobles castellanas que vinieron a repoblar la Alpujarra tras la expulsión de los moriscos en 1571.
+El almuerzo tradicional está incluido.
 
 ## Cómo funciona
 

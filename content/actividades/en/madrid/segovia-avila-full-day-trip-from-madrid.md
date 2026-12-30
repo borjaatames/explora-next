@@ -94,23 +94,13 @@ precioPorGrupo: false
 
 ## The itinerary
 
-Embark on a captivating adventure to explore two of Spain's most emblematic cities, brimming with history, culture, and beauty.
+Two Castilian cities in one day, by coach from Madrid and with an official bilingual guide in both.
 
-Segovia: A Step Back in Time
+Segovia comes first. The walk covers the historic centre, seeing from outside the Plaza Mayor, the Casa de los Picos, the church of San Martín and the Alcázar. Then there is free time for lunch on your own.
 
-Our journey begins with a comfortable bus ride to Segovia. Upon arrival, we'll embark on a walking tour of the historic center. Stroll along cobblestone streets, admiring iconic landmarks such as the Plaza Mayor, Casa de los Picos, San Martín Church, and the majestic Alcázar, a former fortified residence of Spanish royalty.
+In the afternoon the coach continues to Ávila. There the guide shows you, again from outside, Plaza del Mercado Chico, the Basilica of San Vicente, the Velada Palace, the cathedral and the medieval walls, more than 2 kilometres long.
 
-**Free Time for Lunch**: Savor the local cuisine with free time to indulge in Segovia's culinary delights. Don't miss the chance to try the famous Segovian suckling pig at a traditional restaurant.
-
-Ávila: The Walled City
-
-After lunch, we'll head to Ávila, the city of walls. Guided by our expert, we'll explore the historic center, marveling at the exteriors of Mercado Chico Square, San Vicente Basilica, Velada Palace, and Ávila Cathedral. The highlight is the impressive Ávila Wall, a perfectly preserved 2-kilometer-long medieval defensive structure offering breathtaking panoramic views.
-
-Return to Madrid: As our adventure concludes, we'll return to Madrid by bus, filled with unforgettable memories of our day trip.
-
-Optional Add-ons:
-
-**Gastronomic Lunch Menu**: Starter of large white beans, roasted suckling pig, "Tarta de ponche" (typical Segovian dessert), and a drink
+The basic rate includes neither tickets nor food. When booking you can add two options: entry to Segovia Cathedral and the walls of Ávila, and a lunch in Segovia of La Granja butter beans, roast suckling pig, Segovian ponche cake and a drink.
 
 ## Stops
 

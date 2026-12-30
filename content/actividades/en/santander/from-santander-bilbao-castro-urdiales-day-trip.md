@@ -86,11 +86,15 @@ precioPorGrupo: false
 
 ## The itinerary
 
-We will leave Santander early in the morning to make the most of this day, where we will explore the fascinating cities of Bilbao and Castro Urdiales. Upon arrival in Bilbao, you'll embark on a 1.5 hour walking guided tour through the charming Old Town. Strolling through its lively streets, you'll discover architectural gems such as the Gothic Cathedral of Santiago and the beautiful Church of San Nicolás. Continuing along the promenade of the Nervión River up to Guggenheim Museum—a true icon of contemporary architecture.
+A full day from Santander with two very different stops: a big city and a fishing town.
 
-After the guided tour, you will have nearly four hours of free time in Bilbao to enjoy lunch and explore at your own pace or doing suggested activities like visiting the Guggenheim Museum or taking a boat trip along the Nerbion River.
+You leave early for Bilbao. There you take a guided walk of about two and a half hours through the old town, with the Gothic Cathedral of Santiago and the church of San Nicolás, continuing along the Nervión riverside to the Guggenheim Museum.
 
-When we will meet again after the midday break, we will head towards Castro Urdiales. This city offers a stunning mix of history, culture, and natural beauty, with its charming medieval old town and impressive Gothic church, Santa María. The town's picturesque harbor and stunning coastline make it a perfect destination for beach lovers and those who appreciate scenic views.
+Then you have almost four hours free in Bilbao to have lunch and move at your own pace. Some people use them to go inside the Guggenheim or take a boat trip on the river; neither is included.
+
+In the afternoon the group meets again to go to Castro Urdiales, back in Cantabria, with its medieval old town, the Gothic church of Santa María and the harbour.
+
+A guide and transport in an air-conditioned vehicle are included. It lasts about 9 hours.
 
 ## Stops
 
