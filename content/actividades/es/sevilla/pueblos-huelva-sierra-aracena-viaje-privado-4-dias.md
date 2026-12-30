@@ -104,18 +104,27 @@ preciosGrupo:
 
 ## El recorrido
 
-La pizarra que conforma esta sierra le confiere un carácter montañoso, con pendientes suaves, donde se alternan grandes valles con pastos con picos coronados por densos bosques y barrancos estrechos, casi mágicos, por los que discurren los principales ejes fluviales: Ribera del Chanza, Múrtigas y Ribera de Huelva. En las altitudes más altas, donde la piedra caliza cobra protagonismo, aparecen las formas geológicas más singulares, como la Gruta de las Maravillas en Aracena, o los travertinos de Alájar y Zufre, vinculados a fuentes de agua. El granito también está presente, como en el batolito de Peñas de Aroche, que contiene las ricas vetas metálicas que han condicionado la intensa actividad minera de la región: Minas de Cala o el Coto Minero de Teuler.
+Cuatro días en la Sierra de Aracena, el rincón más verde y menos conocido de Andalucía, en el norte de Huelva: dehesas de encinas y alcornoques, castaños, pueblos de pizarra y cal, y el jamón de Jabugo. Con base en Aracena, el viaje combina la gruta de las Maravillas, los pueblos de la sierra y un día en las minas de Riotinto, con su paisaje rojo de aspecto marciano.
 
-Un viaje al interior de Andalucía en un recorrido por hermosos pueblos blancos donde la gastronomía es conocida en todo el mundo por sus jamones y salchichas. El viaje nos adentra en la cultura local y en la arquitectura montañesa característica del interior.
-
-Para obtener más información, lea el itinerario completo.
+Viajáis en 4x4 con guía-conductor, con visitas privadas, las entradas a la gruta y a Riotinto y hotel en Aracena.
 
 ## Día a día
 
-1. **SEVILLA - Llegada**
-2. **Cortegana - Almendra - Alajar**
-3. **Riotinto Mines - Aracena**
-4. **Aracena -Sevilla**
+1. **Día 1 · Sevilla – Aracena.** Traslado a Aracena y visita guiada a la gruta de las Maravillas. Tarde libre.
+2. **Día 2 · Cortegana, Almonaster y Alájar.** Cortegana y su castillo, cerca de la frontera con Portugal; Almonaster la Real; y Alájar, bajo la peña de Arias Montano.
+3. **Día 3 · Minas de Riotinto.** Entre dehesas hasta la cuenca minera, una de las explotaciones a cielo abierto más grandes de Europa, con más de 2.500 años de historia.
+4. **Día 4 · Regreso.** Traslado a la estación o el aeropuerto de Sevilla.
+
+## A quién se lo recomiendo
+
+- A quien busca la Andalucía de interior, fresca y sin multitudes.
+- A aficionados a la gastronomía: es tierra de ibérico, setas y castañas.
+- A quien viaja en otoño, cuando la sierra está en su mejor momento.
+
+## A quién no se lo recomiendo
+
+- A quien espera playa o grandes monumentos.
+- A personas con claustrofobia, por la gruta, aunque esa visita se puede omitir.
 
 ## Cómo funciona
 

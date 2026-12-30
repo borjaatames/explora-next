@@ -104,22 +104,29 @@ preciosGrupo:
 
 ## The itinerary
 
-In medieval times, the Jews were one of the most prosperous communities in Al Andalus. Their presence in Córdoba, Jaén, Seville and Lucena left an indelible mark on these cities as a heritage of their own history. Sebastián de la Obra, director of the Casa de Sefarad in Córdoba, explains that Andalusia has seen the greatest splendour of Judaism in Europe and claims the importance of the intangible heritage of historical memory, the appreciation of the vestiges of this era characterised by cultural coexistence.
+Six days through the Jewish quarters of Andalusia, from Seville to Granada, following the trace of the Jewish communities that lived here until 1492. The thread of the trip is the neighbourhoods, the synagogues and the names, such as Maimonides in Córdoba, but the route also includes the essentials of each city: Seville's Cathedral and Alcázar, and the Alhambra.
 
-The Jewish presence in Andalusia left us the Jewish quarters of Córdoba, Jaén and Seville as well as writers, poets and philosophers. A journey to discover the legacy of an intellectual and economic culture in a turbulent time.
-
-On this trip you will learn about the tangible and intangible aspects of a society and religion that influenced an entire era. A personalized trip, flexible and adapted to your preferences, where the days can be extended or reduced. For more information, read the itinerary or contact us.
-
-Hotels are included. This is a trip with guaranteed departure once the reservation is made.
+You travel with a driver-guide in a Mercedes V-Class, with private guided visits in each city, tickets included and four-star hotels with breakfast.
 
 ## Day by day
 
-1. **SEVILLE - Arrival**
-2. **Sevilla - Carmona - Cordoba**
-3. **Cordoba**
-4. **Cordoba - Lucena - Cordoba**
-5. **Cordoba - Jaen - Granada**
-6. **Granada**
+1. **Day 1 · Seville.** Transfer to the hotel and, in the afternoon, a visit to the Cathedral and the Royal Alcázar.
+2. **Day 2 · Seville – Carmona – Córdoba.** A stop in Carmona, with the Puerta de Sevilla and its fortress, and arrival in Córdoba.
+3. **Day 3 · Córdoba.** The Jewish quarter: the Synagogue, Plaza de Judá Leví, the Zoco and the Plazuela de Maimónides.
+4. **Day 4 · Lucena.** The "Pearl of Sepharad", a town with a Jewish majority in the Middle Ages.
+5. **Day 5 · Córdoba – Jaén – Granada.** The Jewish quarter of Jaén, around Calle Santa Cruz, with the menorah in Plaza de los Huérfanos, and arrival in Granada.
+6. **Day 6 · Granada.** A four-hour private visit to the Alhambra: Nasrid Palaces, Generalife, Alcazaba and Palace of Charles V. Lunch in the Albaicín.
+
+## Who I recommend it for
+
+- Travellers interested in Sephardic history and culture.
+- Anyone who wants to see Seville, Córdoba and Granada from a different angle.
+- Families tracing their roots or looking for a trip with substance.
+
+## Who I don't recommend it for
+
+- Anyone who only wants the great monuments: a classic circuit covers them in fewer days.
+- Anyone expecting many standing synagogues: very few remain, and much of the visit is memory and street plan.
 
 ## How it works
 

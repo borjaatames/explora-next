@@ -93,13 +93,29 @@ preciosGrupo:
 
 ## The itinerary
 
-The Monachil River, in its final stretch, before reaching the village, has dug over the years an impressive gorge in the majestic limestone rock that forms the last foothills of Sierra Nevada.
+Los Cahorros is the gorge the river Monachil has carved into the limestone of the last foothills of the Sierra Nevada, a few kilometres from Granada. It is the best-known hiking route in the province and has a touch of adventure: hanging bridges, caves and stretches so narrow you have to crouch or hold on to the handles fixed into the rock.
 
-Los Cahorros, as the gorge is called, is a very famous route in the province, which allows you to walk, at the bottom of it, along a tortuous route, with hanging bridges, caves and narrow passages sheltered by the imposing rock walls that look towards the sky.After being picked up from your hotel or apartment in Granada, we will go to the start of the route. We will start this route in Monachil village, ascending Trinidad Carreras street, walking along the river until we reach, after the first curve, the Fuente del Piojo, on a detour to our right, which will refresh our first steps.
+You go with a mountain guide just for your group, who picks you up at the hotel, sets the pace and interprets the surroundings along the way. The route is linear, about 7.5 km, and the whole trip takes five hours.
 
-The route is linear, about 7.5 km, crossing hanging bridges and gorges. Throughout the route, our mountain guide will be taking you around the surroundings, allowing you to stop for photos and enjoy the scenery.
+## Day by day
 
-At the end of the route, we return to Granada.
+1. **Pick-up in Granada.** At your hotel or apartment, and a short transfer to Monachil.
+2. **Monachil and the Fuente del Piojo.** The route leaves the village, climbs Calle Trinidad Carreras and follows the river to the spring, after the first bend.
+3. **Hanging bridges.** The longest spans the whole ravine and is crossed a few people at a time.
+4. **The gorge.** The narrowest stretch, between vertical walls, with passages under the rock beside the water.
+5. **Return to Granada.** Back to the starting point and transfer to your accommodation.
+
+## Who I recommend it for
+
+- Anyone spending several days in Granada who wants a morning of nature without going far.
+- Families with children used to walking: they enjoy the bridges and the narrow passages.
+- Anyone who prefers a guide and transport to finding the trailhead on their own.
+
+## Who I don't recommend it for
+
+- People with a fear of heights or claustrophobia: some bridges sway and some passages are very tight.
+- Anyone with reduced mobility or back or knee problems: you have to crouch and scramble a little.
+- Independent hikers with a car: the route is signposted and free.
 
 ## How it works
 

@@ -102,20 +102,27 @@ preciosGrupo:
 
 ## The itinerary
 
-One of the most beautiful regions of Andalusia where time seems to stand still. Architecture, Tradition and Gastronomy are the protagonists of this immersive trip
+Four days in the white villages of Cádiz based at the Parador of Arcos de la Frontera, perched over the gorge of the Guadalete. From there you set out each day in a different direction: north, the Sierra de Grazalema, the rainiest area in Spain; south, Vejer and Medina Sidonia, close to the sea. Sleeping in the same place throughout means no packing and free evenings in Arcos.
 
-The white villages of Cadiz cover a large area in the province of Cadiz, its white villages contrast with the green of the countryside and the mountains, its centuries-old architecture seems stopped in time.
-
-A 4-day trip to discover in depth the essence of Andalusia. Gastronomy and its traditions are among the oldest.
-
-The trip is designed visiting the main places, it is adaptable and flexible, allowing you to add more days. Read the itinerary to see everything that is visited and included.
+You travel with a driver-guide in a Mercedes V-Class, with private guided visits in each village, arrival and departure transfers and the Parador with breakfast.
 
 ## Day by day
 
-1. **Sevilla - Arcos De La Frontera**
-1. **Ubrique - Zahara De La Sierra - Grazalema**
-3. **Vejer - Medina Sidonia**
-4. **Olvera - Sevilla**
+1. **Day 1 · Seville – Arcos de la Frontera.** Direct transfer from Seville. In the afternoon, a walk through Arcos: the Mayorazgo palace, Plaza del Cabildo with its viewpoint and the basilica of Santa María.
+2. **Day 2 · Ubrique, Zahara and Grazalema.** The natural park: Ubrique and its Leather Museum, Zahara de la Sierra below its castle, and Grazalema.
+3. **Day 3 · Vejer and Medina Sidonia.** The old town of Vejer, with the Jewish quarter, the Arco de las Monjas and the Cobijada viewpoint, and Medina Sidonia.
+4. **Day 4 · Olvera – Seville.** A last stop in Olvera, with a guided walk, and return to Seville airport or station.
+
+## Who I recommend it for
+
+- Anyone who wants to know rural Andalusia without driving mountain roads.
+- Couples who care about where they stay: the Parador has the best position in Arcos.
+- Lovers of photography and local food.
+
+## Who I don't recommend it for
+
+- Anyone who has difficulty walking: all the villages are cobbled slopes.
+- Anyone who gets carsick on mountain roads.
 
 ## How it works
 

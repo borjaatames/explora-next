@@ -98,20 +98,25 @@ preciosGrupo:
 
 ## El recorrido
 
-Descubra la auténtica belleza de Andalucía en un inolvidable viaje privado de dos días
+Dos días y una noche desde Sevilla para ver seis pueblos blancos sin las prisas de la excursión de un día. El primero se sube por la sierra de Cádiz hasta Ronda, donde se duerme; el segundo se vuelve por Ubrique y Arcos de la Frontera. Dormir en Ronda es lo que marca la diferencia: se ve el Puente Nuevo al atardecer y a primera hora, cuando ya se han ido los autocares.
 
-Escápate de la ciudad y descubre la magia de la Andalucía rural en este exclusivo Tour privado de 2 días por los Pueblos Blancos y Ronda desde Sevilla. Un viaje a través de espectaculares paisajes montañosos, encantadores pueblos blancos, patrimonio medieval y tradiciones locales únicas, diseñado para los viajeros que desean experimentar la auténtica esencia del sur de España.
-
-Acompañado por su conductor privado, viaje por la hermosa campiña de la provincia de Cádiz y explore algunos de los destinos más pintorescos de Andalucía. Disfrute de la libertad de una experiencia privada, con tiempo para descubrir cada pueblo, admirar sus paisajes y sumergirse en su historia y tradiciones.
-
-Su viaje comienza con una salida desde Sevilla hacia Olvera, un magnífico pueblo blanco dominado por su castillo medieval y la impresionante iglesia de Nuestra Señora de la Encarnación. Rodeado de interminables olivares, Olvera ofrece algunos de los paisajes más hermosos de la campiña gaditana.
-
-Continúe a Zahara de la Sierra, uno de los pueblos más espectaculares de Andalucía. Enclavado en el Parque Natural de la Sierra de Grazalema, este encantador destino tiene vistas a un impresionante embalse de color turquesa. Descubra sus pintorescas calles, sus tradicionales casas encaladas y sus impresionantes miradores, con los restos de su castillo morisco que se alzan con orgullo sobre el pueblo.
+Viajáis en una furgoneta Clase V con guía privado en cada pueblo, y hay una degustación de quesos de la sierra. Comprobad al reservar las condiciones del hotel de Ronda.
 
 ## Día a día
 
-1. **Seville - Olvera - Zahara de la Sierra - Setenil - Ronda**
-2. **Ubrique - Arcos de la Frontera - Sevilla**
+1. **Día 1 · Sevilla – Olvera – Zahara – Setenil – Ronda.** Olvera, coronado por su castillo; Zahara de la Sierra, sobre el embalse; Setenil de las Bodegas, con las casas bajo la roca; y llegada a Ronda.
+2. **Día 2 · Ronda – Ubrique – Arcos – Sevilla.** Ubrique, el pueblo de los talleres de piel, y Arcos de la Frontera, al borde de su peña, antes de regresar a Sevilla.
+
+## A quién se lo recomiendo
+
+- A quien tiene dos días libres en Sevilla y quiere la sierra con calma.
+- A parejas: la noche en Ronda es la parte más especial del viaje.
+- A quien quiere fotografiar los pueblos sin gente, a primera y última hora.
+
+## A quién no se lo recomiendo
+
+- A quien solo dispone de un día: existe la excursión de ida y vuelta a Ronda.
+- A quien se marea en carreteras de curvas: son muchas entre pueblo y pueblo.
 
 ## Cómo funciona
 

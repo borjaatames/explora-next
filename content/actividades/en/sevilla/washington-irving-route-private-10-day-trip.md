@@ -103,32 +103,33 @@ preciosGrupo:
 
 ## The itinerary
 
-The Washington Irving Route is configured as a vital link between the two traditional Andalusia: the Baja and the Alta. Seville and Granada, two essential cities in our Spanish-Muslim history.
+Ten days from Seville to Granada along the route taken in 1829 by Washington Irving, the American writer and diplomat who later told the story of the journey and his stay in the Alhambra in Tales of the Alhambra. The route avoids the motorway and follows the mid-sized towns of the countryside and the old Nasrid frontier: Carmona, Écija, Osuna, Antequera, Archidona, Loja and Montefrío. It is the slowest and most complete way to link the two capitals.
 
-This Route is revived through the old roads that this endearing and tireless seeker of stories once traveled, physically and visually, in 1829. Washington Irving, American traveler, romantic writer and diplomat, fascinated by the exoticism of the Andalusian civilization, projected the image of Andalusia in Europe in the XIX, with his work “Cuentos de la Alhambra”. An exceptional and totally private trip. Endorsed by the Fundación El Legado Andalusí.
-
-A trip designed for travelers who wish to delve into the most authentic historical and Muslim legacy of southern Spain.
-
-It can be done starting from Malaga or Granada, but we recommend taking this itinerary, which is the original one created by the American writer.
-
-A private trip, in a comfortable vehicle, boutique hotels and where it can be adapted for groups of international students and scientific groups.
-
-Read the details of the itinerary to see what you visit each day.
-
-This trip is certified by the Legado Andalusí Foundation.
+You travel in a Mercedes V-Class with private guided visits in each town and all the tickets in the itinerary, including the Nasrid Palaces. You are given a copy of Irving's book.
 
 ## Day by day
 
-1. **SEVILLE - Transfer in**
-2. **SEVILLE - Monumental tour**
-3. **Seville - Alcala De Guadaira -Seville**
-4. **Carmona - Marchena - Carmona**
-5. **Carmona - Ecija - Osuna - Antequera**
-6. **Anteqeura**
-7. **Antequera - Archidona - Loja**
-8. **Loja - Montefrio - Illora - Granada**
-9. **Granada**
-10. **GRANADA - Transfer out**
+1. **Day 1 · Seville.** Transfer to the hotel and free afternoon.
+2. **Day 2 · Seville.** Monumental visit, starting with the Royal Alcázar.
+3. **Day 3 · Alcalá de Guadaíra.** Irving's first stage: the castle of "Alcalá of the bakers", which for centuries supplied Seville with bread and water.
+4. **Day 4 · Carmona and Marchena.** The Alcázar of the Puerta de Sevilla and the old Jewish quarter of Carmona, and Marchena.
+5. **Day 5 · Écija – Osuna – Antequera.** Écija, the city of towers, with the Benamejí palace; Osuna; and arrival in Antequera.
+6. **Day 6 · Antequera.** The Alcazaba and the Arch of the Giants.
+7. **Day 7 · Archidona – Loja.** The Peña de los Enamorados, whose legend Irving recorded, and the octagonal Plaza Ochavada in Archidona.
+8. **Day 8 · Montefrío – Íllora – Granada.** The castle and the Iglesia de la Villa in Montefrío, on the old frontier of the Nasrid kingdom, and arrival in Granada.
+9. **Day 9 · Granada.** The Alhambra, where Irving stayed: Alcazaba, Nasrid Palaces and Palace of Charles V.
+10. **Day 10 · Granada.** Cathedral, Royal Chapel, Corral del Carbón and Alcaicería. Departure transfer in the afternoon.
+
+## Who I recommend it for
+
+- Readers of Irving and lovers of literary journeys.
+- Anyone with time who wants the Andalusia that lies between the capitals.
+- Repeat visitors who already know Seville, Córdoba and Granada.
+
+## Who I don't recommend it for
+
+- Anyone with a week or less: there are shorter circuits that cover the essentials.
+- Anyone who prefers few stops: you change accommodation several times.
 
 ## How it works
 

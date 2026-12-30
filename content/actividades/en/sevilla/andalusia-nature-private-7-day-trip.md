@@ -106,21 +106,30 @@ preciosGrupo:
 
 ## The itinerary
 
-Enjoy a private trip getting to know the essential and authentic aspects of Andalusia. A trip adaptable to your preferences and flexible. Since 2009 we are the leader in personalized and private trips in Andalusia. Recognized with TheAwards for Best Private Experience Provider 2018.
+A week in the natural areas of western Andalusia, from the Huelva hills to the gorges of Málaga, avoiding the big cities except to arrive and leave. The trip links four very different landscapes: the oak pastures of the Sierra de Aracena, the marshes of Doñana, the white villages of the Cádiz mountains and the Caminito del Rey.
 
-The natural spaces of Andalusia are among the most important in southern Europe, with an immense extension. We have prepared an itinerary where the main places of interest in terms of landscape, nature and local culture will be visited. A trip for lovers of nature, local heritage, photography and where you will get to know in more depth an ancient region with one of the most important natural and historical heritages.
-
-This trip lasts 7 days, but can be extended or shortened depending on your availability of days of stay. Hotels are included. If you need more information, read the itinerary or contact us.
+It is private and adaptable, in a Mercedes or SUV, with four-star hotels with breakfast and tickets to Doñana, the Gruta de las Maravillas and the Caminito del Rey included.
 
 ## Day by day
 
-1. **SEVILLE - Arrrival**
-2. **Aracena - Villamanrique De La Condesa**
-3. **Doñana National Park - Villamanrique De La Condesa**
-4. **Villmanrique De La Condesa - White Villages - Ronda**
-5. **Ronda- Benaojan - Malaga**
-6. **Malaga - Caminito Del Rey - Malaga**
-7. **Malaga**
+1. **Day 1 · Seville – Aracena.** Arrival in Seville and transfer to Aracena, in the Huelva hills.
+2. **Day 2 · Sierra de Aracena.** Almonaster la Real, with its 10th-century rural mosque, the Peña de Arias Montano and the village of Alájar. Transfer to Villamanrique de la Condesa.
+3. **Day 3 · Doñana.** From the Acebrón palace, a tour of about four hours through the national park. Lunch in El Rocío, facing the marsh.
+4. **Day 4 · White villages – Ronda.** Arcos de la Frontera and other mountain villages on the way to Ronda.
+5. **Day 5 · Ronda – Benaoján – Málaga.** The Cueva del Gato, where a spring emerges beside the road, and on to Málaga.
+6. **Day 6 · Caminito del Rey.** The walkways of the Gaitanes gorge, as a private activity.
+7. **Day 7 · Departure.** Transfer to Málaga airport or station.
+
+## Who I recommend it for
+
+- Travellers who prefer landscape and walking to museums and cathedrals.
+- Anyone who has already done the classic Seville–Córdoba–Granada circuit.
+- Birdwatchers: Doñana is the great wetland of southern Europe.
+
+## Who I don't recommend it for
+
+- Anyone who has never been to Andalusia and wants to see its monuments.
+- People with a fear of heights or reduced mobility: the Caminito del Rey and several visits involve walking.
 
 ## How it works
 

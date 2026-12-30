@@ -93,13 +93,29 @@ preciosGrupo:
 
 ## El recorrido
 
-El río Monachil, en su tramo final, antes de llegar al pueblo, ha excavado a lo largo de los años un impresionante desfiladero en la majestuosa roca caliza que forma las últimas estribaciones de Sierra Nevada.
+Los Cahorros es el desfiladero que el río Monachil ha excavado en la caliza de las últimas estribaciones de Sierra Nevada, a pocos kilómetros de Granada. Es la ruta de senderismo más conocida de la provincia y tiene un punto de aventura: puentes colgantes, cuevas y tramos tan estrechos que hay que pasar agachado o agarrado a las asas clavadas en la roca.
 
-Los Cahorros, como se llama al desfiladero, es una ruta muy famosa en la provincia que permite caminar, al fondo de la misma, por una ruta sinuosa, con puentes colgantes, cuevas y pasadizos estrechos protegidos por las imponentes paredes de roca que miran hacia el cielo. Tras la recogida en su hotel o apartamento en Granada, nos dirigiremos al inicio de la ruta. Empezaremos esta ruta en el pueblo de Monachil, ascendiendo por la calle Trinidad Carreras, recorriendo el río hasta llegar, tras la primera curva, a la Fuente del Piojo, que refrescará nuestros primeros pasos.
+Vais con un guía de montaña solo para vuestro grupo, que recoge en el hotel, marca el ritmo e interpreta el entorno por el camino. La ruta es lineal, de unos 7,5 km, y la excursión completa dura cinco horas.
 
-La ruta es lineal, de unos 7,5 km, cruzando puentes colgantes y desfiladeros. A lo largo de la ruta, nuestro guía de montaña realizará la interpretación del entorno, lo que le permitirá detenerse para tomar fotos y disfrutar del paisaje.
+## Día a día
 
-Al final de la ruta, regresamos a Granada.
+1. **Recogida en Granada.** En vuestro hotel o apartamento, y traslado corto hasta Monachil.
+2. **Monachil y la Fuente del Piojo.** La ruta sale del pueblo, sube por la calle Trinidad Carreras y sigue el río hasta la fuente, tras la primera curva.
+3. **Puentes colgantes.** El más largo cruza el barranco entero y se pasa de pocas personas en pocas.
+4. **El desfiladero.** El tramo más estrecho, entre paredes verticales, con pasos bajo la roca junto al agua.
+5. **Regreso a Granada.** Vuelta al punto de partida y traslado al alojamiento.
+
+## A quién se lo recomiendo
+
+- A quien pasa varios días en Granada y quiere una mañana de naturaleza sin alejarse.
+- A familias con hijos acostumbrados a caminar: los puentes y los pasos estrechos les divierten.
+- A quien prefiere ir con guía y transporte en lugar de buscar el inicio de la ruta por su cuenta.
+
+## A quién no se lo recomiendo
+
+- A personas con vértigo o claustrofobia: hay puentes que se mueven y pasos muy angostos.
+- A quien tiene movilidad reducida o problemas de espalda o rodilla: hay que agacharse y trepar un poco.
+- A senderistas autónomos con coche: la ruta está señalizada y es gratuita.
 
 ## Cómo funciona
 

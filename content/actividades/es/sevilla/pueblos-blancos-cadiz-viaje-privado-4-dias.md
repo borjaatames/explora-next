@@ -102,20 +102,27 @@ preciosGrupo:
 
 ## El recorrido
 
-Una de las regiones más hermosas de Andalucía donde el tiempo parece haberse detenido. La arquitectura, la tradición y la gastronomía son los protagonistas de este viaje inmersivo
+Cuatro días por los pueblos blancos de Cádiz con base en el Parador de Arcos de la Frontera, asomado al tajo del Guadalete. Desde allí se sale cada día en una dirección: al norte, la sierra de Grazalema, la zona más lluviosa de España; al sur, Vejer y Medina Sidonia, ya cerca del mar. Dormir siempre en el mismo sitio evita hacer maletas y deja las tardes libres en Arcos.
 
-Los pueblos blancos de Cádiz cubren una gran área de la provincia de Cádiz, sus pueblos blancos contrastan con el verde del campo y las montañas, su arquitectura centenaria parece detenida en el tiempo.
-
-Un viaje de 4 días para descubrir en profundidad la esencia de Andalucía. La gastronomía y sus tradiciones se encuentran entre las más antiguas.
-
-El viaje está diseñado para visitar los principales lugares, es adaptable y flexible, lo que le permite agregar más días. Lea el itinerario para ver todo lo que se visita e incluye.
+Viajáis con guía-conductor en un Mercedes Clase V, con visitas guiadas privadas en cada pueblo, traslados de llegada y salida y el Parador con desayuno.
 
 ## Día a día
 
-1. **Sevilla - Arcos De La Frontera**
-1. **Ubrique - Zahara De La Sierra - Grazalema**
-3. **Vejer - Medina Sidonia**
-4. **Olvera - Sevilla**
+1. **Día 1 · Sevilla – Arcos de la Frontera.** Traslado directo desde Sevilla. Por la tarde, paseo por Arcos: el palacio del Mayorazgo, la plaza del Cabildo con su mirador y la basílica de Santa María.
+2. **Día 2 · Ubrique, Zahara y Grazalema.** El parque natural: Ubrique y su museo de la Piel, Zahara de la Sierra bajo su castillo y Grazalema.
+3. **Día 3 · Vejer y Medina Sidonia.** El casco antiguo de Vejer, con la judería, el arco de las Monjas y el mirador de la Cobijada, y Medina Sidonia.
+4. **Día 4 · Olvera – Sevilla.** Última parada en Olvera, con paseo guiado, y regreso al aeropuerto o la estación de Sevilla.
+
+## A quién se lo recomiendo
+
+- A quien quiere conocer la Andalucía rural sin conducir por carreteras de sierra.
+- A parejas que valoran el alojamiento: el Parador ocupa el mejor emplazamiento de Arcos.
+- A aficionados a la fotografía y a la gastronomía local.
+
+## A quién no se lo recomiendo
+
+- A quien tiene dificultades para caminar: todos los pueblos son cuestas empedradas.
+- A quien se marea en carreteras de montaña.
 
 ## Cómo funciona
 

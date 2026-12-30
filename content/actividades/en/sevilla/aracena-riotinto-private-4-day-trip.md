@@ -104,18 +104,27 @@ preciosGrupo:
 
 ## The itinerary
 
-The slate that makes up this mountain range gives it a hilly character, with gentle slopes, where large valleys with pastures alternate with peaks crowned by dense forests and narrow, almost magical ravines, through which the main river axes run: Ribera del Chanza, Múrtigas and Ribera de Huelva. At the highest altitudes, where limestone takes center stage, the most unique geological forms appear, such as the Gruta de las Maravillas in Aracena, or the travertines of Alájar and Zufre, linked to water sources. Granite is also present, as in the Peñas de Aroche batholith, which contains the rich metal veins that have conditioned the intense mining activity in the region: Minas de Cala or the Coto Minero de Teuler.
+Four days in the Sierra de Aracena, the greenest and least-known corner of Andalusia, in the north of Huelva: pastures of holm and cork oak, chestnut woods, villages of slate and whitewash, and Jabugo ham. Based in Aracena, the trip combines the Gruta de las Maravillas cave, the mountain villages and a day at the Riotinto mines, with their red, Mars-like landscape.
 
-A trip to the interior of Andalusia on a tour of beautiful whitewashed villages where the gastronomy is known worldwide for its hams and sausages. The trip takes us into the local culture and a mountain architecture characteristic of the interior.
-
-For more information read the complete itinerary..
+You travel by 4x4 with a driver-guide, with private visits, tickets to the cave and to Riotinto, and a hotel in Aracena.
 
 ## Day by day
 
-1. **SEVILLE - Arrival**
-2. **Cortegana - Almonaster - Alajar**
-3. **Riotinto Mines - Aracena**
-4. **Aracena -Sevilla**
+1. **Day 1 · Seville – Aracena.** Transfer to Aracena and a guided visit to the Gruta de las Maravillas. Free afternoon.
+2. **Day 2 · Cortegana, Almonaster and Alájar.** Cortegana and its castle, near the Portuguese border; Almonaster la Real; and Alájar, below the Peña de Arias Montano.
+3. **Day 3 · Riotinto mines.** Through oak pastures to the mining basin, one of the largest open-cast workings in Europe, with more than 2,500 years of history.
+4. **Day 4 · Return.** Transfer to Seville station or airport.
+
+## Who I recommend it for
+
+- Anyone looking for inland Andalusia, cool and uncrowded.
+- Food lovers: this is the land of Ibérico ham, wild mushrooms and chestnuts.
+- Anyone travelling in autumn, when the hills are at their best.
+
+## Who I don't recommend it for
+
+- Anyone expecting beach or great monuments.
+- People with claustrophobia, because of the cave, although that visit can be skipped.
 
 ## How it works
 

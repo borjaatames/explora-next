@@ -103,32 +103,33 @@ preciosGrupo:
 
 ## El recorrido
 
-La Ruta Washington Irvingse configura como un enlace vital entre las dos Andalucía tradicionales: la Baja y la Alta. Sevilla y Granada, dos ciudades imprescindibles en nuestra historia hispano-musulmana.
+Diez días de Sevilla a Granada por el camino que hizo en 1829 Washington Irving, el escritor y diplomático estadounidense que después contaría el viaje y su estancia en la Alhambra en los Cuentos de la Alhambra. La ruta no va por la autovía, sino por las ciudades medias de la campiña y la antigua frontera nazarí: Carmona, Écija, Osuna, Antequera, Archidona, Loja y Montefrío. Es la forma más lenta y más completa de unir las dos capitales.
 
-Esta Ruta se revive a través de los antiguos caminos que recorrió, física y visualmente, este entrañable e incansable buscador de historias en 1829. Washington Irving, viajero, escritor romántico y diplomático estadounidense, fascinado por el exotismo de la civilización andaluza, proyectó la imagen de Andalucía en la Europa del siglo XIX, con su obra «Cuentos de la Alhambra». Una obra excepcional yviaje totalmente privado. Endorsed by the Fundación El Legado Andalusí.
-
-Un viaje diseñado para viajeros que desean adentrarse en el legado histórico y musulmán más auténtico del sur de España.
-
-Se puede hacer partiendo de Málaga o Granada, pero recomendamos tomar este itinerario, que es el original creado por el escritor estadounidense.
-
-Un viaje privado, en un vehículo cómodo, hoteles boutique y donde se puede adaptar para grupos de estudiantes internacionales y grupos científicos.
-
-Lea los detalles del itinerario para ver lo que visita cada día.
-
-Este viaje está certificado por la Fundación Legado Andalusí.
+Viajáis en un Mercedes Clase V con visitas guiadas privadas en cada ciudad y todas las entradas del itinerario, incluidos los Palacios Nazaríes. Se entrega un ejemplar del libro de Irving.
 
 ## Día a día
 
-1. **SEVILLA - Traslado**
-2. **SEVILLA - Visita monumental**
-3. **Sevilla - Alcala De Guadaira -Sevilla**
-4. **Carmona - Marchena - Carmona**
-5. **Carmona - Écija - Osuna - Antequera**
-6. **Anteqeura**
-7. **Antequera - Archidona - Loja**
-8. **Tienda - Montefrio - Illora - Granada**
-9. **Granada**
-10. **GRANADA - Traslado de salida**
+1. **Día 1 · Sevilla.** Traslado al hotel y tarde libre.
+2. **Día 2 · Sevilla.** Visita monumental, empezando por el Real Alcázar.
+3. **Día 3 · Alcalá de Guadaíra.** Primera etapa de Irving: el castillo de la «Alcalá de los Panaderos», que durante siglos abasteció de pan y agua a Sevilla.
+4. **Día 4 · Carmona y Marchena.** El Alcázar de la Puerta de Sevilla y la antigua judería de Carmona, y Marchena.
+5. **Día 5 · Écija – Osuna – Antequera.** Écija, la ciudad de las torres, con el palacio de Benamejí; Osuna; y llegada a Antequera.
+6. **Día 6 · Antequera.** La Alcazaba y el arco de los Gigantes.
+7. **Día 7 · Archidona – Loja.** La Peña de los Enamorados, cuya leyenda recogió Irving, y la plaza Ochavada de Archidona.
+8. **Día 8 · Montefrío – Íllora – Granada.** El castillo y la iglesia de la Villa de Montefrío, en la antigua frontera del reino nazarí, y entrada en Granada.
+9. **Día 9 · Granada.** La Alhambra, donde Irving se alojó: Alcazaba, Palacios Nazaríes y palacio de Carlos V.
+10. **Día 10 · Granada.** Catedral, Capilla Real, Corral del Carbón y Alcaicería. Traslado de salida por la tarde.
+
+## A quién se lo recomiendo
+
+- A lectores de Irving y a aficionados a los viajes literarios.
+- A quien dispone de tiempo y quiere la Andalucía que queda entre las capitales.
+- A viajeros repetidores que ya conocen Sevilla, Córdoba y Granada.
+
+## A quién no se lo recomiendo
+
+- A quien tiene una semana o menos: hay circuitos más cortos que cubren lo esencial.
+- A quien prefiere pocas paradas: se cambia de alojamiento varias veces.
 
 ## Cómo funciona
 

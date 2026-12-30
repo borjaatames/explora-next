@@ -86,9 +86,9 @@ preciosGrupo:
 
 ## The itinerary
 
-Descubre Madrid en un recorrido privado en tuk-tuk eléctrico con guía local y combina sus calles con una visita al Planetario de Madrid.
+A private ride in an electric tuk-tuk through historic Madrid that ends under the dome of the Planetarium: two short plans back to back, with no walking in between.
 
-Durante el paseo conocerás lugares emblemáticos como el Palacio Real, la Catedral de la Almudena, La Latina y Madrid Río, con historias y curiosidades de la ciudad. La experiencia continúa con una proyección inmersiva en el Planetario para explorar estrellas, planetas y galaxias.
+The guide drives and talks you through the city as you pass the Royal Palace and the Almudena Cathedral, head down through La Latina and follow the Madrid Río park. At the Planetarium an immersive show awaits in the dome, with stars, planets and galaxies.
 
 This is a plan mainly for families: the tuk-tuk is open, goes slowly and children enjoy it, and the Planetarium, in Tierno Galván park, provides an indoor finish. The price is per vehicle, the same for two as for four people. In an hour and a half you do not go into any monument: the Royal Palace and the Almudena are seen from outside.
 

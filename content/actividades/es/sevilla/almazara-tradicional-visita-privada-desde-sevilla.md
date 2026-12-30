@@ -94,13 +94,27 @@ preciosGrupo:
 
 ## El recorrido
 
-entre suaves colinas cubiertas de olivos centenarios, se esconde una de las experiencias más auténticas de Andalucía: la visita privada a una almazara tradicional. Esta jornada ofrece al viajero internacional la oportunidad de descubrir los secretos del aceite de oliva virgen extra, el gran tesoro gastronómico del sur de España, en un entorno natural de gran belleza.
+Media jornada desde Sevilla para entender de dónde sale el aceite de oliva virgen extra. Un vehículo privado os lleva entre olivares hasta una almazara tradicional, donde quienes la trabajan enseñan el proceso completo: la recepción de la aceituna, la molienda, el prensado y la bodega. La visita termina con una cata guiada en la que se aprende a distinguir un aceite suave y frutado de uno intenso y picante, y a reconocer los defectos.
 
-El recorrido comienza con la recogida privada en el hotel y el traslado por carretera a través de los paisajes rurales andaluces, donde el color plateado de los olivos se funde con el azul del cielo y el blanco de los pueblos encalados. A la llegada, los visitantes son recibidos por los expertos de la almazara, guardianes de una tradición transmitida durante generaciones.
+Un dato práctico: la aceituna se recoge entre octubre y enero. En esos meses la almazara está en plena actividad y se ve la maquinaria funcionando; el resto del año la visita es la misma, pero con las máquinas paradas.
 
-Durante la visita guiada, se recorren las diferentes áreas de la almazara, desde la recepción de la aceituna hasta el proceso de molturación y prensado. En cada paso se explica con detalle cómo se obtiene el preciado oro líquido, combinando las técnicas artesanales con la innovación de los métodos actuales. La experiencia permite comprender la importancia cultural y económica del aceite en la vida andaluza, así como su profundo vínculo con la tierra.
+## Día a día
 
-Tras conocer el proceso de elaboración, llega el momento más esperado: la cata de aceites de oliva virgen extra. En una atmósfera tranquila y rural, los visitantes aprenden a distinguir los matices de aroma, textura y sabor que diferencian a cada variedad. Desde los aceites más suaves y frutados hasta los intensos y picantes, cada degustación es una invitación a descubrir la esencia pura del Mediterráneo.
+1. **Recogida en Sevilla.** En vuestro hotel, y traslado por la campiña sevillana.
+2. **Visita a la almazara.** Recorrido por las zonas de trabajo, con la explicación de cómo se combinan las técnicas tradicionales y las actuales.
+3. **Cata de aceites.** Degustación de varios aceites de oliva virgen extra, con pan, para comparar variedades.
+4. **Regreso a Sevilla.** Traslado de vuelta al hotel.
+
+## A quién se lo recomiendo
+
+- A aficionados a la cocina que quieren aprender a elegir un buen aceite.
+- A quien ya ha visto los monumentos de Sevilla y busca una mañana distinta, en el campo.
+- A grupos de cuatro a seis: el precio casi no cambia respecto a dos personas.
+
+## A quién no se lo recomiendo
+
+- A quien espera una experiencia larga con comida: son tres horas y media con cata, sin almuerzo.
+- A parejas con presupuesto ajustado: el precio por grupo es alto para dos.
 
 ## Cómo funciona
 

@@ -83,11 +83,11 @@ precioPorGrupo: false
 
 ## El recorrido
 
-Descubre los vinos y las tapas de Madrid en una ruta privada a pie de dos horas con sommelier. Incluye tres vinos, un vermú, tapas tradicionales y contemporáneas y explicaciones sobre vinos, gastronomía e historia de los barrios visitados.
+Dos horas a pie por cuatro bares de Madrid con un sumiller solo para vuestro grupo. En total se prueban tres vinos y un vermú, cada uno con su tapa, unas de recetario clásico y otras más actuales, mientras el sumiller explica qué hay en la copa y cuenta la historia del barrio.
 
-Elige la ruta Chueca, con inicio y final junto al Metro de Chueca, o Alcalá–Huertas, que comienza en Plaza de la Independencia, 4 y termina en Huertas. Cada ruta visita cuatro establecimientos.
+Hay dos rutas a elegir. La de Chueca empieza y acaba junto a la boca de metro del barrio; la de Alcalá–Huertas sale del número 4 de la plaza de la Independencia, frente a la Puerta de Alcalá, y termina en la calle Huertas.
 
-Solo mayores de 18 años. Grupo privado de 4 a 8 participantes. No incluye bebidas ni tapas adicionales.
+Es solo para mayores de 18 años y lo que se pida fuera de lo previsto se paga aparte.
 
 La diferencia con una ruta de tapas al uso es quién la guía: un sumiller, que explica qué se bebe y por qué acompaña a cada tapa. Las dos rutas tienen carácter distinto: Chueca es más de barras modernas y vermuterías; Alcalá–Huertas cruza el Barrio de las Letras, con tabernas de más solera. Se reserva para un grupo de cuatro a ocho personas.
 

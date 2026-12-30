@@ -92,7 +92,7 @@ preciosGrupo:
 
 ## The itinerary
 
-Combina un recorrido privado por Madrid en tuk-tuk con una velada de flamenco en Las Tablas, en la Plaza de España. Primero disfrutarás de una hora de recorrido en tuk-tuk por el centro de Madrid. Durante el paseo, tu guía compartirá historias y anécdotas sobre los lugares que veas. Al terminar el recorrido, te dejaremos en el tablao Las Tablas, en Plaza de España, 9. Allí continúa la experiencia con un espectáculo de flamenco que reúne cante, guitarra y baile. El recorrido en tuk-tuk es privado para tu reserva. La cena no está incluida.
+An evening in two parts. The first is an hour in a private tuk-tuk around central Madrid, with a guide who drives and tells stories about what you are seeing. The second starts where the ride ends: at the door of Las Tablas, the tablao at number 9 Plaza de España, for a show of singing, guitar and dance.
 
 These are two plans back to back: first an hour of private tuk-tuk around the centre and then the show at Las Tablas, a flamenco venue on Plaza de España, with singing, guitar and dance. The tuk-tuk drops you at the door. Dinner is not included; at the venue you can order separately or eat afterwards nearby. The price is calculated per person (€90 for two, €180 for four).
 

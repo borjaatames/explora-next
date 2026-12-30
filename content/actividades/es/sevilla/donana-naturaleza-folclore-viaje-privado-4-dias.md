@@ -102,22 +102,27 @@ preciosGrupo:
 
 ## El recorrido
 
-Doñana es un complejo mosaico de paisajes que se extienden para formar un horizonte plano y limpio, un paraíso para las aves en el humedal más importante de todo el continente europeo.
+Cuatro días con base en la aldea de El Rocío, al borde de la marisma, para conocer Doñana por dentro y la romería que le da fama. Doñana, entre Huelva, Sevilla y Cádiz, es el mayor humedal de Europa: dunas móviles, pinares, lagunas y marisma, con cientos de miles de aves en invernada y en paso. Aquí se recorre en 4x4 con guía, que es la única forma de entrar en la zona protegida.
 
-A caballo entre las provincias de Huelva, Sevilla y Cádiz, Doñana es hoy un laberinto de tierra y agua que forma pantanos, lagunas y canales, reservas y pinares, vetas y bancos, dunas, playas y acantilados, ¡un paisaje espectacular!
-
-Entre los variados paisajes que también forman Doñana, destacan el sistema de dunas en movimiento que discurre entre Matalascañas y la desembocadura del Guadalquivir, más de 25 kilómetros de playa virgen y arena blanca; la duna fósil de Asperillo, de más de 30 metros de altura; o, ya en la playa, el acantilado del Asperillo, un espectacular acantilado formado por areniscas entre naranjas y ocres debido a las aguas ricas en óxido de hierro que lo atraviesan los llamados pequeños arroyos en la pared.
-
-Una escapada perfecta para descubrir el espacio natural más grande de Europa. Un viaje para adentrarse en la naturaleza y la cultura local.
-
-Las actividades se llevan a cabo de forma privada en un cómodo vehículo 4x4. El alojamiento ofrecido es una verdadera belleza y un remanso de paz, con una decoración integrada para disfrutar y desconectarse de la ciudad.
+El alojamiento es el hotel La Malvasía, de cuatro estrellas, con desayuno, y las excursiones salen cada día del propio hotel.
 
 ## Día a día
 
-1. **SEVILLA - Llegada**
-2. **Parque Nacional De Doñana**
-3. **Palacio De Acebron Y Acebuche**
-4. **El Rocio - Sevilla**
+1. **Día 1 · Sevilla – El Rocío.** Traslado desde Sevilla, comida en el hotel y, por la tarde, museo de la romería en Villamanrique de la Condesa.
+2. **Día 2 · Parque Nacional de Doñana.** A primera hora, recorrido de unas cuatro horas en 4x4 por dunas, marisma, vera y sabinar. Comida en una casa de hermandad de El Rocío.
+3. **Día 3 · Acebrón y El Acebuche.** El palacio del Acebrón, con la exposición sobre la vida tradicional en Doñana, y el centro de visitantes de El Acebuche.
+4. **Día 4 · Regreso.** Traslado a la estación del AVE o al aeropuerto de Sevilla.
+
+## A quién se lo recomiendo
+
+- A aficionados a la naturaleza y a la observación de aves.
+- A quien quiere unos días tranquilos en un lugar distinto, con calles de arena y caballos.
+- A fotógrafos: el amanecer en la marisma es el mejor momento.
+
+## A quién no se lo recomiendo
+
+- A quien viaja en pleno verano: la marisma se seca y el calor aprieta; otoño, invierno y primavera son mejores.
+- A quien busca ciudades y monumentos: aquí el plan es campo.
 
 ## Cómo funciona
 

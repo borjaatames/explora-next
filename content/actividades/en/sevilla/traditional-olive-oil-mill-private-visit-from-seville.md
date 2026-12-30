@@ -94,15 +94,27 @@ preciosGrupo:
 
 ## The itinerary
 
-Surrounded by rolling hills and ancient olive groves, lies one of the most authentic experiences in Andalusia: a private visit to a traditional olive oil mill. This exclusive journey invites international travelers to discover the secrets of extra virgin olive oil, the golden treasure of southern Spain, in a stunning natural setting.
+Half a day from Seville to understand where extra virgin olive oil comes from. A private vehicle takes you through olive groves to a traditional mill, where the people who run it show the whole process: receiving the olives, milling, pressing and the cellar. The visit ends with a guided tasting in which you learn to tell a mild, fruity oil from an intense, peppery one, and to recognise defects.
 
-Your day begins with a private pick-up from your hotel and a scenic drive through the Andalusian countryside, where the silvery green of the olive trees blends with the deep blue sky and the whitewashed villages that dot the hillsides. Upon arrival, you’ll be welcomed by the local experts who keep alive a craft that has been passed down through generations.
+A practical point: olives are harvested between October and January. In those months the mill is in full swing and you see the machinery running; the rest of the year the visit is the same, but with the machines stopped.
 
-During the guided tour of the olive oil mill, you’ll explore every stage of production — from the arrival of the olives to their milling and pressing. Each step reveals the delicate balance between traditional methods and modern innovation, showcasing the deep cultural and historical importance of olive oil in Andalusian life.
+## Day by day
 
-The highlight of the visit is the extra virgin olive oil tasting, where guests learn how to recognize the nuances of aroma, texture, and flavor that distinguish each variety. From smooth and fruity to intense and peppery, each tasting becomes a sensory journey through the essence of the Mediterranean.
+1. **Pick-up in Seville.** At your hotel, and the drive through the Seville countryside.
+2. **Mill visit.** A tour of the working areas, with an explanation of how traditional and modern techniques are combined.
+3. **Oil tasting.** A tasting of several extra virgin olive oils, with bread, to compare varieties.
+4. **Return to Seville.** Transfer back to the hotel.
 
-Afterward, a peaceful walk through the olive groves allows visitors to connect with nature and appreciate the beauty of this timeless landscape. The air carries the scent of the countryside, and the rhythm of rural life unfolds gently among the olive trees.
+## Who I recommend it for
+
+- Keen cooks who want to learn how to choose a good oil.
+- Anyone who has already seen Seville's monuments and wants a different morning, in the countryside.
+- Groups of four to six: the price barely changes compared with two people.
+
+## Who I don't recommend it for
+
+- Anyone expecting a long experience with a meal: it is three and a half hours with a tasting, no lunch.
+- Couples on a tight budget: the group price is high for two.
 
 ## How it works
 

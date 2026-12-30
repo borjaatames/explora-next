@@ -100,20 +100,25 @@ preciosGrupo:
 
 ## The itinerary
 
-Discover the authentic beauty of Andalusia on an unforgettable two-day private journey
+Two days and a night from Seville to see six white villages without the rush of a day trip. On the first you climb through the Cádiz mountains to Ronda, where you sleep; on the second you return via Ubrique and Arcos de la Frontera. Sleeping in Ronda makes the difference: you see the Puente Nuevo at dusk and first thing in the morning, once the coaches have gone.
 
-Escape the city and discover the magic of rural Andalusia on this exclusive 2-day private tour of the White Villages (Pueblos Blancos) and Ronda from Seville. A journey through spectacular mountain landscapes, charming whitewashed villages, medieval heritage and unique local traditions, designed for travelers who want to experience the authentic essence of southern Spain.
-
-Accompanied by your private driver, travel through the beautiful countryside of Cádiz province, exploring some of the most picturesque destinations in Andalusia. Enjoy the freedom of a private experience, with time to discover each village, admire its landscapes and immerse yourself in its history and traditions.
-
-Your journey begins with a departure from Seville towards Olvera, a magnificent white village dominated by its medieval castle and the impressive Church of Nuestra Señora de la Encarnación. Surrounded by endless olive groves, Olvera offers some of the most beautiful landscapes in the Cádiz countryside.
-
-Continue to Zahara de la Sierra, one of the most spectacular villages in Andalusia. Nestled within the Sierra de Grazalema Natural Park, this charming destination overlooks a stunning turquoise reservoir. Discover its picturesque streets, traditional whitewashed houses and breathtaking viewpoints, with the remains of its Moorish castle standing proudly above the village.
+You travel in a V-Class van with a private guide in each village, and there is a tasting of mountain cheeses. Check the Ronda hotel arrangements when booking.
 
 ## Day by day
 
-1. **Seville - Olvera - Zahara de la Sierra - Setenil - Ronda**
-2. **Ubrique - Arcos de la Frontera - Sevilla**
+1. **Day 1 · Seville – Olvera – Zahara – Setenil – Ronda.** Olvera, crowned by its castle; Zahara de la Sierra, above the reservoir; Setenil de las Bodegas, with its houses under the rock; and arrival in Ronda.
+2. **Day 2 · Ronda – Ubrique – Arcos – Seville.** Ubrique, the town of leather workshops, and Arcos de la Frontera, on the edge of its cliff, before returning to Seville.
+
+## Who I recommend it for
+
+- Anyone with two free days in Seville who wants the mountains at a calm pace.
+- Couples: the night in Ronda is the most special part of the trip.
+- Anyone who wants to photograph the villages without crowds, early and late.
+
+## Who I don't recommend it for
+
+- Anyone with only one day: there is a return day trip to Ronda.
+- Anyone who gets carsick on winding roads: there are many between villages.
 
 ## How it works
 

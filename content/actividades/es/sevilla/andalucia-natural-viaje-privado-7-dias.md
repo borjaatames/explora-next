@@ -106,21 +106,30 @@ preciosGrupo:
 
 ## El recorrido
 
-Disfrute de un viaje privado para conocer los aspectos esenciales y auténticos de Andalucía. Un viaje flexible y adaptable a tus preferencias. Desde 2009 somos líderes en viajes personalizados y privados en Andalucía. Reconocidos con los premios al mejor proveedor de experiencias privadas de 2018.
+Una semana por los espacios naturales de Andalucía occidental, de la sierra de Huelva a los desfiladeros de Málaga, sin pasar por las grandes ciudades salvo para llegar y salir. El viaje enlaza cuatro paisajes muy distintos: las dehesas de la Sierra de Aracena, las marismas de Doñana, los pueblos blancos de la sierra de Cádiz y el Caminito del Rey.
 
-Los espacios naturales de Andalucía se encuentran entre los más importantes del sur de Europa, con una extensión inmensa. Hemos preparado un itinerario en el que se visitarán los principales lugares de interés en términos de paisaje, naturaleza y cultura local. Un viaje para los amantes de la naturaleza, el patrimonio local, la fotografía y en el que conocerás con más profundidad una región antigua con uno de los patrimonios naturales e históricos más importantes.
-
-Este viaje dura 7 días, pero puede ampliarse o acortarse según la disponibilidad de días de estancia. Los hoteles están incluidos. Si necesita más información, lea el itinerario o póngase en contacto con nosotros.
+Es privado y adaptable, en Mercedes o SUV, con hoteles de cuatro estrellas con desayuno y las entradas a Doñana, a la Gruta de las Maravillas y al Caminito del Rey incluidas.
 
 ## Día a día
 
-1. **SEVILLA - Llegada**
-2. **Aracena - Villamanrique De La Condesa**
-3. **Doñana National Park - Villamanrique De La Condesa**
-4. **Villmanrique De La Condesa - White Villages - Ronda**
-5. **Ronda- Benaojan - Malaga**
-6. **Malaga - Caminito Del Rey - Malaga**
-7. **Malaga**
+1. **Día 1 · Sevilla – Aracena.** Llegada a Sevilla y traslado a Aracena, en la sierra de Huelva.
+2. **Día 2 · Sierra de Aracena.** Almonaster la Real, con su mezquita rural del siglo X, la Peña de Arias Montano y el pueblo de Alájar. Traslado a Villamanrique de la Condesa.
+3. **Día 3 · Doñana.** Desde el palacio del Acebrón, recorrido de unas cuatro horas por el parque nacional. Comida en El Rocío, frente a la marisma.
+4. **Día 4 · Pueblos blancos – Ronda.** Arcos de la Frontera y otros pueblos de la sierra de camino a Ronda.
+5. **Día 5 · Ronda – Benaoján – Málaga.** La cueva del Gato, de la que brota un manantial junto a la carretera, y continuación a Málaga.
+6. **Día 6 · Caminito del Rey.** Las pasarelas del desfiladero de los Gaitanes, en actividad privada.
+7. **Día 7 · Salida.** Traslado al aeropuerto o la estación de Málaga.
+
+## A quién se lo recomiendo
+
+- A viajeros que prefieren paisaje y caminar a museos y catedrales.
+- A quien ya ha hecho el circuito clásico Sevilla–Córdoba–Granada.
+- A aficionados a las aves: Doñana es el gran humedal del sur de Europa.
+
+## A quién no se lo recomiendo
+
+- A quien no ha estado nunca en Andalucía y quiere ver sus monumentos.
+- A personas con vértigo o movilidad reducida: el Caminito del Rey y varias visitas exigen caminar.
 
 ## Cómo funciona
 

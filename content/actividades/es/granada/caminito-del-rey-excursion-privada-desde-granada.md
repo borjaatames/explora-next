@@ -92,15 +92,29 @@ preciosGrupo:
 
 ## El recorrido
 
-La Alhambra, la Giralda, la mezquita de Córdoba,... Todos ellos grandes monumentos de la Humanidad. Inigualable e irrepetible en toda su belleza artística y arquitectónica. Pero llega el año 2015...
+El Caminito del Rey reabrió en 2015 y desde entonces es la excursión de naturaleza más pedida de Andalucía: tres kilómetros de pasarelas de un metro de ancho ancladas a las paredes del desfiladero de los Gaitanes, a unos cien metros sobre el río Guadalhorce. Desde Granada queda a algo menos de dos horas de carretera, y esta versión privada resuelve lo más incómodo: el transporte, las entradas, que se agotan con semanas de antelación, y un guía de naturaleza solo para vuestro grupo.
 
-Ese año, Andalucía muestra al mundo un lugar que no tiene nada que ver con la monumentalidad del Al-Andalus, ni con el barroco de la imaginería andaluza. Un recurso turístico excepcional, un espacio natural único (con el permiso de Doñana, Cabo de Gata o Sierra Nevada. Por poner algunos ejemplos), debido a la combinación de elementos como la industria, la naturaleza y la cultura, ese año, el llamado Caminito del Rey reabrió sus puertas tras su reacondicionamiento.
+La ruta empieza en Ardales y termina en El Chorro, en Álora, siempre en ese sentido. Se camina unas tres horas. Si os viene mejor, al terminar el vehículo puede dejaros en Málaga o en Sevilla en lugar de volver a Granada: hay que pedirlo al reservar.
 
-El Caminito del Rey es una zona de senderos construida en las paredes del desfiladero de los Gaitanes. Es un sendero adosado al mencionado desfiladero con una longitud de unos 3 kilómetros que tiene tramos largos y un ancho de solo 1 metro. Comienza en el municipio de Ardales, atraviesa Antequera y termina en El Chorro (Álora).
+## Día a día
 
-Este sendero cuelga de las paredes verticales del desfiladero y se encuentra a una distancia promedio de 100 metros sobre el río. Nuestro viaje comienza con la salida de Granada hacia Ardales para llegar al punto de partida de la ruta de senderismo, una ruta guiada por un profesional del Medio Ambiente y donde, a través de senderos y desfiladeros, descubriremos diferentes ecosistemas.
+1. **Recogida en Granada.** En vuestro hotel o apartamento, con salida temprana hacia Ardales.
+2. **Acceso norte (Ardales).** Tramo a pie hasta el control de entrada, donde se entrega el casco obligatorio.
+3. **Pasarelas y desfiladero.** El guía explica la geología, la fauna y la historia de la obra hidroeléctrica mientras se recorren las pasarelas y el valle del Hoyo entre los dos cañones.
+4. **Puente colgante y El Chorro.** El último tramo cruza la garganta por el puente colgante y baja hasta El Chorro.
+5. **Comida y regreso.** Parada para comer en la zona, con cocina tradicional, y vuelta a Granada.
 
-La ruta dura aproximadamente 3 horas. Al final, almorzamos en la zona del Caminito del Rey para disfrutar de la cocina tradicional. Después del almuerzo, traslado de regreso a Granada, Málaga o Sevilla (existe esa opción, consúltenos).
+## A quién se lo recomiendo
+
+- A quien se aloja en Granada y no quiere renunciar al Caminito por no tener coche ni entradas.
+- A grupos de cuatro a seis: el precio apenas sube respecto a dos personas.
+- A quien valora ir con un guía que explica el paisaje, no solo acompaña.
+
+## A quién no se lo recomiendo
+
+- A personas con vértigo fuerte: buena parte del recorrido va colgada sobre el vacío.
+- A familias con menores de 8 años: no se les permite el acceso.
+- A parejas con presupuesto ajustado: hay excursiones en grupo mucho más baratas, sobre todo desde Málaga.
 
 ## Cómo funciona
 

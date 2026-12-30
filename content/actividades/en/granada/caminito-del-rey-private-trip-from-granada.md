@@ -92,15 +92,29 @@ preciosGrupo:
 
 ## The itinerary
 
-The Alhambra, the Giralda, the Mosque of Córdoba... All of them great monuments of humanity. Unparalleled and unrepeatable in all their artistic and architectural beauty. But then comes 2015...
+The Caminito del Rey reopened in 2015 and has since been the most requested nature trip in Andalusia: three kilometres of walkways one metre wide, fixed to the walls of the Gaitanes gorge about a hundred metres above the river Guadalhorce. From Granada it is a little under two hours by road, and this private version takes care of the awkward parts: the transport, the tickets, which sell out weeks ahead, and a nature guide just for your group.
 
-That year, Andalusia shows the world a place that has nothing to do with the monumentality of Al-Andalus, nor with the Baroque of Andalusian imagery. An exceptional tourist resource, a unique natural space (with the permission of Doñana, Cabo de Gata, and Sierra Nevada, to name a few), due to the combination of elements such as industry, nature, and culture, that year, the so-called Caminito del Rey reopened after being refurbished.
+The route starts in Ardales and ends at El Chorro, in Álora, always in that direction. You walk for about three hours. If it suits you better, at the end the vehicle can drop you in Málaga or Seville instead of returning to Granada: this has to be requested when booking.
 
-The Caminito del Rey is a trail area built into the walls of the Gaitanes Gorge. It is a path attached to the aforementioned gorge, approximately 3 kilometers long, with long stretches and a width of only 1 meter. It begins in the municipality of Ardales, passes through Antequera, and ends in El Chorro (Álora).
+## Day by day
 
-This trail hangs from the vertical walls of the gorge and is located at an average height of 100 meters above the river. Our trip begins with a departure from Granada to Ardales to reach the starting point of the hiking route, a route guided by an environmental professional. Through trails and gorges, we will discover different ecosystems.
+1. **Pick-up in Granada.** At your hotel or apartment, with an early start towards Ardales.
+2. **North access (Ardales).** A stretch on foot to the entry control, where the compulsory helmet is handed out.
+3. **Walkways and gorge.** The guide explains the geology, the wildlife and the history of the hydroelectric works as you walk the boardwalks and the Hoyo valley between the two canyons.
+4. **Hanging bridge and El Chorro.** The last stretch crosses the gorge on the hanging bridge and descends to El Chorro.
+5. **Lunch and return.** A stop for lunch in the area, with traditional cooking, and the drive back to Granada.
 
-The route lasts approximately 3 hours. At the end, we will have lunch in the Caminito del Rey area to enjoy traditional cuisine. After lunch, transfer back to Granada, Malaga, or Seville (this option is available; please contact us).
+## Who I recommend it for
+
+- Anyone staying in Granada who does not want to miss the Caminito for lack of a car or tickets.
+- Groups of four to six: the price barely rises compared with two people.
+- Anyone who values a guide who explains the landscape rather than just accompanying.
+
+## Who I don't recommend it for
+
+- People with a strong fear of heights: much of the route hangs over the drop.
+- Families with children under 8: they are not allowed in.
+- Couples on a tight budget: there are much cheaper group trips, especially from Málaga.
 
 ## How it works
 

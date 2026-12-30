@@ -95,9 +95,28 @@ preciosGrupo:
 
 ## The itinerary
 
-The tour begins with pick-up at your hotel or apartment in Malaga at the scheduled time to begin this excursion to Gibraltar. During the journey you will enjoy magnificent views of the Costa del Sol coastOnce in the Línea de la Concepción we will proceed to cross the border of Spain with the Rock of Gibraltar. It is very important that you have the necessary documentation to enter Gibraltar if you do not belong to the European Union.
+Gibraltar is a little under two hours from Málaga along the Costa del Sol motorway. The vehicle drops you in La Línea de la Concepción, you cross the border and on the other side a local guide is waiting to take you around the inside of the Rock: the tunnels and the cliff road, Europa Point and St Michael's Cave, with tickets included.
 
-After arriving at the car park, our companion will be waiting for you at the border to begin the tour inside the rock.We will take a panoramic tour of Gibraltar. After going through tunnels and small cliffs above the sea, we will approach the southernmost point of Europe, to make a stop at the Punta de Europa viewpoints, from which you can see magnificent panoramic views of the Strait of Gibraltar, from which you can see Africa and Europe. We will continue and access the Cave of San Miguel, where legend has it that they believed that the caves themselves were the Gates to Hell, an entrance to the underworld.
+The most important thing is documents: bring a valid passport or ID card, and if you are not a European Union citizen check beforehand whether you need a visa to enter Gibraltar and to return to Spain.
+
+## Day by day
+
+1. **Pick-up in Málaga.** At your hotel or apartment, and the drive along the coast to La Línea.
+2. **Border.** Crossing on foot or by vehicle, depending on the day, and meeting the Gibraltar guide.
+3. **Europa Point.** The southern tip of the Rock, with the lighthouse and the view of the Strait: on clear days you can make out the coast of Africa.
+4. **St Michael's Cave.** A large cave of stalactites in the upper part of the Rock, which legend held to be a gateway to the underworld. Gibraltar's monkeys live in this area.
+5. **Return to Málaga.** Back to La Línea and transfer to your accommodation.
+
+## Who I recommend it for
+
+- Anyone staying in Málaga or on the Costa del Sol who wants to see Gibraltar without driving or queuing to park at the border.
+- Groups of four to six, who split the price of the vehicle.
+
+## Who I don't recommend it for
+
+- Anyone unsure about their documents: without the right passport or visa you do not cross.
+- Anyone who wants a day of shopping on Main Street: the six hours include almost four on the road.
+- Couples on a tight budget: there are coach trips from the Costa del Sol for far less.
 
 ## How it works
 

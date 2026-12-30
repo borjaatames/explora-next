@@ -104,20 +104,29 @@ preciosGrupo:
 
 ## The itinerary
 
-The strategic location of Andalusia in the Western Mediterranean led the Phoenicians to establish port cities for commercial exchange, as well as leaving an integrating cultural legacy.
+Six days in southern Andalusia on the trail of the Phoenicians, who almost three thousand years ago founded the first trading ports of the Peninsula here: Malaka, Ispal and Gadir, today's Málaga, Seville and Cádiz. It is a trip of archaeology and ancient history rather than famous monuments, with a day at the Riotinto mines, where the metal came from, and another at Baelo Claudia, the fish-salting town beside Bolonia beach.
 
-Without a doubt, we are talking about the first industrial cities for commercial exchange in the Iberian Peninsula. But also a legacy that was integrated and largely absorbed a large part of the local culture. Religion and industry are the main legacies that we find throughout the Mediterranean Arc, with Andalusia being one of the most important points of Mediterranean geography.
-
-A trip focused on specialized travelers, history lovers and students where you can delve into one of the oldest areas of Europe in terms of city foundations.
+You travel with a driver-guide in a Mercedes V-Class, with four-star hotels with breakfast, the tickets in the itinerary and a boat trip to Sancti Petri castle.
 
 ## Day by day
 
-1. **MALAGA - Arrival**
-2. **Malaga - Sevilla**
-3. **Sevilla - Riotinto - Sevilla**
-4. **Sevilla - Cadiz**
-5. **Cadiz - Baelo Claudia - Cadiz**
-6. **Cadiz**
+1. **Day 1 · Málaga.** Transfer to the hotel and, in the afternoon, the historic centre: the Alcazaba and the Roman theatre, on the site of ancient Malaka.
+2. **Day 2 · Málaga – Seville.** Drive to Seville and a guided walk around the area of the early port of Ispal.
+3. **Day 3 · Riotinto.** A full-day trip to the mining basin, worked since Antiquity.
+4. **Day 4 · Seville – Cádiz.** Arrival in Cádiz, ancient Gadir, regarded as the oldest city in the West, and a visit to the old town.
+5. **Day 5 · Baelo Claudia.** Bolonia bay and its Roman town, heir to the Phoenician salting factories.
+6. **Day 6 · Departure.** Transfer to the station or airport in Cádiz or Seville.
+
+## Who I recommend it for
+
+- Travellers interested in archaeology and ancient history.
+- Anyone who already knows monumental Andalusia and wants a different thread.
+- Couples or small groups who want to travel without driving and with everything arranged.
+
+## Who I don't recommend it for
+
+- First-time visitors to Andalusia: the Alhambra and the Mosque of Córdoba are not on the route.
+- Anyone looking for beach and rest: there are long transfers and visits almost every day.
 
 ## How it works
 

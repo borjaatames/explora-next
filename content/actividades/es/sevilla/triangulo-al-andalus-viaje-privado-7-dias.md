@@ -103,21 +103,30 @@ preciosGrupo:
 
 ## El recorrido
 
-Al-Andalus dejó un gran legado cultural, principalmente en Andalucía, que sigue presente en ciudades como Granada o Córdoba, y mantienen la hermosa arquitectura musulmana.
+Una semana por la Andalucía que fue al-Ándalus, entre los siglos VIII y XV, contada en orden: la Sevilla almohade, la Córdoba califal con Medina Azahara, las taifas de Carmona y la sierra de Huelva, y el reino nazarí de Málaga y Granada. Además de las tres capitales, el viaje pasa por lugares que un circuito normal se salta, como la mezquita de Almonaster la Real.
 
-Entre los siglos VIII y XV, una gran parte de la Península Ibérica estuvo ocupada por musulmanes. Los primeros asentamientos estuvieron en Andalucía y luego se extendieron, por lo que el mayor esplendor de la cultura musulmana se puede ver en Andalucía. El Islam dejó una huella muy importante en la cultura hispánica, en la música, la cocina, el idioma y, sobre todo, en la arquitectura. De ahí que la comunidad andaluza esté llena de templos, mezquitas y otros edificios que son el resultado de este período de invasión.
-
-Un viaje imprescindible para descubrir los espectaculares edificios del legado musulmán, así como una gastronomía heredada que ahora es mundialmente conocida.
+Viajáis con guía-conductor en un Mercedes Clase V, con visitas guiadas en cada ciudad, hoteles de cuatro estrellas con desayuno y las entradas del itinerario, incluidos los Palacios Nazaríes de la Alhambra.
 
 ## Día a día
 
-1. **SEVILLA - Llegada**
-2. **Sevilla - Aracena - Almonaster - Sevilla**
-3. **Sevilla - Carmona - Cordoba**
-4. **Cordoba - Medina Azahara - Antequera - Malaga**
-5. **Malaga**
-6. **Malaga - Granada**
-7. **Granada**
+1. **Día 1 · Sevilla.** Traslado al hotel y, por la tarde, la Catedral, levantada desde 1401 sobre la mezquita almohade, de la que quedan el patio de los Naranjos y la Giralda.
+2. **Día 2 · Aracena y Almonaster.** Excursión a la sierra de Huelva, frontera de la taifa de Sevilla con la de Badajoz.
+3. **Día 3 · Sevilla – Carmona – Córdoba.** Carmona, que tuvo taifa propia: el alcázar del Rey Don Pedro y la Puerta de Sevilla. Llegada a Córdoba.
+4. **Día 4 · Medina Azahara – Antequera – Málaga.** La ciudad palatina que el primer califa empezó en 936, Patrimonio de la Humanidad, y parada en Antequera camino de Málaga.
+5. **Día 5 · Málaga.** La Málaga almohade y nazarí: el mercado de Atarazanas, la calle Larios, la Alcazaba y el castillo de Gibralfaro.
+6. **Día 6 · Málaga – Granada.** Llegada a Granada y primer paseo por el Albaicín, con paradas en tabernas.
+7. **Día 7 · Granada.** Traslado al aeropuerto o la estación.
+
+## A quién se lo recomiendo
+
+- A quien visita Andalucía por primera vez y quiere entender su pasado islámico.
+- A quien prefiere un hilo histórico a una suma de ciudades.
+- A parejas y grupos pequeños que quieren viajar sin conducir.
+
+## A quién no se lo recomiendo
+
+- A quien busca días libres de playa: el programa es denso.
+- A quien ya conoce bien Sevilla, Córdoba y Granada.
 
 ## Cómo funciona
 

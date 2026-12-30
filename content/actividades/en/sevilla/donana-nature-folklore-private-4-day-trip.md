@@ -102,22 +102,27 @@ preciosGrupo:
 
 ## The itinerary
 
-Doñana is a complex mosaic of landscapes that spill out to form a flat, clean horizon, a paradise for birds in the most important wetland in the entire European continent.
+Four days based in the hamlet of El Rocío, on the edge of the marsh, to get to know Doñana from the inside and the pilgrimage that made it famous. Doñana, between Huelva, Seville and Cádiz, is the largest wetland in Europe: shifting dunes, pine woods, lagoons and marsh, with hundreds of thousands of wintering and migrating birds. Here you explore it by 4x4 with a guide, the only way into the protected area.
 
-Straddling the provinces of Huelva, Seville and Cadiz, Doñana is today a labyrinth of land and water that forms marshes, lagoons and channels, reserves and pine forests, veins and banks, dunes, beaches and cliffs, a spectacular landscape!
-
-Among the varied landscapes that also form Doñana, the moving dune system that runs between Matalascañas and the mouth of the Guadalquivir stands out, more than 25 kilometres of virgin beach and white sand; the fossil dune of Asperillo, more than 30 metres high; Or, already on the beach, the Asperillo cliff, a spectacular cliff formed by sandstones between orange and ochre due to the waters rich in iron oxide that flow through the so-called small streams on the wall.
-
-A perfect getaway to discover the largest natural space in Europe. A trip to delve into nature and local culture.
-
-The activities are carried out privately in a comfortable 4x4 vehicle. The accommodation provided is a true beauty and a haven of peace, with an integrated decoration to enjoy and disconnect from the city.
+Accommodation is the four-star Hotel La Malvasía, with breakfast, and the outings leave from the hotel each day.
 
 ## Day by day
 
-1. **SEVILLA - Arrival**
-2. **Doñana National Park**
-3. **Acebron & Acebuche Palace**
-4. **El Rocio - Sevilla**
+1. **Day 1 · Seville – El Rocío.** Transfer from Seville, lunch at the hotel and, in the afternoon, the pilgrimage museum in Villamanrique de la Condesa.
+2. **Day 2 · Doñana National Park.** First thing, a tour of about four hours by 4x4 through dunes, marsh, the ecotone and juniper woods. Lunch in a brotherhood house in El Rocío.
+3. **Day 3 · Acebrón and El Acebuche.** The Acebrón palace, with its exhibition on traditional life in Doñana, and the El Acebuche visitor centre.
+4. **Day 4 · Return.** Transfer to the high-speed train station or airport in Seville.
+
+## Who I recommend it for
+
+- Nature lovers and birdwatchers.
+- Anyone who wants a few quiet days somewhere different, with sand streets and horses.
+- Photographers: dawn over the marsh is the best moment.
+
+## Who I don't recommend it for
+
+- Anyone travelling in high summer: the marsh dries out and the heat is fierce; autumn, winter and spring are better.
+- Anyone looking for cities and monuments: the plan here is countryside.
 
 ## How it works
 

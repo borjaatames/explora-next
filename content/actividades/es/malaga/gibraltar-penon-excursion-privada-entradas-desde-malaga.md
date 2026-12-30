@@ -95,9 +95,28 @@ preciosGrupo:
 
 ## El recorrido
 
-El recorrido comienza con la recogida en su hotel o apartamento en Málaga a la hora programada para comenzar esta excursión a Gibraltar. Durante el viaje, disfrutará de magníficas vistas de la costa de la Costa del Sol. Una vez en la Línea de la Concepción, cruzaremos la frontera de España con el Peñón de Gibraltar. Es muy importante que tengas la documentación necesaria para entrar en Gibraltar si no perteneces a la Unión Europea.
+Gibraltar queda a algo menos de dos horas de Málaga por la autovía de la Costa del Sol. El vehículo os deja en La Línea de la Concepción, cruzáis la frontera y al otro lado os espera un guía local con el que se hace el recorrido por el interior del Peñón: los túneles y la carretera de cornisa, Punta Europa y la cueva de San Miguel, con las entradas incluidas.
 
-Al llegar al aparcamiento, nuestro compañero lo estará esperando en la frontera para comenzar el recorrido por el interior de la roca. Haremos un recorrido panorámico por Gibraltar. Tras atravesar túneles y pequeños acantilados sobre el mar, nos acercaremos al punto más meridional de Europa, para hacer una parada en los miradores de Punta de Europa, desde los que podrás contemplar unas magníficas vistas panorámicas del Estrecho de Gibraltar, desde donde podrás ver África y Europa. Continuaremos y accederemos a la Cueva de San Miguel, donde cuenta la leyenda que creían que las propias cuevas eran las puertas del infierno, una entrada al inframundo.
+Lo más importante es la documentación: llevad pasaporte o documento de identidad en vigor, y si no sois ciudadanos de la Unión Europea comprobad antes si necesitáis visado para entrar en Gibraltar y para volver a España.
+
+## Día a día
+
+1. **Recogida en Málaga.** En vuestro hotel o apartamento, y trayecto por la costa hasta La Línea.
+2. **Frontera.** Cruce a pie o en vehículo, según el día, y encuentro con el guía de Gibraltar.
+3. **Punta Europa.** El extremo sur del Peñón, con el faro y la vista del Estrecho: en días claros se distingue la costa de África.
+4. **Cueva de San Miguel.** Una gran cueva de estalactitas en la parte alta de la roca, que la leyenda tenía por una puerta al inframundo. En esta zona viven los monos de Gibraltar.
+5. **Regreso a Málaga.** Vuelta a La Línea y traslado al alojamiento.
+
+## A quién se lo recomiendo
+
+- A quien se aloja en Málaga o la Costa del Sol y quiere ver Gibraltar sin conducir ni hacer cola para aparcar en la frontera.
+- A grupos de cuatro a seis, que reparten el precio del vehículo.
+
+## A quién no se lo recomiendo
+
+- A quien no tiene clara la documentación: sin el pasaporte o el visado correctos no se cruza.
+- A quien quiere pasar el día de compras en Main Street: seis horas incluyen casi cuatro de carretera.
+- A parejas con presupuesto ajustado: hay excursiones en autobús desde la Costa del Sol por mucho menos.
 
 ## Cómo funciona
 

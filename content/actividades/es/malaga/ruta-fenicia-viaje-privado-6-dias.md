@@ -104,20 +104,29 @@ preciosGrupo:
 
 ## El recorrido
 
-La ubicación estratégica de Andalucía en el Mediterráneo occidental llevó a los fenicios a establecer ciudades portuarias para el intercambio comercial, además de dejar un legado cultural integrador.
+Seis días por el sur de Andalucía siguiendo a los fenicios, que hace casi tres mil años fundaron aquí los primeros puertos comerciales de la Península: Malaka, Ispal y Gadir, las actuales Málaga, Sevilla y Cádiz. Es un viaje de arqueología e historia antigua más que de monumentos conocidos, con una jornada en las minas de Riotinto, de donde salía el metal, y otra en Baelo Claudia, la ciudad de las salazones junto a la playa de Bolonia.
 
-Sin duda, estamos hablando de las primeras ciudades industriales para el intercambio comercial de la Península Ibérica. Pero también un legado que se integró y absorbió en gran medida una gran parte de la cultura local. La religión y la industria son los principales legados que encontramos en todo el Arco Mediterráneo, siendo Andalucía uno de los puntos más importantes de la geografía mediterránea.
-
-Un viaje enfocado a viajeros especializados, amantes de la historia y estudiantes donde podrás adentrarte en una de las zonas más antiguas de Europa en cuanto a fundaciones de ciudades.
+Viajáis con guía-conductor en un Mercedes Clase V, con hoteles de cuatro estrellas con desayuno, las entradas del itinerario y un paseo en barco hasta el castillo de Sancti Petri.
 
 ## Día a día
 
-1. **MÁLAGA - Llegada**
-2. **Malaga - Sevilla**
-3. **Sevilla - Riotinto - Sevilla**
-4. **Sevilla - Cadiz**
-5. **Cadiz - Baelo Claudia - Cadiz**
-6. **Cadiz**
+1. **Día 1 · Málaga.** Traslado al hotel y, por la tarde, centro histórico: la Alcazaba y el teatro romano, sobre el solar de la antigua Malaka.
+2. **Día 2 · Málaga – Sevilla.** Viaje a Sevilla y paseo guiado por la zona donde estuvo el primitivo puerto de Ispal.
+3. **Día 3 · Riotinto.** Excursión de día completo a la cuenca minera, explotada desde la Antigüedad.
+4. **Día 4 · Sevilla – Cádiz.** Llegada a Cádiz, la antigua Gadir, considerada la ciudad más antigua de Occidente, y visita del casco histórico.
+5. **Día 5 · Baelo Claudia.** La ensenada de Bolonia y su ciudad romana, heredera de las factorías de salazón fenicias.
+6. **Día 6 · Salida.** Traslado a la estación o el aeropuerto de Cádiz o Sevilla.
+
+## A quién se lo recomiendo
+
+- A viajeros interesados en la arqueología y la historia antigua.
+- A quien ya conoce la Andalucía monumental y busca un hilo distinto.
+- A parejas o grupos pequeños que quieren viajar sin conducir y con todo organizado.
+
+## A quién no se lo recomiendo
+
+- A quien visita Andalucía por primera vez: la Alhambra y la Mezquita de Córdoba no están en la ruta.
+- A quien busca playa y descanso: hay traslados largos y visitas casi todos los días.
 
 ## Cómo funciona
 

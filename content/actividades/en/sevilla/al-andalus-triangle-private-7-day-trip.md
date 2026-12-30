@@ -103,21 +103,30 @@ preciosGrupo:
 
 ## The itinerary
 
-Al-Andalus left a great cultural legacy, mainly in Andalusia, which is still present in cities such as Granada or Córdoba, and they maintain the beautiful Muslim architecture.
+A week in the Andalusia that was al-Andalus, between the 8th and 15th centuries, told in order: Almohad Seville, caliphal Córdoba with Medina Azahara, the taifa kingdoms of Carmona and the Huelva hills, and the Nasrid kingdom of Málaga and Granada. Besides the three capitals, the trip takes in places a normal circuit skips, such as the mosque of Almonaster la Real.
 
-Between the 8th and 15th centuries, a large part of the Iberian Peninsula was occupied by Muslims. The first settlements were in Andalusia and then they spread, which is why the greatest splendor of Muslim culture can be seen in Andalusia. Islam left a very important mark on Hispanic culture, in music, cuisine, language and, above all, in architecture. Hence, the Andalusian community is full of temples, mosques and other buildings that are the result of this period of invasion.
-
-An essential trip to discover the spectacular buildings of the Muslim legacy, as well as an inherited gastronomy that is now world-renowned.
+You travel with a driver-guide in a Mercedes V-Class, with guided visits in each city, four-star hotels with breakfast and the tickets in the itinerary, including the Nasrid Palaces of the Alhambra.
 
 ## Day by day
 
-1. **SEVILLA - Arrival**
-2. **Sevilla - Aracena - Almonaster - Sevilla**
-3. **Sevilla - Carmona - Cordoba**
-4. **Cordoba - Medina Azahara - Antequera - Malaga**
-5. **Malaga**
-6. **Malaga - Granada**
-7. **Granada**
+1. **Day 1 · Seville.** Transfer to the hotel and, in the afternoon, the Cathedral, built from 1401 over the Almohad mosque, of which the Patio de los Naranjos and the Giralda remain.
+2. **Day 2 · Aracena and Almonaster.** A trip to the Huelva hills, the frontier between the taifa of Seville and that of Badajoz.
+3. **Day 3 · Seville – Carmona – Córdoba.** Carmona, which had its own taifa: the Alcázar of King Don Pedro and the Puerta de Sevilla. Arrival in Córdoba.
+4. **Day 4 · Medina Azahara – Antequera – Málaga.** The palace-city begun by the first caliph in 936, a World Heritage Site, and a stop in Antequera on the way to Málaga.
+5. **Day 5 · Málaga.** Almohad and Nasrid Málaga: the Atarazanas market, Calle Larios, the Alcazaba and Gibralfaro castle.
+6. **Day 6 · Málaga – Granada.** Arrival in Granada and a first walk through the Albaicín, with stops in taverns.
+7. **Day 7 · Granada.** Transfer to the airport or station.
+
+## Who I recommend it for
+
+- First-time visitors to Andalusia who want to understand its Islamic past.
+- Anyone who prefers a historical thread to a list of cities.
+- Couples and small groups who want to travel without driving.
+
+## Who I don't recommend it for
+
+- Anyone looking for free beach days: the programme is dense.
+- Anyone who already knows Seville, Córdoba and Granada well.
 
 ## How it works
 

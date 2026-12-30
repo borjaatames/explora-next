@@ -104,22 +104,29 @@ preciosGrupo:
 
 ## El recorrido
 
-En la época medieval, los judíos fueron una de las comunidades más prósperas de Al Ándalus. Su presencia en Córdoba, Jaén, Sevilla y Lucena dejó una huella imborrable en estas ciudades, herencia de su propia historia. Sebastián de la Obra, director de la Casa de Sefarad en Córdoba, explica que Andalucía ha vivido el mayor esplendor del judaísmo en Europa y reivindica la importancia del patrimonio inmaterial de la memoria histórica, la valoración de los vestigios de una época caracterizada por la convivencia cultural.
+Seis días por las juderías de Andalucía, de Sevilla a Granada, siguiendo la huella de las comunidades judías que vivieron aquí hasta 1492. El hilo del viaje son los barrios, las sinagogas y los nombres propios, como Maimónides en Córdoba, pero el recorrido incluye también lo imprescindible de cada ciudad: la Catedral y el Alcázar de Sevilla y la Alhambra.
 
-La presencia judía en Andalucía nos legó las juderías de Córdoba, Jaén y Sevilla, así como escritores, poetas y filósofos. Un viaje para descubrir el legado de una cultura intelectual y económica en una época convulsa.
-
-En este viaje aprenderá sobre los aspectos tangibles e intangibles de una sociedad y una religión que influyeron en toda una época. Un viaje personalizado, flexible y adaptado a sus preferencias, con posibilidad de ampliar o reducir los días. Para más información, consulte el itinerario o contáctenos.
-
-Hoteles incluidos. Este es un viaje con salida garantizada una vez realizada la reserva.
+Viajáis con conductor-guía en un Mercedes Clase V, con visitas guiadas privadas en cada ciudad, entradas incluidas y hoteles de cuatro estrellas con desayuno.
 
 ## Día a día
 
-1. **SEVILLA - Llegada**
-2. **Sevilla - Carmona - Cordoba**
-3. **Cordoba**
-4. **Cordoba - Lucena - Cordoba**
-5. **Cordoba - Jaen - Granada**
-6. **Granada**
+1. **Día 1 · Sevilla.** Traslado al hotel y, por la tarde, visita a la Catedral y al Real Alcázar.
+2. **Día 2 · Sevilla – Carmona – Córdoba.** Parada en Carmona, con la Puerta de Sevilla y su alcázar, y llegada a Córdoba.
+3. **Día 3 · Córdoba.** La judería: la Sinagoga, la plaza de Judá Leví, el Zoco y la plazuela de Maimónides.
+4. **Día 4 · Lucena.** La «Perla de Sefarad», ciudad de mayoría judía en la Edad Media.
+5. **Día 5 · Córdoba – Jaén – Granada.** La judería de Jaén, en torno a la calle Santa Cruz, con la menorá de la plaza de los Huérfanos, y llegada a Granada.
+6. **Día 6 · Granada.** Visita privada de cuatro horas a la Alhambra: Palacios Nazaríes, Generalife, Alcazaba y palacio de Carlos V. Comida en el Albaicín.
+
+## A quién se lo recomiendo
+
+- A viajeros con interés por la historia y la cultura sefardíes.
+- A quien quiere ver Sevilla, Córdoba y Granada con un enfoque distinto al habitual.
+- A familias que buscan sus raíces o un viaje con contenido.
+
+## A quién no se lo recomiendo
+
+- A quien solo quiere los grandes monumentos: un circuito clásico los cubre en menos días.
+- A quien espera muchas sinagogas en pie: quedan muy pocas, y buena parte de la visita es memoria y trazado urbano.
 
 ## Cómo funciona
 
