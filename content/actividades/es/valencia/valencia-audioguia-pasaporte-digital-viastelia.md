@@ -90,9 +90,9 @@ precioPorGrupo: false
 
 ## El recorrido
 
-ViaStelia Passport es tu audioguía y pasaporte de viaje digital para descubrir Valencia por tu cuenta, cuando quieras y a tu ritmo. Lo abres en el navegador de tu móvil, sin instalar ninguna aplicación.
+Una audioguía para recorrer Valencia por libre, sin horarios ni grupo, que además funciona como cuaderno de viaje: cada lugar que visitas queda sellado con su fecha. No hay que instalar nada; se abre en el navegador del móvil.
 
-Tras la compra recibes por email un código personal. Lo introduces en passport.viastelia.com/activar junto con tu email y tu pasaporte queda listo con tu nombre en la portada.
+Después de comprarla llega un código por correo electrónico. Se activa en passport.viastelia.com/activar con ese mismo correo, y el pasaporte queda a tu nombre.
 
 Qué encontrarás dentro:
 
@@ -103,9 +103,9 @@ Qué encontrarás dentro:
 - Espacio para añadir tus fotos, escribir o dictar tus recuerdos y valorar cada sitio.
 - Tu progreso por niveles y el pasaporte completo para descargar en PDF.
 
-Ideal para quien recorre la ciudad a pie, en transporte público o en coche, en familia, en pareja o en solitario y prefiere explorar sin horarios ni grupos. Dentro del pasaporte tienes un vídeo tutorial de un minuto que explica todo paso a paso.
+Sirve igual a pie, en transporte público o en coche, y un vídeo de un minuto dentro del pasaporte enseña a usarlo.
 
-Validez: 12 meses desde la compra. No incluye transporte, entradas ni conexión de datos.
+Vale 12 meses desde la compra, así que se puede repartir entre varios viajes. El transporte, las entradas a los monumentos y los datos móviles van por tu cuenta.
 
 ## Día a día
 
@@ -135,3 +135,15 @@ Validez: 12 meses desde la compra. No incluye transporte, entradas ni conexión 
 - Duración: **1 día**.
 - Precio: desde 9,99 € por persona.
 - Cancelación: sin reembolso.
+
+## A quién se lo recomiendo
+
+- A quien viaja por libre y quiere explicaciones sin atarse a un grupo ni a un horario.
+- A quien se mueve en coche por la zona: la lista incluye lugares fuera de la ciudad.
+- A familias: cada uno escucha a su ritmo y se puede parar cuando haga falta.
+
+## A quién no se lo recomiendo
+
+- A quien prefiere un guía en persona al que poder preguntar.
+- A quien viaja sin datos en el móvil: hace falta conexión.
+- A quien espera entradas incluidas: es solo la audioguía, y no admite reembolso.

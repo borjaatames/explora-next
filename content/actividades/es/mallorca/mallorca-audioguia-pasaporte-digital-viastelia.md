@@ -123,3 +123,15 @@ Validez: 12 meses desde la compra. No incluye transporte, entradas, excursiones 
 - Duración: **1 día**.
 - Precio: desde 9,99 € por persona.
 - Cancelación: sin reembolso.
+
+## A quién se lo recomiendo
+
+- A quien viaja por libre y quiere explicaciones sin atarse a un grupo ni a un horario.
+- A quien se mueve en coche por la zona: la lista incluye lugares fuera de la ciudad.
+- A familias: cada uno escucha a su ritmo y se puede parar cuando haga falta.
+
+## A quién no se lo recomiendo
+
+- A quien prefiere un guía en persona al que poder preguntar.
+- A quien viaja sin datos en el móvil: hace falta conexión.
+- A quien espera entradas incluidas: es solo la audioguía, y no admite reembolso.

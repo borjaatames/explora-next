@@ -96,9 +96,9 @@ precioPorGrupo: false
 
 ## The itinerary
 
-ViaStelia Passport is your digital audio guide and travel passport for discovering Malaga on your own, whenever you like and at your own pace. It opens in your phone's browser, with no app to install.
+An audio guide for exploring Malaga independently, with no timetable or group, that doubles as a travel journal: each place you visit is stamped with its date. There is nothing to install; it opens in your phone's browser.
 
-After booking you receive a personal code by email. Enter it at passport.viastelia.com/activar with your email and your passport is ready, with your name on the cover.
+Once you have bought it, a code arrives by email. You activate it at passport.viastelia.com/activar with that same email address, and the passport is issued in your name.
 
 What's inside:
 
@@ -109,9 +109,9 @@ What's inside:
 - Room to add your photos, write or dictate your memories and rate each place.
 - Your progress by levels and the complete passport to download as a PDF.
 
-Ideal for travellers on foot, by public transport or by car, families, couples or solo travellers who prefer to explore without schedules or groups. Inside the passport there is a one-minute video tutorial that explains everything step by step.
+It works just as well on foot, by public transport or by car, and a one-minute video inside the passport shows how to use it.
 
-Validity: 12 months from purchase. Transport, entrance tickets and mobile data are not included.
+It is valid for 12 months from purchase, so it can be spread over several trips. Transport, monument tickets and mobile data are at your own expense.
 
 ## Day by day
 
@@ -141,3 +141,15 @@ Validity: 12 months from purchase. Transport, entrance tickets and mobile data a
 - Duration: **1 day**.
 - Price: from €9.99 per person.
 - Cancellation: non-refundable.
+
+## Who I recommend it for
+
+- Independent travellers who want explanations without being tied to a group or a timetable.
+- Anyone touring the area by car: the list includes places outside the city.
+- Families: everyone listens at their own pace and you can stop whenever you need.
+
+## Who I don't recommend it for
+
+- Anyone who prefers a guide in person to ask questions.
+- Anyone travelling without mobile data: a connection is needed.
+- Anyone expecting tickets to be included: it is the audio guide only, and it is non-refundable.
