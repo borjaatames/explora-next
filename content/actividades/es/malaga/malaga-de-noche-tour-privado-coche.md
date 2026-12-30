@@ -93,17 +93,27 @@ preciosGrupo:
 
 ## El recorrido
 
-Recorrido en coche privado por Málaga de noche, con el centro y el puerto iluminados y las vistas desde lo alto.
+Málaga cambia cuando se pone el sol: baja el calor, se encienden los monumentos y el centro se llena de gente en las terrazas. Este recorrido privado de 2 horas combina tramos en coche con paradas cortas a pie, y sirve para ver la ciudad iluminada sin caminar demasiado después de un día de playa o de visitas.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+Empezáis en el **centro histórico** y la **calle Larios**, seguís hasta el **Teatro Romano** y las murallas de la **Alcazaba**, que de noche se ven por fuera, y termináis subiendo al **mirador de Gibralfaro**, junto al Parador, con toda la bahía a los pies. No se entra en ningún monumento: a esas horas están cerrados.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Centro histórico.** Callejuelas, bares de tapas y ambiente de primera hora de la noche.
+2. **Calle Larios.** La gran calle peatonal de Málaga, iluminada.
+3. **Teatro Romano.** Las gradas del siglo I, al pie de la Alcazaba, con luz nocturna.
+4. **Alcazaba.** Las murallas de la fortaleza árabe, vistas desde fuera.
+5. **Mirador de Gibralfaro.** La mejor panorámica nocturna de la ciudad, el puerto y el mar.
+
+## A quién se lo recomiendo
+
+- A parejas que quieren un plan tranquilo antes o después de cenar.
+- A quien tiene una sola noche en Málaga, por ejemplo en una escala de crucero.
+
+## A quién no se lo recomiendo
+
+- A quien quiere visitar la Alcazaba o Gibralfaro por dentro: hay que ir de día.
+- A quien prefiere pasear: el centro se recorre bien a pie y es llano.
 
 ## Cómo funciona
 

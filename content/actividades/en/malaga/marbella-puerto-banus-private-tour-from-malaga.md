@@ -97,12 +97,24 @@ preciosGrupo:
 
 ## The itinerary
 
-Discover the charm and glamour of southern Spain on this private ride from Málaga to Marbella and Puerto Banús. Begin in Marbella Old Town, where whitewashed buildings, boutique-lined alleys, and flower-filled squares invite a leisurely stroll and photo stops. Then head to Puerto Banús, famed for its luxury yachts, designer shops, and upscale cafés. Enjoy free time to shop, relax by the marina, or soak in the high-end coastal vibe. Your English-speaking driver ensures a smooth, comfortable experience with hotel pickup and dropoff. The itinerary is fully customizable to suit your pace and interests, making this the perfect blend of traditional Andalusian beauty and modern seaside luxury.
+The best-known face of the Costa del Sol on a 6-hour trip from Málaga, with a private car and driver. There are only two stops, so the pace is easy and there is plenty of free time at each.
+
+In **Marbella** the part worth seeing is the old town: whitewashed streets, flowerpots, small shops and the Plaza de los Naranjos. Then **Puerto Banús**, a few minutes away, which is another world: yachts, expensive cars, luxury shops and terraces facing the marina. There are no paid monuments or tickets to book; it is a day for strolling, looking and sitting down to eat.
 
 ## Day by day
 
-1. ****
-1. ****
+1. **Marbella old town.** White lanes, hidden squares and bougainvillea. Free time to walk and shop.
+2. **Puerto Banús.** The superyacht marina, with luxury shops and terraces.
+
+## Who I recommend it for
+
+- Anyone who wants a relaxed day with no early start and no monuments.
+- Anyone who enjoys shopping and sitting on a terrace.
+
+## Who I don't recommend it for
+
+- Anyone after history or scenery: Ronda, Antequera or Nerja offer more.
+- Anyone on a tight budget: there are direct buses from Málaga to Marbella.
 
 ## How it works
 

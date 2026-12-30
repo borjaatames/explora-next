@@ -93,16 +93,27 @@ preciosGrupo:
 
 ## El recorrido
 
-El conductor os espera en el aeropuerto de Barcelona y, de camino a vuestro alojamiento, os hace un recorrido panorámico por los lugares más conocidos de la ciudad.
+Es un traslado con rodeo: en lugar de ir directos del aeropuerto al hotel (o al revés), el conductor añade una hora de recorrido panorámico para que tengáis una primera imagen de Barcelona sin bajar las maletas del coche. En total son unas 2 horas.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+Pasáis por la **Sagrada Família**, el **Passeig de Gràcia** con las casas de Gaudí y el **Arc de Triomf**, y vosotros decidís dónde parar un momento para hacer fotos. No se entra en ningún monumento. Sirve tanto el día de llegada como el de salida, indicando al reservar si la recogida es en el aeropuerto o en el alojamiento.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Recogida.** En llegadas del aeropuerto o en vuestro alojamiento, según el sentido del traslado.
+2. **Sagrada Família.** Vista exterior de la basílica, con parada breve para fotos.
+3. **Passeig de Gràcia.** Recorrido por la avenida, con la Casa Batlló y La Pedrera.
+4. **Arc de Triomf.** Última parada antes de dejaros en el hotel o en el aeropuerto.
+
+## A quién se lo recomiendo
+
+- A quien llega a media mañana y no puede entrar todavía en el hotel.
+- A quien se va por la tarde y quiere despedirse de la ciudad camino del aeropuerto.
+- A familias con niños o personas mayores que prefieren ver lo básico sentados.
+
+## A quién no se lo recomiendo
+
+- A quien ya conoce Barcelona: un traslado normal sale más barato.
+- A quien quiere bajar y visitar por dentro: en una hora solo da tiempo a verlo desde el coche.
 
 ## Cómo funciona
 

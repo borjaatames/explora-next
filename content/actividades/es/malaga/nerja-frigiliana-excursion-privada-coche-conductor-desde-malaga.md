@@ -93,15 +93,25 @@ preciosGrupo:
 
 ## El recorrido
 
-El conductor os recoge en Málaga y os lleva a Nerja, con su Balcón de Europa sobre el mar, y a Frigiliana, uno de los pueblos blancos más bonitos de Andalucía.
+La Axarquía, al este de Málaga, en 6 horas: un pueblo blanco de montaña y un pueblo de costa, con la opción de añadir una cueva. Vais en coche privado con conductor, que os recoge y os deja en vuestro alojamiento.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+Lo normal es subir primero a **Frigiliana**, antes de que apriete el calor y lleguen los autobuses: cuestas empedradas, casas encaladas y vistas al mar desde arriba. Después bajáis a **Nerja**, al **Balcón de Europa**, y os queda tiempo para comer o bajar a una de las calas. Si os interesa la **Cueva de Nerja**, decidlo al principio para repartir el tiempo: la entrada se paga aparte y la visita lleva alrededor de una hora.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
+1. **Frigiliana.** Pueblo blanco en la ladera de la sierra, con un casco de origen morisco. Paseo a pie.
+2. **Nerja y Balcón de Europa.** El mirador sobre el Mediterráneo, el casco antiguo y las calas.
+3. **Cueva de Nerja (opcional).** Grandes salas subterráneas con estalactitas, a pocos minutos del centro. Entrada no incluida.
+
+## A quién se lo recomiendo
+
+- A quien quiere ver un pueblo blanco sin irse hasta Ronda.
+- A quien quiere combinar paseo, vistas y un rato de playa en el mismo día.
+
+## A quién no se lo recomiendo
+
+- A quien le cuestan las pendientes: Frigiliana es todo cuestas y escalones.
+- A quien solo quiere la cueva: hay excursiones en grupo más baratas que van directas.
 
 ## Cómo funciona
 

@@ -96,18 +96,26 @@ preciosGrupo:
 
 ## The itinerary
 
-Enjoy a private, fully personalised day trip from Seville into the heart of Andalusia with an English-speaking local driver. Travel at your own pace, choose how long to stay at each stop, and adapt the itinerary to your interests—without rigid schedules or crowded group tours.
+The classic white villages route, but without the coach or group timetable: 8 hours with a car and driver from Seville, stopping as long as you like in each village.
 
-This door-to-door experience combines comfort, flexibility, and local insight, letting you explore iconic landscapes and charming villages stress-free. Journey through olive groves and mountain scenery to Zahara de la Sierra, a picturesque white village overlooking a turquoise reservoir, then continue to Setenil de las Bodegas, famous for its unique houses built beneath massive rock formations.
-
-Your final stop is Ronda, dramatically set above a deep gorge and home to the Puente Nuevo bridge, historic bullring, and a beautifully preserved old town. After approximately 8 hours of sightseeing, relax as your driver returns you to Seville with unforgettable memories of Andalusia’s white villages and timeless charm.
+The day has three settings. **Zahara de la Sierra**, a white village perched above a turquoise reservoir. **Setenil de las Bodegas**, where the houses are tucked under huge rock overhangs and you can have a drink with stone for a roof. And **Ronda**, with the Puente Nuevo over the gorge. In between, mountain roads through olive groves. The driver speaks English and adapts the order and the stops; no tickets or guided visits are included.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Pickup in Seville.** At your accommodation, at the time you choose.
+2. **Zahara de la Sierra.** A white village beneath a castle, with views of the reservoir.
+3. **Setenil de las Bodegas.** Whole streets built under the rock.
+4. **Ronda.** The town split by the gorge, with the Puente Nuevo and the old quarter.
+
+## Who I recommend it for
+
+- Anyone who wants to see Ronda plus two villages that big groups rush through.
+- Photographers and anyone who enjoys the road as much as the destination.
+
+## Who I don't recommend it for
+
+- Anyone who gets carsick on bends: it is a long day of mountain driving.
+- Anyone who wants to give Ronda a full day: here it gets about two hours.
 
 ## How it works
 

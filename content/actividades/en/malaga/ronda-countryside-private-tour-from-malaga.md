@@ -99,19 +99,27 @@ preciosGrupo:
 
 ## The itinerary
 
-Discover the dramatic beauty of Ronda on a private full-day ride from Málaga. Travel through scenic Andalusian countryside and explore highlights like the iconic Puente Nuevo, the historic Plaza de Toros, and the charming Old Town with its cobbled streets and Moorish history. Enjoy panoramic viewpoints over the El Tajo gorge and take in the peaceful rhythm of this mountaintop town.
+Ronda is about two hours from Málaga on a mountain road, which is why this trip lasts 9 hours. In return you travel in a private car, stop where you like on the way and have several hours in one of the most spectacular towns in Andalusia.
 
-Customize the experience with your local driver—add a visit to a local winery or olive oil estate, or enjoy a relaxing lunch with views of the rolling hills. Your driver will adapt the tour to your preferences and pace, ensuring you see the best of Ronda without feeling rushed.
-
-Whether you're into history, scenery, or just want to soak in Andalusia's charm, this tour offers the perfect balance. After your visit, enjoy a comfortable drive back to Málaga with optional photo stops along the way.
+Everything revolves around the **Puente Nuevo** and the gorge that splits the town in two. From there you walk to the **bullring**, one of the oldest in Spain, the old town and the **Arab Baths**, and the viewpoints over the countryside. The driver can add a local winery or olive oil mill if you ask when booking. Tickets for the bullring and the baths are not included, and neither is lunch.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Puente Nuevo.** The stone bridge over the El Tajo gorge, the image of the town.
+2. **Bullring.** One of the oldest in Spain, with a museum. Optional entry, not included.
+3. **Old town and Arab Baths.** Cobbled streets and remains of Moorish Ronda. Entry to the baths not included.
+4. **Viewpoints.** Views over the cliff and the mountains.
+5. **Lunch stop (optional).** In Ronda or somewhere on the way, as you prefer.
+
+## Who I recommend it for
+
+- Anyone who wants to see Ronda without driving a winding road.
+- Groups of three or four, who share the cost of the car.
+
+## Who I don't recommend it for
+
+- Anyone who gets carsick: much of the journey is mountain road.
+- Anyone who prefers an explained visit: there are guided group trips for considerably less.
 
 ## How it works
 

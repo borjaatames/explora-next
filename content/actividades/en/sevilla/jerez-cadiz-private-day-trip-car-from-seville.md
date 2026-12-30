@@ -101,17 +101,29 @@ preciosGrupo:
 
 ## The itinerary
 
-Take a private day trip from Seville to the hidden gems of Jerez de la Frontera and Cádiz with a local, English-speaking driver. Travel in comfort in a private, air-conditioned vehicle while your driver shares insights and personal recommendations. Start in Jerez, known for its Royal Andalusian School of Equestrian Art, the historic Alcázar, and its grand cathedral blending Gothic, Baroque, and Neoclassical styles. Then continue to Cádiz, a coastal city rich in history and local flavor. Explore El Pópulo, visit the Cádiz Cathedral, enjoy tapas in La Viña, and soak up views from Torre Tavira or relax on Caleta Beach.
+Two very different cities in the province of Cádiz in 8 hours, leaving Seville with a private car and driver. Jerez is horses, wine and a stately old centre; Cádiz is sea on all four sides.
+
+In **Jerez** the possible stops are the **Royal Andalusian School of Equestrian Art**, the **Alcázar** and the **Cathedral**; there is no time to go into all of them, so it is best to pick one. In **Cádiz** you walk through **El Pópulo**, the oldest quarter, see the **Cathedral** with its golden dome and finish at **La Caleta beach**, with time for tapas in La Viña. Entrance tickets are not included and the driver does not go into the monuments.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Pickup in Seville.** At your accommodation, at the agreed time.
+2. **Royal Andalusian School of Equestrian Art.** One of the world's great classical riding academies. Entry not included.
+3. **Alcázar of Jerez.** A former Moorish fortress with gardens. Entry not included.
+4. **Jerez Cathedral.** A 17th-century church built over the old great mosque.
+5. **Cádiz and El Pópulo.** One of the oldest inhabited cities in Europe.
+6. **Cádiz Cathedral.** Built between 1722 and 1838, with its dome of golden tiles. Entry not included.
+7. **La Caleta beach.** The old town's beach, between two castles.
+
+## Who I recommend it for
+
+- Anyone who wants to see Atlantic Andalusia without changing hotel.
+- Anyone interested in horses or sherry.
+
+## Who I don't recommend it for
+
+- Anyone who wants to see the Royal School's show: you need the right day and time and a separate ticket.
+- Anyone wanting real beach time: here you only get a glimpse.
 
 ## How it works
 

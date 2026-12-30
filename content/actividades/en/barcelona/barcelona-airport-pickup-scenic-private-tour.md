@@ -97,14 +97,27 @@ preciosGrupo:
 
 ## The itinerary
 
-Start or end your Barcelona trip in comfort and style with a private airport transfer combined with a 1-hour panoramic city tour. Your English-speaking driver will greet you upon arrival—or pick you up from your accommodation—and ensure a seamless, personalized experience. Relax in a spacious, air-conditioned vehicle with Wi-Fi and bottled water as you enjoy a scenic introduction to the city. Take in landmarks such as La Sagrada Familia, the elegant Passeig de Gràcia, and the grand Arc de Triomf while learning about the city’s vibrant culture and architecture. This fully private and customizable ride lets you choose where to pause for photos or extend your time directly with the driver. It’s the most convenient, comfortable, and cultural way to begin or end your stay in Barcelona.
+This is a transfer with a detour: instead of going straight from the airport to the hotel (or the other way round), the driver adds an hour of panoramic sightseeing so you get a first picture of Barcelona without taking the bags out of the car. It takes about 2 hours in all.
+
+You pass the **Sagrada Família**, **Passeig de Gràcia** with Gaudí's houses and the **Arc de Triomf**, and you decide where to stop briefly for photos. You do not go inside any monument. It works on arrival day or departure day; say when booking whether pickup is at the airport or at your accommodation.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Pickup.** In airport arrivals or at your accommodation, depending on the direction of the transfer.
+2. **Sagrada Família.** The basilica from outside, with a short photo stop.
+3. **Passeig de Gràcia.** A drive along the avenue, past Casa Batlló and La Pedrera.
+4. **Arc de Triomf.** Last stop before you are dropped at the hotel or the airport.
+
+## Who I recommend it for
+
+- Anyone landing mid-morning who cannot check in yet.
+- Anyone leaving in the afternoon who wants a last look at the city on the way to the airport.
+- Families with children or older travellers who prefer to see the basics sitting down.
+
+## Who I don't recommend it for
+
+- Anyone who already knows Barcelona: a plain transfer is cheaper.
+- Anyone who wants to get out and visit inside: in an hour you only see things from the car.
 
 ## How it works
 

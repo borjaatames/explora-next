@@ -93,20 +93,30 @@ preciosGrupo:
 
 ## El recorrido
 
-Si tenéis una escala larga en Barcelona, el conductor os recoge en el aeropuerto, os lleva por los lugares imprescindibles de la ciudad y os devuelve a tiempo para el siguiente vuelo.
+Pensado para quien tiene una escala larga en El Prat y no quiere pasarla en la terminal. El conductor os recoge en el aeropuerto, os enseña lo esencial de Barcelona en unas 5 horas y os deja de vuelta a tiempo para el siguiente vuelo. Vais en un coche solo para vosotros, con wifi y agua, y podéis dejar el equipaje de mano dentro durante las paradas.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+El orden habitual es **Sagrada Família**, **Passeig de Gràcia**, **Arc de Triomf**, **Port Vell**, subida a **Montjuïc** y un paseo corto por el **Barrio Gótico**. Todo se ve por fuera: la entrada a la Sagrada Família no está incluida y, con el tiempo de una escala, rara vez compensa entrar. Contad con el control de seguridad a la vuelta y decidid con el conductor qué paradas quitar si vais justos.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Recogida en el aeropuerto.** El conductor os espera en llegadas de Barcelona-El Prat.
+2. **Sagrada Família.** Parada para verla por fuera y hacer fotos de las fachadas.
+3. **Passeig de Gràcia.** La avenida del modernismo, con la Casa Batlló y La Pedrera.
+4. **Arc de Triomf.** La puerta de ladrillo de la Exposición de 1888, al inicio del paseo.
+5. **Port Vell y monumento a Colón.** El punto donde la ciudad se abre al mar.
+6. **Montjuïc.** Subida en coche a la colina, con vistas sobre la ciudad y el puerto.
+7. **Barrio Gótico.** Un paseo a pie por las callejuelas medievales para estirar las piernas.
+8. **Regreso al aeropuerto.** El conductor os deja en la terminal de salida.
+
+## A quién se lo recomiendo
+
+- A viajeros con una escala de unas siete horas o más en Barcelona.
+- A quien llega con maletas y quiere aprovechar el día antes de ir al hotel o al puerto.
+
+## A quién no se lo recomiendo
+
+- A quien tiene una escala corta: entre desembarcar y volver a pasar el control se van casi dos horas.
+- A quien quiere entrar en la Sagrada Família: aquí se ve solo por fuera.
 
 ## Cómo funciona
 

@@ -96,21 +96,27 @@ preciosGrupo:
 
 ## El recorrido
 
-La Sierra de Huelva se ubica en el Parque Natural de la Sierra de Aracena y Picos de Aroche, es uno de los espacios naturales más bellos de Andalucía occidental. Es famosa por sus dehesas y la cría del cerdo ibérico, pero también por un paisaje donde pueblos encalados se enconden entre las montañas.
+Una excursión privada desde Sevilla a la Sierra de Huelva, dentro del Parque Natural Sierra de Aracena y Picos de Aroche: dehesas de encinas, pueblos encalados y la tierra del jamón ibérico. Es una Andalucía verde y poco conocida, a la que casi nadie llega sin coche.
 
-La excursión comienza con la recogida de los clientes en el hotel o apartamento en Sevilla, desde allí nos trasladamos hacia Almonaster la Real para dsirutar de uno de los pueblos más interesantes de la comarca. LA antiqgua mezuita almohade es muy desoocida y ubiocaca en un entorno privilegiado, siendo la más antigua de la penisnsula iberica. Continuamos hacia Alajar para descubrir la Peña de Arias Montano. El lugar más mágico de la Sierra de Aracena y Picos de Aroche es la Peña de Arias Montano situado en el municipio de Alájar, Huelva.
-
-En ella se celebra cada septiembre la romería comarcal, la de la Reina de los Ángeles. Y la habitó siglos atrás el humanista y consejero de Felipe II Benito Arias Montano, que se retiró a un lugar tan inaudito para su rango al creer en su fuerza telúrica.
-
-En la Peña de Arias Montano brotan manantiales y ofrece una de las grandes vistas de la sierra.Terminamos el tour en Aracena, donde descubriremos una arquitectura llamada "regionalista" realizada por Aníbal González, además de disfrutar de un gastronomía de montaña, donde visitaremos además las famosas Grutas de las Maravillas antes de regresar a Sevilla.
+Tras la recogida en vuestro alojamiento, el día pasa por **Almonaster la Real**, con su antigua mezquita en lo alto del pueblo, y por **Aracena**, donde hacéis una visita guiada privada por sus calles y subís al castillo. Después de comer se sigue hasta **Alájar** y la **Peña de Arias Montano**, un mirador sobre la sierra, y a la vuelta se para en una **dehesa** para ver cómo se cría el cerdo ibérico. El almuerzo no está incluido.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Parque Natural Sierra de Aracena.** Trayecto entre dehesas y castaños desde Sevilla, con parada en Almonaster la Real.
+2. **Aracena.** Visita guiada privada por el pueblo y sus calles.
+3. **Castillo de Aracena.** Subida a la fortaleza para ver la sierra desde arriba.
+4. **Alájar y Peña de Arias Montano.** Después de comer, el mirador más conocido de la comarca.
+5. **Dehesa de cerdo ibérico.** Parada en una finca para conocer la cría del ibérico.
+
+## A quién se lo recomiendo
+
+- A quien ya ha visto los pueblos blancos de Cádiz y quiere otra sierra.
+- A quien le interesa la gastronomía y el origen del jamón ibérico.
+
+## A quién no se lo recomiendo
+
+- A quien busca grandes monumentos: aquí lo que cuenta es el paisaje y los pueblos.
+- A quien no quiere pasar tiempo en carretera: son ocho horas y media con varios traslados.
 
 ## Cómo funciona
 

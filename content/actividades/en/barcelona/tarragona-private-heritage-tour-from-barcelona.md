@@ -99,22 +99,28 @@ preciosGrupo:
 
 ## The itinerary
 
-Take a trip to Tarragona and explore its rich history with a private driver-guide. After a 100 km ride, reach this ancient port city, known for its Roman ruins and religious landmarks.
+Tarragona was Tarraco, capital of Roman Hispania, and lies about 100 kilometres from Barcelona. With a private car and driver you can see it in a long half day: 6 hours including the drive there and back and the stops, with pickup from your accommodation.
 
-Start at Tarragona Amphitheatre, a site where 13,000 spectators once watched gladiator battles. Then, visit Tarragona Cathedral, a stunning 12th-century Romanesque-Gothic landmark, also a Game of Thrones filming location. Stroll through the city's historic center and explore the lively Central Market.
-
-Stop at Balcó del Mediterrani for breathtaking sea views before heading to the Ferreres Aqueduct, a remarkable 249-meter-long Roman bridge.
-
-Enjoy a fully customizable experience with hotel pickup and drop-off. After taking in Tarragona’s highlights, return comfortably to your accommodation in Barcelona.
+The visit is split between the Roman and the medieval. You start at the **Amphitheatre** by the sea, go up to the **Cathedral** and the old town, pass the **Central Market** and the Rambla Nova as far as the **Balcó del Mediterrani** and, on the way back, stop at the **Ferreres Aqueduct**. The driver speaks English and gives you pointers, but is not an official guide. Tickets for the Amphitheatre and the Cathedral are not included.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Pickup in Barcelona.** At your hotel or apartment, at the time you choose.
+2. **Tarragona Cathedral.** A Romanesque-Gothic church dedicated to Saint Thecla, at the top of the old town. Entry not included.
+3. **Roman Amphitheatre.** From the 2nd century, with the sea behind it. Entry not included.
+4. **Rambla Nova and Central Market.** A walk through the centre and the lanes of the upper town.
+5. **Balcó del Mediterrani.** The viewpoint over the sea, the port and Miracle beach.
+6. **Ferreres Aqueduct.** The Pont del Diable, a stretch of Roman aqueduct in the middle of a pine wood.
+
+## Who I recommend it for
+
+- Anyone interested in Roman history who wants something other than Gaudí.
+- Anyone who has already seen Barcelona and wants a relaxed half-day trip.
+
+## Who I don't recommend it for
+
+- Anyone after a detailed archaeological explanation: there is no guide inside the monuments.
+- Anyone happy to take the train: there are direct trains and it costs far less.
 
 ## How it works
 

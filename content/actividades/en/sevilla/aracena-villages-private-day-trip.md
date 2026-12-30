@@ -96,23 +96,27 @@ preciosGrupo:
 
 ## The itinerary
 
-The Sierra de Huelva is located in the Sierra de Aracena and Picos de Aroche Natural Park and is one of the most beautiful natural areas in western Andalusia. It is famous for its pastures and Iberian pig farming, but also for a landscape where whitewashed villages nestle among the mountains.
+A private trip from Seville to the Sierra de Huelva, inside the Sierra de Aracena and Picos de Aroche Natural Park: holm-oak pastures, whitewashed villages and the home of Iberian ham. This is a green, little-known Andalusia that hardly anyone reaches without a car.
 
-The excursion begins with pickup from your hotel or apartment in Seville. From there, we travel to Almonaster la Real to enjoy one of the most interesting villages in the region. The ancient Almohad mosque is very unique and located in a privileged setting, being the oldest in the Iberian Peninsula. We continue to Alajar to discover the Peña de Arias Montano. The most magical place in the Sierra de Aracena and Picos de Aroche is the Peña de Arias Montano, located in the municipality of Alájar, Huelva.
-
-The regional pilgrimage, that of the Queen of the Angels, is held here every September. Centuries ago, the humanist and advisor to Philip II, Benito Arias Montano, lived here. He retired to such an unusual place for his status, believing in its telluric power.
-
-Spring springs gush forth from the Peña de Arias Montano, offering one of the most magnificent views of the mountains.
-
-We conclude the tour in Aracena, where we will discover the so-called "regionalist" architecture designed by Aníbal González, as well as enjoy mountain cuisine. We will also visit the famous Grutas de las Maravillas before returning to Seville.
+After pickup at your accommodation, the day takes in **Almonaster la Real**, with its old mosque above the village, and **Aracena**, where you have a private guided walk through its streets and go up to the castle. After lunch you continue to **Alájar** and the **Peña de Arias Montano**, a viewpoint over the hills, and on the way back you stop at a **dehesa** to see how Iberian pigs are raised. Lunch is not included.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Sierra de Aracena Natural Park.** The drive from Seville through pastures and chestnut woods, with a stop in Almonaster la Real.
+2. **Aracena.** A private guided visit of the town and its streets.
+3. **Aracena Castle.** Up to the fortress for a view of the hills from above.
+4. **Alájar and Peña de Arias Montano.** After lunch, the best-known viewpoint in the area.
+5. **Iberian pig dehesa.** A stop at an estate to learn how Iberian pigs are reared.
+
+## Who I recommend it for
+
+- Anyone who has already seen the white villages of Cádiz and wants a different range of hills.
+- Anyone interested in food and where Iberian ham comes from.
+
+## Who I don't recommend it for
+
+- Anyone looking for major monuments: here it is the landscape and the villages that count.
+- Anyone who does not want much time on the road: it is eight and a half hours with several drives.
 
 ## How it works
 

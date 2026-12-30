@@ -93,15 +93,25 @@ preciosGrupo:
 
 ## El recorrido
 
-El conductor os recoge en Málaga y os lleva a El Torcal, con sus formas de roca caliza, y a Antequera, con su casco antiguo y sus dólmenes Patrimonio de la Humanidad.
+Una excursión hacia el interior, lejos de la costa: prehistoria, un paisaje de roca que parece de otro planeta y una ciudad andaluza de las de verdad, todo en 6 horas y con coche y conductor solo para vosotros.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+Primero los **Dólmenes de Antequera**, Patrimonio Mundial, tres sepulcros levantados con losas enormes. Después subís al **Torcal**, un paraje kárstico con senderos señalizados entre formaciones de caliza; el conductor os espera mientras camináis lo que queráis. Y para terminar, **Antequera**, con su alcazaba, sus iglesias y sus plazas, buen sitio para comer. Decidid al reservar cuánto queréis andar: el Torcal puede ser un paseo de veinte minutos o una ruta de dos horas.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
+1. **Dólmenes de Antequera.** Menga, Viera y El Romeral, monumentos megalíticos declarados Patrimonio Mundial.
+2. **Paraje Natural de El Torcal.** Formaciones de caliza modeladas por la erosión y senderos de distinta longitud.
+3. **Antequera.** Paseo por el centro histórico, con la fortaleza en lo alto y parada para comer.
+
+## A quién se lo recomiendo
+
+- A quien le gusta la naturaleza y caminar un poco, sin llegar a hacer una ruta exigente.
+- A quien ya conoce Málaga y busca algo que no sea playa.
+
+## A quién no se lo recomiendo
+
+- A quien tiene problemas de movilidad: los senderos del Torcal son de piedra irregular.
+- A quien viaja en pleno invierno sin ropa de abrigo: arriba hace frío y a veces hay niebla.
 
 ## Cómo funciona
 

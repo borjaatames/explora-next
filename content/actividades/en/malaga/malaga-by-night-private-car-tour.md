@@ -99,15 +99,27 @@ preciosGrupo:
 
 ## The itinerary
 
-Discover Malaga’s enchanting nighttime beauty on this private, 2-hour panoramic ride through historic streets and glowing landmarks. Begin in Malaga Centro, where lantern-lit alleys, buzzing cafés, and jasmine scents set a charming tone. Stroll down Calle Larios, the city’s elegant pedestrian street lit up at night. Stop at the Malaga Roman Theatre, its ancient ruins softly illuminated under the stars. Then admire the dramatic, floodlit exterior of the Alcazaba, a Moorish fortress rich in history. Finally, head up to the Parador de Málaga Gibralfaro for sweeping night views over the city and sea. With a friendly English-speaking driver and fully customizable stops, this relaxing ride is the perfect way to experience Malaga’s magic after sunset. Includes hotel pickup and drop-off for maximum comfort.
+Málaga changes when the sun goes down: the heat drops, the monuments are lit and the centre fills with people on the terraces. This 2-hour private ride mixes stretches by car with short stops on foot, and lets you see the city illuminated without much walking after a day at the beach or sightseeing.
+
+You start in the **historic centre** and **Calle Larios**, continue to the **Roman Theatre** and the walls of the **Alcazaba**, seen from outside at night, and finish by driving up to the **Gibralfaro viewpoint**, next to the Parador, with the whole bay below. You do not go inside any monument: they are closed at that hour.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Historic centre.** Lanes, tapas bars and early-evening atmosphere.
+2. **Calle Larios.** Málaga's main pedestrian street, lit up.
+3. **Roman Theatre.** The 1st-century seating at the foot of the Alcazaba, under night lighting.
+4. **Alcazaba.** The walls of the Moorish fortress, seen from outside.
+5. **Gibralfaro viewpoint.** The best night view of the city, the port and the sea.
+
+## Who I recommend it for
+
+- Couples who want a relaxed plan before or after dinner.
+- Anyone with a single night in Málaga, for example on a cruise stop.
+
+## Who I don't recommend it for
+
+- Anyone who wants to visit the Alcazaba or Gibralfaro inside: go in the daytime.
+- Anyone who prefers to stroll: the centre is flat and easy on foot.
 
 ## How it works
 

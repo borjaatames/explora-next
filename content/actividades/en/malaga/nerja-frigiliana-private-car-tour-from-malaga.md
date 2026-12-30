@@ -98,13 +98,25 @@ preciosGrupo:
 
 ## The itinerary
 
-Escape the buzz of Málaga on this private countryside and coastline ride to Frigiliana and Nerja. Begin your journey in the whitewashed village of Frigiliana, with its storybook alleys, hidden courtyards, and sweeping views to the sea. Then head down to Nerja Old Town, where sunlit plazas meet dramatic clifftop views. Stroll along the Balcón de Europa, a scenic lookout over the Mediterranean. If you're up for a bit of adventure, opt for a visit to the Nerja Caves, an awe-inspiring underground world of massive chambers and ancient rock formations (ticket required). The tour is fully customizable and private, with pickup and dropoff included by a professional English-speaking driver. Whether you're after sea views, village charm, or natural wonders, this full-day ride offers a relaxing and unforgettable experience along the eastern Costa del Sol.
+The Axarquía, east of Málaga, in 6 hours: a white mountain village and a seaside town, with the option of adding a cave. You travel in a private car with a driver who picks you up and drops you at your accommodation.
+
+It makes sense to go up to **Frigiliana** first, before the heat builds and the coaches arrive: cobbled slopes, whitewashed houses and sea views from the top. Then you drive down to **Nerja** and the **Balcón de Europa**, with time left for lunch or a swim at one of the coves. If you are interested in the **Nerja Caves**, say so at the start so the time can be shared out: the ticket is paid separately and the visit takes about an hour.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
+1. **Frigiliana.** A white village on the mountainside with an old quarter of Moorish origin. On foot.
+2. **Nerja and Balcón de Europa.** The viewpoint over the Mediterranean, the old town and the coves.
+3. **Nerja Caves (optional).** Large underground chambers with stalactites, a few minutes from the centre. Entry not included.
+
+## Who I recommend it for
+
+- Anyone who wants to see a white village without going as far as Ronda.
+- Anyone who wants to combine a walk, views and some beach time in one day.
+
+## Who I don't recommend it for
+
+- Anyone who struggles with slopes: Frigiliana is all hills and steps.
+- Anyone who only wants the caves: there are cheaper group trips that go straight there.
 
 ## How it works
 

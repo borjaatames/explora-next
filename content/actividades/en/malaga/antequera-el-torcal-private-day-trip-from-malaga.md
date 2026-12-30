@@ -97,13 +97,25 @@ preciosGrupo:
 
 ## The itinerary
 
-Escape the coast and discover inland Andalusia with this private day trip from Málaga. Begin at the Antequera Dolmens, ancient Bronze Age tombs steeped in mystery and history. Then, explore the El Torcal Nature Reserve, famous for its surreal limestone formations and scenic hiking trails. Finally, stroll through Antequera Town, with its quaint streets, hilltop fortress, and lively plazas. Enjoy optional stops for tapas or lunch and tailor the experience to your interests and pace. Your friendly, English-speaking driver ensures a comfortable ride throughout, with hotel pickup and dropoff included. Customize the itinerary, walking level, and timing for a truly personal journey into the cultural and natural soul of Andalusia.
+A trip inland, away from the coast: prehistory, a rock landscape that looks like another planet and a proper Andalusian town, all in 6 hours with a car and driver just for you.
+
+First the **Antequera Dolmens**, a World Heritage site: three tombs built with enormous slabs. Then you go up to **El Torcal**, a karst reserve with marked trails among limestone formations; the driver waits while you walk as much as you like. And to finish, **Antequera**, with its fortress, churches and squares, a good place for lunch. Decide when booking how much you want to walk: El Torcal can be a twenty-minute stroll or a two-hour route.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
+1. **Antequera Dolmens.** Menga, Viera and El Romeral, megalithic monuments on the World Heritage list.
+2. **El Torcal Nature Reserve.** Limestone formations shaped by erosion and trails of different lengths.
+3. **Antequera.** A walk through the historic centre, with the fortress above and a stop for lunch.
+
+## Who I recommend it for
+
+- Anyone who likes nature and a bit of walking without a demanding hike.
+- Anyone who already knows Málaga and wants something other than the beach.
+
+## Who I don't recommend it for
+
+- Anyone with limited mobility: the trails at El Torcal are uneven rock.
+- Anyone travelling in midwinter without warm clothes: it is cold up there and sometimes foggy.
 
 ## How it works
 

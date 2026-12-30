@@ -101,18 +101,30 @@ preciosGrupo:
 
 ## The itinerary
 
-Explore Malaga at your own pace on this 4-hour private sightseeing ride with an English-speaking driver. After pickup from your hotel or apartment, enjoy local insights, personal recommendations, and photo stops along the way. Customize your itinerary with highlights such as the Alcazaba, Malaga Cathedral, Ataranzas Market, Parque de Malaga, and the Museo Picasso. Stroll through Plaza del Siglo, and enjoy sweeping city views from Mirador del Gibralfaro. After your tour, your driver will drop you off at your accommodation for a smooth and relaxed finish.
+Four hours with a car and driver to see Málaga your way. The list of stops is longer than fits in that time, and that is the point: you choose with the driver what interests you and how long to stay at each place.
+
+The fixtures are usually the **Cathedral**, the **Roman Theatre**, the **Alcazaba** and the drive up to **Gibralfaro Castle**, which takes minutes by car and is hard work on foot. After that, the **La Malagueta** bullring, the **port**, **Atarazanas Market** if you go in the morning, or the fishing district of **El Palo** for a fish lunch. Entrance tickets are not included and inside the monuments you are on your own.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Málaga Cathedral.** "La Manquita", built between the 16th and 18th centuries. Entry not included.
+2. **Roman Theatre.** The oldest monument in the city, from the 1st century.
+3. **Alcazaba.** The Moorish fortress above the centre. Entry not included.
+4. **Gibralfaro Castle.** On top of the hill, with views of the city and the port. Entry not included.
+5. **La Malagueta.** The 1876 bullring, by the seafront.
+6. **Port of Málaga.** One of the oldest working ports in Spain.
+7. **Atarazanas Market.** A covered market with fresh produce stalls and tapas bars.
+8. **El Palo.** A fishing neighbourhood with beach restaurants.
+
+## Who I recommend it for
+
+- Anyone arriving by cruise ship or with only half a day in the city.
+- Anyone travelling with older people or children who wants to avoid the hills.
+
+## Who I don't recommend it for
+
+- Anyone who wants an unhurried visit to the Picasso Museum or the Alcazaba: they take up much of the four hours.
+- Anyone staying in the centre who walks well: almost everything is ten minutes away on foot.
 
 ## How it works
 

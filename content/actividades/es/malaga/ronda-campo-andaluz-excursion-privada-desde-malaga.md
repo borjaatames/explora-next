@@ -93,17 +93,27 @@ preciosGrupo:
 
 ## El recorrido
 
-El conductor os recoge en Málaga y os lleva a Ronda, con su Puente Nuevo sobre el Tajo, atravesando el campo andaluz.
+Ronda está a unas dos horas de Málaga por carretera de montaña, y por eso esta excursión dura 9 horas. A cambio, vais en coche privado, paráis donde queráis por el camino y tenéis varias horas en una de las ciudades más espectaculares de Andalucía.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+Todo gira alrededor del **Puente Nuevo** y del tajo que parte la ciudad en dos. Desde ahí se va a pie a la **plaza de toros**, una de las más antiguas de España, al casco viejo y a los **Baños Árabes**, y a los miradores sobre el campo. El conductor puede añadir una bodega o una almazara de la zona si se lo pedís al reservar. Las entradas a la plaza de toros y a los baños no están incluidas, y la comida tampoco.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Puente Nuevo.** El puente de piedra sobre el Tajo de Ronda, la imagen de la ciudad.
+2. **Plaza de toros.** Una de las más antiguas de España, con museo. Entrada opcional, no incluida.
+3. **Casco antiguo y Baños Árabes.** Calles empedradas y restos de la Ronda andalusí. Entrada a los baños no incluida.
+4. **Miradores.** Vistas sobre el cortado y la serranía.
+5. **Parada para comer (opcional).** En Ronda o en algún punto del camino, a vuestra elección.
+
+## A quién se lo recomiendo
+
+- A quien quiere ver Ronda sin conducir por una carretera de curvas.
+- A grupos de tres o cuatro personas, que reparten el precio del coche.
+
+## A quién no se lo recomiendo
+
+- A quien se marea en carretera: buena parte del trayecto es de montaña.
+- A quien prefiere una visita explicada: existen excursiones en grupo con guía por bastante menos.
 
 ## Cómo funciona
 

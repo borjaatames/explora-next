@@ -93,20 +93,30 @@ preciosGrupo:
 
 ## El recorrido
 
-Cuatro horas con coche y conductor para ver lo principal de Málaga, desde el centro hasta el mirador de Gibralfaro, con paradas donde queráis.
+Cuatro horas con coche y conductor para ver Málaga a vuestra medida. La lista de paradas es más larga de lo que cabe en ese tiempo, y esa es la idea: elegís con el conductor qué os interesa y cuánto os quedáis en cada sitio.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+Los fijos suelen ser la **Catedral**, el **Teatro Romano**, la **Alcazaba** y la subida al **castillo de Gibralfaro**, que en coche se hace en minutos y a pie cuesta. A partir de ahí, la plaza de toros de **La Malagueta**, el **puerto**, el **mercado de Atarazanas** si vais por la mañana, o el barrio marinero de **El Palo** para comer pescado. Las entradas no están incluidas y dentro de los monumentos vais por libre.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Catedral de Málaga.** «La Manquita», levantada entre los siglos XVI y XVIII. Entrada no incluida.
+2. **Teatro Romano.** El monumento más antiguo de la ciudad, del siglo I.
+3. **Alcazaba.** La fortaleza árabe sobre el centro. Entrada no incluida.
+4. **Castillo de Gibralfaro.** En lo alto del monte, con vistas a la ciudad y al puerto. Entrada no incluida.
+5. **La Malagueta.** La plaza de toros de 1876, junto al paseo marítimo.
+6. **Puerto de Málaga.** Uno de los puertos en activo más antiguos de España.
+7. **Mercado de Atarazanas.** Mercado cubierto con puestos de producto fresco y bares de tapas.
+8. **El Palo.** Barrio de pescadores con chiringuitos en la playa.
+
+## A quién se lo recomiendo
+
+- A quien llega en crucero o tiene solo medio día en la ciudad.
+- A quien viaja con personas mayores o con niños y quiere evitar las cuestas.
+
+## A quién no se lo recomiendo
+
+- A quien quiere visitar con calma el Museo Picasso o la Alcazaba: se llevan buena parte de las cuatro horas.
+- A quien se aloja en el centro y camina bien: casi todo está a diez minutos a pie.
 
 ## Cómo funciona
 

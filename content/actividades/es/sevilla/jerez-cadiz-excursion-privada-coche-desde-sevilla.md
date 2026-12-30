@@ -93,19 +93,29 @@ preciosGrupo:
 
 ## El recorrido
 
-El conductor os recoge en Sevilla y os lleva a Jerez, tierra del vino de Jerez y del caballo, y a Cádiz, rodeada de mar.
+Dos ciudades muy distintas de la provincia de Cádiz en 8 horas, saliendo de Sevilla con coche y conductor privado. Jerez es caballos, vino y un casco señorial; Cádiz es mar por los cuatro costados.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+En **Jerez** las paradas posibles son la **Real Escuela Andaluza del Arte Ecuestre**, el **Alcázar** y la **Catedral**; no da tiempo a entrar en todo, así que conviene elegir una. En **Cádiz** se pasea por el **barrio del Pópulo**, el más antiguo, se ve la **Catedral** con su cúpula dorada y se termina en la **playa de La Caleta**, con tiempo para tapear en La Viña. Las entradas no están incluidas y el conductor no entra en los monumentos.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Recogida en Sevilla.** En vuestro alojamiento, a la hora acordada.
+2. **Real Escuela Andaluza del Arte Ecuestre.** Una de las grandes academias de equitación clásica del mundo. Entrada no incluida.
+3. **Alcázar de Jerez.** Antigua fortaleza andalusí con jardines. Entrada no incluida.
+4. **Catedral de Jerez.** Templo del siglo XVII levantado sobre la antigua mezquita mayor.
+5. **Cádiz y barrio del Pópulo.** Una de las ciudades habitadas más antiguas de Europa.
+6. **Catedral de Cádiz.** Construida entre 1722 y 1838, con su cúpula de azulejos dorados. Entrada no incluida.
+7. **Playa de La Caleta.** La playa del casco histórico, entre dos castillos.
+
+## A quién se lo recomiendo
+
+- A quien quiere conocer la Andalucía atlántica sin cambiar de hotel.
+- A quien le interesa el mundo del caballo o el vino de Jerez.
+
+## A quién no se lo recomiendo
+
+- A quien quiere ver el espectáculo de la Real Escuela: hay que cuadrar día y hora y comprar la entrada aparte.
+- A quien quiere playa de verdad: aquí solo da tiempo a asomarse.
 
 ## Cómo funciona
 

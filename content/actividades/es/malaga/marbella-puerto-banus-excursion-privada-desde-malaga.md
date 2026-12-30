@@ -93,14 +93,24 @@ preciosGrupo:
 
 ## El recorrido
 
-Recorrido en coche privado por la Costa del Sol: el casco antiguo de Marbella, con la plaza de los Naranjos, y el puerto deportivo de Puerto Banús.
+La cara más conocida de la Costa del Sol en una excursión de 6 horas desde Málaga, con coche y conductor privado. Solo hay dos paradas, así que el ritmo es tranquilo y hay tiempo libre de sobra en cada una.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+En **Marbella** lo que merece la pena es el casco antiguo: calles encaladas, macetas, tiendas pequeñas y la plaza de los Naranjos. Después, **Puerto Banús**, a pocos minutos, que es otro mundo: yates, coches caros, tiendas de lujo y terrazas frente al puerto deportivo. No hay monumentos de pago ni entradas que reservar; es un día de pasear, mirar y sentarse a comer.
 
 ## Día a día
 
-1. ****
-1. ****
+1. **Casco antiguo de Marbella.** Callejuelas blancas, plazas escondidas y buganvillas. Tiempo libre para pasear y comprar.
+2. **Puerto Banús.** El puerto deportivo de los superyates, con tiendas de lujo y terrazas.
+
+## A quién se lo recomiendo
+
+- A quien quiere un día relajado, sin madrugar y sin monumentos.
+- A quien disfruta de las compras y de sentarse en una terraza.
+
+## A quién no se lo recomiendo
+
+- A quien busca historia o paisaje: Ronda, Antequera o Nerja dan más de sí.
+- A quien va justo de presupuesto: hay autobuses directos de Málaga a Marbella.
 
 ## Cómo funciona
 

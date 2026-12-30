@@ -93,18 +93,28 @@ preciosGrupo:
 
 ## El recorrido
 
-El conductor os recoge en Barcelona y os lleva a Tarragona, la antigua Tarraco, con su anfiteatro junto al mar y su casco antiguo.
+Tarragona fue Tarraco, capital de la Hispania romana, y está a unos 100 kilómetros de Barcelona. Con coche y conductor privado se ve en medio día largo: 6 horas entre ida, vuelta y paradas, con recogida en vuestro alojamiento.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+La visita se reparte entre lo romano y lo medieval. Empezáis por el **Anfiteatro**, junto al mar, subís a la **Catedral** y al casco antiguo, pasáis por el **Mercado Central** y la Rambla Nova hasta el **Balcó del Mediterrani** y, ya de vuelta, paráis en el **acueducto de les Ferreres**. El conductor habla inglés y os orienta, pero no es guía oficial. Las entradas al Anfiteatro y a la Catedral no están incluidas.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Recogida en Barcelona.** En el hotel o apartamento, a la hora que elijáis.
+2. **Catedral de Tarragona.** Templo románico-gótico dedicado a Santa Tecla, en lo alto del casco antiguo. Entrada no incluida.
+3. **Anfiteatro romano.** Del siglo II, con el mar de fondo. Entrada no incluida.
+4. **Rambla Nova y Mercado Central.** Paseo por el centro y por las callejuelas de la parte alta.
+5. **Balcó del Mediterrani.** El mirador sobre el mar, el puerto y la playa del Miracle.
+6. **Acueducto de les Ferreres.** El Pont del Diable, un tramo del acueducto romano en mitad del pinar.
+
+## A quién se lo recomiendo
+
+- A quien le interesa la historia romana y quiere algo distinto de Gaudí.
+- A quien ya ha visto Barcelona y busca una excursión tranquila de medio día.
+
+## A quién no se lo recomiendo
+
+- A quien quiere una explicación arqueológica detallada: aquí no hay guía dentro de los monumentos.
+- A quien no le importa ir en tren: hay trenes directos y sale mucho más barato.
 
 ## Cómo funciona
 

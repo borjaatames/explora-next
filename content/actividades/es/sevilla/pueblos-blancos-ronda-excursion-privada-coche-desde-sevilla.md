@@ -93,16 +93,26 @@ preciosGrupo:
 
 ## El recorrido
 
-El conductor os recoge en Sevilla y os lleva por los pueblos blancos de la sierra hasta Ronda.
+La ruta clásica de los pueblos blancos, pero sin autobús ni horarios de grupo: 8 horas con coche y conductor desde Sevilla, parando el tiempo que queráis en cada pueblo.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+El día tiene tres escenarios. **Zahara de la Sierra**, un pueblo blanco colgado sobre un embalse de agua turquesa. **Setenil de las Bodegas**, donde las casas están metidas bajo enormes salientes de roca y se toma algo con la piedra por techo. Y **Ronda**, con el Puente Nuevo sobre el tajo. Entre uno y otro, carretera de sierra entre olivares. El conductor habla inglés y adapta el orden y las paradas; no hay entradas incluidas ni visitas guiadas.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Recogida en Sevilla.** En vuestro alojamiento, a la hora que elijáis.
+2. **Zahara de la Sierra.** Pueblo blanco bajo un castillo, con vistas al embalse.
+3. **Setenil de las Bodegas.** Calles enteras construidas bajo la roca.
+4. **Ronda.** La ciudad partida por el Tajo, con el Puente Nuevo y el casco histórico.
+
+## A quién se lo recomiendo
+
+- A quien quiere ver Ronda y de paso dos pueblos que los grupos grandes ven con prisa.
+- A fotógrafos y a quien disfruta de la carretera tanto como del destino.
+
+## A quién no se lo recomiendo
+
+- A quien se marea con las curvas: es un día largo de carretera de montaña.
+- A quien quiere dedicarle a Ronda el día entero: aquí son unas dos horas.
 
 ## Cómo funciona
 

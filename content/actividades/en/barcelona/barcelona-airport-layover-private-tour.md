@@ -97,18 +97,30 @@ preciosGrupo:
 
 ## The itinerary
 
-Make the most of your layover with a private, fully customizable city tour from Barcelona Airport. Enjoy pickup and drop-off at Josep Tarradellas Barcelona-El Prat Airport in a comfortable, air-conditioned vehicle with Wi-Fi, bottled water, and your professional English-speaking driver. In just a few hours, explore Barcelona’s most iconic landmarks, from the breathtaking Sagrada Familia and elegant Passeig de Gràcia to the Arc de Triomf and historic Gothic Quarter. Capture sea views at Port Vell, visit Montjuïc Castle for panoramic city vistas, and unwind amid architecture, history, and Mediterranean charm. With the option to extend your tour directly from the app, this private Barcelona layover ride transforms waiting time into an unforgettable sightseeing experience before your next flight.
+Designed for anyone with a long layover at El Prat who would rather not spend it in the terminal. The driver meets you at the airport, shows you the essentials of Barcelona in about 5 hours and gets you back in time for your next flight. You travel in a car just for your group, with Wi-Fi and water, and you can leave hand luggage inside during the stops.
+
+The usual order is the **Sagrada Família**, **Passeig de Gràcia**, the **Arc de Triomf**, **Port Vell**, the drive up **Montjuïc** and a short walk in the **Gothic Quarter**. Everything is seen from outside: entry to the Sagrada Família is not included and, on a layover, going in is rarely worth the time. Allow for security on the way back and agree with the driver which stops to drop if time is tight.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Airport pickup.** The driver waits for you in arrivals at Barcelona-El Prat.
+2. **Sagrada Família.** A stop to see it from outside and photograph the façades.
+3. **Passeig de Gràcia.** The avenue of Modernisme, with Casa Batlló and La Pedrera.
+4. **Arc de Triomf.** The brick gateway of the 1888 Exhibition, at the head of the promenade.
+5. **Port Vell and Columbus Monument.** Where the city opens onto the sea.
+6. **Montjuïc.** A drive up the hill, with views over the city and the port.
+7. **Gothic Quarter.** A short walk through the medieval lanes to stretch your legs.
+8. **Back to the airport.** The driver drops you at departures.
+
+## Who I recommend it for
+
+- Travellers with a layover of around seven hours or more in Barcelona.
+- Anyone arriving with luggage who wants to use the day before heading to the hotel or the port.
+
+## Who I don't recommend it for
+
+- Anyone on a short layover: getting off the plane and back through security takes almost two hours.
+- Anyone who wants to go inside the Sagrada Família: here you only see the outside.
 
 ## How it works
 
