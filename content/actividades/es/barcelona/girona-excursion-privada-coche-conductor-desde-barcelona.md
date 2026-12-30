@@ -91,19 +91,29 @@ preciosGrupo:
 
 ## El recorrido
 
-El conductor os recoge en Barcelona y os lleva a Girona, con su casco antiguo amurallado, el barrio judío y las casas de colores sobre el río Onyar.
+Girona está a poco más de una hora de Barcelona y su casco antiguo se recorre a pie en una mañana: la catedral con su gran escalinata, el barrio judío y las casas de colores sobre el río Onyar. Muchos la conocen por Juego de Tronos, que rodó aquí escenas de la sexta temporada. La excursión añade dos pueblos medievales del Empordà, Pals y Peratallada, a los que sin coche es difícil llegar.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta y las entradas no están incluidas.
 
 ## Día a día
 
-1. **Barcelona / Starting Point**
-1. **Girona - The Game Of Thrones Town**
-1. **Girona Cathedral**
-1. **Onyar River**
-1. **Medieval Town of Pals**
-1. **Jewish Quarter**
-1. **Medieval Town of Peratallada**
+1. **Recogida en Barcelona.** El conductor os recoge en vuestro alojamiento a la hora que elijáis.
+2. **Casco antiguo de Girona.** La Força Vella, el recinto medieval donde se rodaron escenas de Braavos, Antigua y Desembarco del Rey.
+3. **Catedral de Girona.** En lo alto de una escalinata de casi noventa peldaños. Su nave gótica es la más ancha del mundo en su estilo.
+4. **Barrio judío (El Call).** Un laberinto de callejones y patios, de las juderías mejor conservadas de Europa.
+5. **Casas del Onyar.** Las fachadas de colores sobre el río, vistas desde los puentes.
+6. **Pals.** Pueblo medieval sobre una colina, con torre románica y vistas a los arrozales del Empordà.
+7. **Peratallada.** A 22 km de Girona, conserva el trazado medieval, con calles talladas en la roca y plaza porticada.
+
+## A quién se lo recomiendo
+
+- A quien quiere ver Girona y, además, los pueblos del Empordà en el mismo día.
+- A seguidores de Juego de Tronos que quieren localizar los escenarios a su ritmo.
+
+## A quién no se lo recomiendo
+
+- A quien solo quiere Girona ciudad: el tren de alta velocidad llega en unos 40 minutos.
+- A quien no puede caminar por empedrado y escaleras: los tres cascos antiguos son peatonales.
 
 ## Cómo funciona
 

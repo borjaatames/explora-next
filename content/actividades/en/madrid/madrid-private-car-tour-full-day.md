@@ -95,24 +95,29 @@ preciosGrupo:
 
 ## The itinerary
 
-If you are looking for a whole day tour that gives an in-depth look at Madrid’s most iconic and historical sites, then the “Best of Madrid" tour is the one for you. Although it is possible to walk or use public transportation to explore this beautiful city, a private, personalised tour in a comfortable, air-conditioned car is definitely a much more enjoyable way to see it. On the morning of your tour, your Welcome driver will pick you up from your accommodation and take you on your tailor-made journey through the most popular sites in Madrid. Every aspect of your tour is customizable, and points of interest can be added or taken away, however, the following itinerary is one we suggest to use as a base.
+Eight hours with a car and driver in Madrid: enough time to see the city from end to end and go into two places without rushing. The most common plan is the Royal Palace in the morning and the Prado after lunch, with the Retiro in between and the Bernabéu at the end for those who want it. The itinerary is a suggestion: stops can be removed and added.
 
-You will begin your tour at the Bernabeu Staduim, home to Madrid’s pride and joy, Real Madrid FC. From there you will drive down the picturesque Paseo de la Castellan towards Salamanca, Madrid’s most exclusive neighbourhood. This vibrant quarter is full of designer boutiques, fine dining restaurants, lovely little tapas bars and even the world-famous Plaza de Toros. There are so many unique photo opportunities in Salamanca, but the best has to be outside Las Ventas, the biggest bullring in the world.
-
-Your next stop will be in the oldest neighbourhood in Madrid, Calle Gran Via, where you will have the chance to take a relaxing walk through the stunning Botanical Gardens of Parque del Oeste. This stop is the perfect opportunity to stretch your legs and enjoy the magical history of the Temple of Debob. From the Botanical Gardens you will also have the chance to marvel at the majestic architecture of the Royal Palace of Madrid, reconstructed in 1755. Close by is the historical Atocha railway station, the Triumphal Arch and some of the city’s most stunning fountains.
+The driver speaks English and gives you pointers on the way, but is not an official guide: inside the monuments you are on your own and tickets are not included.
 
 ## Day by day
 
-1. **Palacio Real**
-1. **Puerta del Sol**
-1. **Calle Gran Via**
-1. **Plaza Mayor**
-1. **Prado Museum**
-1. **Retiro Park**
-1. **Puerta de Alcala**
-1. **Palace & Fountain of Cibeles**
-1. **Bernabeu Stadium**
-1. **Temple of Debod**
+1. **Royal Palace.** The official residence of the Royal Family. Inside, the state rooms and the armoury need an hour and a half.
+2. **Puerta del Sol and Plaza Mayor.** Kilometre zero and the arcaded square, five minutes' walk apart.
+3. **Gran Vía.** The avenue of theatres, driven by car as far as Cibeles.
+4. **Cibeles and Puerta de Alcalá.** Cibeles Palace, opened in 1919 as the central post office, and the monumental gate.
+5. **Retiro Park.** 125 hectares to stroll: the lake, the Crystal Palace and the rose garden.
+6. **Prado Museum.** One of the finest collections of European painting in the world. Two hours cover Velázquez, Goya, El Greco and Bosch.
+7. **Santiago Bernabéu Stadium.** Real Madrid's stadium, opened in 1947. The tour inside is booked separately.
+
+## Who I recommend it for
+
+- Anyone spending a full day in Madrid who wants to make the most of it without public transport.
+- Anyone travelling with older people: the car waits at each stop and avoids long distances.
+
+## Who I don't recommend it for
+
+- Anyone who wants to spend the day in museums: no car is needed for that.
+- Anyone looking for an official guide to explain the Prado or the Palace.
 
 ## How it works
 

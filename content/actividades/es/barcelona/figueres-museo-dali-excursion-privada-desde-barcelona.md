@@ -90,15 +90,26 @@ preciosGrupo:
 
 ## El recorrido
 
-El conductor os recoge en Barcelona y os lleva a Figueres, donde está el Teatro-Museo Dalí. Las entradas no están incluidas.
+Figueres está a hora y media de Barcelona por autopista, y casi todo el que va lo hace por una sola razón: el Teatro-Museo Dalí, que el propio pintor diseñó sobre el antiguo teatro municipal de su ciudad natal y donde está enterrado. El coche os deja en el centro, entráis al museo a vuestro ritmo y queda tiempo para pasear por la Rambla de Figueres y comer antes de volver.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro del museo la visita es por vuestra cuenta.
 
 ## Día a día
 
-1. **Barcelona / Starting Point**
-1. **Figueres**
-1. **Salvador Dalí Theatre and Museum**
+1. **Recogida en Barcelona.** El conductor os recoge en vuestro alojamiento a la hora que elijáis.
+2. **Figueres.** Llegada tras hora y media de carretera. Paseo por el centro y la Rambla, la ciudad donde nació Dalí en 1904.
+3. **Teatro-Museo Dalí.** El museo que Dalí concibió como una obra más: la cúpula de cristal, la sala Mae West y su tumba bajo el escenario. Calculad unas dos horas.
+4. **Regreso a Barcelona.** Vuelta por autopista hasta vuestro alojamiento. Al ser privado, podéis pedir una parada en el camino si sobra tiempo.
+
+## A quién se lo recomiendo
+
+- A quien quiere ver el museo Dalí sin depender de horarios de tren ni de un grupo.
+- A familias o grupos de hasta cuatro que reparten el precio del coche.
+
+## A quién no se lo recomiendo
+
+- A quien busca una explicación experta de la obra de Dalí: el conductor no entra al museo ni hace de guía.
+- A quien viaja solo y con presupuesto ajustado: el tren de alta velocidad llega a Figueres en menos de una hora.
 
 ## Cómo funciona
 

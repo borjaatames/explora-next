@@ -96,24 +96,30 @@ preciosGrupo:
 
 ## The itinerary
 
-Make the most out of your stay in Barcelona and let your local driver show you around in a 2-hour fully customizable tour. Admire the most popular attractions from the comfort of your own private car. Your Welcomer will share the historical facts, the necessary information about the sights and, of course, his personal input in order to immerse you into the Spanish lifestyle.
+Two hours by car for a first loop around Barcelona. It is for getting your bearings: you pass the Sagrada Familia, Passeig de Gràcia and the centre, go up Montjuïc for the views and, traffic permitting, reach Park Güell. It can be booked on its own or as a continuation of the transfer from the airport or port, with the luggage in the car.
 
-This tour can be booked separately or as an extension to your transfer.
-
-Reach one of Barcelona’s most famous features, the architectural work of Antoni Gaudí. Although you can see this fantastic display of art throughout different areas of the city, the best places to fully absorb its magnificence are La Sagrada Familia, the iconic attraction of the city. Along the way, you will pass by Passeig de Gracia to see two of Gaudí’s most iconic houses, La Pedrera and Casa Batlló. A bit further down you will marvel at the impressive Arc de Triomf and two of the city’s most famous squares: Plaza de España and Plaça de Catalunya, a sculpture-filled square full of lovely little shops and cafés.
-
-Heading towards the coast travelers stop by the marvelous National Palace and the Montjuic Hill. You will also drive past the famous Olympic Ring, where the 1992 Summer Olympics were held, to the beautiful Montjuïc Castle. Your driver will then take you to the coastline for your last stops of the day, the lovely Olympic and Vell ports. Both ports have stunning sea views and amazing traditional architecture. It is recommended to finish your ride at the highest point in Barcelona, Tibidabo Hill, standing a gigantic 512 meters high. From the top of this stunning mountain, you will get a spectacular 360° views of the entire city. Alternatively, if you have time you may visit the colorful Park Güell.
+The driver speaks English and gives you pointers on the way, but is not an official guide. In two hours everything is seen from outside, with two or three short photo stops.
 
 ## Day by day
 
-1. **La Sagrada Familia**
-1. **Passeig de Gracia**
-1. **Arc de Triomf**
-1. **Plaça de Catalunya**
-1. **La Rambla**
-1. **National Palace**
-1. **Montjuic Hill**
-1. **Park Güell**
+1. **Sagrada Familia.** A stop to see Gaudí's basilica from the square.
+2. **Passeig de Gràcia.** Casa Batlló and La Pedrera, from the car or with a brief stop.
+3. **Arc de Triomf.** The brick arch of the 1888 World Fair.
+4. **Plaça de Catalunya.** The point where the old town and the Eixample meet.
+5. **La Rambla.** The promenade towards the port, along its side lane.
+6. **Palau Nacional.** The monumental façade on Montjuïc.
+7. **Montjuïc.** A viewpoint over the port and the city.
+8. **Park Güell.** A view of the entrance and the neighbourhood; going in needs a timed ticket and more time.
+
+## Who I recommend it for
+
+- Anyone arriving by cruise ship or on a stopover who wants to see some of Barcelona with the luggage safe.
+- Anyone who wants to get oriented on the first day before visiting on their own.
+
+## Who I don't recommend it for
+
+- Anyone who wants to go inside the monuments: that needs the four- or eight-hour versions.
+- Anyone who already knows Barcelona.
 
 ## How it works
 

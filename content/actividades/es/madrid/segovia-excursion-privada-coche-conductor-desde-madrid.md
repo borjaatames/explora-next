@@ -90,18 +90,28 @@ preciosGrupo:
 
 ## El recorrido
 
-El conductor os recoge en Madrid y os lleva a Segovia, a poco más de una hora. Tiempo para ver el Acueducto, subir por la calle Real hasta la Catedral y llegar al Alcázar.
+Segovia queda a una hora de Madrid cruzando la sierra de Guadarrama. El coche os deja junto al acueducto romano y desde ahí el casco antiguo se recorre a pie y cuesta arriba: la Plaza Mayor con la catedral, la judería y, al final, el Alcázar asomado al valle. Con siete horas da tiempo a entrar al Alcázar, comer cochinillo sin prisa y, si queréis, alargar hasta un palacio real de los alrededores.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta y las entradas no están incluidas.
 
 ## Día a día
 
-1. **Madrid**
-1. **Alcázar de Segovia**
-1. **Segovia Cathedral**
-1. **Aqueduct of Segovia**
-1. **Segovia Old Town**
-1. **Royal Palace**
+1. **Recogida en Madrid.** El conductor os recoge en vuestro alojamiento a la hora que elijáis.
+2. **Acueducto de Segovia.** Uno de los acueductos romanos mejor conservados, levantado sin argamasa hace unos 2.000 años. Es el símbolo de la ciudad y figura en su escudo.
+3. **Casco antiguo y judería.** Calles medievales entre el acueducto y la Plaza Mayor, con iglesias románicas.
+4. **Catedral de Segovia.** La última catedral gótica construida en España, empezada en el siglo XVI y terminada en 1768.
+5. **Alcázar de Segovia.** El castillo sobre la roca, con sus torres de pizarra. Merece la entrada; la torre de Juan II se sube aparte.
+6. **Palacio real (opcional).** Si sobra tiempo, parada en un antiguo pabellón de caza de 1450 convertido en residencia real, en los alrededores.
+
+## A quién se lo recomiendo
+
+- A quien quiere ver Segovia con calma y comer allí, sin mirar el reloj por el tren de vuelta.
+- A familias: el Alcázar gusta mucho a los niños.
+
+## A quién no se lo recomiendo
+
+- A quien tiene dificultad para caminar por cuestas y empedrado: el casco antiguo no se puede hacer en coche.
+- A quien viaja solo: el tren de alta velocidad llega en media hora y sale más barato.
 
 ## Cómo funciona
 

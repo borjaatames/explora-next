@@ -92,23 +92,28 @@ preciosGrupo:
 
 ## The itinerary
 
-Take a short break from Seville and explore one of the most fascinating cities of Andalusia, Cordoba. Your local driver will pick you up from your accommodation at a desired time and you will set out for a pleasant trip in a comfortable, private vehicle.
+Córdoba is about two hours from Seville by motorway, so the day is split between the road and some four hours in the city. The essential stop is the Mosque-Cathedral and the Jewish quarter around it; a few minutes' walk away are the Alcázar of the Christian Monarchs and the Roman bridge. As it is private, you can add Medina Azahara, eight kilometres out, if you give up another stop.
 
-When on the road, your Welcomer will also serve as your local guide who will share the historical facts, the necessary information about the sights and, of course, his personal input in order to immerse you into the Andalusian lifestyle.
-
-After a 2.5 hour drive, you will arrive at your destination and start exploring its monuments, relics of different eras; Roman, Arabic, and Christian. Your first stop before reaching the historic center of Cordoba is the Medina Azahara where you will find the ruins of a magnificent caliph’s palace and its gardens. As you are approaching the center, you will be amazed by the grandeur of a Roman Temple as its pillars give the impression that reach the skyline.
-
-However, the main attractions can be found in the Old Town. Visitors can take a stroll along narrow streets with picturesque houses and walls decorated with colorful flowers. A typical example of this is Calleja de las Flores, one of the most photographed spots by tourists. A few steps ahead, the landmark of Cordoba, the Mosque-Cathedral exhibiting the finest architectural beauty in the area. In the Alcazar of the Christian Monarchs, you will witness first-hand the opulence of the Catholic monarchs Roman mosaics, terraced gardens full of fish ponds, fountains, orange trees, and flowers are a delightful image. At the end of your ride, your driver will take you to the Roman Bridge to admire the Guadalquivir river.
+The driver speaks English and gives you pointers on the way, but is not an official guide: inside the monuments you are on your own and tickets are not included. Book the Mosque-Cathedral ticket ahead.
 
 ## Day by day
 
-1. **Seville**
-1. **Alcazar of the Christian Monarchs**
-1. **Roman Temple**
-1. **Mosque-Cathedral**
-1. **Medina Azahara**
-1. **Roman Bridge**
-1. **Calahorra Tower**
+1. **Pick-up in Seville.** The driver collects you from your accommodation at the time you choose.
+2. **Mosque-Cathedral.** The forest of columns and two-tone arches of the former mosque, with the Christian cathedral built in its centre. A World Heritage Site.
+3. **Alcázar of the Christian Monarchs.** A medieval fortress and palace by the Guadalquivir, with gardens and pools.
+4. **Roman bridge and Calahorra tower.** The bridge of some 250 metres over the river and the fortified tower at the far end, with the best view of the Mosque.
+5. **Roman temple.** The columns of the 1st-century temple, next to the town hall, seen from the street.
+6. **Medina Azahara (optional).** The ruins of the 10th-century palace-city on the outskirts. A World Heritage Site; it needs at least an hour and a half.
+
+## Who I recommend it for
+
+- Anyone staying in Seville who wants to see Córdoba without changing hotel or carrying luggage.
+- Anyone who wants to combine the Mosque with Medina Azahara, hard to fit into one day on public transport.
+
+## Who I don't recommend it for
+
+- Solo travellers or couples on a tight budget: the high-speed train links the two cities in about 45 minutes.
+- Anyone who wants a guided visit of the Mosque: here a guide has to be hired separately.
 
 ## How it works
 

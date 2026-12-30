@@ -95,28 +95,28 @@ preciosGrupo:
 
 ## The itinerary
 
-Explore the soul of Madrid in comfort with a private sightseeing ride through the capital’s most iconic landmarks. From regal palaces to ancient temples, this fully customizable tour gives you a complete introduction to the city’s history, architecture, and cultural flair—ideal for first-time visitors or travelers with limited time. Your English-speaking driver will guide you through the city with insight, flexibility, and local recommendations.
+Two hours by car for a first loop around Madrid: the Royal Palace, the Habsburg quarter, Puerta del Sol and Puerta de Alcalá, with a climb to the Temple of Debod for the views. It is an exteriors route, meant for your arrival day or for anyone with a long stopover who wants an idea of the city.
 
-Hotel or custom pickup and drop-off from a professional English-speaking driver / local guide
-
-100% Customizable & Private
-
-Start your tour at the majestic Palacio Real Royal Palace of Madrid (Palacio Real), the official residence of the Spanish Royal Family. This grand architectural marvel is the city’s largest building and an enduring symbol of national heritage.
-
-Continue through the historic heart of the city to Plaza Mayor Plaza Mayor, a picturesque square surrounded by red-brick facades and arched colonnades. With roots going back to the 17th century, this plaza has hosted everything from coronations to markets and bullfights.
-
-Next, you’ll pass through Puerta del Sol Puerta del Sol, Madrid’s bustling central square and the symbolic “kilometer zero” of Spain’s road network. It has long served as a hub of political, cultural, and social life.
-
-As you move toward the city’s upscale area, stop at the monumental Puerta de Alcala Puerta de Alcalá, a neoclassical triumphal arch that once served as a main gateway into Madrid’s city walls.
+The driver speaks English and gives you pointers on the way, but is not an official guide. Two hours is not enough to go into the monuments.
 
 ## Day by day
 
-1. **Palacio Real**
-1. **Plaza Mayor**
-1. **Puerta del Sol**
-1. **Puerta de Alcala**
-1. **Temple of Debod**
-1. **Basilica de San Fransisco el Grande**
+1. **Royal Palace.** The largest building in Madrid and the official residence of the Royal Family. A stop in Plaza de Oriente.
+2. **Plaza Mayor.** The arcaded square of Habsburg Madrid. You walk in for a few minutes.
+3. **Puerta del Sol.** The centre of the city and kilometre zero of Spain's roads.
+4. **Puerta de Alcalá.** The monumental gate beside the Retiro park.
+5. **Temple of Debod.** An Egyptian temple from the 2nd century BC, rebuilt in Madrid, with one of the best sunset views.
+6. **San Francisco el Grande.** The basilica in the La Latina district, known for its enormous dome.
+
+## Who I recommend it for
+
+- Anyone on a stopover or arriving in the afternoon who wants to see some of Madrid without organising anything.
+- Anyone who wants to get oriented before visiting museums and neighbourhoods on their own.
+
+## Who I don't recommend it for
+
+- Anyone who wants to go inside the Royal Palace or the Prado: that is what the four- and eight-hour versions are for.
+- Anyone staying in the centre who walks well: Sol, Plaza Mayor and the Palace are a stroll apart.
 
 ## How it works
 

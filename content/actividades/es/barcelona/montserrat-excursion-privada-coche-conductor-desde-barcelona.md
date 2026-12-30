@@ -91,17 +91,27 @@ preciosGrupo:
 
 ## El recorrido
 
-El conductor os recoge en Barcelona y os lleva a Montserrat, el monasterio entre montañas de formas imposibles, con tiempo libre para visitarlo.
+Montserrat queda a menos de una hora de Barcelona y se puede subir en tren y cremallera, pero en coche privado os ahorráis los transbordos y elegís la hora. Arriba os esperan la abadía benedictina, el museo y los miradores sobre la montaña de roca. El plan deja tiempo libre para entrar a la basílica, caminar hasta la Creu de Sant Miquel y, si os apetece, añadir una bodega de la zona a la vuelta.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: en el monasterio y el museo la visita es por vuestra cuenta, y las entradas no están incluidas.
 
 ## Día a día
 
-1. **Barcelona**
-1. **Montserrat**
-1. **Museum of Montserrat**
-1. **Sant Miquel Vew Point**
-1. **Segura Wineries Private WIne Tour (optional)**
+1. **Recogida en Barcelona.** El conductor os recoge en vuestro alojamiento a la hora que elijáis.
+2. **Monasterio de Montserrat.** La abadía de Santa María, en plena montaña. La basílica guarda la Moreneta, la Virgen negra patrona de Cataluña.
+3. **Museo de Montserrat.** Colección de arte y arqueología de la abadía, con pintura catalana y obras de grandes maestros.
+4. **Mirador de la Creu de Sant Miquel.** Paseo llano de unos veinte minutos hasta la cruz, con la mejor vista del monasterio y, en días claros, del Pirineo al delta del Llobregat.
+5. **Bodega (opcional).** Visita con cata en una bodega cercana. Cuesta unos 20 € por persona, se paga al conductor y hay que pedirla al reservar.
+
+## A quién se lo recomiendo
+
+- A quien quiere subir a Montserrat a su hora, sin transbordos de tren y cremallera.
+- A quien viaja con personas mayores o niños y agradece el coche hasta arriba.
+
+## A quién no se lo recomiendo
+
+- A quien quiere hacer senderismo largo por la montaña: el tiempo arriba da para el monasterio y un paseo corto.
+- A quien viaja solo: el tren más cremallera sale mucho más barato.
 
 ## Cómo funciona
 

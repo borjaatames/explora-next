@@ -91,19 +91,28 @@ preciosGrupo:
 
 ## El recorrido
 
-El conductor os recoge en Sevilla y os lleva a Córdoba, a hora y media, para ver la Mezquita-Catedral, la judería y el Puente Romano. Las entradas no están incluidas.
+Córdoba queda a unas dos horas de Sevilla por autovía, así que el día se reparte entre carretera y unas cuatro horas en la ciudad. Lo imprescindible es la Mezquita-Catedral y la judería que la rodea; alrededor, a pocos minutos a pie, están el Alcázar de los Reyes Cristianos y el puente romano. Al ser privado, podéis añadir Medina Azahara, a ocho kilómetros, si renunciáis a otra parada.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta y las entradas no están incluidas. Reservad la de la Mezquita con antelación.
 
 ## Día a día
 
-1. **Seville**
-1. **Alcazar of the Christian Monarchs**
-1. **Roman Temple**
-1. **Mosque-Cathedral**
-1. **Medina Azahara**
-1. **Roman Bridge**
-1. **Calahorra Tower**
+1. **Recogida en Sevilla.** El conductor os recoge en vuestro alojamiento a la hora que elijáis.
+2. **Mezquita-Catedral.** El bosque de columnas y arcos bicolores de la antigua mezquita, con la catedral cristiana levantada en su centro. Patrimonio de la Humanidad.
+3. **Alcázar de los Reyes Cristianos.** Fortaleza y palacio medieval junto al Guadalquivir, con jardines y estanques.
+4. **Puente romano y torre de la Calahorra.** El puente de unos 250 metros sobre el río y la torre fortificada del otro extremo, con la mejor vista de la Mezquita.
+5. **Templo romano.** Las columnas del templo del siglo I, junto al ayuntamiento, vistas desde la calle.
+6. **Medina Azahara (opcional).** Las ruinas de la ciudad palatina del siglo X, a las afueras. Patrimonio de la Humanidad; pide al menos hora y media.
+
+## A quién se lo recomiendo
+
+- A quien se aloja en Sevilla y quiere ver Córdoba sin cambiar de hotel ni cargar con el equipaje.
+- A quien quiere combinar la Mezquita con Medina Azahara, difícil de encajar en transporte público en un día.
+
+## A quién no se lo recomiendo
+
+- A quien viaja solo o en pareja con presupuesto ajustado: el AVE une las dos ciudades en unos 45 minutos.
+- A quien quiere una visita guiada de la Mezquita: aquí el guía hay que contratarlo aparte.
 
 ## Cómo funciona
 

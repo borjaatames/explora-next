@@ -91,19 +91,29 @@ preciosGrupo:
 
 ## El recorrido
 
-Recorrido en coche privado por Sevilla de noche, con sus monumentos iluminados y paradas para hacer fotos.
+Tres horas en coche por la Sevilla iluminada, cuando baja el calor y los monumentos se ven sin colas delante. El orden recomendado empieza en las Setas, para subir al mirador con la puesta de sol, y sigue por la Plaza de España, el río y el barrio de Santa Cruz. Todo se ve desde fuera: es un paseo panorámico con paradas para bajar, hacer fotos y, si queréis, tomar algo.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial. Las entradas (por ejemplo, el mirador de las Setas) no están incluidas.
 
 ## Día a día
 
-1. **Metropol Parasol**
-1. **Plaza de España**
-1. **Isabel II Bridge**
-1. **Tower of Gold**
-1. **Santa Cruz**
-1. **Seville Cathedral**
-1. **San Telmo Palace**
+1. **Las Setas (Metropol Parasol).** La gran estructura de madera de la plaza de la Encarnación. Si llegáis al atardecer, el mirador de arriba es el mejor comienzo.
+2. **Plaza de España.** En el parque de María Luisa, con sus 48 bancos de azulejos dedicados a las provincias. De noche está casi vacía.
+3. **Puente de Triana.** El puente de hierro que une el centro con Triana, con la mejor vista de la calle Betis iluminada.
+4. **Torre del Oro.** La torre vigía almohade a orillas del Guadalquivir.
+5. **Barrio de Santa Cruz.** La antigua judería. El coche os deja al borde y se pasea a pie.
+6. **Catedral y Giralda.** Vista exterior de la catedral gótica y su campanario iluminados.
+7. **Palacio de San Telmo.** Fachada barroca de la sede de la Junta de Andalucía, último alto antes de volver al alojamiento.
+
+## A quién se lo recomiendo
+
+- A quien llega a Sevilla en verano y prefiere ver la ciudad cuando ya no aprieta el calor.
+- A personas mayores o con movilidad reducida que quieren ver mucho sin caminar largas distancias.
+
+## A quién no se lo recomiendo
+
+- A quien quiere entrar a la Catedral o al Alcázar: de noche están cerrados y esto es solo exterior.
+- A quien busca una visita guiada con historia detallada.
 
 ## Cómo funciona
 

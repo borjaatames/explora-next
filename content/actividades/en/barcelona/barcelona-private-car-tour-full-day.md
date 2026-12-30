@@ -96,25 +96,30 @@ preciosGrupo:
 
 ## The itinerary
 
-Experience Barcelona in the most convenient and comfortable way, in your very own private car. Visit and explore all the historical sites and landmarks of Barcelona, and check out some of the city’s hidden gems. Your Welcomer will serve as your local guide who will share the historical facts, the necessary information about the sights and, of course, his personal input in order to immerse you into the Spanish lifestyle.
+Eight hours with a car and driver in Barcelona allow what the short versions do not: going inside. The usual approach is to book the Sagrada Familia and Park Güell yourselves and let the car handle the transfers, with Tibidabo first for the views and the Gothic Quarter and Montjuïc in the afternoon. The order adapts to your ticket times.
 
-At the desired time, your Welcome driver will pick you up from your chosen accommodation and take you on your fully personalized tour of Barcelona. You will start your tour at the highest point in Barcelona, Tibidabo Hill, standing a gigantic 512 meters high. From the top of this stunning mountain, you will get a spectacular 360° views of the entire city. Here you can also choose to walk around the Sagrat Cor Church or watch the adrenaline seekers in the Tibidabo Amusement Park.
-
-Snaking down the mountainside, you will then reach one of Barcelona’s most famous features, the architectural work of Antoni Gaudí. Although you can see this fantastic display of art throughout different areas of the city, the best places to fully absorb its magnificence are La Sagrada Familia and Park Güell. Stepping into Park Güell is like walking into a bright fairytale, with colorful, abstract buildings all around. From here you may also want to take a short walk down the Passeig de Gracia to see two of Gaudí’s most iconic houses, La Pedrera and Casa Batlló. You mustn’t miss the beautiful Casa Amatller, designed by Josep Puig i Cadafalch for the city’s most prestigious chocolatier in 1898.
+The driver speaks English and gives you pointers on the way, but is not an official guide: inside the monuments you are on your own and tickets are not included.
 
 ## Day by day
 
-1. **Tibidabo Hill**
-1. **Park Güell**
-1. **La Sagrada Familia**
-1. **Passeig de Gracia**
-1. **Arc de Triomf**
-1. **Plaça de Catalunya**
-1. **La Rambla Street**
-1. **Gothic Quarter**
-1. **National Palace**
-1. **Montjuic Hill & Castle**
-1. **La Barceloneta**
+1. **Tibidabo.** The summit of Collserola, with the church and the amusement park. The whole city at your feet.
+2. **Park Güell.** Gaudí's park, with the serpentine bench and the mosaic dragon. Timed entry: book it beforehand.
+3. **Sagrada Familia.** Gaudí's unfinished basilica. Inside it needs an hour and a half; also with a booked ticket.
+4. **Passeig de Gràcia.** Casa Batlló, La Pedrera and Casa Amatller.
+5. **Arc de Triomf.** The gateway of the 1888 World Fair.
+6. **Plaça de Catalunya and La Rambla.** The centre and the 1.2 km promenade down to the Columbus monument.
+7. **Gothic Quarter.** Medieval streets, the cathedral and Plaça de Sant Jaume, on foot. A good moment for lunch.
+8. **Palau Nacional.** On Montjuïc, home of the MNAC and a viewpoint over Plaça d'Espanya.
+
+## Who I recommend it for
+
+- Anyone who wants to see all of Barcelona in a day, with two visits inside, without losing time on transport.
+- Groups of up to four or families who split the cost of the vehicle.
+
+## Who I don't recommend it for
+
+- Anyone who has not booked tickets: in high season the Sagrada Familia and Park Güell sell out days ahead.
+- Anyone who would prefer a guide to explain Gaudí: one would have to be hired separately.
 
 ## How it works
 

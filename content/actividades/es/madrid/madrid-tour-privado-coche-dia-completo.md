@@ -91,22 +91,29 @@ preciosGrupo:
 
 ## El recorrido
 
-Un día entero con coche y conductor para recorrer Madrid a fondo: Palacio Real, Gran Vía, Retiro, el Madrid de los Austrias y lo que os apetezca.
+Ocho horas con coche y conductor por Madrid: tiempo suficiente para ver la ciudad de punta a punta y entrar a dos sitios con calma. Lo más habitual es el Palacio Real por la mañana y el Prado después de comer, con el Retiro entre medias y el Bernabéu al final para quien quiera. El itinerario es una propuesta: se pueden quitar y añadir paradas.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta y las entradas no están incluidas.
 
 ## Día a día
 
-1. **Palacio Real**
-1. **Puerta del Sol**
-1. **Calle Gran Via**
-1. **Plaza Mayor**
-1. **Prado Museum**
-1. **Retiro Park**
-1. **Puerta de Alcala**
-1. **Palace & Fountain of Cibeles**
-1. **Bernabeu Stadium**
-1. **Temple of Debod**
+1. **Palacio Real.** Residencia oficial de la Familia Real. Por dentro, los salones y la armería piden hora y media.
+2. **Puerta del Sol y Plaza Mayor.** El kilómetro cero y la plaza porticada, a cinco minutos a pie una de otra.
+3. **Gran Vía.** La avenida de los teatros, recorrida en coche hasta Cibeles.
+4. **Cibeles y Puerta de Alcalá.** El palacio de Cibeles, abierto en 1919 como sede de Correos, y la puerta monumental.
+5. **Parque del Retiro.** 125 hectáreas para pasear: el estanque, el Palacio de Cristal y la rosaleda.
+6. **Museo del Prado.** Una de las mejores colecciones de pintura europea del mundo. Dos horas dan para Velázquez, Goya, El Greco y El Bosco.
+7. **Estadio Santiago Bernabéu.** El estadio del Real Madrid, inaugurado en 1947. El tour interior se reserva aparte.
+
+## A quién se lo recomiendo
+
+- A quien pasa un día completo en Madrid y quiere exprimirlo sin transporte público.
+- A quien viaja con personas mayores: el coche espera en cada parada y evita las distancias largas.
+
+## A quién no se lo recomiendo
+
+- A quien quiere dedicar el día a los museos: para eso no hace falta coche.
+- A quien busca un guía oficial que explique el Prado o el Palacio.
 
 ## Cómo funciona
 

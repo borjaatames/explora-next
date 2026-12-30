@@ -95,19 +95,27 @@ preciosGrupo:
 
 ## The itinerary
 
-Take a private Day Trip to Montserrat Mountain wit a friendly Welcome driver picking you up directly from your accommodation in Barcelona / Starting Point. Enjoy the scenic route to Montserrat mountain range. The journey takes around 45 minutes and passes through some of the most beautiful countrysides in Catalonia. Your Welcomer will serve as your local guide who will share the historical facts, the necessary information about the sights and, of course, his personal input in order to immerse you into the Spanish lifestyle.
+Montserrat is under an hour from Barcelona and can be reached by train and rack railway, but a private car saves you the changes and lets you choose the time. At the top you find the Benedictine abbey, the museum and the viewpoints over the rock mountain. The plan leaves free time to go into the basilica, walk to the Creu de Sant Miquel and, if you like, add a local winery on the way back.
 
-You will start your day 4,000 feet above sea level, in the spectacular Montserrat National Park. In this area, you will have the chance to explore some of the beautiful nature trails, admire the jaw-dropping 360º views of the countryside below, and take amazing pictures sure to make the people back home feel jealous. While at Montserrat, you can also visit the Benedictine Santa Maria monastery the Museum of Montserrat and the Sant Miquel view point. This fantastic display of gothic architecture is over 1,000 years old and can be found nestled halfway up the mighty Montserrat mountain. You must also visit the Basilica, home to the famous statue of the Black Madonna, patron saint of Catalonia. Here you can also see fantastic artifacts and painting from the great El Greco.
-
-If you are lucky enough to be visiting Montserrat on a weekday, then you can sit in on a performance from the Escolania all-boys choir. This is the oldest boy’s choirs in the whole of Europe, and a great tradition in this area of Spain. If you have a little extra time at this point in the tour, then you can also pay a visit to the Montserrat audiovisual museum to hear all about the monks that used to call this mountain home.
+The driver speaks English and gives you pointers on the way, but is not an official guide: at the monastery and museum you are on your own, and tickets are not included.
 
 ## Day by day
 
-1. **Barcelona**
-1. **Montserrat**
-1. **Museum of Montserrat**
-1. **Sant Miquel Vew Point**
-1. **Segura Wineries Private WIne Tour (optional)**
+1. **Pick-up in Barcelona.** The driver collects you from your accommodation at the time you choose.
+2. **Montserrat Monastery.** The abbey of Santa Maria, high on the mountain. The basilica holds La Moreneta, the Black Madonna and patron of Catalonia.
+3. **Museum of Montserrat.** The abbey's art and archaeology collection, with Catalan painting and works by great masters.
+4. **Creu de Sant Miquel viewpoint.** A flat walk of about twenty minutes to the cross, with the best view of the monastery and, on clear days, from the Pyrenees to the Llobregat delta.
+5. **Winery (optional).** A visit with tasting at a nearby winery. It costs about €20 per person, is paid to the driver and has to be requested when booking.
+
+## Who I recommend it for
+
+- Anyone who wants to go up to Montserrat at their own time, without changing between train and rack railway.
+- Anyone travelling with older people or children who appreciates a car to the top.
+
+## Who I don't recommend it for
+
+- Anyone who wants a long hike on the mountain: the time at the top covers the monastery and a short walk.
+- Solo travellers: the train plus rack railway is much cheaper.
 
 ## How it works
 

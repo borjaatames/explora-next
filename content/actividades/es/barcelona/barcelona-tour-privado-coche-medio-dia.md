@@ -91,21 +91,31 @@ preciosGrupo:
 
 ## El recorrido
 
-Medio día con coche y conductor para ver Barcelona sin cansarse, con paradas donde queráis.
+Cuatro horas en coche por Barcelona dan para enlazar barrios que a pie y en metro ocupan un día entero: el Eixample de Gaudí, el centro histórico, Montjuïc y el Park Güell. El conductor os lleva de puerta a puerta y vosotros decidís dónde bajar y cuánto rato. Con este tiempo se puede entrar a un sitio (lo habitual es el Park Güell) si lleváis la entrada reservada.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta y las entradas no están incluidas.
 
 ## Día a día
 
-1. **La Sagrada Familia**
-1. **Passeig de Gracia**
-1. **Arc de Triomf**
-1. **Plaça de Catalunya**
-1. **La Rambla Street**
-1. **Gothic Quarter**
-1. **National Palace**
-1. **Montjuic Hill**
-1. **Park Güell**
+1. **Sagrada Familia.** Parada para rodear la basílica y ver las fachadas del Nacimiento y de la Pasión.
+2. **Passeig de Gràcia.** La avenida de Casa Batlló y La Pedrera.
+3. **Arc de Triomf.** El arco de la Exposición Universal de 1888, al inicio del paseo hacia la Ciutadella.
+4. **Plaça de Catalunya.** El centro de la ciudad, donde se juntan el casco antiguo y el Eixample.
+5. **La Rambla.** El paseo que baja hasta el puerto.
+6. **Barrio Gótico.** El coche os deja al borde: las calles medievales y la catedral se ven a pie.
+7. **Palau Nacional.** La gran fachada de Montjuïc, sede del MNAC.
+8. **Montjuïc.** Miradores sobre el puerto y la ciudad.
+9. **Park Güell.** El parque de Gaudí. La zona monumental tiene entrada con hora y se agota: reservadla antes.
+
+## A quién se lo recomiendo
+
+- A quien tiene uno o dos días en Barcelona y quiere ver lo esencial sin perder tiempo en transporte.
+- A quien viaja con niños o personas mayores y no quiere caminar de un barrio a otro.
+
+## A quién no se lo recomiendo
+
+- A quien quiere entrar a la Sagrada Familia y al Park Güell el mismo día: cuatro horas no dan para las dos.
+- A quien busca un guía oficial que explique los monumentos por dentro.
 
 ## Cómo funciona
 

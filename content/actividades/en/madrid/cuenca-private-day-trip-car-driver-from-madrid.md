@@ -94,23 +94,27 @@ preciosGrupo:
 
 ## The itinerary
 
-Take a 7-hour trip from Cuenca, a small town spread across a steep hill. Cuenca town has two parts - the new city in the south-west and the old city which is separated by the river of Huécar.
+Cuenca is about two hours from Madrid by motorway, so of the seven hours of the trip a little over half goes on the road. The rest is for the old town, a World Heritage Site perched between the gorges of the Júcar and the Huécar: the cathedral, the Hanging Houses and San Pablo bridge. It is a small city and easy to cover on foot once you are at the top.
 
-During this experience, you will discover the most beautiful places in the town of Cuenca, such as the hanging houses. This experience is even more special because you can customize every aspect of it. You are free to choose not only the places you would like to visit but also adjust the time spent at each location.
-
-On the day of the trip, the Welcome driver will pick you up from your accommodation in Madrid and give the complete tour in an air-conditioned, spacious car. Upon your request, it is possible to have a lunch or dinner at the local restaurant, recommended by the Welcome Driver. At each stop, your friendly driver will answer all the questions you may have, share the local knowledge and more tips about each destination.
-
-In less than 2 hours you will reach Cuenca, a small but unique town located 170 km East of the capital Madrid.
-
-Cuenca is best known for its hanging houses, dating back to the 15th century. Today travelers can see only a few houses that remained in place within the time. The small group of houses with wooden balconies is one of the most famous in Cuenca. You can reach those by walking up the narrow and steep streets. Even though it takes an effort, the view from the top is fascinating.
+The driver speaks English and gives you pointers on the way, but is not an official guide: inside the monuments you are on your own and tickets are not included.
 
 ## Day by day
 
-1. **Madrid**
-1. **Cuenca**
-1. **Cuenca Cathedral**
-1. **Casas Colgadas**
-1. **Medieval City Cuenca**
+1. **Pick-up in Madrid.** The driver collects you from your accommodation at the time you choose.
+2. **Cuenca old town.** The car goes up to the upper part. Steep streets, brightly painted houses and viewpoints over both gorges.
+3. **Cuenca Cathedral.** On the Plaza Mayor. One of the earliest examples of Gothic in Spain, begun when the rest of the peninsula was still building in Romanesque.
+4. **Hanging Houses.** The 14th-century houses that jut out over the Huécar gorge. The classic photo is taken from San Pablo bridge, right opposite.
+5. **Return to Madrid.** Back by motorway to your accommodation.
+
+## Who I recommend it for
+
+- Anyone who has already seen Toledo and Segovia and wants a World Heritage city with fewer people.
+- Anyone who wants to go and return in a day without watching train times.
+
+## Who I don't recommend it for
+
+- Anyone who has difficulty walking: the old town is all slopes and cobbles.
+- Anyone short of time in Madrid: it is about four hours in the car for three of visiting.
 
 ## How it works
 

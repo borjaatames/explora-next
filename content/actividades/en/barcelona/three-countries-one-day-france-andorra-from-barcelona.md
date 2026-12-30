@@ -95,19 +95,28 @@ preciosGrupo:
 
 ## The itinerary
 
-Where else but in Europe, you can visit three countries in one day? Take advantage of the proximity of these amazing countries and visit Spain, France, and Andorra in one day. Visit the medieval town of Baga in Spain and stop for a drink at Coll de Nargó in the Segre Valley. Enjoy a traditional French breakfast in Mont Louis and explore the UNESCO citadel. Visit the capital of Andorra, explore the best shopping and historical sites the city has to offer and enjoy an authentic Andorran lunch. You will also Visit also the beautiful village of Ax Les Thermes! Throughout the tour, enjoy the local commentary from your Welcome driver, and feel free to ask any questions you may have.
+Twelve hours by car through the Pyrenees to set foot in Spain, France and Andorra on the same day. It is a long day with a lot of mountain road, meant for people who enjoy the scenery from the window and short stops: a medieval Catalan village, a French citadel at 1,600 metres, the Andorran capital and a spa town before heading back.
 
-Get your passport ready, and prepare for a once in a lifetime trip through three amazing countries in just one day! Leave Barcelona bright and early, and see the best historical sites and most popular landmarks of France, Spain, and Andorra. Although every aspect of your tour is customizable, the following itinerary is one we suggest.
-
-From Barcelona, your friendly driver will take you directly to the historical town of Baga, Spain, arriving at 8:30. In this medieval town, you will have the opportunity to visit the amazing St. Esteve de Bagà church and walk around the Plaça Porxada, the town’s central square, built in the 13th-century. Here you can also gaze upon the stunning mountains of the surrounding Casi-Moixero, and take some fabulous Spanish photographs.
+The driver speaks English and gives you pointers on the way, but is not an official guide. Bring your passport or ID card: you cross two borders and there is a customs check at the Andorran one.
 
 ## Day by day
 
-1. **Barcelona / Starting Point**
-1. **Baga**
-1. **Mont Louis**
-1. **Andorra**
-1. **Ax Les Thermes**
+1. **Pick-up in Barcelona.** An early start from your accommodation.
+2. **Bagà.** A medieval village in the Berguedà, at the foot of the Cadí range. First stop to stretch your legs and have a drink.
+3. **Mont-Louis (France).** A 17th-century fortified citadel at 1,600 metres, a World Heritage Site. A good place for a French breakfast.
+4. **Andorra la Vella.** The capital of the Principality: duty-free shopping on Meritxell avenue, the old quarter and lunch.
+5. **Ax-les-Thermes (France).** A mountain town known for its hot springs, with a public basin where you can soak your feet. From here, back to Barcelona.
+
+## Who I recommend it for
+
+- Anyone who already knows Barcelona and wants a different day in the Pyrenees without driving mountain passes.
+- Anyone who likes the idea of adding two countries and shopping in Andorra on one trip.
+
+## Who I don't recommend it for
+
+- Anyone who gets carsick on winding roads: much of the twelve hours is spent in the car.
+- Anyone who wants to see Andorra in depth: the stop allows for lunch and a walk around the centre, no more.
+- Families with small children, because of the length.
 
 ## How it works
 

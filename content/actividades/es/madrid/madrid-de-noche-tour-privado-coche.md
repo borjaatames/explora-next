@@ -90,18 +90,28 @@ preciosGrupo:
 
 ## El recorrido
 
-Madrid cambia de noche. En este recorrido en coche privado veis la Gran Vía, Cibeles y el Palacio Real iluminados, con paradas para hacer fotos.
+Tres horas en coche por el Madrid iluminado, cuando el Palacio Real, Cibeles y la Gran Vía se ven mejor que a mediodía. El recorrido es flexible: el conductor propone las paradas y vosotros elegís dónde bajar a pasear o a tomar algo. Los edificios se ven por fuera; a estas horas museos y palacio están cerrados.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial.
 
 ## Día a día
 
-1. **Palacio Real**
-1. **Plaza Mayor**
-1. **Calle Gran Via**
-1. **Palace & Fountain of Cibeles**
-1. **Puerta de Alcala**
-1. **Puerta del Sol**
+1. **Palacio Real.** La fachada iluminada desde la plaza de Oriente, con las estatuas de los reyes alrededor.
+2. **Plaza Mayor.** La plaza porticada, con sus 237 balcones y la estatua de Felipe III en el centro. Se entra a pie.
+3. **Gran Vía.** La avenida de los teatros y los rótulos luminosos, que el coche recorre entera.
+4. **Cibeles.** La fuente y el palacio de Cibeles, antigua sede de Correos inaugurada en 1919.
+5. **Puerta de Alcalá.** Una de las cinco antiguas puertas de la ciudad, junto al Retiro.
+6. **Puerta del Sol.** El kilómetro cero. Aquí conviene bajar y caminar un rato.
+
+## A quién se lo recomiendo
+
+- A quien pasa pocos días en Madrid y quiere aprovechar también la noche.
+- A quien prefiere no caminar largas distancias de noche o viaja con personas mayores.
+
+## A quién no se lo recomiendo
+
+- A quien quiere visitar el Palacio Real o el Prado por dentro: de noche están cerrados.
+- A quien busca un plan de bares y tapas: esto es un paseo panorámico.
 
 ## Cómo funciona
 

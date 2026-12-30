@@ -94,29 +94,30 @@ preciosGrupo:
 
 ## The itinerary
 
-Make the most out of your stay in sun-soaked Seville and let your local driver show you around! Admire the most popular attractions from the comfort of your own private car without worrying about leaving something out. Your Welcomer will share the historical facts, the necessary information about the sights and, of course, his personal input in order to immerse you into the Sevillian lifestyle.
+Four hours by car in Seville, starting at Plaza de España and ending in Triana. In this time you can go into one monument (the Cathedral or the Alcázar, with a booked ticket) and see the rest from outside, as well as stopping at the Barranco market for a drink. In the hot months, an air-conditioned car between stops is welcome.
 
-Your day will start with the most photographed location of the city, the Plaza de España, a large square with a semi-circular brick building of Renaissance/Moorish style. The whole building is surrounded by a moat, in which visitors can hire boats to row around. Right next to the Plaza, the Maria Luisa Park offers visitors the chance to relax, stroll through nature and breathe some fresh air.
-
-The absolute highlight of the city is the Royal Alcazar of Seville. Feel like a member of the royal family as you walk by ornate rooms and flourish gardens all of which combine different cultural and architectural elements. Your next stop is the third-largest gothic temple in the world, the immense Seville Cathedral and its bell tower The Giralda, which have never ceased to amaze people with their magnificence.
-
-The next stop is Church of the Divine Savior, Seville’s second-most-important basilica and its interior is representative of the Baroque style. What is Spain known for except for tapas and flamenco? Bullfights! The place to witness them is Bullring of the Royal Cavalry Maestranza, the largest arena in the country. Now, it’s time to grab a bite to eat and the ideal place to do so is Barranco Market, a food market serving everything from seafood salads and avocado wraps to tortillas, cakes, and craft beer.
+The driver speaks English and gives you pointers on the way, but is not an official guide: inside the monuments you are on your own and tickets are not included.
 
 ## Day by day
 
-1. **Plaza de España**
-1. **Maria Luisa Park**
-1. **Royal Alcazar of Seville**
-1. **Seville Cathedral**
-1. **The Giralda**
-1. **Church of the Divine Savior**
-1. **Bullring of the Royal Cavalry Maestranza**
-1. **Barranco Market**
-1. **Isabel II Bridge**
-1. **Tower of Gold**
-1. **San Telmo Palace**
-1. **Metropol Parasol**
-1. **Italica**
+1. **Plaza de España.** The semicircle of brick and tile in María Luisa Park, with a bench for each province.
+2. **María Luisa Park.** The city's main green space, beside the Guadalquivir.
+3. **Royal Alcázar.** One of the oldest palaces still in use in the world. Inside it needs an hour and a half and a timed ticket.
+4. **Cathedral and Giralda.** The Gothic cathedral and its bell tower, once the mosque's minaret.
+5. **Church of El Salvador.** Seville's second church, Baroque, on the square of the same name.
+6. **Maestranza bullring.** The bullring of the Real Maestranza, by the river.
+7. **Lonja del Barranco market.** A food market in an iron building next to the bridge, good for a break.
+8. **Triana Bridge.** The crossing to the Triana neighbourhood, the end of the route.
+
+## Who I recommend it for
+
+- Anyone visiting Seville in the heat who does not want to walk from one monument to the next.
+- Anyone who wants to see the main sights in a morning and keep the afternoon free.
+
+## Who I don't recommend it for
+
+- Anyone who wants to go inside both the Alcázar and the Cathedral on the same day: four hours is not enough for both.
+- Anyone staying in the centre who enjoys walking: the old town is compact.
 
 ## How it works
 

@@ -90,16 +90,27 @@ preciosGrupo:
 
 ## El recorrido
 
-El conductor os recoge en Madrid y os lleva a Ávila, rodeada por una de las murallas medievales mejor conservadas de Europa. Tiempo para pasear por el casco antiguo y volver a Madrid por la tarde.
+Ávila está a menos de hora y media de Madrid y es la capital de provincia más alta de España, a más de 1.100 metros: incluso en verano refresca. Se va por sus murallas, que rodean entero el casco antiguo, y dentro esperan la catedral fortaleza y el monasterio de Santo Tomás. Con siete horas hay tiempo para recorrer un tramo del adarve, comer y probar las yemas.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta y las entradas no están incluidas.
 
 ## Día a día
 
-1. **Madrid**
-1. **Ávila Walls**
-1. **Avila Cathedral**
-1. **Santo Tomas Royal Monastery**
+1. **Recogida en Madrid.** El conductor os recoge en vuestro alojamiento a la hora que elijáis.
+2. **Murallas de Ávila.** Levantadas entre los siglos XI y XIV, con más de 80 torreones. Se puede subir y caminar por arriba en varios tramos.
+3. **Catedral de Ávila.** Iglesia y fortaleza a la vez: su ábside, el cimorro, forma parte de la propia muralla.
+4. **Real Monasterio de Santo Tomás.** Fuera del recinto amurallado, empezado en 1482, con tres claustros y el sepulcro del príncipe Juan, hijo de los Reyes Católicos.
+5. **Regreso a Madrid.** Vuelta por autovía hasta vuestro alojamiento.
+
+## A quién se lo recomiendo
+
+- A quien quiere ver una ciudad amurallada completa y tranquila, con menos visitantes que Toledo o Segovia.
+- A quien prefiere ir a su ritmo, parando en el mirador de los Cuatro Postes para la foto de las murallas.
+
+## A quién no se lo recomiendo
+
+- A quien viaja en pleno invierno sin ropa de abrigo: en Ávila hace frío de verdad.
+- A quien quiere una explicación histórica continua: el conductor no hace de guía dentro de la ciudad.
 
 ## Cómo funciona
 

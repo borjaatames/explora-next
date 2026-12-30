@@ -93,23 +93,28 @@ preciosGrupo:
 
 ## The itinerary
 
-Make the most out of your stay in sun-soaked Seville and let your local driver show you around! Admire the most popular attractions from the comfort of your own private car without worrying about leaving something out. Your Welcomer will share the historical facts, the necessary information about the sights and, of course, his personal input in order to immerse you into the Sevillian lifestyle.
+Two hours by car to get your bearings in Seville: just enough to pass the main monuments, get out for photos at two or three and know which to come back to later. The route starts at Plaza de España, continues through María Luisa Park and around the Alcázar and the Cathedral, and ends by the river. It fits well on your arrival day or a cruise stopover.
 
-Your ride will start with the most photographed location of the city, the Plaza de España, a large square with a semi-circular brick building of Renaissance/Moorish style. Take your time to walk around and admire the gorgeous architecture and pay close attention to the pavilions dedicated to the 48 provinces of Spain. You can also enjoy a boat ride on the moat circling the square. Right next to the Plaza, the Maria Luisa Park offers visitors the chance to relax, stroll through nature and breathe some fresh air.
-
-The absolute highlight of the city is the Royal Alcazar of Seville. Feel like a member of the royal family as you walk by ornate rooms and flourish gardens all of which combine different cultural and architectural elements. Your next stop is the third-largest gothic temple in the world, the immense Seville Cathedral and its bell tower The Giralda, which have never ceased to amaze people with their magnificence. In fact, they are listed as UNESCO World Heritage Sites.
-
-A jewel for riverfront cities is their bridges. Here, you will admire Isabel II Bridge. Continuing a bit further down, the Tower of Gold, one of the most photographed landmarks in Seville, lies on the bank of the river, composing a beautiful scenery.
+The driver speaks English and gives you pointers on the way, but is not an official guide. Everything is seen from outside: two hours is not enough to go into the monuments.
 
 ## Day by day
 
-1. **Plaza de España**
-1. **Maria Luisa Park**
-1. **Royal Alcazar of Seville**
-1. **Seville Cathedral**
-1. **The Giralda**
-1. **Isabel II Bridge**
-1. **Tower of Gold**
+1. **Plaza de España.** The most photographed place in the city: a semicircle of brick and tile with a canal and bridges. This is the place to get out.
+2. **María Luisa Park.** The large park beside the Guadalquivir, which the car crosses along its avenues.
+3. **Royal Alcázar.** An outside view of the walls of the palace, still the Royal Family's residence when they visit Seville.
+4. **Cathedral and Giralda.** The Gothic cathedral and its bell tower, once the minaret of the great mosque.
+5. **Triana Bridge.** The iron bridge across to the Triana neighbourhood.
+6. **Torre del Oro.** The watchtower on the riverbank, the last stop before returning to your accommodation.
+
+## Who I recommend it for
+
+- Anyone with only a few hours in Seville, on a stopover or arrival day.
+- Anyone who wants a first loop to get oriented before visiting on foot.
+
+## Who I don't recommend it for
+
+- Anyone who wants to go inside the Cathedral or the Alcázar: that needs a separate visit.
+- Anyone staying in the centre who walks well: almost all of this can be seen on foot.
 
 ## How it works
 

@@ -90,17 +90,27 @@ preciosGrupo:
 
 ## El recorrido
 
-El conductor os recoge en Madrid y os lleva a Cuenca, con su casco antiguo encaramado entre las hoces del Júcar y el Huécar y las famosas Casas Colgadas.
+Cuenca está a unas dos horas de Madrid por autovía, así que de las siete horas de la excursión algo más de la mitad se va en carretera. Lo que queda se dedica al casco antiguo, Patrimonio de la Humanidad, encaramado entre las hoces del Júcar y el Huécar: la catedral, las Casas Colgadas y el puente de San Pablo. Es una ciudad pequeña y se recorre bien a pie una vez arriba.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta y las entradas no están incluidas.
 
 ## Día a día
 
-1. **Madrid**
-1. **Cuenca**
-1. **Cuenca Cathedral**
-1. **Casas Colgadas**
-1. **Medieval City Cuenca**
+1. **Recogida en Madrid.** El conductor os recoge en vuestro alojamiento a la hora que elijáis.
+2. **Casco antiguo de Cuenca.** El coche sube hasta la parte alta. Calles en cuesta, casas pintadas de colores y miradores a las dos hoces.
+3. **Catedral de Cuenca.** En la Plaza Mayor. Es uno de los primeros ejemplos de gótico en España, empezada cuando en el resto de la península aún se construía en románico.
+4. **Casas Colgadas.** Las casas del siglo XIV que asoman sobre la hoz del Huécar. La foto clásica se hace desde el puente de San Pablo, justo enfrente.
+5. **Regreso a Madrid.** Vuelta por autovía hasta vuestro alojamiento.
+
+## A quién se lo recomiendo
+
+- A quien ya ha visto Toledo y Segovia y busca una ciudad Patrimonio de la Humanidad con menos gente.
+- A quien quiere ir y volver en el día sin pendiente de los horarios del tren.
+
+## A quién no se lo recomiendo
+
+- A quien tiene dificultad para caminar: el casco antiguo es todo cuestas y empedrado.
+- A quien dispone de poco tiempo en Madrid: son unas cuatro horas de coche para tres de visita.
 
 ## Cómo funciona
 

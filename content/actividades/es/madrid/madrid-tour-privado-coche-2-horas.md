@@ -90,18 +90,28 @@ preciosGrupo:
 
 ## El recorrido
 
-Recorrido en coche privado por los lugares más conocidos de Madrid, con paradas para hacer fotos. Buena opción para una primera toma de contacto o si tenéis poco tiempo.
+Dos horas en coche para una primera vuelta por Madrid: el Palacio Real, el Madrid de los Austrias, la Puerta del Sol y la Puerta de Alcalá, con una subida al templo de Debod por las vistas. Es un recorrido de exteriores, pensado para el día de llegada o para quien tiene una escala larga y quiere llevarse una idea de la ciudad.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial. En dos horas no da tiempo a entrar a los monumentos.
 
 ## Día a día
 
-1. **Palacio Real**
-1. **Plaza Mayor**
-1. **Puerta del Sol**
-1. **Puerta de Alcala**
-1. **Temple of Debod**
-1. **Basilica de San Fransisco el Grande**
+1. **Palacio Real.** El edificio más grande de Madrid y residencia oficial de la Familia Real. Parada en la plaza de Oriente.
+2. **Plaza Mayor.** La plaza porticada del Madrid de los Austrias. Se entra a pie unos minutos.
+3. **Puerta del Sol.** El centro de la ciudad y kilómetro cero de las carreteras.
+4. **Puerta de Alcalá.** La puerta monumental junto al parque del Retiro.
+5. **Templo de Debod.** Un templo egipcio del siglo II a. C., reconstruido en Madrid, con una de las mejores vistas al atardecer.
+6. **San Francisco el Grande.** La basílica del barrio de La Latina, conocida por su enorme cúpula.
+
+## A quién se lo recomiendo
+
+- A quien tiene una escala o llega por la tarde y quiere ver algo de Madrid sin organizar nada.
+- A quien quiere orientarse antes de visitar museos y barrios por su cuenta.
+
+## A quién no se lo recomiendo
+
+- A quien quiere entrar al Palacio Real o al Prado: para eso están las versiones de cuatro u ocho horas.
+- A quien se aloja en el centro y camina bien: Sol, la Plaza Mayor y el Palacio están a un paseo.
 
 ## Cómo funciona
 

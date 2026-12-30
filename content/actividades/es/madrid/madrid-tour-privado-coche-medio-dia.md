@@ -90,21 +90,30 @@ preciosGrupo:
 
 ## El recorrido
 
-Medio día en coche privado para ver Madrid sin cansarse: el conductor os lleva por los monumentos y barrios principales y para donde queráis.
+Cuatro horas en coche por Madrid permiten unir lo que a pie queda lejos: el Palacio Real al oeste, el paseo del Prado y el Retiro al este y el Bernabéu al norte. El itinerario es una propuesta y se puede cambiar entero. Con este tiempo cabe una visita por dentro (el Palacio Real o un rato en el Prado) o un paseo por el Retiro, pero no todo.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta y las entradas no están incluidas.
 
 ## Día a día
 
-1. **Palacio Real**
-1. **Puerta del Sol**
-1. **Calle Gran Via**
-1. **Plaza Mayor**
-1. **Prado Museum**
-1. **Retiro Park**
-1. **Puerta de Alcala**
-1. **Palace & Fountain of Cibeles**
-1. **Bernabeu Stadium**
+1. **Palacio Real.** Residencia oficial de la Familia Real y el edificio más grande de la ciudad. Parada en la plaza de Oriente.
+2. **Puerta del Sol.** El kilómetro cero y el reloj de las campanadas.
+3. **Gran Vía.** La avenida de teatros, cines y comercios, recorrida en coche.
+4. **Plaza Mayor.** La plaza porticada del Madrid de los Austrias, a la que se entra a pie.
+5. **Museo del Prado.** La gran pinacoteca española. Si queréis entrar, elegid tres o cuatro salas: Velázquez, Goya y El Bosco.
+6. **Parque del Retiro.** 125 hectáreas y más de 15.000 árboles. El estanque y el Palacio de Cristal quedan cerca de la entrada.
+7. **Puerta de Alcalá y Cibeles.** La puerta monumental y la fuente, una a continuación de la otra.
+8. **Estadio Santiago Bernabéu.** La casa del Real Madrid, inaugurada en 1947. Vista exterior salvo que reservéis el tour del estadio.
+
+## A quién se lo recomiendo
+
+- A quien tiene un solo día en Madrid y quiere ver lo principal sin metro ni caminatas.
+- A aficionados al fútbol que quieren incluir el Bernabéu sin desviarse en transporte público.
+
+## A quién no se lo recomiendo
+
+- A quien quiere ver el Prado con calma: por sí solo pide dos o tres horas.
+- A quien busca un guía oficial que acompañe dentro de los museos.
 
 ## Cómo funciona
 

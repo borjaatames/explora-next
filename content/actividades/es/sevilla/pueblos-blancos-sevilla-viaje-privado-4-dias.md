@@ -102,18 +102,27 @@ preciosGrupo:
 
 ## El recorrido
 
-De hecho, toda Andalucía es prácticamente un pueblo blanco. Hay muchas áreas cuya arquitectura y apariencia las convierten en hermosos lugares para pasear y descubrir su historia, patrimonio y gastronomía.
+Cuatro días con base en Sevilla para conocer los pueblos de su campiña, casi ausentes de los circuitos habituales: Carmona, Estepa, Osuna, Marchena y Alcalá de Guadaíra. Son pueblos blancos entre olivares y campos de girasoles, con castillos, casas señoriales y dulces de convento. El último día se dedica a la propia Sevilla, con la Catedral, el Alcázar y el barrio de Santa Cruz.
 
-En el caso de los pueblos blancos de Sevilla, nos encontramos con una imagen con un alto contraste que resalta sus pueblos entre campos de olivos y girasoles. Una arquitectura que se ha mantenido casi intacta desde la Edad Media.
-
-Un viaje ideal para conocer en profundidad la zona de Sevilla.
+Viajáis con guía-conductor en vehículo privado, con hotel de cuatro estrellas con desayuno y las entradas del itinerario incluidas. Comidas y cenas van por vuestra cuenta.
 
 ## Día a día
 
-1. **Sevilla - Carmona**
-2. **Sevilla - Estepa - Osuna - Sevilla**
-3. **Sevilla - Marchena - Alcala Del Guadaira - Sevilla**
-4. **Sevilla**
+1. **Día 1 · Sevilla y Carmona.** Recogida en la estación o el aeropuerto y traslado al hotel. Tras la comida, Carmona: la antigua judería, el convento de Santa Ana con sus dulces, la iglesia prioral de Santa María y el Alcázar de la Puerta de Sevilla, con vistas a la campiña.
+2. **Día 2 · Estepa y Osuna.** Estepa, la ciudad de los mantecados: el castillo, el recinto amurallado y una fábrica con degustación. Después Osuna, villa señorial de los siglos XVI y XVII, con sus fachadas de palacio y la Colegiata.
+3. **Día 3 · Marchena y Alcalá de Guadaíra.** Marchena y sus puertas de muralla, la de Sevilla y la de Morón, y la capilla de la Vera Cruz. Luego Alcalá «de los Panaderos», con el barrio de San Miguel al pie del castillo.
+4. **Día 4 · Sevilla.** Visita guiada de unas tres horas: la Catedral, el Alcázar y las calles de Santa Cruz. Salida del hotel y traslado a la estación o el aeropuerto.
+
+## A quién se lo recomiendo
+
+- A quien ya conoce Sevilla, o quiere conocerla, y busca además pueblos sin turismo masivo.
+- A quien disfruta con el patrimonio, los conventos y la cocina de la campiña.
+- A quien prefiere dormir siempre en el mismo hotel y no hacer maletas cada día.
+
+## A quién no se lo recomiendo
+
+- A quien espera los pueblos blancos de la sierra de Cádiz (Zahara, Grazalema): este viaje recorre la campiña sevillana, que es otro paisaje.
+- A quien viaja en julio o agosto y lleva mal el calor: la campiña supera a menudo los 40 °C.
 
 ## Cómo funciona
 

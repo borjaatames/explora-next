@@ -95,18 +95,28 @@ preciosGrupo:
 
 ## The itinerary
 
-Your driver will take you to the stops on your itinerary. These can include:
+Three hours by car through Madrid lit up, when the Royal Palace, Cibeles and Gran Vía look better than at midday. The route is flexible: the driver suggests the stops and you choose where to get out for a stroll or a drink. The buildings are seen from outside; at this hour the museums and the palace are closed.
 
-At the end of your Madrid by Night tour, your friendly Welcome Driver will drop you off back at your hotel or apartment.
+The driver speaks English and gives you pointers on the way, but is not an official guide.
 
 ## Day by day
 
-1. **Palacio Real**
-1. **Plaza Mayor**
-1. **Calle Gran Via**
-1. **Palace & Fountain of Cibeles**
-1. **Puerta de Alcala**
-1. **Puerta del Sol**
+1. **Royal Palace.** The floodlit façade from Plaza de Oriente, with the statues of the kings around it.
+2. **Plaza Mayor.** The arcaded square, with its 237 balconies and the statue of Philip III in the middle. You walk in.
+3. **Gran Vía.** The avenue of theatres and neon signs, which the car drives end to end.
+4. **Cibeles.** The fountain and Cibeles Palace, the former central post office opened in 1919.
+5. **Puerta de Alcalá.** One of the five old city gates, next to the Retiro.
+6. **Puerta del Sol.** Kilometre zero. A good place to get out and walk for a while.
+
+## Who I recommend it for
+
+- Anyone spending a few days in Madrid who wants to make use of the evening too.
+- Anyone who would rather not walk long distances at night or is travelling with older people.
+
+## Who I don't recommend it for
+
+- Anyone who wants to visit the Royal Palace or the Prado inside: they are closed at night.
+- Anyone looking for a bars-and-tapas evening: this is a panoramic drive.
 
 ## How it works
 

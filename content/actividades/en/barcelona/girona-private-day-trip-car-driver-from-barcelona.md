@@ -95,21 +95,29 @@ preciosGrupo:
 
 ## The itinerary
 
-Take a break from the hustle and bustle of Barcelona, and enjoy half a day in the historical city of Girona were lots of Game Of Thrones scenes were filmed. Admire the spectacular 14th-century gothic architecture, wander around the historic Jewish Quarter, and see the top historical landmarks of Girona. Your Welcomer will serve as your local guide who will share the historical facts, the necessary information about the sights and, of course, his personal input in order to immerse you into the Spanish lifestyle.
+Girona is just over an hour from Barcelona and its old town can be walked in a morning: the cathedral with its great staircase, the Jewish quarter and the coloured houses over the river Onyar. Many know it from Game of Thrones, which filmed scenes of season six here. The trip adds two medieval villages of the Empordà, Pals and Peratallada, which are hard to reach without a car.
 
-Once you arrive in the old city of Girona - The Game Of Thrones Town, your driver will take you to the historic Jewish Quarter. This is the perfect place to get out of the car and stretch your legs while admiring the beautiful medieval streets. In this area, you can find the traditional Arab Baths, the Gothic Collegiate Church of Sant Feliu, and the ancient 3Girona Cathedral. Climb the 86 steps of the Cathedral and get a close-up view of Catalan Architecture created by Jaume Fabre.
-
-Your driver will then take you past the famous Onyar River so you can admire all the lovely little colored houses resting on its banks, and perhaps stop to take some iconic Girona photos. Your next stop will be at one of the most popular landmarks in the city, the medieval City Walls. If you have time, you can walk the entire length of the walls and climb the lookout towers, where you can enjoy stunning panoramic views of the city below.
+The driver speaks English and gives you pointers on the way, but is not an official guide: inside the monuments you are on your own and tickets are not included.
 
 ## Day by day
 
-1. **Barcelona / Starting Point**
-1. **Girona - The Game Of Thrones Town**
-1. **Girona Cathedral**
-1. **Onyar River**
-1. **Medieval Town of Pals**
-1. **Jewish Quarter**
-1. **Medieval Town of Peratallada**
+1. **Pick-up in Barcelona.** The driver collects you from your accommodation at the time you choose.
+2. **Girona old town.** The Força Vella, the medieval precinct where scenes of Braavos, Oldtown and King's Landing were shot.
+3. **Girona Cathedral.** At the top of a staircase of almost ninety steps. Its Gothic nave is the widest of its kind in the world.
+4. **Jewish quarter (El Call).** A maze of alleys and courtyards, one of the best-preserved Jewish quarters in Europe.
+5. **Houses on the Onyar.** The coloured façades over the river, seen from the bridges.
+6. **Pals.** A medieval hilltop village, with a Romanesque tower and views over the rice fields of the Empordà.
+7. **Peratallada.** 22 km from Girona, it keeps its medieval layout, with streets cut into the rock and an arcaded square.
+
+## Who I recommend it for
+
+- Anyone who wants to see Girona and the villages of the Empordà on the same day.
+- Game of Thrones fans who want to find the locations at their own pace.
+
+## Who I don't recommend it for
+
+- Anyone who only wants Girona city: the high-speed train gets there in about 40 minutes.
+- Anyone who cannot walk on cobbles and stairs: all three old quarters are pedestrian.
 
 ## How it works
 

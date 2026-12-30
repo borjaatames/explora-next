@@ -102,18 +102,27 @@ preciosGrupo:
 
 ## The itinerary
 
-In fact, the whole of Andalusia is practically a white village. There are many areas whose architecture and appearance make them beautiful places to walk and discover their history, heritage and gastronomy.
+Four days based in Seville to discover the towns of its countryside, almost absent from the usual circuits: Carmona, Estepa, Osuna, Marchena and Alcalá de Guadaíra. They are white towns among olive groves and sunflower fields, with castles, noble houses and convent sweets. The last day is for Seville itself, with the Cathedral, the Alcázar and the Santa Cruz quarter.
 
-In the case of the white villages of Seville, we find an image with a high contrast that highlights their villages among fields of olive trees and sunflowers. An architecture that has remained almost intact since the Middle Ages.
-
-An ideal trip to get to know the area of ​​Seville in depth.
+You travel with a driver-guide in a private vehicle, with a four-star hotel with breakfast and the tickets in the itinerary included. Lunches and dinners are on your own.
 
 ## Day by day
 
-1. **Sevilla - Carmona**
-2. **Sevilla - Estepa - Osuna - Sevilla**
-3. **Sevilla - Marchena - Alcala Del Guadaira - Sevilla**
-4. **Sevilla**
+1. **Day 1 · Seville and Carmona.** Pick-up at the station or airport and transfer to the hotel. After lunch, Carmona: the old Jewish quarter, the convent of Santa Ana with its sweets, the priory church of Santa María and the Alcázar of the Puerta de Sevilla, with views over the plain.
+2. **Day 2 · Estepa and Osuna.** Estepa, the town of mantecados (Christmas shortbread): the castle, the walled precinct and a factory with a tasting. Then Osuna, a noble town of the 16th and 17th centuries, with its palace façades and the Collegiate Church.
+3. **Day 3 · Marchena and Alcalá de Guadaíra.** Marchena and its wall gates, the Seville gate and the Morón gate, and the chapel of the Vera Cruz. Then Alcalá "of the bakers", with the San Miguel quarter at the foot of the castle.
+4. **Day 4 · Seville.** A guided visit of about three hours: the Cathedral, the Alcázar and the streets of Santa Cruz. Hotel check-out and transfer to the station or airport.
+
+## Who I recommend it for
+
+- Anyone who already knows Seville, or wants to, and is also looking for towns without mass tourism.
+- Anyone who enjoys heritage, convents and the cooking of the countryside.
+- Anyone who prefers to sleep in the same hotel throughout and not pack every day.
+
+## Who I don't recommend it for
+
+- Anyone expecting the white villages of the Cádiz mountains (Zahara, Grazalema): this trip covers the Seville countryside, a different landscape.
+- Anyone travelling in July or August who copes badly with heat: the plain often goes above 40 °C.
 
 ## How it works
 

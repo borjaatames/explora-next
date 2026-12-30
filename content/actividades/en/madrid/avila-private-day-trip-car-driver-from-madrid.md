@@ -94,26 +94,27 @@ preciosGrupo:
 
 ## The itinerary
 
-Your day will begin with a personal pickup by your English-speaking driver from your hotel or apartment in Madrid.
+Ávila is under an hour and a half from Madrid and is the highest provincial capital in Spain, at over 1,100 metres: it is cool even in summer. People come for its walls, which enclose the entire old town, and inside are the fortress-cathedral and the monastery of Santo Tomás. Seven hours leaves time to walk a stretch of the ramparts, have lunch and try the yemas, the local egg-yolk sweets.
 
-The driver will suggest the route of the trip with the key attractions that are worth the visit. Since this experience is a personal tour, the driver will stop at any attraction of your choice and spend there as much time as you wish.
-
-To get a better picture of this 6-hour trip, we outline the preliminary route of the 'Half-Day Trip From Madrid to Ávila.'
-
-In less than 1.5 hours you will reach Ávila. The town, situated more than 1 km above the sea level, is the highest provincial capital in Spain.
-
-There are many places to visit in Ávila. The Walls of Ávila will capture your attention right after you step out of the car. These fortifications built in the Middle Ages are one of the most complete in the whole country. Their huge size and precise shapes are something we see only in the movies.
-
-Ávila Cathedral is another architectural masterpiece in the town which attracts travelers from all over the world. This Catholic church impresses by the detailed facades and the gothic shapes. It represents the Gothic and Romanesque architectural styles and is among the oldest ones in Spain.
-
-Santo Tomas Royal Monastery is also worth the visit. It has three magnificent cloisters (Noviciado, Silencio, and Reyes), the latter being the largest of the three. Reyes cloister is also a home for Oriental Art Museum.
+The driver speaks English and gives you pointers on the way, but is not an official guide: inside the monuments you are on your own and tickets are not included.
 
 ## Day by day
 
-1. **Madrid**
-1. **Ávila Walls**
-1. **Avila Cathedral**
-1. **Santo Tomas Royal Monastery**
+1. **Pick-up in Madrid.** The driver collects you from your accommodation at the time you choose.
+2. **Walls of Ávila.** Built between the 11th and 14th centuries, with more than 80 towers. You can go up and walk along the top on several stretches.
+3. **Ávila Cathedral.** Church and fortress at once: its apse, the cimorro, is part of the wall itself.
+4. **Royal Monastery of Santo Tomás.** Outside the walls, begun in 1482, with three cloisters and the tomb of Prince Juan, son of the Catholic Monarchs.
+5. **Return to Madrid.** Back by motorway to your accommodation.
+
+## Who I recommend it for
+
+- Anyone who wants to see a complete, quiet walled city with fewer visitors than Toledo or Segovia.
+- Anyone who prefers to go at their own pace, stopping at the Cuatro Postes viewpoint for the photo of the walls.
+
+## Who I don't recommend it for
+
+- Anyone travelling in midwinter without warm clothes: Ávila gets properly cold.
+- Anyone who wants continuous historical commentary: the driver does not act as a guide inside the city.
 
 ## How it works
 

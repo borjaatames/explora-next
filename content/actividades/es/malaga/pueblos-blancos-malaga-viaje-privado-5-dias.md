@@ -102,19 +102,28 @@ preciosGrupo:
 
 ## El recorrido
 
-Sin lugar a dudas, Málaga es una región llena de historia. Su arquitectura heredada desde la época fenicia hasta nuestros días, su rica gastronomía y un entorno natural privilegiado.
+Cinco días por la provincia de Málaga con guía-conductor y vehículo privado, con base en la capital y salidas diarias a los pueblos blancos. El viaje deja fuera las playas más concurridas y se centra en el interior y en la Málaga marinera: Mijas y Ojén, Frigiliana y Nerja, Ronda con visita a una bodega y, el último día, los astilleros Nereo y un taller de espetos en la playa de El Palo.
 
-En el viaje recrearemos hermosos pueblos con calles estrechas, disfrutaremos de la gastronomía local; todo esto en un viaje cómodo y privado en un vehículo de clase V.
-
-Este viaje profundiza en la cultura más local del interior y la zona costera de Málaga, dejando de lado los lugares más turísticos y concurridos.
+Las visitas guiadas y las entradas del itinerario están incluidas; comidas y cenas van por vuestra cuenta, así que cada día elegís dónde sentaros.
 
 ## Día a día
 
-1. **MÁLAGA - Llegada**
-2. **Mijas - Una Mujer**
-3. **Frigiliana - Nerja**
-4. **Ronda**
-5. **Malaga**
+1. **Día 1 · Málaga.** Recogida en el aeropuerto o la estación y traslado al hotel. Por la tarde, visita guiada del centro histórico: la Alcazaba, fortaleza del siglo XI al pie de Gibralfaro, el Teatro Romano y el Museo Picasso.
+2. **Día 2 · Mijas y Ojén.** Salida a las 9:00. Mijas Pueblo con su casco antiguo, la plaza de toros y la muralla; después Ojén, puerta de la Sierra de las Nieves, con vistas al Mediterráneo.
+3. **Día 3 · Frigiliana y Nerja.** La Axarquía: las calles encaladas de Frigiliana y Nerja, sobre el mar.
+4. **Día 4 · Ronda.** Visita guiada de unas tres horas y media: el Puente Nuevo sobre el Tajo, la Alameda y sus miradores, la Casa del Gigante y la Colegiata. Tiempo libre para comer y, por la tarde, bodega de la Serranía con cata.
+5. **Día 5 · Málaga marinera.** Astilleros Nereo, carpintería de ribera tradicional, paseo por el barrio pesquero de El Palo y taller de espetos en la playa. Comida libre y traslado de salida.
+
+## A quién se lo recomiendo
+
+- A quien quiere conocer la provincia con calma, sin conducir y con un guía que explica cada pueblo.
+- A quien ya ha estado en la Costa del Sol y busca el interior y la gastronomía local.
+- A parejas, familias o grupos pequeños que prefieren un viaje cerrado solo para ellos.
+
+## A quién no se lo recomiendo
+
+- A quien quiere días de playa: el programa es de visitas, con salidas a las 9:00.
+- A quien busca un precio todo incluido: comidas y cenas se pagan aparte.
 
 ## Cómo funciona
 

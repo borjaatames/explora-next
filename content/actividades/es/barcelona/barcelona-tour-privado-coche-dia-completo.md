@@ -91,23 +91,30 @@ preciosGrupo:
 
 ## El recorrido
 
-Un día entero con coche y conductor para recorrer Barcelona: la Sagrada Familia y el modernismo, Montjuïc, el puerto y el centro histórico.
+Ocho horas con coche y conductor por Barcelona dan para lo que las versiones cortas no permiten: entrar. Lo habitual es reservar por vuestra cuenta la Sagrada Familia y el Park Güell y dejar que el coche resuelva los traslados, con el Tibidabo al principio por las vistas y el Barrio Gótico y Montjuïc por la tarde. El orden se adapta a las horas de vuestras entradas.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta y las entradas no están incluidas.
 
 ## Día a día
 
-1. **Tibidabo Hill**
-1. **Park Güell**
-1. **La Sagrada Familia**
-1. **Passeig de Gracia**
-1. **Arc de Triomf**
-1. **Plaça de Catalunya**
-1. **La Rambla Street**
-1. **Gothic Quarter**
-1. **National Palace**
-1. **Montjuic Hill & Castle**
-1. **La Barceloneta**
+1. **Tibidabo.** La cima de Collserola, con el templo y el parque de atracciones. Toda la ciudad a vuestros pies.
+2. **Park Güell.** El parque de Gaudí, con el banco ondulado y el dragón de mosaico. Entrada con hora: reservadla antes.
+3. **Sagrada Familia.** La basílica inacabada de Gaudí. Por dentro pide hora y media; también con entrada reservada.
+4. **Passeig de Gràcia.** Casa Batlló, La Pedrera y Casa Amatller.
+5. **Arc de Triomf.** La puerta de la Exposición Universal de 1888.
+6. **Plaça de Catalunya y La Rambla.** El centro y el paseo de 1,2 km hasta el monumento a Colón.
+7. **Barrio Gótico.** Calles medievales, la catedral y la plaza de Sant Jaume, a pie. Buen momento para comer.
+8. **Palau Nacional.** En Montjuïc, sede del MNAC y mirador sobre la plaza de España.
+
+## A quién se lo recomiendo
+
+- A quien quiere ver Barcelona entera en un día, con dos visitas por dentro, sin perder tiempo en transporte.
+- A grupos de hasta cuatro o familias que reparten el coste del vehículo.
+
+## A quién no se lo recomiendo
+
+- A quien no ha reservado entradas: en temporada alta la Sagrada Familia y el Park Güell se agotan con días de antelación.
+- A quien prefiere un guía que explique a Gaudí: habría que contratarlo aparte.
 
 ## Cómo funciona
 

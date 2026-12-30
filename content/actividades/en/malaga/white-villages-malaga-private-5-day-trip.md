@@ -102,19 +102,28 @@ preciosGrupo:
 
 ## The itinerary
 
-Without a doubt, Malaga is a region full of history. Its architecture inherited from Phoenician times to the present day, its rich gastronomy and a privileged natural environment.
+Five days in the province of Málaga with a driver-guide and a private vehicle, based in the capital with daily outings to the white villages. The trip leaves out the busiest beaches and focuses on the interior and on seafaring Málaga: Mijas and Ojén, Frigiliana and Nerja, Ronda with a winery visit and, on the last day, the Nereo shipyard and an espeto (skewered sardine) workshop on El Palo beach.
 
-On the trip we will recreate beautiful villages with narrow streets, we will enjoy local cuisine; all this on a comfortable and private trip in a VClass vehicle.
-
-This trip delves into the more local culture of the interior and coastal area of ​​Malaga, leaving aside the most touristic and crowded places.
+The guided visits and tickets in the itinerary are included; lunches and dinners are on your own, so each day you choose where to sit down.
 
 ## Day by day
 
-1. **MALAGA -  Arrival**
-2. **Mijas - Ojen**
-3. **Frigiliana - Nerja**
-4. **Ronda**
-5. **Malaga**
+1. **Day 1 · Málaga.** Pick-up at the airport or station and transfer to the hotel. In the afternoon, a guided visit of the historic centre: the Alcazaba, an 11th-century fortress at the foot of Gibralfaro, the Roman Theatre and the Picasso Museum.
+2. **Day 2 · Mijas and Ojén.** Departure at 9:00. Mijas Pueblo with its old quarter, the bullring and the wall; then Ojén, gateway to the Sierra de las Nieves, with views of the Mediterranean.
+3. **Day 3 · Frigiliana and Nerja.** The Axarquía: the whitewashed streets of Frigiliana, and Nerja above the sea.
+4. **Day 4 · Ronda.** A guided visit of about three and a half hours: the Puente Nuevo over the gorge, the Alameda and its viewpoints, the Casa del Gigante and the Collegiate Church. Free time for lunch and, in the afternoon, a winery in the Serranía with a tasting.
+5. **Day 5 · Seafaring Málaga.** The Nereo shipyard, a traditional boatbuilding workshop, a walk through the fishing district of El Palo and an espeto workshop on the beach. Free lunch and departure transfer.
+
+## Who I recommend it for
+
+- Anyone who wants to get to know the province calmly, without driving and with a guide who explains each village.
+- Anyone who has already been to the Costa del Sol and is looking for the interior and local food.
+- Couples, families or small groups who prefer a closed trip just for them.
+
+## Who I don't recommend it for
+
+- Anyone who wants beach days: the programme is visits, with 9:00 starts.
+- Anyone looking for an all-inclusive price: lunches and dinners are paid separately.
 
 ## How it works
 

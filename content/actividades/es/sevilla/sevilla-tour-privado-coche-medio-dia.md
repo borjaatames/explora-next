@@ -91,25 +91,30 @@ preciosGrupo:
 
 ## El recorrido
 
-Medio día en coche privado para ver Sevilla: Plaza de España, el parque de María Luisa, la Torre del Oro, Triana y lo que os apetezca.
+Cuatro horas en coche por Sevilla, empezando por la Plaza de España y terminando en Triana. Con este tiempo se puede entrar a un monumento (la Catedral o el Alcázar, con entrada reservada) y ver el resto por fuera, además de parar en el mercado del Barranco a tomar algo. En los meses de calor, el coche con aire acondicionado entre parada y parada se agradece.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta y las entradas no están incluidas.
 
 ## Día a día
 
-1. **Plaza de España**
-1. **Maria Luisa Park**
-1. **Royal Alcazar of Seville**
-1. **Seville Cathedral**
-1. **The Giralda**
-1. **Church of the Divine Savior**
-1. **Bullring of the Royal Cavalry Maestranza**
-1. **Barranco Market**
-1. **Isabel II Bridge**
-1. **Tower of Gold**
-1. **San Telmo Palace**
-1. **Metropol Parasol**
-1. **Italica**
+1. **Plaza de España.** El semicírculo de ladrillo y azulejo del parque de María Luisa, con un banco por cada provincia.
+2. **Parque de María Luisa.** El principal espacio verde de la ciudad, junto al Guadalquivir.
+3. **Real Alcázar.** Uno de los palacios en uso más antiguos del mundo. Por dentro pide hora y media y entrada con hora.
+4. **Catedral y Giralda.** La catedral gótica y su campanario, antiguo alminar de la mezquita.
+5. **Iglesia del Salvador.** El segundo templo de Sevilla, barroco, en la plaza del mismo nombre.
+6. **Plaza de toros de la Maestranza.** La plaza de la Real Maestranza, junto al río.
+7. **Mercado Lonja del Barranco.** Mercado gastronómico en un edificio de hierro junto al puente, bueno para una pausa.
+8. **Puente de Triana.** El paso al barrio de Triana, final del recorrido.
+
+## A quién se lo recomiendo
+
+- A quien visita Sevilla con calor y no quiere caminar de un monumento a otro.
+- A quien quiere ver lo principal en una mañana y dejar la tarde libre.
+
+## A quién no se lo recomiendo
+
+- A quien quiere entrar al Alcázar y a la Catedral el mismo día: cuatro horas no dan para los dos.
+- A quien se aloja en el centro y disfruta caminando: el casco antiguo es compacto.
 
 ## Cómo funciona
 

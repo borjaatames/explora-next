@@ -94,25 +94,29 @@ preciosGrupo:
 
 ## The itinerary
 
-No trip is complete if you don’t experience a city’s nightlife. Grab the opportunity and enjoy a night out with your professional English speaking driver who will show you around. Admire the most popular attractions being lit up in the comfort of your own private car. It is a magic spectacle that shouldn’t be missed!
+Three hours by car through Seville lit up, when the heat drops and the monuments have no queues in front of them. The suggested order starts at Las Setas, to go up to the viewpoint at sunset, and continues to Plaza de España, the river and the Santa Cruz quarter. Everything is seen from outside: it is a panoramic drive with stops to get out, take photos and, if you like, have a drink.
 
-It is recommended that you begin your trip from the Metropol Parasol. This massive wooden structure allows you to climb at the top of the setas and watch the beautiful sunset. Moreover, you can have a drink at the rooftop bar while enjoying a breathtaking view of the city.
-
-Seville’s highlight not only during the day but also at night is the Plaza de España. The illuminated square is a feast for the eyes as it gives the impression that it is made up of gold. Take your time to walk around and admire the gorgeous architecture and pay close attention to the pavilions dedicated to the 48 provinces of Spain. You can enjoy a boat ride on the moat circling the square and bring out your romantic side.
-
-A jewel for riverfront cities is their bridges. Here, you will admire the bright Isabel II Bridge. Continuing a bit further down, the bright Tower of Gold one of the most photographed landmarks in Seville, lies on the bank of the river, composing a beautiful scenery.
-
-The best place to experience the Spanish temperament is Santa Cruz. Roam around its intricate, narrow streets, mingle with the locals and admire the immense Seville Cathedral, the third-largest gothic temple in the world and its bell tower La Giralda, lit up. Their magnificence will leave you speechless!
+The driver speaks English and gives you pointers on the way, but is not an official guide. Tickets (for example, the Setas viewpoint) are not included.
 
 ## Day by day
 
-1. **Metropol Parasol**
-1. **Plaza de España**
-1. **Isabel II Bridge**
-1. **Tower of Gold**
-1. **Santa Cruz**
-1. **Seville Cathedral**
-1. **San Telmo Palace**
+1. **Las Setas (Metropol Parasol).** The huge wooden structure in Plaza de la Encarnación. If you arrive at dusk, the viewpoint on top is the best start.
+2. **Plaza de España.** In María Luisa Park, with its 48 tiled benches dedicated to the provinces. At night it is almost empty.
+3. **Triana Bridge.** The iron bridge linking the centre with Triana, with the best view of Calle Betis lit up.
+4. **Torre del Oro.** The Almohad watchtower on the bank of the Guadalquivir.
+5. **Santa Cruz quarter.** The old Jewish quarter. The car drops you at the edge and you walk in.
+6. **Cathedral and Giralda.** An outside view of the Gothic cathedral and its bell tower floodlit.
+7. **San Telmo Palace.** The Baroque façade of the seat of the Andalusian government, the last stop before returning to your accommodation.
+
+## Who I recommend it for
+
+- Anyone arriving in Seville in summer who would rather see the city once the heat has eased.
+- Older travellers or people with reduced mobility who want to see a lot without walking long distances.
+
+## Who I don't recommend it for
+
+- Anyone who wants to go inside the Cathedral or the Alcázar: they are closed at night and this is exteriors only.
+- Anyone looking for a guided visit with detailed history.
 
 ## How it works
 

@@ -95,17 +95,26 @@ preciosGrupo:
 
 ## The itinerary
 
-Escape the hustle and bustle of the capital and let your local driver show you around Figueres in a fully customizable tour! Admire the most popular attractions from the comfort of your own private car without worrying about leaving something out. Your guide will share the historical facts, the necessary information about the sights and, his personal input in order to immerse you into the Spanish lifestyle.
+Figueres is an hour and a half from Barcelona by motorway, and almost everyone who goes has one reason: the Dalí Theatre-Museum, which the painter designed himself on the site of his home town's old municipal theatre and where he is buried. The car drops you in the centre, you visit the museum at your own pace and there is time to walk the Rambla of Figueres and have lunch before heading back.
 
-In 1.5 hours you will reach the town of Figueres where the famous Spanish surrealist painter Salvador Dalí was born. You will have a chance to drive or walk around the city center and get familiar with the local life. In Figueres, you will see Sant Ferran Castle situated on a hill. Buil in the 18th century it was the vast military fortress and know is the biggest monument of Catalonia. You will also find a magnificent Gothic Church - Parish church of St. Peter.
-
-Of course, the main attraction of the whole trip is the Salvador Dalí Theatre and Museum. Around 1.5 million visitors come to this museum each year and it is not a surprise. Dalí Theatre and Museum fascinates not only by the one-of-the-kind collection of surrealist art of Dalí but also has an outstanding interior and exterior. Salvador Dalí wanted his museum to look surrealistically and theatrically. His dream came true and today people admire not only his works but also the museum itself. Salvador Dalí is buried in the museum, in a crypt that is below the stage.
+The driver speaks English and gives you pointers on the way, but is not an official guide: inside the museum you are on your own.
 
 ## Day by day
 
-1. **Barcelona / Starting Point**
-1. **Figueres**
-1. **Salvador Dalí Theatre and Museum**
+1. **Pick-up in Barcelona.** The driver collects you from your accommodation at the time you choose.
+2. **Figueres.** You arrive after an hour and a half on the road. A walk through the centre and the Rambla of the town where Dalí was born in 1904.
+3. **Dalí Theatre-Museum.** The museum Dalí conceived as one more artwork: the glass dome, the Mae West room and his tomb beneath the stage. Allow about two hours.
+4. **Return to Barcelona.** Back by motorway to your accommodation. As it is private, you can ask for a stop on the way if time allows.
+
+## Who I recommend it for
+
+- Anyone who wants to see the Dalí museum without depending on train times or a group.
+- Families or groups of up to four who split the price of the car.
+
+## Who I don't recommend it for
+
+- Anyone looking for an expert explanation of Dalí's work: the driver does not come into the museum or act as a guide.
+- Solo travellers on a tight budget: the high-speed train reaches Figueres in under an hour.
 
 ## How it works
 

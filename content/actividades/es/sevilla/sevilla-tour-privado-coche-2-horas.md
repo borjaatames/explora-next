@@ -90,19 +90,28 @@ preciosGrupo:
 
 ## El recorrido
 
-Recorrido en coche privado por los lugares más conocidos de Sevilla, con paradas para hacer fotos.
+Dos horas en coche para situarse en Sevilla: lo justo para pasar por los monumentos principales, bajar a hacer fotos en dos o tres y saber a cuáles volver luego con calma. La ruta empieza en la Plaza de España, sigue por el parque de María Luisa y el entorno del Alcázar y la Catedral, y termina junto al río. Encaja bien el día de llegada o en una escala de crucero.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial. Todo se ve desde fuera: en dos horas no da tiempo a entrar a los monumentos.
 
 ## Día a día
 
-1. **Plaza de España**
-1. **Maria Luisa Park**
-1. **Royal Alcazar of Seville**
-1. **Seville Cathedral**
-1. **The Giralda**
-1. **Isabel II Bridge**
-1. **Tower of Gold**
+1. **Plaza de España.** El lugar más fotografiado de la ciudad: un semicírculo de ladrillo y azulejo con canal y puentes. Aquí conviene bajar.
+2. **Parque de María Luisa.** El gran parque junto al Guadalquivir, que el coche recorre por sus avenidas.
+3. **Real Alcázar.** Vista exterior de las murallas del palacio, todavía residencia de la Familia Real cuando visita Sevilla.
+4. **Catedral y Giralda.** La catedral gótica y su campanario, antiguo alminar de la mezquita mayor.
+5. **Puente de Triana.** El puente de hierro que cruza al barrio de Triana.
+6. **Torre del Oro.** La torre vigía a orillas del río, última parada antes de volver al alojamiento.
+
+## A quién se lo recomiendo
+
+- A quien tiene pocas horas en Sevilla, por una escala o un día de llegada.
+- A quien quiere una primera vuelta para orientarse antes de visitar a pie.
+
+## A quién no se lo recomiendo
+
+- A quien quiere entrar a la Catedral o al Alcázar: necesita otra visita aparte.
+- A quien se aloja en el centro y camina bien: casi todo esto se puede ver andando.
 
 ## Cómo funciona
 

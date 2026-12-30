@@ -96,23 +96,29 @@ preciosGrupo:
 
 ## The itinerary
 
-No trip is complete if you don’t experience a city’s nightlife. Grab the opportunity and enjoy a night out with your professional English speaking driver who will show you around. Admire the most popular attractions being lit up in the comfort of your own private car. It is a magic spectacle that shouldn’t be missed!
+Three hours by car through Barcelona lit up, from the Sagrada Familia to Montjuïc and, to finish, the whole city from Tibidabo. Gaudí's buildings gain a lot at night, with the façades illuminated and the pavements emptier. It is a panoramic drive with stops to get out and take photos, without going into any monument.
 
-Admire the immense La Sagrada Familia lit up. Witness the magnificent work of Gaudí in The works of Gaudi (Passeig de Gracia) to see two of his most iconic houses, La Pedrera and Casa Batlló. A bit further down you will marvel at the impressive Arc de Triomf. Roam around the illuminated Plaça de Catalunya and take a night stroll across La Rambla. Mingle with locals and experience Barcelona the way they do. A little bit further down admire the luminous National Palace and just in front of it, watch the Magic Fountain show around 8.00 pm. Their magnificence will leave you speechless!
-
-Driving towards the coastline, you will pass by the lovely Olympic and Vell ports. Both ports have stunning sea views and amazing traditional architecture. It is recommended to finish your ride at the highest point in Barcelona, Tibidabo Hill, standing a gigantic 512 meters high. From the top of this stunning mountain, you will get a spectacular 360° views of the entire city. Alternatively, you can take a stroll down La Barceloneta, the city’s coastline.
-
-EDITOR'S NOTE
+The driver speaks English and gives you pointers on the way, but is not an official guide. The Magic Fountain only has a show on certain days: check the calendar first if that is what interests you most.
 
 ## Day by day
 
-1. **La Sagrada Familia**
-1. **Arc de Triomf**
-1. **Passeig de Gracia**
-1. **La Rambla**
-1. **National Palace**
-1. **Magic Fountain**
-1. **Tibidabo Hill**
+1. **Sagrada Familia.** Gaudí's basilica with the towers lit. A stop to see it from the square.
+2. **Arc de Triomf.** The brick arch that was the gateway to the 1888 World Fair.
+3. **Passeig de Gràcia.** Casa Batlló, La Pedrera and Casa Amatller, lit up and almost facing each other.
+4. **La Rambla.** The tree-lined walk of 1.2 km between Plaça de Catalunya and the Columbus monument.
+5. **Palau Nacional.** The Montjuïc palace that houses the National Art Museum of Catalonia, with the view over Plaça d'Espanya.
+6. **Magic Fountain.** At the foot of the Palau Nacional. On show days it combines water, light and music.
+7. **Tibidabo.** The summit of Collserola, with the church and the big wheel. The best night view of Barcelona.
+
+## Who I recommend it for
+
+- Anyone who has done the daytime visits and wants to see the city differently.
+- Couples or anyone celebrating something who wants a quiet evening plan.
+
+## Who I don't recommend it for
+
+- Anyone who wants to go inside the Sagrada Familia or Gaudí's houses: here you only see them from outside.
+- Anyone looking for a guided visit with detailed explanations.
 
 ## How it works
 

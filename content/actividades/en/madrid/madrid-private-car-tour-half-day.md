@@ -95,23 +95,30 @@ preciosGrupo:
 
 ## The itinerary
 
-If you are looking for a way to see all of Madrid’s most popular sites but only have a little time, then the ‘Madrid Highlights tour’ is the one for you. Although it is possible to walk or use public transportation to explore this beautiful city, it is quicker and more convenient to take a private car. This way you can maximise your time and see more of Madrid. On the morning of your tour, your Welcome driver will pick you up from your chosen accommodation, and take you on your fully personalized journey through the most popular sites of Madrid. Every aspect of your tour is customizable, and points of interest can be added or taken away, however, the following itinerary is one we suggest.
+Four hours by car in Madrid let you join up places that are far apart on foot: the Royal Palace in the west, the Paseo del Prado and the Retiro in the east and the Bernabéu in the north. The itinerary is a suggestion and can be changed completely. In this time there is room for one visit inside (the Royal Palace or a while in the Prado) or a walk in the Retiro, but not everything.
 
-You will start your tour in the oldest neighbourhood in Mardis, Calle Gran Via, where you will have the chance to take a relaxing walk through the stunning Botanical Gardens of Parque del Oeste. At this stop you can also visit the magical Temple of Debob, and soak up all the Spanish history. From the Botanical Gardens you will also have the chance to see the majestic Royal Palace of Madrid, an architectural marvel from 1755. If you have the time, the historical Atocha railway station, the Triumphal Arch and some of the city’s most stunning fountains are very close to this stop.
-
-Your driver will then take you through the vibrant square of Puerta del Sol, and down to Madrid’s spiritual centre, Playa Mayor. This is the point at which we suggest you make a stop for lunch at one of the many tapas restaurants, or ask your driver for a personal recommendation. After your delicious Spanish meal, you will then head to Madrid’s renowned museum district to visit one of the most culturally significant museums in the city. In this area you will find many museums, however, we recommend choosing between the Prado Museum and the Ermita de San Antonio de la Florida.
+The driver speaks English and gives you pointers on the way, but is not an official guide: inside the monuments you are on your own and tickets are not included.
 
 ## Day by day
 
-1. **Palacio Real**
-1. **Puerta del Sol**
-1. **Calle Gran Via**
-1. **Plaza Mayor**
-1. **Prado Museum**
-1. **Retiro Park**
-1. **Puerta de Alcala**
-1. **Palace & Fountain of Cibeles**
-1. **Bernabeu Stadium**
+1. **Royal Palace.** The official residence of the Royal Family and the largest building in the city. A stop in Plaza de Oriente.
+2. **Puerta del Sol.** Kilometre zero and the clock of the New Year chimes.
+3. **Gran Vía.** The avenue of theatres, cinemas and shops, driven by car.
+4. **Plaza Mayor.** The arcaded square of Habsburg Madrid, entered on foot.
+5. **Prado Museum.** Spain's great art gallery. If you want to go in, pick three or four rooms: Velázquez, Goya and Bosch.
+6. **Retiro Park.** 125 hectares and more than 15,000 trees. The lake and the Crystal Palace are close to the entrance.
+7. **Puerta de Alcalá and Cibeles.** The monumental gate and the fountain, one after the other.
+8. **Santiago Bernabéu Stadium.** The home of Real Madrid, opened in 1947. Seen from outside unless you book the stadium tour.
+
+## Who I recommend it for
+
+- Anyone with a single day in Madrid who wants to see the main sights without metro or long walks.
+- Football fans who want to include the Bernabéu without a detour on public transport.
+
+## Who I don't recommend it for
+
+- Anyone who wants to see the Prado properly: on its own it needs two or three hours.
+- Anyone looking for an official guide to accompany them inside the museums.
 
 ## How it works
 

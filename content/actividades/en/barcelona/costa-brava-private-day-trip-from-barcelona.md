@@ -95,22 +95,27 @@ preciosGrupo:
 
 ## The itinerary
 
-Escape the hustle and bustle of Barcelona and spend a day cherishing the Mediterranean sea and the sun. Your Welcomer will serve as your local guide who will share the historical facts, the necessary information about the sights and, of course, his personal input in order to immerse you into the Spanish lifestyle.
+A beach day on the Costa Brava without driving or hunting for parking, which in summer is the hardest part of this coast. The car leaves Barcelona and in a little over an hour you are at the first cove. The suggested route links very different beaches, from the calm bay of Sant Pol to the cove of the 300 steps, and you decide where to stay longest.
 
-Slightly more than 1-hour ride from Barcelona you will find Platja de Sant Pol. This beach has a shallow water bay with crystal clear waters and fine sand. Platja de Sant Pol is perfectly suitable for families with children. It is safe to swim in the shallow bay plus there are play parks for kids nearby. The beach has a blue flag award which proves its greatness.
-
-A bit further in the North is Platja de Fenals, a 700 m long beach with coarse sand. It has a blue flag as well and is the best place to relax. Platja de Fenals offers all the necessary facilities to ensure that you do not need to worry about anything.
-
-Platja de Canyelles is another blue-flag-awarded beach that is worth your visit. The fascinating setting of pines and cliffs will make your leisure even more special. The 450 m length and 45 m width beach is a place where everyone can satisfy his or her own needs.
-
-Even further to the North, you can find Cala Futadera, a little gem that represents the region of Costa Brava the best. Locals call it the 'cove of 300 steps.' Surrounded by cliffs and trees, Cala Futadera is a perfect place for sunbathing and swimming. Besides your wonderful time here, you will take many beautiful pictures.
+The driver speaks English and gives you pointers on the way, but is not an official guide. Bring swimwear, a towel and comfortable shoes: some coves are reached on foot.
 
 ## Day by day
 
-1. **Barcelona / Starting Point**
-1. **Platja de Fenals**
-1. **Cala Futadera**
-1. **Platja El Golfet**
+1. **Pick-up in Barcelona.** The driver collects you from your accommodation at the time you choose.
+2. **Platja de Sant Pol.** A bay of fine sand and shallow water in S'Agaró. The easiest one if you are travelling with children.
+3. **Platja de Fenals.** The second beach of Lloret de Mar, about 700 metres long and quieter than the main one.
+4. **Cala Futadera.** The "cove of the 300 steps", near Tossa de Mar. Small, with clear water and no facilities: you walk down and back up.
+5. **Platja El Golfet.** A cove of reddish rock next to the Cap Roig gardens, in Calella de Palafrugell. From here, back to Barcelona.
+
+## Who I recommend it for
+
+- Anyone who wants a day of coves without renting a car or fighting for parking in high season.
+- Families: the car drops you as close as possible and the first beach is child-friendly.
+
+## Who I don't recommend it for
+
+- Anyone with reduced mobility who wants to go down to Cala Futadera: it is about 300 steps.
+- Anyone hoping to visit villages with a guide: the plan here is beach and coast road.
 
 ## How it works
 

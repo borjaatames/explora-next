@@ -91,19 +91,29 @@ preciosGrupo:
 
 ## El recorrido
 
-Recorrido en coche privado por Barcelona de noche, con paradas para ver los edificios iluminados y las vistas desde lo alto.
+Tres horas en coche por la Barcelona iluminada, de la Sagrada Familia a Montjuïc y, para terminar, la ciudad entera desde el Tibidabo. Los edificios de Gaudí ganan mucho de noche, con las fachadas encendidas y las aceras más despejadas. Es un recorrido panorámico con paradas para bajar y hacer fotos, sin entrar a ningún monumento.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial. La Fuente Mágica solo tiene espectáculo algunos días: consultad el calendario antes si es lo que más os interesa.
 
 ## Día a día
 
-1. **La Sagrada Familia**
-1. **Arc de Triomf**
-1. **Passeig de Gracia**
-1. **La Rambla**
-1. **National Palace**
-1. **Magic Fountain**
-1. **Tibidabo Hill**
+1. **Sagrada Familia.** La basílica de Gaudí con las torres iluminadas. Parada para verla desde la plaza.
+2. **Arc de Triomf.** El arco de ladrillo que fue puerta de la Exposición Universal de 1888.
+3. **Passeig de Gràcia.** Casa Batlló, La Pedrera y Casa Amatller, encendidas y una frente a otra.
+4. **La Rambla.** El paseo arbolado de 1,2 km entre la plaza de Catalunya y el monumento a Colón.
+5. **Palau Nacional.** El palacio de Montjuïc, sede del Museo Nacional de Arte de Cataluña, con la vista sobre la plaza de España.
+6. **Fuente Mágica.** Al pie del Palau Nacional. Los días de espectáculo combina agua, luz y música.
+7. **Tibidabo.** La cima de Collserola, con el templo y la noria. Es la mejor panorámica nocturna de Barcelona.
+
+## A quién se lo recomiendo
+
+- A quien ya ha hecho las visitas de día y quiere ver la ciudad de otra manera.
+- A parejas o a quien celebra algo y busca un plan tranquilo de noche.
+
+## A quién no se lo recomiendo
+
+- A quien quiere entrar a la Sagrada Familia o a las casas de Gaudí: aquí solo se ven por fuera.
+- A quien busca una visita guiada con explicaciones detalladas.
 
 ## Cómo funciona
 

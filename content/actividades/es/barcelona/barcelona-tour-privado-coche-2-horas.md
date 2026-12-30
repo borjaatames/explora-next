@@ -91,20 +91,30 @@ preciosGrupo:
 
 ## El recorrido
 
-Recorrido en coche privado por los lugares más conocidos de Barcelona, con paradas para fotos. Ideal si tenéis poco tiempo.
+Dos horas en coche para una primera vuelta por Barcelona. Sirve para situarse: pasáis por la Sagrada Familia, el Passeig de Gràcia y el centro, subís a Montjuïc por las vistas y, si el tráfico acompaña, llegáis al Park Güell. Se puede reservar solo o como continuación del traslado desde el aeropuerto o el puerto, con las maletas en el coche.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial. En dos horas todo se ve desde fuera, con dos o tres paradas cortas para fotos.
 
 ## Día a día
 
-1. **La Sagrada Familia**
-1. **Passeig de Gracia**
-1. **Arc de Triomf**
-1. **Plaça de Catalunya**
-1. **La Rambla**
-1. **National Palace**
-1. **Montjuic Hill**
-1. **Park Güell**
+1. **Sagrada Familia.** Parada para ver la basílica de Gaudí desde la plaza.
+2. **Passeig de Gràcia.** Casa Batlló y La Pedrera, desde el coche o con una parada breve.
+3. **Arc de Triomf.** El arco de ladrillo de la Exposición de 1888.
+4. **Plaça de Catalunya.** El punto donde se cruzan el casco antiguo y el Eixample.
+5. **La Rambla.** El paseo hacia el puerto, por su lateral.
+6. **Palau Nacional.** La fachada monumental de Montjuïc.
+7. **Montjuïc.** Mirador sobre el puerto y la ciudad.
+8. **Park Güell.** Vista de la entrada y del barrio; para entrar hace falta entrada con hora y más tiempo.
+
+## A quién se lo recomiendo
+
+- A quien llega en crucero o tiene una escala y quiere ver algo de Barcelona con las maletas a salvo.
+- A quien quiere orientarse el primer día antes de visitar por su cuenta.
+
+## A quién no se lo recomiendo
+
+- A quien quiere entrar a los monumentos: para eso hacen falta las versiones de cuatro u ocho horas.
+- A quien ya conoce Barcelona.
 
 ## Cómo funciona
 

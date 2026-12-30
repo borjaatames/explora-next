@@ -94,24 +94,28 @@ preciosGrupo:
 
 ## The itinerary
 
-Travel in comfort with a private driver in an air-conditioned vehicle equipped with free WiFi as you enjoy a scenic one-hour ride to the historic city of Segovia.
+Segovia is an hour from Madrid across the Guadarrama mountains. The car drops you beside the Roman aqueduct and from there the old town is covered on foot and uphill: the Plaza Mayor with the cathedral, the Jewish quarter and, at the end, the Alcázar looking over the valley. Seven hours leaves time to go into the Alcázar, have an unhurried roast suckling pig lunch and, if you like, carry on to a royal palace nearby.
 
-Begin your visit with the awe-inspiring Roman aqueduct—one of the most remarkably preserved examples of ancient engineering, constructed over 2,000 years ago to supply water to the city. Now a symbol of Segovia, it stands as a testament to Roman ingenuity.
-
-Explore the UNESCO-listed “Old Town of Segovia and its Aqueduct,” where you’ll discover Romanesque churches, charming medieval streets, and the iconic Alcázar fortress—famous for its fairy-tale architecture and dramatic hilltop setting. Wander through the atmospheric Jewish Quarter, rich in cultural heritage and architectural gems.
-
-Experience the peaceful spirituality of the Convent of the Discalced Carmelites, founded by Santa Teresa, where the mystic San Juan de la Cruz gave his first mass.
-
-After your visit, relax on your return journey in your private vehicle.
+The driver speaks English and gives you pointers on the way, but is not an official guide: inside the monuments you are on your own and tickets are not included.
 
 ## Day by day
 
-1. **Madrid**
-1. **Alcázar de Segovia**
-1. **Segovia Cathedral**
-1. **Aqueduct of Segovia**
-1. **Segovia Old Town**
-1. **Royal Palace**
+1. **Pick-up in Madrid.** The driver collects you from your accommodation at the time you choose.
+2. **Aqueduct of Segovia.** One of the best-preserved Roman aqueducts, built without mortar about 2,000 years ago. It is the symbol of the city and appears on its coat of arms.
+3. **Old town and Jewish quarter.** Medieval streets between the aqueduct and the Plaza Mayor, with Romanesque churches.
+4. **Segovia Cathedral.** The last Gothic cathedral built in Spain, begun in the 16th century and finished in 1768.
+5. **Alcázar of Segovia.** The castle on the rock, with its slate turrets. Worth the ticket; the Tower of Juan II is a separate climb.
+6. **Royal palace (optional).** If time allows, a stop at a former hunting lodge of 1450 turned royal residence, in the surrounding area.
+
+## Who I recommend it for
+
+- Anyone who wants to see Segovia calmly and eat there, without watching the clock for the train back.
+- Families: children love the Alcázar.
+
+## Who I don't recommend it for
+
+- Anyone who has difficulty walking on slopes and cobbles: the old town cannot be done by car.
+- Solo travellers: the high-speed train gets there in half an hour and costs less.
 
 ## How it works
 

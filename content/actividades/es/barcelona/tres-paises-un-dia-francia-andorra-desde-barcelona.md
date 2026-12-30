@@ -91,17 +91,28 @@ preciosGrupo:
 
 ## El recorrido
 
-Un día largo en coche privado para cruzar a Francia y a Andorra desde Barcelona y volver por el Pirineo. Llevad el pasaporte o el DNI.
+Doce horas de coche por el Pirineo para pisar España, Francia y Andorra en el mismo día. Es una jornada larga y de mucha carretera de montaña, pensada para quien disfruta del paisaje desde la ventanilla y de paradas cortas: un pueblo medieval catalán, una ciudadela francesa a 1.600 metros, la capital andorrana y un pueblo termal antes de volver.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial. Llevad el pasaporte o el DNI: se cruzan dos fronteras y en la de Andorra hay control de aduana.
 
 ## Día a día
 
-1. **Barcelona / Starting Point**
-1. **Baga**
-1. **Mont Louis**
-1. **Andorra**
-1. **Ax Les Thermes**
+1. **Recogida en Barcelona.** Salida temprana desde vuestro alojamiento.
+2. **Bagà.** Pueblo medieval del Berguedà, al pie de la sierra del Cadí. Primera parada para estirar las piernas y tomar algo.
+3. **Mont-Louis (Francia).** Ciudadela fortificada del siglo XVII a 1.600 metros de altitud, Patrimonio de la Humanidad. Buen sitio para un desayuno francés.
+4. **Andorra la Vella.** La capital del Principado: compras libres de impuestos en la avenida Meritxell, casco antiguo y comida.
+5. **Ax-les-Thermes (Francia).** Pueblo de montaña conocido por sus aguas termales, con una fuente pública donde meter los pies. Desde aquí, regreso a Barcelona.
+
+## A quién se lo recomiendo
+
+- A quien ya conoce Barcelona y quiere un día distinto por el Pirineo sin conducir por puertos de montaña.
+- A quien le hace ilusión sumar dos países y comprar en Andorra en la misma excursión.
+
+## A quién no se lo recomiendo
+
+- A quien se marea en carretera de curvas: buena parte de las doce horas se pasa en el coche.
+- A quien quiere conocer Andorra a fondo: la parada da para comer y pasear por el centro, no más.
+- A familias con niños pequeños, por la duración.
 
 ## Cómo funciona
 

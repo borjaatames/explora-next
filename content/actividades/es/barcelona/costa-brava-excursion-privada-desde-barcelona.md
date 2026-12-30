@@ -90,16 +90,27 @@ preciosGrupo:
 
 ## El recorrido
 
-Un día para ver la Costa Brava desde Barcelona: el conductor os lleva por sus pueblos marineros y calas, con paradas a vuestro gusto.
+Un día de playa por la Costa Brava sin conducir ni buscar aparcamiento, que en verano es lo más difícil de esta costa. El coche sale de Barcelona y en algo más de una hora estáis en la primera cala. La ruta propuesta enlaza playas muy distintas, de la bahía tranquila de Sant Pol a la cala de los 300 escalones, y vosotros decidís en cuál os quedáis más tiempo.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial. Llevad bañador, toalla y calzado cómodo: a algunas calas se baja a pie.
 
 ## Día a día
 
-1. **Barcelona / Starting Point**
-1. **Platja de Fenals**
-1. **Cala Futadera**
-1. **Platja El Golfet**
+1. **Recogida en Barcelona.** El conductor os recoge en vuestro alojamiento a la hora que elijáis.
+2. **Platja de Sant Pol.** Bahía de arena fina y aguas poco profundas, en S'Agaró. Es la más cómoda si vais con niños.
+3. **Platja de Fenals.** La segunda playa de Lloret de Mar, de unos 700 metros, más tranquila que la principal.
+4. **Cala Futadera.** La «cala de los 300 escalones», cerca de Tossa de Mar. Pequeña, de agua transparente y sin servicios: hay que bajar y subir a pie.
+5. **Platja El Golfet.** Cala de roca rojiza junto a los jardines de Cap Roig, en Calella de Palafrugell. Desde aquí, regreso a Barcelona.
+
+## A quién se lo recomiendo
+
+- A quien quiere un día de calas sin alquilar coche ni pelearse con el aparcamiento en temporada alta.
+- A familias: el coche os deja lo más cerca posible y la primera playa es apta para niños.
+
+## A quién no se lo recomiendo
+
+- A quien tiene problemas de movilidad y quiere bajar a Cala Futadera: son unos 300 escalones.
+- A quien busca visitar pueblos con guía: aquí el plan es playa y carretera de costa.
 
 ## Cómo funciona
 
