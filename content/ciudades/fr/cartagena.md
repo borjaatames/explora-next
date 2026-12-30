@@ -33,10 +33,16 @@ atracciones:
     imagenAlt: "Théâtre romain (Carthagène)"
   - nombre: "Muraille punique"
     descripcion: "Un pan de la muraille de la Qart Hadasht carthaginoise, du IIIᵉ s. av. J.-C."
+    imagen: "/images/actividades/cartagena/muralla-punica/muralla-punica-cartagena.webp"
+    imagenAlt: "Muraille punique (Carthagène)"
   - nombre: "Château de la Concepción"
     descripcion: "Sur une colline dominant le port, accessible par un ascenseur panoramique."
+    imagen: "/images/actividades/cartagena/castillo-concepcion/castillo-de-la-concepcion.webp"
+    imagenAlt: "Château de la Concepción (Carthagène)"
   - nombre: "Carthagène moderniste"
     descripcion: "L'hôtel de ville, le Casino et le Gran Hotel rappellent la richesse de l'époque minière."
+    imagen: "/images/actividades/cartagena/modernista/gran-hotel-cartagena.webp"
+    imagenAlt: "Carthagène moderniste (Carthagène)"
 ---
 
 Carthagène se trouve dans la **Région de Murcie**, sur une baie naturelle abritée. Le Carthaginois **Hasdrubal** la fonda vers 227 av. J.-C. sous le nom de **Qart Hadasht** ; elle devint ensuite la romaine **Carthago Nova**.

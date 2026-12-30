@@ -33,12 +33,20 @@ atracciones:
     imagenAlt: "Teatro romano (Cartagena)"
   - nombre: "Muralla Púnica"
     descripcion: "Un tramo de la muralla de la Qart Hadasht cartaginesa, del siglo III a. C., protegido dentro de un centro de interpretación."
+    imagen: "/images/actividades/cartagena/muralla-punica/muralla-punica-cartagena.webp"
+    imagenAlt: "Muralla Púnica (Cartagena)"
   - nombre: "Castillo de la Concepción"
     descripcion: "En lo alto de uno de los cerros de la ciudad, con vistas sobre el puerto. Se sube en un ascensor panorámico desde el centro."
+    imagen: "/images/actividades/cartagena/castillo-concepcion/castillo-de-la-concepcion.webp"
+    imagenAlt: "Castillo de la Concepción (Cartagena)"
   - nombre: "Museo Nacional de Arqueología Subacuática (ARQVA)"
     descripcion: "En el puerto, con restos de barcos fenicios y la historia del patrimonio sumergido de la costa."
+    imagen: "/images/actividades/cartagena/arqva/arqva-museo.webp"
+    imagenAlt: "Museo Nacional de Arqueología Subacuática (ARQVA) (Cartagena)"
   - nombre: "Cartagena modernista"
     descripcion: "El Palacio Consistorial, el Casino y el Gran Hotel muestran la riqueza que trajeron las minas de la sierra a comienzos del siglo XX."
+    imagen: "/images/actividades/cartagena/modernista/gran-hotel-cartagena.webp"
+    imagenAlt: "Cartagena modernista (Cartagena)"
 ---
 
 Cartagena está en la **Región de Murcia**, a orillas de una bahía natural protegida por cerros. La fundó el general cartaginés **Asdrúbal** hacia el año 227 a. C. con el nombre de **Qart Hadasht**, y después fue **Carthago Nova**, una de las ciudades más importantes de la Hispania romana.

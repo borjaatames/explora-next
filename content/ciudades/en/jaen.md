@@ -42,6 +42,8 @@ atracciones:
     imagenAlt: "Arab Baths (Jaén)"
   - nombre: "La Magdalena and San Juan quarters"
     descripcion: "The oldest part of Jaén, with narrow streets, Gothic churches and the Magdalena spring where the city began."
+    imagen: "/images/actividades/jaen/magdalena/iglesia-magdalena-patio.webp"
+    imagenAlt: "La Magdalena and San Juan quarters (Jaén)"
   - nombre: "Úbeda and Baeza"
     descripcion: "The province's two Renaissance towns, World Heritage since 2003, full of palaces, churches and squares by Vandelvira."
     imagen: "/images/actividades/jaen/ubeda/plaza-vazquez-de-molina.webp"

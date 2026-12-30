@@ -33,10 +33,16 @@ atracciones:
     imagenAlt: "Römisches Theater (Cartagena)"
   - nombre: "Punische Mauer"
     descripcion: "Ein Stück der Mauer des karthagischen Qart Hadasht aus dem 3. Jh. v. Chr."
+    imagen: "/images/actividades/cartagena/muralla-punica/muralla-punica-cartagena.webp"
+    imagenAlt: "Punische Mauer (Cartagena)"
   - nombre: "Castillo de la Concepción"
     descripcion: "Auf einem Hügel über dem Hafen, mit einem Panoramaaufzug erreichbar."
+    imagen: "/images/actividades/cartagena/castillo-concepcion/castillo-de-la-concepcion.webp"
+    imagenAlt: "Castillo de la Concepción (Cartagena)"
   - nombre: "Modernistisches Cartagena"
     descripcion: "Rathaus, Casino und Gran Hotel zeugen vom Reichtum der Bergbauzeit."
+    imagen: "/images/actividades/cartagena/modernista/gran-hotel-cartagena.webp"
+    imagenAlt: "Modernistisches Cartagena (Cartagena)"
 ---
 
 Cartagena liegt in der **Region Murcia** an einer geschützten Naturbucht. Der Karthager **Hasdrubal** gründete sie um 227 v. Chr. als **Qart Hadasht**; später wurde sie das römische **Carthago Nova**.

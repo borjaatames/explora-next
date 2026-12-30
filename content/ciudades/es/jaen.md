@@ -42,6 +42,8 @@ atracciones:
     imagenAlt: "Baños Árabes (Jaén)"
   - nombre: "Barrios de la Magdalena y San Juan"
     descripcion: "El Jaén más antiguo, con calles estrechas, iglesias góticas y el raudal de la Magdalena, origen de la ciudad."
+    imagen: "/images/actividades/jaen/magdalena/iglesia-magdalena-patio.webp"
+    imagenAlt: "Barrios de la Magdalena y San Juan (Jaén)"
   - nombre: "Úbeda y Baeza"
     descripcion: "Las dos ciudades renacentistas de la provincia, Patrimonio de la Humanidad desde 2003, con palacios, iglesias y plazas de Vandelvira."
     imagen: "/images/actividades/jaen/ubeda/plaza-vazquez-de-molina.webp"

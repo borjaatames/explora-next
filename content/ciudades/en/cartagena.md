@@ -34,12 +34,20 @@ atracciones:
     imagenAlt: "Roman Theatre (Cartagena)"
   - nombre: "Punic Wall"
     descripcion: "A stretch of the wall of Carthaginian Qart Hadasht, from the 3rd century BC, protected inside an interpretation centre."
+    imagen: "/images/actividades/cartagena/muralla-punica/muralla-punica-cartagena.webp"
+    imagenAlt: "Punic Wall (Cartagena)"
   - nombre: "Concepción Castle"
     descripcion: "On top of one of the city's hills, overlooking the harbour. A panoramic lift takes you up from the centre."
+    imagen: "/images/actividades/cartagena/castillo-concepcion/castillo-de-la-concepcion.webp"
+    imagenAlt: "Concepción Castle (Cartagena)"
   - nombre: "National Museum of Underwater Archaeology (ARQVA)"
     descripcion: "On the waterfront, with Phoenician shipwreck remains and the story of the coast's submerged heritage."
+    imagen: "/images/actividades/cartagena/arqva/arqva-museo.webp"
+    imagenAlt: "National Museum of Underwater Archaeology (ARQVA) (Cartagena)"
   - nombre: "Modernist Cartagena"
     descripcion: "The Town Hall, the Casino and the Gran Hotel show the wealth that the mines in the nearby hills brought in the early 20th century."
+    imagen: "/images/actividades/cartagena/modernista/gran-hotel-cartagena.webp"
+    imagenAlt: "Modernist Cartagena (Cartagena)"
 ---
 
 Cartagena lies in the **Region of Murcia**, on a natural bay sheltered by hills. The Carthaginian general **Hasdrubal** founded it around 227 BC as **Qart Hadasht**; it later became **Carthago Nova**, one of the most important cities of Roman Hispania.

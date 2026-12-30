@@ -33,10 +33,16 @@ atracciones:
     imagenAlt: "Teatro romano (Cartagena)"
   - nombre: "Muraglia punica"
     descripcion: "Un tratto delle mura della Qart Hadasht cartaginese, del III sec. a.C."
+    imagen: "/images/actividades/cartagena/muralla-punica/muralla-punica-cartagena.webp"
+    imagenAlt: "Muraglia punica (Cartagena)"
   - nombre: "Castello della Concepción"
     descripcion: "Su un colle sopra il porto, raggiungibile con un ascensore panoramico."
+    imagen: "/images/actividades/cartagena/castillo-concepcion/castillo-de-la-concepcion.webp"
+    imagenAlt: "Castello della Concepción (Cartagena)"
   - nombre: "Cartagena modernista"
     descripcion: "Municipio, Casino e Gran Hotel ricordano la ricchezza dell'epoca mineraria."
+    imagen: "/images/actividades/cartagena/modernista/gran-hotel-cartagena.webp"
+    imagenAlt: "Cartagena modernista (Cartagena)"
 ---
 
 Cartagena si trova nella **Regione di Murcia**, su una baia naturale riparata. Il cartaginese **Asdrubale** la fondò verso il 227 a.C. come **Qart Hadasht**; poi divenne la romana **Carthago Nova**.
