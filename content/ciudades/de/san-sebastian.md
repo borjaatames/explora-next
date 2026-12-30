@@ -29,12 +29,20 @@ slugs:
 atracciones:
   - nombre: "Bucht und Strand La Concha"
     descripcion: "Der muschelförmige Stadtstrand mit weißem Geländer und der Insel Santa Clara mitten in der Bucht."
+    imagen: "/images/actividades/san-sebastian/la-concha/bahia-la-concha.webp"
+    imagenAlt: "Bucht und Strand La Concha (San Sebastián)"
   - nombre: "Altstadt (Parte Vieja)"
     descripcion: "Zwischen Monte Urgull und Hafen, mit der Plaza de la Constitución und Dutzenden Pintxo-Bars."
+    imagen: "/images/actividades/san-sebastian/parte-vieja/calle-31-de-agosto.webp"
+    imagenAlt: "Altstadt (Parte Vieja) (San Sebastián)"
   - nombre: "Monte Igueldo"
     descripcion: "Eine Standseilbahn von 1912 fährt hinauf zum schönsten Blick über die Bucht."
+    imagen: "/images/actividades/san-sebastian/igueldo/igueldo-w00.webp"
+    imagenAlt: "Monte Igueldo (San Sebastián)"
   - nombre: "Kamm des Windes"
     descripcion: "Die drei Stahlskulpturen von Eduardo Chillida in den Felsen am Ende des Strandes von Ondarreta."
+    imagen: "/images/actividades/san-sebastian/peine-del-viento/peine-del-viento-2.webp"
+    imagenAlt: "Kamm des Windes (San Sebastián)"
 ---
 
 San Sebastián, auf Baskisch Donostia, ist die Hauptstadt von **Gipuzkoa** im **Baskenland** und eine der berühmtesten Genussstädte der Welt.

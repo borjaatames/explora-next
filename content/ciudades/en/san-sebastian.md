@@ -30,14 +30,24 @@ slugs:
 atracciones:
   - nombre: "La Concha Bay and beach"
     descripcion: "The shell-shaped city beach with its white railing and Santa Clara island in the middle of the bay. The promenade links the centre with Miramar Palace and Ondarreta."
+    imagen: "/images/actividades/san-sebastian/la-concha/bahia-la-concha.webp"
+    imagenAlt: "La Concha Bay and beach (San Sebastián)"
   - nombre: "Old Town (Parte Vieja)"
     descripcion: "The historic quarter between Mount Urgull and the harbour, with Constitution Square and dozens of pintxo bars on 31 de Agosto, Fermín Calbetón and nearby streets."
+    imagen: "/images/actividades/san-sebastian/parte-vieja/calle-31-de-agosto.webp"
+    imagenAlt: "Old Town (Parte Vieja) (San Sebastián)"
   - nombre: "Basilica of Santa María del Coro"
     descripcion: "An 18th-century Baroque church at the foot of Urgull, with a richly carved doorway facing the Buen Pastor Cathedral across the centre."
+    imagen: "/images/actividades/san-sebastian/santa-maria/santa-maria-w00.webp"
+    imagenAlt: "Basilica of Santa María del Coro (San Sebastián)"
   - nombre: "Mount Igueldo"
     descripcion: "A 1912 funicular climbs to a viewpoint with the best view of the bay and a small vintage amusement park."
+    imagen: "/images/actividades/san-sebastian/igueldo/igueldo-w00.webp"
+    imagenAlt: "Mount Igueldo (San Sebastián)"
   - nombre: "Comb of the Wind"
     descripcion: "Eduardo Chillida's three steel sculptures are anchored in the rocks at the end of Ondarreta beach, where Atlantic waves crash."
+    imagen: "/images/actividades/san-sebastian/peine-del-viento/peine-del-viento-2.webp"
+    imagenAlt: "Comb of the Wind (San Sebastián)"
 ---
 
 San Sebastián —Donostia in Basque— is the capital of **Gipuzkoa** in the **Basque Country** and one of the world's most celebrated food cities. It wraps around **La Concha Bay**, between Mount Urgull and Mount Igueldo, about twenty kilometres from the French border.

@@ -29,12 +29,20 @@ slugs:
 atracciones:
   - nombre: "Calle Laurel"
     descripcion: "Die Pincho-Straße: Dutzende Bars, jede mit ihrer Spezialität, mitten in der Altstadt."
+    imagen: "/images/actividades/logrono/calle-laurel/calle-laurel.webp"
+    imagenAlt: "Calle Laurel (Logroño)"
   - nombre: "Konkathedrale La Redonda"
     descripcion: "Ihre barocken Zwillingstürme beherrschen die Plaza del Mercado; innen ein kleines Kalvarienbild, das Michelangelo zugeschrieben wird."
+    imagen: "/images/actividades/logrono/redonda/redonda-boveda.webp"
+    imagenAlt: "Konkathedrale La Redonda (Logroño)"
   - nombre: "Steinbrücke"
     descripcion: "Über sie betritt der Jakobsweg die Stadt."
+    imagen: "/images/actividades/logrono/puente/puente-w00.webp"
+    imagenAlt: "Steinbrücke (Logroño)"
   - nombre: "Haro, Laguardia und San Millán"
     descripcion: "In weniger als einer Stunde: das Bahnhofsviertel von Haro, das ummauerte Laguardia und die Klöster von San Millán."
+    imagen: "/images/actividades/logrono/haro/haro-w03.webp"
+    imagenAlt: "Haro, Laguardia und San Millán (Logroño)"
 ---
 
 Logroño ist die Hauptstadt von **La Rioja** am **Ebro**, im Herzen einer der bekanntesten Weinregionen der Welt.

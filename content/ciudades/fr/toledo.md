@@ -29,12 +29,20 @@ slugs:
 atracciones:
   - nombre: "Cathédrale"
     descripcion: "L'une des grandes cathédrales gothiques d'Espagne, avec le Transparent baroque et des œuvres du Greco, de Goya et du Caravage."
+    imagen: "/images/actividades/toledo/catedral-toledo/catedral-toledo-foto-13837915-3-hero-hero.webp"
+    imagenAlt: "Cathédrale (Tolède)"
   - nombre: "Quartier juif"
     descripcion: "Les synagogues de Santa María la Blanca et du Tránsito, siège du musée Séfarade."
+    imagen: "/images/actividades/toledo/juderia/calle-samuel-levi.webp"
+    imagenAlt: "Quartier juif (Tolède)"
   - nombre: "Alcázar"
     descripcion: "La forteresse carrée qui domine la ville, aujourd'hui musée de l'Armée."
+    imagen: "/images/actividades/toledo/alcazar-toledo/alcazar-toledo-aerial-view-ancient-bridge-over-hero-hero.webp"
+    imagenAlt: "Alcázar (Tolède)"
   - nombre: "Santo Tomé"
     descripcion: "Elle abrite « L'Enterrement du comte d'Orgaz », l'œuvre la plus célèbre du Greco."
+    imagen: "/images/actividades/toledo/santo-tome/santo-tome-w00.webp"
+    imagenAlt: "Santo Tomé (Tolède)"
 ---
 
 Tolède est la capitale de **Castille-La Manche**, perchée sur un rocher entouré par le **Tage**. Chrétiens, juifs et musulmans y ont vécu côte à côte pendant des siècles ; la vieille ville est **patrimoine mondial** depuis 1986.

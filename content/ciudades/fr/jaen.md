@@ -29,12 +29,20 @@ slugs:
 atracciones:
   - nombre: "Cathédrale"
     descripcion: "Chef-d'œuvre de la Renaissance andalouse par Andrés de Vandelvira, modèle de nombreuses cathédrales d'Espagne et d'Amérique latine."
+    imagen: "/images/actividades/jaen/catedral-jaen/catedral-jaen-1083186-2.webp"
+    imagenAlt: "Cathédrale (Jaén)"
   - nombre: "Château de Santa Catalina"
     descripcion: "Forteresse sur la colline qui domine la ville et les oliveraies ; un parador à côté."
+    imagen: "/images/actividades/jaen/castillo-santa-catalina/castillo-santa-catalina-1464387-2.webp"
+    imagenAlt: "Château de Santa Catalina (Jaén)"
   - nombre: "Bains arabes"
     descripcion: "Sous le palais de Villardompardo, du XIᵉ siècle et très bien conservés."
+    imagen: "/images/actividades/jaen/banos-arabes/banos-arabes-jaen-columnas.webp"
+    imagenAlt: "Bains arabes (Jaén)"
   - nombre: "Úbeda et Baeza"
     descripcion: "Les deux villes Renaissance de la province, patrimoine mondial depuis 2003."
+    imagen: "/images/actividades/jaen/ubeda/plaza-vazquez-de-molina.webp"
+    imagenAlt: "Úbeda et Baeza (Jaén)"
 ---
 
 Jaén est la capitale de la province qui compte le plus d'oliviers au monde, au nord de l'**Andalousie**.

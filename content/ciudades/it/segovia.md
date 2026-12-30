@@ -33,8 +33,12 @@ atracciones:
     descripcion: "Castello-palazzo sulla rupe alla confluenza dell'Eresma e del Clamores, antica residenza dei re di Castiglia."
   - nombre: "Cattedrale"
     descripcion: "La «Dama delle cattedrali», iniziata nel 1525 in Plaza Mayor, una delle ultime grandi cattedrali gotiche d'Europa."
+    imagen: "/images/actividades/segovia/catedral/catedral-exterior-2.webp"
+    imagenAlt: "Cattedrale (Segovia)"
   - nombre: "La Granja de San Ildefonso"
     descripcion: "A 11 km, il palazzo di Filippo V con giardini e fontane in stile francese."
+    imagen: "/images/actividades/segovia/la-granja/palacio-la-granja.webp"
+    imagenAlt: "La Granja de San Ildefonso (Segovia)"
 ---
 
 Segovia si trova in **Castiglia e León**, a oltre 1.000 metri di altitudine ai piedi della Sierra de Guadarrama. Il centro storico e l'acquedotto sono **patrimonio dell'umanità** dal 1985.

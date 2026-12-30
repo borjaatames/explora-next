@@ -29,12 +29,20 @@ slugs:
 atracciones:
   - nombre: "Basilica del Pilar"
     descripcion: "Grande tempio barocco sull'Ebro, con quattro torri e cupole di tegole smaltate; in una cupola, affreschi di Goya."
+    imagen: "/images/actividades/zaragoza/pilar/plaza-del-pilar.webp"
+    imagenAlt: "Basilica del Pilar (Saragozza)"
   - nombre: "Cattedrale della Seo"
     descripcion: "Dal romanico al barocco, con un muro esterno mudéjar patrimonio mondiale dell'architettura mudéjar d'Aragona."
+    imagen: "/images/actividades/zaragoza/la-seo/la-seo-w10.webp"
+    imagenAlt: "Cattedrale della Seo (Saragozza)"
   - nombre: "Aljafería"
     descripcion: "Palazzo islamico dell'XI secolo, oggi sede del parlamento aragonese."
+    imagen: "/images/actividades/zaragoza/aljaferia/aljaferia-w00.webp"
+    imagenAlt: "Aljafería (Saragozza)"
   - nombre: "Caesaraugusta"
     descripcion: "Resti della città romana: teatro, foro, porto fluviale, terme e mura."
+    imagen: "/images/actividades/zaragoza/caesaraugusta/museo-teatro-romano-fachada.webp"
+    imagenAlt: "Caesaraugusta (Saragozza)"
 ---
 
 Saragozza è il capoluogo dell'**Aragona**, a metà strada tra Madrid e Barcellona. I Romani la fondarono col nome di **Caesaraugusta**.

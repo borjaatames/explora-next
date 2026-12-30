@@ -30,14 +30,22 @@ slugs:
 atracciones:
   - nombre: "Cathedral of the Assumption"
     descripcion: "A masterpiece of the Andalusian Renaissance designed by Andrés de Vandelvira. It keeps the relic of the Holy Face, and its sacristy is one of the finest rooms in the building."
+    imagen: "/images/actividades/jaen/catedral-jaen/catedral-jaen-1083186-2.webp"
+    imagenAlt: "Cathedral of the Assumption (Jaén)"
   - nombre: "Santa Catalina Castle"
     descripcion: "A fortress on the hill above the city, with views over the olive groves and Sierra Mágina. A parador hotel stands next to it."
+    imagen: "/images/actividades/jaen/castillo-santa-catalina/castillo-santa-catalina-1464387-2.webp"
+    imagenAlt: "Santa Catalina Castle (Jaén)"
   - nombre: "Arab Baths"
     descripcion: "Beneath the Villardompardo Palace are some of the best-preserved Arab baths in Spain, from the 11th century, next to the Museum of Popular Arts and Customs."
+    imagen: "/images/actividades/jaen/banos-arabes/banos-arabes-jaen-columnas.webp"
+    imagenAlt: "Arab Baths (Jaén)"
   - nombre: "La Magdalena and San Juan quarters"
     descripcion: "The oldest part of Jaén, with narrow streets, Gothic churches and the Magdalena spring where the city began."
   - nombre: "Úbeda and Baeza"
     descripcion: "The province's two Renaissance towns, World Heritage since 2003, full of palaces, churches and squares by Vandelvira."
+    imagen: "/images/actividades/jaen/ubeda/plaza-vazquez-de-molina.webp"
+    imagenAlt: "Úbeda and Baeza (Jaén)"
 ---
 
 Jaén is the capital of the province with the most olive trees in the world, in northern **Andalusia**, at the foot of Santa Catalina hill. From the top you see the **sea of olive trees** that makes the province the capital of olive oil.

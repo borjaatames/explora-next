@@ -33,8 +33,12 @@ atracciones:
     descripcion: "Castelo-palácio sobre a rocha onde se juntam o Eresma e o Clamores, antiga residência dos reis de Castela."
   - nombre: "Catedral"
     descripcion: "A «Dama das catedrais», começada em 1525 na Plaza Mayor, uma das últimas grandes catedrais góticas da Europa."
+    imagen: "/images/actividades/segovia/catedral/catedral-exterior-2.webp"
+    imagenAlt: "Catedral (Segóvia)"
   - nombre: "La Granja de San Ildefonso"
     descripcion: "A 11 km, o palácio de Filipe V com jardins e fontes ao estilo francês."
+    imagen: "/images/actividades/segovia/la-granja/palacio-la-granja.webp"
+    imagenAlt: "La Granja de San Ildefonso (Segóvia)"
 ---
 
 Segóvia fica em **Castela e Leão**, a mais de 1000 metros de altitude, no sopé da serra de Guadarrama. O centro histórico e o aqueduto são **Património Mundial** desde 1985.

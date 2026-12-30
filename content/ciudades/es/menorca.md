@@ -29,14 +29,24 @@ slugs:
 atracciones:
   - nombre: "Calas del sur"
     descripcion: "Macarella, Turqueta, Mitjana: calas de arena blanca y agua turquesa entre pinares, a las que se llega a pie o en barco."
+    imagen: "/images/actividades/menorca/calas-sur/cala-macarelleta-tarde.webp"
+    imagenAlt: "Calas del sur (Menorca)"
   - nombre: "Camí de Cavalls"
     descripcion: "El antiguo camino de ronda que da la vuelta a la isla, unos 185 km divididos en etapas."
+    imagen: "/images/actividades/menorca/costa-norte/cabo-cavalleria.webp"
+    imagenAlt: "Camí de Cavalls (Menorca)"
   - nombre: "Ciutadella"
     descripcion: "La antigua capital, con su catedral, sus palacios y un pequeño puerto lleno de restaurantes."
+    imagen: "/images/actividades/menorca/ciutadella/ciutadella-w04.webp"
+    imagenAlt: "Ciutadella (Menorca)"
   - nombre: "Maó"
     descripcion: "La capital, con uno de los puertos naturales más grandes del Mediterráneo, que se recorre en barco."
+    imagen: "/images/actividades/menorca/mahon/puerto-de-mahon.webp"
+    imagenAlt: "Maó (Menorca)"
   - nombre: "Menorca talayótica"
     descripcion: "Talayots, taulas y navetas de la prehistoria balear, como la Naveta des Tudons o Torre d'en Galmés."
+    imagen: "/images/actividades/menorca/naveta/naveta-w00.webp"
+    imagenAlt: "Menorca talayótica (Menorca)"
 ---
 
 Menorca es la isla más oriental de las **Baleares** y la más tranquila. Es **Reserva de la Biosfera** desde 1993 y sus monumentos prehistóricos, la **Menorca talayótica**, son Patrimonio de la Humanidad desde 2023.

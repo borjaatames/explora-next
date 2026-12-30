@@ -29,14 +29,24 @@ slugs:
 atracciones:
   - nombre: "Basílica del Pilar"
     descripcion: "El gran templo barroco junto al Ebro, con cuatro torres y cúpulas de teja vidriada. Dentro, la Santa Capilla con la imagen de la Virgen y frescos de Goya en una de las cúpulas."
+    imagen: "/images/actividades/zaragoza/pilar/plaza-del-pilar.webp"
+    imagenAlt: "Basílica del Pilar (Zaragoza)"
   - nombre: "Catedral del Salvador (La Seo)"
     descripcion: "Mezcla de estilos del románico al barroco, con un muro exterior mudéjar de ladrillo y azulejo que forma parte del conjunto mudéjar de Aragón, Patrimonio de la Humanidad."
+    imagen: "/images/actividades/zaragoza/la-seo/la-seo-w10.webp"
+    imagenAlt: "Catedral del Salvador (La Seo) (Zaragoza)"
   - nombre: "Aljafería"
     descripcion: "Palacio andalusí del siglo XI, ampliado después por los reyes de Aragón y los Reyes Católicos. Hoy alberga las Cortes de Aragón."
+    imagen: "/images/actividades/zaragoza/aljaferia/aljaferia-w00.webp"
+    imagenAlt: "Aljafería (Zaragoza)"
   - nombre: "Caesaraugusta"
     descripcion: "Restos de la ciudad romana repartidos por el centro: el teatro, el foro, el puerto fluvial, las termas y un tramo de la muralla junto al Mercado Central."
+    imagen: "/images/actividades/zaragoza/caesaraugusta/museo-teatro-romano-fachada.webp"
+    imagenAlt: "Caesaraugusta (Zaragoza)"
   - nombre: "Puente de Piedra y riberas del Ebro"
     descripcion: "El puente medieval de los leones es el mejor punto para ver la silueta del Pilar sobre el río, sobre todo al atardecer."
+    imagen: "/images/actividades/zaragoza/puente-de-piedra/puente-de-piedra-noche-2.webp"
+    imagenAlt: "Puente de Piedra y riberas del Ebro (Zaragoza)"
 ---
 
 Zaragoza es la capital de **Aragón** y la quinta ciudad de España, a medio camino entre Madrid y Barcelona. Los romanos la fundaron con el nombre de **Caesaraugusta**, en honor al emperador Augusto, y de ahí viene su nombre actual.

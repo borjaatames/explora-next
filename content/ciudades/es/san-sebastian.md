@@ -30,14 +30,24 @@ slugs:
 atracciones:
   - nombre: "Bahía y playa de La Concha"
     descripcion: "La playa urbana en forma de concha, con su barandilla blanca y la isla de Santa Clara en medio de la bahía. El paseo une el centro con el Palacio de Miramar y Ondarreta."
+    imagen: "/images/actividades/san-sebastian/la-concha/bahia-la-concha.webp"
+    imagenAlt: "Bahía y playa de La Concha (San Sebastián)"
   - nombre: "Parte Vieja"
     descripcion: "El casco antiguo entre el monte Urgull y el puerto, con la plaza de la Constitución y decenas de bares de pintxos en las calles 31 de Agosto, Fermín Calbetón y alrededores."
+    imagen: "/images/actividades/san-sebastian/parte-vieja/calle-31-de-agosto.webp"
+    imagenAlt: "Parte Vieja (San Sebastián)"
   - nombre: "Basílica de Santa María del Coro"
     descripcion: "Templo barroco del siglo XVIII al pie del Urgull, con una portada muy recargada que mira de frente a la catedral del Buen Pastor al otro lado del centro."
+    imagen: "/images/actividades/san-sebastian/santa-maria/santa-maria-w00.webp"
+    imagenAlt: "Basílica de Santa María del Coro (San Sebastián)"
   - nombre: "Monte Igueldo"
     descripcion: "Se sube en un funicular de 1912 hasta un mirador con la mejor vista de la bahía y un pequeño parque de atracciones de época."
+    imagen: "/images/actividades/san-sebastian/igueldo/igueldo-w00.webp"
+    imagenAlt: "Monte Igueldo (San Sebastián)"
   - nombre: "Peine del Viento"
     descripcion: "Las tres esculturas de acero de Eduardo Chillida anclan en las rocas al final de la playa de Ondarreta, donde rompen las olas del Cantábrico."
+    imagen: "/images/actividades/san-sebastian/peine-del-viento/peine-del-viento-2.webp"
+    imagenAlt: "Peine del Viento (San Sebastián)"
 ---
 
 San Sebastián —Donostia en euskera— es la capital de **Gipuzkoa**, en el **País Vasco**, y una de las ciudades con más fama gastronómica del mundo. Se extiende alrededor de la **bahía de La Concha**, entre los montes Urgull e Igueldo, a unos veinte kilómetros de la frontera francesa.

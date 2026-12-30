@@ -37,10 +37,16 @@ atracciones:
     imagenAlt: "Tower of John II and slate spires of the Alcázar of Segovia"
   - nombre: "Cathedral"
     descripcion: "The «Lady of Cathedrals», begun in 1525 on the Plaza Mayor, is one of the last great Gothic cathedrals in Europe, with a Gothic cloister and a tower you can climb."
+    imagen: "/images/actividades/segovia/catedral/catedral-exterior-2.webp"
+    imagenAlt: "Cathedral (Segovia)"
   - nombre: "Jewish quarter and Plaza Mayor"
     descripcion: "The medieval Jewish quarter runs between the Plaza Mayor and the Puerta de San Andrés. The former Main Synagogue is now the church of the Corpus Christi convent."
+    imagen: "/images/actividades/segovia/juderia/juderia-w00.webp"
+    imagenAlt: "Jewish quarter and Plaza Mayor (Segovia)"
   - nombre: "La Granja de San Ildefonso"
     descripcion: "11 km from Segovia, the palace Philip V began in 1721 in the style of the French royal residences, with monumental gardens and fountains."
+    imagen: "/images/actividades/segovia/la-granja/palacio-la-granja.webp"
+    imagenAlt: "La Granja de San Ildefonso (Segovia)"
 ---
 
 Segovia is a provincial capital in **Castile and León**, just over **1,000 metres above sea level** at the foot of the Guadarrama mountains. Its old town and the Aqueduct have been **World Heritage** since 1985.

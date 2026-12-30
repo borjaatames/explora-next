@@ -29,12 +29,20 @@ slugs:
 atracciones:
   - nombre: "Basilika del Pilar"
     descripcion: "Barocker Großbau am Ebro mit vier Türmen und Kuppeln aus glasierten Ziegeln; in einer Kuppel Fresken von Goya."
+    imagen: "/images/actividades/zaragoza/pilar/plaza-del-pilar.webp"
+    imagenAlt: "Basilika del Pilar (Saragossa)"
   - nombre: "Kathedrale La Seo"
     descripcion: "Stilmix von Romanik bis Barock mit einer Mudéjar-Außenmauer, Teil des Welterbes der Mudéjar-Architektur Aragoniens."
+    imagen: "/images/actividades/zaragoza/la-seo/la-seo-w10.webp"
+    imagenAlt: "Kathedrale La Seo (Saragossa)"
   - nombre: "Aljafería"
     descripcion: "Islamischer Palast aus dem 11. Jahrhundert, heute Sitz des aragonesischen Parlaments."
+    imagen: "/images/actividades/zaragoza/aljaferia/aljaferia-w00.webp"
+    imagenAlt: "Aljafería (Saragossa)"
   - nombre: "Caesaraugusta"
     descripcion: "Reste der Römerstadt: Theater, Forum, Flusshafen, Thermen und Stadtmauer."
+    imagen: "/images/actividades/zaragoza/caesaraugusta/museo-teatro-romano-fachada.webp"
+    imagenAlt: "Caesaraugusta (Saragossa)"
 ---
 
 Saragossa ist die Hauptstadt **Aragoniens** und liegt auf halbem Weg zwischen Madrid und Barcelona. Die Römer gründeten sie als **Caesaraugusta**.

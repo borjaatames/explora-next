@@ -29,12 +29,20 @@ slugs:
 atracciones:
   - nombre: "Catedral"
     descripcion: "Uma das grandes catedrais góticas de Espanha, com o Transparente barroco e obras de El Greco, Goya e Caravaggio."
+    imagen: "/images/actividades/toledo/catedral-toledo/catedral-toledo-foto-13837915-3-hero-hero.webp"
+    imagenAlt: "Catedral (Toledo)"
   - nombre: "Bairro judeu"
     descripcion: "As sinagogas de Santa María la Blanca e do Tránsito, sede do Museu Sefardita."
+    imagen: "/images/actividades/toledo/juderia/calle-samuel-levi.webp"
+    imagenAlt: "Bairro judeu (Toledo)"
   - nombre: "Alcázar"
     descripcion: "A fortaleza quadrada que domina a cidade, hoje Museu do Exército."
+    imagen: "/images/actividades/toledo/alcazar-toledo/alcazar-toledo-aerial-view-ancient-bridge-over-hero-hero.webp"
+    imagenAlt: "Alcázar (Toledo)"
   - nombre: "Santo Tomé"
     descripcion: "Guarda «O Enterro do Conde de Orgaz», a obra mais famosa de El Greco."
+    imagen: "/images/actividades/toledo/santo-tome/santo-tome-w00.webp"
+    imagenAlt: "Santo Tomé (Toledo)"
 ---
 
 Toledo é a capital de **Castela-La Mancha**, num rochedo rodeado pelo **Tejo**. Durante séculos viveram ali cristãos, judeus e muçulmanos; o centro histórico é **Património Mundial** desde 1986.

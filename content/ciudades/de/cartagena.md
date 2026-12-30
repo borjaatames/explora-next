@@ -29,6 +29,8 @@ slugs:
 atracciones:
   - nombre: "Römisches Theater"
     descripcion: "Aus der Zeit des Augustus, 1988 wiederentdeckt; Zugang über das Museum von Rafael Moneo."
+    imagen: "/images/actividades/cartagena/teatro/teatro-w00.webp"
+    imagenAlt: "Römisches Theater (Cartagena)"
   - nombre: "Punische Mauer"
     descripcion: "Ein Stück der Mauer des karthagischen Qart Hadasht aus dem 3. Jh. v. Chr."
   - nombre: "Castillo de la Concepción"

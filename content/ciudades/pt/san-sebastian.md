@@ -29,12 +29,20 @@ slugs:
 atracciones:
   - nombre: "Baía e praia de La Concha"
     descripcion: "A praia urbana em forma de concha, com o corrimão branco e a ilha de Santa Clara no meio da baía."
+    imagen: "/images/actividades/san-sebastian/la-concha/bahia-la-concha.webp"
+    imagenAlt: "Baía e praia de La Concha (São Sebastião)"
   - nombre: "Cidade velha (Parte Vieja)"
     descripcion: "Entre o monte Urgull e o porto, com a praça da Constituição e dezenas de bares de pintxos."
+    imagen: "/images/actividades/san-sebastian/parte-vieja/calle-31-de-agosto.webp"
+    imagenAlt: "Cidade velha (Parte Vieja) (São Sebastião)"
   - nombre: "Monte Igueldo"
     descripcion: "Um funicular de 1912 sobe até à melhor vista sobre a baía."
+    imagen: "/images/actividades/san-sebastian/igueldo/igueldo-w00.webp"
+    imagenAlt: "Monte Igueldo (São Sebastião)"
   - nombre: "Pente do Vento"
     descripcion: "As três esculturas de aço de Eduardo Chillida nas rochas ao fundo da praia de Ondarreta."
+    imagen: "/images/actividades/san-sebastian/peine-del-viento/peine-del-viento-2.webp"
+    imagenAlt: "Pente do Vento (São Sebastião)"
 ---
 
 San Sebastián, Donostia em basco, é a capital de **Gipuzkoa**, no **País Basco**, e uma das cidades gastronómicas mais famosas do mundo.

@@ -29,12 +29,20 @@ slugs:
 atracciones:
   - nombre: "Kathedrale"
     descripcion: "Meisterwerk der andalusischen Renaissance von Andrés de Vandelvira, Vorbild für viele Kathedralen in Spanien und Lateinamerika."
+    imagen: "/images/actividades/jaen/catedral-jaen/catedral-jaen-1083186-2.webp"
+    imagenAlt: "Kathedrale (Jaén)"
   - nombre: "Burg Santa Catalina"
     descripcion: "Festung auf dem Hügel über der Stadt mit Blick über die Olivenhaine; daneben ein Parador."
+    imagen: "/images/actividades/jaen/castillo-santa-catalina/castillo-santa-catalina-1464387-2.webp"
+    imagenAlt: "Burg Santa Catalina (Jaén)"
   - nombre: "Arabische Bäder"
     descripcion: "Unter dem Palast von Villardompardo, aus dem 11. Jahrhundert und sehr gut erhalten."
+    imagen: "/images/actividades/jaen/banos-arabes/banos-arabes-jaen-columnas.webp"
+    imagenAlt: "Arabische Bäder (Jaén)"
   - nombre: "Úbeda und Baeza"
     descripcion: "Die beiden Renaissancestädte der Provinz, seit 2003 Welterbe."
+    imagen: "/images/actividades/jaen/ubeda/plaza-vazquez-de-molina.webp"
+    imagenAlt: "Úbeda und Baeza (Jaén)"
 ---
 
 Jaén ist die Hauptstadt der Provinz mit den meisten Olivenbäumen der Welt, im Norden **Andalusiens**.

@@ -29,14 +29,24 @@ slugs:
 atracciones:
   - nombre: "Muelle del Tinto"
     descripcion: "El cargadero de mineral de hierro que levantó la compañía británica Riotinto a finales del siglo XIX sobre la ría del Odiel. Hoy es un paseo sobre el agua, muy bonito al atardecer."
+    imagen: "/images/actividades/huelva/muelle-tinto/muelle-tinto-w01.webp"
+    imagenAlt: "Muelle del Tinto (Huelva)"
   - nombre: "Lugares Colombinos"
     descripcion: "A pocos kilómetros, el Monasterio de La Rábida, el Muelle de las Carabelas con réplicas de las naves y Palos de la Frontera, de donde zarpó Colón en 1492."
+    imagen: "/images/actividades/huelva/rabida/rabida-w00.webp"
+    imagenAlt: "Lugares Colombinos (Huelva)"
   - nombre: "Parque Nacional de Doñana"
     descripcion: "Marismas, dunas y pinares entre Huelva y el Guadalquivir, uno de los grandes humedales de Europa, que se visita en vehículos todoterreno con guía."
+    imagen: "/images/actividades/huelva/donana/caballos-marisma-donana.webp"
+    imagenAlt: "Parque Nacional de Doñana (Huelva)"
   - nombre: "Sierra de Aracena"
     descripcion: "Pueblos blancos entre castaños y encinas, la Gruta de las Maravillas y el jamón de Jabugo, al norte de la provincia."
+    imagen: "/images/actividades/huelva/sierra-de-aracena/sierra-de-aracena-904624-2.webp"
+    imagenAlt: "Sierra de Aracena (Huelva)"
   - nombre: "Costa de la Luz"
     descripcion: "Playas largas de arena fina como Punta Umbría, El Portil o Matalascañas, y una de las mejores gambas blancas de España."
+    imagen: "/images/actividades/huelva/punta-umbria/punta-umbria-1509104-2.webp"
+    imagenAlt: "Costa de la Luz (Huelva)"
 ---
 
 Huelva es la capital de la provincia más occidental de **Andalucía**, en la desembocadura de los ríos Tinto y Odiel, a unos 95 km de Sevilla y a un paso de Portugal.

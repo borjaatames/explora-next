@@ -29,14 +29,24 @@ slugs:
 atracciones:
   - nombre: "Riotinto Pier"
     descripcion: "The iron-ore loading pier built by the British Riotinto company in the late 19th century over the Odiel estuary, now a walkway over the water, lovely at sunset."
+    imagen: "/images/actividades/huelva/muelle-tinto/muelle-tinto-w01.webp"
+    imagenAlt: "Riotinto Pier (Huelva)"
   - nombre: "Columbus sites"
     descripcion: "A few kilometres away: La Rábida Monastery, the Wharf of the Caravels with replica ships and Palos de la Frontera, where Columbus set sail in 1492."
+    imagen: "/images/actividades/huelva/rabida/rabida-w00.webp"
+    imagenAlt: "Columbus sites (Huelva)"
   - nombre: "Doñana National Park"
     descripcion: "Marshes, dunes and pine woods between Huelva and the Guadalquivir, one of Europe's great wetlands, visited by 4x4 with a guide."
+    imagen: "/images/actividades/huelva/donana/caballos-marisma-donana.webp"
+    imagenAlt: "Doñana National Park (Huelva)"
   - nombre: "Sierra de Aracena"
     descripcion: "White villages among chestnut and holm oak, the Gruta de las Maravillas cave and Jabugo ham, in the north of the province."
+    imagen: "/images/actividades/huelva/sierra-de-aracena/sierra-de-aracena-904624-2.webp"
+    imagenAlt: "Sierra de Aracena (Huelva)"
   - nombre: "Costa de la Luz"
     descripcion: "Long sandy beaches such as Punta Umbría, El Portil or Matalascañas, and some of Spain's best white prawns."
+    imagen: "/images/actividades/huelva/punta-umbria/punta-umbria-1509104-2.webp"
+    imagenAlt: "Costa de la Luz (Huelva)"
 ---
 
 Huelva is the capital of Andalusia's westernmost province, where the Tinto and Odiel rivers meet the sea, about 95 km from Seville and close to Portugal.

@@ -29,14 +29,24 @@ slugs:
 atracciones:
   - nombre: "Basilica of Our Lady of the Pillar"
     descripcion: "The great Baroque church on the Ebro, with four towers and glazed-tile domes. Inside are the Holy Chapel with the image of the Virgin and frescoes by Goya in one of the domes."
+    imagen: "/images/actividades/zaragoza/pilar/plaza-del-pilar.webp"
+    imagenAlt: "Basilica of Our Lady of the Pillar (Zaragoza)"
   - nombre: "Cathedral of the Saviour (La Seo)"
     descripcion: "A blend of styles from Romanesque to Baroque, with an outer Mudéjar wall of brick and tile that is part of the World Heritage Mudéjar architecture of Aragon."
+    imagen: "/images/actividades/zaragoza/la-seo/la-seo-w10.webp"
+    imagenAlt: "Cathedral of the Saviour (La Seo) (Zaragoza)"
   - nombre: "Aljafería Palace"
     descripcion: "An 11th-century Islamic palace later enlarged by the kings of Aragon and the Catholic Monarchs. Today it houses the Aragonese parliament."
+    imagen: "/images/actividades/zaragoza/aljaferia/aljaferia-w00.webp"
+    imagenAlt: "Aljafería Palace (Zaragoza)"
   - nombre: "Caesaraugusta"
     descripcion: "Remains of the Roman city scattered around the centre: the theatre, the forum, the river port, the baths and a stretch of wall by the Central Market."
+    imagen: "/images/actividades/zaragoza/caesaraugusta/museo-teatro-romano-fachada.webp"
+    imagenAlt: "Caesaraugusta (Zaragoza)"
   - nombre: "Stone Bridge and the Ebro riverbanks"
     descripcion: "The medieval bridge with its lion statues is the best spot to see the Pillar's skyline over the river, especially at sunset."
+    imagen: "/images/actividades/zaragoza/puente-de-piedra/puente-de-piedra-noche-2.webp"
+    imagenAlt: "Stone Bridge and the Ebro riverbanks (Zaragoza)"
 ---
 
 Zaragoza is the capital of **Aragon** and Spain's fifth-largest city, halfway between Madrid and Barcelona. The Romans founded it as **Caesaraugusta**, in honour of Emperor Augustus, and its modern name comes from that.

@@ -29,12 +29,20 @@ slugs:
 atracciones:
   - nombre: "Lacs de Covadonga"
     descripcion: "Les lacs Enol et Ercina, dans le massif occidental des Picos de Europa, au-dessus du sanctuaire de Covadonga."
+    imagen: "/images/actividades/asturias/lagos-de-covadonga/lagos-de-covadonga-416087-2.webp"
+    imagenAlt: "Lacs de Covadonga (Asturies)"
   - nombre: "Llanes"
     descripcion: "Port de pêche avec plages comme Gulpiyuri ou San Antolín et des « bufones » dans les falaises ; cours de surf l'été."
+    imagen: "/images/actividades/asturias/llanes/llanes-w00.webp"
+    imagenAlt: "Llanes (Asturies)"
   - nombre: "Oviedo"
     descripcion: "La capitale, avec sa cathédrale et les églises préromanes de Santa María del Naranco et San Miguel de Lillo."
+    imagen: "/images/actividades/asturias/oviedo/casco-historico-oviedo.webp"
+    imagenAlt: "Oviedo (Asturies)"
   - nombre: "Gijón"
     descripcion: "Ville en bord de mer, avec la plage de San Lorenzo, le quartier de Cimadevilla et ses cidreries."
+    imagen: "/images/actividades/asturias/gijon/gijon-w01.webp"
+    imagenAlt: "Gijón (Asturies)"
 ---
 
 Les Asturies se trouvent au nord de l'Espagne, entre la **cordillère Cantabrique** et la **mer Cantabrique**. Les **Picos de Europa** sont devenus en 1918 le premier parc national d'Espagne.

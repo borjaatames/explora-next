@@ -29,12 +29,20 @@ slugs:
 atracciones:
   - nombre: "Calette del sud"
     descripcion: "Macarella, Turqueta, Mitjana: sabbia bianca e acqua turchese tra i pini, a piedi o in barca."
+    imagen: "/images/actividades/menorca/calas-sur/cala-macarelleta-tarde.webp"
+    imagenAlt: "Calette del sud (Minorca)"
   - nombre: "Camí de Cavalls"
     descripcion: "L'antico sentiero costiero che fa il giro dell'isola, circa 185 km a tappe."
+    imagen: "/images/actividades/menorca/costa-norte/cabo-cavalleria.webp"
+    imagenAlt: "Camí de Cavalls (Minorca)"
   - nombre: "Ciutadella"
     descripcion: "L'antica capitale, con cattedrale, palazzi e un piccolo porto pieno di ristoranti."
+    imagen: "/images/actividades/menorca/ciutadella/ciutadella-w04.webp"
+    imagenAlt: "Ciutadella (Minorca)"
   - nombre: "Minorca talaiotica"
     descripcion: "Talaiot, taule e navetas della preistoria balearica, patrimonio mondiale dal 2023."
+    imagen: "/images/actividades/menorca/naveta/naveta-w00.webp"
+    imagenAlt: "Minorca talaiotica (Minorca)"
 ---
 
 Minorca è l'isola più orientale e tranquilla delle **Baleari**, **riserva della biosfera** dal 1993.

@@ -29,14 +29,24 @@ slugs:
 atracciones:
   - nombre: "Catedral Primada"
     descripcion: "Una de las grandes catedrales góticas de España, con el Transparente barroco y una sacristía con obras de El Greco, Goya y Caravaggio."
+    imagen: "/images/actividades/toledo/catedral-toledo/catedral-toledo-foto-13837915-3-hero-hero.webp"
+    imagenAlt: "Catedral Primada (Toledo)"
   - nombre: "Judería"
     descripcion: "Las sinagogas de Santa María la Blanca y del Tránsito, sede del Museo Sefardí, en el antiguo barrio judío."
+    imagen: "/images/actividades/toledo/juderia/calle-samuel-levi.webp"
+    imagenAlt: "Judería (Toledo)"
   - nombre: "Alcázar"
     descripcion: "La fortaleza cuadrada que domina la ciudad, hoy sede del Museo del Ejército."
+    imagen: "/images/actividades/toledo/alcazar-toledo/alcazar-toledo-aerial-view-ancient-bridge-over-hero-hero.webp"
+    imagenAlt: "Alcázar (Toledo)"
   - nombre: "Iglesia de Santo Tomé"
     descripcion: "Guarda El entierro del señor de Orgaz, la obra más famosa de El Greco."
+    imagen: "/images/actividades/toledo/santo-tome/santo-tome-w00.webp"
+    imagenAlt: "Iglesia de Santo Tomé (Toledo)"
   - nombre: "Mirador del Valle"
     descripcion: "Al otro lado del Tajo, la mejor vista de Toledo, sobre todo al atardecer."
+    imagen: "/images/actividades/toledo/mirador-del-valle/alcazar-desde-valle.webp"
+    imagenAlt: "Mirador del Valle (Toledo)"
 ---
 
 Toledo es la capital de **Castilla-La Mancha**, levantada sobre un peñón que rodea el **río Tajo**. Fue capital del reino visigodo y de Castilla, y durante siglos convivieron en ella cristianos, judíos y musulmanes: de ahí su fama de **ciudad de las tres culturas**. Su casco histórico es **Patrimonio de la Humanidad** desde 1986.

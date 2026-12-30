@@ -29,6 +29,8 @@ slugs:
 atracciones:
   - nombre: "Teatro romano"
     descripcion: "Construido en tiempos de Augusto y descubierto bajo el barrio de la catedral vieja en 1988. Se visita a través del museo diseñado por Rafael Moneo."
+    imagen: "/images/actividades/cartagena/teatro/teatro-w00.webp"
+    imagenAlt: "Teatro romano (Cartagena)"
   - nombre: "Muralla Púnica"
     descripcion: "Un tramo de la muralla de la Qart Hadasht cartaginesa, del siglo III a. C., protegido dentro de un centro de interpretación."
   - nombre: "Castillo de la Concepción"

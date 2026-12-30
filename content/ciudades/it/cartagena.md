@@ -29,6 +29,8 @@ slugs:
 atracciones:
   - nombre: "Teatro romano"
     descripcion: "Dell'epoca di Augusto, riscoperto nel 1988; si visita dal museo progettato da Rafael Moneo."
+    imagen: "/images/actividades/cartagena/teatro/teatro-w00.webp"
+    imagenAlt: "Teatro romano (Cartagena)"
   - nombre: "Muraglia punica"
     descripcion: "Un tratto delle mura della Qart Hadasht cartaginese, del III sec. a.C."
   - nombre: "Castello della Concepción"

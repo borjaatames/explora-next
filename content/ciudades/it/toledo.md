@@ -29,12 +29,20 @@ slugs:
 atracciones:
   - nombre: "Cattedrale"
     descripcion: "Una delle grandi cattedrali gotiche di Spagna, con il Transparente barocco e opere di El Greco, Goya e Caravaggio."
+    imagen: "/images/actividades/toledo/catedral-toledo/catedral-toledo-foto-13837915-3-hero-hero.webp"
+    imagenAlt: "Cattedrale (Toledo)"
   - nombre: "Quartiere ebraico"
     descripcion: "Le sinagoghe di Santa María la Blanca e del Tránsito, sede del Museo Sefardita."
+    imagen: "/images/actividades/toledo/juderia/calle-samuel-levi.webp"
+    imagenAlt: "Quartiere ebraico (Toledo)"
   - nombre: "Alcázar"
     descripcion: "La fortezza quadrata che domina la città, oggi Museo dell'Esercito."
+    imagen: "/images/actividades/toledo/alcazar-toledo/alcazar-toledo-aerial-view-ancient-bridge-over-hero-hero.webp"
+    imagenAlt: "Alcázar (Toledo)"
   - nombre: "Santo Tomé"
     descripcion: "Custodisce «La sepoltura del conte di Orgaz», l'opera più famosa di El Greco."
+    imagen: "/images/actividades/toledo/santo-tome/santo-tome-w00.webp"
+    imagenAlt: "Santo Tomé (Toledo)"
 ---
 
 Toledo è il capoluogo di **Castiglia-La Mancia**, su una rupe circondata dal **Tago**. Per secoli vi convissero cristiani, ebrei e musulmani; il centro storico è **patrimonio dell'umanità** dal 1986.

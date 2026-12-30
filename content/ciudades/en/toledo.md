@@ -29,14 +29,24 @@ slugs:
 atracciones:
   - nombre: "Toledo Cathedral"
     descripcion: "One of Spain's great Gothic cathedrals, with the Baroque Transparente and a sacristy holding works by El Greco, Goya and Caravaggio."
+    imagen: "/images/actividades/toledo/catedral-toledo/catedral-toledo-foto-13837915-3-hero-hero.webp"
+    imagenAlt: "Toledo Cathedral (Toledo)"
   - nombre: "Jewish Quarter"
     descripcion: "The synagogues of Santa María la Blanca and El Tránsito, home of the Sephardic Museum."
+    imagen: "/images/actividades/toledo/juderia/calle-samuel-levi.webp"
+    imagenAlt: "Jewish Quarter (Toledo)"
   - nombre: "Alcázar"
     descripcion: "The square fortress that dominates the city, now the Army Museum."
+    imagen: "/images/actividades/toledo/alcazar-toledo/alcazar-toledo-aerial-view-ancient-bridge-over-hero-hero.webp"
+    imagenAlt: "Alcázar (Toledo)"
   - nombre: "Church of Santo Tomé"
     descripcion: "Home to The Burial of the Count of Orgaz, El Greco's most famous work."
+    imagen: "/images/actividades/toledo/santo-tome/santo-tome-w00.webp"
+    imagenAlt: "Church of Santo Tomé (Toledo)"
   - nombre: "Mirador del Valle"
     descripcion: "Across the Tagus, the best view of Toledo, especially at sunset."
+    imagen: "/images/actividades/toledo/mirador-del-valle/alcazar-desde-valle.webp"
+    imagenAlt: "Mirador del Valle (Toledo)"
 ---
 
 Toledo is the capital of **Castile-La Mancha**, built on a rocky hill wrapped by the **Tagus**. It was the capital of the Visigothic kingdom and of Castile, and for centuries Christians, Jews and Muslims lived side by side: hence the name **city of three cultures**. Its old town has been **World Heritage** since 1986.

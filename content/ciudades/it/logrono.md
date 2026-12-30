@@ -29,12 +29,20 @@ slugs:
 atracciones:
   - nombre: "Calle Laurel"
     descripcion: "La via dei pinchos: decine di bar, ognuno con la sua specialità, nel cuore della città vecchia."
+    imagen: "/images/actividades/logrono/calle-laurel/calle-laurel.webp"
+    imagenAlt: "Calle Laurel (Logroño)"
   - nombre: "Concattedrale della Redonda"
     descripcion: "Le torri gemelle barocche dominano la piazza del Mercato; dentro, un piccolo Calvario attribuito a Michelangelo."
+    imagen: "/images/actividades/logrono/redonda/redonda-boveda.webp"
+    imagenAlt: "Concattedrale della Redonda (Logroño)"
   - nombre: "Ponte di pietra"
     descripcion: "Da qui il Cammino di Santiago entra in città."
+    imagen: "/images/actividades/logrono/puente/puente-w00.webp"
+    imagenAlt: "Ponte di pietra (Logroño)"
   - nombre: "Haro, Laguardia e San Millán"
     descripcion: "A meno di un'ora: il quartiere della stazione di Haro, la murata Laguardia e i monasteri di San Millán."
+    imagen: "/images/actividades/logrono/haro/haro-w03.webp"
+    imagenAlt: "Haro, Laguardia e San Millán (Logroño)"
 ---
 
 Logroño è il capoluogo de **La Rioja**, sull'**Ebro**, nel cuore di una delle zone vinicole più famose del mondo.

@@ -30,14 +30,22 @@ slugs:
 atracciones:
   - nombre: "Calle Laurel"
     descripcion: "The pintxo street: dozens of bars, each with its speciality, in the old town. Together with Calle San Juan, the heart of bar life."
+    imagen: "/images/actividades/logrono/calle-laurel/calle-laurel.webp"
+    imagenAlt: "Calle Laurel (Logroño)"
   - nombre: "Santa María de la Redonda Co-cathedral"
     descripcion: "Its twin Baroque towers dominate Plaza del Mercado. Inside is a small Calvary attributed to Michelangelo."
+    imagen: "/images/actividades/logrono/redonda/redonda-boveda.webp"
+    imagenAlt: "Santa María de la Redonda Co-cathedral (Logroño)"
   - nombre: "Stone Bridge"
     descripcion: "The bridge where the Camino de Santiago enters the city across the Ebro."
+    imagen: "/images/actividades/logrono/puente/puente-w00.webp"
+    imagenAlt: "Stone Bridge (Logroño)"
   - nombre: "Wineries"
     descripcion: "Logroño has wineries in the city itself and is surrounded by the vineyards of Rioja Alta, Rioja Alavesa and Rioja Oriental."
   - nombre: "Haro, Laguardia and San Millán"
     descripcion: "Less than an hour away: the Station district of Haro, walled Laguardia and the monasteries of San Millán de la Cogolla."
+    imagen: "/images/actividades/logrono/haro/haro-w03.webp"
+    imagenAlt: "Haro, Laguardia and San Millán (Logroño)"
 ---
 
 Logroño is the capital of **La Rioja**, on the **Ebro**, at the heart of one of the world's best-known wine regions. The French Way of the **Camino de Santiago** runs through the city, entering over the **Stone Bridge**.

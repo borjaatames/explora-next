@@ -30,14 +30,22 @@ slugs:
 atracciones:
   - nombre: "Catedral de la Asunción"
     descripcion: "Obra maestra del Renacimiento andaluz, trazada por Andrés de Vandelvira. Guarda la reliquia del Santo Rostro y su sacristía es una de las salas más bellas del templo."
+    imagen: "/images/actividades/jaen/catedral-jaen/catedral-jaen-1083186-2.webp"
+    imagenAlt: "Catedral de la Asunción (Jaén)"
   - nombre: "Castillo de Santa Catalina"
     descripcion: "Fortaleza sobre el cerro que domina la ciudad, con vistas a los olivares y a Sierra Mágina. Junto a él hay un parador."
+    imagen: "/images/actividades/jaen/castillo-santa-catalina/castillo-santa-catalina-1464387-2.webp"
+    imagenAlt: "Castillo de Santa Catalina (Jaén)"
   - nombre: "Baños Árabes"
     descripcion: "Bajo el Palacio de Villardompardo se conservan unos de los baños árabes mejor conservados de España, del siglo XI, junto al Museo de Artes y Costumbres Populares."
+    imagen: "/images/actividades/jaen/banos-arabes/banos-arabes-jaen-columnas.webp"
+    imagenAlt: "Baños Árabes (Jaén)"
   - nombre: "Barrios de la Magdalena y San Juan"
     descripcion: "El Jaén más antiguo, con calles estrechas, iglesias góticas y el raudal de la Magdalena, origen de la ciudad."
   - nombre: "Úbeda y Baeza"
     descripcion: "Las dos ciudades renacentistas de la provincia, Patrimonio de la Humanidad desde 2003, con palacios, iglesias y plazas de Vandelvira."
+    imagen: "/images/actividades/jaen/ubeda/plaza-vazquez-de-molina.webp"
+    imagenAlt: "Úbeda y Baeza (Jaén)"
 ---
 
 Jaén es la capital de la provincia con más olivos del mundo, en el norte de **Andalucía**, al pie del cerro de Santa Catalina. Desde arriba se ve el **mar de olivos** que da a la provincia su fama de capital del aceite de oliva.

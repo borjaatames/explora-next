@@ -30,14 +30,24 @@ slugs:
 atracciones:
   - nombre: "Covadonga Lakes"
     descripcion: "Lakes Enol and Ercina, in the western massif of the Picos de Europa, above the Covadonga shrine."
+    imagen: "/images/actividades/asturias/lagos-de-covadonga/lagos-de-covadonga-416087-2.webp"
+    imagenAlt: "Covadonga Lakes (Asturias)"
   - nombre: "Llanes"
     descripcion: "A fishing town with the Cubes of Memory harbour, beaches such as Gulpiyuri or San Antolín and blowholes in the cliffs. Surf and paddleboard lessons in summer."
+    imagen: "/images/actividades/asturias/llanes/llanes-w00.webp"
+    imagenAlt: "Llanes (Asturias)"
   - nombre: "Oviedo"
     descripcion: "The capital, with its cathedral and the Asturian pre-Romanesque churches of Santa María del Naranco and San Miguel de Lillo."
+    imagen: "/images/actividades/asturias/oviedo/casco-historico-oviedo.webp"
+    imagenAlt: "Oviedo (Asturias)"
   - nombre: "Gijón"
     descripcion: "A seaside city with San Lorenzo beach, the Cimadevilla quarter and cider houses."
+    imagen: "/images/actividades/asturias/gijon/gijon-w01.webp"
+    imagenAlt: "Gijón (Asturias)"
   - nombre: "Cudillero and the west coast"
     descripcion: "Fishing villages clinging to the cliffs and wild beaches."
+    imagen: "/images/actividades/asturias/cudillero/cudillero-w00.webp"
+    imagenAlt: "Cudillero and the west coast (Asturias)"
 ---
 
 Asturias is a region in northern Spain between the **Cantabrian Mountains** and the **Bay of Biscay**, known for its green landscapes, its coast and its food. The **Picos de Europa** became Spain's first national park in 1918.

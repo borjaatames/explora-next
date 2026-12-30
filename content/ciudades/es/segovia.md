@@ -40,10 +40,16 @@ atracciones:
     imagenAlt: "Torre de Juan II y chapiteles de pizarra del Alcázar de Segovia"
   - nombre: "Catedral"
     descripcion: "La «Dama de las Catedrales», empezada en 1525 en la Plaza Mayor, es una de las últimas grandes catedrales góticas de Europa. Tiene claustro gótico y se puede subir a la torre."
+    imagen: "/images/actividades/segovia/catedral/catedral-exterior-2.webp"
+    imagenAlt: "Catedral (Segovia)"
   - nombre: "Judería y Plaza Mayor"
     descripcion: "El barrio judío medieval se extiende entre la Plaza Mayor y la Puerta de San Andrés. La antigua Sinagoga Mayor es hoy la iglesia del convento del Corpus Christi."
+    imagen: "/images/actividades/segovia/juderia/juderia-w00.webp"
+    imagenAlt: "Judería y Plaza Mayor (Segovia)"
   - nombre: "La Granja de San Ildefonso"
     descripcion: "A 11 km de Segovia, el palacio que Felipe V mandó construir a partir de 1721 al estilo de las residencias reales francesas, con jardines y fuentes monumentales."
+    imagen: "/images/actividades/segovia/la-granja/palacio-la-granja.webp"
+    imagenAlt: "La Granja de San Ildefonso (Segovia)"
 chipsFiltros:
   - { label: "Alcázar", tag: "alcazar" }
   - { label: "Catedral", tag: "catedral" }

@@ -30,14 +30,22 @@ slugs:
 atracciones:
   - nombre: "Calle Laurel"
     descripcion: "La calle de los pinchos: decenas de bares, cada uno con su especialidad, en pleno casco antiguo. Junto con San Juan, el centro de la vida de barra."
+    imagen: "/images/actividades/logrono/calle-laurel/calle-laurel.webp"
+    imagenAlt: "Calle Laurel (Logroño)"
   - nombre: "Concatedral de Santa María de la Redonda"
     descripcion: "Sus torres gemelas barrocas, «las gemelas», dominan la plaza del Mercado. Dentro guarda un pequeño Calvario atribuido a Miguel Ángel."
+    imagen: "/images/actividades/logrono/redonda/redonda-boveda.webp"
+    imagenAlt: "Concatedral de Santa María de la Redonda (Logroño)"
   - nombre: "Puente de Piedra"
     descripcion: "El puente por el que el Camino de Santiago entra en la ciudad cruzando el Ebro."
+    imagen: "/images/actividades/logrono/puente/puente-w00.webp"
+    imagenAlt: "Puente de Piedra (Logroño)"
   - nombre: "Bodegas"
     descripcion: "Logroño tiene bodegas en la propia ciudad y está rodeada de viñedos de la Rioja Alta, la Rioja Alavesa y la Rioja Oriental."
   - nombre: "Haro, Laguardia y San Millán"
     descripcion: "A menos de una hora, el barrio de la Estación de Haro, la villa amurallada de Laguardia y los monasterios de San Millán de la Cogolla."
+    imagen: "/images/actividades/logrono/haro/haro-w03.webp"
+    imagenAlt: "Haro, Laguardia y San Millán (Logroño)"
 ---
 
 Logroño es la capital de **La Rioja**, a orillas del **Ebro**, en el corazón de una de las zonas de vino más conocidas del mundo. El **Camino de Santiago** francés atraviesa la ciudad, que entra por el **Puente de Piedra**.

@@ -29,12 +29,20 @@ slugs:
 atracciones:
   - nombre: "Palais de la Magdalena"
     descripcion: "Le palais offert par la ville au roi Alphonse XIII, avec jardins et vue sur la baie."
+    imagen: "/images/actividades/santander/magdalena/palacio-magdalena.webp"
+    imagenAlt: "Palais de la Magdalena (Santander)"
   - nombre: "El Sardinero"
     descripcion: "Plages urbaines et promenade avec le Gran Casino, image du Santander balnéaire du début du XXᵉ siècle."
+    imagen: "/images/actividades/santander/sardinero/sardinero-w08.webp"
+    imagenAlt: "El Sardinero (Santander)"
   - nombre: "Centro Botín"
     descripcion: "Centre d'art de Renzo Piano près des jardins de Pereda, avec des terrasses sur la baie."
+    imagen: "/images/actividades/santander/botin/botin-w00.webp"
+    imagenAlt: "Centro Botín (Santander)"
   - nombre: "Santillana del Mar et Altamira"
     descripcion: "Village médiéval et musée avec la réplique de la grotte ornée, à une demi-heure."
+    imagen: "/images/actividades/santander/santillana/santillana-del-mar.webp"
+    imagenAlt: "Santillana del Mar et Altamira (Santander)"
 ---
 
 Santander est la capitale de la **Cantabrie**, face à une grande baie. Au début du XXᵉ siècle, la famille royale y passait l'été.

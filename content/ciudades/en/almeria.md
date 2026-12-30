@@ -29,14 +29,24 @@ slugs:
 atracciones:
   - nombre: "Alcazaba"
     descripcion: "The great walled Moorish citadel, founded in the 10th century by Abd al-Rahman III, with gardens, palace remains and views over the city and harbour."
+    imagen: "/images/actividades/almeria/alcazaba/alcazaba-almeria.webp"
+    imagenAlt: "Alcazaba (Almería)"
   - nombre: "Cathedral of the Incarnation"
     descripcion: "Begun in 1524, it has castle-like towers and battlements because the coast suffered raids by Barbary pirates."
+    imagen: "/images/actividades/almeria/catedral/catedral-almeria-2.webp"
+    imagenAlt: "Cathedral of the Incarnation (Almería)"
   - nombre: "Civil War Shelters"
     descripcion: "Over four kilometres of underground galleries dug to protect civilians from bombing; part of them can be visited with a guide."
+    imagen: "/images/actividades/almeria/refugios/refugios-w06.webp"
+    imagenAlt: "Civil War Shelters (Almería)"
   - nombre: "Cable Inglés"
     descripcion: "The early 20th-century iron-ore loading pier by the beach, a reminder of the province's mining past."
+    imagen: "/images/actividades/almeria/cable-ingles/cable-ingles-w00.webp"
+    imagenAlt: "Cable Inglés (Almería)"
   - nombre: "Cabo de Gata-Níjar"
     descripcion: "The natural park of volcanic coves, lighthouses and white fishing villages about 40 km from the city."
+    imagen: "/images/actividades/almeria/cabo-de-gata/cabo-de-gata-agua.webp"
+    imagenAlt: "Cabo de Gata-Níjar (Almería)"
 ---
 
 Almería is a provincial capital in **Andalusia** facing the Mediterranean, known as one of the sunniest cities in Europe. Founded as a port in the Moorish period, its name comes from Arabic and is usually translated as "the watchtower".

@@ -29,6 +29,8 @@ slugs:
 atracciones:
   - nombre: "Théâtre romain"
     descripcion: "De l'époque d'Auguste, redécouvert en 1988 ; on le visite par le musée de Rafael Moneo."
+    imagen: "/images/actividades/cartagena/teatro/teatro-w00.webp"
+    imagenAlt: "Théâtre romain (Carthagène)"
   - nombre: "Muraille punique"
     descripcion: "Un pan de la muraille de la Qart Hadasht carthaginoise, du IIIᵉ s. av. J.-C."
   - nombre: "Château de la Concepción"

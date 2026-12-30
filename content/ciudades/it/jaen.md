@@ -29,12 +29,20 @@ slugs:
 atracciones:
   - nombre: "Cattedrale"
     descripcion: "Capolavoro del Rinascimento andaluso di Andrés de Vandelvira, modello per molte cattedrali di Spagna e America Latina."
+    imagen: "/images/actividades/jaen/catedral-jaen/catedral-jaen-1083186-2.webp"
+    imagenAlt: "Cattedrale (Jaén)"
   - nombre: "Castello di Santa Catalina"
     descripcion: "Fortezza sul colle che domina la città e gli uliveti; accanto c'è un parador."
+    imagen: "/images/actividades/jaen/castillo-santa-catalina/castillo-santa-catalina-1464387-2.webp"
+    imagenAlt: "Castello di Santa Catalina (Jaén)"
   - nombre: "Bagni arabi"
     descripcion: "Sotto il palazzo di Villardompardo, dell'XI secolo e molto ben conservati."
+    imagen: "/images/actividades/jaen/banos-arabes/banos-arabes-jaen-columnas.webp"
+    imagenAlt: "Bagni arabi (Jaén)"
   - nombre: "Úbeda e Baeza"
     descripcion: "Le due città rinascimentali della provincia, patrimonio mondiale dal 2003."
+    imagen: "/images/actividades/jaen/ubeda/plaza-vazquez-de-molina.webp"
+    imagenAlt: "Úbeda e Baeza (Jaén)"
 ---
 
 Jaén è il capoluogo della provincia con più ulivi al mondo, nel nord dell'**Andalusia**.

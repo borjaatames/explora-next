@@ -29,12 +29,20 @@ slugs:
 atracciones:
   - nombre: "Basílica do Pilar"
     descripcion: "Grande templo barroco junto ao Ebro, com quatro torres e cúpulas de telha vidrada; numa delas, frescos de Goya."
+    imagen: "/images/actividades/zaragoza/pilar/plaza-del-pilar.webp"
+    imagenAlt: "Basílica do Pilar (Saragoça)"
   - nombre: "Catedral de La Seo"
     descripcion: "Do românico ao barroco, com uma parede exterior mudéjar que é Património Mundial da arquitetura mudéjar de Aragão."
+    imagen: "/images/actividades/zaragoza/la-seo/la-seo-w10.webp"
+    imagenAlt: "Catedral de La Seo (Saragoça)"
   - nombre: "Aljafería"
     descripcion: "Palácio islâmico do século XI, hoje sede do parlamento aragonês."
+    imagen: "/images/actividades/zaragoza/aljaferia/aljaferia-w00.webp"
+    imagenAlt: "Aljafería (Saragoça)"
   - nombre: "Caesaraugusta"
     descripcion: "Vestígios da cidade romana: teatro, fórum, porto fluvial, termas e muralha."
+    imagen: "/images/actividades/zaragoza/caesaraugusta/museo-teatro-romano-fachada.webp"
+    imagenAlt: "Caesaraugusta (Saragoça)"
 ---
 
 Saragoça é a capital de **Aragão**, a meio caminho entre Madrid e Barcelona. Os romanos fundaram-na com o nome de **Caesaraugusta**.

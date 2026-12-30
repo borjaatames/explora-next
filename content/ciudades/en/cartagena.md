@@ -30,6 +30,8 @@ slugs:
 atracciones:
   - nombre: "Roman Theatre"
     descripcion: "Built in the time of Augustus and uncovered beneath the old cathedral quarter in 1988. You visit it through the museum designed by Rafael Moneo."
+    imagen: "/images/actividades/cartagena/teatro/teatro-w00.webp"
+    imagenAlt: "Roman Theatre (Cartagena)"
   - nombre: "Punic Wall"
     descripcion: "A stretch of the wall of Carthaginian Qart Hadasht, from the 3rd century BC, protected inside an interpretation centre."
   - nombre: "Concepción Castle"

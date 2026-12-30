@@ -29,12 +29,20 @@ slugs:
 atracciones:
   - nombre: "Alcazaba"
     descripcion: "Grande cittadella moresca del X secolo, con giardini e vista sulla città e sul porto."
+    imagen: "/images/actividades/almeria/alcazaba/alcazaba-almeria.webp"
+    imagenAlt: "Alcazaba (Almería)"
   - nombre: "Cattedrale"
     descripcion: "Iniziata nel 1524, con torri e merli da castello per difendersi dai pirati."
+    imagen: "/images/actividades/almeria/catedral/catedral-almeria-2.webp"
+    imagenAlt: "Cattedrale (Almería)"
   - nombre: "Rifugi della guerra civile"
     descripcion: "Gallerie sotterranee scavate per proteggere la popolazione dai bombardamenti; visita guidata."
+    imagen: "/images/actividades/almeria/refugios/refugios-w06.webp"
+    imagenAlt: "Rifugi della guerra civile (Almería)"
   - nombre: "Cabo de Gata"
     descripcion: "Parco naturale di calette vulcaniche, fari e bianchi villaggi di pescatori."
+    imagen: "/images/actividades/almeria/cabo-de-gata/cabo-de-gata-agua.webp"
+    imagenAlt: "Cabo de Gata (Almería)"
 ---
 
 Almería è un capoluogo di provincia dell'**Andalusia** sul Mediterraneo, tra le città più soleggiate d'Europa.
