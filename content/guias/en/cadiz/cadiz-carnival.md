@@ -1,5 +1,6 @@
 ---
 titulo: "Cádiz Carnival: a guide to experiencing it (when, where and how)"
+metaTitle: "Cádiz Carnival 2027: dates (4-14 February) and guide"
 descripcion: "Cádiz Carnival 2027 (4–14 February): the Falla final, chirigotas and comparsas, the street carnival, key days, trains and where to stay."
 categoria: "cadiz"
 slug: "cadiz-carnival"

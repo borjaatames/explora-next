@@ -1,5 +1,6 @@
 ---
 titulo: "Carnaval de Cádiz: guía para vivirlo (cuándo, dónde y cómo)"
+metaTitle: "Carnaval de Cádiz 2027: fechas (4-14 de febrero) y guía"
 descripcion: "Guía del Carnaval de Cádiz: cuándo es, el concurso del Falla, chirigotas y comparsas, el carnaval de la calle, dónde alojarte y consejos para disfrutarlo."
 respuestaCorta: 'El Carnaval de Cádiz 2027 es del **jueves 4 al domingo 14 de febrero**, con la **final del concurso del Falla el viernes 5**. El carnaval de la calle, con agrupaciones cantando coplas por La Viña y el Pópulo, es **gratis**. Lo que se agota es el alojamiento: **reserva con meses de antelación** o duerme en Jerez, El Puerto o San Fernando y llega en tren.'
 categoria: "cadiz"
