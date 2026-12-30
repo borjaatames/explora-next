@@ -125,6 +125,8 @@ Ein Rundgang durch die **drei ältesten Viertel Granadas**, in denen sich seine 
 
 Der Rundgang beginnt auf der **Plaza Nueva** und findet komplett zu Fuß statt.
 
+Treffpunkt ist der Brunnen an der Plaza Nueva. Der erste Teil führt durch das christliche Granada, das nach 1492 rund um Kathedrale und Königliche Kapelle entstand; danach geht es hinauf in den Albaicín, UNESCO-Welterbe, durch weiß getünchte Gassen mit Gartenhäusern und Zisternen. Die dreistündige Variante erreicht mit mehr Ruhe den Sacromonte, das Viertel der Höhlenwohnungen und eine der Wiegen des Flamenco. Alles zu Fuß, bergauf und auf Kopfsteinpflaster: Schuhe mit guter Sohle sind wichtig.
+
 ## Optionen
 
 Wähle **2 Stunden** oder **3 Stunden**. Der **Preis gilt pro Gruppe**, nicht pro Person, und du kannst die Tour auch allein buchen. Der Guide spricht **Englisch, Spanisch, Deutsch, Italienisch, Französisch oder Portugiesisch**.
@@ -134,3 +136,8 @@ Wähle **2 Stunden** oder **3 Stunden**. Der **Preis gilt pro Gruppe**, nicht pr
 - Für alle mit wenig Zeit in Granada, die einen Gesamteindruck möchten.
 - Für Paare und Alleinreisende: Der Preis pro Gruppe ist sehr günstig.
 - Für Reisende, die gern einen Guide auf Deutsch, Italienisch, Französisch oder Portugiesisch hätten.
+
+## Für wen eher nicht
+
+- Für Menschen mit eingeschränkter Mobilität: Albaicín und Sacromonte bestehen aus Steigungen und Stufen.
+- Für alle, die die Alhambra oder die Kathedrale von innen erwarten: Es ist ein Rundgang im Freien.

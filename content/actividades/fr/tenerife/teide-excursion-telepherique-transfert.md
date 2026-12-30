@@ -118,6 +118,8 @@ fecha_actualizacion: '2026-10-23'
 - Les belvédères du **Pico Viejo** et de **La Fortaleza**.
 - Le paysage lunaire de **Las Cañadas**.
 
+En haut, la température peut être inférieure de quinze degrés à celle de la côte et le soleil tape fort : prévoyez veste, chaussures fermées, lunettes de soleil et crème solaire, même en août. Le téléphérique vous dépose à La Rambleta, à 3 555 mètres ; les 160 derniers mètres jusqu'au sommet, à 3 715 mètres, exigent un permis gratuit du parc national, épuisé des semaines à l'avance et non compris dans cette excursion. Par vent fort ou en cas de gel, le téléphérique ferme sans préavis ; renseignez-vous à la réservation sur ce qui est prévu dans ce cas.
+
 ## Comment ça se passe
 
 Vous êtes pris en charge à votre hôtel et montez dans le parc national avec le guide. Au pied du volcan, vous prenez le téléphérique (moins de 8 minutes) et disposez de temps libre en haut sur les sentiers ouverts avant de redescendre et de rentrer.
@@ -131,3 +133,4 @@ Vous êtes pris en charge à votre hôtel et montez dans le parc national avec l
 
 - Aux personnes souffrant de **problèmes respiratoires ou cardiaques**.
 - À ceux qui veulent atteindre le **sommet** sans permis.
+- Aux femmes enceintes et aux enfants de moins de 3 ans : le téléphérique ne les accepte pas en raison de l'altitude.

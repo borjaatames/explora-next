@@ -113,7 +113,14 @@ privada: true
 
 Ihr startet mit eurem Guide auf der La Rambla und erkundet das **Gotische Viertel**, Barcelonas mittelalterliches Viertel. Dann kehrt ihr in ein **traditionelles Restaurant** in der Altstadt ein und probiert Tapas mit einem Glas Rotwein und einem Glas Cava. Weiter geht es durch **El Born**, wo alte Gebäude neben Bars und Läden stehen, und zum Abschluss erwartet euch eine **Flamenco-Show** in einem mittelalterlichen Palast – mit Einlass ohne Anstehen und einem Getränk inklusive.
 
+Der Rundgang mit dem Guide dauert zwei Stunden, die dritte gehört der Show. Unterwegs liegen die Plaça Reial mit den Laternen, die Gaudí als junger Architekt entwarf, Reste der römischen Stadtmauer und Santa Maria del Mar, die große gotische Kirche des Born. Der Flamenco findet im Palau Dalmases statt, einem Palast in der Carrer Montcada mit barockem Innenhof, in kleinem Rahmen mit wenigen Tischen.
+
 ## Für wen ist die Tour?
 
 - Für Paare und Gruppen, die einen Abend mit Tapas und Flamenco erleben möchten, ohne etwas planen zu müssen.
 - Für alle, die zum ersten Mal hier sind und sich die Altstadt von einem Einheimischen erklären lassen möchten.
+
+## Für wen eher nicht
+
+- Für alle, die ein vollständiges Abendessen erwarten: Es gibt Tapas und zwei Gläser, dazu das Getränk bei der Show.
+- Für alle, die einen langen Tablao-Abend wie in Sevilla oder Madrid suchen: Hier ist der Flamenco der Abschluss, nicht das ganze Programm.

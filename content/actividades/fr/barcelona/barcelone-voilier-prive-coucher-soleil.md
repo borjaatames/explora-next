@@ -91,3 +91,36 @@ publicada: true
 destacada: false
 fecha: '2026-11-10'
 ---
+
+## L'itinéraire
+
+Deux heures à bord d'un voilier Oceanis 41 réservé à votre groupe, à l'heure où le soleil descend derrière Collserola et où la ville s'allume. On quitte le Port Vell au moteur, entre superyachts et paquebots, puis, une fois sorti du port, le skipper hisse les voiles et met le cap au nord, parallèlement aux plages. Vue de l'eau, Barcelone se lit autrement : la statue de Colomb au fond du port, les tours de la Sagrada Família au-dessus de l'Eixample et, au bout de la ligne des plages, les deux tours du Port olympique.
+
+À bord, cava, vin, bière et de quoi grignoter. Ceux qui le souhaitent peuvent tenir la barre un moment ou aider aux manœuvres, et si la mer est calme, le skipper s'arrête pour une baignade.
+
+## Étape par étape
+
+1. **Départ du Port Vell.** Embarquement à la Marina Port Vell et sortie au moteur, avec vue sur le vieux port et les grands yachts.
+2. **Monument à Colomb.** À mi-parcours du port, on aperçoit la colonne et sa statue au pied de la Rambla.
+3. **La ville depuis la mer.** Voiles hissées, la silhouette de Barcelone avec la Sagrada Família et Montjuïc.
+4. **Plages et Port olympique.** Navigation devant la Barceloneta jusqu'aux tours jumelles et au poisson de Frank Gehry, puis retour avec le coucher du soleil.
+
+## Comment ça marche
+
+- Durée : **2 heures**.
+- Prix par groupe : **425 €** jusqu'à 10 personnes (environ 42 € par personne à dix).
+- Point de rendez-vous : Barcelona Watersports, à la Marina Port Vell. Pas de prise en charge à l'hôtel.
+- Saison : les dates disponibles commencent en mai 2027.
+- Annulation : gratuite jusqu'à 24 heures avant.
+
+## À qui je la recommande
+
+- Aux groupes d'amis et aux fêtes en petit comité : le bateau est entièrement pour vous.
+- Aux familles qui cherchent une fin de journée différente, avec baignade si la mer le permet.
+- À ceux qui veulent s'essayer à la voile : le skipper vous laisse participer.
+
+## À qui je ne la recommande pas
+
+- À ceux qui ont facilement le mal de mer : c'est un voilier et il bouge, surtout par vent établi.
+- Aux couples ou aux voyageurs seuls qui regardent le prix : on paie le bateau entier, à deux comme à dix.
+- À ceux qui voyagent hors saison : il n'y a pas de sorties en hiver.

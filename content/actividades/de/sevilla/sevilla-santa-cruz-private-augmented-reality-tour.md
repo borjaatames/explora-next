@@ -117,9 +117,22 @@ Es sind elf Begegnungen von 1195 bis 1875 in den Gassen von Santa Cruz. Wer sie 
 
 Die Tour ist nur für eure Gruppe, mit einem Guide, der die Brillen anpasst und euch begleitet. Empfohlen wird der Vormittag, im Schatten der engen Gassen. Unter 2 km auf flachem Weg ohne Verkehr.
 
+Erzählung und Figuren gibt es auf Spanisch, Englisch, Deutsch, Französisch, Italienisch, Chinesisch und Japanisch; die Sprache wird zu Beginn gewählt. Die Brille ist durchsichtig: Sie verdeckt die Straße nicht, sondern legt die Figuren über das, was man ohnehin sieht, und erzeugt deshalb nicht das abgeschlossene Gefühl einer VR-Brille.
+
 ## So läuft es ab
 
 - Dauer: **1 Stunde**.
 - Start um 11:30 und um 13:30 Uhr.
 - Preis pro Gruppe: 150 € für 4 bis 6 Personen.
 - Stornierung: kostenlos bis 24 Stunden vorher.
+
+## Für wen ich es empfehle
+
+- Für Familien mit Teenagern, die sich bei einer klassischen Führung oft langweilen.
+- Für alle, die Santa Cruz schon kennen und es anders erleben möchten.
+
+## Für wen eher nicht
+
+- Für alle, die lieber einem Guide zuhören, der alles selbst erzählt.
+- Für Gruppen mit weniger als vier Personen: Der Preis gilt pro Gruppe von vier bis sechs.
+- Für alle, die den Alcázar oder die Kathedrale von innen sehen möchten: Es ist ein Spaziergang durch die Gassen des Viertels.

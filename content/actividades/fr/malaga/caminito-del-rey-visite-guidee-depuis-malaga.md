@@ -120,6 +120,8 @@ galeria:
 - Les **gorges de Gaitanes** et le fleuve Guadalhorce.
 - Le **pont suspendu** au-dessus des gorges.
 
+Le parcours est linéaire et se fait toujours dans le même sens : près de 8 km à pied entre les accès et les passerelles, sans possibilité de faire demi-tour. À l'entrée, on vous remet un casque, obligatoire, et les chaussures fermées sont exigées. Le Caminito ferme en cas de pluie ou de vent fort ; renseignez-vous à la réservation sur ce qui est prévu dans ce cas. Prenez de l'eau : on ne peut rien acheter à l'intérieur.
+
 ## Comment ça se passe
 
 Vous partez en bus du centre de Malaga, parcourez l'itinéraire de 3 heures avec un guide officiel et rentrez à Malaga dans l'après-midi.
@@ -133,3 +135,4 @@ Vous partez en bus du centre de Malaga, parcourez l'itinéraire de 3 heures avec
 
 - Pour les personnes très sujettes au **vertige**.
 - Pour les enfants de moins de 8 ans.
+- À ceux qui ne peuvent pas marcher trois heures d'affilée : il n'y a pas de sortie intermédiaire.

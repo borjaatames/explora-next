@@ -105,7 +105,14 @@ privada: true
 
 O encontro é à porta do teatro **El Molino**, no Poble-sec, e a partir daí o guia leva-o a **cinco bares e tascas tradicionais** em bairros com ambiente local. Em cada paragem prova tapas e pintxos com vinho local, num total de **6 tapas e 5 bebidas** por pessoa (4 copos de vinho e 1 de cava), enquanto o guia explica as tradições gastronómicas e vinícolas de Barcelona e dá dicas para o resto da viagem.
 
+O percurso começa na rua Blai, a rua dos pintxos do Poble-sec, onde os moradores vão de bar em bar a pé: é lá que ficam três das paragens habituais (Blai 9, La Tasqueta de Blai e La Esquinita de Blai). Continua em Can Margarit, uma taberna antiga com vinho do barril, e costuma acabar no Bar Marsella, no Raval, aberto desde 1820. Os locais podem variar consoante o dia.
+
 ## Para quem é
 
 - Quem quer comer como um local e não nas zonas turísticas mais concorridas.
 - Casais, amigos ou famílias que preferem um guia só para si.
+
+## Para quem não o recomendo
+
+- A quem não bebe álcool: o percurso gira em torno de cinco copos por pessoa.
+- A quem prefere jantar sentado e com calma: aqui come-se de pé ou ao balcão, mudando de bar.

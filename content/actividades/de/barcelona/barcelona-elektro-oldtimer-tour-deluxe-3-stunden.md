@@ -106,6 +106,8 @@ preciosGrupo:
 
 Der Fahrer holt dich am **Passeig de Gràcia** bei den Jardinets de Gràcia ab, in einem **Elektroauto im Stil der Klassiker der 1920er-Jahre**. In **3 Stunden** fahrt ihr vorbei an Passeig de Gràcia, Plaça de Catalunya, Plaça Universitat, Plaça d'Espanya, Montjuïc, Port Vell, Barceloneta, Parc de la Ciutadella, Arc de Triomf, Torre Glòries, Hospital de Sant Pau, Sagrada Família, Casa de les Punxes. Dazu gehören **zwei 20-minütige Stopps auf dem Montjuïc** mit Blick über Stadt und Hafen, und die Fahrt führt an der Küste der Barceloneta entlang.
 
+Drei Stunden reichen, um das Eixample zu verlassen und die ganze Runde zu drehen: Montjuïc, Hafen, Barceloneta, Ciutadella und auf dem Rückweg das Hospital de Sant Pau und die Sagrada Família. Die beiden 20-Minuten-Stopps auf dem Montjuïc sind zum Aussteigen und Fotografieren mit der Stadt im Hintergrund. Das Auto fährt elektrisch und leise und nimmt höchstens drei Fahrgäste mit.
+
 ## So funktioniert es
 
 - Dauer: **3 Stunden**.
@@ -117,3 +119,8 @@ Der Fahrer holt dich am **Passeig de Gràcia** bei den Jardinets de Gràcia ab, 
 
 - Für Paare oder kleine Gruppen mit etwas zu feiern.
 - Für alle, die das Beste von Barcelona sehen möchten, ohne zu laufen.
+
+## Für wen eher nicht
+
+- Für Gruppen mit mehr als drei Personen: Sie passen nicht in ein Auto.
+- Für alle, die die Sehenswürdigkeiten von innen besuchen möchten: Die Route ist panoramisch, mit Stopps nur auf dem Montjuïc.

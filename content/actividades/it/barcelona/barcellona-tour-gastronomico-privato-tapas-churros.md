@@ -117,7 +117,14 @@ Ci si incontra davanti all'ingresso del teatro **El Molino** e si comincia a **P
 
 In tutto, più di 11 assaggi e 3 bevande a persona, con una guida che ti spiega la cucina spagnola e catalana e ti dà consigli per il resto del viaggio.
 
+Le tappe abituali sono due bar di carrer Blai (Blai 9 e La Esquinita de Blai), un bar tradizionale del Raval, un banco della Boquería e la cioccolateria La Pallaresa, in carrer Petritxol. Meglio arrivare affamati: undici assaggi equivalgono a un pasto completo. La Boquería chiude la domenica: se si prenota di domenica conviene chiedere qual è l'alternativa. In caso di allergie o celiachia nel gruppo, va comunicato alla prenotazione perché la guida prepari le alternative.
+
 ## A chi è adatto
 
 - A chi vuole assaggiare la vera cucina spagnola in un solo pomeriggio.
 - A gruppi di amici o famiglie: il tour si adatta a vegetariani, vegani e celiaci.
+
+## A chi non lo consiglio
+
+- A chi ha già una cena prenotata per quella sera: si esce sazi.
+- A chi cerca cucina d'autore: sono bar popolari, da bancone e di quartiere.

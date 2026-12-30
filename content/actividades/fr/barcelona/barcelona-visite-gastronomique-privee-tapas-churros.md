@@ -117,7 +117,14 @@ Rendez-vous devant le théâtre **El Molino** pour commencer à **Poble-sec**, a
 
 Au total, plus de 11 dégustations et 3 boissons par personne, avec un guide qui vous explique la cuisine espagnole et catalane et vous donne des conseils pour la suite de votre séjour.
 
+Les étapes habituelles sont deux bars de la rue Blai (Blai 9 et La Esquinita de Blai), un bar traditionnel du Raval, un étal de la Boquería et la chocolaterie La Pallaresa, rue Petritxol. Venez le ventre vide : onze dégustations équivalent à un repas complet. La Boquería est fermée le dimanche : si vous réservez un dimanche, demandez quelle est l'alternative. En cas d'allergie ou de maladie cœliaque dans le groupe, signalez-le à la réservation pour que le guide prévoie des alternatives.
+
 ## Pour qui
 
 - Ceux qui veulent goûter la vraie cuisine espagnole en un seul après-midi.
 - Les groupes d'amis ou les familles : la visite s'adapte aux végétariens, aux végans et aux cœliaques.
+
+## À qui je ne la recommande pas
+
+- À ceux qui ont déjà réservé un dîner ce soir-là : on en sort rassasié.
+- À ceux qui recherchent une cuisine gastronomique : ce sont des bars populaires, de comptoir et de quartier.

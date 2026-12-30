@@ -105,6 +105,8 @@ preciosGrupo:
 
 Incontri la guida in **Plaza del Triunfo** e in **1 h 30** percorrete, solo con il vostro gruppo, le vie dell’antico **quartiere ebraico di Siviglia**, oggi il **barrio di Santa Cruz**: il tracciato medievale, le piazzette nascoste, le antiche sinagoghe trasformate in chiese e le **leggende** che danno il nome ad alcune strade.
 
+Il percorso parte da Plaza del Triunfo, tra la Cattedrale e l'Alcázar, e si addentra in un quartiere dove è facile passare accanto alle cose importanti senza notarle: Plaza de la Alianza, Plaza de Doña Elvira, calle Susona con la piastrella del teschio che ne ricorda la leggenda, l'Hospital de los Venerables e la casa in cui visse Murillo. Tutta la passeggiata è in piano e all'ombra, e a Siviglia conta: d'estate meglio la prima mattina o il tardo pomeriggio.
+
 ## Come funziona
 
 È **privato** e il prezzo è **per gruppo**: 145 € da 1 a 4 persone e 175 € da 5 a 10. È una passeggiata all’aperto, senza ingressi.
@@ -114,3 +116,8 @@ Incontri la guida in **Plaza del Triunfo** e in **1 h 30** percorrete, solo con 
 - A chi vuole conoscere la storia ebraica di Siviglia.
 - A famiglie e piccoli gruppi: in 4 persone costa circa 36 € a testa.
 - Da abbinare all’Alcázar, che è proprio accanto.
+
+## A chi non lo consiglio
+
+- A chi vuole entrare nei monumenti: la passeggiata è all'esterno e non include l'Alcázar né i Venerables.
+- A gruppi di più di dieci persone.

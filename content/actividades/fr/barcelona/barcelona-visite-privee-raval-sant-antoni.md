@@ -108,7 +108,14 @@ Vous partez de La Rambla pour entrer dans **El Raval**, le quartier le plus mult
 
 Viennent ensuite **Sant Antoni**, plein de terrasses, avec son **marché** récemment restauré, et **Poble-sec**, où vous dégustez un **pintxo avec un verre de vin**. La promenade se termine sur la **Rambla del Raval**.
 
+Ce sont trois heures à pied dans des quartiers absents de la plupart des visites. Le bar de l'étape est le Marsella, ouvert depuis 1820 et connu pour son absinthe. Dans le Raval, on passe aussi devant Sant Pau del Camp, une église romane qui se trouvait à l'origine hors les murs, et par la place du MACBA, investie chaque jour par les skateurs. Le marché de Sant Antoni, tout en fer, est le plus grand des anciens marchés de la ville, et la rue Blai est celle des pintxos.
+
 ## Pour qui
 
 - Ceux qui connaissent déjà le centre et veulent voir la Barcelone des habitants.
 - Les amateurs de street art et de quartiers qui ont une vie propre.
+
+## À qui je ne la recommande pas
+
+- À ceux qui visitent Barcelone pour la première fois avec peu de temps : le quartier gothique et Gaudí passent avant.
+- À ceux qui ne veulent pas marcher trois heures d'affilée.

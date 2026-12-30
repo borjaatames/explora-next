@@ -91,3 +91,36 @@ publicada: true
 destacada: false
 fecha: '2026-11-10'
 ---
+
+## Il percorso
+
+Due ore su una barca a vela Oceanis 41 riservata al vostro gruppo, nell'ora in cui il sole scende dietro Collserola e la città si accende. Si esce a motore dal Port Vell, tra superyacht e navi da crociera, e una volta fuori dal porto lo skipper alza le vele e fa rotta verso nord, parallelo alle spiagge. Dall'acqua Barcellona si legge in un altro modo: la statua di Colombo in fondo al porto, le torri della Sagrada Família sopra l'Eixample e, alla fine della linea delle spiagge, le due torri del Porto Olimpico.
+
+A bordo ci sono cava, vino, birra e qualche stuzzichino. Chi vuole può tenere il timone per un po' o aiutare con le vele e, se il mare è calmo, lo skipper si ferma per un bagno.
+
+## Tappa per tappa
+
+1. **Partenza dal Port Vell.** Imbarco alla Marina Port Vell e uscita a motore, con vista sul porto vecchio e sui grandi yacht.
+2. **Monumento a Colombo.** A metà del porto si vede la colonna con la statua, ai piedi della Rambla.
+3. **La città dal mare.** A vele spiegate, il profilo di Barcellona con la Sagrada Família e Montjuïc.
+4. **Spiagge e Porto Olimpico.** Navigazione davanti alla Barceloneta fino alle torri gemelle e al pesce di Frank Gehry, e rientro con il tramonto.
+
+## Come funziona
+
+- Durata: **2 ore**.
+- Prezzo per gruppo: **425 €** fino a 10 persone (circa 42 € a testa se siete in dieci).
+- Punto d'incontro: Barcelona Watersports, alla Marina Port Vell. Non è previsto il pick-up in hotel.
+- Stagione: le date disponibili iniziano a maggio 2027.
+- Cancellazione: gratuita fino a 24 ore prima.
+
+## A chi lo consiglio
+
+- A gruppi di amici e a chi festeggia qualcosa in pochi: la barca è tutta per voi.
+- A famiglie che cercano un finale di giornata diverso, con bagno se il mare lo permette.
+- A chi vuole provare a navigare: lo skipper lascia partecipare.
+
+## A chi non lo consiglio
+
+- A chi soffre facilmente il mal di mare: è una barca a vela e si muove, soprattutto con vento.
+- A coppie o viaggiatori singoli attenti al prezzo: si paga la barca intera, in due come in dieci.
+- A chi viaggia fuori stagione: in inverno non ci sono uscite.

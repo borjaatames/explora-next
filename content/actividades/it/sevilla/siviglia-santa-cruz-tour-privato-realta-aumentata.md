@@ -117,9 +117,22 @@ Sono undici incontri dal 1195 al 1875 per le strade di Santa Cruz. L'operatore n
 
 Il tour è solo per il vostro gruppo, con una guida che sistema gli occhiali e vi accompagna. Si consiglia la mattina, all'ombra dei vicoli stretti. Meno di 2 km su un percorso pianeggiante e senza traffico.
 
+La narrazione e i personaggi sono disponibili in spagnolo, inglese, tedesco, francese, italiano, cinese e giapponese; la lingua si sceglie all'inizio. Gli occhiali sono trasparenti: non coprono la strada, sovrappongono le figure a ciò che si vede, e quindi non danno la sensazione di chiusura della realtà virtuale.
+
 ## Come funziona
 
 - Durata: **1 ora**.
 - Partenze alle 11:30 e alle 13:30.
 - Prezzo per gruppo: 150 € da 4 a 6 persone.
 - Cancellazione: gratis fino a 24 ore prima.
+
+## A chi lo consiglio
+
+- A famiglie con figli adolescenti, che in una visita guidata classica tendono ad annoiarsi.
+- A chi conosce già Santa Cruz e vuole vederlo in un altro modo.
+
+## A chi non lo consiglio
+
+- A chi preferisce una guida che racconti tutto a voce.
+- A gruppi di meno di quattro persone: il prezzo è per gruppo da quattro a sei.
+- A chi vuole entrare nell'Alcázar o nella Cattedrale: è una passeggiata per le strade del quartiere.

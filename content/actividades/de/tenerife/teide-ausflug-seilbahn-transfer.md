@@ -122,6 +122,8 @@ fecha_actualizacion: '2026-10-23'
 - Die Aussichtspunkte **Pico Viejo** und **La Fortaleza**.
 - Die Mondlandschaft von **Las Cañadas**.
 
+Oben kann es fünfzehn Grad kälter sein als an der Küste, und die Sonne ist stark: Jacke, geschlossene Schuhe, Sonnenbrille und Sonnencreme gehören auch im August ins Gepäck. Die Seilbahn endet an La Rambleta auf 3.555 Metern; für die letzten 160 Meter bis zum Gipfel auf 3.715 Metern braucht man eine kostenlose Genehmigung des Nationalparks, die Wochen im Voraus vergeben ist und in diesem Ausflug nicht enthalten ist. Bei starkem Wind oder Eis stellt die Seilbahn ohne Vorankündigung den Betrieb ein; was dann gilt, am besten bei der Buchung klären.
+
 ## So läuft es ab
 
 Du wirst an deinem Hotel abgeholt und fährst mit dem Guide hinauf in den Nationalpark. An der Talstation nimmst du die Seilbahn (unter 8 Minuten) und hast oben Freizeit auf den geöffneten Wegen, bevor es wieder hinunter und zurück geht.
@@ -135,3 +137,4 @@ Du wirst an deinem Hotel abgeholt und fährst mit dem Guide hinauf in den Nation
 
 - Für Personen mit **Atem- oder Herzproblemen**.
 - Für alle, die ohne Genehmigung auf den **Gipfel** wollen.
+- Für Schwangere und Kinder unter 3 Jahren: Die Seilbahn befördert sie wegen der Höhe nicht.

@@ -88,3 +88,34 @@ publicada: true
 destacada: false
 fecha: '2026-11-10'
 ---
+
+## L'itinéraire
+
+Las Rozas Village est l'outlet de luxe à ciel ouvert de Madrid, à une demi-heure environ du centre par l'autoroute de La Corogne : plus de cent boutiques de marques le long d'une rue piétonne. Cette excursion n'est pas une visite guidée mais un transport privé avec temps libre : un chauffeur vient vous chercher à l'hôtel, vous attend pendant vos achats et vous ramène à l'hôtel ou là où vous le souhaitez.
+
+L'avantage par rapport au bus est pratique. Vous partez et revenez quand vous voulez, les sacs restent dans la voiture entre deux boutiques et le chauffeur donne un coup de main. En chemin, on emprunte le Paseo de la Castellana et l'on passe devant le quartier des Cuatro Torres.
+
+## Étape par étape
+
+1. **Prise en charge à Madrid.** À votre hôtel ou logement, à l'heure de votre choix.
+2. **Castellana et Cuatro Torres.** Départ vers le nord par le Paseo de la Castellana, avec les gratte-ciel du quartier d'affaires.
+3. **Las Rozas Village.** Temps libre pour faire les boutiques et déjeuner. Le chauffeur attend avec le véhicule.
+4. **Retour.** À l'hôtel ou à l'adresse de Madrid que vous indiquez.
+
+## Comment ça marche
+
+- Durée : **environ 6 heures** au total.
+- Prix par groupe : **360 €** pour l'excursion complète.
+- Comprend le transport privé, le chauffeur, l'eau et les taxes. Achats et repas en sus.
+- Annulation : gratuite jusqu'à 24 heures avant.
+
+## À qui je la recommande
+
+- Aux groupes de trois ou quatre qui prévoient de gros achats et partagent la voiture.
+- À ceux qui ne veulent pas porter leurs sacs dans le bus ou le train de banlieue.
+- Aux voyageurs hors Union européenne qui profitent de la détaxe.
+
+## À qui je ne la recommande pas
+
+- Aux voyageurs seuls ou à ceux qui veulent juste jeter un œil : il existe des bus directs bien moins chers.
+- À ceux qui attendent un guide ou un conseiller shopping : c'est un service de chauffeur.

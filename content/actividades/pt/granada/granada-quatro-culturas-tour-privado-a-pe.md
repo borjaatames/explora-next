@@ -125,6 +125,8 @@ Um passeio pelos **três bairros mais antigos de Granada**, onde as suas cultura
 
 Começa na **Plaza Nueva** e é feito inteiramente a pé.
 
+O encontro é na fonte da Plaza Nueva. A primeira parte percorre a Granada cristã erguida depois de 1492, em redor da Catedral e da Capela Real; depois sobe-se ao Albaicín, Património Mundial, por ruelas caiadas com cármenes e cisternas. A versão de três horas chega com mais calma ao Sacromonte, o bairro das casas-gruta e um dos berços do flamenco. É tudo a pé, a subir e em calçada: convém levar calçado com boa sola.
+
 ## Opções
 
 Escolha **2 horas** ou **3 horas**. O **preço é por grupo**, não por pessoa, e pode ser reservado por uma só pessoa. O guia fala **inglês, espanhol, alemão, italiano, francês ou português**.
@@ -134,3 +136,8 @@ Escolha **2 horas** ou **3 horas**. O **preço é por grupo**, não por pessoa, 
 - Quem tem pouco tempo em Granada e quer uma visão geral.
 - Casais e viajantes a sós: o preço por grupo tem uma excelente relação qualidade-preço.
 - Viajantes que gostariam de um guia em alemão, italiano, francês ou português.
+
+## Para quem não o recomendo
+
+- A pessoas com mobilidade reduzida: o Albaicín e o Sacromonte são ladeiras e degraus.
+- A quem espera entrar na Alhambra ou na Catedral: é um passeio pelo exterior.

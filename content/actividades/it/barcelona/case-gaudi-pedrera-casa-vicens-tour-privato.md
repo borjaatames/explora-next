@@ -110,6 +110,8 @@ Con la tua guida, specializzata in Gaudí, passi tre ore a scoprire alcune delle
 
 Poi un viaggio in metro ti porta a **Casa Vicens**, la prima grande casa di Gaudí, aperta al pubblico solo da pochi anni. Passi un'ora all'interno con ingresso salta fila e audioguida.
 
+Il punto d'incontro è in La Rambla 38. La passeggiata sale dal Palau Güell attraverso il Raval e il Passeig de Gràcia, e una cosa va chiarita: Casa Batlló viene spiegata dalla strada, senza entrare. Gli interni inclusi sono quelli della Pedrera, con la terrazza dei comignoli, e di Casa Vicens, a Gràcia, che si raggiunge in metro con il biglietto incluso. Dentro le due case la visita è con audioguida; la guida privata accompagna il percorso esterno.
+
 ## Come funziona
 
 - **Passeggiata all'esterno:** con la tua guida, in privato.
@@ -119,3 +121,8 @@ Poi un viaggio in metro ti porta a **Casa Vicens**, la prima grande casa di Gaud
 
 - A chi ha già visto la Sagrada Familia e vuole vedere le case di Gaudí dall'interno.
 - Agli amanti del modernismo che cercano una visita con un contesto.
+
+## A chi non lo consiglio
+
+- A chi vuole entrare a Casa Batlló: il biglietto non è incluso.
+- A chi preferisce una guida che spieghi anche gli interni.

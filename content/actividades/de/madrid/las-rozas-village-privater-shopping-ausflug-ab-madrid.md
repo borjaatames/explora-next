@@ -88,3 +88,34 @@ publicada: true
 destacada: false
 fecha: '2026-11-10'
 ---
+
+## Der Ablauf
+
+Las Rozas Village ist Madrids Luxus-Outlet unter freiem Himmel, rund eine halbe Stunde vom Zentrum über die Autobahn Richtung A Coruña: mehr als hundert Markenläden an einer Fußgängerstraße. Dieser Ausflug ist keine Führung, sondern privater Transport mit freier Zeit: Ein Fahrer holt euch am Hotel ab, wartet während des Einkaufs und bringt euch zurück zum Hotel oder wohin ihr möchtet.
+
+Der Vorteil gegenüber dem Bus ist praktisch. Hin- und Rückfahrt bestimmt ihr selbst, die Tüten bleiben zwischen den Läden im Auto, und der Fahrer packt mit an. Unterwegs geht es über den Paseo de la Castellana und am Viertel der Cuatro Torres vorbei.
+
+## Schritt für Schritt
+
+1. **Abholung in Madrid.** Am Hotel oder an der Unterkunft, zur gewünschten Zeit.
+2. **Castellana und Cuatro Torres.** Fahrt nach Norden über den Paseo de la Castellana, mit den Hochhäusern des Geschäftsviertels.
+3. **Las Rozas Village.** Freie Zeit zum Einkaufen und Essen. Der Fahrer wartet mit dem Fahrzeug.
+4. **Rückfahrt.** Zum Hotel oder zur gewünschten Adresse in Madrid.
+
+## So funktioniert es
+
+- Dauer: insgesamt **etwa 6 Stunden**.
+- Preis pro Gruppe: **360 €** für den gesamten Ausflug.
+- Inklusive privatem Transport, Fahrer, Wasser und Gebühren. Einkäufe und Essen kommen dazu.
+- Stornierung: kostenlos bis 24 Stunden vorher.
+
+## Für wen ich es empfehle
+
+- Für Gruppen von drei oder vier, die groß einkaufen und sich das Auto teilen.
+- Für alle, die keine Tüten in Bus oder Vorortzug schleppen möchten.
+- Für Reisende von außerhalb der EU, die die Mehrwertsteuerrückerstattung nutzen.
+
+## Für wen ich es nicht empfehle
+
+- Für Alleinreisende oder alle, die nur kurz schauen wollen: Es gibt deutlich günstigere Direktbusse.
+- Für alle, die einen Guide oder Shopping-Berater erwarten: Es ist ein Fahrservice.

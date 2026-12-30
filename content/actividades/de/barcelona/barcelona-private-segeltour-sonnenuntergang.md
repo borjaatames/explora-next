@@ -91,3 +91,36 @@ publicada: true
 destacada: false
 fecha: '2026-11-10'
 ---
+
+## Der Ablauf
+
+Zwei Stunden auf einer Segelyacht Oceanis 41 nur für eure Gruppe, zu der Stunde, in der die Sonne hinter der Collserola untergeht und die Stadt ihre Lichter anmacht. Unter Motor geht es aus dem Port Vell hinaus, vorbei an Superyachten und Kreuzfahrtschiffen; draußen setzt der Skipper die Segel und nimmt Kurs nach Norden, parallel zu den Stränden. Vom Wasser aus ordnet sich Barcelona neu: die Kolumbussäule am Ende des Hafens, die Türme der Sagrada Família über dem Eixample und am Ende der Strandlinie die beiden Türme des Olympiahafens.
+
+An Bord gibt es Cava, Wein, Bier und Snacks. Wer möchte, übernimmt eine Weile das Steuer oder hilft bei den Segeln, und bei ruhiger See hält der Skipper für ein Bad an.
+
+## Schritt für Schritt
+
+1. **Abfahrt im Port Vell.** Einstieg in der Marina Port Vell und Ausfahrt unter Motor, mit Blick auf den alten Hafen und die großen Yachten.
+2. **Kolumbusdenkmal.** Auf halber Strecke durch den Hafen ist die Säule mit der Statue am Fuß der Rambla zu sehen.
+3. **Die Stadt vom Meer aus.** Unter Segeln die Silhouette Barcelonas mit Sagrada Família und Montjuïc.
+4. **Strände und Olympiahafen.** Vor der Barceloneta entlang bis zu den Zwillingstürmen und der Fischskulptur von Frank Gehry, zurück mit dem Sonnenuntergang.
+
+## So funktioniert es
+
+- Dauer: **2 Stunden**.
+- Preis pro Gruppe: **425 €** für bis zu 10 Personen (bei zehn etwa 42 € pro Person).
+- Treffpunkt: Barcelona Watersports in der Marina Port Vell. Keine Hotelabholung.
+- Saison: Die verfügbaren Termine beginnen im Mai 2027.
+- Stornierung: kostenlos bis 24 Stunden vorher.
+
+## Für wen ich es empfehle
+
+- Für Freundesgruppen und Feiern in kleinem Kreis: Das Boot gehört ganz euch.
+- Für Familien, die zum Tagesabschluss etwas anderes suchen, mit Bad, wenn das Meer es zulässt.
+- Für alle, die das Segeln ausprobieren möchten: Der Skipper lässt mitmachen.
+
+## Für wen ich es nicht empfehle
+
+- Für alle, die leicht seekrank werden: Es ist ein Segelboot und es bewegt sich, vor allem bei Wind.
+- Für Paare oder Alleinreisende, die auf den Preis achten: Bezahlt wird das ganze Boot, ob zu zweit oder zu zehnt.
+- Für Reisende außerhalb der Saison: Im Winter gibt es keine Fahrten.

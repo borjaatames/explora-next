@@ -88,3 +88,36 @@ publicada: true
 destacada: false
 fecha: '2026-11-10'
 ---
+
+## O percurso
+
+Cerca de três horas a pé pela Alhambra com guia oficial, em grupo reduzido e com o bilhete já incluído, que é o mais difícil de conseguir por conta própria em época alta. A visita cobre as três partes do recinto: os Palácios Nasridas, a Alcazaba e o Generalife. Com auriculares, ouve-se o guia mesmo ficando para trás a tirar fotografias.
+
+A ordem depende da hora de acesso aos Palácios Nasridas, que é fixa e vem impressa no bilhete: o guia organiza o resto do percurso em torno desse horário. Conte com caminhar bastante, com subidas e piso irregular.
+
+## Passo a passo
+
+1. **Ponto de encontro.** Junto ao mapa de aço da entrada principal, perto das bilheteiras (Paseo del Generalife). Leve o passaporte ou cartão de cidadão: é pedido no controlo.
+2. **Palácios Nasridas.** O Mexuar, o pátio dos Arrayanes com o palácio de Comares e o pátio dos Leões: a parte mais delicada do conjunto e a razão da visita.
+3. **Alcazaba.** A fortaleza militar, a zona mais antiga. Da Torre de la Vela vê-se Granada inteira, o Albaicín e a Sierra Nevada.
+4. **Generalife.** A residência de verão dos sultões, com o Patio de la Acequia e os jardins em socalcos.
+
+## Como funciona
+
+- Duração: **cerca de 3 horas**.
+- Preço: desde **59 €** por pessoa, com bilhete, guia e auriculares.
+- Idiomas: espanhol, inglês, francês, alemão, italiano ou português (escolhe-se ao reservar).
+- **Não reembolsável:** não admite cancelamento nem alterações.
+- Não há recolha no hotel.
+
+## Para quem o recomendo
+
+- A quem visita a Alhambra pela primeira vez e quer compreendê-la, não apenas percorrê-la.
+- A quem não encontrou bilhetes avulsos para os Palácios Nasridas.
+- A quem prefere a visita na sua língua: há seis.
+
+## Para quem não o recomendo
+
+- A quem não tem a data certa: não se pode cancelar nem alterar.
+- A pessoas em cadeira de rodas: a visita não está adaptada.
+- A quem quer ir ao seu ritmo e ficar uma hora num pátio: o grupo segue um horário.

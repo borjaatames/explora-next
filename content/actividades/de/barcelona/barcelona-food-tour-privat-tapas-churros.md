@@ -117,7 +117,14 @@ Ihr trefft euch am Eingang des Theaters **El Molino** und startet in **Poble-sec
 
 Insgesamt mehr als 11 Kostproben und 3 Getränke pro Person, mit einem Guide, der euch die spanische und katalanische Küche erklärt und Tipps für den Rest eurer Reise gibt.
 
+Die üblichen Stationen sind zwei Bars in der Carrer Blai (Blai 9 und La Esquinita de Blai), eine traditionelle Bar im Raval, ein Stand in der Boquería und die Chocolatería La Pallaresa in der Carrer Petritxol. Am besten hungrig kommen: Elf Kostproben ergeben eine vollständige Mahlzeit. Die Boquería ist sonntags geschlossen; wer für einen Sonntag bucht, fragt am besten nach der Alternative. Allergien oder Zöliakie bitte schon bei der Buchung angeben, damit der Guide Alternativen vorbereiten kann.
+
 ## Für wen ist die Tour?
 
 - Für alle, die an einem einzigen Nachmittag echte spanische Küche probieren möchten.
 - Für Freundesgruppen oder Familien: Die Tour passt sich an Vegetarier, Veganer und Menschen mit Zöliakie an.
+
+## Für wen eher nicht
+
+- Für alle, die am selben Abend schon ein Abendessen reserviert haben: Nach der Tour ist man satt.
+- Für alle, die gehobene Küche suchen: Es sind einfache Bars aus dem Viertel, mit Tresen.

@@ -106,6 +106,8 @@ preciosGrupo:
 
 Le chauffeur vous accueille sur le **Passeig de Gràcia**, près des Jardinets de Gràcia, dans une **voiture électrique inspirée des classiques des années 1920**. En **1 heure**, vous passez par Passeig de Gràcia, Rambla de Catalunya, Plaça de Catalunya, Casa Calvet, Arc de Triomf, Torre Glòries, Sagrada Família, Casa de les Punxes. C'est la version courte : l'essentiel de l'Eixample, de Gaudí et de la Sagrada Família en une heure.
 
+La voiture est électrique : elle circule en silence dans des rues de l'Eixample où les bus touristiques ne passent pas, et elle attire les regards, attendez-vous à être pris en photo. Dans la version d'une heure, la balade se fait sans arrêt prolongé, pour voir et photographier depuis le siège ; les arrêts plus longs sont dans la version de trois heures. Elle accueille trois passagers au maximum.
+
 ## Comment ça marche
 
 - Durée : **1 heure**.
@@ -117,3 +119,8 @@ Le chauffeur vous accueille sur le **Passeig de Gràcia**, près des Jardinets d
 
 - Les couples ou petits groupes qui fêtent quelque chose.
 - Ceux qui veulent voir le meilleur de Barcelone sans marcher.
+
+## À qui je ne la recommande pas
+
+- Aux groupes de plus de trois personnes : ils ne tiennent pas dans une seule voiture.
+- À ceux qui veulent entrer dans la Sagrada Família ou les maisons de Gaudí : c'est une balade panoramique.

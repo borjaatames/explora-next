@@ -117,7 +117,14 @@ O encontro é à porta do teatro **El Molino** e começa no **Poble-sec**, com p
 
 No total, mais de 11 degustações e 3 bebidas por pessoa, com um guia que explica a gastronomia espanhola e catalã e dá dicas para o resto da viagem.
 
+As paragens habituais são dois bares da rua Blai (Blai 9 e La Esquinita de Blai), um bar tradicional do Raval, uma banca da Boquería e a chocolataria La Pallaresa, na rua Petritxol. Convém ir com fome: onze provas equivalem a uma refeição completa. A Boquería fecha ao domingo: se reservar para um domingo, pergunte qual é a alternativa. Se alguém do grupo tiver alergias ou for celíaco, deve avisar ao reservar para que o guia prepare alternativas.
+
 ## Para quem é
 
 - Quem quer provar verdadeira comida espanhola numa só tarde.
 - Grupos de amigos ou famílias: o tour adapta-se a vegetarianos, veganos e celíacos.
+
+## Para quem não o recomendo
+
+- A quem já tem um jantar reservado para essa noite: sai-se de barriga cheia.
+- A quem procura cozinha de autor: são bares populares, de balcão e de bairro.

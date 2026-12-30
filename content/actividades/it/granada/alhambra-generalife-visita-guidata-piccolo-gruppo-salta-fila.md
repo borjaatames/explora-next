@@ -88,3 +88,36 @@ publicada: true
 destacada: false
 fecha: '2026-11-10'
 ---
+
+## Il percorso
+
+Circa tre ore a piedi nell'Alhambra con guida ufficiale, in piccolo gruppo e con il biglietto già incluso, che in alta stagione è la cosa più difficile da trovare da soli. La visita copre le tre parti del complesso: i Palazzi Nasridi, l'Alcazaba e il Generalife. Con gli auricolari si sente la guida anche restando indietro a fare foto.
+
+L'ordine dipende dall'orario di accesso ai Palazzi Nasridi, che è fisso e stampato sul biglietto: la guida organizza il resto del percorso intorno a quella fascia. Si cammina parecchio, con salite e fondo irregolare.
+
+## Tappa per tappa
+
+1. **Punto d'incontro.** Accanto alla mappa in acciaio dell'ingresso principale, vicino alle biglietterie (Paseo del Generalife). Portate il passaporto o la carta d'identità: viene controllato all'ingresso.
+2. **Palazzi Nasridi.** Il Mexuar, il cortile dei Mirti con il palazzo di Comares e il cortile dei Leoni: la parte più delicata del complesso e il motivo della visita.
+3. **Alcazaba.** La fortezza militare, la zona più antica. Dalla Torre de la Vela si vede tutta Granada, l'Albaicín e la Sierra Nevada.
+4. **Generalife.** La residenza estiva dei sultani, con il Patio de la Acequia e i giardini a terrazze.
+
+## Come funziona
+
+- Durata: **circa 3 ore**.
+- Prezzo: da **59 €** a persona, con biglietto, guida e auricolari.
+- Lingue: spagnolo, inglese, francese, tedesco, italiano o portoghese (si sceglie alla prenotazione).
+- **Non rimborsabile:** non ammette cancellazioni né modifiche.
+- Non è previsto il pick-up in hotel.
+
+## A chi lo consiglio
+
+- A chi visita l'Alhambra per la prima volta e vuole capirla, non solo attraversarla.
+- A chi non ha trovato biglietti singoli per i Palazzi Nasridi.
+- A chi preferisce la visita nella propria lingua: ce ne sono sei.
+
+## A chi non lo consiglio
+
+- A chi non ha la data sicura: non si può cancellare né cambiare.
+- A persone in sedia a rotelle: la visita non è accessibile.
+- A chi vuole andare al proprio ritmo e fermarsi un'ora in un cortile: il gruppo segue un orario.

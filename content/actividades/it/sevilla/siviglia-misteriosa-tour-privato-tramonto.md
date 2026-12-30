@@ -110,6 +110,8 @@ preciosGrupo:
 
 Incontri la guida sulla **scalinata delle Setas** al calar della sera e per **1 h 30** percorrete, solo con il vostro gruppo, il **centro storico**: le **leggende**, i delitti e i misteri nascosti in vie e piazze che di giorno passano inosservate.
 
+Il punto d'incontro è la fontana settecentesca accanto alle Setas. Da lì la passeggiata collega luoghi che quasi nessuno guarda due volte: un ristorante che ha fama di avere un commensale in più, la Facoltà di Belle Arti, gli ex magazzini Vilima, la croce di San Isidoro, l'Istituto Britannico e la casa di calle Muñoz y Pabón. Sono storie di cronaca nera e leggenda raccontate su base storica.
+
 ## Come funziona
 
 È **privato** e il prezzo è **per gruppo**: 145 € da 1 a 4 persone e 175 € da 5 a 10. Si svolge all’aperto, senza ingressi.
@@ -118,3 +120,8 @@ Incontri la guida sulla **scalinata delle Setas** al calar della sera e per **1 
 
 - A chi ha già visto i monumenti e vuole un’altra Siviglia.
 - A coppie, famiglie e gruppi di amici: in 4 persone costa circa 36 € a testa.
+
+## A chi non lo consiglio
+
+- A chi viaggia con bambini piccoli: alcune storie parlano di delitti.
+- A chi non ha ancora visto la Cattedrale o l'Alcázar: questa passeggiata non tocca i grandi monumenti.

@@ -118,6 +118,8 @@ fecha_actualizacion: '2026-10-23'
 - I belvedere del **Pico Viejo** e di **La Fortaleza**.
 - Il paesaggio lunare di **Las Cañadas**.
 
+In cima la temperatura può essere di quindici gradi più bassa che sulla costa e il sole è forte: servono giacca, scarpe chiuse, occhiali da sole e crema, anche ad agosto. La funivia arriva a La Rambleta, a 3.555 metri; gli ultimi 160 metri fino alla vetta, a 3.715, richiedono un permesso gratuito del parco nazionale che si esaurisce con settimane di anticipo e che questa escursione non include. Con vento forte o ghiaccio la funivia chiude senza preavviso; conviene chiedere al momento della prenotazione che cosa succede in quel caso.
+
 ## Come funziona
 
 Vieni prelevato in hotel e sali nel parco nazionale con la guida. Alla base prendi la funivia (meno di 8 minuti) e in cima hai tempo libero sui sentieri aperti, prima di scendere e rientrare.
@@ -131,3 +133,4 @@ Vieni prelevato in hotel e sali nel parco nazionale con la guida. Alla base pren
 
 - Alle persone con **problemi respiratori o cardiaci**.
 - A chi vuole raggiungere la **vetta** senza permesso.
+- A donne in gravidanza e bambini sotto i 3 anni: la funivia non li ammette per via dell'altitudine.

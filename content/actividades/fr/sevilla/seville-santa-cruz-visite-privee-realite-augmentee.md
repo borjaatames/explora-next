@@ -117,9 +117,22 @@ Onze rencontres de 1195 à 1875 dans les rues de Santa Cruz. L'opérateur ne dé
 
 La visite est rien que pour votre groupe, avec un guide qui ajuste les lunettes et vous accompagne. Le matin est conseillé, à l'ombre des ruelles. Moins de 2 km sur un parcours plat et sans circulation.
 
+La narration et les personnages sont disponibles en espagnol, anglais, allemand, français, italien, chinois et japonais ; la langue se choisit au départ. Les lunettes sont transparentes : elles ne masquent pas la rue, elles superposent les personnages à ce que vous voyez, et ne donnent donc pas la sensation d'enfermement de la réalité virtuelle.
+
 ## Comment ça marche
 
 - Durée : **1 heure**.
 - Départs à 11 h 30 et à 13 h 30.
 - Prix par groupe : 150 € pour 4 à 6 personnes.
 - Annulation : gratuite jusqu'à 24 heures avant.
+
+## À qui je la recommande
+
+- Aux familles avec adolescents, qui s'ennuient souvent lors d'une visite guidée classique.
+- À ceux qui connaissent déjà Santa Cruz et veulent le voir autrement.
+
+## À qui je ne la recommande pas
+
+- À ceux qui préfèrent un guide qui raconte tout de vive voix.
+- Aux groupes de moins de quatre personnes : le prix s'entend par groupe de quatre à six.
+- À ceux qui veulent entrer dans l'Alcazar ou la cathédrale : c'est une promenade dans les rues du quartier.

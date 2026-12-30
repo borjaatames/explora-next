@@ -125,6 +125,8 @@ Une promenade dans les **trois quartiers les plus anciens de Grenade**, là où 
 
 Elle commence sur la **Plaza Nueva** et se fait entièrement à pied.
 
+Le rendez-vous est à la fontaine de la Plaza Nueva. La première partie parcourt la Grenade chrétienne bâtie après 1492, autour de la cathédrale et de la Chapelle royale ; on monte ensuite à l'Albaicín, classé au patrimoine mondial, par des ruelles blanchies à la chaux bordées de carmens et de citernes. La version de trois heures permet d'atteindre plus tranquillement le Sacromonte, le quartier des maisons troglodytes et l'un des berceaux du flamenco. Tout se fait à pied, en montée et sur des pavés : prévoyez de bonnes chaussures.
+
 ## Options
 
 Choisissez **2 heures** ou **3 heures**. Le **prix est par groupe**, et non par personne, et la visite peut être réservée pour une seule personne. Le guide parle **anglais, espagnol, allemand, italien, français ou portugais**.
@@ -134,3 +136,8 @@ Choisissez **2 heures** ou **3 heures**. Le **prix est par groupe**, et non par 
 - Ceux qui ont peu de temps à Grenade et veulent une vue d'ensemble.
 - Les couples et les voyageurs seuls : le prix par groupe est très avantageux.
 - Les voyageurs qui souhaitent un guide en allemand, italien, français ou portugais.
+
+## À qui je ne la recommande pas
+
+- Aux personnes à mobilité réduite : l'Albaicín et le Sacromonte ne sont que pentes et escaliers.
+- À ceux qui s'attendent à entrer dans l'Alhambra ou la cathédrale : c'est une promenade en extérieur.

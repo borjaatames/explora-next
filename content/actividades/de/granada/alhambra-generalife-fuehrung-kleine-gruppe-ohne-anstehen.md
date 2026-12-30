@@ -88,3 +88,36 @@ publicada: true
 destacada: false
 fecha: '2026-11-10'
 ---
+
+## Der Ablauf
+
+Rund drei Stunden zu Fuß durch die Alhambra mit offiziellem Guide, in kleiner Gruppe und mit bereits enthaltenem Ticket, das in der Hochsaison auf eigene Faust am schwersten zu bekommen ist. Die Führung deckt die drei Teile der Anlage ab: die Nasridenpaläste, die Alcazaba und den Generalife. Über Kopfhörer ist der Guide auch dann zu hören, wenn man zum Fotografieren zurückbleibt.
+
+Die Reihenfolge richtet sich nach der Einlasszeit für die Nasridenpaläste, die fest ist und auf dem Ticket steht: Der Guide plant den Rest des Rundgangs um dieses Zeitfenster herum. Es wird viel gelaufen, mit Steigungen und unebenem Boden.
+
+## Schritt für Schritt
+
+1. **Treffpunkt.** Am Stahlplan beim Haupteingang, nahe den Kassen (Paseo del Generalife). Reisepass oder Personalausweis mitbringen: Er wird am Einlass kontrolliert.
+2. **Nasridenpaläste.** Der Mexuar, der Myrtenhof mit dem Comares-Palast und der Löwenhof: der feinste Teil der Anlage und der eigentliche Grund des Besuchs.
+3. **Alcazaba.** Die Militärfestung, der älteste Bereich. Von der Torre de la Vela reicht der Blick über ganz Granada, den Albaicín und die Sierra Nevada.
+4. **Generalife.** Der Sommersitz der Sultane, mit dem Patio de la Acequia und den Terrassengärten.
+
+## So funktioniert es
+
+- Dauer: **etwa 3 Stunden**.
+- Preis: ab **59 €** pro Person, mit Ticket, Guide und Kopfhörern.
+- Sprachen: Spanisch, Englisch, Französisch, Deutsch, Italienisch oder Portugiesisch (Auswahl bei der Buchung).
+- **Nicht erstattbar:** keine Stornierung, keine Umbuchung.
+- Keine Hotelabholung.
+
+## Für wen ich es empfehle
+
+- Für alle, die die Alhambra zum ersten Mal besuchen und sie verstehen möchten, statt nur hindurchzugehen.
+- Für alle, die keine Einzeltickets für die Nasridenpaläste mehr bekommen haben.
+- Für alle, die die Führung in ihrer Sprache bevorzugen: Es gibt sechs.
+
+## Für wen ich es nicht empfehle
+
+- Für alle, deren Termin noch nicht feststeht: Stornieren oder Umbuchen ist nicht möglich.
+- Für Rollstuhlfahrer: Die Führung ist nicht barrierefrei.
+- Für alle, die im eigenen Tempo gehen und eine Stunde in einem Hof bleiben möchten: Die Gruppe folgt einem Zeitplan.

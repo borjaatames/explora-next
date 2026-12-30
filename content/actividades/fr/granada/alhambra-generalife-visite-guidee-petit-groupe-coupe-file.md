@@ -88,3 +88,36 @@ publicada: true
 destacada: false
 fecha: '2026-11-10'
 ---
+
+## L'itinéraire
+
+Environ trois heures à pied dans l'Alhambra avec un guide officiel, en petit groupe et avec le billet déjà compris, ce qui est le plus difficile à obtenir par soi-même en haute saison. La visite couvre les trois parties du site : les palais nasrides, l'Alcazaba et le Generalife. Des écouteurs permettent d'entendre le guide même en restant en arrière pour prendre des photos.
+
+L'ordre dépend de l'heure d'accès aux palais nasrides, fixe et imprimée sur le billet : le guide organise le reste du parcours autour de ce créneau. Attendez-vous à beaucoup marcher, avec des montées et un sol irrégulier.
+
+## Étape par étape
+
+1. **Point de rendez-vous.** Près du plan en acier de l'entrée principale, à côté des guichets (Paseo del Generalife). Munissez-vous de votre passeport ou carte d'identité : il est contrôlé à l'entrée.
+2. **Palais nasrides.** Le Mexuar, la cour des Myrtes avec le palais de Comares et la cour des Lions : la partie la plus délicate de l'ensemble et la raison de la visite.
+3. **Alcazaba.** La forteresse militaire, la zone la plus ancienne. Depuis la tour de la Vela, on voit tout Grenade, l'Albaicín et la Sierra Nevada.
+4. **Generalife.** La résidence d'été des sultans, avec le patio de la Acequia et les jardins en terrasses.
+
+## Comment ça marche
+
+- Durée : **environ 3 heures**.
+- Prix : à partir de **59 €** par personne, avec billet, guide et écouteurs.
+- Langues : espagnol, anglais, français, allemand, italien ou portugais (au choix à la réservation).
+- **Non remboursable :** ni annulation ni modification.
+- Pas de prise en charge à l'hôtel.
+
+## À qui je la recommande
+
+- À ceux qui visitent l'Alhambra pour la première fois et veulent la comprendre, pas seulement la parcourir.
+- À ceux qui n'ont pas trouvé de billets individuels pour les palais nasrides.
+- À ceux qui préfèrent une visite dans leur langue : il y en a six.
+
+## À qui je ne la recommande pas
+
+- À ceux dont la date n'est pas certaine : ni annulation ni changement possibles.
+- Aux personnes en fauteuil roulant : la visite n'est pas adaptée.
+- À ceux qui veulent aller à leur rythme et rester une heure dans une cour : le groupe suit un horaire.

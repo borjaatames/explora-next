@@ -120,6 +120,8 @@ galeria:
 - Die **Gaitanes-Schlucht** und den Fluss Guadalhorce.
 - Die **Hängebrücke** über die Schlucht.
 
+Der Weg ist eine Einbahnstrecke: knapp 8 km zu Fuß zwischen Zugängen und Stegen, ohne Möglichkeit, unterwegs umzukehren. Am Eingang gibt es einen Helm, der Pflicht ist, und geschlossene Schuhe sind vorgeschrieben. Bei Regen oder starkem Wind wird der Caminito gesperrt; was dann gilt, am besten bei der Buchung klären. Wasser mitnehmen: Unterwegs gibt es nichts zu kaufen.
+
 ## So läuft es ab
 
 Du fährst mit dem Bus im Zentrum von Málaga los, gehst die 3-stündige Route mit einem offiziellen Guide und bist am Nachmittag zurück in Málaga.
@@ -133,3 +135,4 @@ Du fährst mit dem Bus im Zentrum von Málaga los, gehst die 3-stündige Route m
 
 - Für Menschen mit starker **Höhenangst**.
 - Für Kinder unter 8 Jahren.
+- Für alle, die nicht drei Stunden am Stück gehen können: Es gibt keine Ausstiege unterwegs.

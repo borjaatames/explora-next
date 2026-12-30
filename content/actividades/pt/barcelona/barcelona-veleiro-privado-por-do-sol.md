@@ -91,3 +91,36 @@ publicada: true
 destacada: false
 fecha: '2026-11-10'
 ---
+
+## O percurso
+
+Duas horas num veleiro Oceanis 41 só para o seu grupo, à hora em que o sol desce por trás de Collserola e a cidade se acende. Sai-se a motor do Port Vell, entre superiates e navios de cruzeiro, e, já fora do porto, o skipper iça as velas e segue para norte, paralelamente às praias. Vista da água, Barcelona arruma-se de outra maneira: a estátua de Colombo ao fundo do porto, as torres da Sagrada Família por cima do Eixample e, no fim da linha de praias, as duas torres do Porto Olímpico.
+
+A bordo há cava, vinho, cerveja e alguns petiscos. Quem quiser pode pegar no leme por um bocado ou ajudar com as velas e, se o mar estiver calmo, o skipper para para um mergulho.
+
+## Passo a passo
+
+1. **Saída do Port Vell.** Embarque na Marina Port Vell e saída a motor, com vista para o porto antigo e os grandes iates.
+2. **Monumento a Colombo.** A meio do porto vê-se a coluna com a estátua, ao fundo da Rambla.
+3. **A cidade vista do mar.** Com as velas içadas, o perfil de Barcelona com a Sagrada Família e Montjuïc.
+4. **Praias e Porto Olímpico.** Navegação em frente à Barceloneta até às torres gémeas e ao peixe de Frank Gehry, e regresso com o pôr do sol.
+
+## Como funciona
+
+- Duração: **2 horas**.
+- Preço por grupo: **425 €** até 10 pessoas (cerca de 42 € por pessoa se forem dez).
+- Ponto de encontro: Barcelona Watersports, na Marina Port Vell. Não há recolha no hotel.
+- Época: as datas disponíveis começam em maio de 2027.
+- Cancelamento: gratuito até 24 horas antes.
+
+## Para quem o recomendo
+
+- A grupos de amigos e a celebrações em pequeno grupo: o barco é todo vosso.
+- A famílias que procuram um fim de dia diferente, com mergulho se o mar o permitir.
+- A quem quer experimentar velejar: o skipper deixa participar.
+
+## Para quem não o recomendo
+
+- A quem enjoa com facilidade: é um veleiro e mexe, sobretudo com vento.
+- A casais ou viajantes sozinhos atentos ao preço: paga-se o barco inteiro, sejam dois ou dez.
+- A quem viaja fora de época: no inverno não há saídas.
