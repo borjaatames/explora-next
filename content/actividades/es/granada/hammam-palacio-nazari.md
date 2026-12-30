@@ -118,4 +118,28 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-10-25'
 ---
 
-Sesión de 90 minutos en hammam tradicional accesible en silla de ruedas. Baños de vapor, piscinas de distintas temperaturas, té árabe y masaje opcional con aceites esenciales. La opción más asequible del catálogo de hammams.
+## Cómo es la sesión
+
+Noventa minutos en un baño árabe tradicional del centro de Granada: sala de vapor, piscinas a distintas temperaturas y una zona de descanso donde se sirve té. Antes del masaje, si lo añades, se pasa por la piedra caliente. Es un plan pensado para el final del día, después de la Alhambra o de caminar por el Albaicín.
+
+El masaje es opcional y se elige al reservar: 15, 30 o 45 minutos, con aceites esenciales.
+
+## Cómo funciona
+
+- La sesión tiene horario fijo: llega **15-20 minutos antes** para cambiarte y dejar tus cosas en la taquilla. No se puede entrar tarde.
+- El **bañador es obligatorio**. Toalla y calcetines antideslizantes están incluidos, y en el vestuario hay gel, champú, crema y secador.
+- La dirección exacta y la hora llegan en la confirmación.
+- Es **accesible en silla de ruedas**.
+- Cancelación gratis hasta 24 horas antes.
+
+## A quién se lo recomiendo
+
+- A quien quiere descansar tras un día de visitas a pie.
+- A parejas que buscan un plan tranquilo.
+- A viajeros en silla de ruedas: es de los pocos baños árabes adaptados de la ciudad.
+
+## A quién no se lo recomiendo
+
+- A menores de 12 años, que no pueden entrar.
+- A embarazadas y a personas con tensión alta.
+- A quien busca silencio absoluto en temporada alta: las sesiones son compartidas.

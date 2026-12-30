@@ -113,6 +113,8 @@ galeria:
 - The village of **Fataga**, with white houses and bougainvillea.
 - **Tejeda** and **Roque Nublo** from the Degollada de Becerra.
 
+Seven hours by coach into the mountainous interior, in groups of up to 40, with pick-up only in the south of the island. Roque Nublo is seen from the Degollada de Becerra viewpoint: the tour does not include the walk up to the rock. Food and drinks are not included, and eating or drinking on the coach is not allowed.
+
 ## How it works
 
 You're picked up in the south and climb by coach into the interior. You stop at the Degollada de las Yeguas viewpoint, visit the aloe vera farm, take a short walk through Fataga and get almost two free hours in Tejeda before the Roque Nublo viewpoint stop and the drive back.
@@ -126,3 +128,4 @@ You're picked up in the south and climb by coach into the interior. You stop at 
 
 - Anyone who wants to **hike up** to Roque Nublo.
 - Anyone who gets **carsick** on mountain roads.
+- Anyone who wants to hike up to Roque Nublo: it is seen from a viewpoint.

@@ -103,6 +103,8 @@ preciosGrupo:
 
 You meet at **Plaça de Catalunya** and walk with your private guide through the **Gothic Quarter**, **La Rambla** and **Barcelona Cathedral**. Then you go up **Passeig de Gràcia** to see **Casa Batlló**, **Casa Milà** and other Modernista buildings from outside. The guide adapts the pace and the stories to your group and gives you tips for the rest of your stay.
 
+It lasts two and a quarter hours and is entirely on foot, starting behind the large staircase sculpture in Plaça de Catalunya. Everything is seen from outside: tickets to the Cathedral or Gaudí's houses are not included, so it works best as a first walk before deciding what to visit inside. The price is per group: €300 for one or two people and €320 for four.
+
 ## How it works
 
 - It takes about **2 hours 15 minutes**, on foot.
@@ -113,3 +115,8 @@ You meet at **Plaça de Catalunya** and walk with your private guide through the
 
 - Families and small groups who want a guide just for them.
 - First-time visitors who want to see the essentials comfortably.
+
+## Who I don't recommend it for
+
+- Anyone who wants to go inside Casa Batlló or La Pedrera on the same tour.
+- Solo travellers or couples watching the price: it is charged per group.

@@ -108,6 +108,8 @@ avisoReserva: 'Seasonal activity: the next available dates start in March 2027.'
 - The coastal road via **Deià**, Llucalcari and Sa Foradada.
 - **Valldemossa** and, if you like, the Charterhouse.
 
+It is the budget way to see the Tramuntana in six hours, and the price explains the format: groups can be of up to 100 people. In Valldemossa the Charterhouse, where Chopin and George Sand spent the winter of 1838, is optional during free time and its ticket is not included. Food and drinks are not included either.
+
 ## How it works
 
 The coach takes you to Sóller, where you look around before catching the tram to the port. There you have free time to stroll or eat. The coach then follows the Tramuntana coast to Valldemossa, with about 90 minutes free before heading back.
@@ -121,3 +123,4 @@ The coach takes you to Sóller, where you look around before catching the tram t
 
 - People who dislike large groups.
 - Anyone who wants a Spanish-speaking guide.
+- Anyone who dislikes large groups: there can be up to 100 people.

@@ -103,8 +103,16 @@ You head up to the **rooftop** of the Safestay on Passeig de Gràcia, where **pr
 
 Meanwhile the **homemade sangria** —red or white— is **bottomless**. With panoramic views of Barcelona behind you, the vibe is relaxed and festive: you come to laugh, learn something and meet people.
 
+The class takes place on the rooftop of the Safestay hostel at Passeig de Gràcia 33 and lasts two hours. It starts at 5 pm in November and at 4 pm in December, to make use of the daylight. No experience is needed. Note that the booking is non-refundable: there is no refund if you cancel or do not turn up.
+
 ## Who it's for
 
 - Solo travellers who want to socialise.
 - Groups of friends and hen parties.
 - Anyone who's never danced salsa and wants to try without pressure.
+
+## Who I don't recommend it for
+
+- Under-18s, and anyone with back or heart problems.
+- Anyone whose plans may change: it cannot be cancelled.
+- Experienced dancers: the level is for beginners.

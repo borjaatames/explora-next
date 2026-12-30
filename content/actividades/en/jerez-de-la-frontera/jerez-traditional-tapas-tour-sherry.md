@@ -104,6 +104,8 @@ galeria:
 - Streets, squares and monuments of **central Jerez**.
 - How **tapas pair** with the different styles of sherry.
 
+A tabanco is Jerez's own kind of tavern, where sherry is served straight from the barrel. The tour needs a minimum of two adults, and some departures run in two languages at once (English, Spanish or French). Luggage and large bags are not allowed, so leave them at your accommodation.
+
 ## How it works
 
 You meet your guide in Plaza del Arenal and walk around the centre for about 2 hours. Along the way you hear the city's history and legends, and stop at three tabancos or bars for a tapa and a drink at each one.
@@ -117,3 +119,4 @@ You meet your guide in Plaza del Arenal and walk around the centre for about 2 h
 
 - Anyone after a **full dinner**: the tapas are small portions.
 - **Solo travellers**, as a minimum of 2 adults per booking is required.
+- Solo travellers: the minimum is two adults per booking.

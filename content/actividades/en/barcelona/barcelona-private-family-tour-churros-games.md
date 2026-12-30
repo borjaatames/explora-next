@@ -120,6 +120,8 @@ You start on **La Rambla** and **Plaça Reial**, with some Gaudí details, and p
 
 Next comes **El Born**, with the church of **Santa Maria del Mar** and the medieval ruins under the old market, and to finish, **Ciutadella Park**, with paths, lakes with boats and ducks, and play areas.
 
+The meeting point is the monument to Frederic Soler «Pitarra», at La Rambla 32. La Boqueria is closed on Sundays, so that day there is no ham tasting and more time goes to the churros with chocolate. The adult price is from about €76 per person with two adults, and children pay a much lower rate. If you prefer a custom route, the operator will design one.
+
 ## Games for the kids
 
 Throughout the tour there's a **treasure hunt**, games with prizes, play breaks in parks and squares and surprises for the little ones.
@@ -128,3 +130,7 @@ Throughout the tour there's a **treasure hunt**, games with prizes, play breaks 
 
 - Families with children who want to see the city without the kids getting bored.
 - Anyone who prefers a guide just for their family.
+
+## Who I don't recommend it for
+
+- Groups without children: the games and the pace are designed for them.

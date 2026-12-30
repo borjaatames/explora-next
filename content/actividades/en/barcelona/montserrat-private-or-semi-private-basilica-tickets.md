@@ -113,6 +113,8 @@ fecha_actualizacion: '2026-10-25'
 
 You drive up to Montserrat with your guide, through the mountain's rock pinnacles to the **Benedictine monastery**. There you tour the complex, enter the **basilica** and see **La Moreneta**, the Black Madonna, with the ticket included. There's time for the **farmers' market**, where you can taste local cheeses and sweets, and an easy walk to the **Creu de Sant Miquel** viewpoint.
 
+There are two formats: private, with pick-up at your hotel, or semi-private, meeting at the entrance of the Hotel Catalonia Barcelona Plaza in Plaça d'Espanya. The whole trip takes five and a half hours. In high season there can be queues to see the Black Madonna, and on last-minute bookings her ticket may be sold out, in which case you visit the rest of the monastery. A child car seat costs €8 extra.
+
 ## Private or semi-private
 
 - **Private:** just your party, with pickup and drop-off at your Barcelona hotel.
@@ -123,3 +125,8 @@ You drive up to Montserrat with your guide, through the mountain's rock pinnacle
 - Anyone who wants to see Montserrat without relying on the train, and with context.
 - Families: it's child-friendly (car seat on request).
 - Couples on a tighter budget: the semi-private option.
+
+## Who I don't recommend it for
+
+- Anyone who wants a full day of hiking on the mountain.
+- Anyone booking at the last minute who only wants to see the Black Madonna: her ticket may be sold out.

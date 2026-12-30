@@ -104,6 +104,8 @@ preciosGrupo:
 
 A day around the **Dalí triangle**: the **Figueres Theatre-Museum**, the white village of **Cadaqués**, the **Portlligat House** where he lived and **Púbol Castle**, his gift to Gala.
 
+Four places in ten hours is a full day with a lot of road: Figueres is an hour and a half from Barcelona and the last stretch to Cadaqués is a winding mountain road. Which tickets are included depends on the option you choose, so check it in the calendar before paying; the Portlligat house admits very few people at a time and has to be booked well ahead. The guide speaks English or Spanish, with an audio guide in German, French or Italian.
+
 ## How it works
 
 Pickup at your Barcelona accommodation and private transport all day. The price is **per group**: €548 for 2, €764 for 4 and €978 for 6. Free cancellation up to 24 hours before.
@@ -113,3 +115,8 @@ Pickup at your Barcelona accommodation and private transport all day. The price 
 - Dalí and surrealism fans.
 - Travellers who want Cadaqués and the northern Costa Brava without driving.
 - Not for anyone who dislikes long drives.
+
+## Who I don't recommend it for
+
+- Anyone who gets carsick: the road to Cadaqués has many bends.
+- Anyone who only wants the Figueres museum: a shorter trip covers it.

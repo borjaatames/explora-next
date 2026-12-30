@@ -115,6 +115,8 @@ fecha_actualizacion: '2026-10-07'
 - The south-west **coves and cliffs** from the water.
 - A **swim stop** with snorkeling and a slide.
 
+The trip lasts about three and a half hours from Puerto Base, in Puerto Rico. If no cetaceans are seen, you can repeat it free of charge within a year. The swim stop lasts 30 to 45 minutes and may be shorter if the search for wildlife takes longer. In July and August the port car park fills up at weekends: arrive early or book the option with hotel transfer.
+
 ## How it works
 
 You board at Puerto Base (Puerto Rico), with hotel pickup if you book it. The catamaran searches for cetaceans, then anchors in a small bay for swimming and snorkeling before heading back.
@@ -128,3 +130,4 @@ You board at Puerto Base (Puerto Rico), with hotel pickup if you book it. The ca
 
 - Anyone prone to **seasickness**.
 - Anyone looking for **food or a party** on board.
+- Anyone who wants a long swim: the stop depends on how long the search takes.

@@ -96,6 +96,8 @@ preciosGrupo:
 
 Three stops at **local bars and restaurants** in Barcelona, with typical tapas and drinks and a guide who shares the city's history and culture.
 
+The three stops are chosen by the guide, who picks you up at your hotel and walks you there, so the route depends on where you are staying. Transport is not included: if a venue is far, the metro or a taxi is paid separately. Mention any dietary requirement when booking; it can be accommodated with notice.
+
 ## How it works
 
 The guide picks you up at your hotel. Lunchtime and evening departures. Price **per group**: €400 for 1 or 2, €640 for 4 and €960 for 6.
@@ -104,3 +106,8 @@ The guide picks you up at your hotel. Lunchtime and evening departures. Price **
 
 - Travellers who want to eat like a local.
 - Friends or families looking for a different dinner.
+
+## Who I don't recommend it for
+
+- Couples watching the price: it is charged per group, and for two it is a costly dinner.
+- Anyone expecting a sit-down meal in one restaurant: you move between three venues.

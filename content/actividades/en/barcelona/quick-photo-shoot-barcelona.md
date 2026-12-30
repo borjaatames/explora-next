@@ -96,6 +96,8 @@ precioPorGrupo: true
 
 It's not about posing — it's about enjoying Barcelona while a professional photographer captures real, natural moments, at your own pace. In 20 minutes you take home **10 fully edited digital photos** that tell the story of your time in one of Europe's most magical cities.
 
+You receive the ten edited photos within 24 to 48 hours. Admission to the Sagrada Familia is not included: the session takes place outside, with the basilica as a backdrop. The first hours of the morning give the softest light and the fewest people in the frame.
+
 ## How it works
 
 The meeting point is near the **Sagrada Família** (the photographer confirms the exact spot when you book). The session is private and personalized, available in Spanish or English. You'll receive the 10 edited photos by email within **24-48 hours**. Admission to the Sagrada Familia is not included.
@@ -105,3 +107,7 @@ The meeting point is near the **Sagrada Família** (the photographer confirms th
 - Anyone who wants a quality keepsake without giving up a full hour.
 - Couples or solo travelers who prefer candid shots over posed ones.
 - Anyone with a packed schedule looking for something quick and simple.
+
+## Who I don't recommend it for
+
+- Anyone who wants more than ten photos or a second location: the 30-minute session suits that better.

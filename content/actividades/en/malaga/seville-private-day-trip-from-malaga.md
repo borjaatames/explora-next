@@ -102,6 +102,8 @@ Your driver picks you up from your accommodation in Málaga and about two and a 
 
 Then you have **free time** for lunch, **Plaza de España** or the **Alcázar**, or a stroll by the Guadalquivir. In the afternoon, back to Málaga.
 
+With two and a half hours of driving each way, you have about five hours in Seville: two with the guide and the rest free. Tickets to the Cathedral and the Alcázar are not included, and on this schedule going into one of them takes most of the free time, so book a timed ticket for just after the guided walk. The price is €250 per person.
+
 ## How it works
 
 It's **private**, priced **per person**: €250, from 1 person. Monument tickets and lunch are not included.
@@ -111,3 +113,7 @@ It's **private**, priced **per person**: €250, from 1 person. Monument tickets
 - Solo travellers and couples who want to see Seville privately.
 - Anyone who'd rather go door to door by car than by train and bus.
 - Those who want a short guided walk and a free afternoon.
+
+## Who I don't recommend it for
+
+- Anyone who wants both the Cathedral and the Alcázar inside: they do not both fit in a day trip from Málaga.

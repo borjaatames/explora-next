@@ -107,6 +107,8 @@ preciosGrupo:
 
 Only your group on the bikes, with a guide just for you. You start at **Carrer de Cervantes 5** in the **Gothic Quarter** and ride a **2.5 to 3 hour** loop past the **Cathedral**, **Passeig de Gràcia** with **Casa Batlló**, **Casa Amatller** and **La Pedrera**, the **Sagrada Família**, the **Arc de Triomf**, **Ciutadella Park** and **El Born**. Being private, you set the pace and can ask for more Gaudí, more Old Town or more park time.
 
+The route is mostly flat and follows Barcelona's bike lanes, so it suits occasional cyclists. An e-bike can be added as an extra, and child seats, children's bikes or tag-alongs are available on request. When booking, say whether you want more Gaudí, more Old Town or more park, and the guide adapts the loop. The price is €250 per group.
+
 ## How it works
 
 - It takes **2.5 to 3 hours**.
@@ -117,3 +119,8 @@ Only your group on the bikes, with a guide just for you. You start at **Carrer d
 
 - Families with children (child seats and kids' bikes on request).
 - Groups of friends who want to go at their own pace.
+
+## Who I don't recommend it for
+
+- People with back or heart problems.
+- Anyone who does not feel safe cycling in a city.

@@ -117,4 +117,28 @@ guiasRelacionadas:
 - alhambra-que-tour-elegir
 ---
 
-La opción MÁS BARATA del catálogo (18 €) pero NO incluye los Palacios Nazaríes — el monumento principal. Solo conviene si ya los viste antes, están agotados para tu fecha, o presupuesto ajustado.
+## Qué incluye y qué no
+
+- **Incluye:** el Generalife y sus jardines, la Alcazaba, el palacio de Carlos V, el baño de la Mezquita y los jardines del recinto.
+- **No incluye los Palacios Nazaríes**, que son el monumento principal de la Alhambra: el patio de los Leones, Comares y el Mexuar se quedan fuera.
+
+Es la entrada más barata y solo tiene sentido en tres casos: si ya has visto los Palacios, si están agotados para tu fecha o si el presupuesto manda. A cambio se recorre con calma media Alhambra: las torres de la Alcazaba con vistas al Albaicín, el patio circular del palacio de Carlos V y las terrazas del Generalife.
+
+## Cómo funciona
+
+- La entrada es **nominativa**: al reservar piden nombre, apellidos, fecha de nacimiento y número de documento de todos. Hay que llevar el documento original.
+- Llega 30 minutos antes de tu hora.
+- No se permiten carritos de bebé en el Generalife ni en la Alcazaba; en la consigna prestan mochilas portabebés.
+- Es una visita por libre, sin guía ni audioguía.
+- **No admite cancelación.**
+
+## A quién se lo recomiendo
+
+- A quien ya conoce los Palacios Nazaríes y quiere volver a los jardines.
+- A quien no ha encontrado entrada completa y prefiere ver una parte a no ver nada.
+
+## A quién no se lo recomiendo
+
+- A quien visita la Alhambra por primera vez: se pierde lo más importante.
+- A personas con movilidad reducida: hay cuestas, escalones y suelo irregular.
+- A quien no tiene la fecha segura.

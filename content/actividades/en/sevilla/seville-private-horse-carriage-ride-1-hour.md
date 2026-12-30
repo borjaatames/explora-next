@@ -98,6 +98,8 @@ preciosGrupo:
 
 You board the carriage at **Plaza del Triunfo**, next to the Giralda and the Cathedral, and for an hour the driver takes you past the **Torre del Oro**, the former **Royal Tobacco Factory**, Avenida de la Palmera and **María Luisa Park**, to **Plaza de España**, where you stop for photos.
 
+There are departures every hour from 10:30 to 17:30. In summer take the first of the morning or the last of the afternoon: the carriage has a hood, but the midday heat in Seville is hard on passengers and horses alike. The route also passes the San Telmo Palace, seat of the Andalusian government. Monument tickets and hotel pick-up are not included.
+
 ## How it works
 
 It is **private** and the price is **per carriage**: €99 for up to 4 people. The driver drives but **does not guide**.
@@ -106,3 +108,8 @@ It is **private** and the price is **per carriage**: €99 for up to 4 people. T
 
 - Couples and families who want the classic ride without haggling.
 - Anyone who wants to see Plaza de España and María Luisa without walking.
+
+## Who I don't recommend it for
+
+- Anyone who wants explanations: the driver drives but does not guide.
+- Wheelchair users: the carriage has no ramp.

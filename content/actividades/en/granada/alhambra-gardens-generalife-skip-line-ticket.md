@@ -117,4 +117,28 @@ guiasRelacionadas:
 - alhambra-which-tour-to-choose
 ---
 
-The CHEAPEST option in the catalogue (€18) but it does NOT include the Nasrid Palaces — the main monument. Only makes sense if you've already seen them, they're sold out for your date, or you're on a tight budget.
+## What is and is not included
+
+- **Included:** the Generalife and its gardens, the Alcazaba, the Palace of Charles V, the Mosque Baths and the gardens of the complex.
+- **The Nasrid Palaces are not included**, and they are the Alhambra's main monument: the Court of the Lions, Comares and the Mexuar are left out.
+
+This is the cheapest ticket and only makes sense in three cases: if you have already seen the Palaces, if they are sold out for your date or if budget decides. In return you see half the Alhambra calmly: the towers of the Alcazaba with views of the Albaicín, the circular courtyard of the Palace of Charles V and the terraces of the Generalife.
+
+## How it works
+
+- The ticket is **issued by name**: when booking you give the name, surname, date of birth and document number of everyone. Bring the original document.
+- Arrive 30 minutes before your time.
+- Pushchairs are not allowed in the Generalife or the Alcazaba; baby carriers are lent at the cloakroom.
+- It is a self-guided visit, with no guide or audio guide.
+- **No cancellation.**
+
+## Who I recommend it for
+
+- Anyone who already knows the Nasrid Palaces and wants to return to the gardens.
+- Anyone who could not find a full ticket and would rather see part than nothing.
+
+## Who I don't recommend it for
+
+- First-time visitors to the Alhambra: you miss the most important part.
+- People with reduced mobility: there are slopes, steps and uneven ground.
+- Anyone whose date is not certain.

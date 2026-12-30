@@ -113,6 +113,18 @@ The largest Gothic cathedral in the world: soaring naves, 16th-century stained g
 ### Real Alcázar
 Europe's oldest royal palace still in use: the **Courtyard of the Maidens**, the Mudéjar halls of Peter I, the Ambassadors' Hall and the gardens with orange trees and fountains.
 
+The meeting point is the Fuente de Indias, beside the Archivo de Indias. Groups are of up to 27 people, with radio headsets, and the order of the monuments may change depending on the entry times. When booking you must give the full name and ID number of every person. The Cathedral applies a strict dress code: no caps, flip-flops or very short shorts, and shoulders, back and stomach covered. The Upper Royal Apartments of the Alcázar are not included.
+
 ## Tip
 
 Arrive 15 minutes early at the Fuente de Indias for check-in, and dress for the Cathedral's dress code.
+
+## Who I recommend it for
+
+- Anyone with one day in Seville who wants both monuments with tickets sorted.
+- Travellers who prefer a lower price to a small group.
+
+## Who I don't recommend it for
+
+- Anyone who prefers a small group: there can be up to 27 people.
+- Anyone who has difficulty standing or walking for three hours.

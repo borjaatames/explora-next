@@ -109,6 +109,8 @@ galeria:
 - **Papagayo beach** and its turquoise water.
 - The local **sea life** with mask and snorkel.
 
+The outing lasts three and a half hours in groups of up to 20, and no previous kayaking experience is needed. The Papagayo beaches are inside the Los Ajaches natural area and are reached by a dirt track, so arriving by sea avoids the drive and the parking. The photos taken by the guides are included. It may be cancelled in bad weather.
+
 ## How it works
 
 After a safety briefing at the base behind the LIVVO Mirador Papagayo hotel, you paddle for about an hour to Papagayo with photo stops while the guide explains the area's history and geography. On the beach there's a picnic, snorkelling and free time, then you paddle back to the start.
@@ -122,3 +124,4 @@ After a safety briefing at the base behind the LIVVO Mirador Papagayo hotel, you
 
 - People with **reduced mobility**.
 - Anyone not comfortable **paddling for around two hours**.
+- Anyone who does not want to paddle: it is about an hour each way.

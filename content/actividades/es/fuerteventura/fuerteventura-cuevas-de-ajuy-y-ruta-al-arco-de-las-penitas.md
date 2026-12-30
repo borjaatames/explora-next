@@ -85,3 +85,31 @@ publicada: true
 destacada: false
 fecha: '2026-11-23'
 ---
+
+## Qué vas a ver
+
+- El **barranco de las Peñitas**, un valle de granito con palmeras en el centro de la isla.
+- El **arco de las Peñitas**, la «ventana secreta» escondida entre las rocas en lo alto del barranco.
+- Las **cuevas de Ajuy**, excavadas por el mar en la costa oeste, junto a una playa de arena negra.
+
+Son siete horas en grupo pequeño desde el norte de Fuerteventura. La mañana se dedica a la caminata con guía por el barranco, que se adapta a la forma física del grupo; el último tramo hasta el arco tiene algo de trepada sobre roca. Después se baja a Ajuy, en la costa más salvaje de la isla, para recorrer el sendero del acantilado hasta las cuevas. El almuerzo es un bocadillo, incluido.
+
+## Cómo funciona
+
+- Salida a las **8:00** frente al parque acuático Acua, en Corralejo. Para cruceristas, recogida a las 9:15 en el puerto de Puerto del Rosario.
+- Duración: **7 horas**. Guía en español, inglés o neerlandés.
+- Lleva calzado cerrado, gorra, crema solar, agua y mochila: no están incluidos.
+- Se cancela con alerta meteorológica oficial o si hay menos de 2 personas. Las cuevas pueden cerrar en invierno por alerta costera.
+- Cancelación gratis hasta 24 horas antes.
+
+## A quién se lo recomiendo
+
+- A quien quiere caminar por el interior de Fuerteventura, que casi nadie ve.
+- A quien se aloja en Corralejo o el norte y no tiene coche.
+- A cruceristas con escala en Puerto del Rosario que quieren algo distinto de las dunas.
+
+## A quién no se lo recomiendo
+
+- A quien tiene vértigo o poca estabilidad: la subida final al arco es sobre roca.
+- A quien busca un día de playa: en Ajuy se pasea, no se suele bañar.
+- A familias con niños muy pequeños.

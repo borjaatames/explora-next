@@ -140,7 +140,14 @@ Your guide picks you up at your hotel and you drive to Penedès, to the **Codorn
 
 Then you head up to **Montserrat**, with about three and a half hours for the **monastery**, the **basilica** and **La Moreneta** (with skip-the-line entry) and an easy walk towards the **Creu de Sant Miquel** viewpoints. Then it's back to your hotel.
 
+Codorníu is in Sant Sadurní d'Anoia, the capital of cava, and its cellars were designed by Puig i Cadafalch, a contemporary of Gaudí. The visit there lasts an hour and a half. Lunch is not included: the guide recommends a buffet at Montserrat. Hearing the boys' choir costs €12 per person, depends on seats being available and is not possible at weekends, so ask the guide in advance.
+
 ## Who it's for
 
 - Anyone who wants Montserrat and cava in a single day, without driving.
 - Families or groups of 3-4 who can share the cost of the private car.
+
+## Who I don't recommend it for
+
+- Anyone who does not drink: the first part of the day is a winery.
+- Couples on a tight budget: the price per person drops a lot from four people.

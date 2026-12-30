@@ -128,6 +128,8 @@ galeria:
 - The coastal **cliffs** seen from the water.
 - The **seabed** at a beach where you snorkel.
 
+This is the demanding version of a kayak trip, and the operator sets clear conditions: you must be a confident sea swimmer, understand Spanish or English, and have a body mass index between 19 and 29 so the double kayak stays balanced. There are two routes, the standard one of 4 km and a short one of 2 km for beginners. Photos and videos are included.
+
 ## How it works
 
 You get your gear plus a technique and safety briefing, carry the kayaks to the beach together and paddle a double kayak to the caves. If the sea allows, you swim inside them, and there are optional jumps from the rocks. The second stop is a beach for snorkeling with the guide.
@@ -141,3 +143,4 @@ You get your gear plus a technique and safety briefing, carry the kayaks to the 
 
 - Anyone who isn't a **confident sea swimmer**.
 - Families with **children** or anyone over 55.
+- Under-16s and over-55s, non-swimmers, people with back problems and anyone over 100 kg: the operator does not admit them.

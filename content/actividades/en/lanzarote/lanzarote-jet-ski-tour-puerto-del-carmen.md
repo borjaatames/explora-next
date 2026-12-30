@@ -122,6 +122,8 @@ galeria:
 - The unspoilt beaches of **Playa Quemada**.
 - On the long route, the **Papagayo** beaches and Las Coloradas.
 
+The price is per jet ski, which one or two people can ride, and you choose the length when booking, from 20 minutes to 2 hours. Wetsuit, life jacket and locker are included; towels are not, and hotel pick-up costs 5 euros extra per person. The route may change with the sea conditions.
+
 ## How it works
 
 You suit up with a wetsuit and life jacket at the harbour, get a safety briefing and head out behind the guide. You pick the route when booking: the short one reaches Playa Quemada, while the longer ones continue towards Papagayo before returning to Puerto del Carmen.
@@ -135,3 +137,4 @@ You suit up with a wetsuit and life jacket at the harbour, get a safety briefing
 
 - Families with **children under 8**.
 - Anyone with **back problems** or prone to seasickness.
+- Children under 8, pregnant women, people with back problems and anyone over 150 kg.

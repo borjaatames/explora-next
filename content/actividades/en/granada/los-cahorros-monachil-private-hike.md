@@ -115,6 +115,8 @@ The driver picks you up from your hotel and in **half an hour** you're in **Mona
 
 The route usually takes **about 4 hours** and covers **around 10 km**, but it can be adapted to your pace and preferences.
 
+The route crosses hanging bridges, the longest of them spanning the whole ravine, and narrow passages where you have to crouch under the rock holding on to metal handles. Difficulty is moderate and the minimum age is 6. Note that the booking is non-refundable: it cannot be cancelled or changed.
+
 ## How it works
 
 Transport and guide are **private**. The **price is per group** and it can be booked for one. **It can't be cancelled.** Minimum age 6.
@@ -124,3 +126,9 @@ Transport and guide are **private**. The **price is per group** and it can be bo
 - Families with children aged 6+ who are comfortable walking.
 - Anyone wanting a half-day nature outing from Granada.
 - Not for people with back problems or pregnant travellers, according to the operator.
+
+## Who I don't recommend it for
+
+- Children under 6, pregnant travellers and people with back problems.
+- Anyone whose date is not fixed: there are no cancellations or changes.
+- People with a fear of heights or claustrophobia.

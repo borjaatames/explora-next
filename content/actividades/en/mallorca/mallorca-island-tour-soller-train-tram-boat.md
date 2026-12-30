@@ -122,6 +122,8 @@ fecha_actualizacion: '2026-10-04'
 - The **boat** past the cliffs between Sa Calobra and Port de Sóller.
 - **Lluc** monastery, high in the mountains.
 
+It is the classic all-in-one day of Mallorca: four means of transport and the Serra de Tramuntana, a World Heritage landscape. Pick-up is in the south of the island. The day can run over eight hours depending on train and boat times, and the boat between Sa Calobra and Port de Sóller depends on the sea. Lunch is not included; there is a stop to buy it.
+
 ## How it works
 
 You are picked up in the morning in southern Mallorca and spend the day combining coach, boat, tram and train with a guide. You return to the same point in the evening.
@@ -135,3 +137,4 @@ You are picked up in the morning in southern Mallorca and spend the day combinin
 
 - Anyone staying in the **north**: pickup is in the south.
 - Children who get car sick: there are many bends.
+- Anyone who gets carsick: the Sa Calobra road has many hairpin bends.

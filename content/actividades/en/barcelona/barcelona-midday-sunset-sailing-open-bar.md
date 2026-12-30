@@ -96,3 +96,22 @@ fecha: '2026-12-03'
 Two hours under sail off Barcelona in a group of ten at most. You leave from Port Vell, next to Palau de Mar, and the skipper talks you through the city as you sail along the coast with Barceloneta and Montjuïc in view. On board there's an open bar with cava, white wine, beer and soft drinks, plus light snacks with vegan and vegetarian options. Weather permitting, there's a stop for a swim.
 
 There are midday and sunset departures; sunset is the most popular, so book it early. Bring swimwear, a towel and a light layer for when the sun goes down.
+
+A practical note on seasickness: the sea off Barcelona is usually calm, but on windy days the boat heels. If you are sensitive, take your usual remedy before boarding.
+
+## How it works
+
+- Meeting point: in the street in front of the MOLO39 restaurant (not on its terrace), Plaça de Pau Vila 39, on the south side.
+- Duration: **2 hours**, in a group of up to ten, or private depending on the option.
+- Be on time: there are no refunds or rebooking if you arrive late.
+- There is no hotel pick-up.
+
+## Who I recommend it for
+
+- Couples and small groups of friends who want Barcelona from the water with a drink in hand.
+- Anyone who has done the monuments and wants a relaxed plan.
+
+## Who I don't recommend it for
+
+- People with reduced mobility: boarding and moving around a sailing boat is awkward.
+- Anyone who tends to run late: the boat does not wait.

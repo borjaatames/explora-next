@@ -100,6 +100,8 @@ galeria:
 - The Corralejo **seafront**, lined with cafés, shops and terraces.
 - The **El Campanario** shopping centre.
 
+This excursion is designed around the ship's timetable: the guide waits at the police checkpoint in the port, you are in Corralejo from about 11:00 to 13:30 and back at the port at 15:00. The guide speaks German only. Food and drinks are not included.
+
 ## How it works
 
 The guide meets you at Puerto del Rosario port as you leave the ship, and the coach heads north while you hear about how the island and its dunes formed. You get free time in Corralejo until early afternoon, then move on to the dunes and coves to walk or swim before returning to port.
@@ -113,3 +115,4 @@ The guide meets you at Puerto del Rosario port as you leave the ship, and the co
 
 - Anyone who doesn't speak **German**.
 - Anyone not arriving by **cruise ship**: it starts at the port.
+- Anyone who does not understand German: the commentary is only in that language.

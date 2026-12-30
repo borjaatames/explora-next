@@ -112,6 +112,8 @@ precioPorGrupo: true
 
 A professional photographer joins you for 30 minutes at one of Barcelona's most iconic locations — the Sagrada Familia, the Gothic Quarter or Park Güell — for a session designed to feel authentic and memorable. You take home **20-25 professionally edited photos**.
 
+The session lasts 30 minutes and is available in Spanish or English. Admission to Park Güell is not included if you choose that location, and neither is transport. For the Sagrada Familia or the Gothic Quarter, the first hours of the morning give the softest light and the fewest people in the background.
+
 ## How it works
 
 The location (Sagrada Familia, Gothic Quarter or Park Güell) is agreed with the photographer when you book — it isn't fixed in advance. The session is private and available in Spanish or English. Food and drink, Park Güell admission, and private transport are not included.
@@ -121,3 +123,7 @@ The location (Sagrada Familia, Gothic Quarter or Park Güell) is agreed with the
 - Anyone who wants to pick the backdrop to match their Barcelona itinerary.
 - Travelers already planning to visit the Gothic Quarter or Park Güell who want to fit in photos there.
 - Anyone who values a provider with a track record: 104 reviews and counting.
+
+## Who I don't recommend it for
+
+- Anyone who wants several locations in one session: 30 minutes covers one.

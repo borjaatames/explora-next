@@ -120,6 +120,8 @@ fecha_actualizacion: '2026-10-07'
 - **Garachico** and El Caletón's lava pools.
 - The hamlet of **Masca** in the Teno massif.
 
+Nine hours and four stops across the island mean long stretches on the coach, in a group of up to 35 with an official guide. There is no time for the Teide cable car, and entry to the Parque del Drago in Icod is paid separately. The itinerary can change because of weather or road closures, which are common on the Masca road.
+
 ## How it works
 
 You're picked up in your area and the coach climbs to Teide for a stop at the Roques de García, drops to Icod de los Vinos and Garachico on the north coast and finishes on the mountain road to Masca before heading back.
@@ -133,3 +135,5 @@ You're picked up in your area and the coach climbs to Teide for a stop at the Ro
 
 - Anyone wanting to **ride up Teide** by cable car.
 - Anyone who gets **carsick** on bends.
+- Anyone who wants to go up Teide by cable car: there is no time.
+- Anyone who gets carsick: the Masca road is very winding.

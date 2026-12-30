@@ -89,3 +89,31 @@ publicada: true
 destacada: false
 fecha: '2026-11-19'
 ---
+
+## What you will see
+
+- The **Maidens' Courtyard**, the heart of Pedro I's Mudéjar palace.
+- The **Hall of the Ambassadors**, with its gilded dome.
+- The **three palaces** of the complex: the Mudéjar, the Gothic and the Almohad rooms.
+- The **gardens**, where Game of Thrones scenes were filmed, with free time at the end.
+
+It is 90 minutes with an official guide and entry without the ticket-office queue. The guide covers more than a thousand years of history of the palace, which is still a royal residence, and leaves you in the gardens to see them at your own pace. Headsets are used when the group is large.
+
+## How it works
+
+- Meeting point: Voyager Seville office, Calle Hernando Colón 6, between the City Hall and the Cathedral. Arrive **15 minutes early**.
+- Entry is timed for the whole group: late arrivals cannot join.
+- Bring the passport or ID used for the booking. Student tickets require a valid student card.
+- Languages: Spanish, English, French or Italian.
+- Cancellation: only 60% is refunded.
+
+## Who I recommend it for
+
+- First-time visitors to the Alcázar who want to understand what they are seeing.
+- Anyone who could not get an individual ticket: in high season they sell out.
+- Anyone short of time in Seville.
+
+## Who I don't recommend it for
+
+- Anyone whose date is not fixed, because of the cancellation terms.
+- Anyone who would rather spend the whole morning inside at their own pace: a ticket-only visit allows that.

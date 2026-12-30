@@ -88,3 +88,29 @@ publicada: true
 destacada: false
 fecha: '2026-11-19'
 ---
+
+## What you will see
+
+- The **Royal Alcázar**, the oldest royal palace still in use in Europe, and its gardens.
+- **Seville Cathedral**, the largest Gothic cathedral in the world, with the tomb of Columbus.
+- The **Giralda**, which you climb at the end at your own pace.
+
+Three hours with one official guide for Seville's two great monuments, with all tickets included. The Giralda has ramps instead of stairs almost to the top, because the muezzin once rode up on horseback, so the climb is easier than its height suggests. An audio system is used for groups of seven or more.
+
+## How it works
+
+- Meeting point: next to the statue of the Virgin of the Immaculate Conception, in Plaza del Triunfo, between the two monuments.
+- Tickets are issued by name: give full names when booking and bring your passport.
+- Cathedral dress code: shoulders covered. No flip-flops, selfie sticks or glass objects.
+- Languages: English, German or Italian.
+- Free cancellation up to 24 hours before.
+
+## Who I recommend it for
+
+- Anyone with one day in Seville who wants both monuments without organising tickets.
+- Travellers who want an official guide in English, German or Italian.
+
+## Who I don't recommend it for
+
+- Anyone who has difficulty standing or walking for three hours.
+- Anyone who prefers to split the two visits over two days to see each calmly.

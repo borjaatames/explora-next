@@ -114,3 +114,10 @@ fecha_actualizacion: '2026-11-02'
 The speedboat leaves from **Morro Jable harbour** and follows the coast of the **Jandía peninsula**, where you often see **bottlenose dolphins, spotted dolphins and, depending on the season, pilot whales and other whales**. The guides explain the species and how to behave around them.
 
 About halfway through there is a **30-minute snorkelling stop**, with colourful fish in clear water. Then it is back to the harbour with a cold drink and a transfer to your pickup point.
+
+The boat takes up to 20 people and the whole outing lasts about two hours, with pick-up included in the south of the island. Sightings are frequent but never guaranteed: these are wild animals. A speedboat is faster and bumpier than a catamaran, which is why it is not suitable for pregnant women or children under 3.
+
+## Who I don't recommend it for
+
+- Pregnant women and children under 3, who are not admitted.
+- Anyone prone to seasickness or with back problems: the ride can be bumpy.

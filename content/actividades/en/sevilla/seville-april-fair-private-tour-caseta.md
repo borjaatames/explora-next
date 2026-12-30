@@ -111,6 +111,8 @@ preciosGrupo:
 
 You are picked up at your accommodation by **horse-drawn carriage** and arrive at the **fairground**, with its more than a thousand **casetas**, sandy lanes and paper lanterns. With your guide you walk the site and learn how Seville’s most international festival works. You finish with **Andalusian food and sherry** in a **private caseta**, something a visitor cannot get on their own.
 
+The Feria is closed to most visitors in practice, because almost all the casetas are private and you need an invitation to enter one: that access is what this tour provides. In 2027 the fair runs from 13 to 18 April. The minimum is two adults per booking, the return to the hotel is not included and there is no vegan menu; mention allergies when booking.
+
 ## How it works
 
 It is **private** and the price is **per group**: €1,644 for 2 people and €2,008 for 4. The return to the hotel is not included. **It only makes sense during Fair week.**
@@ -119,3 +121,8 @@ It is **private** and the price is **per group**: €1,644 for 2 people and €2
 
 - Anyone in Seville during the Fair who wants to experience it from inside a caseta.
 - Groups of 4, who share the cost better.
+
+## Who I don't recommend it for
+
+- Vegans: there is no menu for them.
+- Anyone who dislikes crowds, noise and heat: the fairground is busy all day.

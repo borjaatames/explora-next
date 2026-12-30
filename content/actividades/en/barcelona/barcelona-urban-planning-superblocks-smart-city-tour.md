@@ -101,6 +101,8 @@ preciosGrupo:
 
 You start in the **medieval streets** of the old centre and take the metro to the **Eixample**, the 19th-century grid designed by **Ildefons Cerdà**. There you see the **car-free superblocks** where streets have been given back to people. Then you head to the **22@ district**, Barcelona's tech and start-up hub, to talk about the **smart city**, **public transport** and **green initiatives**. Your guide explains why the word "urbanism" was born in Barcelona.
 
+It lasts three hours and part of the route is by metro, with tickets paid separately; a stretch can also be done by shared bike through the RideMovi app if the group prefers. The price is per group: €350 for up to two people. It is a thematic visit about how the city is planned, not a monuments tour.
+
 ## How it works
 
 - It takes about **3 hours**, walking and by metro.
@@ -111,3 +113,8 @@ You start in the **medieval streets** of the old centre and take the metro to th
 
 - Architects, urban planners, students and the curious.
 - Anyone who wants to see a side of Barcelona beyond the monuments.
+
+## Who I don't recommend it for
+
+- First-time visitors who want the main sights: this is a specialist tour.
+- Families with small children.

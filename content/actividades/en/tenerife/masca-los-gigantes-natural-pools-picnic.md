@@ -112,6 +112,8 @@ galeria:
 - The **Los Gigantes cliffs**, over 600 metres high.
 - Volcanic **natural pools** for a swim.
 
+It is a small-group trip of about five hours, with pick-up in the south or in Puerto de la Cruz. The swim depends on the tide and the sea, so it is not guaranteed; bring a towel, which is not included. The guide chooses the pools according to the day's conditions. Lunch at a guachinche, a traditional family-run eatery, is optional and paid separately.
+
 ## How it works
 
 You are picked up in the south or in Puerto de la Cruz and travel up to Masca in a small-group vehicle. Then you stop for photos at Los Gigantes and finish at natural pools chosen to suit the tide, with a picnic, water, juice and fruit. You can optionally have lunch at a guachinche, paid separately.
@@ -124,3 +126,4 @@ You are picked up in the south or in Puerto de la Cruz and travel up to Masca in
 ## Who I don't recommend it for
 
 - People with a **fear of heights** or who get carsick on winding roads.
+- Anyone who gets carsick: the road to Masca is very winding.

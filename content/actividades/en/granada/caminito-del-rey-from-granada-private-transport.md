@@ -113,6 +113,8 @@ preciosGrupo:
 
 The driver picks you up from your hotel in Granada and takes you through the Andalusian countryside to the **Caminito del Rey**, the walkway path hanging **100 metres** above the Gaitanes gorge. There you walk the route with a **guide in a group**, **tickets included**. Then it's back to Granada in the same private vehicle.
 
+The drive from Granada takes a little under two hours each way, so about half of the eight hours is on the road. The walk itself is linear, almost 8 km including the access paths, and takes around three hours; a helmet is handed out at the entrance. Food and drinks are not included, so bring water and something to eat.
+
 ## How it works
 
 **Transport is private** and the **price is per group**, even for one person. On the trail the guide is **shared**. Minimum age 8.
@@ -122,3 +124,9 @@ The driver picks you up from your hotel in Granada and takes you through the And
 - Anyone based in Granada without a car.
 - Families or groups of 3-4, for whom the per-group price works out better.
 - Anyone who wants guaranteed tickets without battling the official website.
+
+## Who I don't recommend it for
+
+- Children under 8, who are not allowed on the Caminito.
+- People with a strong fear of heights.
+- Anyone who wants a private guide on the trail: there the group is shared.

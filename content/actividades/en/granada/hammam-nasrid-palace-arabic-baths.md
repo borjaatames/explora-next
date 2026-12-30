@@ -117,4 +117,28 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-10-25'
 ---
 
-90-minute session in a wheelchair-accessible traditional hammam. Steam baths, pools at different temperatures, Arab tea and an optional massage with essential oils. The most affordable option in the hammam catalogue.
+## What the session is like
+
+Ninety minutes in a traditional Arab bath in the centre of Granada: a steam room, pools at different temperatures and a rest area where tea is served. Before the massage, if you add one, you lie on the heated stone. It is a plan for the end of the day, after the Alhambra or a walk around the Albaicín.
+
+The massage is optional and chosen when booking: 15, 30 or 45 minutes, with essential oils.
+
+## How it works
+
+- The session runs to a fixed schedule: arrive **15-20 minutes early** to change and leave your things in a locker. Late entry is not possible.
+- A **swimsuit is compulsory**. Towel and non-slip socks are included, and the changing rooms have gel, shampoo, moisturiser and a hairdryer.
+- The exact address and time come in the confirmation.
+- It is **wheelchair accessible**.
+- Free cancellation up to 24 hours before.
+
+## Who I recommend it for
+
+- Anyone who wants to rest after a day of sightseeing on foot.
+- Couples looking for a quiet plan.
+- Wheelchair users: it is one of the few adapted Arab baths in the city.
+
+## Who I don't recommend it for
+
+- Children under 12, who are not admitted.
+- Pregnant women and people with high blood pressure.
+- Anyone looking for complete silence in high season: the sessions are shared.

@@ -117,6 +117,8 @@ You start at Ronda's **bullring**, seen from outside. The guide tells the story 
 
 Then you reach the **Puente Nuevo**, Ronda's symbol and one of Andalusia's most spectacular sights. You cross it on foot and look down into the **gorge**, with the mountains as a backdrop.
 
+The tour starts at the bullring, built in 1785 and one of the oldest in Spain, and it does not include transport: you need to be in Ronda already. That makes it a good complement for anyone arriving by train or rental car who wants two hours of explanation before exploring alone. The price is per group: €200 for one or two people and €260 for four.
+
 ## How it works
 
 About **2 hours on foot**, in private. The price is **per group**: €200 for 1 or 2 people and €260 for 4. Transport to Ronda is not included.
@@ -126,3 +128,8 @@ About **2 hours on foot**, in private. The price is **per group**: €200 for 1 
 - Visitors already in Ronda or arriving by car who want a guide for their group alone.
 - Families, thanks to the per-group price.
 - Anyone with half a day who wants the essentials explained well.
+
+## Who I don't recommend it for
+
+- Anyone who needs transport from Málaga or Seville: it is not included.
+- Wheelchair or pushchair users.

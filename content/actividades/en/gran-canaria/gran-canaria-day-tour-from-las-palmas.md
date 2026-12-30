@@ -110,6 +110,8 @@ fecha_actualizacion: '2026-10-07'
 - **Puerto Rico** marina.
 - **Puerto de Mogán**, the 'Venice of the south'.
 
+It is a seven-and-a-half-hour circuit that crosses the island from north to south, which is useful if you are staying in the capital and want to see the dry, sunny south in one day. The commentary is given in Spanish and English at the same time. Food and drinks are not included, and the boat from Puerto Rico is optional and costs €7.50.
+
 ## How it works
 
 You're picked up in Las Palmas and the coach climbs to the Guayadeque ravine, drops down to the Maspalomas viewpoint, stops in Puerto Rico (optional boat) and ends with free time in Puerto de Mogán before heading back north.
@@ -123,3 +125,4 @@ You're picked up in Las Palmas and the coach climbs to the Guayadeque ravine, dr
 
 - Anyone who prefers **small groups**.
 - Anyone who already has a **hire car**.
+- Anyone who wants time on the beach: the stops are short.

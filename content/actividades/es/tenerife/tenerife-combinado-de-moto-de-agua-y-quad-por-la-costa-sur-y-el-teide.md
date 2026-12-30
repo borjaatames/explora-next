@@ -91,3 +91,29 @@ publicada: true
 destacada: false
 fecha: '2026-11-23'
 ---
+
+## Qué vas a hacer
+
+- **Moto de agua** por la costa sur de Tenerife, pasando frente a Montaña Amarilla y Montaña Roja, con las explicaciones del guía.
+- **Quad** por pistas y paisajes volcánicos en dirección al Teide.
+
+Son dos actividades con una sola reserva, pero en dos sitios distintos: están a 35 km una de otra y el traslado entre ellas no está incluido, así que hace falta coche o taxi. La hora que reservas es la del quad; la de la moto de agua se acuerda después por WhatsApp con el operador.
+
+## Cómo funciona
+
+- Punto de encuentro del quad: Quad Riders Tenerife, El Junquito, TF-82, Guía de Isora.
+- Duración total: unas **4 horas**, sin contar el desplazamiento entre las dos.
+- Incluye chaleco, gafas, guía, bebidas, duchas y taquillas.
+- Se deja una **fianza en efectivo**: 50 € por moto de agua y 100 € por quad.
+- Cancelación gratis hasta 24 horas antes.
+
+## A quién se lo recomiendo
+
+- A quien tiene coche de alquiler y quiere mar y montaña el mismo día.
+- A grupos de amigos que buscan un día de motor.
+
+## A quién no se lo recomiendo
+
+- A quien no tiene coche: los dos puntos están lejos y no hay traslado.
+- A quien no lleva efectivo para las fianzas.
+- A quien busca subir al Teide: el quad va hacia el volcán, no llega a la cima.

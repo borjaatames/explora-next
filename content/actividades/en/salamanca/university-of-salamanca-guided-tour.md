@@ -102,6 +102,8 @@ fecha_actualizacion: '2026-10-07'
 - The **Fray Luis de León** lecture hall.
 - The **historic library**.
 
+The visit lasts 75 minutes and the ticket is included. The university was founded in 1218 and is the oldest in Spain; finding the frog on the façade, perched on a skull, is the tradition every visitor follows. The cathedrals and the other monuments of Salamanca are not part of this tour.
+
 ## How it works
 
 You check in with the guide on Calle Libreros, start at the façade and go inside to tour the cloister, lecture halls and the staircase up to the library.
@@ -114,3 +116,4 @@ You check in with the guide on Calle Libreros, start at the façade and go insid
 ## Who I don't recommend it for
 
 - Anyone who **doesn't speak Spanish**.
+- Anyone who wants the cathedrals as well: they need a separate visit.

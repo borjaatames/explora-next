@@ -104,6 +104,8 @@ galeria:
 - The **Vegueta** district, the oldest part of the city.
 - Buildings tied to Las Palmas' **colonial past** and lesser-known corners.
 
+The meeting point is the Modernist kiosk in San Telmo park, at Calle Triana 111. The tour can be booked directly in Spanish or English; German, French, Italian or Portuguese are possible only after checking with the provider. Vegueta is where the city was founded in 1478 and where Columbus stopped on his way to America. Only one tapa per person is included: extra food and drinks are paid separately.
+
 ## How it works
 
 You meet the guide at the San Telmo kiosk and walk through Triana and Vegueta for about two and a half hours at a relaxed pace. Halfway through you stop at a local spot for one tapa per person.
@@ -116,3 +118,4 @@ You meet the guide at the San Telmo kiosk and walk through Triana and Vegueta fo
 ## Who I don't recommend it for
 
 - Anyone after a full **food tour**: only one tapa is included.
+- Anyone expecting a full tapas route: one tapa is included.

@@ -118,6 +118,8 @@ privada: true
 
 You start in **Poble-sec**, by El Molino theatre, and visit **five traditional taverns and bars** in the city's most characterful neighbourhoods with your guide. You taste a selection of Spanish **tapas, pintxos and desserts** —including **Iberian ham** and **churros with chocolate**— with local wines and traditional drinks (3 per person), while your guide tells the story of Spanish and Catalan food.
 
+When booking you must give the full name and ID or passport number of every participant: without them the Sagrada Familia tickets cannot be guaranteed. The visit to the basilica is with an audio guide, not with the guide, and you get there by taxi, included. La Boqueria is closed on Sundays, and that day another stop is extended.
+
 ## The Sagrada Familia
 
 To finish, a **taxi** takes you to the **Sagrada Familia**. Your guide explains the story of Gaudí and the basilica and hands you **skip-the-line tickets** with an **audio guide in your language** so you can explore the interior at your own pace.
@@ -126,3 +128,7 @@ To finish, a **taxi** takes you to the **Sagrada Familia**. Your guide explains 
 
 - Anyone short on time who wants tapas and the Sagrada Familia in one afternoon.
 - Couples or families who prefer a guide just for them.
+
+## Who I don't recommend it for
+
+- Anyone who wants a guide inside the Sagrada Familia: there the visit is with an audio guide.

@@ -112,8 +112,16 @@ You head up to a **central rooftop** overlooking Plaça de Catalunya, Casa Batll
 
 The idea is to work out what you like and why, with **generous pours**, **snacks** and a sociable vibe.
 
+The tasting is held at the San Jordi Rock Palace, at Carrer de Balmes 75, with several sessions a day between noon and 6 pm, so it fits before dinner. It lasts two hours. Diets and allergies are catered for if you mention them when booking, and cancellation is free up to 24 hours before.
+
 ## Who it's for
 
 - Anyone who wants to learn about wine without a formal tasting.
 - Couples and groups of friends.
 - Solo travellers keen to meet people.
+
+## Who I don't recommend it for
+
+- Under-18s and pregnant travellers.
+- Wheelchair or pushchair users: the terrace is not accessible.
+- Anyone looking for a technical tasting with a sommelier: the tone is social.

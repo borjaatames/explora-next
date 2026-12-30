@@ -91,3 +91,29 @@ publicada: true
 destacada: false
 fecha: '2026-11-22'
 ---
+
+## What you will do
+
+- A **jet ski** ride along the south coast of Tenerife, past Montaña Amarilla and Montaña Roja, with explanations from the guide.
+- A **quad** ride on tracks through volcanic landscapes towards Teide.
+
+These are two activities in one booking, but in two different places: they are 35 km apart and the transfer between them is not included, so you need a car or taxi. The time you book is for the quad; the jet ski time is arranged afterwards on WhatsApp with the operator.
+
+## How it works
+
+- Quad meeting point: Quad Riders Tenerife, El Junquito, TF-82, Guía de Isora.
+- Total duration: about **4 hours**, not counting the drive between the two.
+- Includes life jacket, goggles, guide, drinks, showers and lockers.
+- A **cash deposit** is required: €50 per jet ski and €100 per quad.
+- Free cancellation up to 24 hours before.
+
+## Who I recommend it for
+
+- Anyone with a rental car who wants sea and mountain on the same day.
+- Groups of friends looking for a day of engines.
+
+## Who I don't recommend it for
+
+- Anyone without a car: the two points are far apart and there is no transfer.
+- Anyone not carrying cash for the deposits.
+- Anyone hoping to go up Teide: the quad heads towards the volcano, it does not reach the summit.

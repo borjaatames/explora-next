@@ -106,6 +106,13 @@ A day trip from **Barcelona** to the **Costa Brava**, with the main stop in **To
 - Coves and beaches with crystal-clear water.
 - Free time to swim, have lunch and stroll.
 
+Bear in mind that this leaves from Barcelona, not from Girona, and that of the nine hours a good part is spent on the coach. In Tossa the walk up through the Vila Vella to the lighthouse takes about twenty minutes and gives the best view of the bay. Food and drink are not included, and the itinerary may change with the weather.
+
 ## How it works
 
 Departure at 08:15 from **Barcelona Nord** station (platform 8). Guide in Spanish and English. Free cancellation up to 24 hours before.
+
+## Who I don't recommend it for
+
+- Wheelchair users: the trip is not adapted and the old town is steep and cobbled.
+- Anyone who wants several Costa Brava villages: the day centres on Tossa.

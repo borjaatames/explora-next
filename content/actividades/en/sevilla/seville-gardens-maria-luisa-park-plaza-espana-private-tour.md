@@ -97,6 +97,8 @@ A guided walk through Seville's **historic green spaces**, with Arab and French 
 
 The walk ends with a stop to rest and have a drink at a well-known spot in the **Santa Cruz quarter**.
 
+There are two slots, 10:00 or 17:30, both chosen to avoid the worst of the heat, and the meeting point is Plaza de Santa Cruz. The price is per person with a minimum of two people per booking and a maximum of fifteen. Transport is not included: the route is on foot.
+
 ## How it works
 
 - A **private** tour of **2.5 hours**, at **10:00** or **17:30**.
@@ -108,3 +110,8 @@ The walk ends with a stop to rest and have a drink at a well-known spot in the *
 - Visitors who know the centre and want an outdoor walk.
 - Garden and landscape lovers.
 - Groups: with 4 people the price nearly halves.
+
+## Who I don't recommend it for
+
+- Solo travellers: the minimum is two people.
+- Anyone who wants the Cathedral or the Alcázar: this tour is about the gardens.

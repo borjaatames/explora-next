@@ -89,3 +89,31 @@ publicada: true
 destacada: false
 fecha: '2026-11-19'
 ---
+
+## Qué vas a ver
+
+- El **patio de las Doncellas**, centro del palacio mudéjar de Pedro I.
+- El **salón de Embajadores**, con su cúpula dorada.
+- Los **tres palacios** del conjunto: el mudéjar, el gótico y las salas almohades.
+- Los **jardines**, donde se rodaron escenas de Juego de Tronos, con tiempo libre al final.
+
+Son 90 minutos con guía oficial y entrada sin pasar por la cola de taquilla. El guía recorre más de mil años de historia del palacio, que sigue siendo residencia real, y os deja en los jardines para que los veáis a vuestro ritmo. Se usan auriculares cuando el grupo es grande.
+
+## Cómo funciona
+
+- Punto de encuentro: oficina de Voyager Seville, calle Hernando Colón 6, entre el Ayuntamiento y la Catedral. Hay que llegar **15 minutos antes**.
+- La entrada es con hora para todo el grupo: quien llega tarde no puede incorporarse.
+- Lleva el pasaporte o DNI con el que hiciste la reserva. La entrada de estudiante exige carné vigente.
+- Idiomas: español, inglés, francés o italiano.
+- Cancelación: solo se devuelve el 60 %.
+
+## A quién se lo recomiendo
+
+- A quien visita el Alcázar por primera vez y quiere entender lo que ve.
+- A quien no ha conseguido entrada suelta: en temporada alta se agotan.
+- A quien tiene poco tiempo en Sevilla.
+
+## A quién no se lo recomiendo
+
+- A quien no tiene la fecha cerrada, por las condiciones de cancelación.
+- A quien prefiere pasar la mañana entera dentro a su aire: con la entrada sola puede hacerlo.

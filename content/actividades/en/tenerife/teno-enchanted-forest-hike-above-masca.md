@@ -112,6 +112,8 @@ galeria:
 - The cliffs of the **Masca gorge** and Los Gigantes from above.
 - A **laurel forest** full of moss, ferns and mist.
 
+The hike is about 8 km with 300 metres of ascent, at a moderate level, and the laurel forest is often wrapped in mist: it can be cold and damp even when the coast is sunny, which is why the operator lends wind jackets and trekking poles. Water is not included. English-only groups run on Saturdays.
+
 ## How it works
 
 You are picked up from your accommodation in the south and reach Teno Rural Park in half an hour. You hike about 8 km in two two-hour sections, with a picnic stop at a historic site. Groups are capped at 8 and afterwards you get a link to the photos from the hike.
@@ -125,3 +127,4 @@ You are picked up from your accommodation in the south and reach Teno Rural Park
 
 - People with a **low fitness level**.
 - Anyone wanting to hike down the Masca gorge to the sea.
+- People with a low level of fitness.

@@ -129,6 +129,8 @@ preciosGrupo:
 - **Plaza de España** and **María Luisa Park**.
 - The **Maestranza** and **Triana**.
 
+Local rules do not allow hotel pick-up, so everyone starts from the Saba car park at Plaza de Armas. The route crosses the Triana bridge, with the little Carmen chapel at its far end, and passes the house of Hernando Colón, son of Columbus. Monuments are seen from outside, and you also receive a digital guide with tips for the rest of your stay.
+
 ## How it works
 
 You book a day and time, go down to level -1 of the Saba car park at Plaza de Armas, and the driver takes you round in an electric tuk tuk just for your group, with photo stops.
@@ -144,3 +146,4 @@ To also see Cartuja and the Macarena, there's a [2-hour version](/en/cities/sevi
 
 - Anyone wanting to go inside monuments.
 - Wheelchair users.
+- Anyone who wants to go inside the monuments: this is a ride with photo stops.

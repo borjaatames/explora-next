@@ -85,3 +85,31 @@ publicada: true
 destacada: false
 fecha: '2026-11-22'
 ---
+
+## What you will see
+
+- The **Las Peñitas gorge**, a granite valley with palm trees in the centre of the island.
+- The **Las Peñitas arch**, the "secret window" hidden among the rocks at the top of the gorge.
+- The **Ajuy caves**, carved by the sea on the west coast, next to a black-sand beach.
+
+It is seven hours in a small group from the north of Fuerteventura. The morning is for the guided hike up the gorge, which is adapted to the group's fitness; the last stretch to the arch involves a little scrambling over rock. Then you drop down to Ajuy, on the wildest coast of the island, to walk the cliff path to the caves. Lunch is a sandwich, included.
+
+## How it works
+
+- Departure at **8:00** outside the Acua water park in Corralejo. For cruise passengers, pick-up at 9:15 at Puerto del Rosario port.
+- Duration: **7 hours**. Guide in English, Spanish or Dutch.
+- Bring closed shoes, a hat, sun cream, water and a backpack: they are not included.
+- Cancelled in official weather alerts or with fewer than 2 participants. The caves can close in winter during coastal alerts.
+- Free cancellation up to 24 hours before.
+
+## Who I recommend it for
+
+- Anyone who wants to walk the interior of Fuerteventura, which hardly anyone sees.
+- Anyone staying in Corralejo or the north without a car.
+- Cruise passengers calling at Puerto del Rosario who want something other than the dunes.
+
+## Who I don't recommend it for
+
+- Anyone with a fear of heights or poor balance: the final climb to the arch is over rock.
+- Anyone looking for a beach day: at Ajuy you walk, you do not usually swim.
+- Families with very small children.
