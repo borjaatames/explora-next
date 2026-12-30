@@ -100,27 +100,33 @@ Tras la compra recibes por email un código personal. Lo introduces en passport.
 
 Qué encontrarás dentro:
 
+- La charla del guía y audios narrados de los lugares imprescindibles de la ciudad y la región, en español e inglés.
+- Un mapa con todas las paradas y tu posición, con la ruta directa a Google Maps.
+- Un audio por cada lugar: sigues las indicaciones para llegar y, cuando estés allí, pulsas Escuchar. Se oye con auriculares o con el altavoz del móvil o del coche.
+- Un sello por cada lugar que visitas, con la fecha guardada.
+- Espacio para añadir tus fotos, escribir o dictar tus recuerdos y valorar cada sitio.
+- Tu progreso por niveles y el pasaporte completo para descargar en PDF.
+
 Ideal para quien recorre la ciudad a pie, en transporte público o en coche, en familia, en pareja o en solitario y prefiere explorar sin horarios ni grupos. Dentro del pasaporte tienes un vídeo tutorial de un minuto que explica todo paso a paso.
 
 Validez: 12 meses desde la compra. No incluye transporte, entradas ni conexión de datos.
 
 ## Día a día
 
-1. **The Aqueduct**
-1. **The House of Points**
-1. **The Cathedral**
-1. **The Alcázar**
-1. **The Jewish quarter**
-1. **The Vera Cruz**
-1. **The monastery of El Parral**
-1. **The Pradera de San Marcos**
-1. **The Royal Palace of La Granja**
-1. **The gardens and fountains of La Granja**
-1. **The Palace of Riofrío**
+1. **El Acueducto**
+1. **La Casa de los Picos**
+1. **La Catedral**
+1. **El Alcázar**
+1. **La judería**
+1. **La Vera Cruz**
+1. **El monasterio de El Parral**
+1. **La pradera de San Marcos**
+1. **El Palacio Real de La Granja**
+1. **Los jardines y las fuentes de La Granja**
+1. **El palacio de Riofrío**
 1. **Pedraza**
 1. **Sepúlveda**
-1. **The hermitage of San Frutos**
-
+1. **La ermita de San Frutos**
 ## Cómo funciona
 
 - Duración: **1 día**.

@@ -96,33 +96,40 @@ Tras la compra recibes por email un código personal. Lo introduces en passport.
 
 Qué encontrarás dentro:
 
+- La charla del guía y audios narrados de los lugares imprescindibles de la ciudad y la región, en español e inglés.
+- Un mapa con todas las paradas y tu posición, con la ruta directa a Google Maps.
+- Un audio por cada lugar: sigues las indicaciones para llegar y, cuando estés allí, pulsas Escuchar. Se oye con auriculares o con el altavoz del móvil o del coche.
+- Un sello por cada lugar que visitas, con la fecha guardada.
+- Espacio para añadir tus fotos, escribir o dictar tus recuerdos y valorar cada sitio.
+- Tu progreso por niveles y el pasaporte completo para descargar en PDF.
+
 Ideal para quien recorre la ciudad a pie, en transporte público o en coche, en familia, en pareja o en solitario y prefiere explorar sin horarios ni grupos. Dentro del pasaporte tienes un vídeo tutorial de un minuto que explica todo paso a paso.
 
 Validez: 12 meses desde la compra. No incluye transporte, entradas ni conexión de datos.
 
 ## Día a día
 
-1. **The Cathedral and the Giralda**
-1. **The Royal Alcázar**
-1. **The Archive of the Indies**
-1. **The Santa Cruz neighborhood**
-1. **The Casa de Pilatos**
-1. **The Hospital de los Venerables**
-1. **The Plaza de España**
-1. **María Luisa Park**
-1. **The old Tobacco Factory**
-1. **The Torre del Oro**
-1. **The Maestranza**
+1. **La Catedral y la Giralda**
+1. **El Real Alcázar**
+1. **El Archivo de Indias**
+1. **El barrio de Santa Cruz**
+1. **La Casa de Pilatos**
+1. **El hospital de los Venerables**
+1. **La Plaza de España**
+1. **El parque de María Luisa**
+1. **La antigua Fábrica de Tabacos**
+1. **La Torre del Oro**
+1. **La Maestranza**
 1. **Triana**
-1. **The Mushrooms**
-1. **The Palacio de las Dueñas**
+1. **Las Setas**
+1. **El palacio de las Dueñas**
 1. **La Macarena**
 1. **Itálica**
 1. **San Isidoro del Campo**
 1. **Carmona**
 1. **Écija**
 1. **Osuna**
-1. **The Cerro del Hierro**
+1. **El Cerro del Hierro**
 1. **Cazalla de la Sierra**
 1. **Constantina**
 

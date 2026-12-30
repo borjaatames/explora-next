@@ -96,47 +96,53 @@ Tras la compra recibes por email un código personal. Lo introduces en passport.
 
 Qué encontrarás dentro:
 
+- La charla del guía y audios narrados de los lugares imprescindibles de la ciudad y la región, en español e inglés.
+- Un mapa con todas las paradas y tu posición, con la ruta directa a Google Maps.
+- Un audio por cada lugar: sigues las indicaciones para llegar y, cuando estés allí, pulsas Escuchar. Se oye con auriculares o con el altavoz del móvil o del coche.
+- Un sello por cada lugar que visitas, con la fecha guardada.
+- Espacio para añadir tus fotos, escribir o dictar tus recuerdos y valorar cada sitio.
+- Tu progreso por niveles y el pasaporte completo para descargar en PDF.
+
 Ideal para quien viaja en coche de alquiler, en familia, en pareja o en solitario y prefiere explorar sin horarios ni grupos. Dentro del pasaporte tienes un vídeo tutorial de un minuto que explica todo paso a paso.
 
 Validez: 12 meses desde la compra. No incluye transporte, entradas ni conexión de datos.
 
 ## Día a día
 
-1. **Costa Adeje & Playa del Duque**
-1. **Los Cristianos & Las Américas**
+1. **Costa Adeje y la playa del Duque**
+1. **Los Cristianos y Las Américas**
 1. **Barranco del Infierno**
-1. **Los Calderones Canal**
-1. **Playa San Juan & Alcalá**
-1. **Guía de Isora Village**
-1. **Los Gigantes Cliffs**
-1. **Puerto de Santiago, La Arena Beach & Archipenque Viewpoint**
-1. **Santiago del Teide & Masca**
-1. **Punta de Teno & Buenavista del Norte**
-1. **Garachico & El Caletón**
-1. **Icod de los Vinos & the Dragon Tree**
-1. **Natural Rock Pools of the North**
-1. **La Orotava Old Town**
-1. **Humboldt Viewpoint**
-1. **Puerto de la Cruz & Lago Martiánez**
-1. **Guachinches & Tacoronte-Acentejo Wines**
-1. **La Matanza & La Victoria: Names of a Battle**
-1. **El Sauzal & Tacoronte Coast**
+1. **El canal de Los Calderones**
+1. **Playa San Juan y Alcalá**
+1. **El pueblo de Guía de Isora**
+1. **Los acantilados de Los Gigantes**
+1. **Puerto de Santiago, la playa de la Arena y el mirador de Archipenque**
+1. **Santiago del Teide y Masca**
+1. **Punta de Teno y Buenavista del Norte**
+1. **Garachico y El Caletón**
+1. **Icod de los Vinos y el Drago**
+1. **Los charcos naturales del norte**
+1. **El casco antiguo de La Orotava**
+1. **El mirador de Humboldt**
+1. **Puerto de la Cruz y el Lago Martiánez**
+1. **Los guachinches y los vinos de Tacoronte-Acentejo**
+1. **La Matanza y La Victoria: los nombres de una batalla**
+1. **El Sauzal y la costa de Tacoronte**
 1. **Santa Cruz de Tenerife**
 1. **San Cristóbal de La Laguna**
-1. **Cruz del Carmen & the Anaga Viewpoints**
-1. **Taganana & Benijo**
-1. **Las Teresitas Beach**
-1. **Bajamar, Punta del Hidalgo & Chinamada**
-1. **Candelaria & the Guanche Kings**
-1. **Güímar Pyramids & Badlands**
-1. **El Médano, Montaña Roja & La Tejita**
-1. **Vilaflor & the Pine Forests**
-1. **Abona High-Altitude Wines**
-1. **Roques de García & Llano de Ucanca**
-1. **Teide Cable Car & the Peak**
-1. **Tajinastes & Siete Cañadas Trail**
-1. **The Starry Sky**
-
+1. **Cruz del Carmen y los miradores de Anaga**
+1. **Taganana y Benijo**
+1. **La playa de Las Teresitas**
+1. **Bajamar, Punta del Hidalgo y Chinamada**
+1. **Candelaria y los menceyes guanches**
+1. **Las pirámides y el malpaís de Güímar**
+1. **El Médano, Montaña Roja y La Tejita**
+1. **Vilaflor y los pinares**
+1. **Los vinos de altura de Abona**
+1. **Los Roques de García y el Llano de Ucanca**
+1. **El teleférico y el pico del Teide**
+1. **Los tajinastes y el sendero de Siete Cañadas**
+1. **El cielo estrellado**
 ## Cómo funciona
 
 - Duración: **1 día**.

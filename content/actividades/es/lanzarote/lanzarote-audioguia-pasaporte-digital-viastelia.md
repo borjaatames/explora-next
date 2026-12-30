@@ -96,6 +96,13 @@ Tras la compra recibes por email un código personal. Lo introduces en passport.
 
 Qué encontrarás dentro:
 
+- La charla del guía y audios narrados de los lugares imprescindibles de la ciudad y la región, en español e inglés.
+- Un mapa con todas las paradas y tu posición, con la ruta directa a Google Maps.
+- Un audio por cada lugar: sigues las indicaciones para llegar y, cuando estés allí, pulsas Escuchar. Se oye con auriculares o con el altavoz del móvil o del coche.
+- Un sello por cada lugar que visitas, con la fecha guardada.
+- Espacio para añadir tus fotos, escribir o dictar tus recuerdos y valorar cada sitio.
+- Tu progreso por niveles y el pasaporte completo para descargar en PDF.
+
 Ideal para quien viaja en coche de alquiler, en familia, en pareja o en solitario y prefiere explorar sin horarios ni grupos. Dentro del pasaporte tienes un vídeo tutorial de un minuto que explica todo paso a paso.
 
 Validez: 12 meses desde la compra. No incluye transporte, entradas ni conexión de datos.
@@ -103,32 +110,31 @@ Validez: 12 meses desde la compra. No incluye transporte, entradas ni conexión 
 ## Día a día
 
 1. **Charco de San Ginés**
-1. **San Gabriel & San José Castles**
+1. **Los castillos de San Gabriel y San José**
 1. **Costa Teguise**
-1. **Teguise Old Town & Sunday Market**
-1. **César Manrique House in Tahíche**
-1. **Monument to the Farmer**
-1. **Cactus Garden & Cochineal**
-1. **Haría, Valley of a Thousand Palms**
+1. **La villa de Teguise y su mercadillo de los domingos**
+1. **La casa de César Manrique en Tahíche**
+1. **El Monumento al Campesino**
+1. **El Jardín de Cactus y la cochinilla**
+1. **Haría, el valle de las mil palmeras**
 1. **Jameos del Agua**
 1. **Cueva de los Verdes**
-1. **Arrieta & Punta Mujeres**
+1. **Arrieta y Punta Mujeres**
 1. **Mirador del Río**
-1. **Órzola & Caletón Blanco**
-1. **Famara & its Cliffs**
+1. **Órzola y el Caletón Blanco**
+1. **Famara y su risco**
 1. **La Graciosa**
-1. **Fire Mountains & Islote de Hilario**
-1. **Volcano Route**
-1. **Mancha Blanca & Our Lady of the Volcanoes**
-1. **El Golfo & Charco de los Clicos**
+1. **Las Montañas del Fuego y el Islote de Hilario**
+1. **La Ruta de los Volcanes**
+1. **Mancha Blanca y la Virgen de los Volcanes**
+1. **El Golfo y el Charco de los Clicos**
 1. **Los Hervideros**
-1. **Janubio Salt Flats**
-1. **La Geria Vineyards**
-1. **Uga & Yaiza, the White Villages**
-1. **Puerto del Carmen & Puerto Calero**
-1. **Playa Blanca & El Rubicón**
-1. **Papagayo Beaches**
-
+1. **Las salinas de Janubio**
+1. **Los viñedos de La Geria**
+1. **Uga y Yaiza, los pueblos blancos**
+1. **Puerto del Carmen y Puerto Calero**
+1. **Playa Blanca y El Rubicón**
+1. **Las playas de Papagayo**
 ## Cómo funciona
 
 - Duración: **1 día**.

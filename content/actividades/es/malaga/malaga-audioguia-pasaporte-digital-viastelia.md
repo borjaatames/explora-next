@@ -96,31 +96,38 @@ Tras la compra recibes por email un código personal. Lo introduces en passport.
 
 Qué encontrarás dentro:
 
+- La charla del guía y audios narrados de los lugares imprescindibles de la ciudad y la región, en español e inglés.
+- Un mapa con todas las paradas y tu posición, con la ruta directa a Google Maps.
+- Un audio por cada lugar: sigues las indicaciones para llegar y, cuando estés allí, pulsas Escuchar. Se oye con auriculares o con el altavoz del móvil o del coche.
+- Un sello por cada lugar que visitas, con la fecha guardada.
+- Espacio para añadir tus fotos, escribir o dictar tus recuerdos y valorar cada sitio.
+- Tu progreso por niveles y el pasaporte completo para descargar en PDF.
+
 Ideal para quien recorre la ciudad a pie, en transporte público o en coche, en familia, en pareja o en solitario y prefiere explorar sin horarios ni grupos. Dentro del pasaporte tienes un vídeo tutorial de un minuto que explica todo paso a paso.
 
 Validez: 12 meses desde la compra. No incluye transporte, entradas ni conexión de datos.
 
 ## Día a día
 
-1. **The Cathedral**
-1. **The Picasso Museum**
-1. **The Atarazanas Market**
-1. **The Roman theater**
-1. **The Alcazaba**
-1. **Gibralfaro castle**
-1. **Muelle Uno and the Centre Pompidou**
+1. **La Catedral**
+1. **El Museo Picasso**
+1. **El mercado de Atarazanas**
+1. **El teatro romano**
+1. **La Alcazaba**
+1. **El castillo de Gibralfaro**
+1. **Muelle Uno y el Centre Pompidou**
 1. **Soho**
 1. **La Malagueta**
-1. **The Caminito del Rey**
-1. **The dolmens of Antequera**
+1. **El Caminito del Rey**
+1. **Los dólmenes de Antequera**
 1. **El Torcal**
-1. **The New Bridge**
-1. **The Ronda bullring**
-1. **Marbella old town**
+1. **El Puente Nuevo de Ronda**
+1. **La plaza de toros de Ronda**
+1. **El casco antiguo de Marbella**
 1. **Puerto Banús**
 1. **Mijas**
-1. **The Balcony of Europe**
-1. **The Nerja Cave**
+1. **El Balcón de Europa**
+1. **La cueva de Nerja**
 1. **Frigiliana**
 
 ## Cómo funciona

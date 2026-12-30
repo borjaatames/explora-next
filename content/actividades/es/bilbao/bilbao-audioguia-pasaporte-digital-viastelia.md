@@ -96,28 +96,34 @@ Tras la compra recibes por email un código personal. Lo introduces en passport.
 
 Qué encontrarás dentro:
 
+- La charla del guía y audios narrados de los lugares imprescindibles de la ciudad y la región, en español e inglés.
+- Un mapa con todas las paradas y tu posición, con la ruta directa a Google Maps.
+- Un audio por cada lugar: sigues las indicaciones para llegar y, cuando estés allí, pulsas Escuchar. Se oye con auriculares o con el altavoz del móvil o del coche.
+- Un sello por cada lugar que visitas, con la fecha guardada.
+- Espacio para añadir tus fotos, escribir o dictar tus recuerdos y valorar cada sitio.
+- Tu progreso por niveles y el pasaporte completo para descargar en PDF.
+
 Ideal para quien recorre la ciudad a pie, en transporte público o en coche, en familia, en pareja o en solitario y prefiere explorar sin horarios ni grupos. Dentro del pasaporte tienes un vídeo tutorial de un minuto que explica todo paso a paso.
 
 Validez: 12 meses desde la compra. No incluye transporte, entradas ni conexión de datos.
 
 ## Día a día
 
-1. **The Guggenheim Museum**
-1. **The Fine Arts Museum**
+1. **El Museo Guggenheim**
+1. **El Museo de Bellas Artes**
 1. **Zubizuri**
-1. **The Seven Streets**
-1. **The Plaza Nueva**
-1. **The Ribera Market**
-1. **The Artxanda funicular**
-1. **The Basilica of Begoña**
-1. **The Hanging Bridge**
-1. **The Old Port of Getxo**
+1. **Las Siete Calles**
+1. **La Plaza Nueva**
+1. **El mercado de la Ribera**
+1. **El funicular de Artxanda**
+1. **La basílica de Begoña**
+1. **El Puente Colgante**
+1. **El Puerto Viejo de Getxo**
 1. **San Juan de Gaztelugatxe**
 1. **Bermeo**
 1. **Mundaka**
-1. **The Assembly House and the tree of Gernika**
-1. **The Peace Museum**
-
+1. **La Casa de Juntas y el árbol de Gernika**
+1. **El Museo de la Paz**
 ## Cómo funciona
 
 - Duración: **1 día**.

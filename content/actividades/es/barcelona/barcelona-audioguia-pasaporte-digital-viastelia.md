@@ -96,36 +96,42 @@ Tras la compra recibes por email un código personal. Lo introduces en passport.
 
 Qué encontrarás dentro:
 
+- La charla del guía y audios narrados de los lugares imprescindibles de la ciudad y la región, en español e inglés.
+- Un mapa con todas las paradas y tu posición, con la ruta directa a Google Maps.
+- Un audio por cada lugar: sigues las indicaciones para llegar y, cuando estés allí, pulsas Escuchar. Se oye con auriculares o con el altavoz del móvil o del coche.
+- Un sello por cada lugar que visitas, con la fecha guardada.
+- Espacio para añadir tus fotos, escribir o dictar tus recuerdos y valorar cada sitio.
+- Tu progreso por niveles y el pasaporte completo para descargar en PDF.
+
 Ideal para quien recorre la ciudad a pie, en transporte público o en coche, en familia, en pareja o en solitario y prefiere explorar sin horarios ni grupos. Dentro del pasaporte tienes un vídeo tutorial de un minuto que explica todo paso a paso.
 
 Validez: 12 meses desde la compra. No incluye transporte, entradas ni conexión de datos.
 
 ## Día a día
 
-1. **The Sagrada Família**
-1. **The Passeig de Gràcia: Casa Batlló and La Pedrera**
-1. **The Sant Pau Hospital**
+1. **La Sagrada Familia**
+1. **El paseo de Gràcia: Casa Batlló y La Pedrera**
+1. **El hospital de Sant Pau**
 1. **Park Güell**
-1. **Gràcia and its squares**
-1. **The Bunkers del Carmel**
-1. **The Rambla and the Boqueria**
-1. **The Gothic Quarter and the Cathedral**
-1. **The Born and Santa Maria del Mar**
-1. **The Palau de la Música**
+1. **Gràcia y sus plazas**
+1. **Los búnkeres del Carmel**
+1. **La Rambla y la Boquería**
+1. **El Barrio Gótico y la Catedral**
+1. **El Born y Santa Maria del Mar**
+1. **El Palau de la Música**
 1. **Montjuïc**
-1. **The Barceloneta and the port**
-1. **The beaches and the Port Olímpic**
+1. **La Barceloneta y el puerto**
+1. **Las playas y el Port Olímpic**
 1. **Tibidabo**
-1. **Collserola and the Carretera de les Aigües**
-1. **The monastery and La Moreneta**
-1. **The trails and the Holy Cave**
+1. **Collserola y la Carretera de les Aigües**
+1. **El monasterio de Montserrat y la Moreneta**
+1. **Los senderos y la Santa Cova**
 1. **Sitges**
-1. **The Garraf**
-1. **The Maresme**
-1. **The Colònia Güell**
-1. **The Penedès and cava**
-1. **The Montseny**
-
+1. **El Garraf**
+1. **El Maresme**
+1. **La Colonia Güell**
+1. **El Penedès y el cava**
+1. **El Montseny**
 ## Cómo funciona
 
 - Duración: **1 día**.

@@ -96,37 +96,43 @@ Tras la compra recibes por email un código personal. Lo introduces en passport.
 
 Qué encontrarás dentro:
 
+- La charla del guía y audios narrados de los lugares imprescindibles de la ciudad y la región, en español e inglés.
+- Un mapa con todas las paradas y tu posición, con la ruta directa a Google Maps.
+- Un audio por cada lugar: sigues las indicaciones para llegar y, cuando estés allí, pulsas Escuchar. Se oye con auriculares o con el altavoz del móvil o del coche.
+- Un sello por cada lugar que visitas, con la fecha guardada.
+- Espacio para añadir tus fotos, escribir o dictar tus recuerdos y valorar cada sitio.
+- Tu progreso por niveles y el pasaporte completo para descargar en PDF.
+
 Ideal para quien viaja en coche de alquiler, en familia, en pareja o en solitario y prefiere explorar sin horarios ni grupos. Dentro del pasaporte tienes un vídeo tutorial de un minuto que explica todo paso a paso.
 
 Validez: 12 meses desde la compra. No incluye transporte, entradas ni conexión de datos.
 
 ## Día a día
 
-1. **Puerto del Rosario: City of Sculptures & Unamuno**
+1. **Puerto del Rosario: ciudad de las esculturas y Unamuno**
 1. **Caleta de Fuste**
-1. **El Carmen Salt Flats**
-1. **Corralejo Dunes**
+1. **Las salinas del Carmen**
+1. **Las dunas de Corralejo**
 1. **Corralejo**
-1. **Lobos Island**
-1. **El Cotillo & its Lagoons**
-1. **Lajares & Calderón Hondo**
+1. **La isla de Lobos**
+1. **El Cotillo y sus lagunas**
+1. **Lajares y el Calderón Hondo**
 1. **Majanicho**
-1. **La Oliva & Casa de los Coroneles**
-1. **Tindaya, the Sacred Mountain**
-1. **Tefía & Life in the Old Days**
+1. **La Oliva y la Casa de los Coroneles**
+1. **Tindaya, la montaña sagrada**
+1. **Tefía y la vida de antes**
 1. **Betancuria**
-1. **Guise & Ayose and Morro Velosa Viewpoints**
-1. **Vega de Río Palmas & Our Lady of La Peña**
-1. **Antigua & Majorero Cheese**
-1. **Ajuy & its Caves**
+1. **Los miradores de Guise y Ayose y de Morro Velosa**
+1. **Vega de Río Palmas y la Virgen de la Peña**
+1. **Antigua y el queso majorero**
+1. **Ajuy y sus cuevas**
 1. **El Puertito de los Molinos**
-1. **Gran Tarajal & Las Playitas**
-1. **La Entallada Lighthouse**
+1. **Gran Tarajal y Las Playitas**
+1. **El faro de la Entallada**
 1. **Costa Calma**
-1. **Sotavento & its Lagoon**
-1. **Morro Jable & Jandía Lighthouse**
-1. **Villa Winter: History & Legend**
-
+1. **Sotavento y su laguna**
+1. **Morro Jable y el faro de Jandía**
+1. **Villa Winter: historia y leyenda**
 ## Cómo funciona
 
 - Duración: **1 día**.

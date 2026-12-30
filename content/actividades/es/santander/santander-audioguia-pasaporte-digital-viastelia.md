@@ -96,23 +96,30 @@ Tras la compra recibes por email un código personal. Lo introduces en passport.
 
 Qué encontrarás dentro:
 
+- La charla del guía y audios narrados de los lugares imprescindibles de la ciudad y la región, en español e inglés.
+- Un mapa con todas las paradas y tu posición, con la ruta directa a Google Maps.
+- Un audio por cada lugar: sigues las indicaciones para llegar y, cuando estés allí, pulsas Escuchar. Se oye con auriculares o con el altavoz del móvil o del coche.
+- Un sello por cada lugar que visitas, con la fecha guardada.
+- Espacio para añadir tus fotos, escribir o dictar tus recuerdos y valorar cada sitio.
+- Tu progreso por niveles y el pasaporte completo para descargar en PDF.
+
 Ideal para quien recorre la ciudad a pie, en transporte público o en coche, en familia, en pareja o en solitario y prefiere explorar sin horarios ni grupos. Dentro del pasaporte tienes un vídeo tutorial de un minuto que explica todo paso a paso.
 
 Validez: 12 meses desde la compra. No incluye transporte, entradas ni conexión de datos.
 
 ## Día a día
 
-1. **The Magdalena Palace**
+1. **El palacio de la Magdalena**
 1. **El Sardinero**
-1. **The Cathedral**
-1. **The Centro Botín**
-1. **The Esperanza Market**
+1. **La Catedral**
+1. **El Centro Botín**
+1. **El mercado de la Esperanza**
 1. **Santillana del Mar**
-1. **The Altamira Museum**
+1. **El Museo de Altamira**
 1. **Comillas**
-1. **Cabárceno Park**
-1. **The cave of El Castillo**
-1. **The Fuente Dé cable car**
+1. **El parque de Cabárceno**
+1. **La cueva de El Castillo**
+1. **El teleférico de Fuente Dé**
 1. **Potes**
 1. **Santo Toribio de Liébana**
 1. **Santoña**

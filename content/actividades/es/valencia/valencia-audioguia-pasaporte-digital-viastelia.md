@@ -96,34 +96,40 @@ Tras la compra recibes por email un código personal. Lo introduces en passport.
 
 Qué encontrarás dentro:
 
+- La charla del guía y audios narrados de los lugares imprescindibles de la ciudad y la región, en español e inglés.
+- Un mapa con todas las paradas y tu posición, con la ruta directa a Google Maps.
+- Un audio por cada lugar: sigues las indicaciones para llegar y, cuando estés allí, pulsas Escuchar. Se oye con auriculares o con el altavoz del móvil o del coche.
+- Un sello por cada lugar que visitas, con la fecha guardada.
+- Espacio para añadir tus fotos, escribir o dictar tus recuerdos y valorar cada sitio.
+- Tu progreso por niveles y el pasaporte completo para descargar en PDF.
+
 Ideal para quien recorre la ciudad a pie, en transporte público o en coche, en familia, en pareja o en solitario y prefiere explorar sin horarios ni grupos. Dentro del pasaporte tienes un vídeo tutorial de un minuto que explica todo paso a paso.
 
 Validez: 12 meses desde la compra. No incluye transporte, entradas ni conexión de datos.
 
 ## Día a día
 
-1. **The Cathedral and the Miguelete**
-1. **The Silk Exchange**
-1. **The Central Market**
-1. **The Serranos Towers**
-1. **The El Carmen neighborhood**
-1. **The Quart Towers**
-1. **The Turia Garden**
-1. **The City of Arts and Sciences**
-1. **The Oceanogràfic**
+1. **La Catedral y el Miguelete**
+1. **La Lonja de la Seda**
+1. **El Mercado Central**
+1. **Las torres de Serranos**
+1. **El barrio del Carmen**
+1. **Las torres de Quart**
+1. **El jardín del Turia**
+1. **La Ciudad de las Artes y las Ciencias**
+1. **El Oceanogràfic**
 1. **Malvarrosa**
 1. **El Cabanyal**
 1. **La Marina**
 1. **El Palmar**
-1. **The Devesa del Saler**
-1. **The castle of Sagunto**
-1. **The Roman theater of Sagunto**
+1. **La Devesa del Saler**
+1. **El castillo de Sagunto**
+1. **El teatro romano de Sagunto**
 1. **Xàtiva**
 1. **Requena**
 1. **Chulilla**
-1. **The Ducal Palace of Gandia**
-1. **The castle of Cullera**
-
+1. **El Palacio Ducal de Gandia**
+1. **El castillo de Cullera**
 ## Cómo funciona
 
 - Duración: **1 día**.

@@ -96,39 +96,45 @@ Tras la compra recibes por email un código personal. Lo introduces en passport.
 
 Qué encontrarás dentro:
 
+- La charla del guía y audios narrados de los lugares imprescindibles de la ciudad y la región, en español e inglés.
+- Un mapa con todas las paradas y tu posición, con la ruta directa a Google Maps.
+- Un audio por cada lugar: sigues las indicaciones para llegar y, cuando estés allí, pulsas Escuchar. Se oye con auriculares o con el altavoz del móvil o del coche.
+- Un sello por cada lugar que visitas, con la fecha guardada.
+- Espacio para añadir tus fotos, escribir o dictar tus recuerdos y valorar cada sitio.
+- Tu progreso por niveles y el pasaporte completo para descargar en PDF.
+
 Ideal para quien recorre la ciudad a pie, en metro o en coche, en familia, en pareja o en solitario y prefiere explorar sin horarios ni grupos. Dentro del pasaporte tienes un vídeo tutorial de un minuto que explica todo paso a paso.
 
 Validez: 12 meses desde la compra. No incluye transporte, entradas ni conexión de datos.
 
 ## Día a día
 
-1. **Sol and Kilometer Zero**
-1. **The Plaza Mayor**
-1. **The Royal Palace and the Almudena**
-1. **The Plaza de la Villa and the San Miguel Market**
-1. **The Paseo del Prado and the Prado Museum**
-1. **The Reina Sofía and the Thyssen**
-1. **The Retiro**
-1. **Cibeles and the Puerta de Alcalá**
-1. **The Gran Vía**
-1. **The Barrio de las Letras**
-1. **La Latina and the Rastro**
-1. **Malasaña and Chueca**
+1. **Sol y el kilómetro cero**
+1. **La Plaza Mayor**
+1. **El Palacio Real y la Almudena**
+1. **La plaza de la Villa y el mercado de San Miguel**
+1. **El paseo del Prado y el Museo del Prado**
+1. **El Reina Sofía y el Thyssen**
+1. **El Retiro**
+1. **Cibeles y la Puerta de Alcalá**
+1. **La Gran Vía**
+1. **El Barrio de las Letras**
+1. **La Latina y el Rastro**
+1. **Malasaña y Chueca**
 1. **Lavapiés**
-1. **The Temple of Debod and the Parque del Oeste**
-1. **Madrid Río and the Casa de Campo**
-1. **Las Vistillas and the viewpoints**
-1. **The Monastery of El Escorial**
-1. **The Valley of Cuelgamuros**
-1. **The palace and gardens of Aranjuez**
-1. **Chinchón and its square**
-1. **The University and the Calle Mayor**
-1. **Cervantes in Alcalá**
-1. **Navacerrada and Cercedilla**
-1. **Manzanares el Real and La Pedriza**
-1. **Rascafría and El Paular**
-1. **Buitrago, Patones and the Montejo beech forest**
-
+1. **El templo de Debod y el parque del Oeste**
+1. **Madrid Río y la Casa de Campo**
+1. **Las Vistillas y los miradores**
+1. **El monasterio de El Escorial**
+1. **El valle de Cuelgamuros**
+1. **El palacio y los jardines de Aranjuez**
+1. **Chinchón y su plaza**
+1. **La Universidad y la calle Mayor de Alcalá**
+1. **Cervantes en Alcalá**
+1. **Navacerrada y Cercedilla**
+1. **Manzanares el Real y La Pedriza**
+1. **Rascafría y El Paular**
+1. **Buitrago, Patones y el hayedo de Montejo**
 ## Cómo funciona
 
 - Duración: **1 día**.

@@ -96,32 +96,39 @@ Tras la compra recibes por email un código personal. Lo introduces en passport.
 
 Qué encontrarás dentro:
 
+- La charla del guía y audios narrados de los lugares imprescindibles de la ciudad y la región, en español e inglés.
+- Un mapa con todas las paradas y tu posición, con la ruta directa a Google Maps.
+- Un audio por cada lugar: sigues las indicaciones para llegar y, cuando estés allí, pulsas Escuchar. Se oye con auriculares o con el altavoz del móvil o del coche.
+- Un sello por cada lugar que visitas, con la fecha guardada.
+- Espacio para añadir tus fotos, escribir o dictar tus recuerdos y valorar cada sitio.
+- Tu progreso por niveles y el pasaporte completo para descargar en PDF.
+
 Ideal para quien recorre la ciudad a pie, en transporte público o en coche, en familia, en pareja o en solitario y prefiere explorar sin horarios ni grupos. Dentro del pasaporte tienes un vídeo tutorial de un minuto que explica todo paso a paso.
 
 Validez: 12 meses desde la compra. No incluye transporte, entradas ni conexión de datos.
 
 ## Día a día
 
-1. **The Nasrid Palaces**
-1. **The Alcazaba**
-1. **The Generalife**
-1. **The San Nicolás viewpoint**
-1. **The Carrera del Darro and the Paseo de los Tristes**
-1. **The Sacromonte and its caves**
-1. **The Cathedral and the Royal Chapel**
-1. **The Alcaicería and Bib-Rambla**
-1. **The Realejo**
-1. **Pradollano and the ski resort**
-1. **The Veleta and the high mountains**
-1. **The Poqueira Gorge**
+1. **Los Palacios Nazaríes**
+1. **La Alcazaba**
+1. **El Generalife**
+1. **El mirador de San Nicolás**
+1. **La Carrera del Darro y el Paseo de los Tristes**
+1. **El Sacromonte y sus cuevas**
+1. **La Catedral y la Capilla Real**
+1. **La Alcaicería y Bib-Rambla**
+1. **El Realejo**
+1. **Pradollano y la estación de esquí**
+1. **El Veleta y la alta montaña**
+1. **El barranco de Poqueira**
 1. **Trevélez**
-1. **Lanjarón and Órgiva**
+1. **Lanjarón y Órgiva**
 1. **Almuñécar**
 1. **Salobreña**
 1. **La Herradura**
-1. **Guadix and its caves**
+1. **Guadix y sus cuevas**
 1. **La Calahorra**
-1. **The Gorafe desert**
+1. **El desierto de Gorafe**
 1. **Montefrío**
 1. **Alhama de Granada**
 1. **Los Cahorros de Monachil**

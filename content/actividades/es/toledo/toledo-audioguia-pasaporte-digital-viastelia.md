@@ -96,25 +96,32 @@ Tras la compra recibes por email un código personal. Lo introduces en passport.
 
 Qué encontrarás dentro:
 
+- La charla del guía y audios narrados de los lugares imprescindibles de la ciudad y la región, en español e inglés.
+- Un mapa con todas las paradas y tu posición, con la ruta directa a Google Maps.
+- Un audio por cada lugar: sigues las indicaciones para llegar y, cuando estés allí, pulsas Escuchar. Se oye con auriculares o con el altavoz del móvil o del coche.
+- Un sello por cada lugar que visitas, con la fecha guardada.
+- Espacio para añadir tus fotos, escribir o dictar tus recuerdos y valorar cada sitio.
+- Tu progreso por niveles y el pasaporte completo para descargar en PDF.
+
 Ideal para quien recorre la ciudad a pie, en transporte público o en coche, en familia, en pareja o en solitario y prefiere explorar sin horarios ni grupos. Dentro del pasaporte tienes un vídeo tutorial de un minuto que explica todo paso a paso.
 
 Validez: 12 meses desde la compra. No incluye transporte, entradas ni conexión de datos.
 
 ## Día a día
 
-1. **The Primate Cathedral**
-1. **The Plaza de Zocodover**
-1. **The Alcázar**
+1. **La Catedral Primada**
+1. **La plaza de Zocodover**
+1. **El Alcázar**
 1. **Santa María la Blanca**
-1. **The Synagogue of El Tránsito**
+1. **La sinagoga del Tránsito**
 1. **San Juan de los Reyes**
-1. **Santo Tomé and the Burial of the Count of Orgaz**
-1. **The El Greco Museum**
-1. **The Tavera Hospital**
-1. **The Bisagra Gate**
-1. **The San Martín Bridge**
-1. **The Mirador del Valle**
-1. **The windmills of Consuegra**
+1. **Santo Tomé y El entierro del señor de Orgaz**
+1. **El Museo del Greco**
+1. **El hospital de Tavera**
+1. **La puerta de Bisagra**
+1. **El puente de San Martín**
+1. **El mirador del Valle**
+1. **Los molinos de Consuegra**
 1. **Tembleque**
 1. **Talavera de la Reina**
 1. **Oropesa**

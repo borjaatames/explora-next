@@ -102,6 +102,13 @@ After booking you receive a personal code by email. Enter it at passport.viastel
 
 What's inside:
 
+- The guide's talk and narrated audios of the essential places in the city and the region, in Spanish and English.
+- A map with every stop and your position, with a direct route in Google Maps.
+- One audio per place: follow the directions and, once there, tap Listen. It plays through headphones or the phone or car speaker.
+- A stamp for each place you visit, with the date saved.
+- Room to add your photos, write or dictate your memories and rate each place.
+- Your progress by levels and the complete passport to download as a PDF.
+
 Ideal for travellers on foot, by public transport or by car, families, couples or solo travellers who prefer to explore without schedules or groups. Inside the passport there is a one-minute video tutorial that explains everything step by step.
 
 Validity: 12 months from purchase. Transport, entrance tickets, boat trips and mobile data are not included.

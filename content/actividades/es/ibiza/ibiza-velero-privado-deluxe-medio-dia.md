@@ -106,13 +106,12 @@ Sale del club Tropicana Eivissa, en Cala Jondal (Sant Josep).
 
 ## Día a día
 
-1. **The trip begins at Cala Jondal**
-1. **Sailing along the coastline**
-1. **Secret cove**
-1. **Sailing towards the west**
-1. **Porroig bay visit**
-1. **Sailing back to Jondal**
-
+1. **Salida desde Cala Jondal**
+1. **Navegación junto a la costa**
+1. **Cala escondida**
+1. **Navegación hacia el oeste**
+1. **Bahía de Porroig**
+1. **Regreso a Cala Jondal**
 ## Cómo funciona
 
 - Duración: **3 horas y 30 minutos**.
