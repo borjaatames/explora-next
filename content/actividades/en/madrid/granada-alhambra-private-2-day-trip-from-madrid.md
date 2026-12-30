@@ -103,37 +103,24 @@ preciosGrupo:
 
 ## The itinerary
 
-Private Luxury Tour to Granada (2 Days from Madrid): Discover the Alhambra and the Andalusian Charm at your own pace
+Granada is more than four hours from Madrid by road, too far to go and return in a day with the Alhambra in between. This private trip spreads it over two days with a night in the city: one day for the centre and the Albaicín, and the next morning, rested, for the Alhambra.
 
-Experience the magic of Granada with an exclusive 2-day private tour from Madrid by luxury car. Explore the majestic Alhambra, get lost in the picturesque Albaicín and enjoy an unforgettable night in a city rich in history and culture.
-
-Your experience includes:
-
-* Preferred entrances to the Alhambra, Nasrid Palaces and Generalife.
-
-* Access to the historic Royal Chapel.
-
-* High-end accommodation with breakfast included.
-
-Without the limitations of a group, enjoy every corner of Granada at your own pace, accompanied by an expert guide who will reveal its secrets. Relax and live a personalized and carefree adventure.
-
-Important: To guarantee your tickets to the Alhambra, book at least 1 month in advance.
-
-Your luxury getaway to Granada awaits! Book your private tour now.
+You travel in a Mercedes V-Class people carrier with a driver, with pickup and return to your hotel in Madrid. Tickets for the **Alhambra**, the **Nasrid Palaces** and the **Generalife** are included, as are entry to the **Royal Chapel**, one night in a hotel in a 16th-century building in the lower Albaicín, and breakfast. Lunches and dinners are at your own expense. As Alhambra tickets are issued by name and sell out, you need to book well in advance.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-2. ****
-2. ****
-2. ****
+1. **Day 1 · Albaicín and historic centre.** A walk through the Albaicín to the San Nicolás viewpoint, the Royal Chapel, the Cathedral, the Alcaicería and the Corral del Carbón. Night at the Hotel Casa del Capitel Nazarí.
+2. **Day 2 · Alhambra and Generalife.** After breakfast, a visit to the Alcazaba, the Nasrid Palaces and the Generalife gardens, and the return to Madrid.
+
+## Who I recommend it for
+
+- Anyone who wants to see the Alhambra from Madrid without dealing with tickets, trains or hotels.
+- Families or small groups who value comfort and door-to-door travel.
+
+## Who I don't recommend it for
+
+- Anyone watching the budget: by train and independently it costs a fraction of the price.
+- Anyone who wants more time in Granada: here it is little more than one full day.
 
 ## How it works
 

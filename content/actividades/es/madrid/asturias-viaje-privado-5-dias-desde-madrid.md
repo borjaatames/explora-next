@@ -97,67 +97,27 @@ preciosGrupo:
 
 ## El recorrido
 
-Descubre el paraíso de Asturias de una manera única y exclusiva. Si buscas una experiencia inolvidable en uno de los rincones más bellos de España, te invitamos a explorar Asturias de forma privada y tranquila.
+Cinco días y cuatro noches por Asturias saliendo de Madrid en transporte privado, con un itinerario cerrado que reparte la región en cuatro bases: Oviedo, los Picos de Europa, Gijón y la costa. No hay que conducir, reservar hoteles ni buscar dónde comer: desayunos, almuerzos y cenas están incluidos.
 
-Sumérjase en la belleza natural de Asturias. Disfrute de un viaje sin las prisas de los itinerarios turísticos convencionales.
-
-En Asturias te esperan paisajes impresionantes: montañas verdes, playas de ensueño, pintorescos pueblos de pescadores y una cultura rica y auténtica. Conoce Asturias a tu ritmo, sin aglomeraciones ni estrés.
-
-Nuestros guías lo llevarán a los lugares más fascinantes, le mostrarán la gastronomía asturiana y lo conectarán con la auténtica vida local. Experimente la tranquilidad de una gran experiencia, sienta el encanto en medio de la naturaleza.
-
-Venga a descubrir Asturias de una manera que pocos tienen la oportunidad de experimentar. Escápate del ajetreo y encuentra la paz en la belleza de Asturias. Vive una aventura inolvidable en Asturias.
+Es un viaje de ritmo pausado, con una zona por día. Empieza por el prerrománico y el casco antiguo de **Oviedo**, sube a **Covadonga** y sus lagos, baja a **Gijón** y recorre la costa oriental y occidental por **Lastres** y **Cudillero**. Los hoteles previstos son de categoría media-alta en cada parada, o similares según disponibilidad. No se incluyen entradas a lugares que no figuren en el recorrido.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-2. ****
-2. ****
-2. ****
-2. ****
-2. ****
-2. ****
-2. ****
-2. ****
-2. ****
-3. ****
-3. ****
-3. ****
-3. ****
-3. ****
-3. ****
-3. ****
-3. ****
-3. ****
-3. ****
-3. ****
-3. ****
-4. ****
-4. ****
-4. ****
-4. ****
-4. ****
-4. ****
-4. ****
-4. ****
-4. ****
-4. ****
-4. ****
-5. ****
-5. ****
-5. ****
-5. ****
+1. **Día 1 · Oviedo.** Santa María del Naranco y San Miguel de Lillo, la Catedral, el Museo de Bellas Artes, el Campo de San Francisco, el teatro Campoamor y El Fontán. Comida de camino, en la provincia de León. Noche en Oviedo.
+2. **Día 2 · Cangas de Onís y Covadonga.** El puente medieval sobre el Sella, la Santa Cueva y los lagos Enol y Ercina, en los Picos de Europa. Noche en la zona de Cangas de Onís.
+3. **Día 3 · Gijón.** La Universidad Laboral, el cerro de Santa Catalina, la playa de San Lorenzo, el Museo del Pueblo de Asturias y el barrio de Cimadevilla, con tapas por la tarde. Noche en Gijón.
+4. **Día 4 · Lastres, Colunga y Cudillero.** El mirador de San Roque y el faro de Lastres, el Museo Jurásico (MUJA), el mirador del Fito y, ya en la costa occidental, Cudillero. Noche en la zona.
+5. **Día 5 · Cudillero y regreso.** Mañana en el pueblo y vuelta a Madrid.
+
+## A quién se lo recomiendo
+
+- A quien quiere conocer Asturias con todo resuelto y sin coger el coche.
+- A parejas o familias que prefieren un viaje privado a un circuito en autobús.
+
+## A quién no se lo recomiendo
+
+- A quien le gusta improvisar: el itinerario y las comidas vienen marcados.
+- A quien busca montaña a pie: se ven los Lagos de Covadonga, pero no hay rutas de senderismo.
 
 ## Cómo funciona
 

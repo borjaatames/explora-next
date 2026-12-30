@@ -95,67 +95,27 @@ preciosGrupo:
 
 ## The itinerary
 
-Discover the paradise of Asturias in a unique and exclusive way. If you are looking for an unforgettable experience in one of the most beautiful corners of Spain, we invite you to explore Asturias in a private and quiet way.
+Five days and four nights in Asturias from Madrid by private transport, with a set itinerary that divides the region into four bases: Oviedo, the Picos de Europa, Gijón and the coast. No driving, no booking hotels and no hunting for somewhere to eat: breakfasts, lunches and dinners are included.
 
-Immerse yourself in the natural beauty of Asturias. Enjoy a trip without the rush of conventional tourist itineraries.
-
-In Asturias, impressive landscapes await you: green mountains, dream beaches, picturesque fishing villages and a rich and authentic culture. Get to know Asturias at your own pace, without crowds or stress.
-
-Our guides will take you to the most fascinating places, show you Asturian gastronomy, and connect you with authentic local life. Experience the tranquility of a great experience, feel the charm in the middle of nature.
-
-Come and discover Asturias in a way that few have the opportunity to experience. Escape the hustle and bustle and find peace in the beauty of Asturias. Live an unforgettable adventure in Asturias.
+It is an unhurried trip, with one area per day. It begins with the pre-Romanesque churches and old town of **Oviedo**, goes up to **Covadonga** and its lakes, down to **Gijón**, and along the eastern and western coast through **Lastres** and **Cudillero**. The planned hotels are mid-to-upper range at each stop, or similar depending on availability. Admissions to places not listed in the itinerary are not included.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-2. ****
-2. ****
-2. ****
-2. ****
-2. ****
-2. ****
-2. ****
-2. ****
-2. ****
-3. ****
-3. ****
-3. ****
-3. ****
-3. ****
-3. ****
-3. ****
-3. ****
-3. ****
-3. ****
-3. ****
-3. ****
-4. ****
-4. ****
-4. ****
-4. ****
-4. ****
-4. ****
-4. ****
-4. ****
-4. ****
-4. ****
-4. ****
-5. ****
-5. ****
-5. ****
-5. ****
+1. **Day 1 · Oviedo.** Santa María del Naranco and San Miguel de Lillo, the Cathedral, the Fine Arts Museum, the Campo de San Francisco park, the Campoamor theatre and El Fontán. Lunch on the way, in the province of León. Night in Oviedo.
+2. **Day 2 · Cangas de Onís and Covadonga.** The medieval bridge over the Sella, the Holy Cave and lakes Enol and Ercina, in the Picos de Europa. Night in the Cangas de Onís area.
+3. **Day 3 · Gijón.** The Universidad Laboral, the Santa Catalina headland, San Lorenzo beach, the Museum of the Asturian People and the Cimadevilla quarter, with tapas in the evening. Night in Gijón.
+4. **Day 4 · Lastres, Colunga and Cudillero.** The San Roque viewpoint and Lastres lighthouse, the Jurassic Museum (MUJA), the Fito viewpoint and, on the western coast, Cudillero. Night in the area.
+5. **Day 5 · Cudillero and return.** A morning in the village and the drive back to Madrid.
+
+## Who I recommend it for
+
+- Anyone who wants to get to know Asturias with everything arranged and no driving.
+- Couples or families who prefer a private trip to a coach tour.
+
+## Who I don't recommend it for
+
+- Anyone who likes to improvise: the itinerary and meals are fixed.
+- Anyone looking for mountain walking: you see the Lakes of Covadonga, but there are no hikes.
 
 ## How it works
 

@@ -103,29 +103,24 @@ preciosGrupo:
 
 ## El recorrido
 
-¡Vive la magia de Granada en 2 días en un coche de lujo! Explore la majestuosa Alhambra, pasee por el encantador Albaicín y disfrute de una noche inolvidable en una ciudad llena de historia y cultura. ¡Reserva ahora!
+Granada queda a más de cuatro horas de Madrid por carretera, demasiado para ir y volver en el día con la Alhambra en medio. Este viaje privado lo reparte en dos jornadas con noche en la ciudad: un día para el centro y el Albaicín, y la mañana siguiente, descansados, para la Alhambra.
 
-Incluye: entradas a la Alhambra y a los Palacios Nazaríes del Generalife, Capilla Real, hotel y desayuno.
-
-Sin prisas ni aglomeraciones, podrás disfrutar de cada rincón de Granada a tu ritmo, acompañado de un guía experto, déjate llevar y vive esta experiencia única con toda la tranquilidad que te mereces. ¡Tu aventura comienza aquí!
-
-Es imprescindible reservar con antelación debido a la gran demanda de entradas para la Alhambra.
-
-Reserva ahora y vive una experiencia única en Granada, una ciudad que cautiva a cada paso.
+Vais en un monovolumen Mercedes Clase V con conductor, con recogida y regreso a vuestro hotel de Madrid. Están incluidas las entradas a la **Alhambra**, los **Palacios Nazaríes** y el **Generalife**, la de la **Capilla Real**, una noche de hotel en un edificio del siglo XVI del Albaicín bajo y el desayuno. Comidas y cenas van por vuestra cuenta. Como las entradas a la Alhambra son nominales y se agotan, hay que reservar con bastante antelación.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-2. ****
-2. ****
-2. ****
+1. **Día 1 · Albaicín y centro histórico.** Paseo por el Albaicín hasta el mirador de San Nicolás, la Capilla Real, la Catedral, la Alcaicería y el Corral del Carbón. Noche en el hotel Casa del Capitel Nazarí.
+2. **Día 2 · Alhambra y Generalife.** Tras el desayuno, visita a la Alcazaba, los Palacios Nazaríes y los jardines del Generalife, y regreso a Madrid.
+
+## A quién se lo recomiendo
+
+- A quien quiere ver la Alhambra desde Madrid sin ocuparse de entradas, tren ni hotel.
+- A familias o grupos pequeños que valoran ir cómodos y de puerta a puerta.
+
+## A quién no se lo recomiendo
+
+- A quien mira el presupuesto: en tren y por libre sale por una fracción del precio.
+- A quien quiere más tiempo en Granada: aquí es poco más de un día completo.
 
 ## Cómo funciona
 

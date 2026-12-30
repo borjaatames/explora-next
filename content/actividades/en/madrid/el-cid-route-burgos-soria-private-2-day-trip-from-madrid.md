@@ -98,27 +98,24 @@ preciosGrupo:
 
 ## The itinerary
 
-Discover in 2 days the epic and fascinating "Route of Banishment of the Champion ID". Discover: Burgos, Soria, Guadalajara.
+Two days following the route of El Cid's exile through Burgos, Soria and Guadalajara, by private transport from Madrid. It is a journey through inland Castile, with small villages, castles and a lot of landscape, which hardly anyone does because without a car it is impossible.
 
-Follow this fascinating tour of destinations such as: Vivar del Cid, Langa del Duero, Castillejo de Robledo, San Esteban de Gormaz, Gormaz, Atienza, a private tour designed for you.
-
-Would you like to follow in the footsteps of a medieval hero and enter one of the most fascinating epics in Spanish history? The Cid Road is your chance to do it. This cultural and tourist itinerary invites you to relive the feats of the legendary Champion Cid, exploring the landscapes and cities that marked his life and legend.
-
-The Camino del Cid crosses picturesque regions such as Burgos, Soria and Guadalajara, offering safe passages and unique adventures. Discover the essence of Castile with luxury and tranquility, in a journey that combines history, landscapes and exclusivity. Make this experience an unforgettable memory!
-
-An unforgettable experience!
+The first day is devoted to the province of Burgos: El Cid's birthplace, the capital with its Cathedral, the monastery where he was buried and **Covarrubias**, where you spend the night. The second heads south along the Duero and through the hills, by the places named in the epic poem. Entry to Burgos Cathedral and the Museum of Burgos, one night in a hotel with breakfast and pickup from your hotel are included. Lunches and dinners are not.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-2. ****
-2. ****
+1. **Day 1 · Vivar del Cid, Burgos, Cardeña and Covarrubias.** El Cid's village, the Cathedral and the Museum of Burgos, the monastery of San Pedro de Cardeña and the medieval town of Covarrubias. Night at the Hotel Doña Sancha.
+2. **Day 2 · From the Duero to Atienza.** The bridge at Langa de Duero, Castillejo de Robledo, San Esteban de Gormaz, Miedes de Atienza and Atienza, before returning to Madrid.
+
+## Who I recommend it for
+
+- Enthusiasts of medieval history and the Poem of the Cid.
+- Anyone who already knows the big cities and wants the least-visited Castile.
+
+## Who I don't recommend it for
+
+- Anyone who gets bored on the road: there are many kilometres between stops.
+- Anyone expecting major monuments every day: after Burgos, it is villages and landscape.
 
 ## How it works
 

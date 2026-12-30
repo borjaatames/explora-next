@@ -91,20 +91,24 @@ precioPorGrupo: false
 
 ## The itinerary
 
-You will discover the Dehesa, a unique landscape where nature and tradition come together. Discover the origin of Iberian ham and its flavour in its natural environment, experiencing the authentic Spanish gastronomic culture.
+Two days in southern Extremadura to see where Iberian ham comes from: the dehesa where the pigs are raised and the drying house where the hams are cured. It is a private trip from Madrid, with guide, transport, admissions, accommodation, breakfast and lunch included.
 
-Visiting the Dehesa is immersing yourself in a unique landscape, where nature and tradition come together to offer an unforgettable experience. Among holm oaks and cork oaks, you will discover the origin of Iberian ham, enjoying its unrivalled flavour in its own environment. Here, gastronomy is experienced in an authentic way, with local products that reflect the richness of the land. A visit to the Dehesa is more than a trip, it is an encounter with the essence of Spanish culture and gastronomy.
+The first day is spent in the **dehesa**, among holm oaks and cork oaks, and ends with a dinner of grilled Iberian pork in a traditional dining room. You sleep in **Jerez de los Caballeros**, a town of baroque towers that belonged to the Templars and the Order of Santiago, which you visit the next morning. Then, in **Fregenal de la Sierra**, you go into a drying house to see how the hams are cured, tended and selected.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
-2. ****
-2. ****
-2. ****
-2. ****
+1. **Day 1 · The dehesa.** A visit to a dehesa estate to learn how Iberian pigs are reared. Dinner in an Extremaduran dining room and night in Jerez de los Caballeros.
+2. **Day 2 · Jerez de los Caballeros and the drying house.** The castle, the house of Núñez de Balboa and the churches of San Miguel and San Bartolomé; then a visit to a ham drying house in Fregenal de la Sierra and the return.
+
+## Who I recommend it for
+
+- Anyone who likes food and wants to understand a product, not just taste it.
+- Anyone looking for a different kind of getaway, off the usual routes.
+
+## Who I don't recommend it for
+
+- Vegetarians, for obvious reasons.
+- Anyone who does not want hours on the road: Jerez de los Caballeros is more than four hours from Madrid.
 
 ## How it works
 

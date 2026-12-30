@@ -91,20 +91,24 @@ precioPorGrupo: false
 
 ## El recorrido
 
-Descubrirás la Dehesa, un paisaje único donde la naturaleza y la tradición se unen. Descubra el origen del jamón ibérico y su sabor en su entorno natural, experimentando la auténtica cultura gastronómica española.
+Dos días en el sur de Extremadura para ver de dónde sale el jamón ibérico: la dehesa donde se crían los cerdos y el secadero donde se curan las piezas. Es un viaje privado desde Madrid, con guía, transporte, entradas, alojamiento, desayuno y comida incluidos.
 
-Visitar la Dehesa es sumergirse en un paisaje único, donde la naturaleza y la tradición se unen para ofrecer una experiencia inolvidable. Entre encinas y alcornoques, descubrirás el origen del jamón ibérico y disfrutarás de su sabor inigualable en su propio entorno. Aquí, la gastronomía se vive de una manera auténtica, con productos locales que reflejan la riqueza de la tierra. Una visita a la Dehesa es más que un viaje, es un encuentro con la esencia de la cultura y la gastronomía españolas.
+El primer día se pasa en la **dehesa**, entre encinas y alcornoques, y termina con una cena de cerdo ibérico a la brasa en un comedor típico. Se duerme en **Jerez de los Caballeros**, una villa de torres barrocas que fue de los Templarios y de la Orden de Santiago, y que se visita a la mañana siguiente. Después, en **Fregenal de la Sierra**, se entra en un secadero para ver cómo se curan, se cuidan y se seleccionan los jamones.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
-2. ****
-2. ****
-2. ****
-2. ****
+1. **Día 1 · La dehesa.** Visita a una finca de dehesa para conocer la cría del cerdo ibérico. Cena en un comedor extremeño y noche en Jerez de los Caballeros.
+2. **Día 2 · Jerez de los Caballeros y el secadero.** El castillo, la casa de Núñez de Balboa y las iglesias de San Miguel y San Bartolomé; después, visita a un secadero de jamones en Fregenal de la Sierra y regreso.
+
+## A quién se lo recomiendo
+
+- A quien le gusta comer y quiere entender un producto, no solo probarlo.
+- A quien busca una escapada distinta, lejos de las rutas habituales.
+
+## A quién no se lo recomiendo
+
+- A vegetarianos, por razones evidentes.
+- A quien no quiere pasar horas de carretera: Jerez de los Caballeros está a más de cuatro horas de Madrid.
 
 ## Cómo funciona
 

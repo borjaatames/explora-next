@@ -98,27 +98,24 @@ preciosGrupo:
 
 ## El recorrido
 
-Descubre en 2 días la épica y fascinante «Ruta del destierro del Campeón ID». Descubre: Burgos, Soria, Guadalajara.
+Dos días siguiendo el camino del destierro del Cid Campeador por Burgos, Soria y Guadalajara, en transporte privado desde Madrid. Es una ruta por la Castilla interior, de pueblos pequeños, castillos y mucho paisaje, que casi nadie hace porque sin coche es imposible.
 
-Sigue este fascinante recorrido por destinos como: Vivar del Cid, Langa del Duero, Castillejo de Robledo, San Esteban de Gormaz, Gormaz, Atienza, un recorrido privado diseñado para ti.
-
-¿Te gustaría seguir los pasos de un héroe medieval y adentrarte en una de las epopeyas más fascinantes de la historia de España? La Ruta del Cid es tu oportunidad de hacerlo. Este itinerario cultural y turístico te invita a revivir las hazañas del legendario campeón Cid, explorando los paisajes y las ciudades que marcaron su vida y su leyenda.
-
-El Camino del Cid atraviesa regiones pintorescas como Burgos, Soria y Guadalajara, y ofrece pasajes seguros y aventuras únicas. Descubre la esencia de Castilla con lujo y tranquilidad, en un viaje que combina historia, paisajes y exclusividad. ¡Haz de esta experiencia un recuerdo inolvidable!
-
-¡Una experiencia inolvidable!
+El primer día se dedica a la provincia de Burgos: el pueblo natal del Cid, la capital con su Catedral, el monasterio donde estuvo enterrado y **Covarrubias**, donde se duerme. El segundo baja hacia el sur por la ribera del Duero y la sierra, por los lugares que nombra el Cantar. Incluye la entrada a la Catedral y al Museo de Burgos, una noche de hotel con desayuno y la recogida en vuestro hotel. Comidas y cenas no incluidas.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-2. ****
-2. ****
+1. **Día 1 · Vivar del Cid, Burgos, Cardeña y Covarrubias.** El pueblo del Cid, la Catedral y el Museo de Burgos, el monasterio de San Pedro de Cardeña y la villa medieval de Covarrubias. Noche en el hotel Doña Sancha.
+2. **Día 2 · Del Duero a Atienza.** El puente de Langa de Duero, Castillejo de Robledo, San Esteban de Gormaz, Miedes de Atienza y Atienza, antes de volver a Madrid.
+
+## A quién se lo recomiendo
+
+- A aficionados a la historia medieval y al Cantar de mio Cid.
+- A quien ya conoce las ciudades grandes y busca la Castilla menos visitada.
+
+## A quién no se lo recomiendo
+
+- A quien se aburre en la carretera: hay muchos kilómetros entre parada y parada.
+- A quien espera grandes monumentos todos los días: tras Burgos, lo que hay son pueblos y paisaje.
 
 ## Cómo funciona
 
