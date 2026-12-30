@@ -15,6 +15,7 @@ import { urlPlanificador } from "@/lib/planificador";
 import { idiomaConCruceros, urlCruceros } from "@/lib/descubrir";
 import type { Idioma } from "@/lib/i18n/types";
 import { idiomaTieneGuias } from "@/lib/guias";
+import { obtenerListaCiudades } from "@/lib/ciudades";
 import RedesSociales from "@/components/RedesSociales";
 
 /**
@@ -39,7 +40,7 @@ const DICT = {
     promesaConfirmacionSub: "Ticket en el móvil",
     promesaSoporte: "Atención al cliente",
     promesaSoporteSub: "Te ayudamos con tu reserva",
-    sectionDestinos: "Destinos top",
+    sectionDestinos: "Destinos",
     sectionWeb: "ExploraSpain",
     verTodas: "Ver todas →",
     sobreNosotros: "Sobre nosotros",
@@ -69,7 +70,7 @@ const DICT = {
     promesaConfirmacionSub: "Mobile ticket",
     promesaSoporte: "Customer support",
     promesaSoporteSub: "We help with your booking",
-    sectionDestinos: "Top destinations",
+    sectionDestinos: "Destinations",
     sectionWeb: "ExploraSpain",
     verTodas: "See all →",
     sobreNosotros: "About us",
@@ -99,7 +100,7 @@ const DICT = {
     promesaConfirmacionSub: "Ticket auf dem Handy",
     promesaSoporte: "Kundenservice",
     promesaSoporteSub: "Wir helfen bei deiner Buchung",
-    sectionDestinos: "Top-Reiseziele",
+    sectionDestinos: "Reiseziele",
     sectionWeb: "ExploraSpain",
     verTodas: "Alle ansehen →",
     sobreNosotros: "Über uns",
@@ -129,7 +130,7 @@ const DICT = {
     promesaConfirmacionSub: "Billet sur votre mobile",
     promesaSoporte: "Service client",
     promesaSoporteSub: "Nous vous aidons pour votre réservation",
-    sectionDestinos: "Destinations phares",
+    sectionDestinos: "Destinations",
     sectionWeb: "ExploraSpain",
     verTodas: "Tout voir →",
     sobreNosotros: "À propos",
@@ -159,7 +160,7 @@ const DICT = {
     promesaConfirmacionSub: "Biglietto sul cellulare",
     promesaSoporte: "Assistenza clienti",
     promesaSoporteSub: "Ti aiutiamo con la tua prenotazione",
-    sectionDestinos: "Destinazioni top",
+    sectionDestinos: "Destinazioni",
     sectionWeb: "ExploraSpain",
     verTodas: "Vedi tutte →",
     sobreNosotros: "Chi siamo",
@@ -189,7 +190,7 @@ const DICT = {
     promesaConfirmacionSub: "Bilhete no telemóvel",
     promesaSoporte: "Apoio ao cliente",
     promesaSoporteSub: "Ajudamos com a sua reserva",
-    sectionDestinos: "Destinos em destaque",
+    sectionDestinos: "Destinos",
     sectionWeb: "ExploraSpain",
     verTodas: "Ver todas →",
     sobreNosotros: "Sobre nós",
@@ -212,31 +213,8 @@ const DICT = {
   },
 } as const satisfies Record<Idioma, Record<string, string>>;
 
-/** Ciudades destacadas en el footer. Slug -> nombre por idioma (por defecto el ES). */
-const CIUDADES_TOP: ReadonlyArray<{
-  slug: string;
-  nombreEs: string;
-  nombres?: Partial<Record<Idioma, string>>;
-}> = [
-  { slug: "madrid", nombreEs: "Madrid" },
-  { slug: "barcelona", nombreEs: "Barcelona" },
-  { slug: "sevilla", nombreEs: "Sevilla", nombres: { en: "Seville", fr: "Séville", it: "Siviglia", pt: "Sevilha" } },
-  { slug: "granada", nombreEs: "Granada", nombres: { fr: "Grenade" } },
-  { slug: "valencia", nombreEs: "Valencia", nombres: { fr: "Valence", pt: "Valência" } },
-  { slug: "malaga", nombreEs: "Málaga", nombres: { fr: "Malaga", it: "Malaga" } },
-  { slug: "cordoba", nombreEs: "Córdoba", nombres: { en: "Cordoba", fr: "Cordoue", it: "Cordova", pt: "Córdova" } },
-  { slug: "girona", nombreEs: "Girona", nombres: { fr: "Gérone" } },
-];
-
 function urlAbout(idioma: Idioma): string {
   return idioma === "es" ? "/sobre-nosotros" : `/${idioma}/about`;
-}
-
-function nombreCiudadTop(
-  idioma: Idioma,
-  c: { nombreEs: string; nombres?: Partial<Record<Idioma, string>> }
-): string {
-  return c.nombres?.[idioma] ?? c.nombreEs;
 }
 
 type Props = {
@@ -249,6 +227,9 @@ export default function Footer({ idioma }: Props) {
   const hayGuias = idiomaTieneGuias(idioma);
   const hayCruceros = idiomaConCruceros(idioma);
   const year = new Date().getFullYear();
+  const ciudades = obtenerListaCiudades(idioma)
+    .map((c) => ({ slug: c.slug, nombre: c.nombre }))
+    .sort((a, b) => a.nombre.localeCompare(b.nombre, idioma));
 
   return (
     <footer className="bg-piedra-900 text-piedra-300 mt-20">
@@ -277,7 +258,7 @@ export default function Footer({ idioma }: Props) {
 
       {/* Columnas */}
       <div className="max-w-6xl mx-auto px-4 py-12">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-10">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-10">
           {/* Marca */}
           <div>
             <div className="flex items-center gap-3 mb-3">
@@ -303,33 +284,6 @@ export default function Footer({ idioma }: Props) {
               contacto@exploraspain.com
             </a>
             <RedesSociales idioma={idioma} variante="oscuro" className="mt-6" />
-          </div>
-
-          {/* Destinos top */}
-          <div>
-            <h4 className="text-white font-semibold mb-3 text-sm uppercase tracking-wider">
-              {t.sectionDestinos}
-            </h4>
-            <ul className="grid grid-cols-2 gap-y-2 gap-x-4 text-sm">
-              {CIUDADES_TOP.map((c) => (
-                <li key={c.slug}>
-                  <Link
-                    href={urlCiudad(idioma, c.slug)}
-                    prefetch={false}
-                    className="text-piedra-300 hover:text-white transition-colors"
-                  >
-                    {nombreCiudadTop(idioma, c)}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-            <Link
-              href={urlIndiceCiudades(idioma)}
-                    prefetch={false}
-              className="inline-block mt-3 text-xs text-anil-400 hover:text-anil-300 transition-colors"
-            >
-              {t.verTodas}
-            </Link>
           </div>
 
           {/* ExploraSpain */}
@@ -408,6 +362,35 @@ export default function Footer({ idioma }: Props) {
             </ul>
           </div>
         </div>
+
+        {/* Destinos: todas las ciudades del idioma, a un clic desde cualquier página */}
+        <nav aria-label={t.sectionDestinos} className="border-t border-piedra-800 pt-10 mb-10">
+          <div className="flex items-baseline justify-between mb-4">
+            <h4 className="text-white font-semibold text-sm uppercase tracking-wider">
+              {t.sectionDestinos}
+            </h4>
+            <Link
+              href={urlIndiceCiudades(idioma)}
+              prefetch={false}
+              className="text-xs text-anil-400 hover:text-anil-300 transition-colors"
+            >
+              {t.verTodas}
+            </Link>
+          </div>
+          <ul className="columns-2 sm:columns-3 md:columns-4 lg:columns-6 gap-x-6 text-sm">
+            {ciudades.map((c) => (
+              <li key={c.slug} className="break-inside-avoid mb-2">
+                <Link
+                  href={urlCiudad(idioma, c.slug)}
+                  prefetch={false}
+                  className="text-piedra-300 hover:text-white transition-colors"
+                >
+                  {c.nombre}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
 
         {/* Bloque pago seguro */}
         <div className="border-t border-piedra-800 pt-12 pb-4 mb-8">
