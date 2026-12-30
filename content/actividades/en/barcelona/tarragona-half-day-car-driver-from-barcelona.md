@@ -93,16 +93,28 @@ preciosGrupo:
 
 ## The itinerary
 
-Discover Tarragona on a private half-day trip from Barcelona with a local English-speaking driver-guide. After a scenic 100 km ride through the Catalan countryside, explore this historic coastal city, known for its well-preserved Roman ruins and vibrant cultural sites. Visit the impressive Tarragona Amphitheatre, once holding 13,000 spectators, and the stunning Tarragona Cathedral, blending Romanesque and Gothic styles. Stroll through the old town, explore the bustling Central Market, and enjoy panoramic views from the Balco del Mediterrani. End your tour at the Ferreres Aqueduct, a remarkable Roman structure. Your ride is fully customizable and includes hotel pickup and dropoff, offering a comfortable and immersive experience into Spain’s rich history and coastal charm.
+Ancient Tarraco, the Roman capital of Hispania, lies about 100 kilometres from Barcelona. This 6-hour private outing, with a driver who collects you from your accommodation, is designed so you can see it without an early start and be back by mid-afternoon.
+
+The most striking sight is the **Amphitheatre**, from the 2nd century, which held around 13,000 spectators, with the sea behind the seating. In the upper town is the **Cathedral** of Saint Thecla; around it, the streets of the old quarter, and lower down the **Rambla Nova** with its market, ending at the **Balcó del Mediterrani**. On the way out of the city you stop at the **Pont del Diable**, the Roman aqueduct. No official guide or lunch is included.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Pickup in Barcelona.** At your hotel or apartment.
+2. **Cathedral of Saint Thecla.** At the top of the old town, over the former Roman precinct.
+3. **Amphitheatre.** Built in the 2nd century beside the beach.
+4. **Rambla Nova and old town.** A walk through the market and the lanes.
+5. **Balcó del Mediterrani.** A viewpoint over the sea, the port and the beach.
+6. **Pont del Diable.** The best-preserved stretch of the Roman aqueduct.
+
+## Who I recommend it for
+
+- Anyone who wants a morning of Roman history and to be back in Barcelona for dinner.
+- Anyone travelling as a group of three or four and sharing the car.
+
+## Who I don't recommend it for
+
+- Anyone who wants a guided visit of the monuments: the driver does not act as an official guide.
+- Solo travellers: the train is direct and far cheaper.
 
 ## How it works
 

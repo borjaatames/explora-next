@@ -91,18 +91,28 @@ preciosGrupo:
 
 ## El recorrido
 
-Escapada en coche privado desde Barcelona a Tarragona para ver su legado romano y pasear por el Balcón del Mediterráneo.
+La antigua Tarraco, capital romana de Hispania, queda a unos 100 kilómetros de Barcelona. Esta salida privada de 6 horas, con conductor que os recoge en el alojamiento, está pensada para verla sin madrugar y volver a media tarde.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+Lo más llamativo es el **Anfiteatro**, del siglo II, donde cabían unos 13.000 espectadores, con el mar detrás de las gradas. En la parte alta está la **Catedral** de Santa Tecla; alrededor, las calles del casco antiguo, y más abajo la **Rambla Nova** con su mercado, que acaba en el **Balcó del Mediterrani**. Al salir de la ciudad se para en el **Pont del Diable**, el acueducto romano. No se incluye guía oficial ni comida.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Recogida en Barcelona.** En vuestro hotel o apartamento.
+2. **Catedral de Santa Tecla.** En lo alto de la ciudad vieja, sobre el antiguo recinto romano.
+3. **Anfiteatro.** Construido en el siglo II junto a la playa.
+4. **Rambla Nova y casco antiguo.** Paseo por el mercado y las callejuelas.
+5. **Balcó del Mediterrani.** Mirador sobre el mar, el puerto y la playa.
+6. **Pont del Diable.** El tramo mejor conservado del acueducto romano.
+
+## A quién se lo recomiendo
+
+- A quien quiere una mañana de historia romana y volver a Barcelona para cenar.
+- A quien viaja en grupo de tres o cuatro y reparte el coche.
+
+## A quién no se lo recomiendo
+
+- A quien quiere una visita guiada de los monumentos: aquí el conductor no hace de guía oficial.
+- A quien viaja solo: el tren es directo y mucho más económico.
 
 ## Cómo funciona
 

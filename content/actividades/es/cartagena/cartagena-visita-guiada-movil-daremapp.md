@@ -97,37 +97,26 @@ precioPorGrupo: false
 
 ## El recorrido
 
-Descubre la mágica ciudad de Cartagena a tu propio ritmo con esta visita guiada.
+Una visita autoguiada por Cartagena que lleváis en el móvil: la aplicación marca la ruta, os cuenta la historia y las curiosidades de cada parada y os deja ir a vuestro ritmo, sin grupo ni hora de salida. No hay guía en persona. El recorrido completo son unas 4 horas y media, pero se puede cortar y retomar cuando queráis.
 
-Con un recorrido de más de 4 horas, puede explorar atracciones icónicas como el Anfiteatro Romano, el Foro Romano, la Plaza de San Francisco o la Plaza del Ayuntamiento.
-
-Esta opción sin horarios ni grupos te permite disfrutar de la ciudad de forma flexible, incluyendo recomendaciones sobre gastronomía y actividades familiares. Disponible en seis idiomas, esta experiencia es ideal para quienes buscan un turismo personalizado y sin complicaciones.
-
-Explore atracciones icónicas y reciba recomendaciones gastronómicas.
+Cartagena tiene tres mil años y casi todo está junto al puerto, a poca distancia a pie. La ruta enlaza los restos romanos con las plazas del centro y los edificios modernistas, e incluye recomendaciones para comer por el camino.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Anfiteatro Romano.** Los restos del anfiteatro, bajo la antigua plaza de toros.
+2. **Foro Romano.** El barrio del foro, con calles y termas de la ciudad romana.
+3. **Plaza de San Francisco.** Una de las plazas más animadas del centro, con grandes ficus.
+4. **Plaza del Ayuntamiento.** El Palacio Consistorial modernista, frente al puerto.
+
+## A quién se lo recomiendo
+
+- A quien llega en crucero y quiere moverse por libre con algo de contexto.
+- A quien prefiere parar a comer o a hacer fotos sin depender de un grupo.
+
+## A quién no se lo recomiendo
+
+- A quien quiere preguntar y conversar con un guía: aquí todo lo cuenta la aplicación.
+- A quien no tiene datos o batería en el móvil: sin él no hay visita.
 
 ## Cómo funciona
 

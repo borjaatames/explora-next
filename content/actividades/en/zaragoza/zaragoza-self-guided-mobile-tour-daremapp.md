@@ -97,37 +97,26 @@ precioPorGrupo: false
 
 ## The itinerary
 
-Discover the magical city of Zaragoza at your own pace with this guided tour.
+Zaragoza has two thousand years layered in a centre that is easy to walk: Roman, Muslim, Mudéjar and Baroque. This self-guided visit points them out from an app on your phone, with route, explanations and curiosities, with no guide in person and no timetable. It is the longest in the series: about 4 and a half hours.
 
-With a tour of more than 2 hours, you can explore emblematic attractions such as the Caesaraugusta Theater, the Plaza de San Felipe, the Roman Wall, or the Basilica del Pilar.
-
-This option without schedules or groups allows you to enjoy the city flexibly, including recommendations on gastronomy and family activities. Available in six languages, this experience is ideal for those looking for personalized tourism without complications.
-
-4h self-guided tour with + 20 points of interest
+The route begins with Roman Caesaraugusta, continues through the squares of the old town and ends by the Ebro, in the Plaza del Pilar. It includes suggestions for tapas, which in Zaragoza means El Tubo.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Theatre of Caesaraugusta.** The remains of the Roman theatre, right in the centre.
+2. **Plaza de San Felipe.** A quiet square with Renaissance palaces.
+3. **Roman wall.** The stretch that survives beside the market.
+4. **Basilica del Pilar.** The great baroque church on the banks of the Ebro.
+
+## Who I recommend it for
+
+- Anyone stopping in Zaragoza on the way between Madrid and Barcelona.
+- Anyone who wants to split the visit and eat halfway through.
+
+## Who I don't recommend it for
+
+- Anyone who wants an explained visit of the Aljafería: it is outside the route.
+- Anyone who prefers a visit with a guide in person.
 
 ## How it works
 

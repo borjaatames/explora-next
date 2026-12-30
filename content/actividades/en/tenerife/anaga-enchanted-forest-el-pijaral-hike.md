@@ -88,20 +88,26 @@ precioPorGrupo: false
 
 ## The itinerary
 
-Join this off-the-beaten-path guided hike in Anaga, a UNESCO Biosphere Reserve. Start from a remote, picturesque authentic village in the wild northeast of Tenerife (1-hour transfer from Santa Cruz de Tenerife).
+A guided hike in the Anaga massif, a Biosphere Reserve, through the **El Pijaral** area: one of the best-preserved stretches of laurel forest on Tenerife, with restricted access. The guide takes care of the permit. It is 5.5 kilometres with 350 metres of ascent at an easy pace, on an outing of about 7 and a half hours including transfers.
 
-Over 5.5 km with 350 m of elevation gain, the trail offers spectacular views of dramatic mountains, the Atlantic Ocean, and an incredibly beautiful, rugged shoreline. Walk through enchanting mixed forests and discover exclusive, non-public viewpoints that most visitors never reach — at one of them, enjoy close encounters with fearless endemic birds like the stunning Tenerife Blue Chaffinch and the bold local Robin, which approach very near since they’re unafraid of people.
-
-This peaceful route sees very few tourists. It includes a short stretch of the protected official Pijaral path — your guide handles all necessary permits.
-
-Experience the untouched magic of Anaga in near solitude.
+After pickup you drive into the heart of Anaga and continue along a forest track. Before setting off on foot there is a stop to take in the El Pijaral landscape: deep ravines and near-vertical walls. The route climbs an official trail and follows the ridge, inside the forest, with three viewpoints; at one of them, rarely visited, endemic birds often come close without fear. Water and food are not included.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Pickup and transfer to Anaga.** About 40 minutes from Plaza de España in Santa Cruz.
+2. **Forest track and El Pijaral.** A stop to look at the ravines and cliffs of the area.
+3. **Ridge trail.** Laurel forest, three viewpoints and a secluded spot.
+4. **Return.** Under an hour to Santa Cruz or the cruise pier.
+
+## Who I recommend it for
+
+- Hikers who want the least-trodden Anaga.
+- Nature lovers and birdwatchers.
+
+## Who I don't recommend it for
+
+- Anyone who does not walk regularly: there is a 350-metre climb and damp ground.
+- Anyone staying in the south who does not want several extra hours on the road.
 
 ## How it works
 

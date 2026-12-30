@@ -88,21 +88,26 @@ precioPorGrupo: false
 
 ## The itinerary
 
-A Full-Day Wine Tour Through the Heart of Rioja
+A full day devoted to Rioja wine with a specialist: you are accompanied by an expert holding the Spanish Wine Scholar qualification, or a sommelier, who speaks English and Spanish and chooses three contrasting wineries according to what you know about wine and what you like.
 
-Explore one of Spain’s most celebrated wine regions on this immersive Rioja day tour, where tradition meets innovation. Over the course of the day, you’ll visit three contrasting wineries, ranging from historic, family-run bodegas with underground caves to cutting-edge estates known for bold, modern wines.
-
-You’ll enjoy guided tastings at each winery, featuring a variety of styles from elegant Rioja Reservas to fresh, terroir-driven single-vineyard expressions made from Tempranillo, Garnacha, Graciano, and Viura. Along the way, learn about ageing classifications, Rioja’s sub-zones (Alta, Alavesa, Oriental), and the evolution of winemaking in the region.
-
-Midday, we pause for a local lunch, either at a winery or at a regional restaurant that pairs beautifully with the wines you’ve just tasted (self-pay).
-
-This experience is ideal for wine lovers seeking depth, storytelling, and a sense of place, led by a certified Spanish Wine Scholar or sommelier.
-
-Highlights:
+The idea is to see the range of the appellation: a historic or family winery with underground cellars, a modern one and perhaps a single-vineyard producer. Each includes a visit and guided tasting; over the day you taste at least nine wines, from tempranillo, garnacha, graciano and viura, with the ageing categories and the three sub-zones (Alta, Alavesa and Oriental) explained. At midday you stop for lunch at a winery or a local restaurant; lunch is not included.
 
 ## Day by day
 
-1. ****
+1. **First winery.** A visit and tasting at a traditional winery.
+2. **Second winery.** A house in a different style, for comparison.
+3. **Lunch.** At a winery or local restaurant, at your own expense.
+4. **Third winery.** The last visit and tasting of the day.
+
+## Who I recommend it for
+
+- Enthusiasts who want to understand Rioja, not just drink it.
+- Anyone who prefers someone else to drive and choose the wineries.
+
+## Who I don't recommend it for
+
+- Anyone who only wants a quick tasting: one winery in Logroño or Haro is enough.
+- Anyone who does not drink: the whole day revolves around wine.
 
 ## How it works
 

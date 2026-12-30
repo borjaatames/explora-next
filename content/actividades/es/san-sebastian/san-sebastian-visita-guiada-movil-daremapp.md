@@ -97,32 +97,25 @@ precioPorGrupo: false
 
 ## El recorrido
 
-Descubre la mágica ciudad de San Sebastián a tu propio ritmo con esta visita guiada.
+San Sebastián es una ciudad para caminar sin prisa, y esta visita autoguiada va a ese ritmo: una aplicación en el móvil con la ruta, las explicaciones y las curiosidades de cada parada, que empezáis cuando os viene bien y pausáis para tomar un pintxo. No hay guía en persona. El contenido dura unas 3 horas y media.
 
-Con un recorrido de más de 2 horas, puede explorar atracciones icónicas como la playa de La Concha, la Iglesia del Buen Pastor o el Museo de San Telmo.
-
-Esta opción sin horarios ni grupos te permite disfrutar de la ciudad de forma flexible, incluyendo recomendaciones sobre gastronomía y actividades familiares. Disponible en seis idiomas, esta experiencia es ideal para quienes buscan un turismo personalizado y sin complicaciones.
-
-Explore atracciones icónicas y reciba recomendaciones gastronómicas.
+El recorrido une la bahía con el ensanche y la Parte Vieja, e incluye recomendaciones gastronómicas, que aquí no son un detalle menor.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Playa de La Concha.** El paseo y la barandilla blanca frente a la bahía.
+2. **Catedral del Buen Pastor.** La gran iglesia neogótica del ensanche.
+3. **Museo San Telmo.** El antiguo convento al pie del monte Urgull, en la Parte Vieja.
+
+## A quién se lo recomiendo
+
+- A quien quiere entender la ciudad y comer bien por el camino.
+- A quien viaja en pareja o solo y prefiere ir a su aire.
+
+## A quién no se lo recomiendo
+
+- A quien busca una ruta de pintxos guiada: la aplicación recomienda, pero no os lleva de bar en bar.
+- A quien prefiere un guía local que cuente la ciudad en persona.
 
 ## Cómo funciona
 

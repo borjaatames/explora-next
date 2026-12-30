@@ -86,16 +86,26 @@ precioPorGrupo: false
 
 ## El recorrido
 
-Ruta guiada fuera de los caminos más concurridos de Anaga. Empieza en un caserío del noreste salvaje de Tenerife, a una hora de Santa Cruz, y recorre 5,5 km con 350 m de desnivel hasta El Pijaral, el llamado Bosque Encantado.
+Una ruta guiada por el macizo de Anaga, Reserva de la Biosfera, por la zona de **El Pijaral**: uno de los tramos de laurisilva mejor conservados de Tenerife, de acceso restringido. El guía se encarga del permiso. Son 5,5 kilómetros con 350 metros de desnivel, a paso tranquilo, en una salida de unas 7 horas y media con los traslados.
 
-Incluye recogida en Puerto de la Cruz o en el aeropuerto de Tenerife Norte, vehículo con aire acondicionado, guía y bastones.
+Tras la recogida se llega en coche al corazón de Anaga y se sigue por una pista forestal. Antes de empezar a andar hay una parada para ver el paisaje de El Pijaral: barrancos profundos y paredes casi verticales. La ruta sube por un sendero oficial y avanza por la cresta, dentro del bosque, con tres miradores; en uno de ellos, poco frecuentado, suelen acercarse sin miedo aves endémicas. Agua y comida no incluidas.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Recogida y traslado a Anaga.** Unos 40 minutos desde la plaza de España de Santa Cruz.
+2. **Pista forestal y El Pijaral.** Parada para observar los barrancos y acantilados de la zona.
+3. **Ruta por la cresta.** Laurisilva, tres miradores y un rincón apartado.
+4. **Regreso.** Menos de una hora hasta Santa Cruz o el muelle de cruceros.
+
+## A quién se lo recomiendo
+
+- A senderistas que quieren el Anaga menos transitado.
+- A aficionados a la naturaleza y a las aves.
+
+## A quién no se lo recomiendo
+
+- A quien no camina habitualmente: hay 350 metros de subida y suelo húmedo.
+- A quien se aloja en el sur y no quiere sumar varias horas de carretera.
 
 ## Cómo funciona
 

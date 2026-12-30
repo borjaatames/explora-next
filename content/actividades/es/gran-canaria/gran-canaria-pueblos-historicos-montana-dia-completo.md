@@ -92,18 +92,28 @@ preciosGrupo:
 
 ## El recorrido
 
-Un día con coche y conductor para recorrer los pueblos históricos de la isla y subir a sus cumbres.
+Un recorrido de 8 horas por el norte y las cumbres de Gran Canaria, la parte de la isla que tiene más historia y menos turismo. Vais con coche y conductor privado, y el itinerario se puede ajustar sobre la marcha.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+**Telde** fue una de las capitales aborígenes de la isla y conserva un casco antiguo de calles empedradas. En **Arucas** llama la atención la iglesia neogótica de San Juan Bautista, de piedra oscura, y está la destilería de ron. **Firgas** es el «pueblo del agua», con su paseo de azulejos y su cascada. Se come en **Valleseco**, entre pinares, y se sube a un mirador a unos 1.560 metros con vistas al Roque Nublo. La última parada es una **finca de aloe vera** en el barranco de Fataga. Comidas y bebidas no incluidas.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Telde.** Casco histórico de la antigua capital, con iglesias coloniales.
+2. **Arucas.** La iglesia de San Juan Bautista, conocida como «catedral de Arucas», y la fábrica de ron.
+3. **Firgas.** El paseo de Canarias, con su cascada de 30 metros y sus bancos de azulejos.
+4. **Valleseco.** Parada para comer en la zona verde de medianías.
+5. **Mirador de cumbre.** A unos 1.560 metros, con panorámica del Roque Nublo.
+6. **Finca de aloe vera.** Plantación en el barranco de Fataga, con explicación del cultivo.
+
+## A quién se lo recomiendo
+
+- A quien quiere ver la Gran Canaria histórica, lejos de las dunas.
+- A quien disfruta probando producto local: ron, queso, aloe.
+
+## A quién no se lo recomiendo
+
+- A quien se marea: de Firgas a la cumbre todo son curvas.
+- A quien busca playa o compras: aquí no hay ni una cosa ni la otra.
 
 ## Cómo funciona
 

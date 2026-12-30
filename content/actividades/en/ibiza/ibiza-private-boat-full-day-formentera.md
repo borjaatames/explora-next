@@ -98,28 +98,28 @@ preciosGrupo:
 
 ## The itinerary
 
-Welcome aboard Nomad Sailing Trips! Get ready for an extraordinary adventure along Ibiza's stunning coastlines. Explore pristine beaches, azure waters, and captivating destinations like Formentera, Espalmador, Salinas, and Es Vedrà.
+Eight hours on a boat just for your group, with a skipper, leaving from **Cala Jondal** in the south of Ibiza. The plan is simple: sail, anchor in clear water, swim and get as far as Formentera.
 
-Our exceptional captains, Lao and Julien (Sailboat), Nuria & Marcelo (Catamaran), and Agustin (Deluxe Sailboat), lead our magnificent fleet.
-
-Experience the thrill of sailing as our knowledgeable crew shares their expertise. Enjoy flexible dining options with a fridge and icebox on board to keep your provisions fresh. Bring your own food or discover the local culinary scene.
-
-Paddle boards and snorkeling gear are provided on all boats, allowing you to explore the wonders beneath the Mediterranean's surface.
-
-Nomad Sailing Trips offers unforgettable experiences for families, couples, and friends.
-
-Embark on this incredible journey with us.
-
-The Nomad Sailing Trips Crew eagerly awaits your company on board!
+You follow the south coast of the island, with its cliffs and caves, and anchor in a secluded cove for the first swim. Then you cross to **Espalmador**, the protected islet between Ibiza and Formentera, and continue to **Ses Illetes**, Formentera's best-known beach, where you can go ashore for lunch or stay on board. There is a fridge, paddle boards and snorkelling gear on board; you bring your own food or eat ashore. Alcoholic drinks are not included.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Departure from Cala Jondal.** Boarding in the bay, on Ibiza's south coast.
+2. **South coast of Ibiza.** Sailing past cliffs, beaches and caves.
+3. **Secluded cove.** A first anchorage for swimming and snorkelling.
+4. **Espalmador.** A nature reserve between the two islands, with time for paddle boarding.
+5. **Ses Illetes (Formentera).** White sand and turquoise water; lunch on the island or on board.
+6. **Return to Cala Jondal.** The sail back in the late afternoon.
+
+## Who I recommend it for
+
+- Families or groups of friends who want a full day at sea without sharing a boat.
+- Anyone who wants to set foot on Formentera without relying on the ferry.
+
+## Who I don't recommend it for
+
+- Anyone who gets seasick: it is many hours on board.
+- Anyone expecting food to be included: you bring it or pay for it ashore.
 
 ## How it works
 

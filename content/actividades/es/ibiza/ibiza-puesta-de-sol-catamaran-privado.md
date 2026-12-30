@@ -98,14 +98,24 @@ preciosGrupo:
 
 ## El recorrido
 
-Navegación privada al atardecer por la costa de Ibiza. El barco es solo para vosotros: os sirven un picoteo con jamón, queso y aceitunas, vino o cava y refrescos mientras el sol se pone, con tiempo para un baño si apetece.
+Hora y media en un catamarán reservado solo para vosotros para ver ponerse el sol desde el mar, saliendo de **Cala Jondal**. El catamarán es la opción estable y amplia: cubierta ancha y red delantera para tumbarse, y se mueve poco, así que va bien con niños o con quien no ha navegado nunca.
 
-Sale del club Tropicana Eivissa, en Cala Jondal (Sant Josep).
+Se navega por la costa oeste con el islote de **Es Vedrà** en el horizonte, y el patrón busca el mejor punto para ver cómo cae el sol. Mientras tanto podéis ayudar con las velas, tumbaros en cubierta o mojaros los pies.
 
 ## Día a día
 
-1. ****
-1. ****
+1. **Cala Jondal.** Embarque en la bahía, con rincones tranquilos y agua clara.
+2. **Atardecer en el mar.** Navegación por la costa oeste mientras el cielo cambia de color, con Es Vedrà al fondo.
+
+## A quién se lo recomiendo
+
+- A parejas y a grupos que celebran algo.
+- A quien prefiere un barco estable y con espacio.
+
+## A quién no se lo recomiendo
+
+- A quien quiere bañarse y fondear con calma: en hora y media apenas da tiempo.
+- A quien busca la sensación de navegar a vela: el velero se inclina y se siente más.
 
 ## Cómo funciona
 

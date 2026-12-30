@@ -97,16 +97,24 @@ preciosGrupo:
 
 ## The itinerary
 
-Experience an exclusive adventure aboard your private sailboat, witnessing the breathtaking sunset in enchanting Ibiza. Step aboard our welcoming yacht, reserved exclusively for you, and immerse yourself in tranquility and captivating moments.
+An hour and a half on a catamaran reserved just for you to watch the sun set from the sea, leaving from **Cala Jondal**. The catamaran is the stable, roomy option: a wide deck and a front net to lie on, and it moves little, so it suits children or anyone who has never sailed.
 
-Glide along Ibiza's picturesque west coast, marveling at the iconic Es Vedrà island known for awe-inspiring sunsets. Prepare for an unforgettable evening of natural splendor.
-
-The private sailboat sunset sail spans 1:30 hours, providing time to soak in breathtaking surroundings. Engage in sailing activities, lounge on deck, or dip your toes in refreshing waters.
+You sail along the west coast with the islet of **Es Vedrà** on the horizon, and the skipper looks for the best spot to watch the sun go down. Meanwhile you can help with the sails, lie on deck or dip your feet in.
 
 ## Day by day
 
-1. ****
-1. ****
+1. **Cala Jondal.** Boarding in the bay, with quiet corners and clear water.
+2. **Sunset at sea.** Sailing along the west coast as the sky changes colour, with Es Vedrà in the distance.
+
+## Who I recommend it for
+
+- Couples and groups celebrating something.
+- Anyone who prefers a stable boat with space.
+
+## Who I don't recommend it for
+
+- Anyone who wants to swim and anchor at leisure: an hour and a half barely allows it.
+- Anyone after the feel of sailing: the sailboat heels and you feel it more.
 
 ## How it works
 

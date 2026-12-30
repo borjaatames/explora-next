@@ -93,28 +93,26 @@ precioPorGrupo: false
 
 ## The itinerary
 
-Discover the magical city of Palma de Mallorca at your own pace with this guided tour.
+Palma on your own with an app acting as guide: you follow the route on your phone, listen to or read the explanation at each stop and linger as long as you like. No group, no timetable and no guide in person. The route takes about 2 and a half hours.
 
-With a tour of more than 2 hours, you can explore emblematic attractions such as the Cathedral, the Almudaina Palace, Paseo del Borne and the most emblematic modernist buildings.
-
-This option without schedules or groups allows you to enjoy the city flexibly, including recommendations on gastronomy and family activities. Available in six languages, this experience is ideal for those looking for hassle-free personalized tourism.
-
-Explore iconic attractions and receive food recommendations.
+It starts by the sea, where the Cathedral and the royal palace stand, and climbs towards the shopping streets and the Modernista buildings, with suggestions for a drink on the way. Admissions are not included: if you want to see inside the Cathedral, buy a ticket separately.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Mallorca Cathedral.** La Seu, the great Gothic church facing the bay.
+2. **Almudaina Palace.** The royal residence, right beside the Cathedral.
+3. **Paseo del Borne.** The tree-lined boulevard in the centre.
+4. **Modernista buildings.** The early-20th-century façades of the old town.
+
+## Who I recommend it for
+
+- Anyone arriving by cruise ship with a morning in Palma.
+- Anyone who wants to stop at shops and terraces without holding anyone up.
+
+## Who I don't recommend it for
+
+- Anyone who prefers a guide who answers questions.
+- Anyone who wants an explained visit inside the Cathedral: the app leaves you at the door.
 
 ## How it works
 

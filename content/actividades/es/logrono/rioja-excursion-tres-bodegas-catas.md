@@ -90,11 +90,26 @@ precioPorGrupo: false
 
 ## El recorrido
 
-Un día entero por la Rioja para conocer tres bodegas muy distintas, de la más tradicional a la más moderna, con cata en cada una. Incluye recogida, entradas a las bodegas, catas y picoteo con los vinos.
+Un día entero dedicado al vino de Rioja con un especialista: os acompaña un experto con titulación Spanish Wine Scholar, o un sumiller, que habla inglés y español y elige tres bodegas distintas entre sí según lo que sepáis de vino y lo que os guste.
+
+La idea es ver el abanico de la denominación: una bodega histórica o familiar con calados subterráneos, otra moderna y alguna de viñedo singular. En cada una hay visita y cata guiada; a lo largo del día se prueban al menos nueve vinos, de tempranillo, garnacha, graciano y viura, y se explican las categorías de crianza y las tres subzonas (Alta, Alavesa y Oriental). A mediodía se para a comer en una bodega o en un restaurante de la zona; la comida no está incluida.
 
 ## Día a día
 
-1. ****
+1. **Primera bodega.** Visita y cata en una bodega tradicional.
+2. **Segunda bodega.** Una casa de estilo distinto, para comparar.
+3. **Comida.** En bodega o restaurante de la zona, por vuestra cuenta.
+4. **Tercera bodega.** Última visita y cata del día.
+
+## A quién se lo recomiendo
+
+- A aficionados que quieren entender Rioja, no solo beberla.
+- A quien prefiere que otro conduzca y elija las bodegas.
+
+## A quién no se lo recomiendo
+
+- A quien solo quiere una cata rápida: una visita a una bodega de Logroño o Haro basta.
+- A quien no bebe: el día gira por completo alrededor del vino.
 
 ## Cómo funciona
 

@@ -97,28 +97,26 @@ precioPorGrupo: false
 
 ## The itinerary
 
-Discover the magical city of Santander at your own pace with this guided tour
+A self-guided visit of central Santander on your phone: the app shows the way, tells the history and curiosities of each place and lets you stop when you like. No guide in person and no start time. The content covers about 3 and a half hours.
 
-With a tour of more than 2 hours, you can explore emblematic attractions such as the Cathedral, Porticada Square, Paseo Pereda or Prince Square.
-
-This option without schedules or groups allows you to enjoy the city flexibly, including recommendations on gastronomy and family activities. Available in six languages, this experience is ideal for those looking for hassle-free personalized tourism.
-
-Explore iconic attractions and receive food recommendations.
+Santander was almost entirely rebuilt after the fire of 1941, and the route helps you read that new city alongside the little that survived: from the Cathedral to the central squares and the promenade facing the bay.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Cathedral.** The Gothic complex on the Somorrostro hill.
+2. **Plaza Porticada.** The arcaded square built after the fire.
+3. **Paseo de Pereda.** The row of houses with glazed balconies overlooking the bay.
+4. **Plaza del Príncipe.** A central corner of shops and terraces.
+
+## Who I recommend it for
+
+- Anyone arriving by ferry or cruise ship with a few hours.
+- Anyone who wants to see the centre before heading to El Sardinero or La Magdalena.
+
+## Who I don't recommend it for
+
+- Anyone who wants to see the Magdalena peninsula: it is outside this route.
+- Anyone who prefers a visit with a guide in person.
 
 ## How it works
 

@@ -93,16 +93,28 @@ preciosGrupo:
 
 ## The itinerary
 
-Discover the authentic heart of Gran Canaria on a private, customizable day trip with your English-speaking driver. Begin in historic Telde, exploring cobbled streets and colonial churches, then head to Arucas for its neo-Gothic church and rum distillery. In Firgas, stroll the tiled “Village of Water” walkway with fountains and mosaics. Continue through lush Valleseco before ascending to the panoramic Mirador de la Cruz de Tejeda for sweeping island and ocean views. Conclude at an Aloe Vera Farm, learning about this healing plant’s cultivation and uses. With hotel pickup, drop-off, and flexible timing, this journey blends mountain scenery, cultural heritage, and local flavor into one unforgettable day.
+An 8-hour route through the north and the peaks of Gran Canaria, the part of the island with the most history and the least tourism. You go with a private car and driver, and the itinerary can be adjusted as you go.
+
+**Telde** was one of the island's aboriginal capitals and keeps an old quarter of cobbled streets. In **Arucas** the neo-Gothic church of San Juan Bautista, in dark stone, catches the eye, and there is the rum distillery. **Firgas** is the "village of water", with its tiled promenade and cascade. Lunch is in **Valleseco**, among pine woods, and you go up to a viewpoint at about 1,560 metres with views of Roque Nublo. The last stop is an **aloe vera farm** in the Fataga ravine. Meals and drinks are not included.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Telde.** The historic centre of the former capital, with colonial churches.
+2. **Arucas.** The church of San Juan Bautista, known as "Arucas Cathedral", and the rum factory.
+3. **Firgas.** The Paseo de Canarias, with its 30-metre cascade and tiled benches.
+4. **Valleseco.** A lunch stop in the green uplands.
+5. **Summit viewpoint.** At about 1,560 metres, with a panorama of Roque Nublo.
+6. **Aloe vera farm.** A plantation in the Fataga ravine, with an explanation of how it is grown.
+
+## Who I recommend it for
+
+- Anyone who wants to see historic Gran Canaria, far from the dunes.
+- Anyone who enjoys trying local products: rum, cheese, aloe.
+
+## Who I don't recommend it for
+
+- Anyone who gets carsick: from Firgas to the summit it is all bends.
+- Anyone looking for beach or shopping: there is neither here.
 
 ## How it works
 

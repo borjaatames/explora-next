@@ -97,28 +97,26 @@ precioPorGrupo: false
 
 ## El recorrido
 
-Descubre la mágica ciudad de Santander a tu propio ritmo con esta visita guiada
+Una visita autoguiada por el centro de Santander con el móvil: la aplicación os marca el camino, cuenta la historia y las curiosidades de cada lugar y os deja parar cuando queráis. Sin guía en persona y sin hora de inicio. El contenido cubre unas 3 horas y media.
 
-Con un recorrido de más de 2 horas, puede explorar atracciones emblemáticas como la Catedral, la Plaza Porticada, el Paseo Pereda o la Plaza del Príncipe.
-
-Esta opción sin horarios ni grupos te permite disfrutar de la ciudad de forma flexible, incluyendo recomendaciones sobre gastronomía y actividades familiares. Disponible en seis idiomas, esta experiencia es ideal para quienes buscan un turismo personalizado y sin complicaciones.
-
-Explore atracciones icónicas y reciba recomendaciones gastronómicas.
+Santander se reconstruyó casi entera tras el incendio de 1941, y la ruta ayuda a leer esa ciudad nueva junto a lo poco que se salvó: de la Catedral a las plazas del centro y al paseo frente a la bahía.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Catedral.** El conjunto gótico sobre el cerro de Somorrostro.
+2. **Plaza Porticada.** La plaza de soportales levantada tras el incendio.
+3. **Paseo de Pereda.** El frente de casas con miradores que da a la bahía.
+4. **Plaza del Príncipe.** Rincón céntrico de comercios y terrazas.
+
+## A quién se lo recomiendo
+
+- A quien llega en ferry o crucero y tiene unas horas.
+- A quien quiere ver el centro antes de irse a El Sardinero o a la Magdalena.
+
+## A quién no se lo recomiendo
+
+- A quien quiere ver la península de la Magdalena: queda fuera de esta ruta.
+- A quien prefiere una visita con guía en persona.
 
 ## Cómo funciona
 

@@ -97,30 +97,26 @@ precioPorGrupo: false
 
 ## The itinerary
 
-Discover the magical city of Segovia at your own pace with this guided tour.
+Segovia fits into a morning if you know which way to go. This self-guided visit sorts that out with an app on your phone: route, explanations and curiosities for each stop, with no group and no guide in person. It lasts about 2 and a half hours and you start whenever you like.
 
-With a tour of more than 2 hours, you can explore emblematic attractions such as the Alcázar, the Aqueduct, the Synagogue or the Alhóndiga.
-
-This option without schedules or groups allows you to enjoy the city flexibly, including recommendations on gastronomy and family activities. Available in six languages, this experience is ideal for those looking for hassle-free personalized tourism.
-
-Explore iconic attractions and receive food recommendations.
+The city is elongated, with the Aqueduct at one end and the Alcázar at the other, and the route runs from end to end through the Jewish quarter. The app includes suggestions for eating, which in Segovia nearly always end in roast suckling pig. Admissions to the monuments are not included.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Aqueduct.** The natural starting point, in the Plaza del Azoguejo.
+2. **La Alhóndiga.** The old municipal granary, in Gothic style.
+3. **Synagogue.** The former main synagogue, in the Jewish quarter.
+4. **Alcázar.** The fortress at the far end of the old town, above the two rivers.
+
+## Who I recommend it for
+
+- Anyone coming on a day trip from Madrid independently, by train or bus.
+- Anyone who wants to stop for lunch without watching the clock.
+
+## Who I don't recommend it for
+
+- Anyone who wants an explanation inside the Alcázar or the Cathedral: the app covers the outdoor route.
+- Anyone who prefers a local guide.
 
 ## How it works
 

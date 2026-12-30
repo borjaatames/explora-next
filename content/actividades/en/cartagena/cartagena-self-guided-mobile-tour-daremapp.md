@@ -97,37 +97,26 @@ precioPorGrupo: false
 
 ## The itinerary
 
-Discover the magical city of Cartagena at your own pace with this guided tour.
+A self-guided visit of Cartagena that you carry on your phone: the app marks the route, tells you the history and curiosities of each stop and lets you go at your own pace, with no group and no start time. There is no guide in person. The full route takes about 4 and a half hours, but you can break off and resume whenever you like.
 
-With a tour of more than 2 hours, you can explore emblematic attractions such as the Roman Amphitheater, the Roman Forum, St. Francis Square, or the Town Hall Square.
-
-This option without schedules or groups allows you to enjoy the city flexibly, including recommendations on gastronomy and family activities. Available in six languages, this experience is ideal for those looking for personalized tourism without complications.
-
-4h self-guided tour with + 25 points of interest
+Cartagena is three thousand years old and almost everything is by the port, a short walk apart. The route links the Roman remains with the squares of the centre and the Modernista buildings, and includes suggestions for eating on the way.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Roman Amphitheatre.** The remains of the amphitheatre, beneath the old bullring.
+2. **Roman Forum.** The forum district, with streets and baths of the Roman city.
+3. **Plaza de San Francisco.** One of the liveliest squares in the centre, with huge fig trees.
+4. **Plaza del Ayuntamiento.** The Modernista Town Hall, facing the port.
+
+## Who I recommend it for
+
+- Anyone arriving by cruise ship who wants to explore independently with some context.
+- Anyone who prefers to stop to eat or take photos without depending on a group.
+
+## Who I don't recommend it for
+
+- Anyone who wants to ask questions and talk with a guide: here the app does all the telling.
+- Anyone without data or battery on their phone: without it there is no visit.
 
 ## How it works
 

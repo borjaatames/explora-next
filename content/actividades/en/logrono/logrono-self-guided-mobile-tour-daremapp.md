@@ -97,26 +97,25 @@ precioPorGrupo: false
 
 ## The itinerary
 
-Discover the magical city of Logroño at your own pace with this guided tour.
+Logroño is easy to see on foot in a couple of hours, and this self-guided visit gives you the thread: an app on your phone that traces the route, explains curiosities and legends at each point and asks you questions along the way to make it more entertaining. There is no guide in person and no timetable; you start when you like.
 
-With a tour of more than 3 hours, you can explore emblematic attractions such as the Stone Bridge, the Espolón Promenade, or the Cathedral of Sta Maria de la Redonda.
-
-This option without schedules or groups allows you to enjoy the city flexibly, including recommendations on gastronomy and family activities. Available in six languages, this experience is ideal for those looking for personalized tourism without complications.
+The route, of about 2 and a half hours, runs from the Ebro to the centre: you cross the old town, pass the co-cathedral and end in the promenade area. It fits well before going for pinchos on Calle Laurel.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Puente de Piedra.** The historic entrance to the city over the Ebro, on the Camino de Santiago.
+2. **Co-cathedral of Santa María de la Redonda.** With its two baroque towers, on the market square.
+3. **Paseo del Espolón.** The central park, with the statue of Espartero.
+
+## Who I recommend it for
+
+- Anyone staying a night in Logroño who wants more than Calle Laurel.
+- Families: the app's questions keep children entertained.
+
+## Who I don't recommend it for
+
+- Anyone who wants the city explained in person.
+- Anyone here only for the wine: this is a city visit, with no wineries.
 
 ## How it works
 

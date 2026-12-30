@@ -92,17 +92,27 @@ preciosGrupo:
 
 ## El recorrido
 
-Un recorrido en vehículo privado por el interior de Gran Canaria, con sus barrancos, pistas y miradores.
+Seis horas por las carreteras de montaña del sur de Gran Canaria, entre presas, roques y barrancos. Lo de «safari» va por el paisaje, seco y abrupto: se hace en coche privado con conductor, no en todoterreno de grupo.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+La primera parada es la **presa de Chira**, un embalse entre laderas de pinar. De ahí se sigue hasta **Ayacata**, un caserío al pie del Roque Nublo, rodeado de almendros. **San Bartolomé de Tirajana** es la cabecera histórica de la comarca, con casas canarias tradicionales, y se termina bajando por **Fataga**, el valle de las mil palmeras. Hay tiempo para parar en miradores y tomar algo en algún bar de pueblo.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Recogida.** En vuestro alojamiento de Gran Canaria.
+2. **Presa de Chira.** Embalse de montaña entre pinos y laderas escarpadas.
+3. **Ayacata.** Caserío de cumbre entre grandes formaciones de roca.
+4. **San Bartolomé de Tirajana.** Pueblo histórico de casas canarias, en la caldera de Tirajana.
+5. **Fataga.** Casas blancas entre palmeras, en el fondo del barranco.
+
+## A quién se lo recomiendo
+
+- A quien se aloja en el sur y quiere ver montaña sin pasar el día entero fuera.
+- A fotógrafos y aficionados a la carretera.
+
+## A quién no se lo recomiendo
+
+- A quien se marea con las curvas.
+- A quien espera animales o un vehículo 4×4: es una ruta panorámica en coche.
 
 ## Cómo funciona
 

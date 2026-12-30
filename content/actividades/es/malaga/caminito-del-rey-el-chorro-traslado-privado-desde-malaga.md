@@ -93,14 +93,24 @@ preciosGrupo:
 
 ## El recorrido
 
-El conductor os lleva desde Málaga hasta El Chorro y el Caminito del Rey y os espera para volver. La entrada al Caminito no está incluida: hay que reservarla aparte.
+Esto es el transporte privado para hacer el Caminito del Rey, no la entrada: un conductor os lleva desde Málaga hasta el acceso, os espera y os trae de vuelta. La entrada al Caminito no está incluida y se agota con semanas de antelación, así que hay que tenerla comprada antes de reservar el coche.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+El **Caminito del Rey** es una pasarela anclada a las paredes del desfiladero de los Gaitanes, sobre el río Guadalhorce; el recorrido es lineal, de norte a sur, y lleva entre tres y cuatro horas contando los accesos. Al terminar, el conductor os recoge en **El Chorro**, el caserío del final de la garganta, donde hay bares para comer algo con vistas a las paredes de roca. En total, 7 horas.
 
 ## Día a día
 
-1. ****
-1. ****
+1. **Caminito del Rey.** La pasarela colgada sobre el desfiladero. Entrada no incluida.
+2. **El Chorro.** Aldea al pie de la garganta, para tomar unas tapas antes de volver.
+
+## A quién se lo recomiendo
+
+- A quien ya tiene la entrada y no quiere depender del tren ni del autobús lanzadera.
+- A grupos de hasta cuatro que reparten el precio del coche.
+
+## A quién no se lo recomiendo
+
+- A quien todavía no tiene entrada: es mejor una excursión que ya la incluya.
+- A quien tiene vértigo o va con niños menores de 8 años, que no pueden entrar.
 
 ## Cómo funciona
 

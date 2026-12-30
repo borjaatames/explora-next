@@ -97,30 +97,26 @@ precioPorGrupo: false
 
 ## El recorrido
 
-Descubre la mágica ciudad de Segovia a tu propio ritmo con esta visita guiada.
+Segovia cabe en una mañana si se sabe por dónde ir. Esta visita autoguiada os lo resuelve con una aplicación en el móvil: ruta, explicaciones y curiosidades de cada parada, sin grupo ni guía en persona. Dura unas 2 horas y media y la empezáis cuando queráis.
 
-Con un recorrido de más de 2 horas, puede explorar atracciones emblemáticas como el Alcázar, el Acueducto, la Sinagoga o la Alhóndiga.
-
-Esta opción sin horarios ni grupos te permite disfrutar de la ciudad de forma flexible, incluyendo recomendaciones sobre gastronomía y actividades familiares. Disponible en seis idiomas, esta experiencia es ideal para quienes buscan un turismo personalizado y sin complicaciones.
-
-Explore atracciones icónicas y reciba recomendaciones gastronómicas.
+La ciudad es alargada, con el Acueducto en un extremo y el Alcázar en el otro, y la ruta la recorre de punta a punta pasando por la judería. La aplicación incluye recomendaciones para comer, que en Segovia casi siempre acaban en cochinillo. Las entradas a los monumentos no están incluidas.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Acueducto.** El punto de partida natural, en la plaza del Azoguejo.
+2. **La Alhóndiga.** El antiguo granero municipal, de estilo gótico.
+3. **Sinagoga.** La antigua sinagoga mayor, en el barrio judío.
+4. **Alcázar.** La fortaleza del final del casco, sobre los dos ríos.
+
+## A quién se lo recomiendo
+
+- A quien viene de excursión desde Madrid por su cuenta, en tren o autobús.
+- A quien quiere parar a comer sin mirar el reloj.
+
+## A quién no se lo recomiendo
+
+- A quien quiere explicación dentro del Alcázar o la Catedral: la aplicación cubre el recorrido exterior.
+- A quien prefiere un guía local.
 
 ## Cómo funciona
 

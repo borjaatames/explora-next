@@ -97,32 +97,25 @@ precioPorGrupo: false
 
 ## The itinerary
 
-Discover the magical city of Toledo at your own pace with this guided tour.
+Toledo is a maze, and getting lost is part of the charm, but not when you have a single day. This self-guided visit brings order: an app on your phone with the route, the explanation of each stop and a few curiosities, which you follow at your own pace. There is no guide in person. It lasts about 3 and a half hours.
 
-With a tour of more than 2 hours, you can explore emblematic attractions such as the Alcázar, the Cathedral, or the Jewish Quarter of the city.
-
-This option without schedules or groups allows you to enjoy the city flexibly, including recommendations on gastronomy and family activities. Available in six languages, this experience is ideal for those looking for personalized tourism without complications.
-
-3h self-guided tour with + 15 points of interest
+The route crosses the old town from east to west, from the upper part to the Jewish quarter, and adds suggestions for eating. Admissions to the monuments are not included; the app tells you what each one holds so you can decide which to enter.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Alcázar.** The fortress at the highest point of the city.
+2. **Cathedral.** The Primate Cathedral, in the centre of the old town.
+3. **Jewish quarter.** The synagogues and narrow streets on the west side.
+
+## Who I recommend it for
+
+- Anyone arriving by train from Madrid who wants to explore independently.
+- Anyone who has been inside the monuments before and wants to stroll with context.
+
+## Who I don't recommend it for
+
+- Anyone who wants an explanation inside the Cathedral or the synagogues.
+- Anyone who struggles with slopes: Toledo is all up and down.
 
 ## How it works
 

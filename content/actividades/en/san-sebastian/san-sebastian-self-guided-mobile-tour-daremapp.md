@@ -97,32 +97,25 @@ precioPorGrupo: false
 
 ## The itinerary
 
-Discover the magical city of San Sebastian at your own pace with this guided tour.
+San Sebastián is a city for unhurried walking, and this self-guided visit goes at that pace: an app on your phone with the route, the explanations and the curiosities of each stop, which you start when it suits you and pause for a pintxo. There is no guide in person. The content lasts about 3 and a half hours.
 
-With a tour of more than 2 hours, you can explore iconic attractions such as La Concha Beach, the Church of the Good Shepherd or the San Telmo Museum.
-
-This option without schedules or groups allows you to enjoy the city flexibly, including recommendations on gastronomy and family activities. Available in six languages, this experience is ideal for those looking for hassle-free personalized tourism.
-
-Explore iconic attractions and receive food recommendations.
+The route links the bay with the 19th-century district and the Old Town, and includes food recommendations, which here are no minor detail.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **La Concha beach.** The promenade and its white railing facing the bay.
+2. **Buen Pastor Cathedral.** The large neo-Gothic church of the new town.
+3. **San Telmo Museum.** The former convent at the foot of Mount Urgull, in the Old Town.
+
+## Who I recommend it for
+
+- Anyone who wants to understand the city and eat well on the way.
+- Couples or solo travellers who prefer to go their own way.
+
+## Who I don't recommend it for
+
+- Anyone looking for a guided pintxos crawl: the app recommends but does not take you from bar to bar.
+- Anyone who prefers a local guide telling the city's story in person.
 
 ## How it works
 

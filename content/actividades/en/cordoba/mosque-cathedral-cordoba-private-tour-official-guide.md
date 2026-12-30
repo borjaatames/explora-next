@@ -96,7 +96,7 @@ preciosGrupo:
 
 ## The itinerary
 
-You can walk through the Mosque-Cathedral on your own in twenty minutes and leave without having understood it. With an official guide just for you, in an hour and a quarter you see the building for what it is: a mosque enlarged four times over two centuries, with a cathedral built inside it.
+You can walk through the Mosque-Cathedral on your own in twenty minutes and leave without having understood it. With an official guide just for you, in an hour and a quarter you see the building for what it is: a mosque enlarged several times over two centuries, with a cathedral built inside it.
 
 The visit follows that order. You start in the Patio de los Naranjos and the oldest part of the prayer hall, move through the extensions to the mihrab and finish in the Christian cathedral, in the middle of the forest of columns. As it is private, the guide adapts the level of detail and you can ask whatever you like.
 

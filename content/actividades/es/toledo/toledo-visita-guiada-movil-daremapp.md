@@ -97,32 +97,25 @@ precioPorGrupo: false
 
 ## El recorrido
 
-Descubre la mágica ciudad de Toledo a tu propio ritmo con esta visita guiada.
+Toledo es un laberinto, y perderse forma parte de la gracia, pero no cuando se tiene un solo día. Esta visita autoguiada pone orden: una aplicación en el móvil con la ruta, la explicación de cada parada y algunas curiosidades, que seguís a vuestro ritmo. No hay guía en persona. Dura unas 3 horas y media.
 
-Con un recorrido de más de 3 horas, puede explorar atracciones emblemáticas como el Alcázar, la Catedral o el Barrio Judío
-
-Esta opción sin horarios ni grupos te permite disfrutar de la ciudad de forma flexible, incluyendo recomendaciones sobre gastronomía y actividades familiares. Disponible en seis idiomas, esta experiencia es ideal para quienes buscan un turismo personalizado y sin complicaciones.
-
-Explore atracciones icónicas y reciba recomendaciones gastronómicas.
+El recorrido cruza el casco de este a oeste, de la parte alta a la judería, y añade recomendaciones para comer. Las entradas a los monumentos no están incluidas; la aplicación os cuenta lo que hay en cada uno para que decidáis en cuál entrar.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Alcázar.** La fortaleza del punto más alto de la ciudad.
+2. **Catedral.** La Catedral Primada, en el centro del casco.
+3. **Barrio judío.** Las sinagogas y las calles estrechas del lado oeste.
+
+## A quién se lo recomiendo
+
+- A quien llega en tren desde Madrid y quiere moverse por libre.
+- A quien ya ha entrado en los monumentos otra vez y quiere pasear con contexto.
+
+## A quién no se lo recomiendo
+
+- A quien quiere explicación dentro de la Catedral o las sinagogas.
+- A quien tiene problemas con las cuestas: Toledo es todo subir y bajar.
 
 ## Cómo funciona
 

@@ -93,29 +93,25 @@ precioPorGrupo: false
 
 ## El recorrido
 
-Descubre la mágica ciudad de Tenerife a tu propio ritmo con esta visita guiada
+Una visita autoguiada por **Santa Cruz de Tenerife**, la capital, con una aplicación en el móvil: ruta, explicaciones y curiosidades de cada parada, a vuestro ritmo y sin guía en persona. El contenido da para unas 3 horas y media.
 
-Con un recorrido de más de 2 horas, puede explorar atracciones icónicas como la Parroquia de San Francisco, el Centro de Arte La Recova o el Barranco de Santos.
-
-Esta opción sin horarios ni grupos te permite disfrutar de la ciudad de forma flexible, incluyendo recomendaciones sobre gastronomía y actividades familiares. Disponible en seis idiomas, esta experiencia es ideal para quienes buscan un turismo personalizado y sin complicaciones.
-
-Explore atracciones icónicas y reciba recomendaciones gastronómicas.
+Santa Cruz es la ciudad que casi todos los turistas se saltan camino del Teide o de las playas. La ruta recorre su centro, llano y fácil de andar, entre plazas con laureles de Indias, iglesias y edificios del siglo XX, con recomendaciones para comer.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Parroquia de San Francisco.** Iglesia barroca en una de las plazas más bonitas del centro.
+2. **Centro de Arte La Recova.** El antiguo mercado, hoy sala de exposiciones.
+3. **Barranco de Santos.** El cauce que atraviesa la ciudad, junto al casco más antiguo.
+
+## A quién se lo recomiendo
+
+- A quien llega en crucero al puerto de Santa Cruz.
+- A quien tiene un día nublado y busca un plan urbano.
+
+## A quién no se lo recomiendo
+
+- A quien espera naturaleza: es una ruta de ciudad.
+- A quien se aloja en el sur: son más de dos horas de carretera entre ida y vuelta.
 
 ## Cómo funciona
 

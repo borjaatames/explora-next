@@ -93,15 +93,27 @@ preciosGrupo:
 
 ## The itinerary
 
-Experience Gran Canaria’s wild heart on a private ride through its most dramatic mountain scenery, guided by your English-speaking driver. Begin at Presa de Chira, a tranquil highland reservoir framed by steep slopes and pine forests. Wind along scenic mountain roads to Ayacata, a quiet hamlet surrounded by rocky outcrops and almond groves, perfect for a peaceful pause. Continue to San Bartolomé de Tirajana (Tunte), a charming village with traditional Canarian character, a historic church, and sunlit cafés. End in the lush valley of Fataga, known as the “Valley of a Thousand Palms,” where whitewashed houses and terraced hillsides create postcard views. Fully customizable, this off-the-beaten-path journey offers authentic landscapes, serene villages, and panoramic viewpoints—returning you to your hotel with a lasting connection to Gran Canaria’s rugged beauty.
+Six hours on the mountain roads of southern Gran Canaria, among reservoirs, crags and ravines. The "safari" refers to the dry, rugged landscape: it is done in a private car with a driver, not a group 4×4.
+
+The first stop is the **Chira reservoir**, set among pine-covered slopes. From there you continue to **Ayacata**, a hamlet at the foot of Roque Nublo surrounded by almond trees. **San Bartolomé de Tirajana** is the historic head town of the district, with traditional Canarian houses, and you finish by driving down through **Fataga**, the valley of a thousand palms. There is time to stop at viewpoints and have a drink in a village bar.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Pickup.** At your accommodation in Gran Canaria.
+2. **Chira reservoir.** A mountain reservoir among pines and steep slopes.
+3. **Ayacata.** A highland hamlet among large rock formations.
+4. **San Bartolomé de Tirajana.** A historic town of Canarian houses, in the Tirajana caldera.
+5. **Fataga.** White houses among palm trees, at the bottom of the ravine.
+
+## Who I recommend it for
+
+- Anyone staying in the south who wants mountains without a whole day out.
+- Photographers and people who enjoy a scenic drive.
+
+## Who I don't recommend it for
+
+- Anyone who gets carsick on bends.
+- Anyone expecting animals or a 4×4 vehicle: it is a panoramic route by car.
 
 ## How it works
 

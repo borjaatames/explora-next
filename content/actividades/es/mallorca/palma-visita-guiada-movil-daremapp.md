@@ -93,28 +93,26 @@ precioPorGrupo: false
 
 ## El recorrido
 
-Descubra la mágica ciudad de Palma de Mallorca a su propio ritmo con esta visita guiada.
+Palma por libre con una aplicación que hace de guía: seguís la ruta en el móvil, escucháis o leéis la explicación de cada parada y os detenéis el tiempo que queráis. Sin grupo, sin horario y sin guía en persona. El recorrido lleva unas 2 horas y media.
 
-Con un recorrido de más de 2 horas, puede explorar atracciones emblemáticas como la Catedral, el Palacio de la Almudaina, el Paseo del Borne y los edificios modernistas más emblemáticos.
-
-Esta opción sin horarios ni grupos te permite disfrutar de la ciudad de forma flexible, incluyendo recomendaciones sobre gastronomía y actividades familiares. Disponible en seis idiomas, esta experiencia es ideal para quienes buscan un turismo personalizado y sin complicaciones.
-
-Explore atracciones icónicas y reciba recomendaciones gastronómicas.
+La ruta arranca junto al mar, donde se levantan la Catedral y el palacio real, y sube hacia el centro comercial y los edificios modernistas, con sugerencias para tomar algo por el camino. No incluye entradas: si queréis ver la Catedral por dentro, comprad la entrada aparte.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Catedral de Mallorca.** La Seu, el gran templo gótico frente a la bahía.
+2. **Palacio de la Almudaina.** La residencia real, justo al lado de la Catedral.
+3. **Paseo del Borne.** El bulevar arbolado del centro.
+4. **Edificios modernistas.** Las fachadas de principios del siglo XX del casco antiguo.
+
+## A quién se lo recomiendo
+
+- A quien llega en crucero y tiene una mañana en Palma.
+- A quien quiere ir parando en tiendas y terrazas sin retrasar a nadie.
+
+## A quién no se lo recomiendo
+
+- A quien prefiere un guía que responda preguntas.
+- A quien quiere visitar por dentro la Catedral con explicación: la aplicación os deja en la puerta.
 
 ## Cómo funciona
 

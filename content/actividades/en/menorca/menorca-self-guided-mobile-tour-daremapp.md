@@ -97,21 +97,24 @@ precioPorGrupo: false
 
 ## The itinerary
 
-Discover the magical island of Menorca at your own pace with this guided tour using the app.
+A guide to Menorca on your phone for exploring the island your own way. The app proposes the route, explains each place and adds recommendations, and you set the pace and provide the transport: there is no guide in person and no vehicle included.
 
-With a tour of more than 2 hours, you can tour the island and visit its two most important cities: Citadel and Mahon. Discover the best places and recommendations of the Balearic island.
-
-This option without schedules or groups allows you to enjoy the city flexibly, including recommendations on gastronomy and family activities. Available in six languages, this experience is ideal for those looking for hassle-free personalized tourism.
-
-Explore iconic attractions and receive food recommendations.
+The backbone is the island's two cities, at opposite ends: **Ciutadella**, the former capital, all golden stone and palaces, and **Maó**, on one of the largest natural harbours in the Mediterranean. Between the two, the app points out the best places to stop. The content covers about 3 and a half hours, not counting travel.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Ciutadella.** The cathedral, arcaded streets and harbour of the old capital.
+2. **Maó.** The present capital, with its port and British heritage.
+
+## Who I recommend it for
+
+- Anyone hiring a car who wants an explanation without booking a guide.
+- Anyone who prefers to spread the visit over two days.
+
+## Who I don't recommend it for
+
+- Anyone without a car: the two cities are 45 kilometres apart.
+- Anyone looking for coves and beaches: the route is mainly urban.
 
 ## How it works
 

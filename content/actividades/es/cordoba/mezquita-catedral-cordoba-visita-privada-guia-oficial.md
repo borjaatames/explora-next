@@ -95,7 +95,7 @@ preciosGrupo:
 
 ## El recorrido
 
-La Mezquita-Catedral se puede recorrer por libre en veinte minutos y salir sin haber entendido nada. Con un guía oficial solo para vosotros, en una hora y cuarto se ve el edificio como lo que es: una mezquita ampliada cuatro veces a lo largo de dos siglos, con una catedral levantada dentro.
+La Mezquita-Catedral se puede recorrer por libre en veinte minutos y salir sin haber entendido nada. Con un guía oficial solo para vosotros, en una hora y cuarto se ve el edificio como lo que es: una mezquita ampliada varias veces a lo largo de dos siglos, con una catedral levantada dentro.
 
 La visita sigue ese orden. Se empieza en el Patio de los Naranjos y en la parte más antigua de la sala de oración, se avanza por las ampliaciones hasta el mihrab y se termina en la catedral cristiana, en el centro del bosque de columnas. Al ser privada, el guía adapta el nivel de detalle y podéis preguntar lo que queráis.
 

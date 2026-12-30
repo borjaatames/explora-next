@@ -98,12 +98,24 @@ preciosGrupo:
 
 ## The itinerary
 
-Experience the thrill of Andalusia’s mountains with a private full-day ride to the iconic Caminito del Rey and peaceful El Chorro village. After pickup from Málaga, head inland to the 1Caminito del Rey Trailhead, where you’ll walk along stunning cliffside paths through narrow gorges and towering rock walls—an unforgettable adventure with epic views. After the hike, unwind in 2El Chorro Village, a charming mountain hamlet where you can enjoy a drink or tapas while soaking in the tranquil riverside scenery and dramatic landscape. The tour is fully customizable to suit your pace and interests, and includes pickup and dropoff with a professional English-speaking driver. Whether you're in it for the adrenaline, the nature, or the local atmosphere, this trip delivers it all in one rugged and memorable day. Please note: Caminito del Rey tickets are not included in the ride price.
+This is private transport for doing the Caminito del Rey, not the ticket: a driver takes you from Málaga to the entrance, waits and brings you back. Entry to the Caminito is not included and sells out weeks ahead, so you need to have bought it before booking the car.
+
+The **Caminito del Rey** is a walkway pinned to the walls of the Gaitanes gorge, above the Guadalhorce river; the route is linear, north to south, and takes three to four hours including the access paths. At the end the driver collects you in **El Chorro**, the hamlet at the foot of the gorge, where there are bars for a bite with views of the rock walls. In all, 7 hours.
 
 ## Day by day
 
-1. ****
-1. ****
+1. **Caminito del Rey.** The walkway hanging over the gorge. Entry not included.
+2. **El Chorro.** A hamlet at the foot of the gorge, for tapas before heading back.
+
+## Who I recommend it for
+
+- Anyone who already has a ticket and does not want to depend on the train or the shuttle bus.
+- Groups of up to four who share the cost of the car.
+
+## Who I don't recommend it for
+
+- Anyone without a ticket yet: a tour that already includes it is a better choice.
+- Anyone with vertigo or with children under 8, who are not admitted.
 
 ## How it works
 

@@ -98,18 +98,28 @@ preciosGrupo:
 
 ## El recorrido
 
-Navegación privada por la costa de Ibiza con patrón profesional. Según el tiempo y lo que prefiráis, el barco puede ir hacia Formentera, Espalmador, Ses Salines o Es Vedrà, con paradas para bañarse y hacer esnórquel en calas de agua transparente.
+Ocho horas en un barco solo para vuestro grupo, con patrón, saliendo de **Cala Jondal**, en el sur de Ibiza. El plan es sencillo: navegar, fondear en aguas transparentes, bañarse y llegar hasta Formentera.
 
-Sale del club Tropicana Eivissa, en Cala Jondal (Sant Josep).
+Se costea el sur de la isla, con sus acantilados y cuevas, y se fondea en una cala apartada para el primer baño. Después se cruza hasta **Espalmador**, el islote protegido entre Ibiza y Formentera, y se sigue a **Ses Illetes**, la playa más conocida de Formentera, donde podéis desembarcar para comer o quedaros a bordo. A bordo hay nevera, tablas de paddle surf y equipo de snorkel; la comida la lleváis vosotros o la tomáis en tierra. Las bebidas alcohólicas no están incluidas.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Salida de Cala Jondal.** Embarque en la bahía, en la costa sur de Ibiza.
+2. **Costa sur de Ibiza.** Navegación junto a acantilados, playas y cuevas.
+3. **Cala apartada.** Primer fondeo para bañarse y hacer snorkel.
+4. **Espalmador.** Reserva natural entre las dos islas, con tiempo para paddle surf.
+5. **Ses Illetes (Formentera).** Arena blanca y agua turquesa; comida en la isla o a bordo.
+6. **Regreso a Cala Jondal.** Travesía de vuelta a última hora de la tarde.
+
+## A quién se lo recomiendo
+
+- A familias o grupos de amigos que quieren un día entero de mar sin compartir barco.
+- A quien quiere pisar Formentera sin depender del ferry.
+
+## A quién no se lo recomiendo
+
+- A quien se marea navegando: son muchas horas a bordo.
+- A quien espera comida incluida: hay que traerla o pagarla en tierra.
 
 ## Cómo funciona
 

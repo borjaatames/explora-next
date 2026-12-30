@@ -88,20 +88,26 @@ precioPorGrupo: false
 
 ## The itinerary
 
-Discover the breathtaking Anaga Rural Park, a UNESCO Biosphere Reserve on Tenerife, where ancient laurel forests whisper secrets of the past and dramatic landscapes unfold like a living tapestry. Immerse yourself in one of the oldest natural spaces in the Canary Islands, with relict vegetation from the Tertiary era, misty trails, and panoramic views blending rugged mountains with the sparkling Atlantic Ocean.
+A day of guided hiking in the Anaga Rural Park, in a group, with pickup along the north coast of Tenerife from Garachico to Bajamar. For anyone staying in that part of the island it is the way to reach Anaga without a car. It lasts about 7 hours.
 
-Guided by passionate local experts, join a shared group for an intimate and rewarding hiking adventure. Watch Fairy-Tail Tunnel
-
-After a convenient morning pick-up, visit three iconic viewpoints with stunning panoramas of the coastline and peaks. Step into the enchanted laurel forest — a rare ecosystem that feels like travelling back in time.
-
-Enjoy a moderate 3-hour hike (5.5 km, 220 m ascent) starting at 420 m altitude: explore a picturesque mountain gorge and walk alongside impressive man-made water canals carved centuries ago. Plenty of stops for photos and stories along the way.
+The morning begins with three viewpoints over the coast and the peaks, and a first walk in the laurel forest, the humid woodland that covered the Mediterranean millions of years ago. The main hike is moderate: about 3 hours, 5.5 kilometres and 220 metres of ascent, through a ravine and beside water channels cut centuries ago, to a hamlet where half the houses are caves. Water and food are not included.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Pickup on the north coast.** Garachico, Icod, La Orotava, Puerto de la Cruz and other points as far as Bajamar.
+2. **First viewpoint.** A view of the coast, about half an hour from the last pickup.
+3. **Summit viewpoints and laurel forest.** A 360° panorama on clear days and a stretch through the forest.
+4. **The hike.** Through the ravine and along the water channels to a village of cave houses.
+
+## Who I recommend it for
+
+- Anyone staying in the north who wants a guided hike without driving.
+- Walkers of normal fitness looking for something moderate.
+
+## Who I don't recommend it for
+
+- Anyone who wants a private outing: here you share the group.
+- Anyone with small children or without proper walking shoes.
 
 ## How it works
 

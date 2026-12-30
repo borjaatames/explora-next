@@ -97,26 +97,25 @@ precioPorGrupo: false
 
 ## El recorrido
 
-Descubre la mágica ciudad de Logroño a tu propio ritmo con esta visita guiada.
+Logroño se ve bien a pie en un par de horas, y esta visita autoguiada os da el hilo: una aplicación en el móvil que traza la ruta, explica curiosidades y leyendas de cada punto y, de paso, os va planteando preguntas para hacerlo más entretenido. No hay guía en persona ni horario; empezáis cuando queráis.
 
-Con un recorrido de más de 3 horas, puede explorar atracciones emblemáticas como el Puente de Piedra, el Paseo del Espolón o la Catedral de Santa María de la Redonda.
-
-Esta opción sin horarios ni grupos te permite disfrutar de la ciudad de forma flexible, incluyendo recomendaciones sobre gastronomía y actividades familiares. Disponible en seis idiomas, esta experiencia es ideal para quienes buscan un turismo personalizado sin complicaciones.
+El recorrido, de unas 2 horas y media, va del Ebro al centro: se cruza el casco antiguo, se pasa por la concatedral y se acaba en la zona de paseo. Encaja bien antes de ir de pinchos a la calle Laurel.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Puente de Piedra.** La entrada histórica a la ciudad sobre el Ebro, paso del Camino de Santiago.
+2. **Concatedral de Santa María de la Redonda.** Con sus dos torres barrocas, en la plaza del Mercado.
+3. **Paseo del Espolón.** El parque central, con la estatua de Espartero.
+
+## A quién se lo recomiendo
+
+- A quien hace noche en Logroño de paso y quiere algo más que la calle Laurel.
+- A familias: las preguntas de la aplicación entretienen a los niños.
+
+## A quién no se lo recomiendo
+
+- A quien quiere que le cuenten la ciudad en persona.
+- A quien solo viene por el vino: esto es una visita urbana, sin bodegas.
 
 ## Cómo funciona
 

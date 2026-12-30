@@ -97,37 +97,26 @@ precioPorGrupo: false
 
 ## El recorrido
 
-Descubre la mágica ciudad de Zaragoza a tu propio ritmo con esta visita guiada.
+Zaragoza tiene dos mil años superpuestos en un centro que se anda fácil: romana, musulmana, mudéjar y barroca. Esta visita autoguiada os los va señalando desde una aplicación en el móvil, con ruta, explicaciones y curiosidades, sin guía en persona ni horario. Es la más larga de la serie: unas 4 horas y media.
 
-Con un recorrido de más de 4 horas, puede explorar atracciones icónicas como el Teatro de Caesaraugusta, la Plaza de San Felipe, la Muralla Romana o la Basílica del Pilar.
-
-Esta opción sin horarios ni grupos te permite disfrutar de la ciudad de forma flexible, incluyendo recomendaciones sobre gastronomía y actividades familiares. Disponible en seis idiomas, esta experiencia es ideal para quienes buscan un turismo personalizado y sin complicaciones.
-
-Explore atracciones icónicas y reciba recomendaciones gastronómicas.
+El recorrido empieza por la Caesaraugusta romana, sigue por las plazas del casco antiguo y termina junto al Ebro, en la plaza del Pilar. Incluye recomendaciones para ir de tapas, que en Zaragoza se hace en El Tubo.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Teatro de Caesaraugusta.** Los restos del teatro romano, en pleno centro.
+2. **Plaza de San Felipe.** Plaza tranquila con palacios renacentistas.
+3. **Muralla romana.** El tramo que se conserva junto al mercado.
+4. **Basílica del Pilar.** El gran templo barroco a orillas del Ebro.
+
+## A quién se lo recomiendo
+
+- A quien para en Zaragoza de camino entre Madrid y Barcelona.
+- A quien quiere repartir la visita y comer a mitad de ruta.
+
+## A quién no se lo recomiendo
+
+- A quien quiere entrar en la Aljafería con explicación: queda fuera del recorrido.
+- A quien prefiere una visita con guía en persona.
 
 ## Cómo funciona
 

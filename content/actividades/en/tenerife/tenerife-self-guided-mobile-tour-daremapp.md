@@ -93,27 +93,25 @@ precioPorGrupo: false
 
 ## The itinerary
 
-Discover the magical city of Santa Cruz de Tenerife at your own pace with this guided tour
+A self-guided visit of **Santa Cruz de Tenerife**, the capital, with an app on your phone: route, explanations and curiosities for each stop, at your own pace and with no guide in person. The content covers about 3 and a half hours.
 
-With a tour of more than 2 hours, you can explore emblematic attractions such as the Parish of San Francisco, the La Recova Art Center, or the Santos Barranco.
-
-This option without schedules or groups allows you to enjoy the city flexibly, including recommendations on gastronomy and family activities. Available in six languages, this experience is ideal for those looking for personalized tourism without complications.
+Santa Cruz is the city almost every tourist skips on the way to Teide or the beaches. The route covers its centre, flat and easy to walk, among squares shaded by Indian laurels, churches and 20th-century buildings, with suggestions for eating.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Church of San Francisco.** A baroque church on one of the prettiest squares in the centre.
+2. **La Recova Art Centre.** The old market, now an exhibition space.
+3. **Barranco de Santos.** The ravine that crosses the city, beside its oldest quarter.
+
+## Who I recommend it for
+
+- Anyone arriving by cruise ship at the port of Santa Cruz.
+- Anyone with a cloudy day looking for an urban plan.
+
+## Who I don't recommend it for
+
+- Anyone expecting nature: this is a city route.
+- Anyone staying in the south: it is more than two hours' driving there and back.
 
 ## How it works
 

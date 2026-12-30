@@ -97,21 +97,24 @@ precioPorGrupo: false
 
 ## El recorrido
 
-Descubre la mágica isla de Menorca a tu propio ritmo con esta visita guiada con la aplicación.
+Una guía de Menorca en el móvil para recorrer la isla a vuestro aire. La aplicación propone la ruta, explica cada lugar y añade recomendaciones, y vosotros ponéis el ritmo y el transporte: no hay guía en persona ni vehículo incluido.
 
-Con un recorrido de más de 2 horas, puedes recorrer la isla y visitar sus dos ciudades más importantes: Ciudadela y Mahón. Descubre los mejores lugares y recomendaciones de la isla balear.
-
-Esta opción sin horarios ni grupos te permite disfrutar de la ciudad de forma flexible, incluyendo recomendaciones sobre gastronomía y actividades familiares. Disponible en seis idiomas, esta experiencia es ideal para quienes buscan un turismo personalizado y sin complicaciones.
-
-Explore atracciones icónicas y reciba recomendaciones gastronómicas.
+El eje son las dos ciudades de la isla, en extremos opuestos: **Ciutadella**, la antigua capital, de piedra dorada y palacios, y **Maó**, sobre uno de los puertos naturales más grandes del Mediterráneo. Entre una y otra, la aplicación señala los mejores sitios para parar. El contenido da para unas 3 horas y media, sin contar los desplazamientos.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Ciutadella.** La catedral, las calles porticadas y el puerto de la antigua capital.
+2. **Maó.** La capital actual, con su puerto y su herencia británica.
+
+## A quién se lo recomiendo
+
+- A quien alquila coche y quiere una explicación sin contratar un guía.
+- A quien prefiere repartir la visita en dos días.
+
+## A quién no se lo recomiendo
+
+- A quien no tiene coche: las dos ciudades están a 45 kilómetros.
+- A quien busca calas y playas: la ruta es sobre todo urbana.
 
 ## Cómo funciona
 

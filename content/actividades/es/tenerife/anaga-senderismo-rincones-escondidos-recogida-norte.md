@@ -86,16 +86,26 @@ precioPorGrupo: false
 
 ## El recorrido
 
-Ruta guiada por el Parque Rural de Anaga, Reserva de la Biosfera de la UNESCO, entre bosques de laurisilva y paisajes de barrancos. Es uno de los espacios naturales más antiguos de Canarias.
+Una jornada de senderismo guiado en el Parque Rural de Anaga, en grupo, con recogida a lo largo de la costa norte de Tenerife, de Garachico a Bajamar. Para quien se aloja en esa parte de la isla es la manera de llegar a Anaga sin coche. Dura unas 7 horas.
 
-Incluye recogida en Puerto de la Cruz o Icod de los Vinos, vehículo con aire acondicionado, guía y bastones.
+La mañana empieza con tres miradores sobre la costa y las cumbres, y un primer paseo por la laurisilva, el bosque húmedo que cubría el Mediterráneo hace millones de años. La caminata principal es moderada: unas 3 horas, 5,5 kilómetros y 220 metros de subida, por un barranco y junto a canales de agua excavados hace siglos, hasta un caserío donde la mitad de las casas son cuevas. Agua y comida no incluidas.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Recogida en la costa norte.** Garachico, Icod, La Orotava, Puerto de la Cruz y otros puntos hasta Bajamar.
+2. **Primer mirador.** Vista de la costa, a una media hora de la última recogida.
+3. **Miradores de cumbre y laurisilva.** Panorámica de 360° en días claros y un tramo por el bosque.
+4. **Ruta a pie.** Por el barranco y los canales de agua hasta un pueblo de casas cueva.
+
+## A quién se lo recomiendo
+
+- A quien se aloja en el norte y quiere una ruta guiada sin conducir.
+- A caminantes con forma física normal que buscan algo moderado.
+
+## A quién no se lo recomiendo
+
+- A quien quiere una salida privada: aquí se comparte grupo.
+- A quien viaja con niños pequeños o no lleva calzado de montaña.
 
 ## Cómo funciona
 
