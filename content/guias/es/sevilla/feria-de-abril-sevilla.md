@@ -1,6 +1,7 @@
 ---
 titulo: "Feria de Abril de Sevilla 2027: fechas, casetas abiertas y cómo vivirla sin invitación"
-descripcion: "Feria de Abril 2027 (12-18 de abril): alumbrado, casetas públicas, paseo de caballos, qué beber y cómo llegar. Guía práctica para visitarla aunque no conozcas a nadie."
+descripcion: "Feria de Abril de Sevilla 2027: alumbrado la noche del lunes 12 y feria del 13 al 18 de abril. Casetas públicas, cómo llegar y cómo vivirla sin invitación."
+metaTitle: "Feria de Abril 2027: fechas, del 12 al 18 de abril"
 categoria: "sevilla"
 slug: "feria-de-abril-sevilla"
 fecha: "2026-07-20"

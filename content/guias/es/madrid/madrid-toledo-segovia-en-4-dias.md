@@ -1,6 +1,7 @@
 ---
 titulo: "Madrid, Toledo y Segovia en 4 días: itinerario con trenes, horarios y entradas"
 descripcion: "4 días con base en Madrid: 2 de ciudad (Palacio Real, Prado, Retiro), Toledo en Avant (33 min) y Segovia (unos 30 min). Trenes, entradas, qué reservar y presupuesto."
+metaTitle: "Madrid en 4 días con Toledo y Segovia: itinerario"
 categoria: "madrid"
 slug: "madrid-toledo-segovia-en-4-dias"
 fecha: "2026-06-28"

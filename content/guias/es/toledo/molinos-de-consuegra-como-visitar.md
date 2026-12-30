@@ -1,7 +1,7 @@
 ---
 titulo: "Molinos de Consuegra: cómo visitarlos desde Toledo"
-descripcion: "Guía de los molinos de viento de Consuegra, a 65 km de Toledo: los doce molinos del cerro Calderico, el castillo de la Muela, cuáles se visitan por dentro, mejor hora y cómo ir desde Toledo y Madrid."
-metaTitle: "Molinos de Consuegra: cómo visitarlos"
+descripcion: "Molinos de viento de Consuegra, a 65 km de Toledo: los doce molinos del cerro Calderico, cuáles se visitan por dentro, la mejor hora y cómo ir desde Toledo y Madrid."
+metaTitle: "Molinos de viento de Consuegra: cómo visitarlos"
 respuestaCorta: "Los **molinos de Consuegra** están a **65 km de Toledo** (45 minutos) y a 130 km de Madrid. Son **doce molinos de viento** alineados en la cresta del **cerro Calderico**, junto a un **castillo** medieval. Subir y pasear entre ellos es **gratis**; se paga por entrar al castillo y a los molinos visitables. Calcula **dos horas**. La mejor luz es al **atardecer**."
 categoria: "toledo"
 slug: "molinos-de-consuegra-como-visitar"

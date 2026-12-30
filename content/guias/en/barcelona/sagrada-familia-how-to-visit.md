@@ -150,4 +150,4 @@ In the morning the east (Nativity) windows glow blue and green; in the afternoon
 - **The Passion façade.** Austere, almost Cubist figures by Josep Maria Subirachs, a deliberate contrast with the Nativity.
 - **The crypt and Gaudí Museum.** Gaudí's tomb, catenary models and original plans. Many visitors skip it; give it 15–20 minutes, it explains what you saw upstairs.
 
-Fitting it into a longer stay? See [Barcelona in 1 day](/en/guides/barcelona/barcelona-in-1-day) or [Barcelona in 3 days](/en/guides/barcelona/barcelona-in-3-days).
+Fitting it into a longer stay? See [Barcelona in 1 day](/en/guides/barcelona/barcelona-in-1-day) or [Barcelona in 3 days](/en/guides/barcelona/barcelona-in-3-days). And if you want a guide just for your group, [Sagrada Familia private tour](/en/guides/barcelona/sagrada-familia-private-tour-prices-which-to-choose) has the prices and when it is worth it.

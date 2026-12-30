@@ -107,4 +107,4 @@ Tiempo realista: 1 h 30 a 2 horas sin torres, 2 h 30 a 3 con torres.
 
 ## En una frase
 
-Entrada reservada con semanas, la franja de las 9:00, ropa de iglesia y tiempo para mirar arriba: así se ve el edificio religioso más ambicioso del último siglo, y no una hora en un parque temático con vidrieras bonitas. Para encajarla, [Barcelona en 1 día](/guias/barcelona/barcelona-en-1-dia) o [en 3 días](/guias/barcelona/barcelona-en-3-dias).
+Entrada reservada con semanas, la franja de las 9:00, ropa de iglesia y tiempo para mirar arriba: así se ve el edificio religioso más ambicioso del último siglo, y no una hora en un parque temático con vidrieras bonitas. Para encajarla, [Barcelona en 1 día](/guias/barcelona/barcelona-en-1-dia) o [en 3 días](/guias/barcelona/barcelona-en-3-dias). Y si queréis un guía solo para vuestro grupo, en [Sagrada Familia: visita privada](/guias/barcelona/sagrada-familia-visita-privada-precios-cual-elegir) están los precios y cuándo compensa.

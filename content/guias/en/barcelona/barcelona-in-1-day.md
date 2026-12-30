@@ -149,4 +149,4 @@ A last-minute hotel (the Barcelona average was about €195 a night in the first
 
 ## In one line
 
-Book the Sagrada Familia and Park Güell, eat in El Born and see the whole city from the Bunkers before walking down to Park Güell. Then come back for [Barcelona in 3 days](/en/guides/barcelona/barcelona-in-3-days). For food, see [eating in Barcelona with criteria](/en/guides/barcelona/eating-in-barcelona-with-criteria).
+Book the Sagrada Familia and Park Güell, eat in El Born and see the whole city from the Bunkers before walking down to Park Güell. Then come back for [Barcelona in 3 days](/en/guides/barcelona/barcelona-in-3-days). For food, see [eating in Barcelona with criteria](/en/guides/barcelona/eating-in-barcelona-with-criteria). And if you would rather get around by car with a driver, [private driver in Barcelona](/en/guides/barcelona/private-driver-barcelona-prices-how-to-book) has the prices by the hour.

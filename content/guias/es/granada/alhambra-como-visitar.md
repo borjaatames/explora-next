@@ -132,4 +132,4 @@ La visita completa lleva **unas 4 horas**.
 
 ## En una frase
 
-La Alhambra se disfruta cuando llegas con la entrada comprada y alguien que te la explique. Si vas a pasar más días en Granada, mira nuestra guía de [Granada en 2 días](/guias/granada/granada-en-2-dias).
+La Alhambra se disfruta cuando llegas con la entrada comprada y alguien que te la explique. Si vas a pasar más días en Granada, mira nuestra guía de [Granada en 2 días](/guias/granada/granada-en-2-dias). Y si preferís un guía solo para vosotros, en [tour privado por la Alhambra](/guias/granada/tour-privado-alhambra-cuanto-cuesta-cual-elegir) están los precios por grupo y cuándo compensa.

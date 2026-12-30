@@ -144,4 +144,4 @@ A full visit takes **about 4 hours**.
 
 ## In one sentence
 
-The Alhambra is best enjoyed with your entry secured and someone to explain it. If you're spending more days in Granada, see our guide to [Granada in 2 days](/en/guides/granada/granada-in-2-days).
+The Alhambra is best enjoyed with your entry secured and someone to explain it. If you're spending more days in Granada, see our guide to [Granada in 2 days](/en/guides/granada/granada-in-2-days). And if you would rather have a guide to yourselves, [Alhambra private tour](/en/guides/granada/alhambra-private-tour-cost-which-to-choose) has the prices per group and when it is worth it.

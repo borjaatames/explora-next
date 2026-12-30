@@ -1,6 +1,6 @@
 ---
 titulo: "Consuegra windmills: how to visit from Toledo"
-descripcion: "Guide to the windmills of Consuegra, 65 km from Toledo: the twelve mills on Cerro Calderico, La Muela Castle, which ones you can go inside, the best time of day and how to get there from Toledo and Madrid."
+descripcion: "The windmills of Consuegra, 65 km from Toledo: the twelve mills on Cerro Calderico, which ones you can go inside, the best time of day and how to get there."
 metaTitle: "Consuegra windmills: how to visit"
 respuestaCorta: "The **Consuegra windmills** are **65 km from Toledo** (45 minutes) and 130 km from Madrid. There are **twelve windmills** lined up along the crest of **Cerro Calderico**, beside a medieval **castle**. Going up and walking among them is **free**; you pay to enter the castle and the mills open to visitors. Allow **two hours**. The best light is at **sunset**."
 categoria: "toledo"

@@ -1,6 +1,7 @@
 ---
 titulo: "Seville April Fair 2027: dates, open casetas and how to enjoy it without an invitation"
-descripcion: "Feria de Abril 2027 (12-18 April): the lighting-up, public casetas, the horse parade, what to drink and how to get there. A practical guide even if you don't know anyone."
+descripcion: "Seville April Fair 2027: lights go on the night of Monday 12 April and the fair runs 13-18 April. Public casetas, how to get there and how to enjoy it uninvited."
+metaTitle: "Seville April Fair 2027: dates (12-18 April) and tips"
 categoria: "sevilla"
 slug: "seville-april-fair"
 fecha: "2026-07-20"

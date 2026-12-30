@@ -105,4 +105,4 @@ Hotel de última hora (la media en Barcelona rondó los 195 € la noche en el p
 
 ## En una frase
 
-Reservar Sagrada Família y Park Güell, comer en el Born y ver toda la ciudad desde los Búnkers antes de bajar al Park Güell: mucho menos turista, mucho más Barcelona. Si te engancha, no alargues el día, vuelve con [tres días](/guias/barcelona/barcelona-en-3-dias). Para comer bien, [comer en Barcelona con criterio](/guias/barcelona/comer-en-barcelona-criterio).
+Reservar Sagrada Família y Park Güell, comer en el Born y ver toda la ciudad desde los Búnkers antes de bajar al Park Güell: mucho menos turista, mucho más Barcelona. Si te engancha, no alargues el día, vuelve con [tres días](/guias/barcelona/barcelona-en-3-dias). Para comer bien, [comer en Barcelona con criterio](/guias/barcelona/comer-en-barcelona-criterio). Y si preferís moveros en coche con conductor, en [chófer privado en Barcelona](/guias/barcelona/chofer-privado-barcelona-precios-como-reservar) están los precios por horas.
