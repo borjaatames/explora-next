@@ -70,8 +70,8 @@ keywords:
 imagen: /images/actividades/salamanca/universidad/fachada-detalle.webp
 imagenAlt: Detail of the University façade
 galeria:
-- src: /images/actividades/salamanca/universidad/universidad-salamanca-patio-claustro-pozo-hero.webp
-  alt: Universidad de Salamanca
+- src: /images/actividades/salamanca/universidad/fachada-universidad.webp
+  alt: "Plateresque façade of the University of Salamanca"
 - src: /images/actividades/salamanca/universidad/universidad-salamanca-explore-stunning-historic-hero.webp
   alt: Universidad de Salamanca
 - src: /images/actividades/salamanca/universidad/biblioteca.webp

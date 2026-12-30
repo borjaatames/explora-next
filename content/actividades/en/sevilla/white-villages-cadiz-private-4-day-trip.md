@@ -102,7 +102,7 @@ preciosGrupo:
 
 ## The itinerary
 
-Four days in the white villages of Cádiz based at the Parador of Arcos de la Frontera, perched over the gorge of the Guadalete. From there you set out each day in a different direction: north, the Sierra de Grazalema, the rainiest area in Spain; south, Vejer and Medina Sidonia, close to the sea. Sleeping in the same place throughout means no packing and free evenings in Arcos.
+Four days in the white villages of Cádiz based at the Parador of Arcos de la Frontera, perched over the gorge of the Guadalete. From there you set out each day in a different direction: north, the Sierra de Grazalema, one of the rainiest areas in Spain; south, Vejer and Medina Sidonia, close to the sea. Sleeping in the same place throughout means no packing and free evenings in Arcos.
 
 You travel with a driver-guide in a Mercedes V-Class, with private guided visits in each village, arrival and departure transfers and the Parador with breakfast.
 

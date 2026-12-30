@@ -102,7 +102,7 @@ preciosGrupo:
 
 ## El recorrido
 
-Cuatro días por los pueblos blancos de Cádiz con base en el Parador de Arcos de la Frontera, asomado al tajo del Guadalete. Desde allí se sale cada día en una dirección: al norte, la sierra de Grazalema, la zona más lluviosa de España; al sur, Vejer y Medina Sidonia, ya cerca del mar. Dormir siempre en el mismo sitio evita hacer maletas y deja las tardes libres en Arcos.
+Cuatro días por los pueblos blancos de Cádiz con base en el Parador de Arcos de la Frontera, asomado al tajo del Guadalete. Desde allí se sale cada día en una dirección: al norte, la sierra de Grazalema, una de las zonas más lluviosas de España; al sur, Vejer y Medina Sidonia, ya cerca del mar. Dormir siempre en el mismo sitio evita hacer maletas y deja las tardes libres en Arcos.
 
 Viajáis con guía-conductor en un Mercedes Clase V, con visitas guiadas privadas en cada pueblo, traslados de llegada y salida y el Parador con desayuno.
 

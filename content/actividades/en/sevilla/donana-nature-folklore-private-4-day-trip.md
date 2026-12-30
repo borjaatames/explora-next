@@ -102,7 +102,7 @@ preciosGrupo:
 
 ## The itinerary
 
-Four days based in the hamlet of El Rocío, on the edge of the marsh, to get to know Doñana from the inside and the pilgrimage that made it famous. Doñana, between Huelva, Seville and Cádiz, is the largest wetland in Europe: shifting dunes, pine woods, lagoons and marsh, with hundreds of thousands of wintering and migrating birds. Here you explore it by 4x4 with a guide, the only way into the protected area.
+Four days based in the hamlet of El Rocío, on the edge of the marsh, to get to know Doñana from the inside and the pilgrimage that made it famous. Doñana, between Huelva, Seville and Cádiz, is one of the most important wetlands in Europe: shifting dunes, pine woods, lagoons and marsh, with hundreds of thousands of wintering and migrating birds. Here you explore it by 4x4 with a guide, the only way into the protected area.
 
 Accommodation is the four-star Hotel La Malvasía, with breakfast, and the outings leave from the hotel each day.
 

@@ -102,7 +102,7 @@ preciosGrupo:
 
 ## El recorrido
 
-Cuatro días con base en la aldea de El Rocío, al borde de la marisma, para conocer Doñana por dentro y la romería que le da fama. Doñana, entre Huelva, Sevilla y Cádiz, es el mayor humedal de Europa: dunas móviles, pinares, lagunas y marisma, con cientos de miles de aves en invernada y en paso. Aquí se recorre en 4x4 con guía, que es la única forma de entrar en la zona protegida.
+Cuatro días con base en la aldea de El Rocío, al borde de la marisma, para conocer Doñana por dentro y la romería que le da fama. Doñana, entre Huelva, Sevilla y Cádiz, es uno de los humedales más importantes de Europa: dunas móviles, pinares, lagunas y marisma, con cientos de miles de aves en invernada y en paso. Aquí se recorre en 4x4 con guía, que es la única forma de entrar en la zona protegida.
 
 El alojamiento es el hotel La Malvasía, de cuatro estrellas, con desayuno, y las excursiones salen cada día del propio hotel.
 
