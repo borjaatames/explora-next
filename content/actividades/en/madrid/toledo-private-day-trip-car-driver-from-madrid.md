@@ -99,22 +99,29 @@ preciosGrupo:
 
 ## The itinerary
 
-Escape the busy city of Madrid, and enjoy a day in the serene city of Toledo with your private local driver/guide. Admire the traditional 12th and 13th-century architecture, visit the city’s most famous art museum, and explore this UNESCO World Heritage site’s most popular landmarks. Throughout the tour, your friendly English-speaking driver will share his local knowledge and give you the most up to date information about each site you visit. Make sure to taste an authentic Spanish lunch in one of the best spots in the city.
+A car with a driver picks you up from your accommodation in Madrid at the time you choose and takes you to Toledo, about an hour away. Once there, the day is yours: the driver drops you at each stop, waits for you and shares what he knows about the city, but you go inside the monuments on your own. You can make every stop or only the ones you fancy, and split the 7 hours however you like.
 
-You can visit all the places on the list or pick only the ones you like. During the stops you can do whatever you want: visit the landmarks, take pictures, ask your driver about the place e.t.c. Take as much time as you want within the overall time limit of the trip.
-
-Visit the Toledo Cathedral, wander around the old city and take breathtaking landscape pictures from Miradao de Valle!
-
-After your visit, your driver will drop you off at your hotel.
+Most people start at the **Cathedral**, continue on foot through the old town and the **Jewish Quarter**, have lunch in the city and leave the **Mirador del Valle** for the end, where you see the whole of Toledo above the Tagus. Tickets for the Cathedral and the Alcázar are not included; you buy them on the spot.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Pickup in Madrid.** The driver collects you from your hotel or apartment at the time you gave when booking.
+2. **Toledo Cathedral.** One of the great Gothic cathedrals of Europe. Entry is not included.
+3. **Alcázar.** The fortress that dominates the city, now a museum. Entry is not included either.
+4. **Old town and Jewish Quarter.** A walk through the narrow streets of the Jewish Quarter, at your own pace.
+5. **Mirador del Valle.** The classic panorama of Toledo from across the river. This is the photo stop.
+6. **Medieval bridge over the Tagus.** A 14th-century pedestrian bridge with river views, before the drive back to Madrid.
+
+## Who I recommend it for
+
+- Anyone who wants to see Toledo without depending on train times or a group.
+- Families or groups of up to four: the price is per car, not per person.
+- Travellers who like to decide on the spot how long to spend at each place.
+
+## Who I don't recommend it for
+
+- Anyone who wants explanations inside the monuments: the driver is not an official guide and does not go in with you.
+- Solo travellers or couples watching the budget: a group day trip costs considerably less.
 
 ## How it works
 

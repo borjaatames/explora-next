@@ -93,16 +93,27 @@ preciosGrupo:
 
 ## El recorrido
 
-Un día para ver dos ciudades Patrimonio de la Humanidad cerca de Madrid. El conductor os recoge en vuestro alojamiento, os lleva primero a Toledo y después a Segovia, y os devuelve a Madrid.
+Dos ciudades Patrimonio de la Humanidad en un solo día y sin cambiar de vehículo: el conductor os recoge en Madrid, os lleva primero a **Toledo** y después a **Segovia**, y os devuelve al alojamiento. Son 9 horas en total, así que conviene salir temprano y tener claro que se ven los imprescindibles de cada ciudad, no todo.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+En Toledo paseáis por el casco antiguo y la Catedral y paráis en el **Mirador del Valle**. En Segovia os espera el **Acueducto** romano y, al final del casco, el **Alcázar**. El conductor habla inglés, os orienta y adapta el orden a lo que prefiráis, pero no es guía oficial y no entra en los monumentos. Las entradas no están incluidas.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Casco antiguo de Toledo.** Calles medievales, la Catedral gótica y la huella de las tres culturas. Tiempo libre para recorrerlo a pie.
+2. **Mirador del Valle.** Parada para la foto de Toledo con la Catedral y el Alcázar recortados sobre el Tajo.
+3. **Acueducto de Segovia.** La gran obra romana de la ciudad, conservada casi intacta en pleno centro.
+4. **Alcázar de Segovia.** La fortaleza sobre el cortado, con sus torres de pizarra. La entrada no está incluida.
+
+## A quién se lo recomiendo
+
+- A quien tiene un solo día libre en Madrid y quiere ver las dos ciudades.
+- A grupos de tres o cuatro personas, que es cuando el precio por coche compensa.
+- A quien prefiere ir de puerta a puerta y no encadenar trenes y autobuses.
+
+## A quién no se lo recomiendo
+
+- A quien quiere ver Toledo o Segovia con calma: cada una merece un día entero.
+- A quien espera visita guiada dentro de la Catedral o el Alcázar: aquí se entra por libre.
 
 ## Cómo funciona
 

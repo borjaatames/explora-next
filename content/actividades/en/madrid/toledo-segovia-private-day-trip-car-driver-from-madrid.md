@@ -98,14 +98,27 @@ preciosGrupo:
 
 ## The itinerary
 
-Experience centuries of Spanish history in a single unforgettable day with this private ride from Madrid to Toledo and Segovia. Your English-speaking driver will pick you up from your hotel and tailor the itinerary to your preferences. First, explore the hilltop city of Toledo, famous for its blend of Christian, Jewish, and Muslim influences. Stroll through its cobbled streets and admire landmarks like the Gothic cathedral. Then, stop at Mirador del Valle for panoramic views of the city. Continue to Segovia, where you’ll marvel at the towering Roman Aqueduct, a feat of ancient engineering. End your journey at the storybook Alcázar of Segovia, perched high on a cliff with ornate interiors and stunning views. After a day filled with history, culture, and unforgettable sights, your driver will return you to Madrid. Note: Entrance fees are not included.
+Two World Heritage cities in one day without changing vehicle: the driver picks you up in Madrid, takes you first to **Toledo** and then to **Segovia**, and brings you back to your accommodation. It is 9 hours in total, so it pays to leave early and accept that you will see the essentials of each city, not everything.
+
+In Toledo you walk through the old town and the Cathedral and stop at the **Mirador del Valle**. In Segovia you have the Roman **Aqueduct** and, at the far end of the old town, the **Alcázar**. The driver speaks English, gives you pointers and adapts the order to what you prefer, but he is not an official guide and does not go inside the monuments. Entrance tickets are not included.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Toledo old town.** Medieval streets, the Gothic Cathedral and the legacy of the three cultures. Free time to explore on foot.
+2. **Mirador del Valle.** A stop for the photo of Toledo, with the Cathedral and the Alcázar above the Tagus.
+3. **Aqueduct of Segovia.** The city's great Roman work, preserved almost intact in the very centre.
+4. **Alcázar of Segovia.** The fortress on the cliff with its slate turrets. Entry is not included.
+
+## Who I recommend it for
+
+- Anyone with a single free day in Madrid who wants to see both cities.
+- Groups of three or four, which is when the per-car price pays off.
+- Travellers who prefer door-to-door transport to stringing together trains and buses.
+
+## Who I don't recommend it for
+
+- Anyone who wants to see Toledo or Segovia unhurried: each deserves a full day.
+- Anyone expecting a guided visit inside the Cathedral or the Alcázar: here you go in on your own.
 
 ## How it works
 

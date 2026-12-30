@@ -93,18 +93,29 @@ preciosGrupo:
 
 ## El recorrido
 
-Un coche con conductor os recoge en Madrid y os lleva a Toledo, a una hora. Allí podéis recorrer el casco histórico, la Catedral y la judería, y parar en el Mirador del Valle para ver la ciudad sobre el Tajo.
+Un coche con conductor os recoge en vuestro alojamiento de Madrid a la hora que elijáis y os lleva a Toledo, a una hora de carretera. Una vez allí el día es vuestro: el conductor os deja en cada parada, os espera y os cuenta lo que sabe de la ciudad, pero dentro de los monumentos entráis por vuestra cuenta. Podéis hacer todas las paradas o solo las que os apetezcan, y repartir el tiempo como queráis dentro de las 7 horas.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+Lo habitual es empezar por la **Catedral**, seguir a pie por el casco histórico y la **Judería**, comer en la ciudad y dejar para el final el **Mirador del Valle**, que es desde donde se ve Toledo entero sobre el Tajo. Las entradas a la Catedral y al Alcázar no están incluidas: se compran allí.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Recogida en Madrid.** El conductor os recoge en el hotel o apartamento a la hora que hayáis indicado al reservar.
+2. **Catedral de Toledo.** Una de las grandes catedrales góticas de Europa. La entrada no está incluida.
+3. **Alcázar.** La fortaleza que domina la ciudad, hoy museo. La entrada tampoco está incluida.
+4. **Casco histórico y Judería.** Paseo a pie por las calles estrechas del barrio judío, a vuestro ritmo.
+5. **Mirador del Valle.** La panorámica clásica de Toledo, al otro lado del río. Es la parada de las fotos.
+6. **Puente medieval sobre el Tajo.** Un puente peatonal del siglo XIV con vistas al río, antes de volver a Madrid.
+
+## A quién se lo recomiendo
+
+- A quien quiere ver Toledo sin depender de horarios de tren ni de un grupo.
+- A familias o grupos de hasta cuatro: el precio es por coche, no por persona.
+- A quien prefiere decidir sobre la marcha cuánto tiempo pasa en cada sitio.
+
+## A quién no se lo recomiendo
+
+- A quien busca explicaciones dentro de los monumentos: el conductor no es guía oficial y no entra con vosotros.
+- A quien viaja solo o en pareja y mira el precio: una excursión en grupo sale bastante más barata.
 
 ## Cómo funciona
 
