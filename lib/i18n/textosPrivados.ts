@@ -55,6 +55,7 @@ export const TEXTOS_PRIVADOS: Record<IdiomaNoEs, TextosPrivados> = {
     verTodas: (n) => `Alle ${n} ansehen`,
     otrasCiudades: "Weitere Städte",
     ciudadTitulo: (nombre) => `Privattouren und Tagesausflüge in ${nombre}`,
+    ciudadMetaTitulo: (nombre) => `Privattouren in ${nombre}: Guides & Tagesausflüge`,
     ciudadIntro: (n) =>
       `${n} Touren und Tagesausflüge nur für deine Gruppe; Abholung und Zeiten hängen von der jeweiligen Tour ab. Wir zeigen den Preis pro Person je nach Gruppengröße, damit du sie mit Gruppentouren vergleichen kannst.`,
     ciudadDescripcion: (n, nombre) =>
@@ -74,6 +75,7 @@ export const TEXTOS_PRIVADOS: Record<IdiomaNoEs, TextosPrivados> = {
     verTodas: (n) => `Voir les ${n}`,
     otrasCiudades: "Autres villes",
     ciudadTitulo: (nombre) => `Visites et excursions privées à ${nombre}`,
+    ciudadMetaTitulo: (nombre) => `Visites privées à ${nombre} : guides et excursions`,
     ciudadIntro: (n) =>
       `${n} visites et excursions rien que pour votre groupe ; la prise en charge et les horaires dépendent de chacune. Nous affichons le prix par personne selon la taille du groupe pour que vous puissiez comparer avec les visites en groupe.`,
     ciudadDescripcion: (n, nombre) =>
@@ -93,6 +95,7 @@ export const TEXTOS_PRIVADOS: Record<IdiomaNoEs, TextosPrivados> = {
     verTodas: (n) => `Vedi tutti e ${n}`,
     otrasCiudades: "Altre città",
     ciudadTitulo: (nombre) => `Tour ed escursioni private a ${nombre}`,
+    ciudadMetaTitulo: (nombre) => `Tour privati a ${nombre}: guide ed escursioni`,
     ciudadIntro: (n) =>
       `${n} tour ed escursioni solo per il tuo gruppo; prelievo e orari dipendono da ciascuno. Mostriamo il prezzo a persona in base al numero di partecipanti, così puoi confrontarli con i tour di gruppo.`,
     ciudadDescripcion: (n, nombre) =>
@@ -112,6 +115,7 @@ export const TEXTOS_PRIVADOS: Record<IdiomaNoEs, TextosPrivados> = {
     verTodas: (n) => `Ver as ${n}`,
     otrasCiudades: "Outras cidades",
     ciudadTitulo: (nombre) => `Visitas e excursões privadas em ${nombre}`,
+    ciudadMetaTitulo: (nombre) => `Visitas privadas em ${nombre}: guias e excursões`,
     ciudadIntro: (n) =>
       `${n} visitas e excursões só para o seu grupo; a recolha e os horários dependem de cada uma. Mostramos o preço por pessoa consoante o tamanho do grupo para que as possa comparar com as visitas em grupo.`,
     ciudadDescripcion: (n, nombre) =>

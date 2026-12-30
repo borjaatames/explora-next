@@ -27,8 +27,8 @@ export { urlHubPrivados, urlPrivadasDeCiudad } from "@/lib/privadosUrls";
 
 const RE_VARIOS_DIAS = /\d+\s*(días|dias|days)\b/i;
 
-/** Excursiones en coche con conductor, por el título de la ficha (ES y EN). */
-const RE_CON_CONDUCTOR = /\b(driver|chauffeur|chófer|chofer|conductor)\b/i;
+/** Excursiones en coche con conductor, por el título de la ficha (en los 6 idiomas). */
+const RE_CON_CONDUCTOR = /\b(driver|chauffeur|chófer|chofer|conductor|fahrer|autista|motorista)\b/i;
 
 /** Privadas de un día de la ciudad: venta directa primero, luego opiniones. */
 export function obtenerPrivadasDeCiudad(idioma: Idioma, ciudad: string): ActividadListItem[] {
@@ -174,9 +174,17 @@ export function faqPrivadas(
           respuesta: `Bei einer privaten Tour seid ihr unter euch: Guide oder Fahrer sind nur für eure Gruppe da, ohne fremde Mitreisende. Was jede Tour in ${lugar} beinhaltet (Eintritte, Abholung an der Unterkunft, Essen), steht auf ihrer Seite.`,
         },
         {
-          pregunta: "Gilt der Preis pro Person oder pro Gruppe?",
-          respuesta: `Das hängt von der Tour ab: ${porGrupo} der ${total} werden pro Gruppe verkauft, der Rest pro Person. Auf den Karten zeigen wir den Preis pro Person bei einer Gruppe von 4; bei Gruppenpreisen findest du auf der Tourseite den Gesamtpreis je nach Gruppengröße.${desde ? ` Die günstigsten gibt es ab ${desde} pro Person.` : ""}`,
+          pregunta: enCiudad ? `Was kostet eine Privattour in ${lugar}?` : "Gilt der Preis pro Person oder pro Gruppe?",
+          respuesta: `Das hängt von der Tour ab: ${porGrupo} der ${total} werden pro Gruppe verkauft, der Rest pro Person. Auf den Karten zeigen wir den Preis pro Person bei einer Gruppe von 4; bei Gruppenpreisen findest du auf der Tourseite den Gesamtpreis je nach Gruppengröße.${desde ? ` Die günstigsten gibt es ab ${desde} pro Person.` : ""}${enCiudad && totalDos ? ` Für zwei Personen kostet die günstigste Tour mit Gruppenpreis insgesamt ${totalDos}.` : ""}`,
         },
+        ...(enCiudad && conCoche > 0
+          ? [
+              {
+                pregunta: `Privater Fahrer oder privater Guide in ${lugar}?`,
+                respuesta: `Mit privatem Fahrer seid ihr nur mit eurer Gruppe im Auto unterwegs, und der Fahrer bringt euch von Ort zu Ort; so seht ihr viel in kurzer Zeit oder kommt aus der Stadt hinaus. Ein privater Guide erklärt euch, was ihr besichtigt, meist zu Fuß oder mit Eintritten. In ${lugar} gibt es ${conCoche} ${conCoche === 1 ? "Tour" : "Touren"} im Auto mit Fahrer und ${conGuia} mit Guide oder in anderem Format; auf jeder Tourseite steht, ob Guide, Fahrer oder beides dabei sind.`,
+              },
+            ]
+          : []),
         {
           pregunta: "Kann ich stornieren?",
           respuesta: `${conCancelacion} der ${total} sind ${plazo((h) => `bis ${h} Stunden vorher`, (a, b) => `je nach Tour bis ${a}-${b} Stunden vorher`, "innerhalb der jeweils angegebenen Frist")} kostenlos stornierbar. Die genauen Bedingungen stehen auf jeder Tourseite neben dem Kalender.`,
@@ -193,9 +201,17 @@ export function faqPrivadas(
           respuesta: `En privé, vous êtes entre vous : le guide ou le chauffeur est réservé à votre groupe, sans inconnus. Ce que comprend chaque visite à ${lugar} (entrées, prise en charge à l’hébergement, repas) est indiqué sur sa page.`,
         },
         {
-          pregunta: "Le prix est-il par personne ou par groupe ?",
-          respuesta: `Cela dépend de la visite : ${porGrupo} sur ${total} sont vendues par groupe et les autres par personne. Sur les cartes, nous affichons le prix par personne pour un groupe de 4 ; pour les prix par groupe, la page de la visite indique le total selon le nombre de participants.${desde ? ` Les plus abordables commencent à ${desde} par personne.` : ""}`,
+          pregunta: enCiudad ? `Combien coûte une visite privée à ${lugar} ?` : "Le prix est-il par personne ou par groupe ?",
+          respuesta: `Cela dépend de la visite : ${porGrupo} sur ${total} sont vendues par groupe et les autres par personne. Sur les cartes, nous affichons le prix par personne pour un groupe de 4 ; pour les prix par groupe, la page de la visite indique le total selon le nombre de participants.${desde ? ` Les plus abordables commencent à ${desde} par personne.` : ""}${enCiudad && totalDos ? ` Pour deux personnes, la moins chère des visites vendues par groupe coûte ${totalDos} au total.` : ""}`,
         },
+        ...(enCiudad && conCoche > 0
+          ? [
+              {
+                pregunta: `Chauffeur privé ou guide privé à ${lugar} ?`,
+                respuesta: `Avec un chauffeur privé, vous voyagez en voiture uniquement avec votre groupe et le chauffeur vous conduit d’un lieu à l’autre : idéal pour voir beaucoup en peu de temps ou sortir de la ville. Avec un guide privé, le guide vous explique ce que vous visitez, le plus souvent à pied ou avec les billets. À ${lugar}, il y a ${conCoche} ${conCoche === 1 ? "visite" : "visites"} en voiture avec chauffeur et ${conGuia} avec guide ou sous un autre format ; chaque page indique si elle comprend un guide, un chauffeur ou les deux.`,
+              },
+            ]
+          : []),
         {
           pregunta: "Puis-je annuler ?",
           respuesta: `${conCancelacion} sur ${total} offrent l’annulation gratuite ${plazo((h) => `jusqu’à ${h} heures avant`, (a, b) => `jusqu’à ${a}-${b} heures avant selon la visite`, "dans le délai indiqué pour chacune")}. Les conditions exactes figurent sur la page de chaque visite, à côté du calendrier.`,
@@ -212,9 +228,17 @@ export function faqPrivadas(
           respuesta: `Nel tour privato ci siete solo voi: la guida o l’autista è dedicato al vostro gruppo, senza estranei. Cosa include ogni tour a ${lugar} (biglietti, prelievo in hotel, pasti) è indicato nella sua pagina.`,
         },
         {
-          pregunta: "Il prezzo è a persona o a gruppo?",
-          respuesta: `Dipende dal tour: ${porGrupo} su ${total} si vendono a gruppo e gli altri a persona. Nelle schede mostriamo il prezzo a persona per un gruppo di 4; per quelli a gruppo, nella pagina del tour trovi il totale in base a quanti siete.${desde ? ` I più convenienti partono da ${desde} a persona.` : ""}`,
+          pregunta: enCiudad ? `Quanto costa un tour privato a ${lugar}?` : "Il prezzo è a persona o a gruppo?",
+          respuesta: `Dipende dal tour: ${porGrupo} su ${total} si vendono a gruppo e gli altri a persona. Nelle schede mostriamo il prezzo a persona per un gruppo di 4; per quelli a gruppo, nella pagina del tour trovi il totale in base a quanti siete.${desde ? ` I più convenienti partono da ${desde} a persona.` : ""}${enCiudad && totalDos ? ` Per due persone, il più economico tra quelli venduti a gruppo costa ${totalDos} in totale.` : ""}`,
         },
+        ...(enCiudad && conCoche > 0
+          ? [
+              {
+                pregunta: `Autista privato o guida privata a ${lugar}?`,
+                respuesta: `Con un autista privato viaggiate in auto solo con il vostro gruppo e l’autista vi porta da un posto all’altro: serve per vedere molto in poco tempo o per uscire dalla città. Con una guida privata, la guida vi spiega quello che visitate, di solito a piedi o con gli ingressi. A ${lugar} ci sono ${conCoche} tour in auto con autista e ${conGuia} con guida o in altro formato; ogni pagina indica se include guida, autista o entrambi.`,
+              },
+            ]
+          : []),
         {
           pregunta: "Posso cancellare?",
           respuesta: `${conCancelacion} su ${total} hanno la cancellazione gratuita ${plazo((h) => `fino a ${h} ore prima`, (a, b) => `fino a ${a}-${b} ore prima a seconda del tour`, "entro il termine indicato da ciascuno")}. Le condizioni esatte sono nella pagina di ogni tour, accanto al calendario.`,
@@ -231,9 +255,17 @@ export function faqPrivadas(
           respuesta: `Na visita privada vão só vocês: o guia ou o motorista é exclusivo do vosso grupo, sem desconhecidos. O que inclui cada visita em ${lugar} (entradas, recolha no alojamento, refeições) está na respetiva página.`,
         },
         {
-          pregunta: "O preço é por pessoa ou por grupo?",
-          respuesta: `Depende da visita: ${porGrupo} das ${total} vendem-se por grupo e as restantes por pessoa. Nos cartões mostramos o preço por pessoa num grupo de 4; nas que são por grupo, a página da visita indica o total consoante o número de pessoas.${desde ? ` As mais acessíveis começam em ${desde} por pessoa.` : ""}`,
+          pregunta: enCiudad ? `Quanto custa uma visita privada em ${lugar}?` : "O preço é por pessoa ou por grupo?",
+          respuesta: `Depende da visita: ${porGrupo} das ${total} vendem-se por grupo e as restantes por pessoa. Nos cartões mostramos o preço por pessoa num grupo de 4; nas que são por grupo, a página da visita indica o total consoante o número de pessoas.${desde ? ` As mais acessíveis começam em ${desde} por pessoa.` : ""}${enCiudad && totalDos ? ` Para duas pessoas, a mais económica das que se vendem por grupo custa ${totalDos} no total.` : ""}`,
         },
+        ...(enCiudad && conCoche > 0
+          ? [
+              {
+                pregunta: `Motorista privado ou guia privado em ${lugar}?`,
+                respuesta: `Com motorista privado viajam de carro só com o vosso grupo e o motorista leva-vos de um sítio para outro: serve para ver muito em pouco tempo ou para sair da cidade. Com guia privado, o guia explica-vos o que visitam, normalmente a pé ou com bilhetes. Em ${lugar} há ${conCoche} ${conCoche === 1 ? "visita" : "visitas"} de carro com motorista e ${conGuia} com guia ou noutro formato; cada página indica se inclui guia, motorista ou os dois.`,
+              },
+            ]
+          : []),
         {
           pregunta: "Posso cancelar?",
           respuesta: `${conCancelacion} das ${total} têm cancelamento gratuito ${plazo((h) => `até ${h} horas antes`, (a, b) => `até ${a}-${b} horas antes, conforme a visita`, "no prazo indicado em cada uma")}. As condições exatas estão na página de cada visita, junto ao calendário.`,
