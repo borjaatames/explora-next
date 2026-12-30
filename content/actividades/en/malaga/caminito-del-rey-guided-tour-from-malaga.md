@@ -120,6 +120,8 @@ fecha_actualizacion: '2026-10-04'
 - The **Gaitanes gorge** and Guadalhorce river.
 - The **suspension bridge** across the gorge.
 
+The route is linear and always walked in the same direction: almost 8 km on foot between the access paths and the walkways, with no option to turn back halfway. At the entrance you are given a helmet, which is compulsory, and closed shoes are required. The Caminito closes in rain or strong wind; check when booking what happens in that case. Bring water: there is nowhere to buy it inside.
+
 ## How it works
 
 You leave central Málaga by coach, walk the 3-hour route with an official guide and return to Málaga in the afternoon.
@@ -133,3 +135,4 @@ You leave central Málaga by coach, walk the 3-hour route with an official guide
 
 - People with strong **vertigo**.
 - Children under 8.
+- Anyone who cannot walk for three hours straight: there are no exits along the way.

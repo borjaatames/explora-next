@@ -102,6 +102,8 @@ preciosGrupo:
 
 Sales de tu alojamiento de **Granada** en vehículo privado hacia **Málaga**. Allí te espera un guía local para una **visita privada a pie de 2 horas** por el **centro histórico**, desde sus raíces romanas y árabes hasta el ambiente de hoy. Después tienes **2 horas libres** para ver algún museo, bajar al puerto, comprar o sentarte en una terraza, y el conductor te lleva de vuelta a Granada.
 
+Entre Granada y Málaga hay entre hora y media y dos horas de autovía, así que el tiempo en destino ronda las cuatro horas: dos con el guía y dos libres. El paseo guiado pasa por el entorno de la Catedral, el Teatro Romano al pie de la Alcazaba y la calle Larios. Las entradas a monumentos y museos no están incluidas; en las dos horas libres cabe uno, por ejemplo el Museo Picasso, o bajar al puerto y comer pescado.
+
 ## Cómo funciona
 
 - Vehículo privado con conductor, **con salida desde Granada**.
@@ -111,3 +113,8 @@ Sales de tu alojamiento de **Granada** en vehículo privado hacia **Málaga**. A
 ## A quién se lo recomiendo
 
 - A quien pasa varios días en Granada y quiere un día de costa y ciudad.
+
+## A quién no se lo recomiendo
+
+- A quien busca un día de playa: el tiempo libre es corto.
+- A quien viaja solo o en pareja y mira el precio: hay autobuses directos entre las dos ciudades.

@@ -109,6 +109,8 @@ Un experto gastronómico local te recoge en tu hotel y te lleva a **2 o 3 de los
 
 En cada parada, el guía te cuenta la historia de lo que comes y bebes.
 
+En Granada la tapa llega gratis con cada bebida, y precisamente por eso cuesta acertar: no se elige, y la calidad cambia mucho de un bar a otro. Lo que aporta el guía es la selección de locales y el pedido, además de explicar los vinos de la provincia y el vermut de grifo. Os recoge en el hotel y la ruta se hace a pie por el centro. Si no bebéis alcohol, hay opciones sin él en todas las paradas.
+
 ## Cómo funciona
 
 Es **privado** y dura **3 horas**. El **precio es por grupo**, con todo incluido, y se puede reservar para una sola persona.
@@ -118,3 +120,8 @@ Es **privado** y dura **3 horas**. El **precio es por grupo**, con todo incluido
 - A parejas o grupos pequeños que quieren comer bien sin buscar bares.
 - A aficionados al vermut y al vino.
 - A quien llega a Granada y quiere orientarse para las cenas de los días siguientes.
+
+## A quién no se lo recomiendo
+
+- A quien solo busca gastar poco: ir de tapas por libre en Granada es muy barato.
+- A quien tiene alergias alimentarias serias y no las comunica antes: las tapas las elige el guía.

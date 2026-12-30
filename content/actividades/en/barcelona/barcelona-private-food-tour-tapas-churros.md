@@ -117,7 +117,14 @@ You meet at the door of **El Molino** theatre and start in **Poble-sec**, with p
 
 In all, more than 11 tastings and 3 drinks per person, with a guide who explains Spanish and Catalan food and shares tips for the rest of your trip.
 
+The usual stops are two bars on Carrer Blai (Blai 9 and La Esquinita de Blai), a traditional bar in the Raval, a stall in the Boquería and La Pallaresa chocolate house on Carrer Petritxol. Come hungry: eleven tastings add up to a full meal. The Boquería closes on Sundays: if you book on a Sunday, ask about the alternative. If anyone in the group has allergies or is coeliac, say so when booking so the guide can prepare alternatives.
+
 ## Who it's for
 
 - Anyone who wants to taste real Spanish food in a single afternoon.
 - Groups of friends or families: the tour adapts to vegetarians, vegans and coeliacs.
+
+## Who I don't recommend it for
+
+- Anyone who already has dinner booked that evening: you leave full.
+- Anyone who wants fine dining: these are popular bar-counter, neighbourhood places.

@@ -109,6 +109,8 @@ A local food expert picks you up from your hotel and takes you to **2 or 3 of Gr
 
 At each stop, your guide shares the story behind what you're eating and drinking.
 
+In Granada a tapa comes free with each drink, and that is exactly why it is hard to get right: you do not choose it, and quality varies a lot from bar to bar. What the guide adds is the choice of venues and the ordering, as well as explaining the province's wines and the vermouth on tap. He picks you up at the hotel and the route is on foot around the centre. If you do not drink alcohol, there are alcohol-free options at every stop.
+
 ## Practicalities
 
 It's **private** and lasts **3 hours**. The **price is per group**, all-inclusive, and it can be booked for one.
@@ -118,3 +120,8 @@ It's **private** and lasts **3 hours**. The **price is per group**, all-inclusiv
 - Couples or small groups who want to eat well without hunting for bars.
 - Vermouth and wine lovers.
 - New arrivals who want their bearings for dinners in the days ahead.
+
+## Who I don't recommend it for
+
+- Anyone who just wants to spend little: going for tapas on your own in Granada is very cheap.
+- Anyone with serious food allergies who does not report them beforehand: the guide chooses the tapas.

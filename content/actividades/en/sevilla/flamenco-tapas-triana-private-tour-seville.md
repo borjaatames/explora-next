@@ -113,6 +113,8 @@ preciosGrupo:
 
 You start in **Triana**, one of Seville's oldest neighbourhoods and the birthplace of many flamenco artists, with a **professional flamenco show**. Then your **local food guide** takes you to **2 or 3 bars** for tapas and wine, explaining the origins and evolution of the tradition. You can let them steer you towards local wines and spirits.
 
+Triana lies across the Guadalquivir and was for centuries the quarter of potters, sailors and gypsies, where many flamenco styles came from. Starting with the show, at 18:30 or 19:00, has an advantage: afterwards you eat at Spanish dinner time, when the neighbourhood bars are full of locals. The four drinks can be with or without alcohol.
+
 ## What's included
 
 - **Flamenco show** in Triana.
@@ -125,3 +127,8 @@ You start in **Triana**, one of Seville's oldest neighbourhoods and the birthpla
 - Couples and groups wanting a full flamenco-and-tapas night with nothing to organise.
 - Anyone who wants context: the guide explains what you eat and drink.
 - Groups of 4: the per-group price works out at €135 each.
+
+## Who I don't recommend it for
+
+- Anyone who wants a tablao with dinner served at the table: here flamenco and tapas are separate.
+- Anyone who prefers an early night: the route ends around 22:30 or 23:00.

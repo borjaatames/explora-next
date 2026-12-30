@@ -125,6 +125,8 @@ Un paseo por los **tres barrios más antiguos de Granada**, donde se cruzan sus 
 
 Empieza en **Plaza Nueva** y es todo a pie.
 
+El encuentro es en la fuente de Plaza Nueva. La primera parte recorre la Granada cristiana que se levantó tras 1492, en torno a la Catedral y la Capilla Real; después se sube al Albaicín, Patrimonio de la Humanidad, por callejones encalados con cármenes y aljibes; y la versión de tres horas alcanza con más calma el Sacromonte, el barrio de las cuevas y una de las cunas del flamenco. Todo es a pie y cuesta arriba, sobre empedrado: llevad calzado con buena suela.
+
 ## Opciones
 
 Puedes elegir **2 horas** o **3 horas** de recorrido. El **precio es por grupo**, no por persona, y se puede reservar para una sola persona. El guía habla **español, inglés, alemán, italiano, francés o portugués**.
@@ -134,3 +136,8 @@ Puedes elegir **2 horas** o **3 horas** de recorrido. El **precio es por grupo**
 - A quien tiene poco tiempo en Granada y quiere una visión de conjunto.
 - A parejas y viajeros solos: el precio por grupo sale muy bien.
 - A viajeros que prefieren un guía en alemán, italiano, francés o portugués.
+
+## A quién no se lo recomiendo
+
+- A personas con movilidad reducida: el Albaicín y el Sacromonte son cuestas y escalones.
+- A quien espera entrar a la Alhambra o a la Catedral: es un paseo por exteriores.

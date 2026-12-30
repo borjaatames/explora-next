@@ -90,3 +90,36 @@ publicada: true
 destacada: false
 fecha: '2026-11-10'
 ---
+
+## El recorrido
+
+Unas tres horas a pie por la Alhambra con guía oficial, en grupo reducido y con la entrada ya incluida, que es lo más difícil de conseguir por libre en temporada alta. La visita cubre las tres partes del recinto: los Palacios Nazaríes, la Alcazaba y el Generalife. Lleváis auriculares, así que se oye al guía aunque os quedéis atrás haciendo fotos.
+
+El orden lo marca la hora de acceso a los Palacios Nazaríes, que es fija y viene impresa en la entrada: el guía organiza el resto del recorrido alrededor de ese pase. Contad con caminar bastante, con cuestas y suelo irregular.
+
+## Día a día
+
+1. **Punto de encuentro.** Junto al mapa de acero de la puerta principal, cerca de las taquillas (Paseo del Generalife). Llevad el pasaporte o DNI: lo piden en el control.
+2. **Palacios Nazaríes.** El Mexuar, el patio de los Arrayanes con el palacio de Comares y el patio de los Leones: la parte más delicada del conjunto y la razón de la visita.
+3. **Alcazaba.** La fortaleza militar, la zona más antigua. Desde la torre de la Vela se ve Granada entera, el Albaicín y Sierra Nevada.
+4. **Generalife.** La finca de recreo de los sultanes, con el patio de la Acequia y los jardines en terrazas.
+
+## Cómo funciona
+
+- Duración: **unas 3 horas**.
+- Precio: desde **59 €** por persona, con entrada, guía y auriculares.
+- Idiomas: español, inglés, francés, alemán, italiano o portugués (se elige al reservar).
+- **No reembolsable:** no admite cancelación ni cambios.
+- No hay recogida en el hotel.
+
+## A quién se lo recomiendo
+
+- A quien visita la Alhambra por primera vez y quiere entenderla, no solo recorrerla.
+- A quien no ha encontrado entradas sueltas para los Palacios Nazaríes.
+- A quien prefiere la visita en su idioma: hay seis.
+
+## A quién no se lo recomiendo
+
+- A quien no tiene la fecha segura: no se puede cancelar ni cambiar.
+- A personas en silla de ruedas: la visita no está adaptada.
+- A quien quiere ir a su aire y parar una hora en un patio: el grupo sigue un horario.

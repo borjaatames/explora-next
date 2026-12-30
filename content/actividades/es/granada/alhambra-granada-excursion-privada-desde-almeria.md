@@ -108,6 +108,8 @@ preciosGrupo:
 
 Sales de **Almería, Roquetas o Cabo de Gata** en un vehículo privado hasta **Granada**. Allí haces una **visita guiada de 3 horas a la Alhambra** con un guía local: palacios, jardines e historia. Después tienes **3 horas libres** para pasear por la ciudad, comer o comprar algún recuerdo antes de volver.
 
+El viaje a Granada dura algo menos de dos horas por autovía, de modo que las nueve horas se reparten entre casi cuatro de coche, tres de Alhambra con guía y otras tres libres. Las entradas son nominativas: llevad el pasaporte o DNI de todos, porque lo piden en el acceso. En el tiempo libre lo más aprovechable es subir al Albaicín, al mirador de San Nicolás, para ver la Alhambra de frente.
+
 ## Cómo funciona
 
 - Vehículo privado con conductor, **con salida desde Almería, Roquetas o Cabo de Gata**.
@@ -118,3 +120,8 @@ Sales de **Almería, Roquetas o Cabo de Gata** en un vehículo privado hasta **G
 
 - A cruceristas con escala en Almería.
 - A quien veranea en Roquetas o Cabo de Gata y quiere un día de Alhambra.
+
+## A quién no se lo recomiendo
+
+- A quien quiere visitar también la Catedral y la Capilla Real con calma: tres horas libres dan para comer y un paseo.
+- A quien tiene dificultades para caminar: la visita a la Alhambra son tres horas a pie con cuestas.

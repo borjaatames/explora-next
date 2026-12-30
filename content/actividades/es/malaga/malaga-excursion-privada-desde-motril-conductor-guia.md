@@ -104,6 +104,8 @@ preciosGrupo:
 
 El conductor te recoge en **Motril** y te lleva a **Málaga**, donde un guía local te acompaña en un **paseo de 2 horas**: la **calle Larios**, la **Catedral** y la **Alcazaba**, con la historia de la ciudad y su relación con **Picasso**. Después tienes **4 horas libres** para el casco antiguo, comer o comprar antes de volver a Motril.
 
+El trayecto entre Motril y Málaga dura alrededor de una hora y cuarto por la autovía de la costa. Lo incluido es el transporte y las dos horas de guía; las entradas, si queréis subir a la Alcazaba o entrar al Museo Picasso en vuestras cuatro horas libres, se pagan aparte. Con escala de crucero, dad al reservar la hora de salida del barco para que el conductor ajuste el regreso.
+
 ## Cómo funciona
 
 - Vehículo privado con conductor, **con salida desde Motril**.
@@ -114,3 +116,8 @@ El conductor te recoge en **Motril** y te lleva a **Málaga**, donde un guía lo
 
 - A cruceristas con escala en Motril.
 - A quien se aloja en la Costa Tropical.
+
+## A quién no se lo recomiendo
+
+- A quien quiere un día de playa: el plan es ciudad y casco antiguo.
+- A grupos grandes que miran el precio: para cuatro o seis personas la tarifa sube mucho.

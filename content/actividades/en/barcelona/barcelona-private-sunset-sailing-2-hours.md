@@ -91,3 +91,36 @@ publicada: true
 destacada: false
 fecha: '2026-11-10'
 ---
+
+## The itinerary
+
+Two hours on an Oceanis 41 sailing yacht just for your group, at the hour when the sun drops behind Collserola and the city lights up. You leave Port Vell under engine, among superyachts and cruise ships, and once outside the harbour the skipper hoists the sails and heads north, parallel to the beaches. From the water Barcelona arranges itself differently: the Columbus statue at the back of the port, the towers of the Sagrada Familia rising over the Eixample and, at the end of the beach line, the two towers of the Olympic Port.
+
+On board there is cava, wine, beer and snacks. Anyone who likes can take the helm for a while or help with the sails, and if the sea is calm the skipper stops for a swim.
+
+## Day by day
+
+1. **Departure from Port Vell.** Boarding at Marina Port Vell and out under engine, with views of the old port and the big yachts.
+2. **Columbus Monument.** Halfway down the harbour you see the column and statue at the foot of La Rambla.
+3. **The city from the sea.** With the sails up, the skyline of Barcelona with the Sagrada Familia and Montjuïc.
+4. **Beaches and Olympic Port.** Sailing off Barceloneta as far as the twin towers and Frank Gehry's fish sculpture, and back with the sunset.
+
+## How it works
+
+- Duration: **2 hours**.
+- Price per group: **€425** for up to 10 people (about €42 each if there are ten of you).
+- Meeting point: Barcelona Watersports, at Marina Port Vell. There is no hotel pick-up.
+- Season: available dates start in May 2027.
+- Cancellation: free up to 24 hours before.
+
+## Who I recommend it for
+
+- Groups of friends, low-key celebrations or parties: the boat is entirely yours.
+- Families who want a different plan at the end of the day, with a swim if the sea allows.
+- Anyone who wants to try sailing: the skipper lets you join in.
+
+## Who I don't recommend it for
+
+- Anyone who gets seasick easily: it is a sailing boat and it moves, especially in wind.
+- Couples or solo travellers looking for value: you pay for the whole boat, whether you are two or ten.
+- Anyone travelling out of season: there are no departures in winter.

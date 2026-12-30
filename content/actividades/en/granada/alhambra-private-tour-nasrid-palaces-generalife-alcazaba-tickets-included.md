@@ -113,6 +113,8 @@ preciosGrupo:
 
 For about **3 hours** you tour the Alhambra with a guide just for your group. You stroll through the **Generalife gardens**, the sultan's retreat, climb the **Alcazaba**, the military area, for views over Granada, and go inside the **Nasrid Palaces**, including the **Throne Room**, where royal receptions were held.
 
+The entry time for the Nasrid Palaces is fixed and determines the order of the visit: the guide arranges the Generalife and the Alcazaba before or after depending on the slot. Tickets are issued by name, so bring the passport or ID you booked with. You walk more than three kilometres, with slopes and cobbled stretches. As it is private, you can stop where you like and ask what does not fit in a group visit.
+
 ## How it works
 
 - **Tickets are included**, the Nasrid Palaces too.
@@ -124,3 +126,8 @@ For about **3 hours** you tour the Alhambra with a guide just for your group. Yo
 
 - First-time visitors who want to understand what they are seeing.
 - Families and small groups who prefer their own pace.
+
+## Who I don't recommend it for
+
+- Anyone whose date is not fixed: it cannot be cancelled.
+- People with reduced mobility: there are stairs and uneven ground in much of the complex.

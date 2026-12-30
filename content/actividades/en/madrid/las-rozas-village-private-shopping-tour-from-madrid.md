@@ -88,3 +88,34 @@ publicada: true
 destacada: false
 fecha: '2026-11-10'
 ---
+
+## The itinerary
+
+Las Rozas Village is Madrid's open-air luxury outlet, about half an hour from the centre along the A Coruña motorway: more than a hundred brand shops on a pedestrian street. This trip is not a guided visit but private transport with free time: a driver picks you up at your hotel, waits while you shop and takes you back to the hotel or wherever you prefer.
+
+The advantage over the bus is practical. You go and return when you like, the bags stay in the car between shops and the driver lends a hand with them. On the way you pass along the Paseo de la Castellana and the Cuatro Torres area.
+
+## Day by day
+
+1. **Pick-up in Madrid.** At your hotel or accommodation, at the time you choose.
+2. **Castellana and Cuatro Torres.** Heading north along the Paseo de la Castellana, with the skyscrapers of the business district.
+3. **Las Rozas Village.** Free time to shop and eat. The driver waits with the vehicle.
+4. **Return.** To your hotel or the Madrid address you give.
+
+## How it works
+
+- Duration: **about 6 hours** in total.
+- Price per group: **€360** for the whole trip.
+- Includes private transport, driver, water and taxes. Shopping and meals are extra.
+- Cancellation: free up to 24 hours before.
+
+## Who I recommend it for
+
+- Groups of three or four planning serious shopping who split the car.
+- Anyone who does not want to carry bags on a bus or commuter train.
+- Travellers from outside the European Union making use of the VAT refund.
+
+## Who I don't recommend it for
+
+- Solo travellers or anyone who only wants a look around: there are direct buses that cost far less.
+- Anyone expecting a guide or personal shopper: this is a driver service.

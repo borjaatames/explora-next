@@ -105,6 +105,8 @@ preciosGrupo:
 
 Quedas junto a la escultura de **La Deessa**, en la **Plaça de Catalunya**, y recorréis las calles donde **anarquistas, republicanos y fascistas** lucharon en los años 30. El guía explica **qué causó la guerra**, **quiénes eran los bandos**, **cómo ganó Franco** y por qué **Barcelona**, bastión anarquista, fue un caso único. Veis las **huellas de la guerra** en la Ciutat Vella, **fotos históricas** en cada parada y cómo se vivió la **dictadura**.
 
+Barcelona vivió la guerra de un modo distinto al resto de España: aquí hubo una revolución social en 1936, combates entre las propias fuerzas republicanas en mayo de 1937 y bombardeos aéreos sobre la población hasta la caída de la ciudad en enero de 1939. George Orwell contó esos días de mayo en Homenaje a Cataluña, y varias de las calles del libro están en el recorrido. Si queréis llegar con contexto, es la mejor lectura previa.
+
 ## Cómo funciona
 
 - Dura unas **2 horas y media**, a pie.
@@ -115,3 +117,8 @@ Quedas junto a la escultura de **La Deessa**, en la **Plaça de Catalunya**, y r
 
 - A quien le interesa la historia del siglo XX.
 - A familias con hijos estudiantes o a grupos que quieren preguntar con calma.
+
+## A quién no se lo recomiendo
+
+- A quien viaja con niños pequeños: es un recorrido de historia política, con mucha explicación.
+- A quien visita Barcelona por primera vez y busca los monumentos principales.

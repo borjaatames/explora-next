@@ -113,7 +113,14 @@ privada: true
 
 You start on La Rambla with your guide and explore the **Gothic Quarter**, Barcelona's medieval district. Then you stop at a **traditional restaurant** in the old town to taste tapas with a glass of red wine and a glass of cava. You carry on through **El Born**, where old buildings sit alongside bars and shops, and finish with a **flamenco show** in a medieval palace, with skip-the-line entry and a drink included.
 
+The walk with the guide lasts two hours and the third is the show. On the way you pass Plaça Reial, with the lampposts Gaudí designed as a young man, the remains of the Roman wall and Santa Maria del Mar, the great Gothic church of the Born. The flamenco is at Palau Dalmases, a palace on Carrer Montcada with a Baroque courtyard, in an intimate format with few tables.
+
 ## Who it's for
 
 - Couples and groups who want a tapas-and-flamenco night without planning anything.
 - First-time visitors who want the old town explained by a local.
+
+## Who I don't recommend it for
+
+- Anyone expecting a full dinner: it is tapas and two glasses, plus the drink at the show.
+- Anyone who wants a long tablao like those in Seville or Madrid: here the flamenco closes the evening, it is not the whole plan.

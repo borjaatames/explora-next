@@ -107,6 +107,8 @@ preciosGrupo:
 
 You tour the **Prado Museum** with a guide just for your group. The collection brings together masterpieces of Spanish and European painting from the 14th to the 19th century: **Velázquez**, **El Greco**, **Goya**, **Titian**, **Rubens**, **Bosch**, Raphael, Tintoretto and Van Dyck.
 
+The Prado has more than a thousand works on display and in two hours you can see about twenty properly. The guide usually builds the route around the essentials, such as Las Meninas, The Third of May 1808, the Black Paintings or The Garden of Earthly Delights, and adapts it if you are interested in a particular painter: say so when booking. Afterwards you can stay in the museum on your own until closing time.
+
 ## How it works
 
 - It lasts **2 hours** and the **ticket is included**.
@@ -117,3 +119,8 @@ You tour the **Prado Museum** with a guide just for your group. The collection b
 
 - Visitors short on time who want the essentials of the Prado.
 - Families: children under 7 go free.
+
+## Who I don't recommend it for
+
+- Anyone who wants to see the whole museum: two hours is a selection.
+- Solo travellers: the minimum price is that for two people.

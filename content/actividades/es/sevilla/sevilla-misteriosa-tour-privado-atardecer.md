@@ -108,6 +108,8 @@ preciosGrupo:
 
 Quedas con el guía en las **escaleras de las Setas** al caer la tarde y durante **1 h 30** recorréis, solo con vuestro grupo, el **centro histórico**: las **leyendas**, los crímenes y los misterios que esconden calles y plazas que de día pasan desapercibidas.
 
+El punto de encuentro es la fuente del siglo XVIII que hay junto a las Setas. Desde ahí el paseo enlaza lugares que casi nadie mira dos veces: un restaurante con fama de tener un comensal de más, la Facultad de Bellas Artes, los antiguos almacenes Vilima, la cruz de San Isidoro, el Instituto Británico y la casa de la calle Muñoz y Pabón. Son historias de crónica negra y leyenda contadas con base histórica.
+
 ## Cómo funciona
 
 Es **privado** y el precio es **por grupo**: 145 € de 1 a 4 personas y 175 € de 5 a 10. Es por exteriores, sin entradas.
@@ -116,3 +118,8 @@ Es **privado** y el precio es **por grupo**: 145 € de 1 a 4 personas y 175 €
 
 - A quien ya ha visto los monumentos y quiere otra Sevilla.
 - A parejas, familias y grupos de amigos: para 4 personas sale a unos 36 € por cabeza.
+
+## A quién no se lo recomiendo
+
+- A quien viaja con niños pequeños: algunas historias son de crímenes.
+- A quien aún no ha visto la Catedral o el Alcázar: este paseo no pasa por los grandes monumentos.

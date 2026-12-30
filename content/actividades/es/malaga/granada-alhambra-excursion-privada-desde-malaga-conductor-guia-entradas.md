@@ -113,6 +113,8 @@ preciosGrupo:
 
 El conductor te recoge en tu hotel de **Málaga** y te lleva a **Granada**. Al llegar haces una **visita guiada privada de 3 horas a la Alhambra**: los **Palacios Nazaríes**, los jardines del **Generalife** y la **Alcazaba**. Después tienes **3 horas libres** para pasear por la ciudad, descubrir rincones o comer, antes de volver a Málaga.
 
+Granada está a hora y media de Málaga por autovía. Las entradas a la Alhambra van incluidas y son nominativas, con hora fija para los Palacios Nazaríes: al reservar os pedirán nombre y número de documento de cada viajero, y hay que llevar ese mismo pasaporte o DNI el día de la visita. En las tres horas libres, lo que más rinde es subir al Albaicín, comer por la zona de plaza Nueva y asomarse al mirador de San Nicolás.
+
 ## Cómo funciona
 
 - Vehículo privado con conductor, **con salida desde Málaga**.
@@ -123,3 +125,8 @@ El conductor te recoge en tu hotel de **Málaga** y te lleva a **Granada**. Al l
 
 - A quien se aloja en Málaga o la Costa del Sol y quiere ver la Alhambra en un día.
 - A familias o grupos de 4 a 6, que reparten el coste.
+
+## A quién no se lo recomiendo
+
+- A quien tiene dificultades para caminar: la visita son tres horas a pie con cuestas y escalones.
+- A parejas con presupuesto ajustado: hay excursiones en grupo a la Alhambra desde Málaga por mucho menos.

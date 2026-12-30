@@ -117,9 +117,22 @@ Son once encuentros entre 1195 y 1875 por las calles de Santa Cruz. El operador 
 
 Es solo para vuestro grupo, con un guía que ajusta las gafas y os acompaña todo el camino. Recomiendan la mañana, a la sombra de las calles estrechas. Son menos de 2 km por un camino llano y sin tráfico.
 
+La narración y los personajes están disponibles en español, inglés, alemán, francés, italiano, chino y japonés, y el idioma se elige al empezar. Las gafas son transparentes: no tapan la calle, superponen las figuras sobre lo que veis, así que no producen la sensación de encierro de la realidad virtual.
+
 ## Cómo funciona
 
 - Duración: **1 hora**.
 - Salidas a las 11:30 y a las 13:30.
 - Precio por grupo: 150 € para 4 a 6 personas.
 - Cancelación: gratis hasta 24 horas antes.
+
+## A quién se lo recomiendo
+
+- A familias con hijos adolescentes, que suelen aburrirse en una visita guiada clásica.
+- A quien ya conoce Santa Cruz y quiere verlo de otra manera.
+
+## A quién no se lo recomiendo
+
+- A quien prefiere un guía que lo cuente todo de viva voz.
+- A grupos de menos de cuatro personas: el precio es por grupo de cuatro a seis.
+- A quien quiere entrar al Alcázar o a la Catedral: es un paseo por las calles del barrio.

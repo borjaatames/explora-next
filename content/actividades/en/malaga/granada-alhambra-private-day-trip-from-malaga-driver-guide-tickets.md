@@ -113,6 +113,8 @@ preciosGrupo:
 
 The driver picks you up at your hotel in **Málaga** and takes you to **Granada**. On arrival you have a **3-hour private guided visit to the Alhambra**: the **Nasrid Palaces**, the **Generalife** gardens and the **Alcazaba**. Then you have **3 hours of free time** to walk around the city, explore or have lunch before heading back to Málaga.
 
+Granada is an hour and a half from Málaga by motorway. The Alhambra tickets are included and issued by name, with a fixed time for the Nasrid Palaces: when booking you will be asked for each traveller's name and document number, and you must carry that same passport or ID on the day. In the three free hours, the best plan is to go up to the Albaicín, have lunch around Plaza Nueva and look out from the San Nicolás viewpoint.
+
 ## How it works
 
 - Private vehicle with driver, **departing from Málaga**.
@@ -123,3 +125,8 @@ The driver picks you up at your hotel in **Málaga** and takes you to **Granada*
 
 - Travellers based in Málaga or the Costa del Sol who want the Alhambra in one day.
 - Families or groups of 4 to 6, who share the cost.
+
+## Who I don't recommend it for
+
+- Anyone who has difficulty walking: the visit is three hours on foot with slopes and steps.
+- Couples on a tight budget: there are group trips to the Alhambra from Málaga for much less.

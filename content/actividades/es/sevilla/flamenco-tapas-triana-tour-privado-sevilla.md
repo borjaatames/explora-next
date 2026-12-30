@@ -113,6 +113,8 @@ preciosGrupo:
 
 Empiezas en **Triana**, uno de los barrios más antiguos de Sevilla y cuna de muchos artistas flamencos, con un **espectáculo de flamenco profesional**. Después, tu **guía gastronómico local** te lleva a **2 o 3 bares** a probar tapas y vinos mientras te cuenta el origen y la evolución de esta tradición. Puedes dejarte aconsejar para probar vinos y licores de la zona.
 
+Triana está al otro lado del Guadalquivir y fue durante siglos el barrio de alfareros, marineros y gitanos, de donde salieron muchos de los palos del flamenco. Empezar por el espectáculo, a las 18:30 o las 19:00, tiene una ventaja: después se cena a la hora española, cuando los bares del barrio están llenos de vecinos. Las cuatro bebidas pueden ser con o sin alcohol.
+
 ## Qué incluye
 
 - **Espectáculo de flamenco** en Triana.
@@ -125,3 +127,8 @@ Empiezas en **Triana**, uno de los barrios más antiguos de Sevilla y cuna de mu
 - A parejas y grupos que quieren una noche completa de flamenco y tapas sin organizar nada.
 - A quien busca contexto: el guía explica lo que comes y bebes.
 - A grupos de 4: el precio por grupo sale a 135 € por persona.
+
+## A quién no se lo recomiendo
+
+- A quien quiere un tablao con cena servida en la mesa: aquí el flamenco y las tapas van por separado.
+- A quien prefiere acostarse pronto: la ruta acaba hacia las 22:30 o las 23:00.

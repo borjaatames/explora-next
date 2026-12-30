@@ -106,7 +106,14 @@ Your guide picks you up by car and you head to **Colonia Güell**, a 19th-centur
 
 Next comes **Bellesguard Tower**, a mysterious work blending neo-Gothic forms with Catalan Art Nouveau, and the last stop is **Casa Vicens**, the first house Gaudí designed, which you explore with an audio guide in your language.
 
+The three works are far from each other and from the centre, which is why hardly anyone combines them independently. The Colonia Güell is in Santa Coloma de Cervelló, on the outskirts, and its crypt is a World Heritage Site. The Bellesguard tower, from 1900, stands on the slopes of Collserola over the remains of the castle of King Martin the Humane. Casa Vicens, in Gràcia, is also a World Heritage Site. The tapas are taken at the Ateneu Unió in the colony itself.
+
 ## Who it's for
 
 - Anyone who knows the famous Gaudí and wants to discover the less-visited one.
 - Architecture lovers who value going with a specialist.
+
+## Who I don't recommend it for
+
+- First-time visitors to Barcelona who have not yet seen the Sagrada Familia or Park Güell.
+- Anyone without a particular interest in architecture: it is six hours devoted to a single architect.

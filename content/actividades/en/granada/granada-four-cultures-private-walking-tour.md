@@ -125,6 +125,8 @@ A walk through **Granada's three oldest quarters**, where its cultures meet:
 
 It starts in **Plaza Nueva** and is entirely on foot.
 
+You meet at the fountain in Plaza Nueva. The first part covers the Christian Granada built after 1492, around the Cathedral and the Royal Chapel; then you climb into the Albaicín, a World Heritage Site, along whitewashed alleys with walled gardens and cisterns; and the three-hour version reaches the Sacromonte more comfortably, the district of cave houses and one of the cradles of flamenco. It is all on foot and uphill, on cobbles: wear shoes with a good sole.
+
 ## Options
 
 Choose **2 hours** or **3 hours**. The **price is per group**, not per person, and it can be booked for one. The guide speaks **English, Spanish, German, Italian, French or Portuguese**.
@@ -134,3 +136,8 @@ Choose **2 hours** or **3 hours**. The **price is per group**, not per person, a
 - Anyone short on time in Granada who wants the big picture.
 - Couples and solo travellers: the per-group price is great value.
 - Travellers who'd like a guide in German, Italian, French or Portuguese.
+
+## Who I don't recommend it for
+
+- People with reduced mobility: the Albaicín and the Sacromonte are slopes and steps.
+- Anyone expecting to go into the Alhambra or the Cathedral: it is a walk around the exteriors.

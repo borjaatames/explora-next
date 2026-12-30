@@ -89,8 +89,21 @@ Elige la ruta Chueca, con inicio y final junto al Metro de Chueca, o Alcalá–H
 
 Solo mayores de 18 años. Grupo privado de 4 a 8 participantes. No incluye bebidas ni tapas adicionales.
 
+The difference from a standard tapas route is who leads it: a sommelier, who explains what you are drinking and why it goes with each tapa. The two routes have different characters: Chueca is more modern bars and vermouth spots; Alcalá–Huertas crosses the Barrio de las Letras, with older taverns. It is booked for a group of four to eight people.
+
 ## How it works
 
 - Duration: **2 hours**.
 - Price: from €90 per person.
 - Cancellation: free up to 24 hours before.
+
+## Who I recommend it for
+
+- Wine lovers who want to learn how to order in a Spanish bar.
+- Groups of friends or colleagues of four to eight people.
+
+## Who I don't recommend it for
+
+- Groups of fewer than four: it cannot be booked.
+- Anyone expecting to leave having had dinner: the tapas accompany the wine, they are not a full meal.
+- Under-18s.

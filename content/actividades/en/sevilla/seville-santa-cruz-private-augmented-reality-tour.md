@@ -117,9 +117,22 @@ There are eleven encounters from 1195 to 1875 through the streets of Santa Cruz.
 
 It is just for your group, with a guide who fits the glasses and walks with you the whole way. They recommend the morning, in the shade of the narrow streets. Under 2 km on a flat, traffic-free route.
 
+The narration and characters are available in Spanish, English, German, French, Italian, Chinese and Japanese, and the language is chosen at the start. The glasses are see-through: they do not hide the street, they overlay the figures on what you see, so they do not give the closed-in feeling of virtual reality.
+
 ## How it works
 
 - Duration: **1 hour**.
 - Departures at 11:30 and 13:30.
 - Price per group: €150 for 4 to 6 people.
 - Cancellation: free up to 24 hours before.
+
+## Who I recommend it for
+
+- Families with teenagers, who tend to get bored on a classic guided visit.
+- Anyone who already knows Santa Cruz and wants to see it differently.
+
+## Who I don't recommend it for
+
+- Anyone who prefers a guide who tells it all in person.
+- Groups of fewer than four: the price is per group of four to six.
+- Anyone who wants to go into the Alcázar or the Cathedral: it is a walk through the streets of the quarter.

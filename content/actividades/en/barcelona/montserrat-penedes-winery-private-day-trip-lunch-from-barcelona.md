@@ -110,6 +110,8 @@ preciosGrupo:
 
 The day starts with a guided visit to **Montserrat Monastery**, about 50 minutes from Barcelona: Gothic and Modernist art, the rock formations and the views. You can hear the **Boys' Choir** and visit the **Black Madonna** (both optional), and there is a gentle walk to the **Santa Cova**. Then comes an included **Catalan lunch** and a **visit with tasting** at a boutique winery in the **Penedès**.
 
+It is ten hours and the pace is unhurried. You go up to Montserrat by cable car, which climbs more than 500 metres in a few minutes. The Escolanía, one of the oldest boys' choirs in Europe, does not sing every day or during school holidays: if it matters to you, ask when booking. In the afternoon you go down to the Penedès, cava country, for the three-course lunch and the visit with tasting at a boutique winery.
+
 ## How it works
 
 - Private vehicle with driver, **departing from Barcelona**.
@@ -120,3 +122,8 @@ The day starts with a guided visit to **Montserrat Monastery**, about 50 minutes
 
 - Travellers interested in wine as well as the monastery.
 - Celebrations and small groups.
+
+## Who I don't recommend it for
+
+- Anyone who does not drink wine: half the day revolves around the winery.
+- Couples on a tight budget: the group price works out better between four or six.

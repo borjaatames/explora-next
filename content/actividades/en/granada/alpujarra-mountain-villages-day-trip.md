@@ -116,4 +116,34 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-05-16'
 ---
 
-A full day through the Poqueira Gorge (Pampaneira, Bubión, Capileira), the most photogenic white villages of the Granada Alpujarra. Hotel pickup and optional traditional Alpujarra lunch.
+## The itinerary
+
+A full day from Granada through the Alpujarra, the southern face of the Sierra Nevada. The road winds up to the Poqueira gorge, where three white villages are stacked one above the other: Pampaneira, Bubión and Capileira. You recognise them by an architecture of Berber origin found nowhere else in Andalusia: flat roofs of grey clay, chimneys with caps and tinaos, covered passages that cross the streets.
+
+The guide travels in the vehicle and explains the area on the way; in the villages there is time to stroll, look into the jarapa rug workshops and, if you like, eat a plato alpujarreño. Lunch is optional and paid separately at the restaurant.
+
+## Day by day
+
+1. **Pick-up in Granada.** At the hotel, usually between 8:30 and 9:00.
+2. **Pampaneira.** The lowest of the three, with the church square and the textile craft shops.
+3. **Bubión.** The middle village and the quietest, with views over the whole gorge.
+4. **Capileira.** The highest, with viewpoints towards Mulhacén and Veleta.
+5. **Return to Granada.** Arrival between 17:00 and 19:00, depending on whether you have lunch.
+
+## How it works
+
+- Duration: **8-10 hours**.
+- Price: from **€71** per person. A private tour option is available.
+- Languages: Spanish and English.
+- Cancellation: free up to 24 hours before.
+
+## Who I recommend it for
+
+- Anyone spending three days or more in Granada who wants to get out of the city without renting a car.
+- Anyone who enjoys mountain villages, crafts and scenery more than monuments.
+
+## Who I don't recommend it for
+
+- Anyone who gets carsick on winding roads: the access to the gorge is one.
+- Anyone with only one or two days in Granada: the Alhambra and the Albaicín come first.
+- Anyone who wants to know the price of lunch in advance: it is not fixed.

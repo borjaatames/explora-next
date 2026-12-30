@@ -103,6 +103,8 @@ preciosGrupo:
 
 Quedas con el guía en la **Plaza del Triunfo** y en **1 h 30** recorréis, solo con vuestro grupo, las calles de la antigua **judería de Sevilla**, hoy el **barrio de Santa Cruz**: el trazado medieval, las plazas escondidas, las antiguas sinagogas convertidas en iglesias y las **leyendas** que dan nombre a algunas calles.
 
+El recorrido sale de la plaza del Triunfo, entre la Catedral y el Alcázar, y se mete por un barrio donde es fácil pasar de largo de lo importante: la plaza de la Alianza, la de Doña Elvira, la calle Susona con el azulejo de la calavera que recuerda su leyenda, el hospital de los Venerables y la casa donde vivió Murillo. Todo el paseo es llano y a la sombra, lo que en Sevilla cuenta: en verano, mejor a primera hora o al caer la tarde.
+
 ## Cómo funciona
 
 Es **privado** y el precio es **por grupo**: 145 € de 1 a 4 personas y 175 € de 5 a 10. Es un paseo exterior, sin entradas.
@@ -112,3 +114,8 @@ Es **privado** y el precio es **por grupo**: 145 € de 1 a 4 personas y 175 €
 - A quien quiere conocer la historia judía de Sevilla.
 - A familias y grupos pequeños: para 4 personas sale a unos 36 € por cabeza.
 - Para combinar con el Alcázar, que está justo al lado.
+
+## A quién no se lo recomiendo
+
+- A quien quiere entrar a monumentos: el paseo es exterior y no incluye el Alcázar ni los Venerables.
+- A grupos de más de diez personas.

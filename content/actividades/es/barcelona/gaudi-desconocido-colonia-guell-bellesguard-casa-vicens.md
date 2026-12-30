@@ -106,7 +106,14 @@ El guía te recoge en coche y vais a la **Colonia Güell**, una colonia industri
 
 Después, la **torre Bellesguard**, una obra misteriosa que mezcla formas neogóticas con el modernismo catalán, y como última parada la **Casa Vicens**, la primera casa que diseñó Gaudí, que recorres con audioguía en tu idioma.
 
+Las tres obras quedan lejos entre sí y del centro, y por eso casi nadie las junta por libre. La Colonia Güell está en Santa Coloma de Cervelló, a las afueras, y su cripta es Patrimonio de la Humanidad. La torre Bellesguard, de 1900, se levanta en la falda de Collserola sobre los restos del castillo del rey Martín el Humano. La Casa Vicens, en Gràcia, es también Patrimonio de la Humanidad. Las tapas se toman en el Ateneu Unió de la propia colonia.
+
 ## A quién se lo recomiendo
 
 - A quien ya conoce el Gaudí más famoso y quiere descubrir el menos visitado.
 - A amantes de la arquitectura que valoran ir con un especialista.
+
+## A quién no se lo recomiendo
+
+- A quien visita Barcelona por primera vez y aún no ha visto la Sagrada Familia ni el Park Güell.
+- A quien no tiene un interés especial por la arquitectura: son seis horas dedicadas a un solo arquitecto.

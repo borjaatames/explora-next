@@ -111,6 +111,8 @@ fecha_actualizacion: '2026-10-04'
 - El **Balcón de Europa** y el centro de Nerja.
 - Las calles blancas de **Frigiliana**.
 
+La Cueva de Nerja la descubrieron cinco chicos del pueblo en 1959 y guarda una de las columnas de piedra más grandes del mundo, de 32 metros, en la sala del Cataclismo. La visita baja y sube varios cientos de escalones y dentro la temperatura es suave todo el año. En Nerja el tiempo libre da para comer y asomarse al Balcón de Europa; en Frigiliana, las placas de cerámica del barrio morisco cuentan la rebelión de 1569.
+
 ## Cómo funciona
 
 Sales de Málaga por la mañana con guía, visitas la cueva con audioguía, tienes tiempo libre en Nerja para comer y terminas paseando por Frigiliana antes de volver.
@@ -123,3 +125,4 @@ Sales de Málaga por la mañana con guía, visitas la cueva con audioguía, tien
 ## A quién NO se lo recomiendo
 
 - A personas con **movilidad reducida**.
+- A quien busca un día de playa: el baño en Nerja apenas cabe en el horario.

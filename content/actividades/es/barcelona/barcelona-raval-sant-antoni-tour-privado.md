@@ -108,7 +108,14 @@ Empiezas en La Rambla y te adentras en el **Raval**, el barrio más multicultura
 
 Después llegas a **Sant Antoni**, lleno de terrazas, con su **mercado** recién restaurado, y al **Poble-sec**, donde tomáis un **pintxo con una copa de vino**. El paseo termina en la **Rambla del Raval**.
 
+Son tres horas a pie por barrios que quedan fuera de la mayoría de visitas. El bar de la parada es el Marsella, abierto desde 1820 y conocido por su absenta. En el Raval se pasa también por Sant Pau del Camp, una iglesia románica que en su origen quedaba fuera de las murallas, y por la plaza del MACBA, tomada a diario por los patinadores. El mercado de Sant Antoni, de hierro, es el más grande de los antiguos de la ciudad, y la calle Blai, la de los pintxos.
+
 ## A quién se lo recomiendo
 
 - A quien ya conoce el centro y quiere ver la Barcelona de los barceloneses.
 - A amantes del arte urbano y de los barrios con vida propia.
+
+## A quién no se lo recomiendo
+
+- A quien visita Barcelona por primera vez y con poco tiempo: antes van el Gótico y Gaudí.
+- A quien no quiere caminar tres horas seguidas.

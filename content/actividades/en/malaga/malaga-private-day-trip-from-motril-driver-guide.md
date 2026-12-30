@@ -104,6 +104,8 @@ preciosGrupo:
 
 The driver picks you up in **Motril** and takes you to **Málaga**, where a local guide leads a **2-hour walk**: **Calle Larios**, the **Cathedral** and the **Alcazaba**, with the city's history and its link to **Picasso**. Then you have **4 hours of free time** for the old town, lunch or shopping before returning to Motril.
 
+The drive between Motril and Málaga takes about an hour and a quarter along the coastal motorway. What is included is the transport and the two hours of guide; tickets, if you want to go up to the Alcazaba or into the Picasso Museum during your four free hours, are paid separately. On a cruise stopover, give the ship's departure time when booking so the driver can plan the return.
+
 ## How it works
 
 - Private vehicle with driver, **departing from Motril**.
@@ -114,3 +116,8 @@ The driver picks you up in **Motril** and takes you to **Málaga**, where a loca
 
 - Cruise passengers calling at Motril.
 - Travellers staying on the Costa Tropical.
+
+## Who I don't recommend it for
+
+- Anyone who wants a beach day: the plan is city and old town.
+- Larger groups watching the price: for four or six people the rate rises considerably.

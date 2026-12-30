@@ -102,6 +102,8 @@ preciosGrupo:
 
 You leave your accommodation in **Granada** by private vehicle for **Málaga**. A local guide meets you there for a **2-hour private walking tour** of the **historic centre**, from its Roman and Moorish roots to today's atmosphere. Then you have **2 hours of free time** for a museum, the port, shopping or a café, and the driver takes you back to Granada.
 
+Between Granada and Málaga there is an hour and a half to two hours of motorway, so the time at the destination is around four hours: two with the guide and two free. The guided walk covers the area around the Cathedral, the Roman Theatre at the foot of the Alcazaba and Calle Larios. Tickets to monuments and museums are not included; the two free hours fit one, for example the Picasso Museum, or a walk down to the port and a fish lunch.
+
 ## How it works
 
 - Private vehicle with driver, **departing from Granada**.
@@ -111,3 +113,8 @@ You leave your accommodation in **Granada** by private vehicle for **Málaga**. 
 ## Who I recommend it to
 
 - Travellers spending several days in Granada who want a day by the sea.
+
+## Who I don't recommend it for
+
+- Anyone looking for a beach day: the free time is short.
+- Solo travellers or couples watching the price: there are direct buses between the two cities.

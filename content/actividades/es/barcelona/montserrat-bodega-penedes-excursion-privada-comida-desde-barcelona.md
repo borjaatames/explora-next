@@ -110,6 +110,8 @@ preciosGrupo:
 
 El día empieza con una visita guiada al **monasterio de Montserrat**, a unos 50 minutos de Barcelona: arte gótico y modernista, las formaciones de roca y las vistas. Se puede escuchar a la **Escolanía** y visitar la **Moreneta** (opcionales), y hay un paseo suave hasta la **Santa Cova**. Después llega una **comida catalana** incluida y una **visita con cata** en una bodega boutique del **Penedès**.
 
+Son diez horas y el ritmo es pausado. A Montserrat se sube en el teleférico, que salva más de 500 metros de desnivel en pocos minutos. La Escolanía, uno de los coros de niños más antiguos de Europa, no canta todos los días ni en vacaciones escolares: si es importante para vosotros, preguntad al reservar. Por la tarde se baja al Penedès, la comarca del cava, para la comida de tres platos y la visita con cata en una bodega boutique.
+
 ## Cómo funciona
 
 - Vehículo privado con conductor, **con salida desde Barcelona**.
@@ -120,3 +122,8 @@ El día empieza con una visita guiada al **monasterio de Montserrat**, a unos 50
 
 - A quien le interesa el vino además del monasterio.
 - A celebraciones y grupos pequeños.
+
+## A quién no se lo recomiendo
+
+- A quien no bebe vino: media jornada gira en torno a la bodega.
+- A parejas con presupuesto ajustado: el precio por grupo se amortiza mejor entre cuatro o seis.

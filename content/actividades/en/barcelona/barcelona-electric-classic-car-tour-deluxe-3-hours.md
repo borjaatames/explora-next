@@ -106,6 +106,8 @@ preciosGrupo:
 
 Your driver picks you up on **Passeig de Gràcia**, by the Jardinets de Gràcia, in an **electric car inspired by 1920s classics**. In **3 hours** you ride past Passeig de Gràcia, Plaça de Catalunya, Plaça Universitat, Plaça d'Espanya, Montjuïc, Port Vell, Barceloneta, Parc de la Ciutadella, Arc de Triomf, Torre Glòries, Hospital de Sant Pau, Sagrada Família, Casa de les Punxes. It includes **two 20-minute stops on Montjuïc**, with views over the city and the port, and runs along the Barceloneta seafront.
 
+Three hours let you leave the Eixample and make the full loop: Montjuïc, the port, Barceloneta, the Ciutadella and, on the way back, the Hospital de Sant Pau and the Sagrada Familia. The two 20-minute stops on Montjuïc are for getting out and taking photos with the city behind you. The car is electric and quiet, and takes a maximum of three passengers.
+
 ## How it works
 
 - It takes **3 hours**.
@@ -117,3 +119,8 @@ Your driver picks you up on **Passeig de Gràcia**, by the Jardinets de Gràcia,
 
 - Couples or small groups celebrating something.
 - Anyone who wants to see the best of Barcelona without walking.
+
+## Who I don't recommend it for
+
+- Groups of more than three: they do not fit in one car.
+- Anyone who wants to go inside the monuments: the route is panoramic, with stops only on Montjuïc.

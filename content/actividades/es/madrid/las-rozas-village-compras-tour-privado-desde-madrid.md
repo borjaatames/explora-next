@@ -88,3 +88,34 @@ publicada: true
 destacada: false
 fecha: '2026-11-10'
 ---
+
+## El recorrido
+
+Las Rozas Village es el outlet de lujo al aire libre de Madrid, a una media hora del centro por la autovía de A Coruña: más de cien tiendas de marcas en una calle peatonal. Esta excursión no es una visita guiada, sino transporte privado con tiempo libre: un conductor os recoge en el hotel, os espera mientras compráis y os devuelve al hotel o a donde prefiráis.
+
+La ventaja frente al autobús es práctica. Vais y volvéis cuando queréis, las bolsas se quedan en el coche entre tienda y tienda, y el conductor echa una mano con ellas. De camino se pasa por el paseo de la Castellana y la zona de las Cuatro Torres.
+
+## Día a día
+
+1. **Recogida en Madrid.** En vuestro hotel o alojamiento, a la hora que elijáis.
+2. **Castellana y Cuatro Torres.** Salida hacia el norte por el paseo de la Castellana, con los rascacielos del distrito financiero.
+3. **Las Rozas Village.** Tiempo libre para comprar y comer. El conductor espera con el vehículo.
+4. **Regreso.** Al hotel o a la dirección de Madrid que indiquéis.
+
+## Cómo funciona
+
+- Duración: **unas 6 horas** en total.
+- Precio por grupo: **360 €** la excursión completa.
+- Incluye transporte privado, conductor, agua y tasas. Compras y comidas, aparte.
+- Cancelación: gratis hasta 24 horas antes.
+
+## A quién se lo recomiendo
+
+- A grupos de tres o cuatro que van a hacer compras grandes y reparten el coche.
+- A quien no quiere cargar bolsas en autobús o tren de cercanías.
+- A viajeros de fuera de la Unión Europea que aprovechan la devolución del IVA.
+
+## A quién no se lo recomiendo
+
+- A quien viaja solo o solo quiere echar un vistazo: hay autobuses directos mucho más baratos.
+- A quien espera un guía o asesor de compras: es un servicio de conductor.

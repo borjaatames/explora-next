@@ -121,6 +121,8 @@ fecha_actualizacion: '2026-10-23'
 - Los miradores de **Pico Viejo** y **La Fortaleza**.
 - El paisaje lunar de **Las Cañadas**.
 
+Arriba la temperatura puede ser quince grados más baja que en la costa y el sol pega fuerte: llevad chaqueta, calzado cerrado, gafas de sol y crema, incluso en agosto. El teleférico deja en La Rambleta, a 3.555 metros; los últimos 160 metros hasta el pico, a 3.715, exigen un permiso gratuito del parque nacional que se agota con semanas de antelación y que esta excursión no incluye. Con viento fuerte o hielo el teleférico cierra sin aviso previo; consultad al reservar qué ocurre en ese caso.
+
 ## Cómo funciona
 
 Te recogen en tu hotel y, con el guía, subís al parque nacional. En la base tomas el teleférico (menos de 8 minutos) y tienes tiempo libre arriba para recorrer los senderos de libre acceso antes de bajar y volver.
@@ -134,3 +136,4 @@ Te recogen en tu hotel y, con el guía, subís al parque nacional. En la base to
 
 - A personas con **problemas respiratorios o cardíacos**.
 - A quien quiere llegar al **pico** sin tramitar el permiso.
+- A embarazadas y a niños menores de 3 años: el teleférico no los admite por la altitud.

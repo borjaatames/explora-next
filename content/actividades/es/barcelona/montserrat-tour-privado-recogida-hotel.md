@@ -149,3 +149,37 @@ preciosGrupo:
 - personas: 6
   total: 894
 ---
+
+## El recorrido
+
+Medio día en Montserrat con vehículo y guía solo para vuestro grupo. El guía os recoge en el hotel o apartamento de Barcelona y sale temprano a propósito: el tour entra al monasterio antes de que lleguen los autocares, y esa primera hora con la basílica casi vacía es la mayor diferencia frente a las excursiones compartidas.
+
+Arriba hay una visita guiada de unos 45 minutos por la basílica y el recinto, donde se venera la Moreneta, la Virgen negra patrona de Cataluña. Después queda tiempo libre que cada grupo usa a su manera: el museo, el paseo hasta la Cruz de San Miguel, el funicular de Sant Joan o una cata del licor que elaboran los monjes. El itinerario es flexible y el guía lo ajusta a lo que os interese y a cuánto queráis caminar.
+
+## Día a día
+
+1. **Recogida en Barcelona.** En vuestro alojamiento; el día antes recibís la hora exacta y los datos del guía.
+2. **Monasterio y basílica.** Visita guiada de 45 minutos con acceso temprano. Según la tradición, la imagen de la Virgen se halló hacia el año 880 y el monasterio creció alrededor.
+3. **Museo de Montserrat (opcional).** Colecciones de arte con obras de Picasso, Dalí y Caravaggio, entre otros.
+4. **Miradores y funicular (opcional).** El funicular de Sant Joan sube a la parte alta de la montaña, con vistas al monasterio y, en días claros, al Pirineo. A pie, la Cruz de San Miguel o la Santa Cova.
+5. **Regreso a Barcelona.** Hasta vuestro hotel o apartamento.
+
+## Cómo funciona
+
+- Duración: **5 horas**.
+- Precio por grupo: 838 € para 2 personas, 876 € para 4 y 894 € para 6.
+- Incluye la entrada al monasterio, el vehículo privado y el guía. Comida y bebida, aparte.
+- Idiomas: español e inglés; otros bajo pedido.
+- Cancelación: gratis hasta 24 horas antes.
+
+## A quién se lo recomiendo
+
+- A familias y grupos de cuatro a seis, donde el precio por persona se acerca al de un tour compartido de calidad.
+- A quien quiere ver la basílica sin multitudes y con explicación.
+- A quien viaja con niños pequeños o carrito: hay sillas infantiles y el ritmo lo marcáis vosotros.
+
+## A quién no se lo recomiendo
+
+- A parejas con presupuesto ajustado: para dos, el precio por persona es alto frente a un grupo reducido.
+- A personas con movilidad muy reducida: en el parque hay tramos con escalones.
+- A quien quiere pasar el día entero haciendo senderismo: cinco horas incluyen el viaje.

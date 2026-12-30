@@ -115,6 +115,8 @@ fecha_actualizacion: '2026-10-25'
 - **Guernica**, with the Tree and the Assembly House.
 - A **txakoli winery**.
 
+The demanding part of the day is Gaztelugatxe: from the car park you go down a steep track to the stone bridge and then climb the 241 steps to the hermitage; the round trip takes over an hour and the climb back is more tiring than the staircase. In stormy weather access may be closed. The rest is more relaxed: the fishing port of Bermeo, free lunch in Mundaka, known for its surfing wave, and in Guernica the Assembly House with the Tree, symbol of Basque freedoms.
+
 ## How it works
 
 You leave by coach from the Guggenheim's Puppy, walk down to and up the Gaztelugatxe hermitage with the guide, stroll round Bermeo, have lunch in Mundaka, visit Guernica and finish with the txakoli tasting before heading back to Bilbao.
@@ -127,3 +129,4 @@ You leave by coach from the Guggenheim's Puppy, walk down to and up the Gaztelug
 ## Who I don't recommend it for
 
 - People with **reduced mobility**: there are lots of steps.
+- Anyone looking for a quiet day: it is ten hours with five stops.

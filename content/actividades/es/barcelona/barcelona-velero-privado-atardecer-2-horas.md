@@ -91,3 +91,36 @@ publicada: true
 destacada: false
 fecha: '2026-11-10'
 ---
+
+## El recorrido
+
+Dos horas en un velero Oceanis 41 solo para vuestro grupo, a la hora en que el sol cae detrás de Collserola y la ciudad se enciende. Se sale a motor del Port Vell, entre superyates y cruceros, y una vez fuera del puerto el patrón iza las velas y pone rumbo norte, en paralelo a las playas. Desde el agua Barcelona se ordena de otra manera: la estatua de Colón al fondo del puerto, las torres de la Sagrada Familia asomando sobre el Eixample y, al final de la línea de playa, las dos torres del Puerto Olímpico.
+
+A bordo hay cava, vino, cerveza y algo de picar. Quien quiera puede llevar el timón un rato o ayudar con las velas, y si el mar está tranquilo el patrón para para un baño.
+
+## Día a día
+
+1. **Salida del Port Vell.** Embarque en el Marina Port Vell y salida a motor, con vistas al puerto antiguo y a los grandes yates.
+2. **Monumento a Colón.** A media bocana se ve la columna con la estatua, al pie de la Rambla.
+3. **La ciudad desde el mar.** Con las velas arriba, la silueta de Barcelona con la Sagrada Familia y Montjuïc.
+4. **Playas y Puerto Olímpico.** Navegación frente a la Barceloneta hasta las dos torres y la escultura del pez de Frank Gehry, y regreso con la puesta de sol.
+
+## Cómo funciona
+
+- Duración: **2 horas**.
+- Precio por grupo: **425 €** para hasta 10 personas (unos 42 € por persona si sois diez).
+- Punto de encuentro: Barcelona Watersports, en el Marina Port Vell. No hay recogida en el hotel.
+- Temporada: las fechas disponibles empiezan en mayo de 2027.
+- Cancelación: gratis hasta 24 horas antes.
+
+## A quién se lo recomiendo
+
+- A grupos de amigos, despedidas tranquilas o celebraciones: el barco es entero para vosotros.
+- A familias que quieren un plan distinto al final del día, con baño si el mar lo permite.
+- A quien quiere probar a navegar: el patrón deja participar.
+
+## A quién no se lo recomiendo
+
+- A quien se marea con facilidad: es un velero y se mueve, sobre todo con viento.
+- A parejas o personas solas que buscan precio: se paga el barco completo, seáis dos o diez.
+- A quien viaja fuera de temporada: en invierno no hay salidas.

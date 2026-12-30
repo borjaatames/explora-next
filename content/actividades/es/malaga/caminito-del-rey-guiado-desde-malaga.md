@@ -120,6 +120,8 @@ fecha_actualizacion: '2026-10-04'
 - El **desfiladero de los Gaitanes** y el río Guadalhorce.
 - El **puente colgante** sobre la garganta.
 
+El recorrido es lineal y se hace siempre en el mismo sentido: casi 8 km a pie entre los accesos y las pasarelas, sin posibilidad de darse la vuelta a mitad. En la entrada os dan un casco, que es obligatorio, y hay que llevar calzado cerrado. El Caminito cierra con lluvia o viento fuerte; consultad al reservar qué ocurre en ese caso. Llevad agua: dentro no hay dónde comprar.
+
 ## Cómo funciona
 
 Sales en autobús desde el centro de Málaga, haces la ruta de unas 3 horas con un guía oficial y vuelves a Málaga por la tarde.
@@ -133,3 +135,4 @@ Sales en autobús desde el centro de Málaga, haces la ruta de unas 3 horas con 
 
 - A personas con **vértigo** fuerte.
 - A menores de 8 años.
+- A quien no puede caminar tres horas seguidas: no hay salidas intermedias.

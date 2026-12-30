@@ -104,6 +104,8 @@ preciosGrupo:
 
 Te recogen en tu hotel de **Málaga** y, tras unas 2 horas y media de viaje, llegas a **Sevilla**. Allí haces una **visita privada a pie de 2 horas** con un guía local: los exteriores de la **Catedral**, la **Giralda** y el **Real Alcázar**, y el **barrio de Santa Cruz**. Después tienes **hasta 3 horas libres** para pasear junto al río, perderte por el casco antiguo o comer en alguno de los bares que recomiende el guía.
 
+Hay que contar con cinco horas de coche entre ida y vuelta, lo que deja hasta cinco horas en Sevilla. El paseo con guía es por exteriores: las entradas a la Catedral y al Alcázar no están incluidas y, con este horario, entrar a uno de los dos se come casi todo el tiempo libre. Si queréis hacerlo, reservad la entrada con hora para justo después de la visita guiada.
+
 ## Cómo funciona
 
 - Vehículo privado con conductor, **con salida desde Málaga**.
@@ -113,3 +115,8 @@ Te recogen en tu hotel de **Málaga** y, tras unas 2 horas y media de viaje, lle
 ## A quién se lo recomiendo
 
 - A quien se aloja en Málaga o la Costa del Sol y no quiere dejar Sevilla sin ver.
+
+## A quién no se lo recomiendo
+
+- A quien quiere ver la Catedral y el Alcázar por dentro: en un día desde Málaga no caben los dos.
+- A quien lleva mal los trayectos largos: es más tiempo de coche que de visita guiada.

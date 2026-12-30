@@ -108,6 +108,8 @@ preciosGrupo:
 
 You leave **Almería, Roquetas or Cabo de Gata** in a private vehicle for **Granada**. There you have a **3-hour guided visit to the Alhambra** with a local guide: palaces, gardens and history. Then you have **3 hours of free time** to walk around the city, eat or shop before the drive back.
 
+The drive to Granada takes a little under two hours by motorway, so the nine hours divide into almost four in the car, three in the Alhambra with a guide and another three free. Tickets are issued by name: bring everyone's passport or ID, as it is checked at the entrance. In the free time the best use is to go up to the Albaicín, to the San Nicolás viewpoint, to see the Alhambra face on.
+
 ## How it works
 
 - Private vehicle with driver, **departing from Almería, Roquetas or Cabo de Gata**.
@@ -118,3 +120,8 @@ You leave **Almería, Roquetas or Cabo de Gata** in a private vehicle for **Gran
 
 - Cruise passengers calling at Almería.
 - Holidaymakers in Roquetas or Cabo de Gata who want a day at the Alhambra.
+
+## Who I don't recommend it for
+
+- Anyone who also wants to visit the Cathedral and the Royal Chapel properly: three free hours cover lunch and a stroll.
+- Anyone who has difficulty walking: the Alhambra visit is three hours on foot with slopes.

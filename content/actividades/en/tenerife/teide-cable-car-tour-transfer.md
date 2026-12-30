@@ -121,6 +121,8 @@ fecha_actualizacion: '2026-10-23'
 - The **Pico Viejo** and **La Fortaleza** viewpoints.
 - The lunar landscape of **Las Cañadas**.
 
+At the top the temperature can be fifteen degrees lower than on the coast and the sun is strong: bring a jacket, closed shoes, sunglasses and sunscreen, even in August. The cable car leaves you at La Rambleta, at 3,555 metres; the last 160 metres to the peak, at 3,715, require a free national park permit that runs out weeks ahead and that this trip does not include. In strong wind or ice the cable car closes without notice; check when booking what happens in that case.
+
 ## How it works
 
 You're picked up at your hotel and go up into the national park with the guide. At the base you take the cable car (under 8 minutes) and have free time at the top on the open trails before coming down and heading back.
@@ -134,3 +136,4 @@ You're picked up at your hotel and go up into the national park with the guide. 
 
 - People with **breathing or heart problems**.
 - Anyone wanting to reach the **summit** without a permit.
+- Pregnant women and children under 3: the cable car does not admit them because of the altitude.

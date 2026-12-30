@@ -104,6 +104,8 @@ preciosGrupo:
 
 The driver picks you up at your hotel in **Seville** and in under 2 hours you are in **Córdoba**, where a local guide is waiting. You spend about **2.5 hours** on the **Mosque** and the **Jewish Quarter** and its narrow streets. Then you have time for **lunch** in the city before the drive back to Seville.
 
+The day lasts about nine hours and almost four are on the road. In Córdoba the guided visit focuses on the Mosque-Cathedral, with tickets already included, and on the Jewish quarter: the Calleja de las Flores, the synagogue and the patios. After the visit there is around an hour free for lunch at a restaurant recommended by the guide, and the driver collects you at the same point where he dropped you.
+
 ## How it works
 
 - Private vehicle with driver, **departing from Seville**.
@@ -113,3 +115,8 @@ The driver picks you up at your hotel in **Seville** and in under 2 hours you ar
 ## Who I recommend it to
 
 - Travellers staying in Seville who want to see the Mosque without organising the trip.
+
+## Who I don't recommend it for
+
+- Anyone who wants to add Medina Azahara or the Alcázar of the Christian Monarchs: they are not in the programme.
+- Couples on a tight budget: the high-speed train links Seville and Córdoba in about 45 minutes.

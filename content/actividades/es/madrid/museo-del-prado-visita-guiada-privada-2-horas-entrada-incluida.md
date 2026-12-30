@@ -107,6 +107,8 @@ preciosGrupo:
 
 Recorres el **Museo del Prado** con un guía solo para tu grupo. La colección reúne obras maestras de la pintura española y europea de los siglos XIV al XIX: **Velázquez**, **El Greco**, **Goya**, **Tiziano**, **Rubens**, **El Bosco**, Rafael, Tintoretto y Van Dyck.
 
+El Prado tiene más de mil obras expuestas y en dos horas se ven bien unas veinte. Lo habitual es que el guía construya el recorrido alrededor de las imprescindibles, como Las Meninas, Los fusilamientos del 3 de mayo, las Pinturas negras o El jardín de las delicias, y lo adapte si os interesa un pintor concreto: decidlo al reservar. Al acabar podéis quedaros en el museo por vuestra cuenta hasta el cierre.
+
 ## Cómo funciona
 
 - Dura **2 horas** y la **entrada está incluida**.
@@ -117,3 +119,8 @@ Recorres el **Museo del Prado** con un guía solo para tu grupo. La colección r
 
 - A quien tiene poco tiempo en Madrid y quiere lo esencial del Prado.
 - A familias: los menores de 7 años no pagan.
+
+## A quién no se lo recomiendo
+
+- A quien quiere ver el museo entero: dos horas son una selección.
+- A quien viaja solo: el precio mínimo es el de dos personas.

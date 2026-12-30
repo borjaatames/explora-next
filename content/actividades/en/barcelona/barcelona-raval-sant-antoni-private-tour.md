@@ -108,7 +108,14 @@ You start on La Rambla and head into **El Raval**, Barcelona's most multicultura
 
 Then comes **Sant Antoni**, full of terraces, with its newly restored **market**, and **Poble-sec**, where you have a **pintxo with a glass of wine**. The walk ends on the **Rambla del Raval**.
 
+It is three hours on foot through neighbourhoods left out of most visits. The bar on the route is the Marsella, open since 1820 and known for its absinthe. In the Raval you also pass Sant Pau del Camp, a Romanesque church that originally stood outside the walls, and the MACBA square, taken over daily by skateboarders. The iron Sant Antoni market is the largest of the city's old markets, and Carrer Blai is the pintxo street.
+
 ## Who it's for
 
 - Anyone who already knows the centre and wants to see locals' Barcelona.
 - Street-art fans and lovers of neighbourhoods with a life of their own.
+
+## Who I don't recommend it for
+
+- First-time visitors to Barcelona with little time: the Gothic Quarter and Gaudí come first.
+- Anyone who does not want to walk for three hours straight.

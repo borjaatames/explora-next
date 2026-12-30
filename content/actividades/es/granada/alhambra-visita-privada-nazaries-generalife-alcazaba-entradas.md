@@ -113,6 +113,8 @@ preciosGrupo:
 
 Durante unas **3 horas** recorres la Alhambra con un guía solo para tu grupo. Paseas por los **jardines del Generalife**, lugar de recreo del sultán, subes a la **Alcazaba**, la zona militar, para ver Granada desde arriba, y entras en los **Palacios Nazaríes**, con el **Salón del Trono**, donde se celebraban las recepciones reales.
 
+La hora de entrada a los Palacios Nazaríes es fija y condiciona el orden de la visita: el guía organiza el Generalife y la Alcazaba antes o después según el pase que haya. Las entradas son nominativas, así que llevad el pasaporte o DNI con el que reservasteis. Se caminan más de tres kilómetros, con cuestas y tramos de empedrado. Al ser privada, podéis parar donde queráis y preguntar lo que no cabe en una visita de grupo.
+
 ## Cómo funciona
 
 - Las **entradas están incluidas**, también las de los Palacios Nazaríes.
@@ -124,3 +126,8 @@ Durante unas **3 horas** recorres la Alhambra con un guía solo para tu grupo. P
 
 - A quien visita la Alhambra por primera vez y quiere entender lo que ve.
 - A familias y grupos pequeños que prefieren ir a su ritmo.
+
+## A quién no se lo recomiendo
+
+- A quien no tiene la fecha cerrada: no admite cancelación.
+- A personas con movilidad reducida: hay escaleras y suelo irregular en buena parte del recinto.

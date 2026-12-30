@@ -126,7 +126,14 @@ privada: true
 
 El guía te recoge en tu hotel y salís en coche hacia el interior de Cataluña. La primera parada es **Rupit**, con callejuelas de casas del siglo XIV y un puente colgante sobre el río. Después llegáis a **Besalú**, al que se entra por su **puente románico del siglo XII**. A mediodía, **comida catalana** en un restaurante frente al **lago de Banyoles**, y por la tarde paseo por el **barrio antiguo de Girona**, una de las ciudades más importantes de la Edad Media. Al final, regreso a tu hotel de Barcelona.
 
+Son diez horas y unos 300 kilómetros en total, con alrededor de una hora en cada pueblo. Rupit, en lo alto del Collsacabra, se alcanza por una carretera de curvas y se entra cruzando a pie el puente colgante. Besalú conserva, además del puente fortificado sobre el Fluvià, una judería con un baño ritual del siglo XII. En Girona la hora da para la muralla, los baños árabes y el barrio judío por fuera, con la catedral como referencia.
+
 ## A quién se lo recomiendo
 
 - A quien ya conoce Barcelona y quiere ver la Cataluña medieval.
 - A familias o grupos de amigos que pueden repartir el precio del coche privado.
+
+## A quién no se lo recomiendo
+
+- A quien quiere ver Girona a fondo: una hora es solo un primer paseo.
+- A quien se marea en carretera de montaña: el tramo hasta Rupit tiene muchas curvas.

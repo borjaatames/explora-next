@@ -150,3 +150,37 @@ preciosGrupo:
 - personas: 6
   total: 894
 ---
+
+## The itinerary
+
+Half a day at Montserrat with a vehicle and guide just for your group. The guide picks you up at your hotel or apartment in Barcelona and leaves early on purpose: the tour enters the monastery before the coaches arrive, and that first hour with the basilica almost empty is the biggest difference from shared excursions.
+
+At the top there is a guided visit of about 45 minutes around the basilica and precinct, home of La Moreneta, the Black Madonna and patron of Catalonia. After that comes free time that each group uses in its own way: the museum, the walk to the Cross of Sant Miquel, the Sant Joan funicular or a tasting of the liqueur made by the monks. The itinerary is flexible and the guide adjusts it to what interests you and how much you want to walk.
+
+## Day by day
+
+1. **Pick-up in Barcelona.** At your accommodation; the day before you receive the exact time and the guide's details.
+2. **Monastery and basilica.** A 45-minute guided visit with early access. According to tradition, the image of the Virgin was found around the year 880 and the monastery grew up around it.
+3. **Museum of Montserrat (optional).** Art collections with works by Picasso, Dalí and Caravaggio, among others.
+4. **Viewpoints and funicular (optional).** The Sant Joan funicular climbs to the upper mountain, with views of the monastery and, on clear days, the Pyrenees. On foot, the Cross of Sant Miquel or the Santa Cova.
+5. **Return to Barcelona.** To your hotel or apartment.
+
+## How it works
+
+- Duration: **5 hours**.
+- Price per group: €838 for 2 people, €876 for 4 and €894 for 6.
+- Includes monastery entry, the private vehicle and the guide. Food and drink are extra.
+- Languages: Spanish and English; others on request.
+- Cancellation: free up to 24 hours before.
+
+## Who I recommend it for
+
+- Families and groups of four to six, where the price per person comes close to a good shared tour.
+- Anyone who wants to see the basilica without crowds and with an explanation.
+- Anyone travelling with small children or a pushchair: child seats are available and you set the pace.
+
+## Who I don't recommend it for
+
+- Couples on a tight budget: for two, the price per person is high compared with a small group.
+- People with very limited mobility: some stretches of the park have steps.
+- Anyone who wants to spend the whole day hiking: the five hours include the drive.

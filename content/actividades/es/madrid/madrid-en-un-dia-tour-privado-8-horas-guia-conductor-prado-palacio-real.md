@@ -110,6 +110,8 @@ preciosGrupo:
 
 Con un guía y un vehículo privados durante **8 horas**, entras con entrada incluida en el **Museo del Prado** y en el **Palacio Real** y haces un recorrido panorámico por zonas más alejadas: el **Templo de Debod**, el **Barrio de las Letras**, la **Puerta del Sol** y el estadio **Santiago Bernabéu**. A mediodía el guía propone una parada para comer en un restaurante o bar de tapas (no incluida). El recorrido se adapta a tus intereses.
 
+El orden habitual es Palacio Real por la mañana, paseo a pie por el Madrid de los Austrias (mercado de San Miguel, Puerta del Sol, Barrio de las Letras), parada en un par de tabernas centenarias para el vermut y la comida y Prado por la tarde. El tramo panorámico en coche cubre el Retiro, el Bernabéu y el templo de Debod. El Palacio Real cierra algunos días por actos oficiales: conviene confirmarlo al reservar.
+
 ## Cómo funciona
 
 - Vehículo privado con conductor, **con salida desde Madrid**.
@@ -120,3 +122,8 @@ Con un guía y un vehículo privados durante **8 horas**, entras con entrada inc
 
 - A quien solo tiene un día en Madrid.
 - A grupos de 4 a 6 y familias.
+
+## A quién no se lo recomiendo
+
+- A quien prefiere dedicar medio día entero al Prado: aquí la visita al museo es una selección.
+- A parejas con presupuesto ajustado: el precio apenas cambia de dos a seis personas, así que sale mucho mejor en grupo.

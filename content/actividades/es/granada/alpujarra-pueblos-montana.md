@@ -116,4 +116,34 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-05-16'
 ---
 
-Día completo por el Barranco de Poqueira (Pampaneira, Bubión, Capileira), los pueblos blancos más fotogénicos de la Alpujarra granadina. Recogida en hotel y opción de almuerzo tradicional alpujarreño.
+## El recorrido
+
+Día completo desde Granada por la Alpujarra, la cara sur de Sierra Nevada. La carretera sube en curvas hasta el barranco de Poqueira, donde tres pueblos blancos se escalonan uno encima de otro: Pampaneira, Bubión y Capileira. Se reconocen por una arquitectura de origen bereber que no hay en el resto de Andalucía: tejados planos de launa gris, chimeneas con sombrero y los tinaos, pasos cubiertos que cruzan las calles.
+
+El guía va en el vehículo y explica la zona de camino; en los pueblos hay tiempo para pasear, entrar en los talleres de jarapas y, quien quiera, comer un plato alpujarreño. El almuerzo es opcional y se paga aparte en el restaurante.
+
+## Día a día
+
+1. **Recogida en Granada.** En el hotel, normalmente entre las 8:30 y las 9:00.
+2. **Pampaneira.** El más bajo de los tres, con la plaza de la iglesia y las tiendas de artesanía textil.
+3. **Bubión.** El pueblo intermedio y el más tranquilo, con vistas a todo el barranco.
+4. **Capileira.** El más alto, con miradores hacia el Mulhacén y el Veleta.
+5. **Regreso a Granada.** Llegada entre las 17:00 y las 19:00, según se haga o no el almuerzo.
+
+## Cómo funciona
+
+- Duración: **8-10 horas**.
+- Precio: desde **71 €** por persona. Hay opción de tour privado.
+- Idiomas: español e inglés.
+- Cancelación: gratis hasta 24 horas antes.
+
+## A quién se lo recomiendo
+
+- A quien pasa tres días o más en Granada y quiere salir de la ciudad sin alquilar coche.
+- A quien disfruta de pueblos de montaña, artesanía y paisaje más que de monumentos.
+
+## A quién no se lo recomiendo
+
+- A quien se marea en carreteras de curvas: el acceso al barranco lo es.
+- A quien tiene solo uno o dos días en Granada: la Alhambra y el Albaicín van primero.
+- A quien quiere saber de antemano el precio del almuerzo: no es fijo.

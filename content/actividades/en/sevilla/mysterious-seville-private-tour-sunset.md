@@ -107,6 +107,8 @@ preciosGrupo:
 
 You meet your guide at the **stairs of the Setas** as evening falls and for **1 h 30**, with your group only, you explore the **historic centre**: the **legends**, crimes and mysteries hidden in streets and squares that go unnoticed by day.
 
+The meeting point is the 18th-century fountain beside Las Setas. From there the walk links places hardly anyone looks at twice: a restaurant said to have one diner too many, the Faculty of Fine Arts, the former Vilima department store, the Cross of San Isidoro, the British Institute and the house on Calle Muñoz y Pabón. These are stories of crime and legend told with a historical basis.
+
 ## How it works
 
 It's **private** and priced **per group**: €145 for 1 to 4 people and €175 for 5 to 10. It's outdoors, with no tickets.
@@ -115,3 +117,8 @@ It's **private** and priced **per group**: €145 for 1 to 4 people and €175 f
 
 - Anyone who has seen the monuments and wants a different Seville.
 - Couples, families and groups of friends: for 4 people it's about €36 a head.
+
+## Who I don't recommend it for
+
+- Anyone travelling with small children: some of the stories are about crimes.
+- Anyone who has not yet seen the Cathedral or the Alcázar: this walk does not pass the great monuments.

@@ -102,6 +102,8 @@ preciosGrupo:
 
 You meet your guide in **Plaza del Triunfo** and in **1 h 30**, with your group only, you walk the streets of Seville's old **Jewish Quarter**, today the **Santa Cruz neighbourhood**: the medieval layout, hidden squares, former synagogues turned into churches and the **legends** behind some of the street names.
 
+The route leaves from Plaza del Triunfo, between the Cathedral and the Alcázar, and heads into a quarter where it is easy to walk straight past what matters: Plaza de la Alianza, Plaza de Doña Elvira, Calle Susona with the skull tile that recalls its legend, the Hospital de los Venerables and the house where Murillo lived. The whole walk is flat and shaded, which matters in Seville: in summer, go first thing or towards evening.
+
 ## How it works
 
 It's **private** and priced **per group**: €145 for 1 to 4 people and €175 for 5 to 10. It's an outdoor walk with no tickets.
@@ -111,3 +113,8 @@ It's **private** and priced **per group**: €145 for 1 to 4 people and €175 f
 - Anyone interested in Seville's Jewish history.
 - Families and small groups: for 4 people it's about €36 a head.
 - To combine with the Alcázar, right next door.
+
+## Who I don't recommend it for
+
+- Anyone who wants to go inside monuments: the walk is outdoors and does not include the Alcázar or the Venerables.
+- Groups of more than ten people.

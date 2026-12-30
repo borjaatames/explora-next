@@ -110,6 +110,8 @@ preciosGrupo:
 
 With a private guide and vehicle for **8 hours**, you go inside the **Prado Museum** and the **Royal Palace** with tickets included and take a panoramic drive through areas further out: the **Temple of Debod**, **Barrio de las Letras**, **Puerta del Sol** and the **Santiago Bernabéu** stadium. At midday the guide suggests a lunch stop at a restaurant or tapas bar (not included). The route is adapted to your interests.
 
+The usual order is the Royal Palace in the morning, a walk through Habsburg Madrid (San Miguel market, Puerta del Sol, Barrio de las Letras), a stop at a couple of century-old taverns for vermouth and lunch, and the Prado in the afternoon. The panoramic stretch by car covers the Retiro, the Bernabéu and the Temple of Debod. The Royal Palace closes on some days for official events: it is worth confirming when booking.
+
 ## How it works
 
 - Private vehicle with driver, **departing from Madrid**.
@@ -120,3 +122,8 @@ With a private guide and vehicle for **8 hours**, you go inside the **Prado Muse
 
 - Visitors with just one day in Madrid.
 - Groups of 4 to 6 and families.
+
+## Who I don't recommend it for
+
+- Anyone who would rather give a whole half-day to the Prado: here the museum visit is a selection.
+- Couples on a tight budget: the price barely changes from two to six people, so it works out far better as a group.

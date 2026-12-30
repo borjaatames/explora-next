@@ -94,8 +94,20 @@ preciosGrupo:
 
 Combina un recorrido privado por Madrid en tuk-tuk con una velada de flamenco en Las Tablas, en la Plaza de España. Primero disfrutarás de una hora de recorrido en tuk-tuk por el centro de Madrid. Durante el paseo, tu guía compartirá historias y anécdotas sobre los lugares que veas. Al terminar el recorrido, te dejaremos en el tablao Las Tablas, en Plaza de España, 9. Allí continúa la experiencia con un espectáculo de flamenco que reúne cante, guitarra y baile. El recorrido en tuk-tuk es privado para tu reserva. La cena no está incluida.
 
+Son dos planes seguidos: primero una hora de tuk-tuk privado por el centro y después el espectáculo en Las Tablas, un tablao de la plaza de España, con cante, guitarra y baile. El tuk-tuk os deja en la puerta. La cena no está incluida; en el tablao se puede pedir aparte o cenar después por la zona. El precio se calcula por persona (90 € para dos, 180 € para cuatro).
+
 ## Cómo funciona
 
 - Duración: **3 horas y 30 minutos**.
 - Precio por grupo: 90 € para 2, 180 € para 4 y 270 € para 6.
 - Cancelación: gratis hasta 24 horas antes.
+
+## A quién se lo recomiendo
+
+- A parejas que quieren una noche resuelta sin enlazar reservas por su cuenta.
+- A quien pasa pocos días en Madrid y quiere ver el centro y un tablao la misma tarde.
+
+## A quién no se lo recomiendo
+
+- A quien busca una visita detallada de la ciudad: el paseo dura una hora.
+- A quien quiere cena y espectáculo en un solo precio: la cena va aparte.

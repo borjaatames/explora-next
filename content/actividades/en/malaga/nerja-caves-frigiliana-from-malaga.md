@@ -111,6 +111,8 @@ fecha_actualizacion: '2026-10-04'
 - The **Balcón de Europa** and central Nerja.
 - The white streets of **Frigiliana**.
 
+The Nerja Cave was discovered by five local boys in 1959 and holds one of the largest stone columns in the world, 32 metres high, in the Hall of the Cataclysm. The visit goes down and up several hundred steps and the temperature inside is mild all year. In Nerja the free time is enough for lunch and a look from the Balcón de Europa; in Frigiliana, the ceramic plaques of the Moorish quarter tell the story of the 1569 rebellion.
+
 ## How it works
 
 You leave Málaga in the morning with a guide, visit the cave with an audio guide, have free time in Nerja for lunch and finish with a walk round Frigiliana before heading back.
@@ -123,3 +125,4 @@ You leave Málaga in the morning with a guide, visit the cave with an audio guid
 ## Who I don't recommend it for
 
 - People with **reduced mobility**.
+- Anyone looking for a beach day: a swim in Nerja barely fits the schedule.

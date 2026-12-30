@@ -113,7 +113,14 @@ privada: true
 
 Empiezas en La Rambla con tu guía y recorres el **Barrio Gótico**, el barrio medieval de Barcelona. Después paras en un **restaurante tradicional** del casco antiguo a probar tapas con una copa de vino tinto y otra de cava. Seguís por el **Born**, donde edificios antiguos conviven con bares y tiendas, y terminas con un **espectáculo de flamenco** en un palacio medieval, con entrada sin colas y una bebida incluida.
 
+El paseo con el guía dura dos horas y la tercera es el espectáculo. Por el camino pasáis por la plaza Reial, con las farolas que Gaudí diseñó de joven, por los restos de la muralla romana y por Santa Maria del Mar, la gran iglesia gótica del Born. El flamenco es en el Palau Dalmases, un palacio de la calle Montcada con un patio barroco, en formato íntimo y con pocas mesas.
+
 ## A quién se lo recomiendo
 
 - A parejas y grupos que quieren una noche de tapas y flamenco sin organizar nada.
 - A quien visita Barcelona por primera vez y quiere el casco antiguo contado por un local.
+
+## A quién no se lo recomiendo
+
+- A quien espera una cena completa: son tapas y dos copas, más la bebida del espectáculo.
+- A quien quiere un tablao largo como los de Sevilla o Madrid: aquí el flamenco es el cierre de la noche, no el plan entero.

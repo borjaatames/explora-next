@@ -105,6 +105,8 @@ preciosGrupo:
 
 You meet by **La Deessa** sculpture on **Plaça de Catalunya** and walk the streets where **anarchists, republicans and fascists** fought in the 1930s. Your guide explains **what caused the war**, **who the factions were**, **how Franco won** and why **Barcelona**, an anarchist stronghold, was a unique case. You see **traces of the war** in the Old Town, **historic photos** at each stop and what life was like under the **dictatorship**.
 
+Barcelona lived through the war differently from the rest of Spain: there was a social revolution here in 1936, fighting among the Republican forces themselves in May 1937 and air raids on civilians until the city fell in January 1939. George Orwell described those May days in Homage to Catalonia, and several of the streets in the book are on the route. If you want to arrive with some background, it is the best thing to read beforehand.
+
 ## How it works
 
 - It takes about **2.5 hours**, on foot.
@@ -115,3 +117,8 @@ You meet by **La Deessa** sculpture on **Plaça de Catalunya** and walk the stre
 
 - Anyone interested in 20th-century history.
 - Families with students or groups who want to ask questions at their own pace.
+
+## Who I don't recommend it for
+
+- Anyone travelling with small children: it is a walk about political history, with a lot of explanation.
+- First-time visitors to Barcelona looking for the main monuments.

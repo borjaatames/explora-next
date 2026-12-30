@@ -89,8 +89,21 @@ Elige la ruta Chueca, con inicio y final junto al Metro de Chueca, o Alcalá–H
 
 Solo mayores de 18 años. Grupo privado de 4 a 8 participantes. No incluye bebidas ni tapas adicionales.
 
+La diferencia con una ruta de tapas al uso es quién la guía: un sumiller, que explica qué se bebe y por qué acompaña a cada tapa. Las dos rutas tienen carácter distinto: Chueca es más de barras modernas y vermuterías; Alcalá–Huertas cruza el Barrio de las Letras, con tabernas de más solera. Se reserva para un grupo de cuatro a ocho personas.
+
 ## Cómo funciona
 
 - Duración: **2 horas**.
 - Precio: desde 90 € por persona.
 - Cancelación: gratis hasta 24 horas antes.
+
+## A quién se lo recomiendo
+
+- A aficionados al vino que quieren aprender a pedir en un bar español.
+- A grupos de amigos o compañeros de trabajo de cuatro a ocho personas.
+
+## A quién no se lo recomiendo
+
+- A grupos de menos de cuatro: no se puede reservar.
+- A quien espera salir cenado: las tapas acompañan al vino, no son una cena completa.
+- A menores de 18 años.

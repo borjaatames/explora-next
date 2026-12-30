@@ -117,7 +117,14 @@ Quedáis en la puerta del teatro **El Molino** y empezáis por el **Poble-sec**,
 
 En total, más de 11 degustaciones y 3 bebidas por persona, con un guía que os cuenta la cocina de España y Cataluña y os da consejos para el resto del viaje.
 
+Las paradas habituales son dos bares de la calle Blai (Blai 9 y La Esquinita de Blai), un bar tradicional del Raval, un puesto de la Boquería y la chocolatería La Pallaresa, en la calle Petritxol. Id con hambre: once degustaciones equivalen a una comida completa. La Boquería cierra los domingos: si reserváis en domingo, preguntad por la alternativa. Si alguien del grupo tiene alergias o es celíaco, avisad al reservar para que el guía prepare las alternativas.
+
 ## A quién se lo recomiendo
 
 - A quien quiere probar la cocina española de verdad en una sola tarde.
 - A grupos de amigos o familias: el tour se adapta a vegetarianos, veganos y celíacos.
+
+## A quién no se lo recomiendo
+
+- A quien ya tiene reservada una cena esa noche: se sale comido.
+- A quien quiere cocina de autor: son bares populares, de barra y de barrio.

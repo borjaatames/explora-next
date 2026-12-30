@@ -115,6 +115,8 @@ fecha_actualizacion: '2026-10-25'
 - **Guernica**, con el Árbol y la Casa de Juntas.
 - Una **bodega de txakoli**.
 
+La parte exigente del día es Gaztelugatxe: desde el aparcamiento hay que bajar por una pista empinada hasta el puente de piedra y después subir los 241 escalones hasta la ermita; ida y vuelta lleva más de una hora y la subida de regreso cansa más que la escalera. Con temporal el acceso puede cerrarse. El resto es más relajado: el puerto pesquero de Bermeo, comida libre en Mundaka, conocida por su ola de surf, y en Guernica la Casa de Juntas con el Árbol, símbolo de las libertades vascas.
+
 ## Cómo funciona
 
 Sales en autobús desde el Puppy del Guggenheim, bajas y subes a la ermita de Gaztelugatxe con el guía, paseas por Bermeo, comes en Mundaka, visitas Guernica y terminas con la cata de txakoli antes de volver a Bilbao.
@@ -127,3 +129,4 @@ Sales en autobús desde el Puppy del Guggenheim, bajas y subes a la ermita de Ga
 ## A quién NO se lo recomiendo
 
 - A personas con **movilidad reducida**: hay muchas escaleras.
+- A quien busca un día tranquilo: son diez horas con cinco paradas.

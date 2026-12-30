@@ -104,6 +104,8 @@ preciosGrupo:
 
 El conductor te recoge en tu hotel de **Sevilla** y en menos de 2 horas estás en **Córdoba**, donde te espera un guía local. Dedicas unas **2 horas y media** a la **Mezquita** y a la **judería**, con sus calles estrechas. Después tienes tiempo para **comer** en la ciudad antes de volver a Sevilla.
 
+El día dura unas nueve horas y casi cuatro son de carretera. En Córdoba la visita guiada se centra en la Mezquita-Catedral, con las entradas ya incluidas, y en la judería: la calleja de las Flores, la sinagoga y los patios. Tras la visita queda alrededor de una hora libre para comer en un restaurante que os recomienda el guía, y el conductor os recoge en el mismo punto donde os dejó.
+
 ## Cómo funciona
 
 - Vehículo privado con conductor, **con salida desde Sevilla**.
@@ -113,3 +115,8 @@ El conductor te recoge en tu hotel de **Sevilla** y en menos de 2 horas estás e
 ## A quién se lo recomiendo
 
 - A quien se aloja en Sevilla y quiere ver la Mezquita sin organizarse el viaje.
+
+## A quién no se lo recomiendo
+
+- A quien quiere añadir Medina Azahara o el Alcázar de los Reyes Cristianos: no entran en el programa.
+- A parejas con presupuesto ajustado: el AVE une Sevilla y Córdoba en unos 45 minutos.

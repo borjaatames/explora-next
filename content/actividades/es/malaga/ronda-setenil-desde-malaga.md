@@ -113,6 +113,8 @@ fecha_actualizacion: '2026-10-04'
 - El casco histórico de **Ronda**.
 - **Setenil de las Bodegas**, con las casas bajo la roca.
 
+Conviene saber cómo se reparte el día: Ronda queda a casi dos horas de Málaga por carretera de sierra, así que de las nueve horas unas cuatro se pasan en Ronda y una en Setenil. En la opción más barata Ronda se visita por libre, con audioguía y mapa interactivo en el móvil. En Setenil el autobús no entra al pueblo: un tren lanzadera os baja hasta las calles Cuevas del Sol y Cuevas de la Sombra, donde las casas tienen la roca por techo.
+
 ## Cómo funciona
 
 Sales de Málaga por la mañana, pasas unas 4 horas en Ronda, por libre o con guía, y luego una hora en Setenil antes de volver.
@@ -125,3 +127,4 @@ Sales de Málaga por la mañana, pasas unas 4 horas en Ronda, por libre o con gu
 ## A quién NO se lo recomiendo
 
 - A quien quiere más tiempo en Setenil.
+- A quien se marea en carreteras de curvas.

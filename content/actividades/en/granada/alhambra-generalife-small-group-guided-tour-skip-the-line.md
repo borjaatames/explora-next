@@ -90,3 +90,36 @@ publicada: true
 destacada: false
 fecha: '2026-11-10'
 ---
+
+## The itinerary
+
+About three hours on foot through the Alhambra with an official guide, in a small group and with the ticket already included, which is the hardest thing to get on your own in high season. The visit covers the three parts of the complex: the Nasrid Palaces, the Alcazaba and the Generalife. You wear headsets, so you can hear the guide even if you hang back taking photos.
+
+The order is set by the entry time for the Nasrid Palaces, which is fixed and printed on the ticket: the guide arranges the rest of the route around that slot. Expect a good deal of walking, with slopes and uneven ground.
+
+## Day by day
+
+1. **Meeting point.** Beside the steel map at the main gate, near the ticket offices (Paseo del Generalife). Bring your passport or ID: it is checked at the entrance.
+2. **Nasrid Palaces.** The Mexuar, the Court of the Myrtles with the Comares Palace and the Court of the Lions: the most delicate part of the complex and the reason for the visit.
+3. **Alcazaba.** The military fortress, the oldest area. From the Torre de la Vela you see all of Granada, the Albaicín and the Sierra Nevada.
+4. **Generalife.** The sultans' summer estate, with the Patio de la Acequia and the terraced gardens.
+
+## How it works
+
+- Duration: **about 3 hours**.
+- Price: from **€59** per person, with ticket, guide and headset.
+- Languages: Spanish, English, French, German, Italian or Portuguese (chosen when booking).
+- **Non-refundable:** no cancellation or changes.
+- There is no hotel pick-up.
+
+## Who I recommend it for
+
+- First-time visitors to the Alhambra who want to understand it, not just walk through it.
+- Anyone who has not found individual tickets for the Nasrid Palaces.
+- Anyone who prefers the visit in their own language: there are six.
+
+## Who I don't recommend it for
+
+- Anyone whose date is not certain: it cannot be cancelled or changed.
+- Wheelchair users: the visit is not adapted.
+- Anyone who wants to go at their own pace and stop for an hour in one courtyard: the group follows a schedule.

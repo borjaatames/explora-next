@@ -104,6 +104,8 @@ preciosGrupo:
 
 You are picked up at your hotel in **Málaga** and, after a drive of about 2.5 hours, you arrive in **Seville**. There you have a **2-hour private walking tour** with a local guide: the exteriors of the **Cathedral**, the **Giralda** and the **Royal Alcázar**, and the **Santa Cruz quarter**. Then you have **up to 3 hours of free time** to walk by the river, wander the old town or have lunch at a bar the guide recommends.
 
+Allow for five hours in the car there and back, which leaves up to five hours in Seville. The guided walk is of exteriors: tickets to the Cathedral and the Alcázar are not included and, on this schedule, going into one of them takes up almost all the free time. If you want to, book a timed ticket for just after the guided visit.
+
 ## How it works
 
 - Private vehicle with driver, **departing from Málaga**.
@@ -113,3 +115,8 @@ You are picked up at your hotel in **Málaga** and, after a drive of about 2.5 h
 ## Who I recommend it to
 
 - Travellers based in Málaga or the Costa del Sol who do not want to miss Seville.
+
+## Who I don't recommend it for
+
+- Anyone who wants to see both the Cathedral and the Alcázar inside: on a day trip from Málaga both do not fit.
+- Anyone who dislikes long journeys: there is more time in the car than on the guided visit.

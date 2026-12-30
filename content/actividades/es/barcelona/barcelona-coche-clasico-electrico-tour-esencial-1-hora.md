@@ -106,6 +106,8 @@ preciosGrupo:
 
 Te recoge el conductor en el **Passeig de Gràcia**, junto a los Jardinets de Gràcia, en un **coche eléctrico inspirado en los clásicos de los años veinte**. En **1 hora** recorréis Passeig de Gràcia, Rambla de Catalunya, Plaça de Catalunya, Casa Calvet, Arc de Triomf, Torre Glòries, Sagrada Família, Casa de les Punxes. Es la versión corta: lo esencial del Eixample, Gaudí y la Sagrada Família en una hora.
 
+El coche es eléctrico, así que entra en silencio por calles del Eixample donde un autobús turístico no pasa, y llama bastante la atención: contad con que os hagan fotos. En la versión de una hora el paseo es continuo, pensado para ver y fotografiar desde el asiento; las paradas largas están en la versión de tres horas. Caben como máximo tres pasajeros.
+
 ## Cómo funciona
 
 - Dura **1 hora**.
@@ -117,3 +119,8 @@ Te recoge el conductor en el **Passeig de Gràcia**, junto a los Jardinets de Gr
 
 - A parejas o pequeños grupos que celebran algo.
 - A quien quiere ver lo mejor de Barcelona sin caminar.
+
+## A quién no se lo recomiendo
+
+- A grupos de más de tres personas: no caben en un solo coche.
+- A quien quiere entrar a la Sagrada Familia o a las casas de Gaudí: es un paseo panorámico.

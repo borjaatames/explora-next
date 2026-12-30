@@ -126,7 +126,14 @@ privada: true
 
 Your guide picks you up at your hotel and you drive into inland Catalonia. The first stop is **Rupit**, with lanes of 14th-century houses and a hanging bridge over the river. Next comes **Besalú**, entered over its **12th-century Romanesque bridge**. At midday, a **Catalan lunch** at a restaurant facing **Lake Banyoles**, and in the afternoon a walk through **Girona's old town**, one of the great cities of the Middle Ages. Then it's back to your Barcelona hotel.
 
+It is ten hours and about 300 kilometres in total, with around an hour in each town. Rupit, high in the Collsacabra, is reached by a winding road and you enter by crossing the hanging bridge on foot. Besalú has, besides the fortified bridge over the Fluvià, a Jewish quarter with a 12th-century ritual bath. In Girona the hour covers the walls, the Arab baths and the Jewish quarter from outside, with the cathedral as a landmark.
+
 ## Who it's for
 
 - Anyone who already knows Barcelona and wants to see medieval Catalonia.
 - Families or groups of friends who can share the cost of the private car.
+
+## Who I don't recommend it for
+
+- Anyone who wants to see Girona in depth: an hour is only a first walk.
+- Anyone who gets carsick on mountain roads: the stretch to Rupit has many bends.

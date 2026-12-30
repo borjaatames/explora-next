@@ -113,6 +113,8 @@ fecha_actualizacion: '2026-10-04'
 - **Ronda**'s old town.
 - **Setenil de las Bodegas**, with houses under the rock.
 
+It helps to know how the day is divided: Ronda is almost two hours from Málaga along mountain roads, so of the nine hours about four are spent in Ronda and one in Setenil. On the cheapest option you visit Ronda on your own, with an audio guide and interactive map on your phone. In Setenil the coach does not enter the village: a shuttle train takes you down to Cuevas del Sol and Cuevas de la Sombra, the streets where the houses have the rock for a roof.
+
 ## How it works
 
 You leave Málaga in the morning, spend about 4 hours in Ronda, self-guided or guided, then an hour in Setenil before heading back.
@@ -125,3 +127,4 @@ You leave Málaga in the morning, spend about 4 hours in Ronda, self-guided or g
 ## Who I don't recommend it for
 
 - Anyone wanting more time in Setenil.
+- Anyone who gets carsick on winding roads.
