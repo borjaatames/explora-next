@@ -96,11 +96,25 @@ preciosGrupo:
 
 ## The itinerary
 
-Our official guides will make you enjoy this magnificent monument with a tour through the time tunnel. During this tour you will know in detail the different construction phases and modifications that Muslims and Christians will make throughout the centuries. All the information within the documentary rigor, but in the most enjoyable way possible so that you can enjoy this magnificent monumental complex.
+You can walk through the Mosque-Cathedral on your own in twenty minutes and leave without having understood it. With an official guide just for you, in an hour and a quarter you see the building for what it is: a mosque enlarged four times over two centuries, with a cathedral built inside it.
+
+The visit follows that order. You start in the Patio de los Naranjos and the oldest part of the prayer hall, move through the extensions to the mihrab and finish in the Christian cathedral, in the middle of the forest of columns. As it is private, the guide adapts the level of detail and you can ask whatever you like.
 
 ## Day by day
 
-1. ****
+1. **Meeting the guide.** Introductions and entry to the monument with your official guide.
+2. **The mosque and its extensions.** The building phases, from the first prayer hall to the mihrab.
+3. **The cathedral.** The Christian alterations and the transept raised in the centre of the building.
+
+## Who I recommend it for
+
+- Anyone visiting Córdoba for the first time who wants to understand its main monument.
+- Anyone travelling with children or older people who prefers their own pace.
+
+## Who I don't recommend it for
+
+- Anyone who already knows it well and just wants to see it again: a ticket is enough.
+- Anyone looking for a long tour of the city: this one focuses on the monument only.
 
 ## How it works
 

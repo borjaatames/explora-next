@@ -97,15 +97,27 @@ preciosGrupo:
 
 ## The itinerary
 
-After pickup from your hotel or apartment in Valencia, your English-speaking driver will share local knowledge and recommendations to enrich your experience. Enjoy a flexible itinerary with the option to stop for photos or explore at your own pace. Discover the ancient Roman ruins of Sagunto, a historic fortress town shaped by centuries of conflict. Visit the impressive Sagunto Castle and other key landmarks, including the Roman Theatre—partly carved into the mountain and known for its acoustics—declared a National Monument. Explore Santa Maria Church, a blend of Gothic and Baroque design, and the Church of El Salvador, the city’s oldest and most humble religious building. Don’t miss the Sagunto Archaeological Museum, home to fascinating artifacts spanning from the Bronze Age to Roman times. After your visit, your driver will return you to your hotel or apartment in Valencia.
+Sagunto is half an hour north of Valencia and has more than two thousand years of history on show: the town that withstood Hannibal's siege keeps a huge castle on the hilltop and a Roman theatre halfway up the slope. With a private car and driver you can see it in 4 hours.
+
+You go up first to the **castle**, a fortress almost a kilometre long with Iberian, Roman and medieval remains, and come down to the **Roman Theatre**, restored and still in use. In the old town is the Gothic **Church of Santa María**, begun in 1334. To finish, the driver takes you to the **beach at Puerto de Sagunto**, where you can have a drink or lunch facing the sea.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Pickup in Valencia.** At your accommodation.
+2. **Sagunto Castle.** A fortress above the town, with over two thousand years of history.
+3. **Roman Theatre.** Declared a monument in 1896, on the slope below the castle.
+4. **Church of Santa María.** A Gothic church built on the site of the main mosque.
+5. **Sagunto beach.** A walk on the sand and a stop for coffee or lunch by the sea.
+
+## Who I recommend it for
+
+- Anyone interested in ancient history who has already seen Valencia.
+- Anyone who wants a short trip that ends at the beach.
+
+## Who I don't recommend it for
+
+- Anyone with limited mobility: the castle means walking on rough, sloping ground.
+- Anyone happy to take the commuter train: it gets there in half an hour and costs very little.
 
 ## How it works
 

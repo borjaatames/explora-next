@@ -98,16 +98,28 @@ preciosGrupo:
 
 ## The itinerary
 
-Escape to Elche on a half-day private tour filled with palm groves, history, and local charm. Begin with a stroll through Huerto del Cura Garden, known for its exotic trees and the iconic Imperial Palm (entrance optional). Then, enjoy a scenic drive through the UNESCO-listed Palmeral of Elche, with photo stops among the palm-lined avenues. Continue to Elche’s Old Town to admire the baroque façade of Santa María Basilica (exterior visit) and walk through the elegant Glorieta Square, surrounded by cafés and historic buildings. There’s also time for a brief stop by the Town Hall or nearby modernist architecture. End the experience with an optional countryside viewpoint, offering quiet views over orchards, hills, or the Vinalopó River basin. With flexible timing and local insights from your English-speaking driver, this relaxing ride from Alicante blends nature, history, and authentic Spanish culture into one refreshing escape.
+Elche is half an hour from Alicante and has something found nowhere else in Europe: a palm grove of Moorish origin inside the city itself, on the World Heritage list. This 5-hour private trip takes it in at an easy pace.
+
+The visit begins at the **Huerto del Cura**, a botanical garden known for the seven-armed Imperial Palm; entry is optional and not included. Then you drive through the **Palmeral** with stops, and walk around the centre: the **Basilica of Santa María**, with its baroque façade, the **Glorieta** and the Town Hall. On the way back the driver can stop at a viewpoint in the Elche countryside.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Pickup in Alicante.** At your hotel or apartment.
+2. **Huerto del Cura.** A botanical garden with the Imperial Palm. Optional entry, not included.
+3. **Palmeral of Elche.** The largest palm grove in Europe, a World Heritage site, seen by car.
+4. **Old town and Basilica of Santa María.** A walk through the historic centre and the basilica from outside.
+5. **Glorieta or Town Hall square.** Some time on foot in the liveliest part of the centre.
+6. **Viewpoint (optional).** A photo stop on the way back.
+
+## Who I recommend it for
+
+- Anyone looking for a short, relaxed trip with no early start.
+- Anyone interested in gardens and botany.
+
+## Who I don't recommend it for
+
+- Anyone expecting major monuments: what is unique about Elche is the palms.
+- Anyone going at midday in August: better to leave early because of the heat.
 
 ## How it works
 

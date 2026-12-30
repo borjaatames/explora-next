@@ -93,18 +93,28 @@ preciosGrupo:
 
 ## El recorrido
 
-Recorrido en coche privado por Alicante: el castillo de Santa Bárbara, el barrio de Santa Cruz y otros rincones del casco antiguo.
+Alicante en una mañana o una tarde: 4 horas con coche y conductor para ver la ciudad desde arriba, pasear por lo más céntrico y asomarse a dos rincones junto al mar que quedan fuera del recorrido a pie habitual.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+La subida al **castillo de Santa Bárbara** se hace en coche, que ahorra la cuesta. Después, el **casco antiguo** y la **Explanada de España**, con su mosaico ondulado y sus palmeras, y el **Mercado Central**, que conviene ver por la mañana, cuando están abiertos los puestos. Para acabar, el **mirador de la Albufereta** y un paseo por el frente marítimo de una de las playas urbanas. La entrada a la parte alta del castillo no está incluida.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Recogida en Alicante.** En vuestro alojamiento, a la hora acordada.
+2. **Castillo de Santa Bárbara.** Fortaleza medieval sobre la ciudad, con vistas a toda la costa.
+3. **Casco antiguo y Explanada.** Paseo por el centro histórico y por el paseo de las palmeras.
+4. **Mercado Central.** Puestos de fruta, pescado y marisco, con ambiente local.
+5. **Mirador de la Albufereta.** Panorámica tranquila de la bahía.
+6. **Paseo marítimo.** Un tramo a pie junto a una de las playas de la ciudad.
+
+## A quién se lo recomiendo
+
+- A quien llega en crucero y tiene pocas horas en tierra.
+- A quien viaja con personas mayores: el coche evita las cuestas del castillo.
+
+## A quién no se lo recomiendo
+
+- A quien se aloja en el centro y camina bien: salvo el castillo, todo está cerca.
+- A quien quiere playa: aquí solo se pasea por el paseo marítimo.
 
 ## Cómo funciona
 

@@ -93,17 +93,27 @@ preciosGrupo:
 
 ## El recorrido
 
-El conductor os recoge en Valencia y os lleva a Sagunto, a media hora, con su castillo sobre la colina y su teatro romano.
+Sagunto está a media hora al norte de Valencia y tiene más de dos mil años de historia a la vista: la ciudad que resistió el asedio de Aníbal conserva un castillo enorme en lo alto y un teatro romano a media ladera. Con coche y conductor privado se ve en 4 horas.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+Se sube primero al **castillo**, una fortaleza de casi un kilómetro de largo con restos íberos, romanos y medievales, y se baja al **Teatro Romano**, restaurado y todavía en uso. En el casco antiguo queda la **iglesia de Santa María**, gótica, empezada en 1334. Para terminar, el conductor os acerca a la **playa del Puerto de Sagunto**, donde se puede tomar algo o comer frente al mar.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Recogida en Valencia.** En vuestro alojamiento.
+2. **Castillo de Sagunto.** Fortaleza sobre la ciudad, con más de dos mil años de historia.
+3. **Teatro Romano.** Declarado monumento en 1896, en la ladera del castillo.
+4. **Iglesia de Santa María.** Templo gótico levantado donde estuvo la mezquita mayor.
+5. **Playa de Sagunto.** Paseo por la arena y parada para un café o una comida junto al mar.
+
+## A quién se lo recomiendo
+
+- A quien le interesa la historia antigua y ya ha visto Valencia.
+- A quien quiere una excursión corta con final en la playa.
+
+## A quién no se lo recomiendo
+
+- A quien tiene problemas de movilidad: el castillo exige caminar por terreno irregular y en cuesta.
+- A quien no le importa el tren de cercanías: llega en media hora y cuesta muy poco.
 
 ## Cómo funciona
 

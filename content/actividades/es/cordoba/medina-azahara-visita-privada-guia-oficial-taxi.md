@@ -96,13 +96,25 @@ preciosGrupo:
 
 ## El recorrido
 
-Con un guía oficial acreditado por la Junta de Andalucía recorres Medina Azahara, la gran ciudad palatina que mandó construir Abderramán III en el siglo X a las afueras de Córdoba. Antes de subir al yacimiento se visita el centro de interpretación y la proyección con la recreación virtual de la ciudad.
+Medina Azahara fue la ciudad palatina que el califa Abderramán III mandó levantar a las afueras de Córdoba, y hoy es un yacimiento Patrimonio de la Humanidad que sin explicación se queda en un campo de ruinas. Esta visita privada resuelve las dos cosas que la complican: el transporte y el guía.
 
-El taxi os lleva desde Córdoba hasta el aparcamiento, y desde allí una lanzadera sube al yacimiento y os devuelve.
+Un taxi os lleva desde Córdoba hasta el aparcamiento del centro de visitantes; allí se toma la lanzadera que sube al yacimiento. Arriba os acompaña un guía oficial acreditado por la Junta de Andalucía, solo para vuestro grupo, que os explica cómo funcionaba la ciudad y qué era cada edificio. En total, 2 horas y 45 minutos.
 
 ## Día a día
 
-1. ****
+1. **Traslado en taxi.** Desde Córdoba hasta el aparcamiento de Medina Azahara.
+2. **Lanzadera al yacimiento.** El autobús que sube desde el centro de visitantes hasta las ruinas.
+3. **Visita con guía oficial.** Recorrido privado por la ciudad califal, con explicación de sus palacios y terrazas.
+
+## A quién se lo recomiendo
+
+- A quien le interesa la historia de al-Ándalus y ya ha visto la Mezquita.
+- A quien no tiene coche: el yacimiento está fuera de la ciudad.
+
+## A quién no se lo recomiendo
+
+- A quien va con el tiempo muy justo en Córdoba: entre ida, visita y vuelta se va media mañana.
+- A quien viaja en verano a mediodía: el recinto apenas tiene sombra.
 
 ## Cómo funciona
 

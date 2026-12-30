@@ -94,18 +94,28 @@ preciosGrupo:
 
 ## El recorrido
 
-El conductor os lleva desde Alicante a los pueblos de Guadalest y Polop y a las Cuevas del Canelobre.
+La montaña alicantina por dentro y por fuera: pueblos blancos, un valle encajado y una de las cuevas más grandes de la provincia. Son unas 6 horas con coche y conductor, saliendo de Alicante.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+El camino pasa por **Polop** y **La Nucía**, dos pueblos de casas encaladas que se ven desde el coche. La parada larga es **Guadalest**, con sus callejuelas y sus museos curiosos. Después se va a las **Cuevas de Canelobre**, cerca de Busot, una sala enorme con estalactitas a la que se entra por un túnel; allí mismo está el pequeño **museo de música** de Busot, opcional. Entre una cosa y otra, paradas en miradores. La entrada a las cuevas no está incluida.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Recogida en Alicante.** En vuestro hotel o apartamento.
+2. **Polop y La Nucía.** Paso en coche por dos pueblos de montaña de casas blancas.
+3. **Valle de Guadalest.** Pueblo en lo alto de un risco, con museos opcionales.
+4. **Cuevas de Canelobre.** Grandes bóvedas subterráneas con estalactitas. Entrada no incluida.
+5. **Busot.** Museo de instrumentos musicales, opcional.
+6. **Miradores.** Paradas de fotos entre montañas y valles.
+
+## A quién se lo recomiendo
+
+- A quien quiere algo fresco en verano: dentro de la cueva la temperatura es suave todo el año.
+- A familias con niños a los que les gustan las cuevas.
+
+## A quién no se lo recomiendo
+
+- A quien ya ha hecho otra excursión a Guadalest: se repite la parada principal.
+- A quien tiene dificultades para caminar: en Guadalest y en la cueva hay rampas y escalones.
 
 ## Cómo funciona
 

@@ -95,11 +95,25 @@ preciosGrupo:
 
 ## El recorrido
 
-Nuestros guías oficiales te harán disfrutar de este magnífico monumento con un recorrido por el túnel del tiempo. Durante este recorrido conocerás en detalle las diferentes fases de construcción y las modificaciones que irán realizando musulmanes y cristianos a lo largo de los siglos. Toda la información dentro del rigor documental, pero de la manera más amena posible para que puedas disfrutar de este magnífico conjunto monumental.
+La Mezquita-Catedral se puede recorrer por libre en veinte minutos y salir sin haber entendido nada. Con un guía oficial solo para vosotros, en una hora y cuarto se ve el edificio como lo que es: una mezquita ampliada cuatro veces a lo largo de dos siglos, con una catedral levantada dentro.
+
+La visita sigue ese orden. Se empieza en el Patio de los Naranjos y en la parte más antigua de la sala de oración, se avanza por las ampliaciones hasta el mihrab y se termina en la catedral cristiana, en el centro del bosque de columnas. Al ser privada, el guía adapta el nivel de detalle y podéis preguntar lo que queráis.
 
 ## Día a día
 
-1. ****
+1. **Encuentro con el guía.** Presentación y entrada al recinto con vuestro guía oficial.
+2. **La mezquita y sus ampliaciones.** Las fases de construcción, del primer oratorio al mihrab.
+3. **La catedral.** Las reformas cristianas y el crucero levantado en el centro del edificio.
+
+## A quién se lo recomiendo
+
+- A quien visita Córdoba por primera vez y quiere entender su monumento principal.
+- A quien viaja con niños o con personas mayores y prefiere ir a su ritmo.
+
+## A quién no se lo recomiendo
+
+- A quien ya la conoce bien y solo quiere volver a verla: basta con la entrada.
+- A quien busca una visita larga de la ciudad: esta se centra solo en el monumento.
 
 ## Cómo funciona
 

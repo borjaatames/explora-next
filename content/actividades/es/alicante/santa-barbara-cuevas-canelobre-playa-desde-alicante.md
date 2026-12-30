@@ -93,16 +93,26 @@ preciosGrupo:
 
 ## El recorrido
 
-Recorrido en coche privado por el castillo de Santa Bárbara, las Cuevas del Canelobre y una playa cercana.
+Una salida corta desde Alicante para quien tiene poco tiempo: en 2 horas, el castillo, una cueva en la montaña y la vuelta por la costa. Vais con coche y conductor, que os recoge en el alojamiento.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+El **castillo de Santa Bárbara** se ve por fuera, con parada para las vistas del puerto y del casco antiguo. Desde allí se sube a las **Cuevas de Canelobre**, a unos veinte minutos hacia el interior, con una sala principal altísima llena de formaciones. El regreso se hace bordeando la **playa de San Juan**. Dos horas dan para lo justo: si queréis entrar en la cueva con calma, pedid al reservar que os alarguen el servicio. Las entradas no están incluidas.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Recogida en Alicante.** En vuestro hotel o apartamento.
+2. **Castillo de Santa Bárbara.** Vistas de la ciudad desde la fortaleza, sin entrar en la parte alta.
+3. **Cuevas de Canelobre.** Salas subterráneas con grandes formaciones de roca. Entrada no incluida.
+4. **Playa de San Juan.** Regreso en coche junto a la playa más larga de Alicante.
+
+## A quién se lo recomiendo
+
+- A quien tiene una tarde libre y quiere ver algo fuera de la ciudad.
+- A quien llega en crucero con una escala corta.
+
+## A quién no se lo recomiendo
+
+- A quien quiere visitar el castillo por dentro: aquí solo es una parada exterior.
+- A quien no quiere ir mirando el reloj: el margen de tiempo es ajustado.
 
 ## Cómo funciona
 

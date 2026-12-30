@@ -98,17 +98,29 @@ preciosGrupo:
 
 ## The itinerary
 
-Experience the best of Alicante and its stunning surroundings on this full-day private tour blending history, nature, and coastal charm. Your English-speaking Welcomer will guide you through iconic sites while sharing personal insights and local tips. Begin at Santa Bárbara Castle for sweeping views and a glimpse into the city’s past. Continue to the mountain village of Guadalest, where cobbled streets and cliffside vistas await. Cool off at the Algar Waterfalls—take a dip or simply enjoy the natural beauty. Explore the charming Altea Old Town, known for its blue-domed church and Mediterranean views. Enjoy a scenic coastal drive through San Juan and El Campello Beaches. To finish, choose between a local wine tasting or a seaside meal—your driver will tailor the stop to your preferences. With hotel pickup and drop-off included, this 8.5-hour customizable experience is the perfect way to discover the heart and soul of Alicante in one unforgettable day.
+The fullest day you can have from Alicante without hiring a car: city, mountains, waterfalls and coast in about 8 hours, with a private driver who picks you up and brings you back to your accommodation.
+
+You start high up at **Santa Bárbara Castle** to get your bearings. Then inland: **Guadalest**, a village perched on rock above a reservoir, and the **Algar Waterfalls**, with pools you can swim in during summer. Back on the coast, **Altea**, with its blue-domed church, and the beaches of **San Juan** and **El Campello** from the car. If there is time, the driver suggests a wine tasting or a meal by the sea. Entry to the upper level of the castle and to the Algar Waterfalls (€4 per person) is not included.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Pickup in Alicante.** At your hotel or apartment, at the time you choose.
+2. **Santa Bárbara Castle.** The fortress on Mount Benacantil, with views of the city and the sea.
+3. **Guadalest.** A mountain village with a medieval feel and viewpoints over the valley.
+4. **Algar Waterfalls.** Trails and pools of clear water. Entry not included.
+5. **Altea.** A white, cobbled old town with its blue-domed church and sea views.
+6. **San Juan and El Campello beaches.** A stretch of coast road with photo stops.
+7. **Tasting or meal (optional).** A last stop at a winery or a seaside restaurant.
+
+## Who I recommend it for
+
+- Anyone who wants an overview of the province in a single day.
+- Anyone arriving by cruise ship or unwilling to drive mountain roads.
+
+## Who I don't recommend it for
+
+- Anyone who prefers to see a few things slowly: there are six stops here.
+- Anyone travelling in winter with swimming in mind: the water at the Algar Waterfalls is very cold.
 
 ## How it works
 

@@ -99,16 +99,28 @@ preciosGrupo:
 
 ## The itinerary
 
-Escape the coast and explore the cultural and natural wonders of inland Alicante on this private 5.5-hour ride. Begin with a scenic drive through the peaceful villages of Polop and La Nucía, where whitewashed homes and mountain views offer a taste of traditional life. Then head to the dramatic Guadalest Valley, a cliffside village with narrow alleys and optional visits to quirky museums. Continue to the Canelobre Caves near Busot, a stunning underground site with vast chambers and cathedral-like formations. If time permits, stop by the optional Busot Music Museum to discover the region’s musical heritage. Throughout the journey, enjoy countryside photo stops and insights from your local English-speaking driver. With hotel pickup and drop-off included and full customization available, this ride is perfect for travelers seeking an authentic and scenic inland escape. Let us know if you'd like to extend the ride or include a lunch stop—we’re happy to tailor it to you.
+The Alicante mountains inside and out: white villages, a deep valley and one of the largest caves in the province. It takes about 6 hours with a car and driver, leaving from Alicante.
+
+The road passes through **Polop** and **La Nucía**, two whitewashed villages seen from the car. The long stop is **Guadalest**, with its lanes and quirky museums. Then you go to the **Canelobre Caves**, near Busot, a huge chamber with stalactites reached through a tunnel; right there is Busot's small **music museum**, which is optional. In between, stops at viewpoints. Entry to the caves is not included.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Pickup in Alicante.** At your hotel or apartment.
+2. **Polop and La Nucía.** A drive through two white mountain villages.
+3. **Guadalest Valley.** A village on top of a crag, with optional museums.
+4. **Canelobre Caves.** Vast underground vaults with stalactites. Entry not included.
+5. **Busot.** A museum of musical instruments, optional.
+6. **Viewpoints.** Photo stops among mountains and valleys.
+
+## Who I recommend it for
+
+- Anyone who wants somewhere cool in summer: inside the cave the temperature is mild all year.
+- Families with children who like caves.
+
+## Who I don't recommend it for
+
+- Anyone who has already done another trip to Guadalest: the main stop is repeated.
+- Anyone with difficulty walking: Guadalest and the cave both have ramps and steps.
 
 ## How it works
 

@@ -100,15 +100,27 @@ preciosGrupo:
 
 ## The itinerary
 
-Escape the city and experience the natural, cultural, and culinary gems of Alicante’s countryside with this customizable full-day private ride. After hotel pickup by your English-speaking driver, start with a scenic visit to Guadalest Castle & Valley, a hilltop village with dramatic views, cobbled streets, and optional museum or castle visits. Next, unwind at the Algar Waterfalls, where shaded trails and crystal pools offer a refreshing nature break. Continue to Bodegas Enrique Mendoza, a family-run estate offering optional wine tastings and views across scenic vineyards. If you wish, your driver can include a lunch stop at a traditional mountain taverna, where you can enjoy local dishes in a rustic setting. This 7-hour journey is tailored to your pace and interests, perfect for travelers looking to explore the authentic side of Alicante. Wine tasting and lunch are optional—just let us know when booking, and we’ll take care of the rest.
+A day inland from Alicante with three tempos: a village on top of a crag, a walk among waterfalls and a winery. It is 7 hours with a car and driver, meant to be unhurried with a good lunch on the way.
+
+In **Guadalest** you walk up to the castle enclosure and look out over the reservoir; there are several small museums for anyone who wants to go in. The **Algar Waterfalls** are a route of walkways and pools, with swimming in summer. And **Bodegas Enrique Mendoza**, a family estate nearby, to get to know the wines of Alicante. Lunch is usually at a mountain restaurant. None of the three admissions is included, and the winery visit is best booked in advance.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Pickup in Alicante.** At your accommodation.
+2. **Guadalest Castle and valley.** A village on the rock, with views of the reservoir. Castle entry not included.
+3. **Algar Waterfalls.** Shaded trails and natural pools. Entry not included.
+4. **Bodegas Enrique Mendoza.** A family estate with vineyards. Visit and tasting not included.
+5. **Lunch at a mountain restaurant.** Traditional local cooking, at your own expense.
+
+## Who I recommend it for
+
+- Anyone who likes wine and wants to combine it with nature.
+- Couples or small groups after a quiet day away from the beach.
+
+## Who I don't recommend it for
+
+- Anyone who also wants to see the coast: the full-day trip with Altea covers that.
+- Anyone who does not drink: without the winery, the Guadalest and caves route fits better.
 
 ## How it works
 

@@ -97,15 +97,27 @@ preciosGrupo:
 
 ## The itinerary
 
-Make the most of your Alicante layover or early arrival with a relaxing 1-hour private sightseeing ride from the airport. Your English-speaking driver welcomes you and takes you on a brief but beautiful tour of the city’s coastal highlights. Begin with an exterior visit to Santa Bárbara Castle, where you’ll enjoy sweeping views of Alicante and the sea. Next, cruise along the Explanada de España, a palm-lined promenade with signature wave-patterned tiles that capture the city’s Mediterranean charm. Continue past the Postiguet Beach Viewpoint, offering golden sands and calm waters at the foot of the castle. Finally, enjoy a scenic pause at the La Albufereta Viewpoint, with panoramic views perfect for photos before reaching your hotel. With local insights and flexibility, this short experience is a perfect first impression of Alicante’s beauty.
+A transfer from Alicante airport that makes use of the journey: instead of going straight to the hotel, the driver takes an hour-long loop around the city so you see it as soon as you land, with the bags in the car. An hour and a half in all.
+
+You do not go inside anything; these are short stops to look and take photos. First **Santa Bárbara Castle**, seen from below; then the **Explanada de España**, **Postiguet beach**, right at the foot of the castle, and the **Albufereta viewpoint**, before you are dropped at your accommodation.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Airport pickup.** The driver waits for you in arrivals.
+2. **Santa Bárbara Castle (exterior).** A photo stop at the foot of the fortress.
+3. **Explanada de España.** A drive along the promenade of palms and mosaic.
+4. **Postiguet beach viewpoint.** Sea views from the most central beach.
+5. **Albufereta viewpoint.** A last scenic stop before reaching your accommodation.
+
+## Who I recommend it for
+
+- Anyone landing before hotel check-in time.
+- Anyone passing through to another part of the coast who wants a glimpse of the city.
+
+## Who I don't recommend it for
+
+- Anyone staying several days in Alicante: you will see it better on foot.
+- Anyone arriving tired from a long flight who just wants to reach the hotel.
 
 ## How it works
 

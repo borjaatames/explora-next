@@ -93,15 +93,25 @@ preciosGrupo:
 
 ## El recorrido
 
-El conductor os recoge en Valencia y os lleva a la zona de vinos de Requena, con sus viñedos y su casco antiguo.
+A una hora de Valencia hacia el interior, Requena es la capital de la comarca vinícola de la provincia, tierra de bobal y de cava. Esta excursión privada de 4 horas os lleva con coche y conductor, que es la manera sensata de ir a catar vino.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+Hay dos partes. El casco antiguo de **Requena**, el barrio de la Villa, fue un enclave estratégico en la Edad Media y conserva calles estrechas, casonas y cuevas excavadas bajo las casas. Y las **bodegas** de la zona, tradicionales y modernas, donde se visitan las instalaciones y se prueba el vino. El conductor os lleva a la bodega que elijáis, pero la visita y la cata se reservan y se pagan aparte.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
+1. **Recogida en Valencia.** En vuestro hotel o apartamento, a la hora que elijáis.
+2. **Casco antiguo de Requena.** El barrio medieval de la Villa, declarado Bien de Interés Cultural.
+3. **Bodegas de Requena.** Visita a una bodega de la zona, con cata de vinos y cavas. No incluida.
+
+## A quién se lo recomiendo
+
+- A quien le gusta el vino y no quiere conducir después de una cata.
+- A quien busca una media jornada distinta sin salir de la provincia.
+
+## A quién no se lo recomiendo
+
+- A quien no bebe alcohol: el pueblo por sí solo no llena la excursión.
+- A quien no ha reservado bodega: muchas solo abren con cita previa.
 
 ## Cómo funciona
 

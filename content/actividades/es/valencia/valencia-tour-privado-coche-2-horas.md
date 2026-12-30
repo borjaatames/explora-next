@@ -93,18 +93,28 @@ preciosGrupo:
 
 ## El recorrido
 
-Recorrido en coche privado por los lugares más conocidos de Valencia, del casco antiguo a la Ciudad de las Artes y las Ciencias.
+Valencia tiene dos centros separados por varios kilómetros: el casco histórico y la Ciudad de las Artes y las Ciencias. En 2 horas con coche y conductor se ven los dos, cosa que a pie no sale.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+En la parte antigua, la **Lonja de la Seda**, joya del gótico civil construida entre 1482 y 1533; la **Catedral**, levantada en el siglo XIII sobre una mezquita; la **plaza de la Reina** y el **Palacio del Marqués de Dos Aguas**, con su portada rococó. Después se sigue el antiguo cauce del Turia hasta la obra de Calatrava: el **Museo de las Ciencias**, inaugurado en 2000, y el **Palau de les Arts**, de 2005. Las paradas son para ver y fotografiar; con dos horas no da tiempo a entrar, y las entradas no están incluidas.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Lonja de la Seda.** Edificio gótico de finales del siglo XV, Patrimonio de la Humanidad.
+2. **Catedral de Valencia.** Fundada en el siglo XIII, mezcla de románico, gótico y barroco.
+3. **Plaza de la Reina.** La plaza más concurrida del centro histórico.
+4. **Palacio del Marqués de Dos Aguas.** Palacio rococó en pleno centro.
+5. **Museo de las Ciencias.** El edificio que recuerda al esqueleto de una ballena, abierto en 2000.
+6. **Palau de les Arts.** El teatro de ópera de Santiago Calatrava, inaugurado en 2005.
+
+## A quién se lo recomiendo
+
+- A quien llega en crucero o pasa por Valencia unas horas.
+- A quien quiere una primera vuelta para decidir a qué dedicar el resto del viaje.
+
+## A quién no se lo recomiendo
+
+- A quien quiere entrar en los monumentos: hace falta al menos media jornada.
+- A quien se aloja varios días: el centro se anda bien y al resto se llega en autobús o bici.
 
 ## Cómo funciona
 

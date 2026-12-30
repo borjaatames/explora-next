@@ -99,24 +99,26 @@ preciosGrupo:
 
 ## The itinerary
 
-Escape Alicante’s bustle and discover the region’s natural and historical highlights in comfort with your local Welcomer sharing tips, stories, and personalized insights.
+A short outing from Alicante for anyone short of time: in 2 hours, the castle, a cave in the mountains and the return along the coast. You go with a car and driver, who picks you up at your accommodation.
 
-Private & customizable tour with English-speaking driver and hotel pickup/dropoff.
-
-Begin with a scenic drive to Santa Bárbara Castle (exterior visit), where you'll take in sweeping views of Alicante’s harbor, old town, and coastline—perfect for memorable photos.
-
-Next, head inland to the Canelobre Caves in Busot, a dramatic underground wonder with vast chambers and cathedral-like rock formations that showcase nature’s artistry.
-
-Finish your tour with a relaxing coastal drive past San Juan Beach, Alicante’s longest stretch of sand, known for its palm-lined promenade and sparkling Mediterranean vistas.
-
-This flexible 2 hour ride can be adjusted to fit your timing or luggage needs—just let us know when booking.
+**Santa Bárbara Castle** is seen from outside, with a stop for views of the harbour and the old town. From there you drive up to the **Canelobre Caves**, about twenty minutes inland, with a very tall main chamber full of formations. The return follows **San Juan beach**. Two hours is only just enough: if you want an unhurried visit inside the cave, ask when booking to extend the service. Admissions are not included.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Pickup in Alicante.** At your hotel or apartment.
+2. **Santa Bárbara Castle.** Views of the city from the fortress, without entering the upper level.
+3. **Canelobre Caves.** Underground chambers with large rock formations. Entry not included.
+4. **San Juan beach.** The drive back along Alicante's longest beach.
+
+## Who I recommend it for
+
+- Anyone with a free afternoon who wants to see something outside the city.
+- Anyone arriving by cruise ship on a short call.
+
+## Who I don't recommend it for
+
+- Anyone who wants to visit the castle inside: here it is only an exterior stop.
+- Anyone who does not want to watch the clock: the timing is tight.
 
 ## How it works
 

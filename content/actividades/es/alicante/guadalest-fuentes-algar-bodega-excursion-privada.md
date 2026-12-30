@@ -93,17 +93,27 @@ preciosGrupo:
 
 ## El recorrido
 
-El conductor os lleva desde Alicante al pueblo de Guadalest, a las cascadas de las Fuentes del Algar y a una bodega de la zona.
+Un día en el interior de Alicante con tres ritmos: un pueblo en lo alto de una peña, un paseo entre cascadas y una bodega. Son 7 horas con coche y conductor, pensadas para ir sin prisa y comer bien por el camino.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+En **Guadalest** se sube a pie al recinto del castillo y se asoma uno al embalse; hay varios museos pequeños para quien quiera entrar. Las **Fuentes del Algar** son un recorrido de pasarelas y pozas, con baño en verano. Y **Bodegas Enrique Mendoza**, una finca familiar de la zona, para conocer los vinos de Alicante. La comida suele hacerse en un restaurante de montaña. Ninguna de las tres entradas está incluida, y la visita a la bodega conviene reservarla con antelación.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Recogida en Alicante.** En vuestro alojamiento.
+2. **Castillo y valle de Guadalest.** Pueblo sobre la roca, con vistas al embalse. Entrada al castillo no incluida.
+3. **Fuentes del Algar.** Senderos a la sombra y pozas naturales. Entrada no incluida.
+4. **Bodegas Enrique Mendoza.** Finca familiar con viñedo. Visita y cata no incluidas.
+5. **Comida en un restaurante de montaña.** Cocina tradicional de la zona, a vuestra cuenta.
+
+## A quién se lo recomiendo
+
+- A quien le gusta el vino y quiere combinarlo con naturaleza.
+- A parejas o grupos pequeños que buscan un día tranquilo fuera de la playa.
+
+## A quién no se lo recomiendo
+
+- A quien quiere ver también la costa: para eso está la excursión de día completo con Altea.
+- A quien no bebe: sin la bodega, la ruta de Guadalest y las cuevas encaja mejor.
 
 ## Cómo funciona
 

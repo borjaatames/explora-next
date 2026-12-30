@@ -101,16 +101,28 @@ preciosGrupo:
 
 ## The itinerary
 
-Discover Valencia’s highlights in just 2 hours with a private ride led by a friendly, English-speaking driver. After pickup from your hotel or apartment, enjoy a personalized tour with local insights and suggested photo stops. Customize your itinerary or visit iconic sites such as Plaza de la Reina and Plaza Redonda, the impressive Valencia Cathedral (home of the Holy Grail), and the lively Central Market. Admire the futuristic architecture of the City of Arts and Sciences, pass by the historic Plaza de Toros, and enjoy a scenic drive along the old Turia riverbed near the Royal Gardens. Your driver will drop you off at your accommodation at the end of the tour.
+Valencia has two centres several kilometres apart: the old town and the City of Arts and Sciences. In 2 hours with a car and driver you see both, which is not feasible on foot.
+
+In the old part, the **Silk Exchange**, a jewel of civil Gothic built between 1482 and 1533; the **Cathedral**, raised in the 13th century over a mosque; the **Plaza de la Reina** and the **Palace of the Marqués de Dos Aguas**, with its rococo doorway. Then you follow the old course of the Turia to Calatrava's work: the **Science Museum**, opened in 2000, and the **Palau de les Arts**, from 2005. The stops are for looking and photographing; two hours is not enough to go inside, and admissions are not included.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Silk Exchange.** A late-15th-century Gothic building on the World Heritage list.
+2. **Valencia Cathedral.** Founded in the 13th century, a mix of Romanesque, Gothic and Baroque.
+3. **Plaza de la Reina.** The busiest square in the old town.
+4. **Palace of the Marqués de Dos Aguas.** A rococo palace right in the centre.
+5. **Science Museum.** The building that resembles a whale's skeleton, opened in 2000.
+6. **Palau de les Arts.** Santiago Calatrava's opera house, opened in 2005.
+
+## Who I recommend it for
+
+- Anyone arriving by cruise ship or in Valencia for a few hours.
+- Anyone who wants a first loop to decide what to spend the rest of the trip on.
+
+## Who I don't recommend it for
+
+- Anyone who wants to go inside the monuments: you need at least half a day.
+- Anyone staying several days: the centre is easy on foot and the rest is reachable by bus or bike.
 
 ## How it works
 

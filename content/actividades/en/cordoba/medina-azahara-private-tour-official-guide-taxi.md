@@ -96,13 +96,25 @@ preciosGrupo:
 
 ## The itinerary
 
-Our Official guides accredited by the Junta de Andalucía will make you enjoy this magnificent archaeological site that was a Great Palatial and Bright City.
+Medina Azahara was the palace city that Caliph Abd al-Rahman III had built outside Córdoba, and today it is a World Heritage site that, without an explanation, is just a field of ruins. This private visit solves the two things that complicate it: transport and a guide.
 
-In the most enjoyable way possible they will help you interpret and know this great center of power of the Umayyad Caliphate always within the historical and documentary rigor.
+A taxi takes you from Córdoba to the visitor centre car park; there you take the shuttle up to the site. At the top you are accompanied by an official guide accredited by the Junta de Andalucía, for your group only, who explains how the city worked and what each building was. In all, 2 hours and 45 minutes.
 
 ## Day by day
 
-1. ****
+1. **Taxi transfer.** From Córdoba to the Medina Azahara car park.
+2. **Shuttle to the site.** The bus that runs from the visitor centre up to the ruins.
+3. **Visit with an official guide.** A private tour of the caliphal city, with its palaces and terraces explained.
+
+## Who I recommend it for
+
+- Anyone interested in the history of al-Andalus who has already seen the Mosque-Cathedral.
+- Anyone without a car: the site is outside the city.
+
+## Who I don't recommend it for
+
+- Anyone very short of time in Córdoba: travel, visit and return take half a morning.
+- Anyone visiting at midday in summer: the site has hardly any shade.
 
 ## How it works
 

@@ -93,19 +93,29 @@ preciosGrupo:
 
 ## El recorrido
 
-Un día con coche y conductor para ver Alicante y los pueblos de la Costa Blanca, con paradas a vuestro gusto.
+El día más completo que se puede hacer desde Alicante sin alquilar coche: ciudad, montaña, cascadas y costa en unas 8 horas, con conductor privado que os recoge y os devuelve al alojamiento.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+Se empieza arriba, en el **castillo de Santa Bárbara**, para situarse. Luego el interior: **Guadalest**, un pueblo encaramado a la roca sobre un embalse, y las **Fuentes del Algar**, con pozas donde uno puede bañarse en verano. De vuelta a la costa, **Altea**, con su iglesia de cúpula azul, y las playas de **San Juan** y **El Campello** desde el coche. Si queda tiempo, el conductor propone una cata de vino o una comida junto al mar. Las entradas a la parte alta del castillo y a las Fuentes del Algar (4 € por persona) no están incluidas.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Recogida en Alicante.** En vuestro hotel o apartamento, a la hora que elijáis.
+2. **Castillo de Santa Bárbara.** La fortaleza sobre el monte Benacantil, con vistas a la ciudad y al mar.
+3. **Guadalest.** Pueblo de montaña de aire medieval, con miradores sobre el valle.
+4. **Fuentes del Algar.** Senderos y pozas de agua clara. Entrada no incluida.
+5. **Altea.** Casco blanco y empedrado, con la iglesia de cúpula azul y vistas al mar.
+6. **Playas de San Juan y El Campello.** Tramo de carretera junto al mar, con paradas para fotos.
+7. **Cata o comida (opcional).** Última parada en una bodega o en un restaurante de costa.
+
+## A quién se lo recomiendo
+
+- A quien quiere una idea general de la provincia en un solo día.
+- A quien llega en crucero o no quiere conducir por carreteras de montaña.
+
+## A quién no se lo recomiendo
+
+- A quien prefiere ver pocas cosas con calma: aquí hay seis paradas.
+- A quien viaja en invierno pensando en el baño: en las Fuentes del Algar el agua está muy fría.
 
 ## Cómo funciona
 

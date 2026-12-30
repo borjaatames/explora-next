@@ -98,16 +98,28 @@ preciosGrupo:
 
 ## The itinerary
 
-Discover Alicante’s essence on this half-day private tour combining history, views, and local life. Enjoy hotel pickup by an English-speaking driver and explore at your own pace. Begin at Santa Bárbara Castle, where sweeping views and ancient walls reveal the city’s past. Then, stroll through the charming Old Town and Explanada de España, with palm-lined paths and historic flair. Visit the Central Market, full of local color and fresh specialties—perfect for a quick taste of Alicante. Head next to La Albufereta Viewpoint for stunning vistas of the coast and hills. Wrap up with a walk along Postiguet Beach promenade, where the sea breeze and local energy offer a perfect end to your ride. Fully customizable and private, this tour blends cultural highlights and scenic gems—all comfortably and at your rhythm. Let us know if you’d like to add a food stop or extend the experience.
+Alicante in a morning or an afternoon: 4 hours with a car and driver to see the city from above, stroll through the centre and look in on two seaside spots outside the usual walking circuit.
+
+You go up to **Santa Bárbara Castle** by car, which saves the climb. Then the **old town** and the **Explanada de España**, with its wavy mosaic and palm trees, and the **Central Market**, best seen in the morning when the stalls are open. To finish, the **Albufereta viewpoint** and a walk along the seafront of one of the city beaches. Entry to the upper level of the castle is not included.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Pickup in Alicante.** At your accommodation, at the agreed time.
+2. **Santa Bárbara Castle.** A medieval fortress above the city, with views along the whole coast.
+3. **Old town and Explanada.** A walk through the historic centre and the palm-lined promenade.
+4. **Central Market.** Fruit, fish and seafood stalls with a local feel.
+5. **Albufereta viewpoint.** A quiet panorama of the bay.
+6. **Seafront promenade.** A stretch on foot beside one of the city beaches.
+
+## Who I recommend it for
+
+- Anyone arriving by cruise ship with only a few hours ashore.
+- Anyone travelling with older people: the car avoids the climb to the castle.
+
+## Who I don't recommend it for
+
+- Anyone staying in the centre who walks well: apart from the castle, everything is close.
+- Anyone who wants beach time: here you only walk the promenade.
 
 ## How it works
 

@@ -93,17 +93,27 @@ preciosGrupo:
 
 ## El recorrido
 
-Combina vuestro traslado con una hora de recorrido por Alicante: el conductor os enseña lo principal de la ciudad de camino a vuestro destino.
+Un traslado desde el aeropuerto de Alicante que aprovecha el trayecto: en lugar de ir directos al hotel, el conductor da una vuelta de una hora por la ciudad para que la veáis nada más llegar, con las maletas en el coche. En total, hora y media.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+No se entra en ningún sitio; son paradas breves para mirar y hacer fotos. Primero el **castillo de Santa Bárbara**, visto desde abajo; después la **Explanada de España**, la **playa del Postiguet**, justo a los pies del castillo, y el **mirador de la Albufereta**, antes de dejaros en el alojamiento.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Recogida en el aeropuerto.** El conductor os espera en llegadas.
+2. **Castillo de Santa Bárbara (exterior).** Parada de fotos al pie de la fortaleza.
+3. **Explanada de España.** Recorrido en coche por el paseo de las palmeras y el mosaico.
+4. **Mirador de la playa del Postiguet.** Vistas al mar desde la playa más céntrica.
+5. **Mirador de la Albufereta.** Última parada panorámica antes de llegar al alojamiento.
+
+## A quién se lo recomiendo
+
+- A quien aterriza antes de la hora de entrada del hotel.
+- A quien va de paso hacia otro punto de la costa y quiere ver algo de la ciudad.
+
+## A quién no se lo recomiendo
+
+- A quien va a quedarse varios días en Alicante: lo verá mejor a pie.
+- A quien llega cansado de un vuelo largo y solo quiere llegar al hotel.
 
 ## Cómo funciona
 

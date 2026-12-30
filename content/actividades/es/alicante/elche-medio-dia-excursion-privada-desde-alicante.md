@@ -93,18 +93,28 @@ preciosGrupo:
 
 ## El recorrido
 
-El conductor os recoge en Alicante y os lleva a Elche, con su Palmeral Patrimonio de la Humanidad y la basílica de Santa María.
+Elche está a media hora de Alicante y tiene algo que no hay en ningún otro sitio de Europa: un palmeral de origen andalusí metido dentro de la ciudad, declarado Patrimonio de la Humanidad. Esta excursión privada de 5 horas lo recorre sin prisa.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+La visita empieza en el **Huerto del Cura**, un jardín botánico conocido por la Palmera Imperial, de siete brazos; la entrada es opcional y no está incluida. Después se atraviesa el **Palmeral** en coche, con paradas, y se pasea por el centro: la **basílica de Santa María**, de fachada barroca, la **Glorieta** y el Ayuntamiento. A la vuelta, el conductor puede parar en algún mirador del campo de Elche.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Recogida en Alicante.** En vuestro hotel o apartamento.
+2. **Huerto del Cura.** Jardín botánico con la Palmera Imperial. Entrada opcional, no incluida.
+3. **Palmeral de Elche.** El mayor palmeral de Europa, Patrimonio de la Humanidad, recorrido en coche.
+4. **Centro histórico y basílica de Santa María.** Paseo por el casco antiguo y vista exterior de la basílica.
+5. **Glorieta o plaza del Ayuntamiento.** Un rato a pie por el centro más vivo.
+6. **Mirador (opcional).** Parada de fotos en el camino de vuelta.
+
+## A quién se lo recomiendo
+
+- A quien busca una excursión corta y tranquila, sin madrugar.
+- A quien le interesan los jardines y la botánica.
+
+## A quién no se lo recomiendo
+
+- A quien espera grandes monumentos: lo singular de Elche son las palmeras.
+- A quien va en pleno agosto a mediodía: mejor salir temprano por el calor.
 
 ## Cómo funciona
 

@@ -97,13 +97,25 @@ preciosGrupo:
 
 ## The itinerary
 
-After pickup from your hotel or apartment in Valencia, your English-speaking driver will share local insights and personal recommendations to enhance your experience. Enjoy the flexibility to stop for photos or explore any location at your own pace. Travel in comfort in a spacious, air-conditioned Welcome car equipped with Wi-Fi, bottled water, and light snacks to keep you refreshed throughout the journey. Visit the wineries of your choice with the added benefit of your driver’s local expertise. At the end of your personalized wine country tour, your driver will return you to your hotel or apartment in Valencia.
+An hour inland from Valencia, Requena is the capital of the province's wine district, home of the bobal grape and of cava. This 4-hour private trip takes you with a car and driver, which is the sensible way to go wine tasting.
+
+There are two parts. The old town of **Requena**, the La Villa quarter, was a strategic stronghold in the Middle Ages and keeps narrow streets, mansions and caves dug beneath the houses. And the area's **wineries**, traditional and modern, where you tour the premises and taste the wine. The driver takes you to the winery you choose, but the visit and tasting are booked and paid for separately.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
+1. **Pickup in Valencia.** At your hotel or apartment, at the time you choose.
+2. **Requena old town.** The medieval La Villa quarter, a listed heritage site.
+3. **Requena wineries.** A visit to a local winery, with a tasting of wines and cavas. Not included.
+
+## Who I recommend it for
+
+- Anyone who likes wine and does not want to drive after a tasting.
+- Anyone looking for a different half day without leaving the province.
+
+## Who I don't recommend it for
+
+- Anyone who does not drink alcohol: the town alone does not fill the trip.
+- Anyone who has not booked a winery: many open by appointment only.
 
 ## How it works
 
