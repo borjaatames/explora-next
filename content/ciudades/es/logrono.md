@@ -42,6 +42,8 @@ atracciones:
     imagenAlt: "Puente de Piedra (Logroño)"
   - nombre: "Bodegas"
     descripcion: "Logroño tiene bodegas en la propia ciudad y está rodeada de viñedos de la Rioja Alta, la Rioja Alavesa y la Rioja Oriental."
+    imagen: "/images/actividades/logrono/marques-de-murrieta/bodega-marques-de-murrieta.webp"
+    imagenAlt: "Bodega Marqués de Murrieta, en las afueras de Logroño"
   - nombre: "Haro, Laguardia y San Millán"
     descripcion: "A menos de una hora, el barrio de la Estación de Haro, la villa amurallada de Laguardia y los monasterios de San Millán de la Cogolla."
     imagen: "/images/actividades/logrono/haro/haro-w03.webp"

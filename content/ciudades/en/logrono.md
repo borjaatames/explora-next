@@ -42,6 +42,8 @@ atracciones:
     imagenAlt: "Stone Bridge (Logroño)"
   - nombre: "Wineries"
     descripcion: "Logroño has wineries in the city itself and is surrounded by the vineyards of Rioja Alta, Rioja Alavesa and Rioja Oriental."
+    imagen: "/images/actividades/logrono/marques-de-murrieta/bodega-marques-de-murrieta.webp"
+    imagenAlt: "Marqués de Murrieta winery, on the outskirts of Logroño"
   - nombre: "Haro, Laguardia and San Millán"
     descripcion: "Less than an hour away: the Station district of Haro, walled Laguardia and the monasteries of San Millán de la Cogolla."
     imagen: "/images/actividades/logrono/haro/haro-w03.webp"
