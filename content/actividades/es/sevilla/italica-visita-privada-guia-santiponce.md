@@ -8,7 +8,7 @@ slugs:
   en: italica-private-guided-tour-santiponce
 duracion: 2 horas
 duracionMinutos: 120
-precioDesde: 132
+precioDesde: 144
 moneda: EUR
 idiomas:
 - es
@@ -50,7 +50,7 @@ politicaCancelacion: Cancelación gratuita hasta 24 horas antes del inicio, con 
 opinionEditorial: 'Itálica está a solo 9 km de Sevilla y se ve bien en 2 horas, pero sin contexto se queda en un campo de piedras. Con guía privado entiendes lo que estás viendo y vas a tu ritmo. Ojo: el transporte va por tu cuenta, aunque el autobús desde Plaza de Armas funciona bien.'
 preguntasFrecuentes:
 - pregunta: ¿Cuánto cuesta para dos personas?
-  respuesta: Desde 132 € por persona, 264 € en total para dos. Con 3 personas sale a 282 € y con 6, a 414 € en total.
+  respuesta: Desde 144 € por persona, 288 € en total para dos. Con 4 personas sale a 356 € y con 6, a 414 € en total.
 - pregunta: ¿Están incluidas las entradas?
   respuesta: Sí, las entradas a Itálica van incluidas en el precio.
 - pregunta: ¿Cómo llego desde Sevilla?

@@ -2,7 +2,7 @@
 titulo: "The whole Alhambra: guided tour with Nasrid Palaces, Generalife and Alcazaba"
 slug: alhambra-entire-complex-guided-tour-tickets
 ciudad: granada
-descripcion: "A 3-hour guided tour of the entire Alhambra complex with an official guide: Nasrid Palaces, Generalife and Alcazaba, tickets included. From €100 per person."
+descripcion: "A 3-hour guided tour of the entire Alhambra complex with an official guide: Nasrid Palaces, Generalife and Alcazaba, tickets included. From €65 per person."
 slugs:
   es: alhambra-recinto-completo-visita-guiada-entradas
   en: alhambra-entire-complex-guided-tour-tickets
@@ -11,7 +11,7 @@ slugs:
   de: alhambra-fuehrung-gesamte-anlage-tickets
 duracion: "3 hours"
 duracionMinutos: 180
-precioDesde: 100
+precioDesde: 65
 moneda: EUR
 idiomas:
 - es
@@ -52,7 +52,7 @@ informacionImportante:
   - "Water, a hat and sun cream from spring to autumn"
   - "Original ID card or passport"
   aTenerEnCuenta:
-  - "Price per person depends on the language: €100 in English or Spanish; €65 in French, Italian or German"
+  - "Price per person: €65 in English, Spanish, French, Italian or German"
   - "Start times 9:00, 10:00, 11:30, 14:00, 15:00 and 17:00"
   - "This is a group tour, not a private one"
   - "If the minimum number of people is not reached, the operator may cancel up to the day before, offer another time or move you to an English or bilingual (Spanish/English) group"
@@ -64,7 +64,7 @@ accesibilidad: "According to the operator, it is not wheelchair accessible: ther
 politicaCancelacion: "Non-refundable: according to the operator, cancellations are charged at 100%. Check the date, time and language carefully before paying."
 preguntasFrecuentes:
 - pregunta: "How much does it cost?"
-  respuesta: "It is priced per person and depends on the language: €100 in English or Spanish and €65 in French, Italian or German."
+  respuesta: "It is priced per person: €65 in English, Spanish, French, Italian or German."
 - pregunta: "Are tickets included?"
   respuesta: "Yes, for the whole complex, Nasrid Palaces included."
 - pregunta: "Where do we meet?"
@@ -119,7 +119,7 @@ In **3 hours** you see **the entire Alhambra complex** with an **official guide*
 - **Tickets are included**, Nasrid Palaces too.
 - You meet at **Café-Bar Polinario**, next to the entrance. The guide carries a **black umbrella**.
 - Start times: **9:00, 10:00, 11:30, 14:00, 15:00 and 17:00**.
-- It is priced **per person**: €100 in English or Spanish and €65 in French, Italian or German.
+- It is priced **per person**: €65 in English, Spanish, French, Italian or German.
 - **No cancellations**.
 
 ## Who I recommend it to

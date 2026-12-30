@@ -8,7 +8,7 @@ slugs:
   en: alhambra-granada-shore-excursion-malaga-port
 duracion: 8 horas
 duracionMinutos: 480
-precioDesde: 119
+precioDesde: 133.52
 moneda: EUR
 idiomas:
 - en
@@ -54,7 +54,7 @@ politicaCancelacion: Cancelación gratuita hasta 24 horas antes del inicio, con 
 opinionEditorial: 'Para un crucerista es la forma más sencilla de llegar a la Alhambra desde Málaga y volver al barco a tiempo, que es lo que más preocupa en una escala. Lo importante es la entrada: no va incluida y hay que pedirla al operador en cuanto reserves, porque las de los Palacios Nazaríes se agotan. Si no la consigues, la excursión pierde casi todo el sentido, así que reserva con semanas de antelación.'
 preguntasFrecuentes:
 - pregunta: ¿Cuánto cuesta?
-  respuesta: 'Desde 119 € por persona: 238 € para dos. A eso hay que sumar la entrada a la Alhambra, 23 € por persona, que gestiona el operador.'
+  respuesta: 'Desde 133,52 € por persona: 267,04 € para dos. A eso hay que sumar la entrada a la Alhambra, 23 € por persona, que gestiona el operador.'
 - pregunta: ¿Está incluida la entrada a la Alhambra?
   respuesta: No. Después de reservar, escribe al operador con nombre completo, pasaporte y fecha de nacimiento de cada viajero. La entrada cuesta 23 € e incluye Alhambra, Palacios Nazaríes y Generalife, siempre que queden plazas.
 - pregunta: ¿Puedo reservarla si no voy en crucero?

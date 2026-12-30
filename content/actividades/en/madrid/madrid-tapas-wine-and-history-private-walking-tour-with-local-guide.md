@@ -2,12 +2,12 @@
 titulo: "Madrid Tapas, Wine and History: Private Walking Tour with a Licensed Local Guide"
 slug: madrid-tapas-wine-and-history-private-walking-tour-with-local-guide
 ciudad: madrid
-descripcion: "A private walking tour of about 5 hours through historic Madrid with a licensed local guide: the Literary Quarter and Plaza Mayor, with stops at traditional bars for four tapas and four drinks per person. From €340."
+descripcion: "A private walking tour of about 5 hours through historic Madrid with a licensed local guide: the Literary Quarter and Plaza Mayor, with stops at traditional bars for four tapas and four drinks per person. From €474.59."
 slugs:
   en: madrid-tapas-wine-and-history-private-walking-tour-with-local-guide
 duracion: "5 hours"
 duracionMinutos: 300
-precioDesde: 340
+precioDesde: 474.59
 moneda: EUR
 idiomas:
 - en

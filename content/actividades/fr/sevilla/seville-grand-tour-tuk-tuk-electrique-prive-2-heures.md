@@ -10,7 +10,7 @@ slugs:
   fr: seville-grand-tour-tuk-tuk-electrique-prive-2-heures
 duracion: 2 heures
 duracionMinutos: 120
-precioDesde: 124
+precioDesde: 131.75
 moneda: EUR
 idiomas:
 - es

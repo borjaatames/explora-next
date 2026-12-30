@@ -11,7 +11,7 @@ slugs:
   it: barcellona-degustazione-vini-in-terrazza
 duracion: 2 horas
 duracionMinutos: 120
-precioDesde: 48
+precioDesde: 60
 moneda: EUR
 idiomas:
 - en
@@ -70,7 +70,7 @@ preguntasFrecuentes:
 opinionEditorial: 'Si las catas serias te dan pereza, esta es lo contrario: azotea céntrica, seis vinos españoles bien elegidos, copas generosas y anfitriones que explican sin poner cara de sumiller. Aprendes qué te gusta y por qué, con buenas vistas del Eixample. La nota es muy alta: 4,9 sobre 5 con 91 opiniones.
 
 
-  Cuesta unos 48 € por persona, aperitivos incluidos. Para parejas, grupos de amigos o viajeros solos que quieren conocer gente con una copa en la mano, encaja muy bien.'
+  Cuesta unos 60 € por persona, aperitivos incluidos. Para parejas, grupos de amigos o viajeros solos que quieren conocer gente con una copa en la mano, encaja muy bien.'
 atraccionesRelacionadas:
 - otros-barcelona
 categoria: toursGastronomicos

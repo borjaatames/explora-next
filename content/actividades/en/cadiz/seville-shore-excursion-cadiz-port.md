@@ -8,7 +8,7 @@ slugs:
   en: seville-shore-excursion-cadiz-port
 duracion: 8 hours
 duracionMinutos: 480
-precioDesde: 119
+precioDesde: 126.75
 moneda: EUR
 idiomas:
 - en
@@ -55,7 +55,7 @@ politicaCancelacion: Free cancellation up to 24 hours before the start, with a f
 opinionEditorial: 'For a cruise calling at Cádiz, Seville is the star excursion, and this one handles it without worrying about trains or the return time. Keep two things in mind: the drive to Seville is in a large coach with other groups, and you have to request the Alcázar ticket from the operator as soon as you book. If you''d rather stay in Cádiz, the city deserves a day of its own.'
 preguntasFrecuentes:
 - pregunta: How much does it cost?
-  respuesta: 'From €119 per adult: €238 for two. The exact price, including children aged 8 to 12, shows in the calendar when you choose the date and number of people.'
+  respuesta: 'From €126.75 per adult: €253.50 for two. The exact price, including children aged 8 to 12, shows in the calendar when you choose the date and number of people.'
 - pregunta: Is the Royal Alcázar ticket included?
   respuesta: No. After booking, email the operator each traveller's full name, passport number and date of birth so they can get your skip-the-line ticket; tickets can sell out.
 - pregunta: Can I book if I'm not on a cruise?

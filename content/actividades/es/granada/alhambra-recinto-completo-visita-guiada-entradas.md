@@ -2,7 +2,7 @@
 titulo: "Alhambra completa: visita guiada con Palacios Nazaríes, Generalife y Alcazaba"
 slug: alhambra-recinto-completo-visita-guiada-entradas
 ciudad: granada
-descripcion: "Visita guiada de 3 horas a todo el recinto de la Alhambra con guía oficial: Palacios Nazaríes, Generalife y Alcazaba, entradas incluidas. Desde 100 € por persona."
+descripcion: "Visita guiada de 3 horas a todo el recinto de la Alhambra con guía oficial: Palacios Nazaríes, Generalife y Alcazaba, entradas incluidas. Desde 65 € por persona."
 slugs:
   es: alhambra-recinto-completo-visita-guiada-entradas
   en: alhambra-entire-complex-guided-tour-tickets
@@ -11,7 +11,7 @@ slugs:
   de: alhambra-fuehrung-gesamte-anlage-tickets
 duracion: "3 horas"
 duracionMinutos: 180
-precioDesde: 100
+precioDesde: 65
 moneda: EUR
 idiomas:
 - es
@@ -52,7 +52,7 @@ informacionImportante:
   - "Agua, gorra y protección solar entre primavera y otoño"
   - "DNI o pasaporte original"
   aTenerEnCuenta:
-  - "Precio por persona según el idioma: 100 € en español o inglés; 65 € en francés, italiano o alemán"
+  - "Precio por persona: 65 € en español, inglés, francés, italiano o alemán"
   - "Salidas a las 9:00, 10:00, 11:30, 14:00, 15:00 y 17:00"
   - "Es un grupo, no una visita privada"
   - "Si no se llega al mínimo de personas, el operador puede cancelar hasta el día anterior, ofrecerte otra hora o pasarte a un grupo en inglés o bilingüe (español/inglés)"
@@ -64,7 +64,7 @@ accesibilidad: "Según el operador, no es accesible en silla de ruedas: hay cues
 politicaCancelacion: "No reembolsable: según el operador, si cancelas se cobra el 100 %. Revisa bien la fecha, la hora y el idioma antes de pagar."
 preguntasFrecuentes:
 - pregunta: "¿Cuánto cuesta?"
-  respuesta: "Se paga por persona y depende del idioma: 100 € en español o inglés y 65 € en francés, italiano o alemán."
+  respuesta: "Se paga por persona: 65 € en español, inglés, francés, italiano o alemán."
 - pregunta: "¿Están incluidas las entradas?"
   respuesta: "Sí, a todo el recinto, Palacios Nazaríes incluidos."
 - pregunta: "¿Dónde quedamos?"
@@ -119,7 +119,7 @@ En **3 horas** ves **todo el recinto de la Alhambra** con un **guía oficial**: 
 - Las **entradas están incluidas**, también las de los Palacios Nazaríes.
 - Quedas en el **Café-Bar Polinario**, junto a la entrada. El guía lleva un **paraguas negro**.
 - Hay salidas a las **9:00, 10:00, 11:30, 14:00, 15:00 y 17:00**.
-- Se paga **por persona**: 100 € en español o inglés y 65 € en francés, italiano o alemán.
+- Se paga **por persona**: 65 € en español, inglés, francés, italiano o alemán.
 - **No admite cancelación**.
 
 ## A quién se lo recomiendo

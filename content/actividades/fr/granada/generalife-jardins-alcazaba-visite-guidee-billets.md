@@ -49,7 +49,7 @@ informacionImportante:
   - "Pièce d’identité ou passeport original"
   aTenerEnCuenta:
   - "Les palais nasrides ne sont pas compris"
-  - "Prix par personne selon la langue : 39 € en français ou anglais ; 60 € en espagnol"
+  - "Prix par personne : 39 € en français, anglais ou espagnol"
   - "Départs à 9h00, 11h30, 15h00 et 17h00"
   - "Si le nombre minimum de participants n’est pas atteint, le prestataire peut annuler jusqu’à la veille, proposer un autre horaire ou vous placer dans un groupe en anglais ou bilingue (espagnol/anglais)"
   - "Apportez la pièce d’identité ou le passeport original indiqué à la réservation : l’Alhambra le contrôle à l’entrée et, sans lui, l’accès peut être refusé sans remboursement"
@@ -62,7 +62,7 @@ preguntasFrecuentes:
 - pregunta: "La visite entre-t-elle dans les palais nasrides ?"
   respuesta: "Non. Elle couvre l’Alhambra sans les palais nasrides : Generalife, jardins, médina, palais de Charles Quint et Alcazaba."
 - pregunta: "Combien ça coûte ?"
-  respuesta: "Le prix est par personne : 39 € en français ou anglais et 60 € en espagnol."
+  respuesta: "Le prix est par personne : 39 € en français, anglais ou espagnol."
 - pregunta: "Où est le rendez-vous ?"
   respuesta: "Au Café-Bar Polinario, sur le paseo del Generalife, face à la boutique du pavillon d’accès. Le guide porte un parapluie noir."
 - pregunta: "Combien de temps dure-t-elle ?"
@@ -111,7 +111,7 @@ En **2 heures**, vous vous promenez dans les **jardins du Generalife**, entre fo
 - **Les palais nasrides ne sont pas compris**.
 - Rendez-vous au **Café-Bar Polinario**, près de l’entrée. Le guide porte un **parapluie noir**.
 - Départs à **9h00, 11h30, 15h00 et 17h00**.
-- Prix **par personne** : 39 € en français ou anglais et 60 € en espagnol. **Pas d’annulation**.
+- Prix **par personne** : 39 € en français, anglais ou espagnol. **Pas d’annulation**.
 
 ## Pour qui
 

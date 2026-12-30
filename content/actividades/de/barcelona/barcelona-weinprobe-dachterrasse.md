@@ -11,7 +11,7 @@ slugs:
   it: barcellona-degustazione-vini-in-terrazza
 duracion: 2 Stunden
 duracionMinutos: 120
-precioDesde: 48
+precioDesde: 60
 moneda: EUR
 idiomas:
 - en
@@ -70,7 +70,7 @@ preguntasFrecuentes:
 opinionEditorial: 'Wenn dich förmliche Weinproben abschrecken, ist das hier das Gegenteil: eine zentrale Dachterrasse, sechs gut ausgewählte spanische Weine, großzügig eingeschenkt, und Gastgeber, die ohne Sommelier-Allüren erklären. Du findest heraus, was dir schmeckt und warum – mit tollem Blick über das Eixample. Die Bewertung ist hervorragend: 4,9 von 5 bei 91 Bewertungen.
 
 
-  Sie kostet etwa 48 € pro Person, Snacks inklusive. Für Paare, Freunde oder Alleinreisende, die bei einem Glas Wein Leute kennenlernen möchten, passt sie perfekt.'
+  Sie kostet etwa 60 € pro Person, Snacks inklusive. Für Paare, Freunde oder Alleinreisende, die bei einem Glas Wein Leute kennenlernen möchten, passt sie perfekt.'
 atraccionesRelacionadas:
 - otros-barcelona
 categoria: toursGastronomicos

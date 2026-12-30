@@ -8,7 +8,7 @@ slugs:
   en: alhambra-granada-shore-excursion-malaga-port
 duracion: 8 hours
 duracionMinutos: 480
-precioDesde: 119
+precioDesde: 133.52
 moneda: EUR
 idiomas:
 - en
@@ -54,7 +54,7 @@ politicaCancelacion: Free cancellation up to 24 hours before the start, with a f
 opinionEditorial: 'For a cruise passenger this is the simplest way to reach the Alhambra from Málaga and get back to the ship on time, which is the main worry on a port day. The key point is the ticket: it isn''t included and you must request it from the operator as soon as you book, because Nasrid Palaces tickets sell out. Without it the excursion loses most of its point, so book weeks ahead.'
 preguntasFrecuentes:
 - pregunta: How much does it cost?
-  respuesta: 'From €119 per person: €238 for two. On top of that comes the Alhambra ticket, €23 per person, handled by the operator.'
+  respuesta: 'From €133.52 per person: €267.04 for two. On top of that comes the Alhambra ticket, €23 per person, handled by the operator.'
 - pregunta: Is the Alhambra ticket included?
   respuesta: No. After booking, email the operator each traveller's full name, passport number and date of birth. The ticket costs €23 and covers the Alhambra, Nasrid Palaces and Generalife, as long as places are left.
 - pregunta: Can I book if I'm not on a cruise?

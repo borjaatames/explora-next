@@ -52,7 +52,7 @@ informacionImportante:
   - "Acqua, cappello e crema solare da primavera ad autunno"
   - "Documento d’identità o passaporto originale"
   aTenerEnCuenta:
-  - "Prezzo a persona secondo la lingua: 65 € in italiano, francese o tedesco; 100 € in spagnolo o inglese"
+  - "Prezzo a persona: 65 € in italiano, inglese, spagnolo, francese o tedesco"
   - "Partenze alle 9:00, 10:00, 11:30, 14:00, 15:00 e 17:00"
   - "È un tour di gruppo, non privato"
   - "Se non si raggiunge il numero minimo di partecipanti, l’operatore può annullare fino al giorno prima, proporre un altro orario o spostarti in un gruppo in inglese o bilingue (spagnolo/inglese)"
@@ -64,7 +64,7 @@ accesibilidad: "Secondo l’operatore non è accessibile in sedia a rotelle: ci 
 politicaCancelacion: "Non rimborsabile: secondo l’operatore, in caso di annullamento si paga il 100 %. Controlla bene data, orario e lingua prima di pagare."
 preguntasFrecuentes:
 - pregunta: "Quanto costa?"
-  respuesta: "Si paga a persona e dipende dalla lingua: 65 € in italiano, francese o tedesco e 100 € in spagnolo o inglese."
+  respuesta: "Si paga a persona: 65 € in italiano, inglese, spagnolo, francese o tedesco."
 - pregunta: "I biglietti sono inclusi?"
   respuesta: "Sì, per tutto il complesso, Palazzi Nasridi compresi."
 - pregunta: "Dove ci incontriamo?"
@@ -119,7 +119,7 @@ In **3 ore** vedi **tutto il complesso dell’Alhambra** con una **guida ufficia
 - I **biglietti sono inclusi**, anche dei Palazzi Nasridi.
 - L’appuntamento è al **Café-Bar Polinario**, vicino all’ingresso. La guida ha un **ombrello nero**.
 - Partenze alle **9:00, 10:00, 11:30, 14:00, 15:00 e 17:00**.
-- Si paga **a persona**: 65 € in italiano, francese o tedesco e 100 € in spagnolo o inglese.
+- Si paga **a persona**: 65 € in italiano, inglese, spagnolo, francese o tedesco.
 - **Non si può annullare**.
 
 ## A chi la consiglio

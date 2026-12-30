@@ -8,7 +8,7 @@ slugs:
   en: barcelona-private-gourmet-tour-gothic-quarter-boqueria
 duracion: 3 hours
 duracionMinutos: 180
-precioDesde: 280
+precioDesde: 274
 moneda: EUR
 idiomas:
 - es
@@ -91,11 +91,11 @@ privada: true
 precioPorGrupo: true
 preciosGrupo:
 - personas: 2
-  total: 280
+  total: 274
 - personas: 4
-  total: 456
+  total: 448
 - personas: 6
-  total: 630
+  total: 618
 ---
 
 ## What you'll see
@@ -104,7 +104,7 @@ Five stops in the **Gothic Quarter**: Iberian ham at **La Boqueria**, pintxos wi
 
 ## How it works
 
-Meet at the Liceu on La Rambla. Price **per group**: €280 for 2, €456 for 4 and €630 for 6.
+Meet at the Liceu on La Rambla. Price **per group**: €274 for 2, €448 for 4 and €618 for 6.
 
 ## Who it's for
 

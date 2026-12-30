@@ -2,12 +2,12 @@
 titulo: "Royal Palace of Madrid: Private Tour with a Licensed Guide and Tickets Included"
 slug: royal-palace-madrid-private-tour-licensed-guide-tickets-included
 ciudad: madrid
-descripcion: "A private 2.5-hour visit to the Royal Palace of Madrid with a licensed local guide, tickets included. Royal Staircase, Throne Room and the ceremonial halls, at your own pace. From €200."
+descripcion: "A private 2.5-hour visit to the Royal Palace of Madrid with a licensed local guide, tickets included. Royal Staircase, Throne Room and the ceremonial halls, at your own pace. From €279.64."
 slugs:
   en: royal-palace-madrid-private-tour-licensed-guide-tickets-included
 duracion: "2 hours 30 minutes"
 duracionMinutos: 150
-precioDesde: 200
+precioDesde: 279.64
 moneda: EUR
 idiomas:
 - en

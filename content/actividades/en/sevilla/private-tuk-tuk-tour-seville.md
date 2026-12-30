@@ -10,7 +10,7 @@ slugs:
   fr: seville-tuk-tuk-electrique-prive
 duracion: 1 hour
 duracionMinutos: 60
-precioDesde: 71
+precioDesde: 75.65
 moneda: EUR
 idiomas:
 - en

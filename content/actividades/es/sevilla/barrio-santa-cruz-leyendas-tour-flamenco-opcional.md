@@ -2,13 +2,13 @@
 titulo: 'Barrio de Santa Cruz: tour de leyendas con flamenco opcional'
 slug: barrio-santa-cruz-leyendas-tour-flamenco-opcional
 ciudad: sevilla
-descripcion: 'Paseo guiado de 1 h 30 por el barrio de Santa Cruz con un historiador local: la Susona, Miguel de Mañara, el callejón del Agua y la plaza de Doña Elvira. Opción con espectáculo de flamenco de 1 hora. Desde 14,90 €.'
+descripcion: 'Paseo guiado de 1 h 30 por el barrio de Santa Cruz con un historiador local: la Susona, Miguel de Mañara, el callejón del Agua y la plaza de Doña Elvira. Opción con espectáculo de flamenco de 1 hora. Desde 19 €.'
 slugs:
   es: barrio-santa-cruz-leyendas-tour-flamenco-opcional
   en: santa-cruz-seville-legends-tour-optional-flamenco
 duracion: 1 hora y 30 minutos
 duracionMinutos: 90
-precioDesde: 14.9
+precioDesde: 19
 moneda: EUR
 idiomas:
 - es

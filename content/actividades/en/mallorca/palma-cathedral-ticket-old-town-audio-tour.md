@@ -2,12 +2,12 @@
 titulo: Palma Cathedral ticket and old town audio tour
 slug: palma-cathedral-ticket-old-town-audio-tour
 ciudad: mallorca
-descripcion: Entry to Palma Cathedral (La Seu) with a self-guided audio tour in English of the cathedral and the historic centre. From €18.30.
+descripcion: Entry to Palma Cathedral (La Seu) with a self-guided audio tour in English of the cathedral and the historic centre. From €20.
 slugs:
   en: palma-cathedral-ticket-old-town-audio-tour
 duracion: 2 hours
 duracionMinutos: 120
-precioDesde: 18.3
+precioDesde: 20
 moneda: EUR
 idiomas:
 - en
@@ -46,7 +46,7 @@ politicaCancelacion: Free cancellation up to 24 hours before the start, with a f
 opinionEditorial: The cathedral is the must-see of Palma and this option costs about the same as the ticket. Good value.
 preguntasFrecuentes:
 - pregunta: How much does it cost?
-  respuesta: From €18.3 per person.
+  respuesta: From €20 per person.
 - pregunta: Is the entry ticket included?
   respuesta: 'Yes: entry ticket to Palma Cathedral (La Seu).'
 - pregunta: Is there a guide?

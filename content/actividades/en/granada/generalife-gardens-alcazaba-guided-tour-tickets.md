@@ -49,7 +49,7 @@ informacionImportante:
   - "Original ID card or passport"
   aTenerEnCuenta:
   - "The Nasrid Palaces are not included"
-  - "Price per person depends on the language: €39 in English or French; €60 in Spanish"
+  - "Price per person: €39 in English, Spanish or French"
   - "Start times 9:00, 11:30, 15:00 and 17:00"
   - "If the minimum number of people is not reached, the operator may cancel up to the day before, offer another time or move you to an English or bilingual (Spanish/English) group"
   - "Bring the original ID card or passport you gave when booking: the Alhambra checks it at the entrance and, without it, you may be refused entry with no refund"
@@ -62,7 +62,7 @@ preguntasFrecuentes:
 - pregunta: "Does it go into the Nasrid Palaces?"
   respuesta: "No. It covers the Alhambra without the Nasrid Palaces: the Generalife, gardens, medina, Palace of Charles V and Alcazaba."
 - pregunta: "How much does it cost?"
-  respuesta: "It is priced per person: €39 in English or French and €60 in Spanish."
+  respuesta: "It is priced per person: €39 in English, Spanish or French."
 - pregunta: "Where do we meet?"
   respuesta: "At Café-Bar Polinario on Paseo del Generalife, opposite the shop in the entrance pavilion. The guide carries a black umbrella."
 - pregunta: "How long is it?"
@@ -111,7 +111,7 @@ In **2 hours** you stroll through the **Generalife gardens**, among fountains an
 - **The Nasrid Palaces are not included**.
 - You meet at **Café-Bar Polinario**, next to the entrance. The guide carries a **black umbrella**.
 - Start times **9:00, 11:30, 15:00 and 17:00**.
-- It is priced **per person**: €39 in English or French and €60 in Spanish. **No cancellations**.
+- It is priced **per person**: €39 in English, Spanish or French. **No cancellations**.
 
 ## Who I recommend it to
 

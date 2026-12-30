@@ -8,7 +8,7 @@ slugs:
   en: granada-private-tapas-walking-tour
 duracion: 2 horas y 30 minutos
 duracionMinutos: 150
-precioDesde: 196
+precioDesde: 188
 moneda: EUR
 idiomas:
 - es
@@ -50,7 +50,7 @@ politicaCancelacion: Cancelación gratuita hasta 24 horas antes del inicio, con 
 opinionEditorial: Granada es la ciudad de la tapa gratis con la bebida, así que lo que aporta este tour no es tanto la comida como saber a qué bares ir y entender lo que comes. Al ser privado, es caro para dos personas; con 4 a 6 el precio por persona baja bastante. Buen complemento para la tarde del día de la Alhambra.
 preguntasFrecuentes:
 - pregunta: ¿Cuánto cuesta para dos personas?
-  respuesta: Desde 196 € por persona, 392 € en total para dos. Con 3 personas sale a 456 € y con 6, a 492 € en total. El precio exacto aparece en el calendario.
+  respuesta: Desde 188 € por persona, 376 € en total para dos. Con 3 personas sale a 456 € y con 6, a 492 € en total. El precio exacto aparece en el calendario.
 - pregunta: ¿Qué incluye?
   respuesta: Un guía gastronómico privado y tres paradas en bares tradicionales, con una tapa y una bebida en cada una.
 - pregunta: ¿Dónde empieza?

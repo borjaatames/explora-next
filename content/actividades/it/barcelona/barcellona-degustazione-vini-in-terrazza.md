@@ -11,7 +11,7 @@ slugs:
   fr: barcelona-degustation-vins-rooftop
 duracion: 2 ore
 duracionMinutos: 120
-precioDesde: 48
+precioDesde: 60
 moneda: EUR
 idiomas:
 - en
@@ -70,7 +70,7 @@ preguntasFrecuentes:
 opinionEditorial: 'Se le degustazioni formali ti mettono a disagio, questa è l''esatto contrario: una terrazza in centro, sei vini spagnoli ben scelti, bicchieri generosi e conduttori che spiegano senza arie da sommelier. Scopri cosa ti piace e perché, con una bella vista sull''Eixample. La valutazione è eccellente: 4,9 su 5 da 91 recensioni.
 
 
-  Costa circa 48 € a persona, stuzzichini inclusi. Per coppie, amici o chi viaggia da solo e vuole conoscere gente davanti a un bicchiere, è perfetta.'
+  Costa circa 60 € a persona, stuzzichini inclusi. Per coppie, amici o chi viaggia da solo e vuole conoscere gente davanti a un bicchiere, è perfetta.'
 atraccionesRelacionadas:
 - otros-barcelona
 categoria: toursGastronomicos

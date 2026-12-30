@@ -8,7 +8,7 @@ slugs:
   en: barcelona-private-gourmet-tour-gothic-quarter-boqueria
 duracion: 3 horas
 duracionMinutos: 180
-precioDesde: 280
+precioDesde: 274
 moneda: EUR
 idiomas:
 - es
@@ -91,11 +91,11 @@ privada: true
 precioPorGrupo: true
 preciosGrupo:
 - personas: 2
-  total: 280
+  total: 274
 - personas: 4
-  total: 456
+  total: 448
 - personas: 6
-  total: 630
+  total: 618
 ---
 
 ## Qué vas a ver
@@ -104,7 +104,7 @@ Cinco paradas por el **Barrio Gótico**: jamón ibérico en **la Boquería**, pi
 
 ## Cómo funciona
 
-Quedáis en el Liceu, en la Rambla. Precio **por grupo**: 280 € para 2, 456 € para 4 y 630 € para 6.
+Quedáis en el Liceu, en la Rambla. Precio **por grupo**: 274 € para 2, 448 € para 4 y 618 € para 6.
 
 ## A quién se lo recomiendo
 

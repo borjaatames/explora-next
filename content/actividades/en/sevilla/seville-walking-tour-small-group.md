@@ -2,13 +2,13 @@
 titulo: Seville Walking Tour in a Small Group (Optional Breakfast)
 slug: seville-walking-tour-small-group
 ciudad: sevilla
-descripcion: 'Guided walk of about 2.5 hours around Seville''s old town in a small group: the Cathedral, Alcázar and Plaza de España from outside, with history and stories. Breakfast option at Purita Café. From €19.90.'
+descripcion: 'Guided walk of about 2.5 hours around Seville''s old town in a small group: the Cathedral, Alcázar and Plaza de España from outside, with history and stories. Breakfast option at Purita Café. From €23.75.'
 slugs:
   es: sevilla-tour-a-pie-grupo-reducido
   en: seville-walking-tour-small-group
 duracion: 2 hours 30 minutes
 duracionMinutos: 150
-precioDesde: 19.9
+precioDesde: 23.75
 moneda: EUR
 idiomas:
 - es

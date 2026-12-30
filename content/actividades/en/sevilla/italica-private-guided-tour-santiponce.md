@@ -8,7 +8,7 @@ slugs:
   en: italica-private-guided-tour-santiponce
 duracion: 2 hours
 duracionMinutos: 120
-precioDesde: 132
+precioDesde: 144
 moneda: EUR
 idiomas:
 - es
@@ -50,7 +50,7 @@ politicaCancelacion: Free cancellation up to 24 hours before the start, with a f
 opinionEditorial: Itálica is only 9 km from Seville and can be seen well in 2 hours, but without context it's just a field of stones. With a private guide you understand what you're looking at and go at your own pace. Note that transport is up to you, although the bus from Plaza de Armas works well.
 preguntasFrecuentes:
 - pregunta: How much does it cost for two people?
-  respuesta: From €132 per person, €264 in total for two. For 3 people it's €282 and for 6, €414 in total.
+  respuesta: From €144 per person, €288 in total for two. For 4 people it's €356 and for 6, €414 in total.
 - pregunta: Are tickets included?
   respuesta: Yes, Itálica tickets are included in the price.
 - pregunta: How do I get there from Seville?

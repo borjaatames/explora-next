@@ -2,14 +2,14 @@
 titulo: "Generalife, jardines y Alcazaba de la Alhambra: visita guiada de 2 horas con entradas"
 slug: generalife-jardines-alcazaba-visita-guiada-entradas
 ciudad: granada
-descripcion: "Visita guiada de 2 horas por los jardines del Generalife, la medina, el Palacio de Carlos V y la Alcazaba de la Alhambra, con entradas incluidas. No incluye Palacios Nazaríes. Desde 60 € por persona."
+descripcion: "Visita guiada de 2 horas por los jardines del Generalife, la medina, el Palacio de Carlos V y la Alcazaba de la Alhambra, con entradas incluidas. No incluye Palacios Nazaríes. Desde 39 € por persona."
 slugs:
   es: generalife-jardines-alcazaba-visita-guiada-entradas
   en: generalife-gardens-alcazaba-guided-tour-tickets
   fr: generalife-jardins-alcazaba-visite-guidee-billets
 duracion: "2 horas"
 duracionMinutos: 120
-precioDesde: 60
+precioDesde: 39
 moneda: EUR
 idiomas:
 - es
@@ -49,7 +49,7 @@ informacionImportante:
   - "DNI o pasaporte original"
   aTenerEnCuenta:
   - "No incluye los Palacios Nazaríes"
-  - "Precio por persona según el idioma: 60 € en español; 39 € en inglés o francés"
+  - "Precio por persona: 39 € en español, inglés o francés"
   - "Salidas a las 9:00, 11:30, 15:00 y 17:00"
   - "Si no se llega al mínimo de personas, el operador puede cancelar hasta el día anterior, ofrecerte otra hora o pasarte a un grupo en inglés o bilingüe (español/inglés)"
   - "Lleva el DNI o pasaporte original que pusiste en la reserva: la Alhambra lo pide en la entrada y, si no lo llevas, puede no dejarte pasar y no se devuelve el dinero"
@@ -62,7 +62,7 @@ preguntasFrecuentes:
 - pregunta: "¿Entra en los Palacios Nazaríes?"
   respuesta: "No. Es la parte de la Alhambra sin los Palacios Nazaríes: Generalife, jardines, medina, Palacio de Carlos V y Alcazaba."
 - pregunta: "¿Cuánto cuesta?"
-  respuesta: "Se paga por persona: 60 € en español y 39 € en inglés o francés."
+  respuesta: "Se paga por persona: 39 € en español, inglés o francés."
 - pregunta: "¿Dónde quedamos?"
   respuesta: "En el Café-Bar Polinario, en el paseo del Generalife, frente a la tienda del pabellón de acceso. El guía lleva un paraguas negro."
 - pregunta: "¿Cuánto dura?"
@@ -111,7 +111,7 @@ En **2 horas** paseas por los **jardines del Generalife**, entre fuentes y cipre
 - **No incluye los Palacios Nazaríes**.
 - Quedas en el **Café-Bar Polinario**, junto a la entrada. El guía lleva un **paraguas negro**.
 - Salidas a las **9:00, 11:30, 15:00 y 17:00**.
-- Se paga **por persona**: 60 € en español y 39 € en inglés o francés. **No admite cancelación**.
+- Se paga **por persona**: 39 € en español, inglés o francés. **No admite cancelación**.
 
 ## A quién se lo recomiendo
 

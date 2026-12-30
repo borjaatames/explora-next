@@ -52,7 +52,7 @@ informacionImportante:
   - "Eau, casquette et crème solaire du printemps à l’automne"
   - "Pièce d’identité ou passeport original"
   aTenerEnCuenta:
-  - "Prix par personne selon la langue : 65 € en français, italien ou allemand ; 100 € en espagnol ou anglais"
+  - "Prix par personne : 65 € en français, anglais, espagnol, italien ou allemand"
   - "Départs à 9h00, 10h00, 11h30, 14h00, 15h00 et 17h00"
   - "C’est une visite en groupe, pas une visite privée"
   - "Si le nombre minimum de participants n’est pas atteint, le prestataire peut annuler jusqu’à la veille, proposer un autre horaire ou vous placer dans un groupe en anglais ou bilingue (espagnol/anglais)"
@@ -64,7 +64,7 @@ accesibilidad: "Selon le prestataire, la visite n’est pas accessible en fauteu
 politicaCancelacion: "Non remboursable : selon le prestataire, toute annulation est facturée à 100 %. Vérifiez bien la date, l’heure et la langue avant de payer."
 preguntasFrecuentes:
 - pregunta: "Combien ça coûte ?"
-  respuesta: "Le prix est par personne et dépend de la langue : 65 € en français, italien ou allemand, 100 € en espagnol ou anglais."
+  respuesta: "Le prix est par personne : 65 € en français, anglais, espagnol, italien ou allemand."
 - pregunta: "Les billets sont-ils inclus ?"
   respuesta: "Oui, pour tout le site, palais nasrides compris."
 - pregunta: "Où est le rendez-vous ?"
@@ -119,7 +119,7 @@ En **3 heures**, vous voyez **tout le site de l’Alhambra** avec un **guide off
 - Les **billets sont inclus**, palais nasrides compris.
 - Rendez-vous au **Café-Bar Polinario**, près de l’entrée. Le guide porte un **parapluie noir**.
 - Départs à **9h00, 10h00, 11h30, 14h00, 15h00 et 17h00**.
-- Prix **par personne** : 65 € en français, italien ou allemand, 100 € en espagnol ou anglais.
+- Prix **par personne** : 65 € en français, anglais, espagnol, italien ou allemand.
 - **Pas d’annulation**.
 
 ## Pour qui

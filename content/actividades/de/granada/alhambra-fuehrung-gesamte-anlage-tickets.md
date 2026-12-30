@@ -52,7 +52,7 @@ informacionImportante:
   - "Wasser, Kopfbedeckung und Sonnenschutz von Frühling bis Herbst"
   - "Original-Ausweis oder Reisepass"
   aTenerEnCuenta:
-  - "Preis pro Person je nach Sprache: 65 € auf Deutsch, Französisch oder Italienisch; 100 € auf Spanisch oder Englisch"
+  - "Preis pro Person: 65 € auf Deutsch, Englisch, Spanisch, Französisch oder Italienisch"
   - "Beginn um 9:00, 10:00, 11:30, 14:00, 15:00 und 17:00 Uhr"
   - "Es ist eine Gruppenführung, keine Privatführung"
   - "Wird die Mindestteilnehmerzahl nicht erreicht, kann der Anbieter bis zum Vortag absagen, eine andere Uhrzeit anbieten oder dich in eine englische oder zweisprachige (Spanisch/Englisch) Gruppe umbuchen"
@@ -64,7 +64,7 @@ accesibilidad: "Laut Anbieter nicht rollstuhlgerecht: Es gibt Steigungen, Treppe
 politicaCancelacion: "Nicht erstattbar: Laut Anbieter werden Stornierungen zu 100 % berechnet. Prüfe Datum, Uhrzeit und Sprache vor dem Bezahlen genau."
 preguntasFrecuentes:
 - pregunta: "Was kostet die Führung?"
-  respuesta: "Der Preis gilt pro Person und hängt von der Sprache ab: 65 € auf Deutsch, Französisch oder Italienisch, 100 € auf Spanisch oder Englisch."
+  respuesta: "Der Preis gilt pro Person: 65 € auf Deutsch, Englisch, Spanisch, Französisch oder Italienisch."
 - pregunta: "Sind die Tickets inklusive?"
   respuesta: "Ja, für die gesamte Anlage, auch die Nasridenpaläste."
 - pregunta: "Wo ist der Treffpunkt?"
@@ -119,7 +119,7 @@ In **3 Stunden** siehst du **die gesamte Alhambra** mit einem **offiziellen Guid
 - Die **Tickets sind inklusive**, auch für die Nasridenpaläste.
 - Treffpunkt ist das **Café-Bar Polinario** am Eingang. Der Guide trägt einen **schwarzen Regenschirm**.
 - Beginn um **9:00, 10:00, 11:30, 14:00, 15:00 und 17:00 Uhr**.
-- Preis **pro Person**: 65 € auf Deutsch, Französisch oder Italienisch, 100 € auf Spanisch oder Englisch.
+- Preis **pro Person**: 65 € auf Deutsch, Englisch, Spanisch, Französisch oder Italienisch.
 - **Keine Stornierung**.
 
 ## Für wen

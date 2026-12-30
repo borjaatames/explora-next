@@ -2,13 +2,13 @@
 titulo: Tour a pie por Sevilla en grupo reducido (desayuno opcional)
 slug: sevilla-tour-a-pie-grupo-reducido
 ciudad: sevilla
-descripcion: 'Paseo guiado de unas 2 h 30 por el casco antiguo de Sevilla en grupo reducido: Catedral, Alcázar y Plaza de España por fuera, con historia y anécdotas. Opción con desayuno sevillano en Purita Café. Desde 19,90 €.'
+descripcion: 'Paseo guiado de unas 2 h 30 por el casco antiguo de Sevilla en grupo reducido: Catedral, Alcázar y Plaza de España por fuera, con historia y anécdotas. Opción con desayuno sevillano en Purita Café. Desde 23,75 €.'
 slugs:
   es: sevilla-tour-a-pie-grupo-reducido
   en: seville-walking-tour-small-group
 duracion: 2 horas y 30 minutos
 duracionMinutos: 150
-precioDesde: 19.9
+precioDesde: 23.75
 moneda: EUR
 idiomas:
 - es

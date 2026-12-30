@@ -2,12 +2,12 @@
 titulo: "Madrid Private Walking Tour of the Historic Centre with a Licensed Local Guide"
 slug: madrid-private-walking-tour-historic-centre-licensed-local-guide
 ciudad: madrid
-descripcion: "A private 3-hour walk through historic Madrid with a licensed local guide: Royal Palace and Almudena from outside, Calle Mayor, La Latina, Plaza Mayor and Puerta del Sol. From €215."
+descripcion: "A private 3-hour walk through historic Madrid with a licensed local guide: Royal Palace and Almudena from outside, Calle Mayor, La Latina, Plaza Mayor and Puerta del Sol. From €302.50."
 slugs:
   en: madrid-private-walking-tour-historic-centre-licensed-local-guide
 duracion: "3 hours"
 duracionMinutos: 180
-precioDesde: 215
+precioDesde: 302.5
 moneda: EUR
 idiomas:
 - en

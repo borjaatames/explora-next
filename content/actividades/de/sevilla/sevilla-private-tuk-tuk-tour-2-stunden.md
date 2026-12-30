@@ -10,7 +10,7 @@ slugs:
   de: sevilla-private-tuk-tuk-tour-2-stunden
 duracion: 2 Stunden
 duracionMinutos: 120
-precioDesde: 124
+precioDesde: 131.75
 moneda: EUR
 idiomas:
 - en

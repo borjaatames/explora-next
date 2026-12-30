@@ -8,7 +8,7 @@ slugs:
   en: seville-shore-excursion-cadiz-port
 duracion: 8 horas
 duracionMinutos: 480
-precioDesde: 119
+precioDesde: 126.75
 moneda: EUR
 idiomas:
 - en
@@ -55,7 +55,7 @@ politicaCancelacion: Cancelación gratuita hasta 24 horas antes del inicio, con 
 opinionEditorial: 'Para un crucero que para en Cádiz, Sevilla es la excursión estrella, y esta la resuelve sin preocuparte del tren ni del horario de vuelta. Ten en cuenta dos cosas: el viaje hasta Sevilla es en autocar grande con otros grupos, y la entrada al Alcázar hay que pedirla al operador en cuanto reserves. Si prefieres quedarte en Cádiz, la ciudad merece un día por sí sola.'
 preguntasFrecuentes:
 - pregunta: ¿Cuánto cuesta?
-  respuesta: 'Desde 119 € por adulto: 238 € para dos. El precio exacto, también el de niños de 8 a 12 años, aparece en el calendario al elegir fecha y número de personas.'
+  respuesta: 'Desde 126,75 € por adulto: 253,50 € para dos. El precio exacto, también el de niños de 8 a 12 años, aparece en el calendario al elegir fecha y número de personas.'
 - pregunta: ¿Está incluida la entrada al Real Alcázar?
   respuesta: No. Después de reservar, escribe al operador con nombre completo, pasaporte y fecha de nacimiento de cada viajero para que te consiga la entrada sin colas; las entradas pueden agotarse.
 - pregunta: ¿Puedo reservarla si no voy en crucero?

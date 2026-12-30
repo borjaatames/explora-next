@@ -11,7 +11,7 @@ slugs:
   it: barcellona-degustazione-vini-in-terrazza
 duracion: 2 heures
 duracionMinutos: 120
-precioDesde: 48
+precioDesde: 60
 moneda: EUR
 idiomas:
 - en
@@ -70,7 +70,7 @@ preguntasFrecuentes:
 opinionEditorial: |
   Si les dégustations formelles vous rebutent, c'est tout l'inverse : un rooftop central, six vins espagnols bien choisis, des verres généreux et des animateurs qui expliquent sans airs de sommelier. Vous découvrez ce que vous aimez et pourquoi, avec une superbe vue sur l'Eixample. La note est excellente : 4,9 sur 5 sur 91 avis.
 
-  Comptez environ 48 € par personne, amuse-bouches compris. Pour les couples, les amis ou les voyageurs solo qui veulent faire des rencontres autour d'un verre, c'est un excellent choix.
+  Comptez environ 60 € par personne, amuse-bouches compris. Pour les couples, les amis ou les voyageurs solo qui veulent faire des rencontres autour d'un verre, c'est un excellent choix.
 atraccionesRelacionadas:
 - otros-barcelona
 categoria: toursGastronomicos

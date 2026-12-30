@@ -2,12 +2,12 @@
 titulo: "El Escorial and the Valley of Cuelgamuros: Private Tour from Madrid by Mercedes Van"
 slug: el-escorial-and-valley-of-cuelgamuros-private-tour-from-madrid-by-mercedes-van
 ciudad: madrid
-descripcion: "A private 6-hour trip from Madrid with a licensed guide and a Mercedes van with driver: the Royal Monastery of El Escorial, its basilica, royal apartments and Pantheon of the Kings, and the Valley of Cuelgamuros. Hotel pick-up and all tickets included. From €685."
+descripcion: "A private 6-hour trip from Madrid with a licensed guide and a Mercedes van with driver: the Royal Monastery of El Escorial, its basilica, royal apartments and Pantheon of the Kings, and the Valley of Cuelgamuros. Hotel pick-up and all tickets included. From €927.67."
 slugs:
   en: el-escorial-and-valley-of-cuelgamuros-private-tour-from-madrid-by-mercedes-van
 duracion: "6 hours"
 duracionMinutos: 360
-precioDesde: 685
+precioDesde: 927.67
 moneda: EUR
 idiomas:
 - en

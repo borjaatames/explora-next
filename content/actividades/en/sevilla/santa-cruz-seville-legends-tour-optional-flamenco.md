@@ -2,13 +2,13 @@
 titulo: 'Santa Cruz, Seville: Legends Walking Tour with Optional Flamenco'
 slug: santa-cruz-seville-legends-tour-optional-flamenco
 ciudad: sevilla
-descripcion: 'A 1.5-hour guided walk around Santa Cruz with a local historian: Susona, Miguel de Mañara, the Water Alley and Plaza de Doña Elvira. Option with a 1-hour flamenco show. From €14.90.'
+descripcion: 'A 1.5-hour guided walk around Santa Cruz with a local historian: Susona, Miguel de Mañara, the Water Alley and Plaza de Doña Elvira. Option with a 1-hour flamenco show. From €19.'
 slugs:
   es: barrio-santa-cruz-leyendas-tour-flamenco-opcional
   en: santa-cruz-seville-legends-tour-optional-flamenco
 duracion: 1 hour 30 minutes
 duracionMinutos: 90
-precioDesde: 14.9
+precioDesde: 19
 moneda: EUR
 idiomas:
 - es
