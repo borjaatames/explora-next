@@ -61,8 +61,8 @@ categoria: excursionesDia
 keywords:
 - "excursión privada a timanfaya, el golfo y los hervideros"
 - "timanfaya el golfo hervideros excursion privada"
-imagen: "https://imgcdn.bokun.tools/3f68969d-5606-48d5-b111-f212e81e6c0a.jpg"
-imagenAlt: "excursión privada a Timanfaya, El Golfo y Los Hervideros"
+imagen: "/images/actividades/lanzarote/zonas/el-golfo-charco-clicos.webp"
+imagenAlt: "El Golfo y el Charco de los Clicos, en Lanzarote"
 galeria:
 - src: "https://imgcdn.bokun.tools/29881a83-22b3-4e68-a443-8c0a82624784.jpg"
   alt: "excursión privada a Timanfaya, El Golfo y Los Hervideros (2)"

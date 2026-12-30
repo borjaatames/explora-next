@@ -69,8 +69,8 @@ categoria: excursionesDia
 keywords:
 - "césar manrique's masterpieces"
 - "lanzarote cesar manrique private tour"
-imagen: "https://imgcdn.bokun.tools/e100b51c-a901-4f39-a397-242d6299165d.jpg"
-imagenAlt: "César Manrique's Masterpieces"
+imagen: "/images/actividades/lanzarote/zonas/jameos-lago-interior.webp"
+imagenAlt: "Underground lake at Jameos del Agua, by César Manrique"
 galeria:
 - src: "https://imgcdn.bokun.tools/1fc2b2c9-7c2b-4aca-aa84-ae53a4e1b485.jpg"
   alt: "César Manrique's Masterpieces (2)"

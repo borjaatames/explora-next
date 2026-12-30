@@ -61,8 +61,8 @@ categoria: toursCiudad
 keywords:
 - "tour privado para escalas en el aeropuerto"
 - "barcelona escala aeropuerto tour privado"
-imagen: "https://imgcdn.bokun.tools/4ccccaa0-b532-4528-b0e6-2ea1835db826.jpg"
-imagenAlt: "tour privado para escalas en el aeropuerto"
+imagen: "/images/actividades/barcelona/casa-batllo/casa-batllo-barcelona-passeig-gracia-1905-07-hero.webp"
+imagenAlt: "Fachada de la Casa Batlló en el paseo de Gràcia"
 galeria:
 - src: "https://imgcdn.bokun.tools/0e0c4315-2934-4d15-9a85-6581ef208074.jpg"
   alt: "tour privado para escalas en el aeropuerto (2)"

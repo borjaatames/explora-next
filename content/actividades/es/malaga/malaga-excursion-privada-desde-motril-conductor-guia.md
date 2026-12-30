@@ -68,8 +68,8 @@ keywords:
 - "malaga desde motril"
 - "excursion crucero motril malaga"
 - "excursion privada motril"
-imagen: "https://imgcdn.bokun.tools/f2732907-65dd-4865-a380-a391c2ec4b09.jpg"
-imagenAlt: "Málaga desde Motril: excursión privada"
+imagen: "/images/actividades/malaga/pompidou/pompidou-02.webp"
+imagenAlt: "El cubo de colores del Centre Pompidou Málaga"
 galeria:
 - src: "https://imgcdn.bokun.tools/353fb932-c068-422d-a2fb-739ad17ee6f8.jpg"
   alt: "Málaga desde Motril: excursión privada (2)"

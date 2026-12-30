@@ -66,8 +66,8 @@ categoria: toursCiudad
 keywords:
 - "private car tour with driver"
 - "palma private car tour"
-imagen: "https://imgcdn.bokun.tools/0bd6abf9-092a-4bbc-ba33-3435b037c966.jpg"
-imagenAlt: "Private Car Tour with Driver"
+imagen: "/images/ciudades/hero/mallorca.webp"
+imagenAlt: "Palma Cathedral reflected in the water"
 galeria:
 - src: "https://imgcdn.bokun.tools/b1a98826-9693-4ba8-a3e8-c05a497d43ec.jpg"
   alt: "Private Car Tour with Driver (2)"

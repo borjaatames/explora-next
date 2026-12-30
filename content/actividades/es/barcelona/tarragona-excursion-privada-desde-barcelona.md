@@ -61,8 +61,8 @@ categoria: excursionesDia
 keywords:
 - "excursión privada a la tarragona romana"
 - "tarragona excursion privada desde barcelona"
-imagen: "https://imgcdn.bokun.tools/8127456c-e2b5-49be-8476-067a7a0f1dde.jpg"
-imagenAlt: "excursión privada a la Tarragona romana"
+imagen: "/images/atracciones/tarragona/pont-del-diable.webp"
+imagenAlt: "Acueducto romano de les Ferreres, en Tarragona"
 galeria:
 - src: "https://imgcdn.bokun.tools/f5769cf0-7bb4-4527-8b5a-70c13802c11a.jpg"
   alt: "excursión privada a la Tarragona romana (2)"

@@ -65,8 +65,8 @@ categoria: toursCiudad
 keywords:
 - "private airport layover tour"
 - "barcelona airport layover private tour"
-imagen: "https://imgcdn.bokun.tools/4ccccaa0-b532-4528-b0e6-2ea1835db826.jpg"
-imagenAlt: "Private Airport Layover Tour"
+imagen: "/images/actividades/barcelona/casa-batllo/casa-batllo-barcelona-passeig-gracia-1905-07-hero.webp"
+imagenAlt: "Façade of Casa Batlló on Passeig de Gràcia"
 galeria:
 - src: "https://imgcdn.bokun.tools/0e0c4315-2934-4d15-9a85-6581ef208074.jpg"
   alt: "Private Airport Layover Tour (2)"

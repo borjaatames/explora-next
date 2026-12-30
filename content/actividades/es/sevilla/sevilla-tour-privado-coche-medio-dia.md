@@ -59,8 +59,8 @@ categoria: toursCiudad
 keywords:
 - "tour privado de medio día en coche con conductor"
 - "sevilla tour privado coche medio dia"
-imagen: "https://imgcdn.bokun.tools/3b9ea9cc-703d-40d4-85eb-721a0c9f4324.jpeg"
-imagenAlt: "tour privado de medio día en coche con conductor"
+imagen: "/images/actividades/sevilla/plaza-espana/plaza-espana-pexels-34946149.webp"
+imagenAlt: "Plaza de España de Sevilla iluminada"
 galeria:
 - src: "https://imgcdn.bokun.tools/61995500-a77b-44ea-baa0-8a7b3f8738c0.jpeg"
   alt: "tour privado de medio día en coche con conductor (2)"

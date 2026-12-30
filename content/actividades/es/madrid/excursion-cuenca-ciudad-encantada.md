@@ -101,7 +101,7 @@ galeria:
   alt: Rocas calizas modeladas por la erosión en la Ciudad Encantada
 - src: /images/actividades/cuenca/ciudad-encantada/pixabay-4642730-hero.webp
   alt: Roca con forma de seta en la Ciudad Encantada
-- src: /images/actividades/cuenca/casas-colgadas/pexels-33292998-hero.webp
+- src: /images/actividades/cuenca/casas-colgadas/pexels-32084879-hero.webp
   alt: Casco antiguo de Cuenca en la ladera
 - src: /images/actividades/cuenca/ciudad-encantada/pexels-2992883-hero.webp
   alt: Casas Colgadas de Cuenca en otoño

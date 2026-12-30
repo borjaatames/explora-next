@@ -61,8 +61,8 @@ categoria: excursionesDia
 keywords:
 - "excursión privada a marbella y puerto banús"
 - "marbella puerto banus excursion privada desde malaga"
-imagen: "https://imgcdn.bokun.tools/dda255d3-e013-41b3-912c-0bc6c81f6fd4.jpg"
-imagenAlt: "excursión privada a Marbella y Puerto Banús"
+imagen: "/images/actividades/malaga/marbella/marbella-callejon-macetas.webp"
+imagenAlt: "Callejón con macetas en el casco antiguo de Marbella"
 galeria:
 - src: "https://imgcdn.bokun.tools/3166c4dd-07c6-4150-8eb3-54cbf9f7dd47.jpg"
   alt: "excursión privada a Marbella y Puerto Banús (2)"

@@ -67,8 +67,8 @@ keywords:
 - las rozas village depuis madrid
 - excursion shopping outlet madrid
 - las rozas village privé
-imagen: https://imgcdn.bokun.tools/7a46d9e6-a2b1-4d66-a185-4f5b5832e801.jpg
-imagenAlt: Véhicule privé de l'excursion à Las Rozas Village
+imagen: "/images/actividades/madrid/las-rozas-village/las-rozas-village-wikimedia-01.webp"
+imagenAlt: "Place et tour de Las Rozas Village"
 galeria:
 - src: https://imgcdn.bokun.tools/8fa51142-8c1b-4354-8fc7-e052062ebea7.jpg
   alt: Boutiques de Las Rozas Village

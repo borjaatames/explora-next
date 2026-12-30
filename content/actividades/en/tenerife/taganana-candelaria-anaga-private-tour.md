@@ -65,8 +65,8 @@ categoria: excursionesDia
 keywords:
 - "private tour to taganana, candelaria and the anaga forest"
 - "taganana candelaria anaga private tour"
-imagen: "https://imgcdn.bokun.tools/21d30bc8-3c92-4ae4-b9a3-77f4f93503ba.jpg"
-imagenAlt: "Private Tour to Taganana, Candelaria and the Anaga Forest"
+imagen: "/images/actividades/tenerife/anaga/anaga-06.webp"
+imagenAlt: "North coast of the Anaga massif, Tenerife"
 galeria:
 - src: "https://imgcdn.bokun.tools/0cc7f215-adb1-403e-b0ed-e5842273e2d6.jpg"
   alt: "Private Tour to Taganana, Candelaria and the Anaga Forest (2)"

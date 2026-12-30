@@ -65,8 +65,8 @@ categoria: excursionesDia
 keywords:
 - "private coastal tour to marbella and puerto banús"
 - "marbella puerto banus private tour from malaga"
-imagen: "https://imgcdn.bokun.tools/dda255d3-e013-41b3-912c-0bc6c81f6fd4.jpg"
-imagenAlt: "Private Coastal Tour to Marbella and Puerto Banús"
+imagen: "/images/actividades/malaga/marbella/marbella-callejon-macetas.webp"
+imagenAlt: "Alley lined with flowerpots in Marbella old town"
 galeria:
 - src: "https://imgcdn.bokun.tools/3166c4dd-07c6-4150-8eb3-54cbf9f7dd47.jpg"
   alt: "Private Coastal Tour to Marbella and Puerto Banús (2)"

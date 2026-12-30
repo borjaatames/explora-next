@@ -79,7 +79,7 @@ galeria:
   alt: 'Mirador sobre las hoces de Cuenca'
 - src: /images/actividades/cuenca/casas-colgadas/pexels-34299030-hero.webp
   alt: 'Iglesias y casas del casco antiguo de Cuenca sobre la hoz'
-- src: /images/actividades/cuenca/casas-colgadas/pexels-33292998-hero.webp
+- src: /images/actividades/cuenca/casas-colgadas/pexels-32084879-hero.webp
   alt: 'Casco antiguo de Cuenca en la ladera'
 publicada: true
 indexar: false

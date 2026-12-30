@@ -68,8 +68,8 @@ categoria: excursionesDia
 keywords:
 - "volcanoes, caves and coastal wonders"
 - "lanzarote volcanoes caves coast private tour"
-imagen: "https://imgcdn.bokun.tools/dd570b43-bd6a-42f9-89a1-db95f92ebcaf.jpg"
-imagenAlt: "Volcanoes, Caves and Coastal Wonders"
+imagen: "/images/actividades/lanzarote/zonas/cueva-de-los-verdes.webp"
+imagenAlt: "Inside the Cueva de los Verdes, Lanzarote"
 galeria:
 - src: "https://imgcdn.bokun.tools/cd8bfda1-867a-49c9-96cc-c34ab06ae3f9.jpg"
   alt: "Volcanoes, Caves and Coastal Wonders (2)"

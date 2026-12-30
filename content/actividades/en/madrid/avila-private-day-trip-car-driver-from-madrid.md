@@ -62,8 +62,8 @@ categoria: excursionesDia
 keywords:
 - "private day trip to ávila by car with driver"
 - "avila private day trip car driver from madrid"
-imagen: "https://imgcdn.bokun.tools/48eb3e68-0723-409f-be8c-4fd94eba43ee.jpeg"
-imagenAlt: "Private Day Trip to Ávila by Car with Driver"
+imagen: "/images/actividades/madrid/muralla-avila/muralla-avila-murallas-06-hero.webp"
+imagenAlt: "Walls of Ávila"
 galeria:
 - src: "https://imgcdn.bokun.tools/e12a660a-7172-48dd-b36d-cf38cec65f77.jpeg"
   alt: "Private Day Trip to Ávila by Car with Driver (2)"

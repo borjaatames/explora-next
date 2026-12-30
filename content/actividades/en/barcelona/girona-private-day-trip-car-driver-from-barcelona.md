@@ -63,8 +63,8 @@ categoria: excursionesDia
 keywords:
 - "private day trip to girona by car with driver"
 - "girona private day trip car driver from barcelona"
-imagen: "https://imgcdn.bokun.tools/2abff2ec-9c74-4d7b-8dca-18f1772369c9.jpeg"
-imagenAlt: "Private Day Trip to Girona by Car with Driver"
+imagen: "/images/actividades/girona/catedral-girona/catedral-girona-hero.webp"
+imagenAlt: "Girona Cathedral and its staircase"
 galeria:
 - src: "https://imgcdn.bokun.tools/948aba44-09b3-4f73-a1af-1d9d68d6e37e.jpeg"
   alt: "Private Day Trip to Girona by Car with Driver (2)"

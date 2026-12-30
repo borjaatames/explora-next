@@ -61,8 +61,8 @@ categoria: toursCiudad
 keywords:
 - "tour privado personalizable en coche con conductor"
 - "malaga tour privado coche personalizable"
-imagen: "https://imgcdn.bokun.tools/e798f93c-dfc6-40e5-8b1a-bfcf56e0d807.jpg"
-imagenAlt: "tour privado personalizable en coche con conductor"
+imagen: "/images/ciudades/hero/malaga.webp"
+imagenAlt: "Vista de Málaga y su puerto al atardecer"
 galeria:
 - src: "https://imgcdn.bokun.tools/7132be71-c251-4c5f-a500-ed53cd9da037.jpg"
   alt: "tour privado personalizable en coche con conductor (2)"

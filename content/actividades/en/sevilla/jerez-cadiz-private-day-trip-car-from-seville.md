@@ -69,8 +69,8 @@ categoria: excursionesDia
 keywords:
 - "private day trip to jerez and cádiz by car with driver"
 - "jerez cadiz private day trip car from seville"
-imagen: "https://imgcdn.bokun.tools/b6b3a731-9f63-48ce-93b1-aea4fbbaad51.jpg"
-imagenAlt: "Private Day Trip to Jerez and Cádiz by Car with Driver"
+imagen: "/images/ciudades/hero/cadiz.webp"
+imagenAlt: "Cádiz and its cathedral seen from the sea"
 galeria:
 - src: "https://imgcdn.bokun.tools/80996706-5a86-404e-92ea-22bba2ece164.jpg"
   alt: "Private Day Trip to Jerez and Cádiz by Car with Driver (2)"

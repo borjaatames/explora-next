@@ -58,8 +58,8 @@ categoria: excursionesDia
 keywords:
 - "excursión privada a cuenca en coche con conductor"
 - "cuenca excursion privada coche conductor desde madrid"
-imagen: "https://imgcdn.bokun.tools/f3b161eb-aa94-4eb0-935e-49235248aa0f.jpeg"
-imagenAlt: "excursión privada a Cuenca en coche con conductor"
+imagen: "/images/actividades/cuenca/catedral/catedral-cuenca-plaza-mayor.webp"
+imagenAlt: "Catedral de Cuenca y casas de colores en la Plaza Mayor"
 galeria:
 - src: "https://imgcdn.bokun.tools/c4da3b50-6b5a-4320-aabe-9684f9294e28.jpeg"
   alt: "excursión privada a Cuenca en coche con conductor (2)"
@@ -71,7 +71,7 @@ galeria:
   alt: "excursión privada a Cuenca en coche con conductor (5)"
 - src: "https://imgcdn.bokun.tools/2d8eae97-9b2a-4933-a12c-a20a6586fdcc.jpeg"
   alt: "excursión privada a Cuenca en coche con conductor (6)"
-- src: "/images/actividades/cuenca/casas-colgadas/pexels-33292998-hero.webp"
+- src: "/images/actividades/cuenca/casas-colgadas/pexels-32084879-hero.webp"
   alt: "Casco antiguo de Cuenca en la ladera"
 - src: "/images/actividades/cuenca/ciudad-encantada/ciudad-encantada-seta-visitantes.webp"
   alt: "Gran roca en forma de seta en la Ciudad Encantada de Cuenca, con visitantes a su pie"

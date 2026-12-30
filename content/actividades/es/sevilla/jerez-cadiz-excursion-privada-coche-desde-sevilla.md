@@ -61,8 +61,8 @@ categoria: excursionesDia
 keywords:
 - "excursión privada a jerez y cádiz en coche con conductor"
 - "jerez cadiz excursion privada coche desde sevilla"
-imagen: "https://imgcdn.bokun.tools/b6b3a731-9f63-48ce-93b1-aea4fbbaad51.jpg"
-imagenAlt: "excursión privada a Jerez y Cádiz en coche con conductor"
+imagen: "/images/ciudades/hero/cadiz.webp"
+imagenAlt: "Cádiz y su catedral vistas desde el mar"
 galeria:
 - src: "https://imgcdn.bokun.tools/80996706-5a86-404e-92ea-22bba2ece164.jpg"
   alt: "excursión privada a Jerez y Cádiz en coche con conductor (2)"

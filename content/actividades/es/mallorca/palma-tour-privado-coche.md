@@ -61,8 +61,8 @@ categoria: toursCiudad
 keywords:
 - "tour privado en coche con conductor"
 - "palma tour privado coche"
-imagen: "https://imgcdn.bokun.tools/0bd6abf9-092a-4bbc-ba33-3435b037c966.jpg"
-imagenAlt: "tour privado en coche con conductor"
+imagen: "/images/ciudades/hero/mallorca.webp"
+imagenAlt: "Catedral de Palma de Mallorca reflejada en el agua"
 galeria:
 - src: "https://imgcdn.bokun.tools/b1a98826-9693-4ba8-a3e8-c05a497d43ec.jpg"
   alt: "tour privado en coche con conductor (2)"

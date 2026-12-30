@@ -66,8 +66,8 @@ keywords:
 - "malaga desde granada excursion"
 - "excursion privada malaga desde granada"
 - "granada malaga tour privado"
-imagen: "https://imgcdn.bokun.tools/9f1f6310-71ac-4fd6-8f9b-fe9aed2872a8.jpg"
-imagenAlt: "Málaga desde Granada: excursión privada"
+imagen: "/images/actividades/malaga/malagueta/malagueta-pixabay-7137958.webp"
+imagenAlt: "Málaga y la plaza de toros de La Malagueta junto al mar"
 galeria:
 - src: "https://imgcdn.bokun.tools/3298d4fa-0b09-490c-970a-cf661aa18347.jpg"
   alt: "Málaga desde Granada: excursión privada (2)"

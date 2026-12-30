@@ -61,8 +61,8 @@ categoria: excursionesDia
 keywords:
 - "excursión privada por volcanes, cuevas y costa"
 - "lanzarote volcanes cuevas costa excursion privada"
-imagen: "https://imgcdn.bokun.tools/dd570b43-bd6a-42f9-89a1-db95f92ebcaf.jpg"
-imagenAlt: "excursión privada por volcanes, cuevas y costa"
+imagen: "/images/actividades/lanzarote/zonas/cueva-de-los-verdes.webp"
+imagenAlt: "Interior de la Cueva de los Verdes, en Lanzarote"
 galeria:
 - src: "https://imgcdn.bokun.tools/cd8bfda1-867a-49c9-96cc-c34ab06ae3f9.jpg"
   alt: "excursión privada por volcanes, cuevas y costa (2)"

@@ -101,7 +101,7 @@ galeria:
   alt: Limestone rocks shaped by erosion in the Ciudad Encantada
 - src: /images/actividades/cuenca/ciudad-encantada/pixabay-4642730-hero.webp
   alt: Mushroom-shaped rock in the Ciudad Encantada
-- src: /images/actividades/cuenca/casas-colgadas/pexels-33292998-hero.webp
+- src: /images/actividades/cuenca/casas-colgadas/pexels-32084879-hero.webp
   alt: Cuenca's old town on the hillside
 - src: /images/actividades/cuenca/ciudad-encantada/pexels-2992883-hero.webp
   alt: Cuenca's Hanging Houses in autumn

@@ -66,8 +66,8 @@ keywords:
 - "malaga day trip from granada"
 - "private tour malaga from granada"
 - "granada to malaga private excursion"
-imagen: "https://imgcdn.bokun.tools/9f1f6310-71ac-4fd6-8f9b-fe9aed2872a8.jpg"
-imagenAlt: "Málaga from Granada: private day trip"
+imagen: "/images/actividades/malaga/malagueta/malagueta-pixabay-7137958.webp"
+imagenAlt: "Málaga and La Malagueta bullring by the sea"
 galeria:
 - src: "https://imgcdn.bokun.tools/3298d4fa-0b09-490c-970a-cf661aa18347.jpg"
   alt: "Málaga from Granada: private day trip (2)"

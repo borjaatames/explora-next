@@ -68,8 +68,8 @@ keywords:
 - "malaga from motril"
 - "motril cruise excursion malaga"
 - "private shore excursion motril"
-imagen: "https://imgcdn.bokun.tools/f2732907-65dd-4865-a380-a391c2ec4b09.jpg"
-imagenAlt: "Málaga from Motril: private day trip"
+imagen: "/images/actividades/malaga/pompidou/pompidou-02.webp"
+imagenAlt: "The coloured cube of the Centre Pompidou Málaga"
 galeria:
 - src: "https://imgcdn.bokun.tools/353fb932-c068-422d-a2fb-739ad17ee6f8.jpg"
   alt: "Málaga from Motril: private day trip (2)"

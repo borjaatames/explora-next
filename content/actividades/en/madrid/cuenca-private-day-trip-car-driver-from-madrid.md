@@ -62,8 +62,8 @@ categoria: excursionesDia
 keywords:
 - "private day trip to cuenca by car with driver"
 - "cuenca private day trip car driver from madrid"
-imagen: "https://imgcdn.bokun.tools/f3b161eb-aa94-4eb0-935e-49235248aa0f.jpeg"
-imagenAlt: "Private Day Trip to Cuenca by Car with Driver"
+imagen: "/images/actividades/cuenca/catedral/catedral-cuenca-plaza-mayor.webp"
+imagenAlt: "Cuenca Cathedral and coloured houses on the Plaza Mayor"
 galeria:
 - src: "https://imgcdn.bokun.tools/c4da3b50-6b5a-4320-aabe-9684f9294e28.jpeg"
   alt: "Private Day Trip to Cuenca by Car with Driver (2)"
@@ -75,7 +75,7 @@ galeria:
   alt: "Private Day Trip to Cuenca by Car with Driver (5)"
 - src: "https://imgcdn.bokun.tools/2d8eae97-9b2a-4933-a12c-a20a6586fdcc.jpeg"
   alt: "Private Day Trip to Cuenca by Car with Driver (6)"
-- src: "/images/actividades/cuenca/casas-colgadas/pexels-33292998-hero.webp"
+- src: "/images/actividades/cuenca/casas-colgadas/pexels-32084879-hero.webp"
   alt: "Cuenca's old town on the hillside"
 - src: "/images/actividades/cuenca/ciudad-encantada/ciudad-encantada-seta-visitantes.webp"
   alt: "Large mushroom-shaped rock in the Ciudad Encantada of Cuenca, with visitors at its base"

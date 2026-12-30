@@ -67,8 +67,8 @@ categoria: excursionesDia
 keywords:
 - "private heritage tour to roman tarragona"
 - "tarragona private heritage tour from barcelona"
-imagen: "https://imgcdn.bokun.tools/8127456c-e2b5-49be-8476-067a7a0f1dde.jpg"
-imagenAlt: "Private Heritage Tour to Roman Tarragona"
+imagen: "/images/atracciones/tarragona/pont-del-diable.webp"
+imagenAlt: "Roman aqueduct of Les Ferreres, Tarragona"
 galeria:
 - src: "https://imgcdn.bokun.tools/f5769cf0-7bb4-4527-8b5a-70c13802c11a.jpg"
   alt: "Private Heritage Tour to Roman Tarragona (2)"

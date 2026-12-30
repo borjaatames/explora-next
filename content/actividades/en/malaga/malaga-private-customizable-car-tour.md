@@ -69,8 +69,8 @@ categoria: toursCiudad
 keywords:
 - "private customisable car tour with driver"
 - "malaga private customizable car tour"
-imagen: "https://imgcdn.bokun.tools/e798f93c-dfc6-40e5-8b1a-bfcf56e0d807.jpg"
-imagenAlt: "Private Customisable Car Tour with Driver"
+imagen: "/images/ciudades/hero/malaga.webp"
+imagenAlt: "View of Málaga and its port at sunset"
 galeria:
 - src: "https://imgcdn.bokun.tools/7132be71-c251-4c5f-a500-ed53cd9da037.jpg"
   alt: "Private Customisable Car Tour with Driver (2)"
