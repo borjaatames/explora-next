@@ -33,7 +33,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const ciudad = await obtenerCiudad("es", params.ciudad);
   if (!ciudad) return { title: "Ciudad no encontrada" };
   const total = obtenerPrivadasDeCiudad("es", params.ciudad).length;
-  const titulo = `Excursiones y tours privados en ${ciudad.nombre}`;
+  const titulo = `Tours privados en ${ciudad.nombre}: guías y excursiones`;
   const descripcion = `${total} excursiones y visitas privadas en ${ciudad.nombre}, solo para tu grupo, con precio por persona según cuántos seáis y reserva directa.`;
   const url = `${SITE_URL}${urlPrivadasDeCiudad("es", params.ciudad)}`;
   const allowIndexing = process.env.NEXT_PUBLIC_ALLOW_INDEXING === "true";

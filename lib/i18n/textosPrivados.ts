@@ -14,6 +14,8 @@ export type TextosPrivados = {
   verTodas: (n: number) => string;
   otrasCiudades: string;
   ciudadTitulo: (nombre: string) => string;
+  /** Título para Google, si difiere del H1 (con la búsqueda exacta delante). */
+  ciudadMetaTitulo?: (nombre: string) => string;
   ciudadIntro: (n: number) => string;
   ciudadDescripcion: (n: number, nombre: string) => string;
   ogLocale: string;
@@ -33,6 +35,7 @@ export const TEXTOS_PRIVADOS: Record<IdiomaNoEs, TextosPrivados> = {
     verTodas: (n) => `See all ${n}`,
     otrasCiudades: "Other cities",
     ciudadTitulo: (nombre) => `Private tours and day trips in ${nombre}`,
+    ciudadMetaTitulo: (nombre) => `Private Tours in ${nombre}: Guides & Day Trips`,
     ciudadIntro: (n) =>
       `${n} tours and day trips just for your group, with pickup and timing depending on each one. We show the price per person by group size so you can compare them with group tours.`,
     ciudadDescripcion: (n, nombre) =>

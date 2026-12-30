@@ -44,7 +44,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!ciudad) return { title: "Not found" };
   const t = TEXTOS_PRIVADOS[lang];
   const total = obtenerPrivadasDeCiudad(lang, params.ciudad).length;
-  const titulo = t.ciudadTitulo(ciudad.nombre);
+  const titulo = (t.ciudadMetaTitulo ?? t.ciudadTitulo)(ciudad.nombre);
   const descripcion = t.ciudadDescripcion(total, ciudad.nombre);
   const url = `${SITE_URL}${urlPrivadasDeCiudad(lang, params.ciudad)}`;
   const allowIndexing = process.env.NEXT_PUBLIC_ALLOW_INDEXING === "true";
