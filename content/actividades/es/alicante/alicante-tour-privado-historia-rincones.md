@@ -54,7 +54,7 @@ preguntasFrecuentes:
   respuesta: "Indica tu alojamiento al reservar y el operador te recogerá allí."
 - pregunta: "¿Puedo cancelar?"
   respuesta: "Sí, gratis hasta 24 horas antes."
-opinionEditorial: "4 horas, con guía y transporte solo para vuestro grupo y sin compartir con otros viajeros.\n\nSale desde 452 € para 2 personas. Es un producto que acabamos de incorporar y aún no tiene opiniones publicadas."
+opinionEditorial: "4 horas, con coche y conductor solo para vuestro grupo y sin compartir con otros viajeros.\n\nSale desde 452 € para 2 personas. Es un producto que acabamos de incorporar y aún no tiene opiniones publicadas."
 atraccionesRelacionadas:
 - centro
 categoria: toursCiudad

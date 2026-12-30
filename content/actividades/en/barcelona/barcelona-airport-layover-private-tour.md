@@ -58,7 +58,7 @@ preguntasFrecuentes:
   respuesta: "Give your accommodation when booking and the operator will pick you up there."
 - pregunta: "Can I cancel?"
   respuesta: "Yes, free of charge up to 24 hours before."
-opinionEditorial: "5 hours, with a guide and transport just for your group and without sharing with other travellers.\n\nFrom €458 for 2 people. It is a product we have just added and it has no published reviews yet."
+opinionEditorial: "5 hours, with a car and driver just for your group and without sharing with other travellers.\n\nFrom €458 for 2 people. It is a product we have just added and it has no published reviews yet."
 atraccionesRelacionadas:
 - centro
 categoria: toursCiudad
