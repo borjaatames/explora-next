@@ -97,15 +97,27 @@ preciosGrupo:
 
 ## The itinerary
 
-Discover Northern Tenerife’s charm, history, and beauty on a private full-day sightseeing tour with hotel pickup and drop-off by an English-speaking driver. Your fully customizable journey begins in Icod de los Vinos, home to the legendary thousand-year-old Drago Milenario and local wine tastings. Continue to La Orotava, renowned for its colonial mansions, cobbled streets, and sweeping valley views. In Puerto de la Cruz, once a fishing village, enjoy a seaside stroll, sample local cuisine, or explore the botanical gardens. End in Garachico, a picturesque town reborn after volcanic eruptions, where you’ll find natural lava pools, historic buildings, and tranquil plazas. If time allows, extend your ride directly with your driver for an even more complete experience.
+The north of Tenerife is green, damp and far older than the resorts in the south. This 8-hour private trip links four of its historic towns, with pickup and return to your accommodation.
+
+In **Icod de los Vinos** stands the Drago Milenario, the most famous tree in the Canaries, and it is a good place to taste local wines. **La Orotava** keeps mansions with wooden balconies and steep streets above the valley. In **Puerto de la Cruz**, a former fishing village and a resort since the 19th century, you walk by the sea and have lunch. And you finish in **Garachico**, rebuilt after the eruption that destroyed it, with natural pools among the lava.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Pickup.** At your hotel or apartment in Tenerife.
+2. **Icod de los Vinos.** The Drago Milenario dragon tree and the town's wineries.
+3. **La Orotava.** Canarian balconies, colonial architecture and valley views.
+4. **Puerto de la Cruz.** The seafront and old town; the usual lunch stop.
+5. **Garachico.** Natural lava pools and houses of volcanic stone.
+
+## Who I recommend it for
+
+- Anyone staying in the south who wants to see the other side of the island in a day.
+- Anyone interested in Canarian history and architecture.
+
+## Who I don't recommend it for
+
+- Anyone who wants to go up Teide: this route does not enter the national park.
+- Anyone only after sunshine: the north is often cloudy.
 
 ## How it works
 

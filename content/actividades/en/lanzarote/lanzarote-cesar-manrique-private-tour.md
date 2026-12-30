@@ -101,15 +101,27 @@ preciosGrupo:
 
 ## The itinerary
 
-Discover Lanzarote in a full-day private tour dedicated to the genius of César Manrique, the artist who fused nature, art, and architecture into the island’s identity. With hotel pickup, drop-off, and an English-speaking driver, enjoy a customizable itinerary and the option to extend your journey. Start at the César Manrique Foundation, his volcanic-lava home turned museum and studio. Continue to the Monumento al Campesino, a tribute to farmers and rural heritage. Explore the Jardín de Cactus, a former quarry transformed into a spectacular garden of over 4,500 cacti species. Head to Jameos del Agua, a volcanic grotto redesigned into a cultural space with an underground lake, rare albino crabs, and a stunning auditorium. Conclude at the Mirador del Río, a cliffside viewpoint overlooking La Graciosa and the Chinijo Archipelago, perfectly integrated into the volcanic rock. A journey of art, culture, and nature, all in one.
+You cannot understand Lanzarote without César Manrique, the artist who convinced the island it could welcome tourists without spoiling the landscape. This 8-hour private trip covers his main works, almost all of them built inside the lava itself.
+
+You start at the **César Manrique Foundation**, his house raised over volcanic bubbles, and continue to the **Monumento al Campesino**, the **Jardín de Cactus**, the **Jameos del Agua** and the **Mirador del Río**, above the strait between Lanzarote and La Graciosa. Four of these charge admission, which is not included; the driver takes you from one to the next and waits outside.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **César Manrique Foundation.** The artist's former home, built using five volcanic bubbles. Entry not included.
+2. **Monumento al Campesino.** Manrique's tribute to the island's farmers, at the geographic centre of Lanzarote.
+3. **Jardín de Cactus.** A former quarry turned into a cactus garden. Entry not included.
+4. **Jameos del Agua.** A lava tube transformed into an art space, with an underground lake. Entry not included.
+5. **Mirador del Río.** A viewpoint about 475 metres up, looking across to La Graciosa. Entry not included.
+
+## Who I recommend it for
+
+- Anyone interested in architecture, art and design.
+- Anyone who wants to see Manrique's sites in a single day without parking or map-reading.
+
+## Who I don't recommend it for
+
+- Anyone mainly after volcanic scenery: the Timanfaya trip is for that.
+- Anyone watching the budget: four admissions come on top of the car.
 
 ## How it works
 

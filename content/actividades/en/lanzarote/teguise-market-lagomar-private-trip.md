@@ -98,12 +98,24 @@ preciosGrupo:
 
 ## The itinerary
 
-Discover Lanzarote’s culture and creativity on a half-day private ride with hotel pickup and drop-off by an English-speaking driver. Begin at Teguise Market, the island’s largest and most famous, where vibrant stalls offer crafts, jewelry, souvenirs, fresh produce, cheeses, and wines. The old capital comes alive with music, performers, and local energy—an authentic glimpse into island life. Continue to LagOmar, a stunning house built into volcanic rock and caves, once owned by Omar Sharif. Explore its winding passages, terraces, and gardens while enjoying breathtaking volcanic views. A seamless journey of color, history, and inspiration. Best experienced on Sundays when the Teguise Market takes place.
+A different kind of morning on Lanzarote, with no volcanoes: the biggest market on the island and a house carved into the rock. It is 4 hours with a car and driver, and it only makes sense on a **Sunday**, which is market day in Teguise.
+
+**Teguise** was the capital of Lanzarote and keeps an old centre of cobbled streets that on Sundays fills with more than 360 stalls selling crafts, cheese, wine and souvenirs, with music in the squares. Then you go to **LagOmar**, in Nazaret: a cave-house built in a former volcanic quarry, with passages, viewpoints and a pool, once owned by the actor Omar Sharif. Entry to LagOmar is not included.
 
 ## Day by day
 
-1. ****
-1. ****
+1. **Teguise Market.** The largest open-air market on the island, in the streets of the old capital.
+2. **LagOmar.** A house-museum carved into volcanic rock, with tunnels and gardens. Entry not included.
+
+## Who I recommend it for
+
+- Anyone who likes markets and wants to buy crafts or local produce.
+- Anyone looking for a short plan for a last morning on the island.
+
+## Who I don't recommend it for
+
+- Anyone not travelling on a Sunday: without the market, Teguise takes half an hour.
+- Anyone who dislikes crowds: by mid-morning the market is very busy.
 
 ## How it works
 

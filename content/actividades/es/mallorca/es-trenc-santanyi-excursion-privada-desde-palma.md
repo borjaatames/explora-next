@@ -93,17 +93,27 @@ preciosGrupo:
 
 ## El recorrido
 
-El conductor os lleva desde Palma a la playa de Es Trenc y a los pueblos del sur, como Santanyí y Cala Figuera.
+El sur de Mallorca, el más llano y tranquilo: una playa larga de arena blanca, unas salinas y un pueblo de piedra dorada. Son 8 horas con coche y conductor desde Palma, con mucho tiempo libre y poco monumento.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+**Es Trenc** es una playa sin edificios detrás, de agua transparente y poco profunda; ahí se pasa la primera parte de la mañana. Al lado están las **salinas de Campos**, donde todavía se recoge flor de sal. Después, **Santanyí**, con sus casas de marés, galerías y cafés, y, si apetece, el puerto pesquero de **Cala Figuera**, donde las barcas amarran junto a las casas. Para comer, el conductor puede proponer una finca del interior o un restaurante de costa.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Playa de Es Trenc.** Arena blanca y agua turquesa, sin urbanizar. Tiempo para bañarse.
+2. **Salinas de Campos.** Balsas de sal marina que siguen en uso.
+3. **Santanyí.** Pueblo de piedra dorada con galerías de arte, cafés y mercado algunos días.
+4. **Cala Figuera.** Puerto pesquero en una cala estrecha, para un paseo y fotos.
+5. **Parada para comer (opcional).** En una finca o en un restaurante junto al mar.
+
+## A quién se lo recomiendo
+
+- A quien quiere un día de playa sin preocuparse de aparcar en Es Trenc.
+- A quien prefiere pueblos tranquilos antes que grandes monumentos.
+
+## A quién no se lo recomiendo
+
+- A quien viaja fuera de la temporada de baño: sin playa, el plan se queda corto.
+- A quien busca sombra y servicios: Es Trenc es una playa natural, con poco de ambas cosas.
 
 ## Cómo funciona
 

@@ -93,18 +93,28 @@ preciosGrupo:
 
 ## El recorrido
 
-Un día con coche y conductor para recorrer los volcanes, cuevas y costas de Lanzarote.
+La excursión más completa de Lanzarote: 9 horas con coche y conductor para ver el sur volcánico por la mañana y las cuevas del norte por la tarde. Es un día largo, pero evita tener que dedicar dos jornadas a la isla.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+Se empieza en el **Parque Nacional de Timanfaya**, con sus cráteres y sus demostraciones geotérmicas. De ahí a la costa: la laguna verde de **El Golfo**, los acantilados de **Los Hervideros** y las **Salinas de Janubio**. Por la tarde se cruza la isla hasta los **Jameos del Agua** y la **Cueva de los Verdes**, dos tramos del mismo tubo volcánico. Las entradas a Timanfaya, Jameos y la Cueva de los Verdes no están incluidas.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Parque Nacional de Timanfaya.** Cráteres, campos de lava y demostraciones del calor del subsuelo. Entrada no incluida.
+2. **El Golfo.** La laguna verde junto a una playa de arena negra.
+3. **Los Hervideros.** El mar entrando con fuerza en las cuevas de lava de la costa.
+4. **Salinas de Janubio.** Salinas de colores que siguen en explotación.
+5. **Jameos del Agua.** Cueva volcánica intervenida por César Manrique, con lago subterráneo. Entrada no incluida.
+6. **Cueva de los Verdes.** Recorrido a pie por el interior de un tubo de lava. Entrada no incluida.
+
+## A quién se lo recomiendo
+
+- A quien tiene un solo día para toda la isla.
+- A quien llega en crucero con una escala larga.
+
+## A quién no se lo recomiendo
+
+- A quien prefiere ir sin prisa: es mejor repartirlo en dos medias jornadas, sur y norte.
+- A quien tiene claustrofobia o movilidad reducida: la Cueva de los Verdes tiene pasos bajos y escalones.
 
 ## Cómo funciona
 

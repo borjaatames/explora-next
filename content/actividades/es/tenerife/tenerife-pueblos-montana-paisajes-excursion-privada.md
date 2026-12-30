@@ -93,18 +93,28 @@ preciosGrupo:
 
 ## El recorrido
 
-Un día con coche y conductor para recorrer los pueblos de montaña y los miradores de Tenerife.
+El noroeste de Tenerife en 8 horas: pueblos de medianías, un puerto que renació de la lava y la carretera de Masca, una de las más espectaculares de la isla. Vais en coche privado con conductor, que es quien se ocupa de las curvas.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+Se sale hacia **Santiago del Teide**, entre laderas volcánicas y almendros, y se baja a **Icod de los Vinos** para ver el Drago. Después, **Garachico**, con sus piscinas naturales y su casco de piedra oscura. La segunda parte del día es de montaña: el **Parque Rural de Teno** y el caserío de **Masca**, colgado en una cresta sobre barrancos muy profundos. El conductor adapta las paradas a vuestro ritmo; no hay entradas de pago.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Recogida.** En vuestro hotel o apartamento de Tenerife.
+2. **Santiago del Teide.** Pueblo tranquilo de casas blancas, en la parte alta.
+3. **Icod de los Vinos.** El Drago centenario, viñedos y tiendas de artesanía.
+4. **Garachico.** Antiguo puerto reconstruido tras una erupción, con piscinas naturales de lava.
+5. **Parque Rural de Teno.** Paisaje protegido de barrancos y cultivos tradicionales.
+6. **Masca.** Caserío remoto en una cresta, con vistas sobre los valles.
+
+## A quién se lo recomiendo
+
+- A quien quiere ver Masca sin conducir esa carretera.
+- A quien busca pueblos y paisaje en lugar de playa.
+
+## A quién no se lo recomiendo
+
+- A quien se marea con facilidad: la bajada a Masca es muy sinuosa.
+- A quien quiere hacer el barranco de Masca a pie: es una ruta aparte, con permiso y varias horas.
 
 ## Cómo funciona
 

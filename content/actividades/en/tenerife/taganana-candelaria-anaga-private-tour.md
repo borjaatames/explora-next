@@ -97,13 +97,25 @@ preciosGrupo:
 
 ## The itinerary
 
-Escape the busy resorts and explore Tenerife’s hidden gems on a private day tour with an English-speaking driver in a comfortable, air-conditioned vehicle. Your customizable journey begins in Taganana, one of the island’s oldest villages, nestled in the green slopes of the Anaga Mountains. Surrounded by cliffs and ocean views, it charms with traditional houses and a tranquil atmosphere. Continue through Candelaria, a UNESCO Biosphere Reserve of ancient laurel forests, misty ridges, and winding scenic roads—ideal for nature lovers and photographers. End in Anaga Country Park and visit the Basilica of Our Lady of Candelaria, a sacred site honoring Tenerife’s patron saint, where striking statues of Guanche kings line the seafront square. After a day filled with nature, culture, and spirituality, your driver will return you to your hotel with unforgettable memories of Tenerife’s quieter side.
+The north-east corner of Tenerife hardly appears in the brochures, and it is among the most beautiful parts of the island. This 9-hour private trip takes you to the Anaga massif, along ridge roads through laurel forest, and to two towns with a lot of history.
+
+**Taganana** is one of the oldest and most remote hamlets on Tenerife: white houses on the hillside with the sea beyond. The **Anaga Rural Park**, a Biosphere Reserve, is toured by car with stops at viewpoints and, if you like, a short stretch on foot through the forest. **Candelaria**, on the coast, is the religious centre of the Canaries, with the basilica of the patron saint. The order depends on where you are staying.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
+1. **Taganana.** A hamlet of white houses among mountains, with ocean views.
+2. **Candelaria.** A seaside town with the Basilica of the Virgin of Candelaria, a place of pilgrimage.
+3. **Anaga Rural Park.** Laurel forest, deep ravines and viewpoints. A Biosphere Reserve.
+
+## Who I recommend it for
+
+- Anyone who already knows Teide and wants to see a different Tenerife.
+- Anyone who enjoys scenery and mountain roads.
+
+## Who I don't recommend it for
+
+- Anyone who gets carsick: Anaga is one tight bend after another.
+- Anyone travelling with bad weather forecast: in fog, which is common, the viewpoints show nothing.
 
 ## How it works
 

@@ -98,15 +98,27 @@ preciosGrupo:
 
 ## The itinerary
 
-Discover Mallorca’s underground beauty and serene coast on this full-day private ride to the famous Drach Caves and the island’s east. Begin with a scenic drive to Cuevas del Drach, where you can explore dramatic formations and enjoy a classical concert by an underground lake (entry ticket required). Next, relax at the Porto Cristo Seaside Promenade, a peaceful waterfront perfect for a stroll or refreshment. Continue south to Cala Romántica or Cala Varques, quiet coves known for crystal-clear waters and pine-covered cliffs—great for a swim or photo stop. Optionally, enjoy lunch at a local seaside restaurant before returning to Palma via a scenic inland route through Manacor or surrounding villages. With hotel or port pickup and dropoff and an English-speaking driver, this customizable ride combines nature, leisure, and local charm—all on your schedule.
+The east coast of Mallorca revolves around one visit: the **Drach Caves**, in Porto Cristo. This 8-hour private trip from Palma takes you there and rounds off the day with the harbour and a nearby cove.
+
+In the caves you walk among stalactites to a large underground lake, where you hear a short classical music concert. The ticket is not included and has a fixed time, so buy it beforehand and tell the driver so the departure fits. Afterwards, a stroll in **Porto Cristo**, a stop at **Cala Romántica** or the **Cala Varques** viewpoint and, if you like, lunch at a seaside restaurant. The return is inland, through the **Manacor** area.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Drach Caves.** A walk through the caves and a concert by the underground lake. Entry not included.
+2. **Porto Cristo.** A stroll around the harbour and seafront.
+3. **Cala Romántica or Cala Varques.** Coves of clear water surrounded by pines.
+4. **Lunch stop (optional).** At a coastal restaurant of your choice.
+5. **Return via Manacor.** An inland road among almond trees and villages.
+
+## Who I recommend it for
+
+- Families: the caves appeal to all ages and the route is easy.
+- Anyone who wants to see the Drach Caves without a group coach.
+
+## Who I don't recommend it for
+
+- Anyone who only wants the caves: a group trip costs much less.
+- Anyone uneasy in busy places: in high season the sessions are full.
 
 ## How it works
 

@@ -93,15 +93,25 @@ preciosGrupo:
 
 ## El recorrido
 
-El conductor os lleva al bosque de laurisilva de Anaga, al pueblo de Taganana y a Candelaria, con su basílica junto al mar.
+La esquina nordeste de Tenerife casi no aparece en los folletos, y es de lo más bonito de la isla. Esta excursión privada de 9 horas os lleva al macizo de Anaga, por carreteras de cresta entre laurisilva, y a dos pueblos con mucha historia.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+**Taganana** es uno de los caseríos más antiguos y apartados de Tenerife: casas blancas en la ladera, con el mar al fondo. El **Parque Rural de Anaga**, Reserva de la Biosfera, se recorre en coche con paradas en miradores y, si queréis, algún tramo corto a pie por el bosque. **Candelaria**, en la costa, es el centro religioso de Canarias, con la basílica de la patrona. El orden depende de dónde os alojéis.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
+1. **Taganana.** Caserío de casas blancas entre montañas, con vistas al océano.
+2. **Candelaria.** Villa marinera con la basílica de la Virgen de Candelaria, lugar de peregrinación.
+3. **Parque Rural de Anaga.** Bosque de laurisilva, barrancos profundos y miradores. Reserva de la Biosfera.
+
+## A quién se lo recomiendo
+
+- A quien ya conoce el Teide y quiere ver un Tenerife distinto.
+- A quien le gusta el paisaje y la carretera de montaña.
+
+## A quién no se lo recomiendo
+
+- A quien se marea: Anaga es una sucesión de curvas cerradas.
+- A quien viaja con mal tiempo previsto: con niebla, que es frecuente, los miradores no dejan ver nada.
 
 ## Cómo funciona
 

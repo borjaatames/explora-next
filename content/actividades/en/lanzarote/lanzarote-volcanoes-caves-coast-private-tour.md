@@ -100,16 +100,28 @@ preciosGrupo:
 
 ## The itinerary
 
-Discover Lanzarote on a full-day private ride exploring the island’s most stunning natural and cultural sites with your English-speaking driver. Begin at Timanfaya National Park, where lava fields, craters, and geothermal demonstrations showcase volcanic power. Visit El Golfo’s Green Lagoon, a vivid emerald lake framed by black sand and red cliffs, then continue to Los Hervideros, where Atlantic waves crash dramatically against lava cliffs. Nearby, the Salinas de Janubio salt flats reveal colorful pools shaped by centuries of tradition. Head north to Jameos del Agua, César Manrique’s masterpiece blending volcanic caves, art, and a lake with rare albino crabs. Conclude at Cueva de los Verdes, a lava tube once used as a pirate hideout, now an enchanting underground wonder. With hotel pickup and dropoff, customizable stops, and the option to extend your trip, this private tour offers the perfect mix of nature, history, and artistry across Lanzarote.
+The most complete trip on Lanzarote: 9 hours with a car and driver to see the volcanic south in the morning and the caves of the north in the afternoon. It is a long day, but it saves giving the island two.
+
+You begin in **Timanfaya National Park**, with its craters and geothermal demonstrations. Then the coast: the green lagoon at **El Golfo**, the cliffs of **Los Hervideros** and the **Janubio salt flats**. In the afternoon you cross the island to the **Jameos del Agua** and the **Cueva de los Verdes**, two sections of the same lava tube. Tickets for Timanfaya, the Jameos and the Cueva de los Verdes are not included.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Timanfaya National Park.** Craters, lava fields and demonstrations of the heat below ground. Entry not included.
+2. **El Golfo.** The green lagoon beside a black-sand beach.
+3. **Los Hervideros.** The sea forcing its way into the lava caves on the coast.
+4. **Janubio salt flats.** Coloured salt pans that are still worked.
+5. **Jameos del Agua.** A volcanic cave reworked by César Manrique, with an underground lake. Entry not included.
+6. **Cueva de los Verdes.** A walk through the inside of a lava tube. Entry not included.
+
+## Who I recommend it for
+
+- Anyone with a single day for the whole island.
+- Anyone arriving by cruise ship on a long call.
+
+## Who I don't recommend it for
+
+- Anyone who prefers an unhurried pace: better to split it into two half days, south and north.
+- Anyone with claustrophobia or limited mobility: the Cueva de los Verdes has low passages and steps.
 
 ## How it works
 

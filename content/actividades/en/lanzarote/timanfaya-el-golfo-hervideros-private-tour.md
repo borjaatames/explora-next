@@ -98,13 +98,25 @@ preciosGrupo:
 
 ## The itinerary
 
-Discover Lanzarote’s volcanic wonders on a half-day private ride with hotel pickup and drop-off by an English-speaking driver in a comfortable, air-conditioned vehicle. The fully customizable journey begins at Timanfaya National Park, where craters, lava fields, and geothermal demonstrations reveal the island’s fiery heart. Continue to El Golfo (Green Lagoon), a striking emerald lake framed by black sands and red cliffs—perfect for stunning photos. End at Los Hervideros, where the Atlantic crashes against lava caves, creating dramatic sprays and blowholes. A seamless and unforgettable exploration of Lanzarote’s wild beauty.
+The essentials of southern Lanzarote in half a day: 4 hours with a car and driver to see the landscape left by the 18th-century eruptions and the lava coast right beside it.
+
+The visit to **Timanfaya** is done on the park's own bus, which runs the Route of the Volcanoes; before or after you see the heat demonstrations at the Islote de Hilario. Then you drive down to **El Golfo**, where a green lagoon contrasts with black sand, and to **Los Hervideros**, lava cliffs with walkways where the sea rushes in and bursts. Entry to Timanfaya is not included and in high season there is a queue of cars: it pays to set off early.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
+1. **Timanfaya National Park.** Craters, a sea of lava and geothermal demonstrations. Entry not included.
+2. **El Golfo.** The green lagoon, seen from the viewpoint above the beach.
+3. **Los Hervideros.** Balconies and walkways over the caves where the Atlantic breaks.
+
+## Who I recommend it for
+
+- Anyone who wants to see Timanfaya without hiring a car.
+- Anyone with the rest of the day taken, or travelling with children and wanting something short.
+
+## Who I don't recommend it for
+
+- Anyone who wants to walk in the park: outside the bus it is only possible on guided routes booked separately.
+- Anyone with the whole day free: the 9-hour trip adds the salt flats and the northern caves.
 
 ## How it works
 

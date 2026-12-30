@@ -93,17 +93,27 @@ preciosGrupo:
 
 ## El recorrido
 
-El conductor os recoge en Palma y os lleva a Porto Cristo, donde están las Cuevas del Drach, y a las calas de la costa este. Las entradas no están incluidas.
+La costa este de Mallorca gira alrededor de una visita: las **Cuevas del Drach**, en Porto Cristo. Esta excursión privada de 8 horas desde Palma os lleva hasta allí y completa el día con el puerto y una cala de la zona.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+En las cuevas se camina entre estalactitas hasta un gran lago subterráneo, donde se escucha un breve concierto de música clásica. La entrada no está incluida y tiene hora fija, así que conviene comprarla antes y decírsela al conductor para cuadrar la salida. Después, paseo por **Porto Cristo**, parada en **Cala Romántica** o en el mirador de **Cala Varques** y, si queréis, comida en un restaurante junto al mar. La vuelta se hace por el interior, por la zona de **Manacor**.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Cuevas del Drach.** Recorrido a pie por las cuevas y concierto junto al lago subterráneo. Entrada no incluida.
+2. **Porto Cristo.** Paseo por el puerto y el frente marítimo.
+3. **Cala Romántica o Cala Varques.** Calas de agua clara rodeadas de pinos.
+4. **Parada para comer (opcional).** En un restaurante de costa, a vuestra elección.
+5. **Regreso por Manacor.** Carretera interior entre almendros y pueblos.
+
+## A quién se lo recomiendo
+
+- A familias: las cuevas gustan a todas las edades y el recorrido es fácil.
+- A quien quiere ver las Cuevas del Drach sin ir en autobús de grupo.
+
+## A quién no se lo recomiendo
+
+- A quien solo quiere las cuevas: una excursión en grupo sale mucho más barata.
+- A quien se agobia en sitios concurridos: en temporada alta los pases van llenos.
 
 ## Cómo funciona
 

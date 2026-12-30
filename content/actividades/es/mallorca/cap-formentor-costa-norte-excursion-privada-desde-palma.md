@@ -93,17 +93,27 @@ preciosGrupo:
 
 ## El recorrido
 
-El conductor os lleva desde Palma al norte de Mallorca: el mirador y el faro de Formentor y los pueblos de la costa norte.
+El extremo norte de Mallorca en un día, saliendo de Palma con coche y conductor privado: 8 horas para cruzar la isla, ver un pueblo amurallado, un paseo marítimo y el cabo más fotografiado de Baleares.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+La primera parada es **Alcúdia**, con sus murallas medievales y sus calles peatonales. De ahí al **Port de Pollença**, para un café frente al mar, y después la carretera que sube al **mirador de Es Colomer**, en el **Cap de Formentor**, con los acantilados cayendo al agua. Antes de volver se baja a la **playa de Formentor**, una cala alargada entre pinos. El regreso se hace por las faldas de la Tramuntana. Llevad bañador: el plan mejora mucho con un baño.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Alcúdia.** Casco antiguo amurallado, con plazas y calles medievales.
+2. **Port de Pollença.** Paseo junto al mar y parada para tomar algo.
+3. **Cap de Formentor.** El mirador de Es Colomer, con vistas a los acantilados y al mar abierto.
+4. **Playa de Formentor.** Bahía tranquila de agua clara, para un baño o un paseo.
+5. **Regreso por la Tramuntana.** Carretera panorámica entre olivares y pueblos de piedra.
+
+## A quién se lo recomiendo
+
+- A quien se aloja en Palma o en el sur y no quiere conducir dos horas hasta el cabo.
+- A quien quiere combinar pueblo, vistas y playa.
+
+## A quién no se lo recomiendo
+
+- A quien se marea: la carretera de Formentor es estrecha y de curvas.
+- A quien viaja en pleno verano con horarios fijos: el acceso al cabo tiene restricciones de tráfico y el conductor puede tener que adaptar la ruta.
 
 ## Cómo funciona
 

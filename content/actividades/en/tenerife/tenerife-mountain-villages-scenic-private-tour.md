@@ -97,16 +97,28 @@ preciosGrupo:
 
 ## The itinerary
 
-Enjoy a private full-day tour through Tenerife’s stunning northwest with hotel pickup and drop-off by an English-speaking driver in a comfortable vehicle. Your customizable journey begins in Santiago del Teide, a tranquil village surrounded by volcanic slopes and almond groves. Continue to Icod de los Vinos, home to charming streets, artisan shops, and the ancient Dragon Tree. Next, explore Garachico, a historic port town rebuilt after volcanic eruptions, now famous for its lava rock pools and colonial architecture. Ride through the dramatic landscapes of Teno Rural Park, with its rugged cliffs, lush ravines, and breathtaking photo stops. Conclude in Masca, a spectacular mountain village often called Tenerife’s most beautiful, with palm-fringed paths, traditional houses, and unforgettable views. After a day of history, culture, and nature, your driver will return you to your accommodation with memories of Tenerife’s true spirit.
+The north-west of Tenerife in 8 hours: hill villages, a port reborn from the lava and the Masca road, one of the most spectacular on the island. You travel in a private car with a driver, who is the one dealing with the bends.
+
+You head for **Santiago del Teide**, among volcanic slopes and almond trees, and go down to **Icod de los Vinos** to see the dragon tree. Then **Garachico**, with its natural pools and its old centre of dark stone. The second part of the day is mountain: the **Teno Rural Park** and the hamlet of **Masca**, perched on a ridge above very deep ravines. The driver adapts the stops to your pace; there are no paid admissions.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Pickup.** At your hotel or apartment in Tenerife.
+2. **Santiago del Teide.** A quiet village of white houses in the uplands.
+3. **Icod de los Vinos.** The centuries-old dragon tree, vineyards and craft shops.
+4. **Garachico.** An old port rebuilt after an eruption, with natural lava pools.
+5. **Teno Rural Park.** A protected landscape of ravines and traditional farming.
+6. **Masca.** A remote hamlet on a ridge, with views over the valleys.
+
+## Who I recommend it for
+
+- Anyone who wants to see Masca without driving that road.
+- Anyone looking for villages and scenery rather than beach.
+
+## Who I don't recommend it for
+
+- Anyone prone to carsickness: the descent to Masca is very winding.
+- Anyone who wants to hike the Masca gorge: that is a separate route, with a permit and several hours.
 
 ## How it works
 

@@ -93,16 +93,26 @@ preciosGrupo:
 
 ## El recorrido
 
-Un recorrido en coche privado por el norte de Lanzarote: sus cuevas volcánicas, miradores sobre el mar y pueblos.
+El norte de Lanzarote en 6 horas: dos cuevas volcánicas, un mirador sobre el océano y un pueblo de pescadores para comer. Todo queda cerca entre sí, así que hay poco coche y bastante tiempo en cada sitio.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+La **Cueva de los Verdes** se visita a pie por el interior de un tubo de lava. A pocos minutos están los **Jameos del Agua**, la parte del mismo tubo que César Manrique convirtió en jardín, lago y auditorio. Después se sube al **Mirador del Río**, frente a La Graciosa, y se baja a **Arrieta**, en la costa, buen lugar para un pescado. Las tres entradas se pagan aparte.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Cueva de los Verdes.** Visita guiada del centro por el interior del tubo volcánico. Entrada no incluida.
+2. **Jameos del Agua.** Lago subterráneo con cangrejos albinos, jardines y auditorio dentro de la cueva. Entrada no incluida.
+3. **Mirador del Río.** Balcón sobre el acantilado, a unos 475 metros, con La Graciosa enfrente. Entrada no incluida.
+4. **Arrieta.** Pueblo pesquero de la costa norte, conocido por su «casa roja» junto al mar.
+
+## A quién se lo recomiendo
+
+- A quien ya ha visto Timanfaya y le falta el norte.
+- A quien quiere una excursión de medio día largo, con tiempo para comer junto al mar.
+
+## A quién no se lo recomiendo
+
+- A quien no le gustan los espacios cerrados: la mitad de la visita es bajo tierra.
+- A quien viaja con carrito de bebé: en las cuevas hay escaleras.
 
 ## Cómo funciona
 

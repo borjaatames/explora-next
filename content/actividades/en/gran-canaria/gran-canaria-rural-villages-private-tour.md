@@ -97,15 +97,27 @@ preciosGrupo:
 
 ## The itinerary
 
-Experience Gran Canaria’s hidden mountain gems on a private, customizable day trip with hotel pickup and drop-off by your English-speaking driver. Begin in Tejeda, one of Spain’s most beautiful villages, surrounded by almond trees and volcanic peaks—perfect for scenic walks and local treats. Continue to Artenara, the island’s highest village, famed for its cave houses and panoramic views over the Caldera de Tejeda. In the lush Fataga valley, stroll cobbled lanes among palm groves in the “Valley of a Thousand Palms.” End in Teror, a lively town with colonial balconies, charming streets, and the revered Basilica of Our Lady of the Pine. This journey blends dramatic landscapes, history, and authentic Canarian culture.
+Gran Canaria is not just dunes and beach. This 8-hour private trip climbs to the centre of the island, to mountain villages far from the hotels in the south that are hard to reach without a car on winding roads.
+
+The route links four very different villages. **Tejeda**, among almond trees and volcanic crags; **Artenara**, the highest on the island, with cave houses and views over the caldera; **Fataga**, in a ravine full of palm trees; and **Teror**, with its wooden balconies and the basilica of the Virgen del Pino, patron saint of Gran Canaria. The driver picks you up and drops you at your accommodation, speaks English and adjusts the order depending on where you are staying.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Pickup.** At your hotel or apartment in Gran Canaria.
+2. **Tejeda.** A mountain village surrounded by almond trees, known for its almond sweets.
+3. **Artenara.** The island's highest village, with cave houses and viewpoints over the Tejeda caldera.
+4. **Fataga.** White houses and cobbled lanes in the "valley of a thousand palms".
+5. **Teror.** Canarian wooden balconies and the Basilica of Nuestra Señora del Pino.
+
+## Who I recommend it for
+
+- Anyone returning to the island who wants to see the interior.
+- Anyone who would rather not drive narrow mountain roads.
+
+## Who I don't recommend it for
+
+- Anyone prone to carsickness: there are many bends and steep gradients.
+- Anyone travelling with small children who cope badly with eight hours of driving and walking.
 
 ## How it works
 

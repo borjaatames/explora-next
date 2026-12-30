@@ -93,14 +93,24 @@ preciosGrupo:
 
 ## El recorrido
 
-El conductor os lleva a Teguise, la antigua capital, con su mercado, y a LagOmar, la casa excavada en la roca volcánica.
+Una mañana distinta en Lanzarote, sin volcanes: el mercadillo más grande de la isla y una casa excavada en la roca. Son 4 horas con coche y conductor, y solo tiene sentido en **domingo**, que es el día del mercado de Teguise.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+**Teguise** fue la capital de Lanzarote y conserva un casco de calles empedradas que el domingo se llena con más de 360 puestos de artesanía, queso, vino y recuerdos, con música en las plazas. Después se va a **LagOmar**, en Nazaret: una casa-cueva construida en una antigua cantera volcánica, con pasadizos, miradores y piscina, que perteneció al actor Omar Sharif. La entrada a LagOmar no está incluida.
 
 ## Día a día
 
-1. ****
-1. ****
+1. **Mercado de Teguise.** El mercadillo al aire libre más grande de la isla, en las calles de la antigua capital.
+2. **LagOmar.** Casa-museo excavada en la roca volcánica, con túneles y jardines. Entrada no incluida.
+
+## A quién se lo recomiendo
+
+- A quien le gustan los mercados y quiere comprar artesanía o producto local.
+- A quien busca un plan corto para la última mañana en la isla.
+
+## A quién no se lo recomiendo
+
+- A quien no viaja en domingo: sin mercado, Teguise se ve en media hora.
+- A quien no soporta las aglomeraciones: a media mañana el mercado está muy lleno.
 
 ## Cómo funciona
 

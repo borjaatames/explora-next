@@ -93,15 +93,25 @@ preciosGrupo:
 
 ## El recorrido
 
-El conductor os lleva al Parque Nacional de Timanfaya, al lago verde de El Golfo y a Los Hervideros, donde el mar rompe contra la lava.
+Lo imprescindible del sur de Lanzarote en media jornada: 4 horas con coche y conductor para ver el paisaje que dejaron las erupciones del siglo XVIII y la costa de lava que hay justo al lado.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+La visita a **Timanfaya** se hace en el autobús del propio parque, que recorre la Ruta de los Volcanes; antes o después veréis las demostraciones de calor en el Islote de Hilario. Luego se baja a **El Golfo**, donde una laguna verde contrasta con la arena negra, y a **Los Hervideros**, unos acantilados de lava con pasarelas por donde el mar entra y revienta. La entrada a Timanfaya no está incluida y en temporada alta hay cola de coches: conviene salir temprano.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
+1. **Parque Nacional de Timanfaya.** Cráteres, mar de lava y demostraciones geotérmicas. Entrada no incluida.
+2. **El Golfo.** La laguna verde, vista desde el mirador sobre la playa.
+3. **Los Hervideros.** Balcones y pasarelas sobre las cuevas donde rompe el Atlántico.
+
+## A quién se lo recomiendo
+
+- A quien quiere ver Timanfaya sin alquilar coche.
+- A quien tiene el resto del día ocupado o viaja con niños y prefiere algo corto.
+
+## A quién no se lo recomiendo
+
+- A quien quiere caminar por el parque: fuera del autobús solo se puede con rutas guiadas que se reservan aparte.
+- A quien dispone del día entero: la excursión de 9 horas añade las salinas y las cuevas del norte.
 
 ## Cómo funciona
 

@@ -97,15 +97,27 @@ preciosGrupo:
 
 ## The itinerary
 
-Escape the city on this full-day private ride to Mallorca’s northern coast. Visit Alcúdia Old Town to stroll its medieval walls and charming streets, then continue to the scenic Port de Pollença Promenade for a relaxing seaside break. The journey’s highlight is Cap de Formentor, where you’ll take in breathtaking cliffside views at Mirador Es Colomer. Afterward, enjoy a short stop at Formentor Beach, a tranquil bay perfect for a swim or walk. On the return, drive through the Tramuntana foothills, with optional stops in picturesque villages. Includes hotel, port, or custom pickup/dropoff by an English-speaking driver. 100% private and customizable—ideal for travelers seeking nature, views, and freedom to explore.
+The northern tip of Mallorca in a day, leaving Palma with a private car and driver: 8 hours to cross the island, see a walled town, a seafront promenade and the most photographed cape in the Balearics.
+
+The first stop is **Alcúdia**, with its medieval walls and pedestrian streets. From there to **Port de Pollença** for a coffee by the sea, and then the road up to the **Es Colomer viewpoint** at **Cap de Formentor**, with cliffs dropping into the water. Before heading back you go down to **Formentor beach**, a long cove among pines. The return is through the foothills of the Tramuntana. Bring swimwear: the plan is much better with a swim.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Alcúdia.** A walled old town with squares and medieval streets.
+2. **Port de Pollença.** A seaside walk and a stop for a drink.
+3. **Cap de Formentor.** The Es Colomer viewpoint, with views of the cliffs and open sea.
+4. **Formentor beach.** A quiet bay of clear water, for a swim or a stroll.
+5. **Return via the Tramuntana.** A scenic road among olive groves and stone villages.
+
+## Who I recommend it for
+
+- Anyone staying in Palma or the south who does not want to drive two hours to the cape.
+- Anyone who wants to combine a town, views and a beach.
+
+## Who I don't recommend it for
+
+- Anyone who gets carsick: the Formentor road is narrow and winding.
+- Anyone travelling in midsummer on a fixed schedule: access to the cape has traffic restrictions and the driver may need to adapt the route.
 
 ## How it works
 

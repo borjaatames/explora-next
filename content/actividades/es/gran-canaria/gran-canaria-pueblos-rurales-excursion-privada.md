@@ -93,17 +93,27 @@ preciosGrupo:
 
 ## El recorrido
 
-Un día con coche y conductor para recorrer los pueblos rurales de Gran Canaria, como Fataga, entre barrancos y miradores.
+Gran Canaria no es solo dunas y playa. Esta excursión privada de 8 horas sube al centro de la isla, a los pueblos de montaña que quedan lejos de los hoteles del sur y a los que cuesta llegar sin coche por las carreteras de curvas.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+El recorrido enlaza cuatro pueblos muy distintos. **Tejeda**, entre almendros y roques volcánicos; **Artenara**, el más alto de la isla, con casas cueva y vistas a la caldera; **Fataga**, en un barranco lleno de palmeras; y **Teror**, con sus balcones de madera y la basílica de la Virgen del Pino, patrona de Gran Canaria. El conductor os recoge y os deja en el alojamiento, habla inglés y ajusta el orden según dónde os alojéis.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Recogida.** En vuestro hotel o apartamento de Gran Canaria.
+2. **Tejeda.** Pueblo de montaña rodeado de almendros, con dulces de almendra típicos.
+3. **Artenara.** El pueblo más alto de la isla, con casas cueva y miradores sobre la caldera de Tejeda.
+4. **Fataga.** Casas blancas y calles empedradas en el «valle de las mil palmeras».
+5. **Teror.** Balcones canarios de madera y la basílica de Nuestra Señora del Pino.
+
+## A quién se lo recomiendo
+
+- A quien repite en la isla y quiere ver el interior.
+- A quien no quiere conducir por carreteras de montaña estrechas.
+
+## A quién no se lo recomiendo
+
+- A quien se marea con facilidad: hay muchas curvas y desniveles.
+- A quien viaja con niños pequeños que aguantan mal ocho horas de coche y paseos.
 
 ## Cómo funciona
 

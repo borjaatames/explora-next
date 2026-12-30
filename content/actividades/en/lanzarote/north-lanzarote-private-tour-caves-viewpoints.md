@@ -100,14 +100,26 @@ preciosGrupo:
 
 ## The itinerary
 
-Discover the natural and cultural treasures of North Lanzarote on a private day trip with your English-speaking driver. Begin at the Green Caves (Cueva de los Verdes), a lava tunnel with dramatic rock formations and hidden surprises underground. Continue to Jameos del Agua, César Manrique’s masterpiece where volcanic caves meet design, featuring an underground lake with rare albino crabs, lush gardens, and a unique auditorium. Head to Mirador del Río, a spectacular clifftop viewpoint also created by Manrique, offering sweeping views over La Graciosa and the Chinijo Archipelago. End the day in Arrieta, a charming fishing village where you can stroll, enjoy fresh seafood, or relax by the sea. With hotel pickup, drop-off, a customizable itinerary, and the option to extend your journey, this tour blends volcanic beauty, artistic vision, and authentic island charm into one unforgettable experience.
+The north of Lanzarote in 6 hours: two volcanic caves, a viewpoint over the ocean and a fishing village for lunch. Everything is close together, so there is little driving and plenty of time at each place.
+
+The **Cueva de los Verdes** is visited on foot inside a lava tube. A few minutes away are the **Jameos del Agua**, the part of the same tube that César Manrique turned into a garden, a lake and an auditorium. Then you go up to the **Mirador del Río**, facing La Graciosa, and down to **Arrieta** on the coast, a good place for fish. The three admissions are paid separately.
 
 ## Day by day
 
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Cueva de los Verdes.** The site's own guided visit through the lava tube. Entry not included.
+2. **Jameos del Agua.** An underground lake with albino crabs, gardens and an auditorium inside the cave. Entry not included.
+3. **Mirador del Río.** A balcony on the cliff, about 475 metres up, with La Graciosa opposite. Entry not included.
+4. **Arrieta.** A fishing village on the north coast, known for its "red house" by the sea.
+
+## Who I recommend it for
+
+- Anyone who has already seen Timanfaya and still has the north to do.
+- Anyone who wants a long half-day trip with time for lunch by the sea.
+
+## Who I don't recommend it for
+
+- Anyone who dislikes enclosed spaces: half the visit is underground.
+- Anyone travelling with a pushchair: there are stairs in the caves.
 
 ## How it works
 

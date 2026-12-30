@@ -93,17 +93,27 @@ preciosGrupo:
 
 ## El recorrido
 
-Un día con coche y conductor por el norte de Tenerife: La Orotava, sus casas de balcones de madera y los pueblos de la costa.
+El norte de Tenerife es verde, húmedo y mucho más antiguo que los complejos del sur. Esta excursión privada de 8 horas enlaza cuatro de sus pueblos históricos, con recogida y regreso a vuestro alojamiento.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+En **Icod de los Vinos** está el Drago Milenario, el árbol más famoso de Canarias, y es buen sitio para probar vinos de la zona. **La Orotava** conserva casonas con balcones de madera y calles empinadas sobre el valle. En **Puerto de la Cruz**, antiguo pueblo de pescadores y destino turístico desde el siglo XIX, se pasea junto al mar y se come. Y se termina en **Garachico**, reconstruido tras la erupción que lo arrasó, con piscinas naturales entre la lava.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Recogida.** En vuestro hotel o apartamento de Tenerife.
+2. **Icod de los Vinos.** El Drago Milenario y las bodegas del pueblo.
+3. **La Orotava.** Balcones canarios, arquitectura colonial y vistas al valle.
+4. **Puerto de la Cruz.** Paseo marítimo y casco antiguo; parada habitual para comer.
+5. **Garachico.** Piscinas naturales de lava y casas de piedra volcánica.
+
+## A quién se lo recomiendo
+
+- A quien se aloja en el sur y quiere ver la otra cara de la isla en un día.
+- A quien le interesan la historia y la arquitectura canaria.
+
+## A quién no se lo recomiendo
+
+- A quien quiere subir al Teide: esta ruta no entra en el parque nacional.
+- A quien solo busca sol: en el norte hay nubes con frecuencia.
 
 ## Cómo funciona
 

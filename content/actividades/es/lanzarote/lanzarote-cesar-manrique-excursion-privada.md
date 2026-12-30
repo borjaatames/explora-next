@@ -93,17 +93,27 @@ preciosGrupo:
 
 ## El recorrido
 
-Un día con coche y conductor para ver las obras que César Manrique integró en el paisaje volcánico de Lanzarote. Las entradas no están incluidas.
+Lanzarote no se entiende sin César Manrique, el artista que convenció a la isla de que podía recibir turistas sin estropear el paisaje. Esta excursión privada de 8 horas recorre sus obras principales, casi todas construidas dentro de la propia lava.
 
-El conductor habla inglés y os orienta durante el trayecto, pero no es un guía oficial: dentro de los monumentos la visita es por vuestra cuenta.
+Se empieza por la **Fundación César Manrique**, su casa levantada sobre burbujas volcánicas, y se sigue por el **Monumento al Campesino**, el **Jardín de Cactus**, los **Jameos del Agua** y el **Mirador del Río**, sobre el estrecho que separa Lanzarote de La Graciosa. Son cuatro centros con entrada de pago, que no está incluida; el conductor os lleva de uno a otro y os espera fuera.
 
 ## Día a día
 
-1. ****
-1. ****
-1. ****
-1. ****
-1. ****
+1. **Fundación César Manrique.** La antigua casa del artista, construida aprovechando cinco burbujas volcánicas. Entrada no incluida.
+2. **Monumento al Campesino.** Homenaje de Manrique a los agricultores de la isla, en el centro geográfico de Lanzarote.
+3. **Jardín de Cactus.** Una antigua cantera convertida en jardín de cactus. Entrada no incluida.
+4. **Jameos del Agua.** Un tubo volcánico transformado en espacio de arte, con lago subterráneo. Entrada no incluida.
+5. **Mirador del Río.** Mirador a unos 475 metros de altura, con vistas a La Graciosa. Entrada no incluida.
+
+## A quién se lo recomiendo
+
+- A quien le interesan la arquitectura, el arte y el diseño.
+- A quien quiere ver los centros de Manrique en un solo día, sin aparcar ni mirar el mapa.
+
+## A quién no se lo recomiendo
+
+- A quien busca sobre todo paisaje volcánico: para eso está la excursión de Timanfaya.
+- A quien mira el presupuesto: a las entradas de cuatro centros hay que sumar el coche.
 
 ## Cómo funciona
 
