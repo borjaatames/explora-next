@@ -118,6 +118,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-05-16'
 ---
 
-# Spectacle de flamenco dans la grotte La Faraona (Sacromonte)
-
 La plus petite grotte du Sacromonte. Seulement 25 places, du flamenco à un mètre et demi des artistes, sans scène ni boissons. Le format le plus intimiste du catalogue de Grenade.

@@ -122,6 +122,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-05-16'
 ---
 
-# Flamenco à Grenade — grotte du Zincalé (Sacromonte)
-
 Une grotte du Sacromonte gérée directement par des artistes locaux. Une zambra gitane authentique dans une ambiance intimiste, en 50 minutes. L'option la plus « artisanale » du groupe de grottes, à 5 minutes à pied de Los Amayas.

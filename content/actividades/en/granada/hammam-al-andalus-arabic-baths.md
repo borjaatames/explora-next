@@ -118,6 +118,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-10-25'
 ---
 
-# Hammam Al Ándalus Granada with Massage
-
 The most-reviewed hammam in Granada (1,906 ratings, 4.8 / 5). 90 minutes at the foot of the Alhambra, max group of 6, included massage and unlimited mint tea. The high end of the Arabic baths catalogue.

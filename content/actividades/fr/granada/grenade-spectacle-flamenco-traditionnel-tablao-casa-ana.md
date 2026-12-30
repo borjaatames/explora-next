@@ -116,6 +116,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-05-16'
 ---
 
-# Spectacle de flamenco traditionnel au Tablao Casa Ana
-
 Un tablao intimiste dans le centre historique de Grenade. Rideau de scène, éclairage dynamique et jauge réduite. Accessible en fauteuil roulant, c'est le plus confortable et le plus intimiste du centre avec le Teatro Flamenco.

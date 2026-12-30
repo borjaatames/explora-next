@@ -124,6 +124,4 @@ guiasRelacionadas:
 - flamenco-cave-sacromonte-which-to-choose
 ---
 
-# Flamenco Show at Cuevas Los Tarantos (Sacromonte)
-
 The cave with the most history in Sacromonte. Running since 1972, with drink included, a wide line-up and 2,093 reviews. The safe bet if you've never seen flamenco in a gypsy cave.

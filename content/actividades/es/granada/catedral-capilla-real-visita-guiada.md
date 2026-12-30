@@ -112,6 +112,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-05-16'
 ---
 
-# Catedral y Capilla Real de Granada — Visita guiada de 3 horas
-
 3 horas con guía oficial, entradas a Catedral y Capilla Real incluidas, y dos paradas extra (Alcaicería y La Madraza). La visita más completa a la Granada cristiana del catálogo.

@@ -119,6 +119,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-10-25'
 ---
 
-# Safari por Sierra Nevada en 4x4 hasta los 2.500 metros
-
 La excursión natural mejor valorada de Granada (4,9 / 5 · 1.718 reseñas). 6-7 horas en 4x4 hasta refugio panorámico, grupo reducido máx 8 personas y bebida incluida. Apto para todos los públicos sin necesidad de forma física.

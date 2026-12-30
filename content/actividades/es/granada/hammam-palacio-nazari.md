@@ -118,6 +118,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-10-25'
 ---
 
-# Baño tradicional en el Hammam Palacio Nazarí (con masaje opcional)
-
 Sesión de 90 minutos en hammam tradicional accesible en silla de ruedas. Baños de vapor, piscinas de distintas temperaturas, té árabe y masaje opcional con aceites esenciales. La opción más asequible del catálogo de hammams.

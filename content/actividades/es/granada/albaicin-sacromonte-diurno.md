@@ -121,6 +121,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-10-25'
 ---
 
-# Albaicín y Sacromonte — Tour a pie diurno
-
 Versión diurna del tour clásico por los dos barrios Patrimonio UNESCO. 2,5 horas con guía oficial, recorrido completo de 12 paradas y vistas a la Alhambra desde San Nicolás. Buena opción si vas en verano o prefieres luz de día.

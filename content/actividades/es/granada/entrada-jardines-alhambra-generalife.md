@@ -117,6 +117,4 @@ guiasRelacionadas:
 - alhambra-que-tour-elegir
 ---
 
-# Entrada a los Jardines de la Alhambra y el Generalife (sin Palacios Nazaríes)
-
 La opción MÁS BARATA del catálogo (18 €) pero NO incluye los Palacios Nazaríes — el monumento principal. Solo conviene si ya los viste antes, están agotados para tu fecha, o presupuesto ajustado.

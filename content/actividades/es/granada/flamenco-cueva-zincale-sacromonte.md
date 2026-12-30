@@ -124,6 +124,4 @@ guiasRelacionadas:
 - flamenco-cueva-sacromonte-cual-elegir
 ---
 
-# Flamenco en Granada — Cueva del Zincalé (Sacromonte)
-
 Cueva del Sacromonte gestionada directamente por artistas locales. Zambra gitana auténtica con ambiente íntimo en 50 minutos. La opción más "artesanal" del grupo de cuevas, a 5 minutos a pie de Los Amayas.

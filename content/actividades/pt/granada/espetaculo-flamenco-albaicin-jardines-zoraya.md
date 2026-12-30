@@ -120,6 +120,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-10-25'
 ---
 
-# Espetáculo de flamenco no Albaicín, Jardines de Zoraya
-
 Tablao tradicional no Albaicín, a 2 minutos do miradouro de San Nicolás. Duas bailaoras, cantaor e guitarrista, com opção de jantar à carta antes, num terraço com vistas para a Alhambra.

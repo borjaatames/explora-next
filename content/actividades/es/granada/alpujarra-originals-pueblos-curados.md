@@ -116,6 +116,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-05-16'
 ---
 
-# Pueblos de la Alpujarra desde Granada — Tour Originals by GetYourGuide
-
 La versión premium del tour de la Alpujarra. 7 horas con grupo reducido, operada por Discovering Spain con distinción Originals by GetYourGuide. Opción de tour privado disponible.

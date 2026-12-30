@@ -120,6 +120,4 @@ guiasRelacionadas:
 - flamenco-cave-sacromonte-which-to-choose
 ---
 
-# Flamenco Show at Cueva La Faraona (Sacromonte)
-
 The smallest cave in Sacromonte. Just 25 seats, flamenco a metre and a half from the artists, no stage and no drinks. The most intimate format in Granada's catalogue.

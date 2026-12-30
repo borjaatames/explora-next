@@ -117,6 +117,4 @@ guiasRelacionadas:
 - alhambra-quelle-visite-choisir
 ---
 
-# Billet pour les jardins de l'Alhambra et le Generalife (sans les palais nasrides)
-
 L'option la moins chère du catalogue (18 €), mais elle n'inclut pas les palais nasrides — le monument principal. Elle n'est intéressante que si vous les avez déjà vus, s'ils sont complets à votre date ou si votre budget est serré.

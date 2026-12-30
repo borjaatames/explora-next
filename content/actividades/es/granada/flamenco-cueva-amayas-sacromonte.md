@@ -125,6 +125,4 @@ guiasRelacionadas:
 - flamenco-cueva-sacromonte-cual-elegir
 ---
 
-# Espectáculo flamenco en la Cueva Los Amayas (Sacromonte)
-
 Una hora de zambra gitana en una cueva del Sacromonte, sin escenario, sin megafonía y a tres metros de los bailarines. El formato más cercano al flamenco tradicional de Granada, en el barrio donde nació.

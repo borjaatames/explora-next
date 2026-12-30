@@ -125,6 +125,4 @@ guiasRelacionadas:
 - flamenco-cave-sacromonte-which-to-choose
 ---
 
-# Flamenco Show at Cueva Los Amayas (Sacromonte)
-
 One hour of gypsy zambra in a Sacromonte cave, with no stage, no PA system and three metres from the dancers. The format closest to Granada's traditional flamenco, in the neighbourhood where it was born.

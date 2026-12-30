@@ -117,6 +117,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-05-16'
 ---
 
-# Spectacle de flamenco à La Alboreá (centre de Grenade)
-
 Le flamenco le plus commenté du catalogue (5 481 avis). Tablao en plein centre, places réservées et possibilité d'ajouter un verre de vin + un assortiment ibérique à la formule de base. Un choix sûr pour ceux qui ont peu de temps ou voyagent en famille.

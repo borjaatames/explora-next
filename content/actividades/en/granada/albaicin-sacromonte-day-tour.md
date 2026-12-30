@@ -121,6 +121,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-10-25'
 ---
 
-# Albaicín and Sacromonte — Daytime Walking Tour
-
 Daytime version of the classic tour through the two UNESCO neighbourhoods. 2.5 hours with an official guide, a complete 12-stop route and views of the Alhambra from San Nicolás. A good option if you're going in summer or prefer daylight.

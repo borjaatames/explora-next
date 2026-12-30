@@ -234,7 +234,7 @@ export const TEXTOS_CRUCEROS = {
     ] satisfies PreguntaFrecuente[],
   },
   fr: {
-    metaTitulo: "Excursions en croisière en Espagne : guide port par port (2026)",
+    metaTitulo: "Excursions de croisière en Espagne : guide par port",
     metaDescripcion:
       "Que faire pendant votre escale dans les ports de croisière d’Espagne : aller du quai au centre, que voir en 4, 6 ou 8 heures et excursions avec prise en charge au port.",
     titulo: "Excursions en croisière : que faire dans chaque port d’Espagne",
@@ -303,7 +303,7 @@ export const TEXTOS_CRUCEROS = {
     ] satisfies PreguntaFrecuente[],
   },
   it: {
-    metaTitulo: "Escursioni in crociera in Spagna: guida porto per porto (2026)",
+    metaTitulo: "Escursioni in crociera in Spagna: guida per porto",
     metaDescripcion:
       "Cosa fare durante lo scalo nei porti crocieristici della Spagna: dal molo al centro, cosa vedere in 4, 6 o 8 ore ed escursioni con prelievo al porto.",
     titulo: "Escursioni in crociera: cosa fare in ogni porto della Spagna",

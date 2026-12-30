@@ -117,6 +117,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-05-16'
 ---
 
-# Spettacolo di flamenco a La Alboreá (centro di Granada)
-
 Il flamenco più recensito del catalogo (5.481 valutazioni). Tablao in pieno centro, posti riservati e possibilità di aggiungere un calice di vino e un assortimento di iberici al pacchetto base. Una scelta sicura per chi ha poco tempo o viaggia in famiglia.

@@ -124,6 +124,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-10-25'
 ---
 
-# Dîner-spectacle de flamenco aux Jardines de Zoraya (Albaicín)
-
 Formule dîner + flamenco dans l'Albaicín. Menu andalou avec options pour régimes particuliers avant le spectacle, le tout dans le même tablao, à 2 minutes du mirador de San Nicolás.

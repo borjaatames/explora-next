@@ -115,6 +115,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-05-16'
 ---
 
-# Granada Cathedral and Royal Chapel — Skip-the-Line Group Tour (2 hours)
-
 The fast version of Granada's Christian tour: 2 hours, priority access and a guide in 4 languages. Designed for visitors with half a day available, or to combine with the Alhambra on the same day.

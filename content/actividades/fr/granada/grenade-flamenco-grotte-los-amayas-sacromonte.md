@@ -123,6 +123,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-05-16'
 ---
 
-# Spectacle de flamenco dans la grotte Los Amayas (Sacromonte)
-
 Une heure de zambra gitane dans une grotte du Sacromonte, sans scène, sans sonorisation et à trois mètres des danseurs. Le format le plus proche du flamenco traditionnel de Grenade, dans le quartier où il est né.

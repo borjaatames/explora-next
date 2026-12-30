@@ -112,6 +112,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-05-16'
 ---
 
-# Granada Cathedral and Royal Chapel — 3-hour Guided Tour
-
 3 hours with an official guide, tickets to the Cathedral and Royal Chapel included, and two extra stops (the Alcaicería and La Madraza). The most complete tour of Christian Granada in the catalogue.

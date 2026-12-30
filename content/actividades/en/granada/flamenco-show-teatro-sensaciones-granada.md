@@ -118,6 +118,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-05-16'
 ---
 
-# "Sensaciones" Flamenco Show at Teatro Flamenco Granada
-
 One hour of flamenco in a theatre with seating, 5-language commentary and a drink included in General and Premium tickets. The most comfortable and accessible option in the catalogue, in the heart of the Realejo.

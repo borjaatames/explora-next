@@ -117,6 +117,4 @@ guiasRelacionadas:
 - alhambra-which-tour-to-choose
 ---
 
-# Alhambra Gardens and Generalife Ticket (without Nasrid Palaces)
-
 The CHEAPEST option in the catalogue (€18) but it does NOT include the Nasrid Palaces — the main monument. Only makes sense if you've already seen them, they're sold out for your date, or you're on a tight budget.

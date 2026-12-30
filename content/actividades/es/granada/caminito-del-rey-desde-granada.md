@@ -126,6 +126,4 @@ fecha_actualizacion: '2026-05-16'
 privada: true
 ---
 
-# Caminito del Rey desde Granada — Excursión de un día
-
 La pasarela vertiginosa a 100 metros sobre el desfiladero de los Gaitanes. Incluye transporte privado desde Granada, entrada garantizada (suele agotarse semanas antes), guía oficial y almuerzo. Una de las excursiones outdoor más memorables del sur de España.

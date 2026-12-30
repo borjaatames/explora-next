@@ -114,6 +114,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-05-16'
 ---
 
-# Albaicín and Sacromonte — Guided Walking Tour at Sunset
-
 The most-reviewed tour in Granada (3,200 ratings, 4.9 / 5). 2-2.5 hours on foot through the two UNESCO neighbourhoods, with views of the Alhambra from the Mirador de San Nicolás at sunset.

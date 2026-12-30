@@ -117,6 +117,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-05-16'
 ---
 
-# Flamenco Show at La Alboreá (Central Granada)
-
 The most-reviewed flamenco in the catalogue (5,481 ratings). Tablao right in the centre, reserved seating and the option to add a glass of wine + Iberian platter to the base package. A safe bet for travellers with limited time or families.

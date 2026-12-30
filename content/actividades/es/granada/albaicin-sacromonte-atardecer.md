@@ -114,6 +114,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-05-16'
 ---
 
-# Albaicín y Sacromonte — Visita guiada a pie al atardecer
-
 El tour más reseñado de Granada (3.200 valoraciones, 4,9 / 5). 2-2,5 horas a pie por los dos barrios Patrimonio de la Humanidad, con vistas a la Alhambra desde el mirador de San Nicolás al sol poniente.

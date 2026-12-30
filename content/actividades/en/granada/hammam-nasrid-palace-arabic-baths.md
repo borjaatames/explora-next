@@ -117,6 +117,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-10-25'
 ---
 
-# Traditional Bath at Hammam Palacio Nazarí (with Optional Massage)
-
 90-minute session in a wheelchair-accessible traditional hammam. Steam baths, pools at different temperatures, Arab tea and an optional massage with essential oils. The most affordable option in the hammam catalogue.

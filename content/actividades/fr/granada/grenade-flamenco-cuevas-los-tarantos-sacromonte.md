@@ -122,6 +122,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-05-16'
 ---
 
-# Spectacle de flamenco aux Cuevas Los Tarantos (Sacromonte)
-
 La grotte la plus chargée d'histoire du Sacromonte. En activité depuis 1972, avec boisson incluse, une troupe fournie et 2 093 avis. Le choix sûr si vous n'avez jamais vu de flamenco dans une grotte gitane.

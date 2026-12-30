@@ -116,6 +116,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-05-16'
 ---
 
-# Spettacolo di flamenco tradizionale al Tablao Casa Ana
-
 Tablao intimo nel centro storico di Granada. Sipario, luci dinamiche e capienza ridotta. Accessibile in sedia a rotelle, è il più comodo e raccolto del centro insieme al Teatro Flamenco.

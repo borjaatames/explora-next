@@ -124,6 +124,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-10-25'
 ---
 
-# Flamenco Show with Dinner at Jardines de Zoraya (Albayzín)
-
 Dinner + flamenco package in the Albayzín. Andalusian menu with options for special diets before the show, all at the same tablao 2 minutes from the Mirador de San Nicolás.

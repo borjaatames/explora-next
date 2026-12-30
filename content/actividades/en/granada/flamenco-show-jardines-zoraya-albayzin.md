@@ -120,6 +120,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-10-25'
 ---
 
-# Flamenco Show in the Albayzín — Jardines de Zoraya
-
 Traditional tablao in the Albayzín, 2 minutes from the Mirador de San Nicolás. Two female dancers, singer and guitarist, with the option of an à la carte dinner beforehand on a terrace with Alhambra views.

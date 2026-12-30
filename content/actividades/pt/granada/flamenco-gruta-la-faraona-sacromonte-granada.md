@@ -118,6 +118,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-05-16'
 ---
 
-# Espetáculo de flamenco na Cueva La Faraona (Sacromonte)
-
 A gruta mais pequena do Sacromonte. Apenas 25 lugares, flamenco a metro e meio dos artistas, sem palco nem bebidas. O formato mais intimista do catálogo de Granada.

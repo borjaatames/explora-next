@@ -121,6 +121,4 @@ fecha: "2026-05-16"
 fecha_actualizacion: "2026-05-16"
 ---
 
-# Tour gourmet de tapas y vino por Granada
-
 Tour autoguiado por 5 restaurantes del centro de Granada. Tapa y bebida incluidas en cada parada, recibes los QR el día antes por WhatsApp. Formato más barato y autónomo del catálogo de tapas.

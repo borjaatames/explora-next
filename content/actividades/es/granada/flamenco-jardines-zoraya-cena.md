@@ -124,6 +124,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-10-25'
 ---
 
-# Espectáculo de flamenco con cena en Jardines de Zoraya (Albayzín)
-
 Pack cena + flamenco en el Albayzín. Menú andaluz con opciones para dietas especiales antes del espectáculo, todo en el mismo tablao a 2 minutos del mirador de San Nicolás.

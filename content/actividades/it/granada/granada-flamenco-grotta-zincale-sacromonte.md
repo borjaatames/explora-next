@@ -122,6 +122,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-05-16'
 ---
 
-# Flamenco a Granada: Cueva del Zincalé (Sacromonte)
-
 Grotta del Sacromonte gestita direttamente da artisti locali. Autentica zambra gitana in un'atmosfera intima in 50 minuti. L'opzione più "artigianale" del gruppo di grotte, a 5 minuti a piedi da Los Amayas.

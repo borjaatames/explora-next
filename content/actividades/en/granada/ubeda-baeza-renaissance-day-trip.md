@@ -115,6 +115,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-05-16'
 ---
 
-# Day Trip to Úbeda and Baeza from Granada
-
 Two UNESCO Andalusian Renaissance cities in a day. 7 hours with an official guide, skip-the-line access and free time in Baeza. The most complete cultural day trip outside Granada's Arab axis.

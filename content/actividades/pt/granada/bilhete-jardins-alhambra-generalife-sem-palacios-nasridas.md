@@ -116,6 +116,4 @@ guiasRelacionadas:
 - alhambra-como-visitar
 ---
 
-# Bilhete para os Jardins da Alhambra e o Generalife (sem Palácios Nasridas)
-
 A opção mais barata do catálogo (18 €), mas não inclui os Palácios Nasridas, o monumento principal. Só compensa se já os viu antes, se estiverem esgotados para a sua data ou se tiver um orçamento apertado.

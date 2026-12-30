@@ -123,6 +123,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-05-16'
 ---
 
-# Spettacolo di flamenco nella Cueva Los Amayas (Sacromonte)
-
 Un'ora di zambra gitana in una grotta del Sacromonte, senza palco, senza amplificazione e a tre metri dai ballerini. Il formato più vicino al flamenco tradizionale di Granada, nel quartiere in cui è nato.

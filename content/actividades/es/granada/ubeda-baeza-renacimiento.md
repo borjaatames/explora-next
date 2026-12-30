@@ -115,6 +115,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-05-16'
 ---
 
-# Excursión de un día a Úbeda y Baeza desde Granada
-
 Dos ciudades UNESCO del Renacimiento andaluz en un día. 7 horas con guía oficial, sin colas y tiempo libre en Baeza. La excursión cultural más completa fuera del eje árabe de Granada.

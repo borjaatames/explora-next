@@ -123,6 +123,4 @@ guiasRelacionadas:
 - flamenco-cave-sacromonte-which-to-choose
 ---
 
-# Flamenco in Granada — Cueva del Zincalé (Sacromonte)
-
 Sacromonte cave run directly by local artists. Authentic gypsy zambra with an intimate feel in 50 minutes. The most "artisanal" option in the cave group, 5 minutes' walk from Los Amayas.

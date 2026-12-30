@@ -117,6 +117,4 @@ guiasRelacionadas:
 - alhambra-quale-tour-scegliere
 ---
 
-# Biglietto per i Giardini dell'Alhambra e il Generalife (senza Palazzi Nasridi)
-
 L'opzione più economica del catalogo (18 €), ma non include i Palazzi Nasridi, il monumento principale. Conviene solo se li hai già visti, se sono esauriti per la tua data o se hai un budget ridotto.

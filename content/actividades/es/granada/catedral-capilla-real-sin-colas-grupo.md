@@ -115,6 +115,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-05-16'
 ---
 
-# Catedral y Capilla Real de Granada — Tour sin colas en grupo (2 horas)
-
 Versión rápida del tour cristiano de Granada: 2 horas, acceso preferente y guía en 4 idiomas. Pensada para visitantes con medio día disponible o que quieren combinar con la Alhambra el mismo día.

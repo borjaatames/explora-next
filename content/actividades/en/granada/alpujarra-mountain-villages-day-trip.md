@@ -116,6 +116,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-05-16'
 ---
 
-# Day Trip to the Villages of the Alpujarra from Granada
-
 A full day through the Poqueira Gorge (Pampaneira, Bubión, Capileira), the most photogenic white villages of the Granada Alpujarra. Hotel pickup and optional traditional Alpujarra lunch.

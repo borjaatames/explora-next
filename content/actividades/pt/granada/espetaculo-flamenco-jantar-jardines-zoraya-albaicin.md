@@ -124,6 +124,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-10-25'
 ---
 
-# Espetáculo de flamenco com jantar nos Jardines de Zoraya (Albaicín)
-
 Pack de jantar + flamenco no Albaicín. Menu andaluz com opções para dietas especiais antes do espetáculo, tudo no mesmo tablao, a 2 minutos do miradouro de San Nicolás.

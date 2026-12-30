@@ -119,6 +119,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-10-25'
 ---
 
-# Ronda from Granada — Day Trip
-
 Ronda, the city above the gorge. 7 hours with a guided tour of the historic centre, views of the Puente Nuevo and free time. Vehicle for a maximum of 8 passengers — less crowded experience.

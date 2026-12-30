@@ -116,6 +116,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-05-16'
 ---
 
-# Traditional Flamenco Show at Tablao Casa Ana
-
 Intimate tablao in Granada's historic centre. Curtain, dynamic lighting and small capacity. Wheelchair accessible, the most comfortable and close-up central option alongside Teatro Flamenco.

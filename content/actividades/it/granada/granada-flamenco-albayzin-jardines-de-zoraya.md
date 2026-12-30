@@ -120,6 +120,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-10-25'
 ---
 
-# Spettacolo di flamenco nell'Albayzín: Jardines de Zoraya
-
 Tablao tradizionale nell'Albayzín, a 2 minuti dal mirador de San Nicolás. Due ballerine, un cantante e un chitarrista, con opzione di cena à la carte prima dello spettacolo sulla terrazza con vista sull'Alhambra.

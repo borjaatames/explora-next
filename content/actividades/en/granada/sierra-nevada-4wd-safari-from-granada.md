@@ -119,6 +119,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-10-25'
 ---
 
-# Sierra Nevada 4WD Safari up to 2,500 m
-
 The best-rated nature day trip from Granada (4.9 / 5 · 1,718 reviews). 6-7 hours in a 4×4 up to a panoramic refuge, small group of max 8 and a drink included. Suitable for everyone, no fitness required.

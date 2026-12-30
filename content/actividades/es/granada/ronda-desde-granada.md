@@ -120,6 +120,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-10-25'
 ---
 
-# Ronda desde Granada — Excursión de un día
-
 Ronda, la ciudad sobre el acantilado del Tajo. 7 horas con tour guiado del centro histórico, vista al Puente Nuevo y tiempo libre. Vehículo de máximo 8 pasajeros — experiencia menos masificada.

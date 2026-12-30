@@ -118,6 +118,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-05-16'
 ---
 
-# Spectacle de flamenco « Sensaciones » au Teatro Flamenco Granada
-
 Une heure de flamenco dans une salle de théâtre avec fauteuils, présentation en 5 langues et boisson incluse avec les billets General et Premium. L'option la plus confortable et la plus accessible du catalogue, au cœur du Realejo.

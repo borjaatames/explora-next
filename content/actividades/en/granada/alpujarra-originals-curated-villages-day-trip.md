@@ -116,6 +116,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-05-16'
 ---
 
-# Villages of the Alpujarra from Granada — Originals by GetYourGuide Tour
-
 The premium version of the Alpujarra tour. 7 hours with a small group, run by Discovering Spain with the Originals by GetYourGuide distinction. Private tour option available.

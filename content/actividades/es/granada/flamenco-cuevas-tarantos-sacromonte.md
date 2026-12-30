@@ -124,6 +124,4 @@ guiasRelacionadas:
 - flamenco-cueva-sacromonte-cual-elegir
 ---
 
-# Espectáculo flamenco en Cuevas Los Tarantos (Sacromonte)
-
 La cueva con más historia del Sacromonte. Funcionando desde 1972, con bebida incluida, elenco amplio y 2.093 reseñas. La apuesta segura si nunca has visto flamenco en cueva gitana.

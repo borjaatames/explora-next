@@ -122,6 +122,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-05-16'
 ---
 
-# Espetáculo de flamenco nas Cuevas Los Tarantos (Sacromonte)
-
 A gruta com mais história do Sacromonte. Em funcionamento desde 1972, com bebida incluída, elenco amplo e 2.093 avaliações. A aposta segura se nunca viu flamenco numa gruta cigana.

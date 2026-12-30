@@ -126,6 +126,4 @@ fecha_actualizacion: '2026-05-16'
 privada: true
 ---
 
-# Caminito del Rey from Granada — Day Trip
-
 The vertiginous walkway 100 metres above the Gaitanes Gorge. Includes private transport from Granada, guaranteed entry (usually sold out weeks ahead), official guide and lunch. One of the most memorable outdoor day trips in southern Spain.

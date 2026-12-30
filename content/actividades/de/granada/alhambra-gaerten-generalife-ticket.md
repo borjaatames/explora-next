@@ -115,6 +115,4 @@ guiasRelacionadas:
 - alhambra-welche-tour-waehlen
 ---
 
-# Ticket für die Gärten der Alhambra und den Generalife (ohne Nasridenpaläste)
-
 Die GÜNSTIGSTE Option im Katalog (18 €), aber die Nasridenpaläste, das Hauptmonument, sind NICHT inklusive. Lohnt sich nur, wenn du sie schon gesehen hast, sie an deinem Datum ausverkauft sind oder dein Budget knapp ist.

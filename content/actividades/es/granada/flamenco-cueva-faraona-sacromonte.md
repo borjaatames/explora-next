@@ -120,6 +120,4 @@ guiasRelacionadas:
 - flamenco-cueva-sacromonte-cual-elegir
 ---
 
-# Espectáculo flamenco en la Cueva La Faraona (Sacromonte)
-
 La cueva más pequeña del Sacromonte. Solo 25 plazas, flamenco a metro y medio de los artistas, sin escenario ni bebidas. El formato más íntimo del catálogo de Granada.

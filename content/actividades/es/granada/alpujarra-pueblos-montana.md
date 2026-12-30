@@ -116,6 +116,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-05-16'
 ---
 
-# Excursión a los pueblos de la Alpujarra desde Granada
-
 Día completo por el Barranco de Poqueira (Pampaneira, Bubión, Capileira), los pueblos blancos más fotogénicos de la Alpujarra granadina. Recogida en hotel y opción de almuerzo tradicional alpujarreño.

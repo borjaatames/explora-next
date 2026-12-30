@@ -118,6 +118,4 @@ fecha: '2026-05-16'
 fecha_actualizacion: '2026-10-25'
 ---
 
-# Hammam Al Ándalus de Granada con masaje
-
 El hammam más reseñado de Granada (1.906 valoraciones, 4,8 / 5). 90 minutos a los pies de la Alhambra, grupo máx 6 personas, masaje incluido y té de menta ilimitado. La gama alta del catálogo de baños árabes.
