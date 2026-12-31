@@ -7,6 +7,8 @@ import {
   MIN_PRIVADAS_CIUDAD,
   obtenerCiudadesConPrivadas,
   obtenerPrivadasDeCiudad,
+  tienePaginaChofer,
+  urlChoferDeCiudad,
   urlPrivadasDeCiudad,
 } from "@/lib/privados";
 import { hreflangAlternates, urlActividadesDeCiudad } from "@/lib/i18n/utils";
@@ -54,6 +56,7 @@ export default async function PrivadasCiudadPage({ params }: Props) {
   if (!ciudad) notFound();
   const actividades = obtenerPrivadasDeCiudad("es", params.ciudad);
   if (actividades.length < MIN_PRIVADAS_CIUDAD) notFound();
+  const urlChofer = tienePaginaChofer("es", params.ciudad) ? urlChoferDeCiudad("es", params.ciudad) : null;
 
   return (
     <PaginaPrivados
@@ -68,6 +71,7 @@ export default async function PrivadasCiudadPage({ params }: Props) {
       ]}
       grupos={[{ actividades }]}
       faq={faqPrivadas("es", actividades, ciudad.nombre)}
+      enlaceRelacionado={urlChofer ? { texto: `Chófer privado en ${ciudad.nombre}: solo las excursiones en coche con conductor`, href: urlChofer } : undefined}
     />
   );
 }

@@ -7,6 +7,8 @@ import {
   MIN_PRIVADAS_CIUDAD,
   obtenerCiudadesConPrivadas,
   obtenerPrivadasDeCiudad,
+  tienePaginaChofer,
+  urlChoferDeCiudad,
   urlPrivadasDeCiudad,
 } from "@/lib/privados";
 import { IDIOMAS_ACTIVOS } from "@/lib/i18n/config";
@@ -68,6 +70,8 @@ export default async function PrivateToursCityPage({ params }: Props) {
   const actividades = obtenerPrivadasDeCiudad(lang, params.ciudad);
   if (actividades.length < MIN_PRIVADAS_CIUDAD) notFound();
   const t = TEXTOS_PRIVADOS[lang];
+  // La página de chófer solo existe en inglés fuera del español.
+  const urlChofer = lang === "en" && tienePaginaChofer(lang, params.ciudad) ? urlChoferDeCiudad(lang, params.ciudad) : null;
 
   return (
     <PaginaPrivados
@@ -82,6 +86,7 @@ export default async function PrivateToursCityPage({ params }: Props) {
       ]}
       grupos={[{ actividades }]}
       faq={faqPrivadas(lang, actividades, ciudad.nombre)}
+      enlaceRelacionado={urlChofer ? { texto: `Private driver in ${ciudad.nombre}: only the tours by car with a driver`, href: urlChofer } : undefined}
     />
   );
 }
