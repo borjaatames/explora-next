@@ -283,7 +283,7 @@ export function faqPrivadas(
  * Solo en las ciudades de esta lista (hay demanda medida en Semrush, dic 2026)
  * y solo en español e inglés.
  */
-export const CIUDADES_CHOFER: ReadonlyArray<string> = ["barcelona"];
+export const CIUDADES_CHOFER: ReadonlyArray<string> = ["barcelona", "madrid"];
 export const IDIOMAS_CHOFER = ["es", "en"] as const;
 export type IdiomaChofer = (typeof IDIOMAS_CHOFER)[number];
 
