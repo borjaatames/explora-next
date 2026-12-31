@@ -4,7 +4,7 @@ descripcion: "The Patios of Córdoba: May festival dates and hours, the best qua
 categoria: "cordoba"
 slug: "cordoba-patios"
 fecha: "2026-08-30"
-fecha_actualizacion: "2026-10-20"
+fecha_actualizacion: "2026-12-31"
 autor: Borja
 publicada: true
 destacada: false
@@ -47,7 +47,7 @@ The key: come in May and you'll see Córdoba at its most beautiful (and its busi
 
 ## The Patio Festival (May)
 
-For about **two weeks in May**, dozens of houses in the historic quarters open their patios and compete in a contest. In 2026 it ran from **4 to 17 May**, with **53 competing patios** grouped into five routes, plus others open outside the contest (the Viana Palace among them). Entry is **free**; you walk from patio to patio.
+For about **two weeks in May**, dozens of houses in the historic quarters open their patios and compete in a contest. In 2026 it ran from **4 to 17 May**, with **53 competing patios** grouped into five routes, plus others open outside the contest (the Viana Palace among them). In 2027 it is expected to run from **Monday 3 to Sunday 16 May**, pending confirmation by the city council. Entry is **free**; you walk from patio to patio.
 
 - **Hours:** 11:00–14:00 and 18:00–22:00, every day of the festival. Everything closes between 14:00 and 18:00, so use that gap for lunch and a rest.
 - **Donations:** there's a box at the entrance of most patios. €1–2 per house is usual, and it helps pay for the plants.

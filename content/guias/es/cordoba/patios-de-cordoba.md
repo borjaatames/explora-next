@@ -5,7 +5,7 @@ respuestaCorta: 'La **Fiesta de los Patios** dura dos semanas a principios de ma
 categoria: "cordoba"
 slug: "patios-de-cordoba"
 fecha: "2026-08-30"
-fecha_actualizacion: "2026-10-20"
+fecha_actualizacion: "2026-12-31"
 autor: Borja
 publicada: true
 destacada: false
@@ -45,7 +45,7 @@ La clave: si vienes en mayo, vas a vivir la Córdoba más bonita del año (pero 
 
 ## La Fiesta de los Patios (mayo)
 
-Durante unas **dos semanas de mayo**, decenas de casas de los barrios históricos abren sus patios y compiten en un concurso. En 2026 fue del **4 al 17 de mayo**, con **53 patios** a concurso repartidos en cinco rutas. La entrada es **gratuita**; se hace una ruta a pie de patio en patio. Coincide con las **Cruces de Mayo** (principios de mes) y precede a la **Feria** (finales): el mes grande de Córdoba.
+Durante unas **dos semanas de mayo**, decenas de casas de los barrios históricos abren sus patios y compiten en un concurso. En 2026 fue del **4 al 17 de mayo**, con **53 patios** a concurso repartidos en cinco rutas. En 2027 está prevista del **lunes 3 al domingo 16 de mayo**, pendiente de confirmación municipal. La entrada es **gratuita**; se hace una ruta a pie de patio en patio. Coincide con las **Cruces de Mayo** (principios de mes) y precede a la **Feria** (finales): el mes grande de Córdoba.
 
 > **⭐ Tip:** durante el festival, ve a los patios **a primera hora de la mañana o al caer la tarde**. Al mediodía hay colas y calor. San Basilio es el barrio con más patios juntos: empieza por ahí.
 
