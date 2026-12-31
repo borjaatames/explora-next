@@ -16,13 +16,15 @@ export type ProveedorActividad =
   | "civitatis"
   | "getyourguide"
   | "viator"
-  | "bokun";
+  | "bokun"
+  | "whatsapp";
 
 export const PROVEEDORES_ACTIVOS: ProveedorActividad[] = [
   "civitatis",
   "getyourguide",
   "viator",
   "bokun",
+  "whatsapp",
 ];
 
 type ConfigProveedor = {
@@ -53,6 +55,13 @@ const CONFIG: Record<ProveedorActividad, ConfigProveedor> = {
   bokun: {
     nombre: "Bokun",
     activo: Boolean(process.env.NEXT_PUBLIC_BOKUN_CHANNEL_UUID),
+  },
+  // Reserva bajo petición por WhatsApp: proveedores con los que trabajamos
+  // fuera de Bókun. `urlReserva` es un enlace wa.me con el mensaje ya escrito;
+  // confirmamos plaza con el proveedor y cobramos con enlace de pago.
+  whatsapp: {
+    nombre: "WhatsApp",
+    activo: true,
   },
 };
 

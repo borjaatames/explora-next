@@ -30,6 +30,8 @@ export function construirUrlViatorFicha(
   gclid?: string,
 ): string {
   const url = new URL(viatorUrl);
+  // Reserva por WhatsApp: el enlace wa.me no lleva parámetros de afiliado.
+  if (url.hostname === 'wa.me') return viatorUrl;
   url.searchParams.set('pid', PARTNER_ID);
   url.searchParams.set('mcid', MCID);
   url.searchParams.set('medium', 'link');
