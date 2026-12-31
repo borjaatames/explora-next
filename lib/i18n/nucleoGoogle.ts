@@ -1025,6 +1025,12 @@ export const NUCLEO_GOOGLE: ReadonlySet<string> = new Set<string>([
   "/en/guides/pamplona/san-fermin-2027-dates-bull-run-how-to-watch",
   "/en/guides/pamplona/what-to-see-in-pamplona-in-one-day",
   "/en/guides/pamplona/day-trips-from-pamplona",
+  "/ciudades/pamplona/actividades/navarra-medieval-privado-javier-leyre-ujue-desde-pamplona",
+  "/ciudades/pamplona/actividades/rioja-tour-privado-2-o-3-bodegas-desde-pamplona",
+  "/ciudades/san-sebastian/actividades/pamplona-tour-privado-desde-san-sebastian-encierro-almuerzo",
+  "/en/cities/pamplona/activities/private-medieval-navarre-javier-leyre-ujue-from-pamplona",
+  "/en/cities/pamplona/activities/private-rioja-wine-tour-2-or-3-wineries-from-pamplona",
+  "/en/cities/san-sebastian/activities/private-pamplona-day-trip-from-san-sebastian-bull-run-lunch",
 ]);
 
 export function enNucleoGoogle(ruta: string): boolean {
