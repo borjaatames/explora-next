@@ -87,6 +87,8 @@ Horario de invierno (de noviembre a marzo). En verano todo abre más tarde por l
 
 Con una escala de 6-8 horas, haz la ruta hasta el Picasso y vuelve por el Muelle Uno, que está de camino a la terminal. Con 4 horas, quédate en Alcazaba, Teatro y Catedral. Los tiempos desde cada terminal están en [qué hacer en Málaga desde el puerto](/guias/malaga/puerto-malaga-cruceros-que-hacer).
 
+Con poco tiempo y sin ganas de andar, la alternativa es un [tour privado en coche con conductor](/ciudades/malaga/actividades/malaga-tour-privado-coche-personalizable), con la ruta a tu medida.
+
 ## Dónde comer
 
 - **Mercado de Atarazanas:** puestos de fritura, boquerones y aceitunas aliñadas. Abre por la mañana (hasta las 15:00, aprox.) y **cierra los domingos**: si vas en domingo, cambia el plan.

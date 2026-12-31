@@ -92,6 +92,8 @@ A hora y cuarto, el **Peñón de Gibraltar** (territorio británico) ofrece la s
 - **Gibraltar:** DNI basta para españoles y europeos; el resto, pasaporte. Deja el coche en La Línea (aparcamientos de 10-20 € el día) y cruza andando: la frontera en coche son colas de una hora. Se paga en libras, y aceptan euros, aunque con un cambio desfavorable; mejor paga con tarjeta. El teleférico a la Roca cuesta unas 20 £ ida y vuelta y la reserva natural, otras 20 £.
 - **Mijas:** evita los «burro-taxis»; son un reclamo turístico sin garantías de bienestar animal. El pueblo se ve andando en una hora.
 
+Si prefieres ir solo con tu grupo y con recogida en el alojamiento, estas mismas escapadas se hacen en privado con conductor: [Nerja y Frigiliana](/ciudades/malaga/actividades/nerja-frigiliana-excursion-privada-coche-conductor-desde-malaga), [Antequera y El Torcal](/ciudades/malaga/actividades/antequera-torcal-excursion-privada-desde-malaga), [Ronda y el campo andaluz](/ciudades/malaga/actividades/ronda-campo-andaluz-excursion-privada-desde-malaga), [Marbella y Puerto Banús](/ciudades/malaga/actividades/marbella-puerto-banus-excursion-privada-desde-malaga) y [Gibraltar](/ciudades/malaga/actividades/gibraltar-penon-excursion-privada-entradas-desde-malaga). Todas están en [excursiones privadas desde Málaga](/ciudades/malaga/excursiones-privadas).
+
 ## Lo que NO recomendamos
 
 1. **Intentar dos escapadas lejanas el mismo día.** Ronda o Gibraltar ya son jornada completa.

@@ -107,3 +107,5 @@ Las procesiones empiezan por la tarde, así que las mañanas quedan libres. La A
 [actividad: alcazaba-teatro-romano-malaga-visita-guiada]
 
 Para organizar el resto, mira [qué ver en Málaga en un día](/guias/malaga/que-ver-en-malaga-en-un-dia) y [dónde comer en Málaga](/guias/malaga/comer-en-malaga).
+
+Otra forma de ocupar el día es salir de la ciudad en una excursión privada con conductor, a [Antequera y El Torcal](/ciudades/malaga/actividades/antequera-torcal-excursion-privada-desde-malaga) o a [Nerja y Frigiliana](/ciudades/malaga/actividades/nerja-frigiliana-excursion-privada-coche-conductor-desde-malaga).

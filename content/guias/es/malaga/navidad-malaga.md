@@ -88,6 +88,8 @@ Para no tener que elegir bar, el **tour de vino y tapas** recorre cuatro locales
 
 [actividad: tour-privado-tapas-malaga-atarazanas]
 
+Si prefieres recorrer la ciudad de noche sentado, hay un [tour privado en coche con conductor](/ciudades/malaga/actividades/malaga-de-noche-tour-privado-coche).
+
 ## Con niños
 
 - **«Navidad en el Jardín de Oz»**, en el Jardín Botánico-Histórico La Concepción, a las afueras: un recorrido de luz y música inspirado en *El mago de Oz*, del 27 de noviembre al 6 de enero. Las entradas se venden en lucesdelaconcepcion.es.

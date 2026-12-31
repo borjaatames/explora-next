@@ -89,6 +89,8 @@ These are winter times (November to March). In summer sunset comes around 21:30:
 
 Málaga is one of the easiest cruise ports in Spain: the centre is walkable from the ship. With 6 to 8 hours, follow the route up to the Picasso and walk back along Muelle Uno. With 4, stick to the Alcazaba, the Roman Theatre and the Cathedral. Terminal distances and shuttle prices are in our [Málaga cruise port guide](/en/guides/malaga/malaga-cruise-port-guide).
 
+With little time and no wish to walk, the alternative is a [private car tour with a driver](/en/cities/malaga/activities/malaga-private-customizable-car-tour), with the route tailored to you.
+
 ## Where to eat
 
 - **Atarazanas market:** fried fish, anchovies and marinated olives at the stalls. Mornings only (until about 15:00) and **closed on Sundays**.

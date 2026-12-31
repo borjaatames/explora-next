@@ -91,6 +91,8 @@ Sin entrada no se puede pasar el control de acceso. Lo que sí puedes hacer:
 - **Ir a la zona de los embalses** de Ardales y El Chorro, con el agua turquesa que se ve en todas las fotos, y comer en El Chorro o Álora.
 - **Cambiar de excursión.** Desde Málaga, **El Torcal de Antequera** es el otro gran paisaje de roca de la provincia, y se combina con los dólmenes de Antequera, Patrimonio Mundial. **Ronda**, con su Puente Nuevo sobre el tajo, es la alternativa si lo que te atraía era el vértigo del desfiladero.
 
+Otra opción para ese día es El Torcal, con una [excursión privada a Antequera y El Torcal desde Málaga](/ciudades/malaga/actividades/antequera-torcal-excursion-privada-desde-malaga).
+
 [actividad: antequera-dolmenes-torcal-excursion-desde-malaga]
 
 ## Errores que hay que evitar

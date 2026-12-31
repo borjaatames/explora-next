@@ -92,6 +92,8 @@ If you don't want to pick bars yourself, the **wine and tapas tour** covers four
 
 [actividad: tour-privado-tapas-malaga-atarazanas]
 
+If you would rather see the city at night sitting down, there is a [private car tour with a driver](/en/cities/malaga/activities/malaga-by-night-private-car-tour).
+
 ## With kids
 
 - **Navidad en el Jardín de Oz** at La Concepción Botanical Garden, on the edge of town: a light-and-music trail inspired by *The Wizard of Oz*, from 27 November to 6 January. Tickets are sold on lucesdelaconcepcion.es.

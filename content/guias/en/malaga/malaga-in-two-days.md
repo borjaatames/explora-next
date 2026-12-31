@@ -91,6 +91,8 @@ imagen_alt: "View of Málaga from the Alcazaba"
 
 **19:30 — Muelle Uno and La Malagueta.** Walk the redeveloped port to **La Malagueta beach**, 10 minutes from the centre, for a sardine **espeto** at a beach bar at sunset.
 
+If you want someone to explain it to you, there is a [private 2 or 3-hour tour with a local guide](/en/cities/malaga/activities/essential-malaga-private-tour); and at night you can also see the city [by car with a driver](/en/cities/malaga/activities/malaga-by-night-private-car-tour).
+
 ## Day 2: Caminito del Rey or the coast
 
 **9:00 — Caminito del Rey.** The **Caminito del Rey**, an hour away by local train or car, is a walkway pinned to the vertical walls of the Gaitanes gorge. The route is linear, about 8 km, **3–4 hours with the shuttle bus**, and it **sells out weeks ahead**: there's no entry without a booking. Book it before your accommodation. Walk it 10:30–13:30, lunch in El Chorro or Álora at 14:30 and be back in Málaga by 17:00 for the beach. Details in [how to visit the Caminito del Rey](/en/guides/malaga/caminito-del-rey-how-to-visit).

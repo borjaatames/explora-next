@@ -96,6 +96,8 @@ An hour and a quarter away, the **Rock of Gibraltar** (British territory) offers
 - **Gibraltar:** EU citizens can cross with a national ID card; everyone else needs a passport. Leave the car in La Línea (car parks €10–20 a day) and walk across: queues by car at the border can take an hour. Gibraltar uses pounds; euros are accepted at a poor rate, so pay by card. The cable car and the Upper Rock nature reserve are paid separately, about £20 each.
 - **Mijas:** skip the donkey taxis; they're a tourist gimmick with no animal-welfare guarantees. The village takes about an hour on foot.
 
+If you would rather go with just your group and be picked up at your accommodation, these same day trips can be done privately with a driver: [Nerja and Frigiliana](/en/cities/malaga/activities/nerja-frigiliana-private-car-tour-from-malaga), [Antequera and El Torcal](/en/cities/malaga/activities/antequera-el-torcal-private-day-trip-from-malaga), [Ronda and the Andalusian countryside](/en/cities/malaga/activities/ronda-countryside-private-tour-from-malaga), [Marbella and Puerto Banús](/en/cities/malaga/activities/marbella-puerto-banus-private-tour-from-malaga) and [Gibraltar](/en/cities/malaga/activities/gibraltar-rock-private-tour-tickets-from-malaga). They are all on [private tours from Málaga](/en/cities/malaga/private-tours).
+
 ## Getting around
 
 For **Nerja, Marbella, Antequera or Ronda** there are comfortable direct buses; for the inland **white villages** and El Torcal, a **car** gives much more freedom.

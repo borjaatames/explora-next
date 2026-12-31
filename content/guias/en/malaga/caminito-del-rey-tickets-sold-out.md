@@ -91,6 +91,8 @@ Without a ticket you can't get past the entry control. What you can do:
 - **Visit the reservoirs** around Ardales and El Chorro, with the turquoise water you see in every photo, and have lunch in El Chorro or Álora.
 - **Switch excursions.** From Málaga, **El Torcal de Antequera** is the province's other great rock landscape, and it pairs with the Antequera dolmens, a World Heritage Site. **Ronda**, with its Puente Nuevo over the gorge, is the alternative if the drop was what drew you to the Caminito.
 
+Another option for that day is El Torcal, on a [private day trip to Antequera and El Torcal from Málaga](/en/cities/malaga/activities/antequera-el-torcal-private-day-trip-from-malaga).
+
 [actividad: antequera-dolmenes-torcal-excursion-desde-malaga]
 
 ## Mistakes to avoid

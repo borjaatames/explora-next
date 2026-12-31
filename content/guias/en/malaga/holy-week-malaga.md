@@ -107,3 +107,5 @@ The processions start in the afternoon, so the mornings are free. The Alcazaba a
 [actividad: alcazaba-teatro-romano-malaga-visita-guiada]
 
 To plan the rest, see [what to see in Málaga in one day](/en/guides/malaga/malaga-in-one-day) and [where to eat in Málaga](/en/guides/malaga/eating-in-malaga).
+
+Another way to fill the day is to leave the city on a private trip with a driver, to [Antequera and El Torcal](/en/cities/malaga/activities/antequera-el-torcal-private-day-trip-from-malaga) or to [Nerja and Frigiliana](/en/cities/malaga/activities/nerja-frigiliana-private-car-tour-from-malaga).

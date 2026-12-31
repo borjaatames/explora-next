@@ -78,6 +78,8 @@ El **AVE** llega desde Madrid en 2 h 20, desde Córdoba en 1 h y desde Sevilla e
 - **Museo Picasso**, más de 200 obras en el palacio de Buenavista, y a cinco minutos la **Casa Natal** en la Merced. Si quieres más museo: Pompidou (el Cubo), Carmen Thyssen, Colección del Ruso.
 - **Muelle Uno y la Malagueta:** el puerto reconvertido y un espeto de sardinas en un chiringuito al atardecer, el plan más malagueño que existe.
 
+Si quieres que alguien te lo cuente, hay un [tour privado de 2 o 3 horas con guía local](/ciudades/malaga/actividades/malaga-esencial-tour-privado); y de noche la ciudad se recorre también [en coche con conductor](/ciudades/malaga/actividades/malaga-de-noche-tour-privado-coche).
+
 ## Día 2: Caminito del Rey o costa
 
 El **Caminito del Rey**, a una hora en Cercanías o coche, es una pasarela colgada en las paredes del desfiladero de los Gaitanes: unos 8 km lineales, 3-4 horas con la lanzadera, y **se agota con semanas de antelación**; sin reserva no se entra. Salida a las 9:00, recorrido de 10:30 a 13:30, comida en El Chorro o Álora y tarde de playa en Málaga. Lo contamos en [cómo visitar el Caminito](/guias/malaga/caminito-del-rey-como-visitar).
