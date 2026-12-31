@@ -31,7 +31,11 @@ import type { Idioma } from "@/lib/i18n/types";
 import { rutaIndexable } from "@/lib/i18n/indexacion";
 import { obtenerTodasLasAtracciones, urlAtraccionEnIdioma } from "@/lib/atracciones";
 import {
+  CIUDADES_CHOFER,
+  IDIOMAS_CHOFER,
   obtenerCiudadesConPrivadas,
+  tienePaginaChofer,
+  urlChoferDeCiudad,
   urlHubPrivados,
   urlPrivadasDeCiudad,
 } from "@/lib/privados";
@@ -309,6 +313,21 @@ export function sitemapCompleto(): MetadataRoute.Sitemap {
         changeFrequency: "weekly",
         priority: 0.8,
         alternates: alternatesPara((l) => privadasSiExiste(l, ciudad)),
+      });
+    }
+  }
+
+  // ─── Chófer privado: página por ciudad (ES y EN) ─────────────────────────
+  for (const lang of IDIOMAS_CHOFER) {
+    for (const ciudad of CIUDADES_CHOFER) {
+      const ruta = tienePaginaChofer(lang, ciudad) ? urlChoferDeCiudad(lang, ciudad) : null;
+      if (!ruta) continue;
+      entries.push({
+        url: `${SITE_URL}${ruta}`,
+        lastModified: fechaActividades(lang, ciudad),
+        changeFrequency: "weekly",
+        priority: 0.8,
+        alternates: alternatesPara((l) => (tienePaginaChofer(l, ciudad) ? urlChoferDeCiudad(l, ciudad) : null)),
       });
     }
   }

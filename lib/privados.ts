@@ -23,7 +23,7 @@ export function esIdiomaPrivados(idioma: string): idioma is IdiomaPrivados {
   return (IDIOMAS_PRIVADOS as readonly string[]).includes(idioma);
 }
 
-export { urlHubPrivados, urlPrivadasDeCiudad } from "@/lib/privadosUrls";
+export { urlChoferDeCiudad, urlHubPrivados, urlPrivadasDeCiudad } from "@/lib/privadosUrls";
 
 const RE_VARIOS_DIAS = /\d+\s*(días|dias|days)\b/i;
 
@@ -276,6 +276,82 @@ export function faqPrivadas(
         },
       ];
   }
+}
+
+/**
+ * Páginas «chófer privado en {ciudad}»: las privadas con coche y conductor.
+ * Solo en las ciudades de esta lista (hay demanda medida en Semrush, dic 2026)
+ * y solo en español e inglés.
+ */
+export const CIUDADES_CHOFER: ReadonlyArray<string> = ["barcelona"];
+export const IDIOMAS_CHOFER = ["es", "en"] as const;
+export type IdiomaChofer = (typeof IDIOMAS_CHOFER)[number];
+
+export function obtenerConChoferDeCiudad(idioma: Idioma, ciudad: string): ActividadListItem[] {
+  return obtenerPrivadasDeCiudad(idioma, ciudad).filter((a) => RE_CON_CONDUCTOR.test(a.titulo));
+}
+
+export function tienePaginaChofer(idioma: Idioma, ciudad: string): boolean {
+  return (
+    (IDIOMAS_CHOFER as readonly string[]).includes(idioma) &&
+    CIUDADES_CHOFER.includes(ciudad) &&
+    obtenerConChoferDeCiudad(idioma, ciudad).length >= MIN_PRIVADAS_CIUDAD
+  );
+}
+
+/** Preguntas de la página de chófer: las cifras salen de las fichas listadas. */
+export function faqChofer(
+  idioma: IdiomaChofer,
+  actividades: ActividadListItem[],
+  nombreCiudad: string
+): PreguntaFrecuente[] {
+  const formato = new Intl.NumberFormat(LOCALE_PRECIO[idioma], {
+    style: "currency",
+    currency: "EUR",
+    maximumFractionDigits: 0,
+  });
+  const precios = actividades.map((a) => precioComparable(a).porPersona).filter((p) => p > 0);
+  const desde = precios.length ? formato.format(Math.round(Math.min(...precios))) : "";
+  const totalesDos = actividades
+    .filter((a) => a.precioPorGrupo)
+    .map((a) => a.preciosGrupo?.find((p) => p.personas === 2)?.total ?? 0)
+    .filter((t) => t > 0);
+  const totalDos = totalesDos.length ? formato.format(Math.round(Math.min(...totalesDos))) : "";
+  // Cancelación y forma de reserva: las mismas respuestas que en la página de privadas.
+  const comunes = faqPrivadas(idioma, actividades, nombreCiudad).slice(-2);
+
+  if (idioma === "es") {
+    return [
+      {
+        pregunta: `¿Qué incluye un chófer privado en ${nombreCiudad}?`,
+        respuesta: `Un coche con conductor solo para tu grupo durante toda la excursión. Lo que entra en cada una (recogida en el alojamiento, entradas, guía) está detallado en su ficha, porque cambia de una a otra.`,
+      },
+      {
+        pregunta: `¿Cuánto cuesta un coche con chófer en ${nombreCiudad}?`,
+        respuesta: `Depende de la ruta y de cuántos seáis: el precio es por vehículo y se reparte entre el grupo.${desde ? ` En las ${actividades.length} excursiones de esta página sale desde ${desde} por persona yendo cuatro` : ""}${totalDos ? `, y la más económica para dos personas cuesta ${totalDos} en total` : ""}${desde ? "." : ""} El precio exacto para tu fecha aparece en el calendario de cada ficha.`,
+      },
+      {
+        pregunta: "¿Puedo contratar el chófer por horas o solo para un traslado?",
+        respuesta: "Lo que se reserva aquí son excursiones con ruta y duración definidas. Si necesitas un servicio por horas o un traslado suelto, escríbenos por WhatsApp con la fecha y el número de personas y te decimos si podemos organizarlo.",
+      },
+      ...comunes,
+    ];
+  }
+  return [
+    {
+      pregunta: `What does a private driver in ${nombreCiudad} include?`,
+      respuesta: `A car with a driver for your group alone for the whole tour. What each one covers (pickup from your accommodation, tickets, a guide) is listed on its page, because it varies from tour to tour.`,
+    },
+    {
+      pregunta: `How much does a car with a driver cost in ${nombreCiudad}?`,
+      respuesta: `It depends on the route and on how many you are: the price is per vehicle and is shared by the group.${desde ? ` For the ${actividades.length} tours on this page it starts at ${desde} per person for a group of four` : ""}${totalDos ? `, and the cheapest one for two people costs ${totalDos} in total` : ""}${desde ? "." : ""} The exact price for your date is shown in the calendar on each tour page.`,
+    },
+    {
+      pregunta: "Can I hire the driver by the hour or just for a transfer?",
+      respuesta: "What you book here are tours with a set route and duration. If you need a driver by the hour or a single transfer, message us on WhatsApp with the date and the number of people and we will tell you whether we can arrange it.",
+    },
+    ...comunes,
+  ];
 }
 
 const LOCALE_PRECIO: Record<Idioma, string> = {

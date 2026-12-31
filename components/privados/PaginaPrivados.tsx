@@ -26,6 +26,8 @@ type Props = {
   faq: PreguntaFrecuente[];
   /** Máximo de tarjetas por grupo (hub); sin límite en la página de ciudad. */
   maxPorGrupo?: number;
+  /** Enlace a una página hermana, bajo las tarjetas (p. ej. de chófer a todas las privadas). */
+  enlaceRelacionado?: { texto: string; href: string };
 };
 
 type TextosPagina = {
@@ -74,7 +76,7 @@ const TEXTOS: Record<Idioma, TextosPagina> = {
   },
 };
 
-export default function PaginaPrivados({ idioma, titulo, intro, migas, grupos, faq, maxPorGrupo }: Props) {
+export default function PaginaPrivados({ idioma, titulo, intro, migas, grupos, faq, maxPorGrupo, enlaceRelacionado }: Props) {
   const t = TEXTOS[idioma];
   const todas = grupos.flatMap((g) => g.actividades);
 
@@ -160,6 +162,17 @@ export default function PaginaPrivados({ idioma, titulo, intro, migas, grupos, f
           </section>
         );
       })}
+
+      {enlaceRelacionado ? (
+        <div className="max-w-6xl mx-auto px-4 pb-10">
+          <Link
+            href={enlaceRelacionado.href}
+            className="inline-flex items-center font-semibold text-anil-600 hover:text-anil-700 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-anil-500 focus-visible:ring-offset-2"
+          >
+            {enlaceRelacionado.texto} →
+          </Link>
+        </div>
+      ) : null}
 
       <section className="border-t border-piedra-200">
         <div className="max-w-3xl mx-auto px-4 py-12 md:py-16">

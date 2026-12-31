@@ -9,3 +9,10 @@ export function urlPrivadasDeCiudad(idioma: Idioma, ciudad: string): string {
 export function urlHubPrivados(idioma: Idioma): string {
   return idioma === "es" ? "/excursiones-privadas" : `/${idioma}/private-tours`;
 }
+
+/** Página «chófer privado» de una ciudad: solo existe en español e inglés. */
+export function urlChoferDeCiudad(idioma: Idioma, ciudad: string): string | null {
+  if (idioma === "es") return `/ciudades/${ciudad}/chofer-privado`;
+  if (idioma === "en") return `/en/cities/${ciudad}/private-driver`;
+  return null;
+}
