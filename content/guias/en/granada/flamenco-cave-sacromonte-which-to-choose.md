@@ -37,6 +37,15 @@ actividades:
   - flamenco-cueva-amayas-sacromonte
   - flamenco-cueva-faraona-sacromonte
   - flamenco-cuevas-tarantos-sacromonte
+faq:
+- pregunta: "How much does a flamenco show in a Sacromonte cave cost?"
+  respuesta: "Between €20 and €28 depending on the cave, for about an hour of zambra. Los Tarantos and Los Amayas include a drink in the price."
+- pregunta: "What is the difference between a zambra and a flamenco tablao?"
+  respuesta: "The zambra is the Gypsy flamenco of the Sacromonte caves: less stage and more group dancing, clapping and shouts of encouragement, with the audience on benches one or two metres from the performers. If you want armchairs, air conditioning and microphones, this is not that format."
+- pregunta: "How do you get to Sacromonte at night?"
+  respuesta: "By taxi, 10-15 minutes from Plaza Nueva, or on the C34 minibus. None of the four tickets includes transport or hotel pickup, and there is nowhere to park in the neighbourhood."
+- pregunta: "How far ahead should you book?"
+  respuesta: "At least two or three days. All four caves offer free cancellation up to 24 hours before, so booking early does not tie you down."
 ---
 
 If you've searched "flamenco Sacromonte Granada" you'll have found four different caves offering, on paper, the same thing: gypsy zambra, about an hour of singing and dancing, inside a cave carved into the Sacromonte hillside. The prices are similar (between €20 and €28), the photos look alike and so do the descriptions on most travel search sites. The real difference is in the details, and this guide exists so you don't have to open all four listings and compare them yourself.

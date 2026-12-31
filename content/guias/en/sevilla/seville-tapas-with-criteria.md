@@ -28,6 +28,15 @@ reservasArriba: true
 respuestaCorta: 'Skip the bars around the Cathedral and eat in three areas: **Arenal** (Bodeguita Casablanca, Arenal Ventura, Antonio Romero), **Triana** (Casa Diego, Trianilla, Blanca Paloma) and the centre (Casa Morales, Manolo Cateca). Tapas cost **€2.50–4** and a five-tapa dinner with three drinks runs €18–25 per person. Go at **1:30–3:30 PM or 8:30–11 PM** and order in rounds.'
 actividades:
   - sevilla-tapas-tour-triana-cruzando-rio
+faq:
+- pregunta: "How much does it cost to eat tapas in Seville?"
+  respuesta: "A tapa costs between €2.50 and €4. A dinner of five tapas and three drinks comes to €18-25 per person."
+- pregunta: "What time do people eat tapas in Seville?"
+  respuesta: "From 13:30 to 15:30 and from 20:30 to 23:00. Outside those hours the kitchen is not in full swing and what you get is snacks."
+- pregunta: "Which areas of Seville are best for tapas?"
+  respuesta: "El Arenal, Triana and the Centre around La Alfalfa. The rule is to move away from the Cathedral and Avenida de la Constitución: the closer to the Giralda, the worse."
+- pregunta: "Is it cheaper to eat tapas at the bar or at a table?"
+  respuesta: "At the bar. Tapas are served at the bar and larger portions at tables; the same dish costs about one euro more at a table and two on the terrace."
 ---
 
 In Seville it's hard to eat badly and just as hard to eat really well; the laminated-photo versions crowd the Cathedral–Santa Cruz quadrant. Here are three neighbourhoods (Centro, Triana, Arenal) and, in each, the bars and the dish that justifies walking in. To fit it into your trip, see [Seville in 1 day](/en/guides/sevilla/seville-in-1-day) or [Seville in 3 days](/en/guides/sevilla/seville-in-3-days).

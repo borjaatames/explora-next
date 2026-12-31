@@ -38,6 +38,15 @@ actividades:
   - flamenco-cueva-amayas-sacromonte
   - flamenco-cueva-faraona-sacromonte
   - flamenco-cuevas-tarantos-sacromonte
+faq:
+- pregunta: "¿Cuánto cuesta un espectáculo de flamenco en una cueva del Sacromonte?"
+  respuesta: "Entre 20 y 28 € según la cueva, por alrededor de una hora de zambra. Los Tarantos y Los Amayas incluyen una bebida en el precio."
+- pregunta: "¿Qué diferencia hay entre una zambra y un tablao flamenco?"
+  respuesta: "La zambra es el flamenco gitano de las cuevas del Sacromonte: menos escenario y más baile de grupo, palmas y jaleo, con el público sentado en bancos a uno o dos metros de los artistas. Si buscas butacas, aire acondicionado y micrófonos, no es este formato."
+- pregunta: "¿Cómo se llega al Sacromonte por la noche?"
+  respuesta: "En taxi, 10-15 minutos desde Plaza Nueva, o en el microbús C34. Ninguna de las cuatro entradas incluye transporte ni recogida en el hotel, y en el barrio no hay donde aparcar."
+- pregunta: "¿Con cuánta antelación hay que reservar?"
+  respuesta: "Con al menos dos o tres días. Las cuatro cuevas tienen cancelación gratuita hasta 24 horas antes, así que reservar pronto no te ata."
 ---
 
 Si has buscado "flamenco Sacromonte Granada" habrás visto que hay cuatro cuevas distintas ofreciendo, en apariencia, lo mismo: zambra gitana, una hora de cante y baile, dentro de una cueva excavada en la ladera del Sacromonte. Los precios se parecen (entre 20€ y 28€), las fotos se parecen y las descripciones de los buscadores de viajes también. La diferencia real está en el detalle, y esta guía existe para ahorrarte tener que abrir las cuatro fichas y comparar tú mismo.

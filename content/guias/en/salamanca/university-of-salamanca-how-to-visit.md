@@ -28,6 +28,15 @@ respuestaCorta: 'Entry to the **Edificio Histórico costs €10** (€5 reduced)
 actividades:
   - universidad-salamanca-visita-guiada
   - tour-a-pie-salamanca-guia-local
+faq:
+- pregunta: "How much is the ticket to the University of Salamanca?"
+  respuesta: "The Historic Building costs €10 (€5 reduced). It is free on Monday afternoons, although with a queue and no guarantee of getting in."
+- pregunta: "Do you have to pay to see the façade and the frog?"
+  respuesta: "No. The Plateresque façade, with the frog on a skull, can be seen for free from the street; the ticket is only for the interior."
+- pregunta: "How long do you need to visit the University?"
+  respuesta: "Between 1 h 30 and 2 hours for the Historic Building. With the Escuelas Menores and the Sky of Salamanca it is 2 h 30, which is what we recommend, and with the Unamuno House-Museum, 3 hours."
+- pregunta: "What is the Sky of Salamanca and how much does it cost?"
+  respuesta: "It is a fragment of the old library ceiling, painted by Fernando Gallego in the 15th century, showing the night sky and the zodiac. It is in the Escuelas Menores, one minute away, free, and takes about fifteen minutes."
 ---
 
 The University of Salamanca is **the oldest university in Spain** (founded 1218) and one of the four oldest in the world, alongside Bologna, Oxford and Paris. What makes the visit special: in the historic classrooms you sit where Fray Luis de León, Nebrija and Unamuno taught, on benches carved with knives by students centuries ago.

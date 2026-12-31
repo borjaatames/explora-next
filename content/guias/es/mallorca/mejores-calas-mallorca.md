@@ -39,6 +39,15 @@ actividades:
   - barco-soller-sa-calobra
   - mallorca-vuelta-isla-tren-soller-tranvia-barco
   - calo-des-moro-barco-esnorquel
+faq:
+- pregunta: "¿Cuáles son las mejores calas de Mallorca?"
+  respuesta: "Es Trenc, larga y salvaje, con arena blanca; Cala Mondragó, dentro de un parque natural y cómoda para familias; Caló des Moro, diminuta y muy fotogénica; y Sa Calobra, en la sierra de Tramuntana."
+- pregunta: "¿A qué hora conviene ir a las calas en verano?"
+  respuesta: "Antes de las 9:00 o después de las 18:00. Las calas pequeñas, como Caló des Moro o Cala Varques, tienen muy poco aparcamiento y a mediodía en agosto no queda sitio."
+- pregunta: "¿Qué calas tienen chiringuito y sombrillas?"
+  respuesta: "Playa de Muro, Cala Agulla y Mondragó tienen servicios. Es Trenc, Caló des Moro y Cala Varques son vírgenes: Es Trenc solo tiene tres quioscos y Cala Varques ninguno, así que lleva agua y sombra."
+- pregunta: "¿Dónde se aparca en Es Trenc, Mondragó y Sa Calobra?"
+  respuesta: "Las tres tienen aparcamientos de pago, que en julio y agosto se llenan a media mañana. Aparcar en el arcén o en caminos privados se multa. A Sa Calobra también se llega en barco desde Port de Sóller, desde 35 €."
 ---
 
 **Mallorca tiene algunas de las calas más bonitas del Mediterráneo**, pero también el mayor problema de aparcamiento de España en verano. Esta guía las ordena por zonas, te dice cuáles tienen servicios y cuáles son vírgenes, y cómo llegar sin pelearte por un sitio. La clave: madrugar o ir fuera de temporada.

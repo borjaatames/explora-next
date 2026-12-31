@@ -37,6 +37,15 @@ actividades:
   - excursion-alcala-henares-bodega-privada
   - escorial-valle-cuelgamuros-excursion-grupo
   - tour-privado-escorial-monasterio-real
+faq:
+- pregunta: "How long does the train from Madrid to Toledo take?"
+  respuesta: "33 minutes on the Avant from Atocha, with departures roughly every hour. A return ticket costs €22-26 and the early trains sell out, so it is worth booking."
+- pregunta: "Can you see Toledo in one day?"
+  respuesta: "Yes, if you leave Madrid between 8:00 and 9:00. There are more than thirty monuments and in a day you can see four to six properly: the Cathedral, Santo Tomé, Santa María la Blanca, the Jewish quarter and the Mirador del Valle."
+- pregunta: "What does the Toledo tourist wristband include?"
+  respuesta: "It costs €14 and covers seven small monuments. The Cathedral is separate: €12, best bought online."
+- pregunta: "When is the best time to visit Toledo?"
+  respuesta: "April, May, September and October, with 15-25 °C and good light. In July and August it reaches 35-40 °C on slopes with no shade; if you have no other option, set off at 8:00."
 ---
 
 Seventy kilometers from Madrid sits an intact medieval city: **Toledo**, where Jews, Muslims and Christians lived side by side for centuries and left their mark in stone. El Escorial is one monument and Segovia an aqueduct plus an alcázar; Toledo is a whole city listed by UNESCO, and you can see it well in one day. Here's the route, what to skip and the usual mistakes. If you want the full list of things to do in Toledo, with prices and opening hours for each sight, see [things to do in Toledo](/en/guides/madrid/things-to-do-in-toledo).

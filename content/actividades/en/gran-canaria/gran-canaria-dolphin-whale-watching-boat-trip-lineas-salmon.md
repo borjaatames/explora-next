@@ -1,5 +1,5 @@
 ---
-titulo: 'Gran Canaria: Dolphin and Whale-Watching Boat Trip'
+titulo: "Gran Canaria: 2.5-Hour Dolphin and Whale-Watching Boat Trip"
 metaTitle: "Gran Canaria Whale Watching with Líneas Salmón"
 slug: gran-canaria-dolphin-whale-watching-boat-trip-lineas-salmon
 ciudad: gran-canaria

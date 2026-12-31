@@ -3,7 +3,7 @@ titulo: "Barcelona by Night: Private Car Tour with Driver"
 metaDescription: "Barcelona by night in a private car with driver: 3 hours past the lit-up Sagrada Família, Montjuïc and the seafront, with hotel pickup. From €336 per group."
 slug: barcelona-by-night-private-car-tour
 ciudad: barcelona
-descripcion: "Private Car Tour with Driver. 3 hours, with an English-speaking driver and pickup at your accommodation."
+descripcion: "Private car tour of Barcelona by night with a driver. 3 hours, with an English-speaking driver and pickup at your accommodation."
 slugs:
   es: barcelona-de-noche-tour-privado-coche
   en: barcelona-by-night-private-car-tour

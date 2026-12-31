@@ -29,6 +29,15 @@ slugs:
 reservasArriba: true
 actividades:
   - sevilla-tapas-tour-triana-cruzando-rio
+faq:
+- pregunta: "¿Cuánto cuesta tapear en Sevilla?"
+  respuesta: "La tapa cuesta entre 2,50 y 4 €. Una cena de cinco tapas y tres bebidas sale por 18-25 € por persona."
+- pregunta: "¿A qué hora se tapea en Sevilla?"
+  respuesta: "De 13:30 a 15:30 y de 20:30 a 23:00. Fuera de esa franja la cocina no está a pleno rendimiento y lo que hay es picoteo."
+- pregunta: "¿En qué zonas de Sevilla se tapea mejor?"
+  respuesta: "En el Arenal, en Triana y en el Centro alrededor de la Alfalfa. La regla es alejarse de la Catedral y de la avenida de la Constitución: cuanto más cerca de la Giralda, peor."
+- pregunta: "¿Es más barato tapear en barra o en mesa?"
+  respuesta: "En barra. La tapa es de barra y la ración, de mesa; el mismo plato sube alrededor de un euro en mesa y dos en terraza."
 ---
 
 En Sevilla es difícil comer mal del todo, pero igual de difícil comer realmente bien: la diferencia entre una pringá de cuarta generación y su versión con foto plastificada es enorme, y la segunda abunda en el cuadrante Catedral-Santa Cruz. Esta guía no es una lista de treinta bares: son tres barrios (Centro y Alfalfa, Triana, Arenal) y, en cada uno, dos o tres sitios con el plato que justifica entrar. Para encajarlo en el viaje, [Sevilla en 1 día](/guias/sevilla/sevilla-en-1-dia) o [en 3 días](/guias/sevilla/sevilla-en-3-dias).

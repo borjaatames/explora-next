@@ -39,6 +39,15 @@ opciones:
     etiqueta: All three
   - ficha: hemisferic-museu-ciencies-entrada
     etiqueta: Cheapest
+faq:
+- pregunta: "Can you visit the City of Arts and Sciences for free?"
+  respuesta: "From outside, yes. Walking among Calatrava's buildings and through the Umbracle costs nothing, and at sunset the reflections in the water give the best photo. You only pay to go inside each building."
+- pregunta: "How much is the ticket to the Oceanogràfic?"
+  respuesta: "An adult ticket costs from €37 when bought online. Children aged 4 to 12 pay about €30 and under-4s go free; at the ticket office it is slightly more."
+- pregunta: "How much time do you need?"
+  respuesta: "The Oceanogràfic takes 3-4 hours, that is, half a day, and is best seen first thing. The Science Museum needs another 2-3 hours."
+- pregunta: "Is the combined ticket worth it?"
+  respuesta: "Yes, if you are going into two or more buildings. The Science Museum and the Hemisfèric cost €9 each and the combined ticket for all three is around €50."
 ---
 
 **The City of Arts and Sciences is Valencia's modern icon**, but also the easiest trap: buying the combined ticket to everything and ending up exhausted without enjoying any of it. This complex by Santiago Calatrava and Félix Candela, raised in the old Turia riverbed, is best visited with criteria: knowing what's worth a ticket, what you enjoy from outside and how to combine it without queues or rushing.

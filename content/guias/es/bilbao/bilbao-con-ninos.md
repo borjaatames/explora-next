@@ -30,6 +30,15 @@ actividades:
   - barco-ria-bilbao-portugalete
   - san-mames-museo-estadio-athletic
   - gaztelugatxe-bermeo-mundaka-guernica-desde-bilbao
+faq:
+- pregunta: "¿Qué hacer en Bilbao con niños si llueve?"
+  respuesta: "El sirimiri es habitual todo el año, pero casi todos los planes son bajo techo o aguantan la lluvia: el funicular de Artxanda, los museos y los pintxos del Casco Viejo. Lleva chubasquero y no renuncies al plan."
+- pregunta: "¿Cómo se va a la playa desde Bilbao con niños?"
+  respuesta: "En metro. La línea 1 llega a las playas familiares de Plentzia y Gorliz en unos 40 minutos, sin necesidad de coche."
+- pregunta: "¿Qué es la tarjeta Barik y compensa para una familia?"
+  respuesta: "Es la tarjeta recargable de transporte: cuesta 3 € en cualquier estación de metro y sirve para metro, tranvía, Bizkaibus, funicular y Puente Bizkaia. Una sola vale para varias personas y sale más barata que el billete sencillo."
+- pregunta: "¿Se puede ir a San Juan de Gaztelugatxe con niños?"
+  respuesta: "Con niños mayores, sí. Son 241 escalones de subida y otros tantos de bajada, así que no lo recomendamos con niños muy pequeños."
 ---
 
 **Bilbao es una ciudad muy cómoda con niños.** Es compacta, llana junto a la ría, con un metro y un tranvía facilísimos, parques, un funicular con vistas y playas a unos 40 minutos en metro, sin coche. Esta guía reúne los planes que de verdad funcionan en familia, combinando ciudad y costa sin agobios.

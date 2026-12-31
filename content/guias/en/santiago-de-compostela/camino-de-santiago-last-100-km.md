@@ -31,6 +31,15 @@ actividades:
   - catedral-santiago-museo-tour-guiado
   - excursion-finisterre-muxia-costa-da-morte
   - santiago-portico-gloria-catedral-tour
+faq:
+- pregunta: "How many kilometres do you need to walk to get the Compostela?"
+  respuesta: "At least the last 100 km on foot to Santiago, or 200 km by bike, stamping your credential twice a day. The Compostela is free at the Pilgrim's Office; the distance certificate costs €3."
+- pregunta: "Where should you start the last 100 km?"
+  respuesta: "Most people start in Sarria, on the French Way, about 114 km and five stages away. On the Portuguese Way you start in Tui and on the English Way in Ferrol, both about 118 km. A Coruña falls short: it is 75 km."
+- pregunta: "How much does the Camino cost per day?"
+  respuesta: "Between €35 and €45 a day sleeping in hostels and between €60 and €80 with your own room. A public hostel costs €10 and the pilgrim's menu €12-15."
+- pregunta: "When is the best time to walk the Camino from Sarria?"
+  respuesta: "May, June and September, with good weather and atmosphere. July and August are hot and Sarria fills up; October to April is quiet, with rain and some hostels closed."
 ---
 
 **Walking the last 100 km of the Camino is the most popular way to experience it** and to earn the Compostela without needing weeks. It's the minimum walking distance the Cathedral requires to issue the certificate, completed in about **5-7 days** within reach of almost anyone with basic preparation. This guide explains where to start, what the stages are like and what you need for the plan to go smoothly.

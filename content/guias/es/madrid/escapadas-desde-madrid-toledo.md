@@ -37,6 +37,15 @@ actividades:
   - excursion-alcala-henares-bodega-privada
   - escorial-valle-cuelgamuros-excursion-grupo
   - tour-privado-escorial-monasterio-real
+faq:
+- pregunta: "¿Cuánto se tarda de Madrid a Toledo en tren?"
+  respuesta: "33 minutos en el Avant desde Atocha, con salidas aproximadamente cada hora. El billete de ida y vuelta cuesta 22-26 € y los primeros trenes se agotan, así que conviene reservar."
+- pregunta: "¿Se puede ver Toledo en un día?"
+  respuesta: "Sí, si sales de Madrid entre las 8:00 y las 9:00. Hay más de treinta monumentos y en un día se ven bien cuatro o seis: la Catedral, Santo Tomé, Santa María la Blanca, la Judería y el Mirador del Valle."
+- pregunta: "¿Qué incluye la pulsera turística de Toledo?"
+  respuesta: "Cuesta 14 € y cubre siete monumentos pequeños. La Catedral va aparte: 12 €, y conviene comprarla online."
+- pregunta: "¿Cuál es la mejor época para ir a Toledo?"
+  respuesta: "Abril, mayo, septiembre y octubre, con 15-25 °C y buena luz. En julio y agosto se alcanzan 35-40 °C en cuestas sin sombra; si no hay otra opción, sal a las 8:00."
 ---
 
 A 70 km de Madrid hay una ciudad medieval intacta: **Toledo**, donde judíos, musulmanes y cristianos convivieron durante siglos y dejaron su huella en piedra. Frente a El Escorial (un monumento) o Segovia (un acueducto y un alcázar), Toledo es una ciudad entera convertida en museo, Patrimonio de la Humanidad en conjunto, y se ve en un día. Esta es la ruta que recomendaríamos a un amigo: lo que merece la pena, lo que se salta y los errores del que llega corriendo. Si quieres la lista completa de qué ver en Toledo, con precio y horario de cada monumento, está en [qué ver en Toledo: 15 sitios con precios](/guias/madrid/que-ver-en-toledo).

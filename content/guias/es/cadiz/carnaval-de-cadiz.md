@@ -31,6 +31,15 @@ actividades:
   - torre-tavira-catedral-cadiz-visita-guiada
   - catamaran-cadiz-atardecer
   - bodegas-fundador-jerez-cata
+faq:
+- pregunta: "¿Cuándo es el Carnaval de Cádiz en 2027?"
+  respuesta: "Del jueves 4 al domingo 14 de febrero. La final del concurso del Falla es el viernes 5 y la Gran Cabalgata, el domingo 7. Las fechas cambian cada año porque dependen de la Semana Santa."
+- pregunta: "¿Hay que pagar para ver el Carnaval de Cádiz?"
+  respuesta: "El carnaval de la calle es gratis: agrupaciones cantando coplas por La Viña, la plaza de la Catedral y el Pópulo. El concurso oficial (COAC) es aparte y se celebra en el Gran Teatro Falla."
+- pregunta: "¿Dónde alojarse durante el Carnaval?"
+  respuesta: "En el casco antiguo si reservas con meses de antelación. Si no, muchos visitantes duermen en Jerez, El Puerto de Santa María o San Fernando y llegan en tren, que evita los precios de la capital esos días."
+- pregunta: "¿Hay que ir disfrazado?"
+  respuesta: "Sí. En Cádiz, en Carnaval, va disfrazado todo el mundo; es parte de la fiesta y sin disfraz desentonas."
 ---
 
 **El Carnaval de Cádiz es uno de los más famosos del mundo**, y una experiencia única: una ciudad entera disfrazada cantando coplas ingeniosas, críticas y desternillantes por sus calles. No es un carnaval de carrozas y plumas, sino de **ingenio y letra**: el gaditano se ríe de todo, sobre todo de sí mismo. Esta guía te explica cuándo es, cómo funciona y cómo vivirlo sin morir en el intento.

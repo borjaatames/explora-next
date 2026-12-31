@@ -31,6 +31,15 @@ actividades:
   - catedral-santiago-museo-tour-guiado
   - excursion-finisterre-muxia-costa-da-morte
   - santiago-portico-gloria-catedral-tour
+faq:
+- pregunta: "¿Cuántos kilómetros hay que hacer para conseguir la Compostela?"
+  respuesta: "Al menos los últimos 100 km a pie hasta Santiago, o 200 km en bicicleta, sellando la credencial dos veces al día. La Compostela es gratuita en la Oficina del Peregrino; el certificado de distancia cuesta 3 €."
+- pregunta: "¿Desde dónde empezar los últimos 100 km?"
+  respuesta: "Lo más habitual es Sarria, en el Camino Francés, a unos 114 km y cinco etapas. En el Camino Portugués se sale de Tui y en el Inglés de Ferrol, ambos a unos 118 km. A Coruña se queda corta: son 75 km."
+- pregunta: "¿Cuánto cuesta al día hacer el Camino?"
+  respuesta: "Entre 35 y 45 € al día durmiendo en albergue y entre 60 y 80 € con habitación propia. El albergue público cuesta 10 € y el menú del peregrino, 12-15 €."
+- pregunta: "¿Cuál es la mejor época para hacer el Camino desde Sarria?"
+  respuesta: "Mayo, junio y septiembre, con buen clima y ambiente. En julio y agosto hace calor y Sarria se llena; de octubre a abril es tranquilo, con lluvia y algún albergue cerrado."
 ---
 
 **Hacer los últimos 100 km del Camino es la forma más popular de vivirlo** y de conseguir la Compostela sin disponer de semanas. Es la distancia mínima a pie que la Catedral exige para entregar el certificado, y se completa en unos **5-7 días** al alcance de casi cualquiera con una preparación básica. Esta guía te explica dónde empezar, cómo son las etapas y qué necesitas para que el plan salga redondo.

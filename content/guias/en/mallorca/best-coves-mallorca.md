@@ -39,6 +39,15 @@ actividades:
   - barco-soller-sa-calobra
   - mallorca-vuelta-isla-tren-soller-tranvia-barco
   - calo-des-moro-barco-esnorquel
+faq:
+- pregunta: "Which are the best coves in Mallorca?"
+  respuesta: "Es Trenc, long and wild, with white sand; Cala Mondragó, inside a natural park and easy for families; Caló des Moro, tiny and very photogenic; and Sa Calobra, in the Tramuntana mountains."
+- pregunta: "What time should you go to the coves in summer?"
+  respuesta: "Before 9:00 or after 18:00. Small coves such as Caló des Moro or Cala Varques have very little parking, and at midday in August there is no room left."
+- pregunta: "Which coves have a beach bar and sunshades?"
+  respuesta: "Playa de Muro, Cala Agulla and Mondragó have facilities. Es Trenc, Caló des Moro and Cala Varques are unspoilt: Es Trenc has only three kiosks and Cala Varques none, so take water and shade."
+- pregunta: "Where do you park at Es Trenc, Mondragó and Sa Calobra?"
+  respuesta: "All three have paid car parks, which fill up by mid-morning in July and August. Parking on the verge or on private tracks is fined. Sa Calobra can also be reached by boat from Port de Sóller, from €35."
 ---
 
 **Mallorca has some of the most beautiful coves in the Mediterranean**, but also the worst parking problem in Spain in summer. This guide sorts them by area, tells you which have services and which are wild, and how to get there without fighting for a spot. The key: go early or out of season.

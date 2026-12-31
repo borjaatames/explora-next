@@ -28,6 +28,15 @@ actividades:
   - ruta-tapas-nocturna-madrid
   - tour-tapas-vino-atardecer-azotea
   - tour-privado-tabernas-centenarias-madrid
+faq:
+- pregunta: "¿Cuánto cuesta un tour de tapas en Madrid?"
+  respuesta: "Depende del formato: la ruta nocturna cuesta 35 € más un bote de 30 € en efectivo para la comida; el tour de tapas y vino con azotea, 69 € con todo incluido; y el tour privado por las tabernas centenarias, 127 € por persona con un mínimo de dos."
+- pregunta: "¿La comida y la bebida están incluidas en el precio?"
+  respuesta: "En el tour con azotea, sí. En la ruta nocturna el precio cubre solo el guía y las tapas y bebidas se pagan con el bote común de 30 € por persona. El tour privado incluye solo dos tapas: es más de historia que de comida."
+- pregunta: "¿Hay que cenar antes o después del tour?"
+  respuesta: "No. Tres bares o más con varias tapas y bebida en cada parada son una cena completa. La excepción es el tour privado, donde se come poco."
+- pregunta: "¿Qué tour de tapas admite dietas especiales y menores?"
+  respuesta: "El tour de tapas y vino con azotea, que dura 3 h 30 y va de La Latina a la Plaza Mayor antes de terminar en una azotea de Gran Vía."
 ---
 
 Comparamos tres tours guiados por los bares y tabernas del centro de Madrid, todos con un guía local. La diferencia está en la duración, lo que de verdad incluye el precio y el formato: uno cobra la comida aparte y otro es privado y va más de historia que de cenar.

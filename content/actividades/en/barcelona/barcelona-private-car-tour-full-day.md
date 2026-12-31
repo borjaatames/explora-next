@@ -3,7 +3,7 @@ titulo: "Barcelona: Private Full-Day Car Tour with Driver"
 metaDescription: "Barcelona full day by private car with driver: 8 hours for Gaudí, the Gothic Quarter, Montjuïc and the coast, with hotel pickup. From €700 per group."
 slug: barcelona-private-car-tour-full-day
 ciudad: barcelona
-descripcion: "Private Full-Day Car Tour with Driver. 8 hours, with an English-speaking driver and pickup at your accommodation."
+descripcion: "Private full-day car tour of Barcelona with a driver. 8 hours, with an English-speaking driver and pickup at your accommodation."
 slugs:
   es: barcelona-tour-privado-coche-dia-completo
   en: barcelona-private-car-tour-full-day

@@ -32,6 +32,15 @@ actividades:
   - catedrales-salamanca-entrada-audioguia
   - salamanca-leyendas-al-anochecer
   - tour-autoguiado-daremapp-salamanca
+faq:
+- pregunta: "¿Se puede ver Salamanca en un día?"
+  respuesta: "Sí. Los grandes monumentos están a 5-10 minutos a pie unos de otros: Plaza Mayor, Clerecía, Universidad, las dos catedrales y el Puente Romano caben en una jornada, andando entre 10 y 15 km."
+- pregunta: "¿Cómo se llega a Salamanca desde Madrid?"
+  respuesta: "En tren Avant o Alvia desde Chamartín, 1 h 30 y 25-50 €, con pocas frecuencias, así que conviene reservar. En coche son 2 h 15 por la A-6 y la A-50, y en autobús Avanza desde la Estación Sur, 2 h 30 por 15-20 €."
+- pregunta: "¿Dónde comer en Salamanca?"
+  respuesta: "En la calle Van Dyck, a 8-10 minutos de la Plaza Mayor, que es donde comen los salmantinos. Evita comer en la propia Plaza Mayor."
+- pregunta: "¿Cuánto cuesta subir a las torres de la Clerecía?"
+  respuesta: "3,75 €, y es la mejor vista de la ciudad."
 ---
 
 Salamanca es de las pocas ciudades históricas que **funciona en un día**: el casco antiguo cabe en un kilómetro cuadrado, los monumentos están a 5-10 minutos unos de otros y es llana y peatonal. Con 30.000 estudiantes en una ciudad de 145.000 habitantes, la piedra dorada viene con ambiente. Lo único que no hay que hacer es correrla como una lista: te pierdes lo que la hace especial.

@@ -36,6 +36,15 @@ actividades:
   - madrid-tour-nocturno-inquisicion-leyendas
   - palacio-real-visita-guiada-golden-tour
   - excursion-toledo-segovia-alcazar
+faq:
+- pregunta: "¿Cuándo se encienden las luces de Navidad en Madrid?"
+  respuesta: "El sábado 21 de noviembre de 2026, con el encendido en Cibeles, y siguen hasta el 6 de enero de 2027 en más de 250 puntos de la ciudad. Verlas es gratis."
+- pregunta: "¿Dónde está el mercadillo de Navidad de Madrid?"
+  respuesta: "En la Plaza Mayor, de finales de noviembre al 31 de diciembre, con entrada libre. La mejor hora es sobre las 17:30, con la última luz y antes de que se llene."
+- pregunta: "¿A qué hora es la Cabalgata de Reyes de Madrid?"
+  respuesta: "El 5 de enero a las 18:00. Sale de la plaza de San Juan de la Cruz, baja por la Castellana y Recoletos y termina en Cibeles hacia las 21:00. Se ve mejor desde la Castellana que desde Cibeles."
+- pregunta: "¿Abre el Museo del Prado en Navidad?"
+  respuesta: "Cierra el 25 de diciembre y el 1 de enero. El 24 y el 31 de diciembre y el 6 de enero abre solo de 10:00 a 14:00."
 ---
 ## El calendario de un vistazo
 

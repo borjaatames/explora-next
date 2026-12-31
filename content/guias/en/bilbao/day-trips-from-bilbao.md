@@ -32,6 +32,15 @@ actividades:
   - biarritz-san-juan-de-luz-san-sebastian-desde-bilbao
   - rioja-alavesa-bodegas-excursion-desde-bilbao
   - gaztelugatxe-mundaka-gernika-excursion-privada-desde-bilbao
+faq:
+- pregunta: "Do you need to book to visit San Juan de Gaztelugatxe?"
+  respuesta: "Entry is free, but in high season you must book a time slot: daily from 15 June to 20 September, at Easter, on long weekends and on many spring and autumn weekends. The calendar is on tiketa.eus. The rest of the year access is open."
+- pregunta: "How long does it take from Bilbao to San Sebastián?"
+  respuesta: "About one hour. It works well as a day trip, on your own by bus or train, or on an organised tour."
+- pregunta: "Can you do these day trips without a car?"
+  respuesta: "Some of them: Getxo and the Vizcaya Bridge are on the metro (line 1), and San Sebastián and Vitoria have comfortable buses and trains. For Gaztelugatxe, Urdaibai or the Rioja Alavesa a car gives more freedom; the alternative is a tour with transport."
+- pregunta: "Can you combine two day trips in one day?"
+  respuesta: "The nearby ones, yes: Mundaka, Bermeo and Gernika are close together and work better as a single plan, with Gaztelugatxe if you like. San Sebastián or the Rioja Alavesa are each a full day."
 ---
 
 **Bilbao is a perfect base for discovering the Basque Country.** Within an hour you have one of the wildest coasts in Spain, San Sebastián, a biosphere reserve, the historic Basque heartland and the vineyards of the Rioja Alavesa. This guide sorts the best day trips by how much time you have and how to get there.

@@ -44,6 +44,15 @@ actividades:
   - magic-retiro-park-bike-tour
   - excursion-toledo-dia-completo
   - bernabeu-ticket-acceso
+faq:
+- pregunta: "What is the best plan in Madrid with small children?"
+  respuesta: "The Zoo Aquarium in Casa de Campo: it works for ages 4 to 16, costs from €20 when bought online and under-3s go free. It takes the whole day, between 5 and 7 hours."
+- pregunta: "From what age is the Parque de Atracciones worth it?"
+  respuesta: "From age 8 is when children get the most out of it; there is a children's area for ages 4 to 7. Online tickets start at €24."
+- pregunta: "Which Madrid museum do children enjoy?"
+  respuesta: "The Natural Science Museum, with complete Triceratops and Diplodocus skeletons and interactive rooms. It costs €7 for adults and €3.50 for ages 4 to 18; under-4s do not pay."
+- pregunta: "How much do the rowing boats in the Retiro cost?"
+  respuesta: "€6 on weekdays and €8 at weekends and on public holidays, per boat and for 45 minutes. Under-14s must be with an adult."
 ---
 
 For parents of kids aged **4 to 16**: each plan with the age it works for, the price, the time it takes and whether it's worth it, plus sample itineraries by age at the end.

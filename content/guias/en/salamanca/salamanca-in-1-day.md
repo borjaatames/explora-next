@@ -31,6 +31,15 @@ actividades:
   - catedrales-salamanca-entrada-audioguia
   - salamanca-leyendas-al-anochecer
   - tour-autoguiado-daremapp-salamanca
+faq:
+- pregunta: "Can you see Salamanca in one day?"
+  respuesta: "Yes. The main monuments are 5-10 minutes' walk from each other: the Plaza Mayor, the Clerecía, the University, the two cathedrals and the Roman Bridge fit into one day, walking between 10 and 15 km."
+- pregunta: "How do you get to Salamanca from Madrid?"
+  respuesta: "By Avant or Alvia train from Chamartín, 1 h 30 and €25-50, with few departures, so it is worth booking. By car it is 2 h 15 on the A-6 and A-50, and by Avanza bus from Estación Sur, 2 h 30 for €15-20."
+- pregunta: "Where should you eat in Salamanca?"
+  respuesta: "On Calle Van Dyck, 8-10 minutes from the Plaza Mayor, which is where locals eat. Avoid eating in the Plaza Mayor itself."
+- pregunta: "How much does it cost to climb the Clerecía towers?"
+  respuesta: "€3.75, and it is the best view of the city."
 ---
 
 Salamanca **works in a single day**. Everything touristy fits in under 1 km² (0.4 mi²), the major monuments are 5–10 minutes apart on foot, and the old town is flat and pedestrian: no public transport needed. With 30,000 students in a city of 145,000, the golden stone comes with atmosphere.

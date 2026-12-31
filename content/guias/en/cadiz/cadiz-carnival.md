@@ -32,6 +32,15 @@ actividades:
   - bodegas-fundador-jerez-cata
   - torre-tavira-catedral-cadiz-visita-guiada
   - catamaran-cadiz-atardecer
+faq:
+- pregunta: "When is the Cádiz Carnival in 2027?"
+  respuesta: "From Thursday 4 to Sunday 14 February. The final of the Falla contest is on Friday 5 and the Grand Parade on Sunday 7. The dates change every year because they depend on Easter."
+- pregunta: "Do you have to pay to see the Cádiz Carnival?"
+  respuesta: "The street carnival is free: groups singing their songs around La Viña, the Cathedral square and El Pópulo. The official contest (COAC) is separate and takes place in the Gran Teatro Falla."
+- pregunta: "Where should you stay during Carnival?"
+  respuesta: "In the old town if you book months ahead. Otherwise, many visitors sleep in Jerez, El Puerto de Santa María or San Fernando and come in by train, which avoids the prices in the city on those days."
+- pregunta: "Do you have to wear a costume?"
+  respuesta: "Yes. In Cádiz at Carnival everyone dresses up; it is part of the celebration and you will stand out without one."
 ---
 
 **The Cádiz Carnival is one of the most famous in Spain**: an entire city in costume singing witty, biting songs through its streets. It's not a carnival of floats and feathers, but of **wit and lyrics**: the people of Cádiz laugh at everything, above all at themselves.

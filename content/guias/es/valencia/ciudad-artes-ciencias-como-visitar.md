@@ -39,6 +39,15 @@ opciones:
     etiqueta: Las tres entradas
   - ficha: hemisferic-museu-ciencies-entrada
     etiqueta: La más barata
+faq:
+- pregunta: "¿Se puede visitar la Ciudad de las Artes y las Ciencias gratis?"
+  respuesta: "Por fuera, sí. Pasear entre los edificios de Calatrava y por el Umbracle no cuesta nada, y al atardecer los reflejos en el agua dan la mejor foto. Solo se paga por entrar a cada edificio."
+- pregunta: "¿Cuánto cuesta la entrada al Oceanogràfic?"
+  respuesta: "La entrada de adulto cuesta desde 37 € comprada online. Los niños de 4 a 12 años pagan unos 30 € y los menores de 4 entran gratis; en taquilla es algo más caro."
+- pregunta: "¿Cuánto tiempo se necesita?"
+  respuesta: "El Oceanogràfic lleva 3-4 horas, es decir, media jornada, y conviene verlo a primera hora. El Museu de les Ciències pide 2-3 horas más."
+- pregunta: "¿Compensa la entrada combinada?"
+  respuesta: "Sí, si vas a entrar a dos edificios o más. El Museu de les Ciències y el Hemisfèric cuestan 9 € cada uno y la combinada de los tres ronda los 50 €."
 ---
 
 **La Ciudad de las Artes y las Ciencias es el icono moderno de Valencia**, pero también la trampa más fácil: comprar la entrada conjunta a todo y acabar agotado sin disfrutar de nada. Este complejo de Santiago Calatrava y Félix Candela, levantado en el antiguo cauce del Turia, se visita mejor con criterio: saber qué merece entrada, qué se disfruta por fuera y cómo combinarlo sin colas ni prisas.

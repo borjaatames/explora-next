@@ -31,6 +31,15 @@ actividades:
   - san-sebastian-hondarribia-getaria-desde-bilbao
   - biarritz-san-juan-de-luz-san-sebastian-desde-bilbao
   - rioja-alavesa-bodegas-excursion-desde-bilbao
+faq:
+- pregunta: "¿Hay que reservar para visitar San Juan de Gaztelugatxe?"
+  respuesta: "La entrada es gratuita, pero en temporada alta exige reserva por franja horaria: a diario del 15 de junio al 20 de septiembre, en Semana Santa, puentes y muchos fines de semana de primavera y otoño. El calendario está en tiketa.eus. El resto del año el acceso es libre."
+- pregunta: "¿Cuánto se tarda de Bilbao a San Sebastián?"
+  respuesta: "Alrededor de una hora. Se hace bien en el día, por libre en autobús o tren, o con una excursión organizada."
+- pregunta: "¿Se pueden hacer estas escapadas sin coche?"
+  respuesta: "Algunas sí: Getxo y el Puente Bizkaia se hacen en metro (línea 1), y San Sebastián y Vitoria tienen autobuses y trenes cómodos. Para Gaztelugatxe, Urdaibai o la Rioja Alavesa el coche da más libertad; la alternativa es una excursión con transporte."
+- pregunta: "¿Se pueden combinar dos escapadas en un mismo día?"
+  respuesta: "Las cercanas, sí: Mundaka, Bermeo y Gernika están juntas y se ven mejor en un solo plan, con Gaztelugatxe si quieres. San Sebastián o la Rioja Alavesa ya son una jornada completa cada una."
 ---
 
 **Bilbao es una base perfecta para descubrir el País Vasco.** En menos de una hora tienes una de las costas más bravas de España, San Sebastián, una reserva de la biosfera, el corazón histórico vasco y los viñedos de la Rioja Alavesa. Esta guía ordena las mejores escapadas de un día según el tiempo que tengas y cómo llegar.

@@ -45,6 +45,15 @@ actividades:
   - magic-retiro-park-bike-tour
   - excursion-toledo-dia-completo
   - bernabeu-ticket-acceso
+faq:
+- pregunta: "¿Cuál es el mejor plan en Madrid con niños pequeños?"
+  respuesta: "El Zoo Aquarium de la Casa de Campo: funciona de los 4 a los 16 años, cuesta desde 20 € comprando online y los menores de 3 entran gratis. Ocupa el día entero, entre 5 y 7 horas."
+- pregunta: "¿A partir de qué edad compensa el Parque de Atracciones?"
+  respuesta: "A partir de los 8 años es cuando más se aprovecha; para los de 4 a 7 hay una zona infantil. La entrada online cuesta desde 24 €."
+- pregunta: "¿Qué museo de Madrid gusta a los niños?"
+  respuesta: "El Museo de Ciencias Naturales, con esqueletos completos de Triceratops y Diplodocus y salas interactivas. Cuesta 7 € para adultos y 3,50 € de 4 a 18 años; los menores de 4 no pagan."
+- pregunta: "¿Cuánto cuestan las barcas del Retiro?"
+  respuesta: "6 € entre semana y 8 € los fines de semana y festivos, por barca y durante 45 minutos. Los menores de 14 años tienen que ir con un adulto."
 ---
 
 Madrid se vive muy bien en familia: parques por toda la ciudad, fauna real a 20 minutos del centro, museos que enganchan a los niños y planes de verano que pocas capitales tienen. Esta guía es para padres con niños de **4 a 16 años**: para cada plan, la edad a la que funciona, lo que cuesta, cuánto tiempo pide y si merece la pena. Al final, un itinerario por edades.

@@ -29,6 +29,15 @@ reservasArriba: true
 actividades:
   - universidad-salamanca-visita-guiada
   - tour-a-pie-salamanca-guia-local
+faq:
+- pregunta: "¿Cuánto cuesta la entrada a la Universidad de Salamanca?"
+  respuesta: "El Edificio Histórico cuesta 10 € (5 € la reducida). Es gratis los lunes por la tarde, aunque con cola y sin garantía de entrar."
+- pregunta: "¿Hay que pagar para ver la fachada y la rana?"
+  respuesta: "No. La fachada plateresca, con la rana sobre una calavera, se ve gratis desde la calle; la entrada es solo para el interior."
+- pregunta: "¿Cuánto tiempo se necesita para visitar la Universidad?"
+  respuesta: "Entre 1 h 30 y 2 horas para el Edificio Histórico. Con las Escuelas Menores y el Cielo de Salamanca son 2 h 30, que es lo recomendable, y con la Casa-Museo Unamuno, 3 horas."
+- pregunta: "¿Qué es el Cielo de Salamanca y cuánto cuesta verlo?"
+  respuesta: "Es un fragmento del techo de la antigua biblioteca, pintado por Fernando Gallego en el siglo XV, con el cielo nocturno y el zodíaco. Está en las Escuelas Menores, a un minuto, es gratis y se ve en unos quince minutos."
 ---
 
 La Universidad de Salamanca es **la más antigua de España** (1218) y una de las cuatro más antiguas del mundo, con Bolonia, Oxford y París. Pero lo que la hace especial es otra cosa: en las aulas históricas te sientas donde se sentaron Fray Luis de León, Nebrija, Cervantes y Unamuno, en bancos tallados a navaja por estudiantes de hace siglos. Aquí, qué se visita, precios, cuándo es gratis, qué ver dentro y cómo encontrar la rana.

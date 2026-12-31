@@ -34,6 +34,15 @@ actividades:
   - madrid-tour-nocturno-inquisicion-leyendas
   - palacio-real-visita-guiada-golden-tour
   - excursion-toledo-segovia-alcazar
+faq:
+- pregunta: "When are the Christmas lights switched on in Madrid?"
+  respuesta: "On Saturday 21 November 2026, with the switch-on at Cibeles, and they stay on until 6 January 2027 at more than 250 points around the city. Seeing them is free."
+- pregunta: "Where is Madrid's Christmas market?"
+  respuesta: "In the Plaza Mayor, from late November to 31 December, with free entry. The best time is around 17:30, in the last daylight and before it fills up."
+- pregunta: "What time is the Three Kings Parade in Madrid?"
+  respuesta: "On 5 January at 18:00. It leaves from Plaza de San Juan de la Cruz, comes down the Castellana and Recoletos and ends at Cibeles at around 21:00. The view is better from the Castellana than from Cibeles."
+- pregunta: "Is the Prado Museum open at Christmas?"
+  respuesta: "It is closed on 25 December and 1 January. On 24 and 31 December and 6 January it opens only from 10:00 to 14:00."
 ---
 ## The season at a glance
 

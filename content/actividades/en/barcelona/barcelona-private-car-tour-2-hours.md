@@ -3,7 +3,7 @@ titulo: "Barcelona in 2 Hours: Private Car Tour with Driver"
 metaDescription: "The best of Barcelona in 2 hours by private car with driver: Sagrada Família, Passeig de Gràcia and Montjuïc, with hotel pickup. From €236 per group."
 slug: barcelona-private-car-tour-2-hours
 ciudad: barcelona
-descripcion: "Private Car Tour with Driver. 2 hours, with an English-speaking driver and pickup at your accommodation."
+descripcion: "Private car tour of Barcelona with a driver. 2 hours, with an English-speaking driver and pickup at your accommodation."
 slugs:
   es: barcelona-tour-privado-coche-2-horas
   en: barcelona-private-car-tour-2-hours

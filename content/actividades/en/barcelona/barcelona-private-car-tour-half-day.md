@@ -3,7 +3,7 @@ titulo: "Barcelona: Private Half-Day Car Tour with Driver"
 metaDescription: "Barcelona half day by private car with driver: 4 hours for Gaudí, Montjuïc and the seafront at your own pace, with hotel pickup. From €415 per group."
 slug: barcelona-private-car-tour-half-day
 ciudad: barcelona
-descripcion: "Private Half-Day Car Tour with Driver. 4 hours, with an English-speaking driver and pickup at your accommodation."
+descripcion: "Private half-day car tour of Barcelona with a driver. 4 hours, with an English-speaking driver and pickup at your accommodation."
 slugs:
   es: barcelona-tour-privado-coche-medio-dia
   en: barcelona-private-car-tour-half-day
