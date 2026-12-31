@@ -50,6 +50,7 @@ export const ZONA_DE_CIUDAD: Readonly<Record<string, ZonaCiudades>> = {
   toledo: "norte",
   santander: "norte",
   logrono: "norte",
+  pamplona: "norte",
   asturias: "norte",
   menorca: "islas",
 };

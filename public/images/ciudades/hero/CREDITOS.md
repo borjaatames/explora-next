@@ -26,3 +26,4 @@
 - logrono.webp — "Puente piedra - Logroño.jpg", Coralma*, CC BY-SA 4.0, Wikimedia Commons (recorte 2400×1600).
 - asturias.webp — "Lago Enol (Lagos de Covadonga, Picos de Europa, Asturias, España).JPG", Tanja Freibott, CC BY-SA 3.0 es, Wikimedia Commons (recorte 2400×1600).
 - menorca.webp — "Cala Pregonda - Menorca - panoramio.jpg", SSANTY, CC BY-SA 3.0, Wikimedia Commons (recorte 2400×1600).
+- pamplona.webp — "Ayuntamiento de Pamplona 2023.jpg", Ramón Durán, CC BY 2.0, Wikimedia Commons (recorte 2400×1600).

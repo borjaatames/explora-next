@@ -987,6 +987,8 @@ export const NUCLEO_GOOGLE: ReadonlySet<string> = new Set<string>([
   "/en/guides/granada/alhambra-private-tour-cost-which-to-choose",
   "/en/guides/barcelona/private-driver-barcelona-prices-how-to-book",
   "/en/guides/barcelona/sagrada-familia-private-tour-prices-which-to-choose",
+  "/ciudades/pamplona",
+  "/en/cities/pamplona",
 ]);
 
 export function enNucleoGoogle(ruta: string): boolean {
