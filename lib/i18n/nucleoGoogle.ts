@@ -965,6 +965,7 @@ export const NUCLEO_GOOGLE: ReadonlySet<string> = new Set<string>([
   "/guias/granada/semana-santa-granada",
   "/guias/cordoba/semana-santa-cordoba",
   "/guias/cordoba/patios-de-cordoba",
+  "/guias/malaga/escapadas-desde-malaga",
   "/it",
   "/it/cities/tenerife/activities/escursione-teide-funivia-trasferimento",
   "/it/guides/barcelona/addio-al-nubilato-barcellona",
