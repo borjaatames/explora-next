@@ -156,6 +156,9 @@ const GENERICAS_FICHA = new Set([
   "medio", "grupo", "group", "small", "reducido", "opcion", "option",
   "centro", "historico", "historic", "noche", "night", "nocturna", "nocturno",
   "ciudad", "city", "mejor", "best", "pase", "pass",
+  // Región: el quad de la Ultzama y la ruta de Olite no son la misma visita.
+  // «ruta» NO va aquí: empareja bien los buggies y quads de Canarias e Ibiza.
+  "navarra", "navarre",
 ]);
 
 function tokensTema(texto: string, ciudad: string): Set<string> {
