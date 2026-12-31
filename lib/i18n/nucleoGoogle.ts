@@ -981,6 +981,12 @@ export const NUCLEO_GOOGLE: ReadonlySet<string> = new Set<string>([
   "/pt/guides/sevilla/natal-em-sevilha",
   "/pt/guides/valencia/natal-em-valencia",
   "/sobre-nosotros",
+  "/guias/granada/tour-privado-alhambra-cuanto-cuesta-cual-elegir",
+  "/guias/barcelona/chofer-privado-barcelona-precios-como-reservar",
+  "/guias/barcelona/sagrada-familia-visita-privada-precios-cual-elegir",
+  "/en/guides/granada/alhambra-private-tour-cost-which-to-choose",
+  "/en/guides/barcelona/private-driver-barcelona-prices-how-to-book",
+  "/en/guides/barcelona/sagrada-familia-private-tour-prices-which-to-choose",
 ]);
 
 export function enNucleoGoogle(ruta: string): boolean {
