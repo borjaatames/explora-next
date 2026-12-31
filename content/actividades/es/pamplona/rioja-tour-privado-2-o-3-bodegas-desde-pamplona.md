@@ -15,7 +15,8 @@ idiomas:
 - en
 proveedor: whatsapp
 urlReserva: "https://wa.me/34917647730?text=Hola%2C%20quiero%20reservar%20%C2%ABLa%20Rioja%20en%20privado%20desde%20Pamplona%C2%BB.%20Opci%C3%B3n%20%282%20bodegas%2C%203%20bodegas%20o%202%20bodegas%20con%20almuerzo%29%3A%20%E2%80%A6%20Fecha%3A%20%E2%80%A6%20Personas%3A%20%E2%80%A6"
-cancelacionGratuita: false
+cancelacionGratuita: true
+horasCancelacion: 24
 privada: true
 ratingProveedor: 5.0
 numeroOpiniones: 2
@@ -47,7 +48,7 @@ informacionImportante:
   - "Las bodegas concretas dependen de la fecha y de la disponibilidad; se confirman al reservar"
   - "Guía en español o inglés; también en portugués y francés bajo petición"
   - "No está adaptada para sillas de ruedas"
-politicaCancelacion: "Las condiciones de cancelación las fija el organizador y te las confirmamos por escrito antes de pagar."
+politicaCancelacion: "Cancelación gratuita hasta 24 horas antes, con reembolso íntegro."
 opinionEditorial: "La Rioja Alavesa queda a algo más de una hora de Pamplona y es donde están las bodegas de arquitectura más llamativa. Esta es la versión privada: eliges cuántas bodegas y si comes en una de ellas. Si solo quieres catar y ver Laguardia, la excursión en grupo sale por menos de un tercio; la privada tiene sentido para un grupo, una celebración o para quien quiere una bodega concreta."
 preguntasFrecuentes:
 - pregunta: "¿Qué bodegas se visitan?"

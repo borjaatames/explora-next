@@ -15,7 +15,8 @@ idiomas:
 - en
 proveedor: whatsapp
 urlReserva: "https://wa.me/34917647730?text=Hola%2C%20quiero%20reservar%20%C2%ABNavarra%20medieval%20en%20privado%3A%20Javier%2C%20Leyre%20y%20Uju%C3%A9%C2%BB.%20Fecha%3A%20%E2%80%A6%20Personas%3A%20%E2%80%A6"
-cancelacionGratuita: false
+cancelacionGratuita: true
+horasCancelacion: 24
 privada: true
 ratingProveedor: 5.0
 numeroOpiniones: 3
@@ -46,7 +47,7 @@ informacionImportante:
   - "Visita de unas 2 horas en Javier y parada de 45 minutos en Ujué"
   - "Si quieres añadir el Palacio Real de Olite o un almuerzo, dínoslo por WhatsApp y te confirmamos si es posible y el precio"
   - "Adaptada para sillas de ruedas y carritos; hay sillas infantiles si se piden"
-politicaCancelacion: "Las condiciones de cancelación las fija el organizador y te las confirmamos por escrito antes de pagar."
+politicaCancelacion: "Cancelación gratuita hasta 24 horas antes, con reembolso íntegro."
 opinionEditorial: "Javier y Leyre están a unos 50 kilómetros de Pamplona, uno al lado del otro, y no tienen transporte público práctico. En privado se hacen sin prisas y se puede alargar hasta Ujué. Es bastante más cara que la excursión en grupo por Olite, Ujué, Javier y Leyre: compensa si sois cuatro o más, si queréis guía en inglés o si preferís ir a vuestro ritmo."
 preguntasFrecuentes:
 - pregunta: "¿Cuánto dura?"

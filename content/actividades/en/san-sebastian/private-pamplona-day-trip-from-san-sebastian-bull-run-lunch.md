@@ -15,7 +15,8 @@ idiomas:
 - en
 proveedor: whatsapp
 urlReserva: "https://wa.me/34917647730?text=Hello%2C%20I%20would%20like%20to%20book%20%C2%ABPrivate%20Pamplona%20Day%20Trip%20from%20San%20Sebasti%C3%A1n%20or%20Bilbao%C2%BB.%20Leaving%20from%3A%20%E2%80%A6%20Date%3A%20%E2%80%A6%20People%3A%20%E2%80%A6"
-cancelacionGratuita: false
+cancelacionGratuita: true
+horasCancelacion: 24
 privada: true
 ratingProveedor: 5.0
 numeroOpiniones: 19
@@ -46,7 +47,7 @@ informacionImportante:
   - "The price is per person for a booking of 2; it drops with more travellers. We give you a fixed price by WhatsApp"
   - "The Cathedral is left until last, in case you want to go in on your own after the tour (ticket not included)"
   - "Suitable for wheelchairs and pushchairs; child seats available on request"
-politicaCancelacion: "The cancellation terms are set by the organiser and we confirm them to you in writing before you pay."
+politicaCancelacion: "Free cancellation up to 24 hours before, with a full refund."
 opinionEditorial: "Pamplona is just over an hour from San Sebastián and can be walked in a morning, so it works well as a day trip. This private version takes care of door-to-door transport and lunch, at the city's best-known café. It is expensive for two; with four or more the price per person drops and starts to compare well with taking the bus on your own."
 preguntasFrecuentes:
 - pregunta: "Where does it leave from?"

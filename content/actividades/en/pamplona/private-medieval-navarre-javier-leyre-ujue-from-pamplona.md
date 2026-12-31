@@ -15,7 +15,8 @@ idiomas:
 - en
 proveedor: whatsapp
 urlReserva: "https://wa.me/34917647730?text=Hello%2C%20I%20would%20like%20to%20book%20%C2%ABPrivate%20Medieval%20Navarre%3A%20Javier%2C%20Leyre%20and%20Uju%C3%A9%C2%BB.%20Date%3A%20%E2%80%A6%20People%3A%20%E2%80%A6"
-cancelacionGratuita: false
+cancelacionGratuita: true
+horasCancelacion: 24
 privada: true
 ratingProveedor: 5.0
 numeroOpiniones: 3
@@ -46,7 +47,7 @@ informacionImportante:
   - "About 2 hours at Javier and a 45-minute stop in Ujué"
   - "If you would like to add the Royal Palace of Olite or lunch, tell us on WhatsApp and we will confirm whether it is possible and the price"
   - "Suitable for wheelchairs and pushchairs; child seats available on request"
-politicaCancelacion: "The cancellation terms are set by the organiser and we confirm them to you in writing before you pay."
+politicaCancelacion: "Free cancellation up to 24 hours before, with a full refund."
 opinionEditorial: "Javier and Leyre are about 50 kilometres from Pamplona, next to each other, with no practical public transport. Privately you can take them at your own pace and carry on to Ujué. It costs a good deal more than a group excursion, so it pays off if there are four or more of you or if you want an English-speaking guide, since the group trips run in Spanish only."
 preguntasFrecuentes:
 - pregunta: "How long does it take?"

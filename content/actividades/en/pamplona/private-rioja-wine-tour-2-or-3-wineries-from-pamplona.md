@@ -15,7 +15,8 @@ idiomas:
 - en
 proveedor: whatsapp
 urlReserva: "https://wa.me/34917647730?text=Hello%2C%20I%20would%20like%20to%20book%20%C2%ABPrivate%20Rioja%20Wine%20Tour%20from%20Pamplona%C2%BB.%20Option%20%282%20wineries%2C%203%20wineries%20or%202%20wineries%20with%20lunch%29%3A%20%E2%80%A6%20Date%3A%20%E2%80%A6%20People%3A%20%E2%80%A6"
-cancelacionGratuita: false
+cancelacionGratuita: true
+horasCancelacion: 24
 privada: true
 ratingProveedor: 5.0
 numeroOpiniones: 2
@@ -47,7 +48,7 @@ informacionImportante:
   - "The specific wineries depend on the date and availability; they are confirmed when you book"
   - "Guide in English or Spanish; Portuguese and French on request"
   - "Not suitable for wheelchairs"
-politicaCancelacion: "The cancellation terms are set by the organiser and we confirm them to you in writing before you pay."
+politicaCancelacion: "Free cancellation up to 24 hours before, with a full refund."
 opinionEditorial: "Rioja Alavesa is just over an hour from Pamplona and has the wineries with the most striking architecture. This is the private version: you choose how many wineries and whether to have lunch at one. If you only want to taste and see Laguardia, the group tour costs less than a third; going private makes sense for a group, a celebration or anyone set on a particular winery."
 preguntasFrecuentes:
 - pregunta: "Which wineries do you visit?"

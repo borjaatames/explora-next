@@ -15,7 +15,8 @@ idiomas:
 - en
 proveedor: whatsapp
 urlReserva: "https://wa.me/34917647730?text=Hola%2C%20quiero%20reservar%20%C2%ABPamplona%20en%20privado%20desde%20San%20Sebasti%C3%A1n%20o%20Bilbao%C2%BB.%20Salida%20desde%3A%20%E2%80%A6%20Fecha%3A%20%E2%80%A6%20Personas%3A%20%E2%80%A6"
-cancelacionGratuita: false
+cancelacionGratuita: true
+horasCancelacion: 24
 privada: true
 ratingProveedor: 5.0
 numeroOpiniones: 19
@@ -46,7 +47,7 @@ informacionImportante:
   - "El precio es por persona para una reserva de 2; con más viajeros baja. Te damos precio cerrado por WhatsApp"
   - "La Catedral se deja para el final, por si quieres entrar por tu cuenta después de la visita (entrada no incluida)"
   - "Adaptada para sillas de ruedas y carritos; hay sillas infantiles si se piden"
-politicaCancelacion: "Las condiciones de cancelación las fija el organizador y te las confirmamos por escrito antes de pagar."
+politicaCancelacion: "Cancelación gratuita hasta 24 horas antes, con reembolso íntegro."
 opinionEditorial: "Pamplona está a poco más de una hora de San Sebastián y se recorre a pie en una mañana, así que encaja bien como excursión de un día. Esta versión privada resuelve el transporte puerta a puerta y la comida, en el café más conocido de la ciudad. Es cara para dos; con cuatro o más el precio por persona baja y empieza a compensar frente a ir en autobús por libre."
 preguntasFrecuentes:
 - pregunta: "¿Desde dónde sale?"
