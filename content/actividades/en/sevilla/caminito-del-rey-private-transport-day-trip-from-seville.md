@@ -83,7 +83,6 @@ imagenAlt: 'Caminito del Rey walkways over the Gaitanes gorge'
 ratingProveedor: 5.0
 numeroOpiniones: 4
 publicada: true
-indexar: false
 destacada: false
 fecha: '2026-10-24'
 galeria:

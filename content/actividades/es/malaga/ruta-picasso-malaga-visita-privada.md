@@ -74,7 +74,6 @@ keywords:
 imagen: /images/actividades/malaga/museo-picasso/fachada-museo.webp
 imagenAlt: 'Fachada con el nombre del Museo Picasso Málaga'
 publicada: true
-indexar: false
 destacada: false
 fecha: '2026-10-24'
 galeria:

@@ -75,7 +75,6 @@ keywords:
 imagen: /images/actividades/cordoba/mezquita/puerta-perdon-torre.webp
 imagenAlt: 'Puerta del Perdón y torre campanario'
 publicada: true
-indexar: false
 destacada: false
 fecha: '2026-10-24'
 galeria:

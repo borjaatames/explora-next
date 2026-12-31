@@ -85,7 +85,6 @@ galeria:
 - src: /images/actividades/sevilla/wikimedia/sevilla-catedral-interior-02.webp
   alt: 'Gothic vaults of Seville Cathedral'
 publicada: true
-indexar: false
 destacada: false
 fecha: '2026-10-10'
 fecha_actualizacion: '2026-10-10'

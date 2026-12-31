@@ -70,7 +70,6 @@ keywords:
 imagen: /images/actividades/sevilla/triana/triana-pexels-40246298.webp
 imagenAlt: 'Casas de colores de la calle Betis en Triana'
 publicada: true
-indexar: false
 destacada: false
 fecha: '2026-10-24'
 galeria:
