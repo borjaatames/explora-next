@@ -22,3 +22,5 @@ jerez-de-la-frontera: ciudades/hero/jerez-de-la-frontera.webp (Wikimedia, Diego 
 
 10-12-2026 (Claude): segovia, san-sebastian, zaragoza, cartagena, almeria, jaen -> recorte 1400x1050 de public/images/ciudades/hero/<slug>.webp (créditos en public/images/ciudades/hero/CREDITOS.md)
 10-12-2026 (Claude): huelva, toledo, santander, logrono, asturias, menorca -> recorte 1400x1050 de public/images/ciudades/hero/<slug>.webp
+
+pamplona.jpg — "Ayuntamiento de Pamplona 2023.jpg", Ramón Durán, CC BY 2.0, Wikimedia Commons (recorte 1400×1050). Añadida el 31 dic 2026.
