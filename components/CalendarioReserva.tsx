@@ -6,6 +6,7 @@ import { construirUrlViatorFicha } from "@/lib/sem/url-builder-ficha";
 import { urlGygConCanal } from "@/lib/canalVisita";
 import SelloProveedor from "./SelloProveedor";
 import type { ProveedorActividad } from "@/lib/afiliados";
+import type { FechasValidas } from "@/lib/actividades";
 
 type Props = {
   idioma: Idioma;
@@ -37,6 +38,8 @@ type Props = {
   textoIdiomas: string;
   textoCancelacionHorasAntes: string;
   textoCancelacionGratuita: string;
+  /** Solo para actividades de fechas fijas: abre el calendario en ese mes y limita los días. */
+  fechasValidas?: FechasValidas;
 };
 
 type Strings = {
@@ -269,12 +272,17 @@ export default function CalendarioReserva({
   textoCancelacionHorasAntes,
   textoCancelacionGratuita,
   proveedor,
+  fechasValidas,
 }: Props) {
   const t = dictFor(idioma);
   const hoy = useMemo(() => new Date(), []);
 
+  const rango = useMemo(() => rangoDeFechas(fechasValidas), [fechasValidas]);
+  // Mes de arranque: el de la actividad si es de fechas fijas y aún no ha pasado.
+  const inicio = rango && rango.hasta >= hoy ? (rango.desde > hoy ? rango.desde : hoy) : hoy;
+
   const [mesVisible, setMesVisible] = useState<{ year: number; month: number }>(
-    { year: hoy.getFullYear(), month: hoy.getMonth() }
+    { year: inicio.getFullYear(), month: inicio.getMonth() }
   );
   const [fechaSeleccionada, setFechaSeleccionada] = useState<Date | null>(null);
 
@@ -298,7 +306,7 @@ export default function CalendarioReserva({
 
   function elegirDia(dia: Date | null) {
     if (!dia) return;
-    if (esPasado(dia, hoy)) return;
+    if (esPasado(dia, hoy) || fueraDeRango(dia, rango)) return;
     setFechaSeleccionada(dia);
   }
 
@@ -424,6 +432,9 @@ export default function CalendarioReserva({
           <p className="text-xs font-semibold text-piedra-700 mb-2">
             {t.compruebaDisponibilidad}
           </p>
+          {fechasValidas?.texto && (
+            <p className="text-xs text-piedra-700 mb-2">{fechasValidas.texto}</p>
+          )}
           <div className="border border-piedra-200 rounded-lg p-3">
             <div className="flex items-center justify-between mb-2">
               <button
@@ -462,6 +473,7 @@ export default function CalendarioReserva({
                   key={idx}
                   dia={dia}
                   hoy={hoy}
+                  rango={rango}
                   fechaSeleccionada={fechaSeleccionada}
                   onClick={() => elegirDia(dia)}
                   meses={t.meses}
@@ -527,6 +539,7 @@ export default function CalendarioReserva({
 type BotonDiaProps = {
   dia: Date | null;
   hoy: Date;
+  rango: Rango | null;
   fechaSeleccionada: Date | null;
   onClick: () => void;
   meses: readonly string[];
@@ -536,6 +549,7 @@ type BotonDiaProps = {
 function BotonDia({
   dia,
   hoy,
+  rango,
   fechaSeleccionada,
   onClick,
   meses,
@@ -543,7 +557,7 @@ function BotonDia({
 }: BotonDiaProps) {
   if (!dia) return <div aria-hidden="true" className="py-2" />;
 
-  const enPasado = esPasado(dia, hoy);
+  const enPasado = esPasado(dia, hoy) || fueraDeRango(dia, rango);
   const seleccionado =
     fechaSeleccionada !== null && esMismaFecha(dia, fechaSeleccionada);
 
@@ -601,4 +615,23 @@ function esPasado(dia: Date, hoy: Date): boolean {
     hoy.getDate()
   ).getTime();
   return dia.getTime() < inicioHoy;
+}
+
+type Rango = { desde: Date; hasta: Date };
+
+function fechaLocal(iso: string): Date {
+  const [a, m, d] = iso.split("-").map(Number);
+  return new Date(a, m - 1, d);
+}
+
+function rangoDeFechas(f: FechasValidas | undefined): Rango | null {
+  if (!f) return null;
+  const hasta = fechaLocal(f.hasta);
+  hasta.setHours(23, 59, 59, 999);
+  return { desde: fechaLocal(f.desde), hasta };
+}
+
+function fueraDeRango(dia: Date, rango: Rango | null): boolean {
+  if (!rango) return false;
+  return dia < rango.desde || dia > rango.hasta;
 }

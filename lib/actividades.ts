@@ -240,6 +240,12 @@ export type ActividadFrontmatter = {
    */
   avisoReserva?: string;
   /**
+   * Actividad que solo existe en unas fechas concretas (p. ej. San Fermín).
+   * El calendario de reserva se abre en ese mes y solo deja elegir esos días.
+   * `desde` y `hasta` en formato AAAA-MM-DD; `texto` se muestra sobre el calendario.
+   */
+  fechasValidas?: FechasValidas;
+  /**
    * Otra ficha de la misma ciudad (slug del mismo idioma) que ofrecer cuando
    * esta suele agotarse o hay una opción claramente mejor. `motivo` es una
    * frase cierta y estática: nunca fechas ni plazas inventadas.
@@ -695,6 +701,7 @@ function construirListItem(
 
     opinionEditorial: fm.opinionEditorial,
     resenasClientes: leerResenasClientes(fm.resenasClientes),
+    fechasValidas: leerFechasValidas(fm.fechasValidas),
     avisoReserva:
       typeof fm.avisoReserva === "string" && fm.avisoReserva.trim()
         ? fm.avisoReserva.trim()
@@ -914,4 +921,20 @@ function leerPreciosGrupo(valor: unknown): PrecioGrupo[] | undefined {
     )
     .sort((a, b) => a.personas - b.personas);
   return precios.length >= 2 ? precios : undefined;
+}
+
+export type FechasValidas = { desde: string; hasta: string; texto?: string };
+
+const RE_FECHA_ISO = /^\d{4}-\d{2}-\d{2}$/;
+
+function leerFechasValidas(valor: unknown): FechasValidas | undefined {
+  if (typeof valor !== "object" || valor === null) return undefined;
+  const v = valor as Record<string, unknown>;
+  const desde = typeof v.desde === "string" ? v.desde : "";
+  const hasta = typeof v.hasta === "string" ? v.hasta : "";
+  if (!RE_FECHA_ISO.test(desde) || !RE_FECHA_ISO.test(hasta) || hasta < desde) {
+    return undefined;
+  }
+  const texto = typeof v.texto === "string" && v.texto.trim() ? v.texto.trim() : undefined;
+  return { desde, hasta, texto };
 }

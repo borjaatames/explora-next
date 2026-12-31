@@ -18,6 +18,10 @@ urlReserva: "https://wa.me/34917647730?text=Hi%2C%20I%20would%20like%20to%20book
 cancelacionGratuita: false
 privada: true
 avisoReserva: "Booked by WhatsApp: we confirm the balcony with the organiser and send you a secure payment link. It only happens one day a year: 6 July."
+fechasValidas:
+  desde: "2027-07-06"
+  hasta: "2027-07-06"
+  texto: "Only on 6 July 2027, the day of the chupinazo."
 highlights:
 - "The chupinazo from a balcony, away from the crush in the square"
 - "Champagne toast as the rocket goes up"

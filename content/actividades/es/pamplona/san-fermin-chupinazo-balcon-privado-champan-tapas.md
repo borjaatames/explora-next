@@ -18,6 +18,10 @@ urlReserva: "https://wa.me/34917647730?text=Hola%2C%20quiero%20reservar%20%C2%AB
 cancelacionGratuita: false
 privada: true
 avisoReserva: "Se reserva por WhatsApp: confirmamos el balcón con el organizador y te enviamos un enlace de pago seguro. Solo hay un día al año: el 6 de julio."
+fechasValidas:
+  desde: "2027-07-06"
+  hasta: "2027-07-06"
+  texto: "Solo el 6 de julio de 2027, el día del chupinazo."
 highlights:
 - "El chupinazo desde un balcón, sin las apreturas de la plaza"
 - "Brindis con champán cuando sale el cohete"

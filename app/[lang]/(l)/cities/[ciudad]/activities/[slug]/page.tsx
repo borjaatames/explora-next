@@ -349,6 +349,7 @@ export default async function ActividadPage({ params }: Props) {
       horasCancelacion={actividad.horasCancelacion}
       ratingProveedor={actividad.ratingProveedor}
       numeroOpiniones={actividad.numeroOpiniones}
+      fechasValidas={actividad.fechasValidas}
       urlReservaBase={urlReservaBase}
       nombreProveedor={nombreComercialProveedor}
       textoReservar={dict.actividades.reservar}
@@ -904,6 +905,7 @@ export default async function ActividadPage({ params }: Props) {
       {actividad.proveedor !== "bokun" && (
         <StickyReservaMovil
           anclaWidget={tourWidget ? ANCLA_WIDGET_GYG : undefined}
+          fechasValidas={actividad.fechasValidas}
           aviso={actividad.avisoReserva}
           idioma={lang}
           precio={`${dict.actividades.desde} ${precio}`}

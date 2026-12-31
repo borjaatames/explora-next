@@ -11,6 +11,7 @@ import type { Idioma } from "@/lib/i18n/types";
 const CalendarioReserva = dynamic(() => import("./CalendarioReserva"), {
   ssr: false,
 });
+import type { FechasValidas } from "@/lib/actividades";
 
 type Props = {
   idioma: Idioma;
@@ -38,6 +39,7 @@ type Props = {
   textoCancelacionGratuita: string;
   /** Aviso de disponibilidad cierto (frontmatter `avisoReserva`). */
   aviso?: string;
+  fechasValidas?: FechasValidas;
   /**
    * Id del widget de disponibilidad GYG de la ficha. Si está en la página
    * (prueba del widget), el CTA baja hasta él en vez
@@ -134,6 +136,7 @@ export default function StickyReservaMovil({
   textoCancelacionHorasAntes,
   textoCancelacionGratuita,
   aviso,
+  fechasValidas,
   anclaWidget,
 }: Props) {
   const t = dictFor(idioma);
@@ -276,6 +279,7 @@ export default function StickyReservaMovil({
                 horasCancelacion={horasCancelacion}
                 ratingProveedor={ratingProveedor}
                 numeroOpiniones={numeroOpiniones}
+                fechasValidas={fechasValidas}
                 urlReservaBase={urlReservaBase}
                 nombreProveedor={nombreProveedor}
                 textoReservar={textoReservar}

@@ -19,6 +19,10 @@ cancelacionGratuita: false
 ratingProveedor: 4.5
 numeroOpiniones: 37
 avisoReserva: "Booked by WhatsApp: we confirm your place with the organiser and send you a secure payment link. San Fermín balconies fill up months ahead."
+fechasValidas:
+  desde: "2027-07-07"
+  hasta: "2027-07-14"
+  texto: "Only from 7 to 14 July 2027, the San Fermín bull-run days."
 highlights:
 - "Balcony at the Estafeta corner, the most photographed stretch of the run"
 - "Buffet breakfast with local produce after the run"

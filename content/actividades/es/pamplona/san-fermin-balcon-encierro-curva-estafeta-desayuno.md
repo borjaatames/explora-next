@@ -19,6 +19,10 @@ cancelacionGratuita: false
 ratingProveedor: 4.5
 numeroOpiniones: 37
 avisoReserva: "Se reserva por WhatsApp: confirmamos la plaza con el organizador y te enviamos un enlace de pago seguro. Los balcones de San Fermín se llenan con meses de antelación."
+fechasValidas:
+  desde: "2027-07-07"
+  hasta: "2027-07-14"
+  texto: "Solo del 7 al 14 de julio de 2027, los días de encierro de San Fermín."
 highlights:
 - "Balcón en la curva de Estafeta, el tramo más fotografiado del encierro"
 - "Desayuno buffet con productos de la zona tras la carrera"
