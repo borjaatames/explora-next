@@ -2,7 +2,7 @@
 titulo: "Navarra medieval en privado: Castillo de Javier, Leyre y Ujué desde Pamplona"
 slug: navarra-medieval-privado-javier-leyre-ujue-desde-pamplona
 ciudad: pamplona
-descripcion: "Excursión privada desde Pamplona al Castillo de Javier, el monasterio de Leyre y el pueblo medieval de Ujué, con recogida en el hotel y entradas incluidas. Valorada con 5/5. Desde 300 € por persona."
+descripcion: "Excursión privada desde Pamplona al Castillo de Javier, el monasterio de Leyre y el pueblo medieval de Ujué, con recogida en el hotel, entradas y un plato de migas incluidos. Valorada con 5/5. Desde 300 € por persona."
 slugs:
   es: navarra-medieval-privado-javier-leyre-ujue-desde-pamplona
   en: private-medieval-navarre-javier-leyre-ujue-from-pamplona
@@ -31,8 +31,9 @@ incluye:
 - "Recogida y regreso en tu hotel o apartamento de Pamplona"
 - "Guía local en español o inglés"
 - "Entradas al Castillo de Javier y al monasterio de Leyre"
+- "Un plato de migas"
 noIncluye:
-- "Comida y bebida"
+- "Resto de la comida y bebidas"
 puntoEncuentro:
   texto: "Recogida en tu hotel o apartamento de Pamplona. La hora se acuerda al confirmar la reserva."
   latitud: 42.817
@@ -45,7 +46,7 @@ informacionImportante:
   - "Actividad privada: solo participa vuestro grupo"
   - "El precio es por persona para una reserva de 2; con más viajeros baja. Te damos precio cerrado por WhatsApp"
   - "Visita de unas 2 horas en Javier y parada de 45 minutos en Ujué"
-  - "Si quieres añadir el Palacio Real de Olite o un almuerzo, dínoslo por WhatsApp y te confirmamos si es posible y el precio"
+  - "Si quieres añadir el Palacio Real de Olite o un almuerzo completo, dínoslo por WhatsApp y te confirmamos si es posible y el precio"
   - "Adaptada para sillas de ruedas y carritos; hay sillas infantiles si se piden"
 politicaCancelacion: "Cancelación gratuita hasta 24 horas antes, con reembolso íntegro."
 opinionEditorial: "Javier y Leyre están a unos 50 kilómetros de Pamplona, uno al lado del otro, y no tienen transporte público práctico. En privado se hacen sin prisas y se puede alargar hasta Ujué. Es bastante más cara que la excursión en grupo por Olite, Ujué, Javier y Leyre: compensa si sois cuatro o más, si queréis guía en inglés o si preferís ir a vuestro ritmo."
@@ -57,7 +58,7 @@ preguntasFrecuentes:
 - pregunta: "¿Cómo se reserva y se paga?"
   respuesta: "Nos escribes por WhatsApp con la fecha y cuántos sois. Confirmamos la disponibilidad con el organizador y te mandamos un enlace de pago seguro con tarjeta."
 - pregunta: "¿Incluye la comida?"
-  respuesta: "No. Se para a comer en la zona y cada uno paga lo suyo."
+  respuesta: "Incluye un plato de migas, típico de la zona. Lo demás que pidáis se paga aparte."
 categoria: excursionesDia
 keywords:
 - "castillo de javier desde pamplona"

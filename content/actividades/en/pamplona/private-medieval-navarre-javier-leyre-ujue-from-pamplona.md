@@ -2,7 +2,7 @@
 titulo: "Private Medieval Navarre Tour: Javier Castle, Leyre and Ujué from Pamplona"
 slug: private-medieval-navarre-javier-leyre-ujue-from-pamplona
 ciudad: pamplona
-descripcion: "Private day trip from Pamplona to Javier Castle, Leyre Monastery and the medieval village of Ujué, with hotel pick-up and entrance fees included. Rated 5/5. From €300 per person."
+descripcion: "Private day trip from Pamplona to Javier Castle, Leyre Monastery and the medieval village of Ujué, with hotel pick-up, entrance fees and a plate of migas included. Rated 5/5. From €300 per person."
 slugs:
   es: navarra-medieval-privado-javier-leyre-ujue-desde-pamplona
   en: private-medieval-navarre-javier-leyre-ujue-from-pamplona
@@ -31,8 +31,9 @@ incluye:
 - "Pick-up and drop-off at your hotel or apartment in Pamplona"
 - "Local guide in English or Spanish"
 - "Entrance to Javier Castle and Leyre Monastery"
+- "A plate of migas, a traditional dish of fried breadcrumbs"
 noIncluye:
-- "Food and drinks"
+- "Other food and drinks"
 puntoEncuentro:
   texto: "Pick-up at your hotel or apartment in Pamplona. The time is agreed when the booking is confirmed."
   latitud: 42.817
@@ -45,7 +46,7 @@ informacionImportante:
   - "Private activity: only your group takes part"
   - "The price is per person for a booking of 2; it drops with more travellers. We give you a fixed price by WhatsApp"
   - "About 2 hours at Javier and a 45-minute stop in Ujué"
-  - "If you would like to add the Royal Palace of Olite or lunch, tell us on WhatsApp and we will confirm whether it is possible and the price"
+  - "If you would like to add the Royal Palace of Olite or a full lunch, tell us on WhatsApp and we will confirm whether it is possible and the price"
   - "Suitable for wheelchairs and pushchairs; child seats available on request"
 politicaCancelacion: "Free cancellation up to 24 hours before, with a full refund."
 opinionEditorial: "Javier and Leyre are about 50 kilometres from Pamplona, next to each other, with no practical public transport. Privately you can take them at your own pace and carry on to Ujué. It costs a good deal more than a group excursion, so it pays off if there are four or more of you or if you want an English-speaking guide, since the group trips run in Spanish only."
@@ -57,7 +58,7 @@ preguntasFrecuentes:
 - pregunta: "How do I book and pay?"
   respuesta: "Message us on WhatsApp with the date and the number of people. We confirm availability with the organiser and send you a secure card payment link."
 - pregunta: "Is lunch included?"
-  respuesta: "No. There is a lunch stop in the area and everyone pays for their own."
+  respuesta: "A plate of migas is included, a traditional local dish of fried breadcrumbs. Anything else you order is paid separately."
 categoria: excursionesDia
 keywords:
 - "javier castle tour from pamplona"

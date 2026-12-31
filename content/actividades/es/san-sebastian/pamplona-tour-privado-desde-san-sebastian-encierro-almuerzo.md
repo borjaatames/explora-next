@@ -2,7 +2,7 @@
 titulo: "Pamplona en privado desde San Sebastián o Bilbao: visita, recorrido del encierro y almuerzo"
 slug: pamplona-tour-privado-desde-san-sebastian-encierro-almuerzo
 ciudad: san-sebastian
-descripcion: "Excursión privada a Pamplona con recogida en tu hotel de San Sebastián o Bilbao: Casco Viejo, recorrido del encierro y almuerzo de 3 platos en el Café Iruña. Valorada con 5/5 por 19 viajeros. Desde 320 € por persona."
+descripcion: "Excursión privada a Pamplona con recogida en tu hotel de San Sebastián o Bilbao: Casco Viejo, recorrido del encierro y almuerzo de 3 platos, a elegir entre Tolosa y el Café Iruña. Valorada con 5/5 por 19 viajeros. Desde 320 € por persona."
 slugs:
   es: pamplona-tour-privado-desde-san-sebastian-encierro-almuerzo
   en: private-pamplona-day-trip-from-san-sebastian-bull-run-lunch
@@ -25,12 +25,12 @@ highlights:
 - "Recogida y regreso en tu hotel de San Sebastián o Bilbao"
 - "El recorrido del encierro, de los corrales de Santo Domingo a la plaza de toros"
 - "Plaza del Castillo, Ayuntamiento, Taconera y mirador del Caballo Blanco"
-- "Almuerzo de 3 platos en el Café Iruña, el café de Hemingway"
+- "Almuerzo de 3 platos a elegir: restaurante Elketa, en Tolosa, volviendo por la montaña, o Café Iruña, el café de Hemingway en Pamplona"
 incluye:
 - "Vehículo privado con aire acondicionado"
 - "Recogida y regreso en tu hotel"
 - "Guía bilingüe en español e inglés"
-- "Almuerzo de 3 platos en el Café Iruña"
+- "Almuerzo de 3 platos en el restaurante Elketa (Tolosa) o en el Café Iruña (Pamplona), a tu elección"
 noIncluye:
 - "Bebidas fuera del menú"
 - "Entrada a la Catedral de Pamplona"
@@ -48,7 +48,7 @@ informacionImportante:
   - "La Catedral se deja para el final, por si quieres entrar por tu cuenta después de la visita (entrada no incluida)"
   - "Adaptada para sillas de ruedas y carritos; hay sillas infantiles si se piden"
 politicaCancelacion: "Cancelación gratuita hasta 24 horas antes, con reembolso íntegro."
-opinionEditorial: "Pamplona está a poco más de una hora de San Sebastián y se recorre a pie en una mañana, así que encaja bien como excursión de un día. Esta versión privada resuelve el transporte puerta a puerta y la comida, en el café más conocido de la ciudad. Es cara para dos; con cuatro o más el precio por persona baja y empieza a compensar frente a ir en autobús por libre."
+opinionEditorial: "Pamplona está a poco más de una hora de San Sebastián y se recorre a pie en una mañana, así que encaja bien como excursión de un día. Esta versión privada resuelve el transporte puerta a puerta y la comida. El organizador recomienda comer en Elketa: se vuelve por la montaña y se para en Tolosa, que es más curioso. El Café Iruña es la opción clásica, en plena Plaza del Castillo. Es cara para dos; con cuatro o más el precio por persona baja y empieza a compensar frente a ir en autobús por libre."
 preguntasFrecuentes:
 - pregunta: "¿Desde dónde sale?"
   respuesta: "Desde tu hotel de San Sebastián o de Bilbao, a elegir al reservar."
@@ -57,7 +57,7 @@ preguntasFrecuentes:
 - pregunta: "¿Cómo se reserva y se paga?"
   respuesta: "Nos escribes por WhatsApp con la fecha y cuántos sois. Confirmamos la disponibilidad con el organizador y te mandamos un enlace de pago seguro con tarjeta."
 - pregunta: "¿Qué incluye el almuerzo?"
-  respuesta: "Tres platos en el Café Iruña, en la Plaza del Castillo. Las bebidas fuera del menú se pagan aparte."
+  respuesta: "Tres platos, y eliges dónde: en el restaurante Elketa, en Tolosa, volviendo por la montaña, o en el Café Iruña, en la Plaza del Castillo de Pamplona. Dinos cuál prefieres al reservar. Las bebidas fuera del menú se pagan aparte."
 categoria: excursionesDia
 keywords:
 - "pamplona desde san sebastian"
