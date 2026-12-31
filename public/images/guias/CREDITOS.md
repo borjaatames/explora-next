@@ -139,3 +139,6 @@ Créditos añadidos el 23-10-2026 (misma foto que otra ya acreditada):
 | que-ver-en-comillas.jpg | /images/actividades/santander/capricho/capricho-w01.webp | capricho-w01.webp — "El Capricho Gaudí 02.jpg", Triplecaña, CC BY-SA 4.0, Wikimedia Commons (recorte 1600×1200). |
 | calblanque-y-la-manga-playas.jpg | g8_calblanque.jpg | Wikimedia Commons · File:Playa de Calblanque.jpg · José Miguel Grandal · CC BY-SA 4.0 |
 | hoces-del-duraton-como-visitar.jpg | g8_duraton1.jpg | Wikimedia Commons · File:Hoces Duratón hoces y ermita de san frutos.JPG · Txo · Dominio público |
+| san-fermin-2027-fechas-encierro-como-verlo.jpg | /images/actividades/pamplona/encierro/encierro-toros-corredores-desde-arriba.webp | "Primer encierro sanfermines 2019 (28904498487).jpg", San Fermin Pamplona Navarra, CC0, Wikimedia Commons (recorte 1200×630). |
+| que-ver-en-pamplona-en-un-dia.jpg | /images/actividades/pamplona/plaza-del-castillo/plaza-del-castillo-kiosco.webp | "Kiosco of Plaza del Castillo - Pamplona, Spain - July 17, 2024.jpg", Giorgio Galeotti, CC BY-SA 4.0, Wikimedia Commons (recorte 1200×630). |
+| excursiones-desde-pamplona.jpg | /images/actividades/pamplona/irati/selva-de-irati-otono.webp | "SELVA DE IRATI 5.jpg", Pacodonderis, CC BY-SA 4.0, Wikimedia Commons (recorte 1200×630). |
