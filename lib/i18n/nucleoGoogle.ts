@@ -989,6 +989,10 @@ export const NUCLEO_GOOGLE: ReadonlySet<string> = new Set<string>([
   "/en/guides/barcelona/sagrada-familia-private-tour-prices-which-to-choose",
   "/ciudades/pamplona",
   "/en/cities/pamplona",
+  "/ciudades/pamplona/actividades/san-fermin-balcon-encierro-curva-estafeta-desayuno",
+  "/ciudades/pamplona/actividades/san-fermin-chupinazo-balcon-privado-champan-tapas",
+  "/en/cities/pamplona/activities/san-fermin-bull-run-balcony-estafeta-corner-breakfast",
+  "/en/cities/pamplona/activities/san-fermin-chupinazo-private-balcony-champagne-tapas",
 ]);
 
 export function enNucleoGoogle(ruta: string): boolean {
