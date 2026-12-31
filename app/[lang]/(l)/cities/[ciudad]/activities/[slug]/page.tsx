@@ -50,7 +50,7 @@ import MapaPuntoEncuentro from "@/components/MapaPuntoEncuentro";
 import FaqActividad from "@/components/FaqActividad";
 import BotonVolverFicha from "@/components/ficha/BotonVolverFicha";
 import ActividadesRecomendadasGuia from "@/components/guia/ActividadesRecomendadasGuia";
-import { obtenerParecidasConTipo, obtenerPrivadasParaGuia } from "@/lib/recomendaciones";
+import { fechasCompatibles, obtenerParecidasConTipo, obtenerPrivadasParaGuia } from "@/lib/recomendaciones";
 import BandaVersionPrivada from "@/components/ficha/BandaVersionPrivada";
 import OtrasVersiones from "@/components/ficha/OtrasVersiones";
 import AvisoEntradasAgotadas, { AvisoComparativaPrivada } from "@/components/ficha/AvisoEntradasAgotadas";
@@ -215,7 +215,8 @@ export default async function ActividadPage({ params }: Props) {
           params.ciudad,
           { slug: actividad.slug, titulo: actividad.titulo, keywords: actividad.keywords },
           1,
-          2
+          2,
+          (a) => fechasCompatibles(actividad, a)
         )[0];
   const actividadesParecidas = parecidas.actividades;
   const otrasVersiones = parecidas.tipo === "casiIguales" ? parecidas.actividades : [];

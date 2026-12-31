@@ -1,5 +1,5 @@
 import { obtenerListaActividadesPorCiudad } from "./actividades";
-import type { ActividadListItem } from "./actividades";
+import type { ActividadListItem, FechasValidas } from "./actividades";
 import { tokensDe } from "./guias";
 import type { Idioma } from "./i18n/types";
 
@@ -127,7 +127,25 @@ type FichaReferencia = {
   categoria: string;
   keywords?: string[];
   atraccionesRelacionadas?: string[];
+  fechasValidas?: FechasValidas;
 };
+
+/**
+ * Una actividad de fechas fijas (p. ej. San Fermín) solo es otra versión de
+ * otra si coinciden en algún día: el chupinazo (6 de julio) no es la versión
+ * privada del encierro (del 7 al 14) aunque compartan casi todo el título.
+ */
+export function fechasCompatibles(
+  a: { fechasValidas?: FechasValidas },
+  b: { fechasValidas?: FechasValidas }
+): boolean {
+  if (!a.fechasValidas && !b.fechasValidas) return true;
+  if (!a.fechasValidas || !b.fechasValidas) return false;
+  return (
+    a.fechasValidas.desde <= b.fechasValidas.hasta &&
+    b.fechasValidas.desde <= a.fechasValidas.hasta
+  );
+}
 
 // Palabras que aparecen en casi todas las fichas y no dicen de qué va.
 const GENERICAS_FICHA = new Set([
@@ -211,6 +229,7 @@ export function obtenerParecidasConTipo(
       const negadosOtra = tokensNegados(a.titulo, ciudad);
       // Una niega lo que la otra incluye (con/sin Nazaríes): no son la misma.
       const contradice =
+        !fechasCompatibles(actual, a) ||
         comunes(negadosOtra, tituloActual) > comunes(negadosOtra, negadosActual) ||
         comunes(negadosActual, titulo) > comunes(negadosActual, negadosOtra);
       return {
@@ -302,7 +321,8 @@ export function obtenerPrivadasParaGuia(
   ciudad: string,
   guia: GuiaReferencia,
   limite: number = 3,
-  minimoPuntos: number = 1
+  minimoPuntos: number = 1,
+  filtro: (a: ActividadListItem) => boolean = () => true
 ): ActividadListItem[] {
   const yaEnlazadas = new Set(guia.actividades ?? []);
   // Los viajes de varios días no encajan como plan dentro de una guía de ciudad.
@@ -310,6 +330,7 @@ export function obtenerPrivadasParaGuia(
   const privadas = obtenerListaActividadesPorCiudad(idioma, ciudad).filter(
     (a) =>
       a.privada === true &&
+      filtro(a) &&
       !yaEnlazadas.has(a.slugs?.es ?? a.slug) &&
       (a.duracionMinutos ?? 0) <= UN_DIA_MINUTOS &&
       !/\d+\s*(días|dias|days|tage)\b/i.test(a.duracion ?? "")

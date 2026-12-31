@@ -101,7 +101,7 @@ export default function BandaVersionPrivada({ privada, idioma }: Props) {
         <strong className="font-semibold text-piedra-900">
           {t.pregunta}
         </strong>{" "}
-        {t.version}: {cifra}.
+        {t.version}: {cifra.endsWith(".") ? cifra : `${cifra}.`}
       </span>
       <span className="text-sm font-semibold text-anil-600 group-hover:text-anil-700">
         {t.ver}
