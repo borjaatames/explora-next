@@ -49,7 +49,7 @@ informacionImportante:
   - "Actividad privada: solo participa vuestro grupo"
   - "No está adaptado para sillas de ruedas"
   - "El precio es por persona para una reserva de 2; para otros tamaños de grupo te damos precio cerrado por WhatsApp"
-politicaCancelacion: "Las condiciones de cancelación en San Fermín las fija el organizador y te las confirmamos por escrito antes de pagar."
+politicaCancelacion: "Sin reembolso: en San Fermín el organizador paga los balcones por adelantado y no devuelve el dinero si cancelas. Te lo confirmamos por escrito antes de pagar."
 opinionEditorial: "El chupinazo es el momento que abre las fiestas y la plaza del Ayuntamiento se llena horas antes hasta no poder moverse. Un balcón es la única forma de verlo entero y con sitio para respirar. Es el producto más caro de San Fermín y solo existe un día al año: para una celebración o un grupo que quiera el momento sin agobios."
 preguntasFrecuentes:
 - pregunta: "¿Qué día y a qué hora es?"

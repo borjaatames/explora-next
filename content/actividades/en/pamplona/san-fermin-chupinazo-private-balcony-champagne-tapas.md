@@ -49,7 +49,7 @@ informacionImportante:
   - "Private activity: only your group takes part"
   - "Not wheelchair accessible"
   - "The price is per person for a booking of 2; for other group sizes we give you a fixed price by WhatsApp"
-politicaCancelacion: "Cancellation terms during San Fermín are set by the organiser and we confirm them to you in writing before you pay."
+politicaCancelacion: "Non-refundable: during San Fermín the organiser pays for the balconies in advance and does not refund your money if you cancel. We confirm this to you in writing before you pay."
 opinionEditorial: "The chupinazo is the moment that opens the festival, and the City Hall square is packed hours ahead until nobody can move. A balcony is the only way to see all of it with room to breathe. It is the most expensive San Fermín experience and it exists one day a year: for a celebration or a group that wants the moment without the crush."
 preguntasFrecuentes:
 - pregunta: "What day and time is it?"

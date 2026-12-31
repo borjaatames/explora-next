@@ -51,7 +51,7 @@ informacionImportante:
   - "Solo del 7 al 14 de julio de 2027"
   - "El balcón se comparte con otros viajeros; no es privado"
   - "El precio es por persona para una reserva de 2; para otros tamaños de grupo te damos precio cerrado por WhatsApp"
-politicaCancelacion: "Las condiciones de cancelación en San Fermín las fija el organizador y te las confirmamos por escrito antes de pagar."
+politicaCancelacion: "Sin reembolso: en San Fermín el organizador paga los balcones por adelantado y no devuelve el dinero si cancelas. Te lo confirmamos por escrito antes de pagar."
 opinionEditorial: "Ver el encierro desde la calle exige coger sitio en el vallado de madrugada y apenas se ve un instante. Desde un balcón en la curva de Estafeta se ve llegar la manada por Mercaderes, el giro y la salida calle arriba. Es caro, pero es la forma cómoda y segura de verlo, sobre todo con niños o mayores."
 preguntasFrecuentes:
 - pregunta: "¿A qué hora hay que estar?"

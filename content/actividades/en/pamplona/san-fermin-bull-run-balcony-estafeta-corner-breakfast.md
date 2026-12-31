@@ -51,7 +51,7 @@ informacionImportante:
   - "Only from 7 to 14 July 2027"
   - "The balcony is shared with other travellers; it is not private"
   - "The price is per person for a booking of 2; for other group sizes we give you a fixed price by WhatsApp"
-politicaCancelacion: "Cancellation terms during San Fermín are set by the organiser and we confirm them to you in writing before you pay."
+politicaCancelacion: "Non-refundable: during San Fermín the organiser pays for the balconies in advance and does not refund your money if you cancel. We confirm this to you in writing before you pay."
 opinionEditorial: "Watching the run from the street means claiming a spot at the fence before dawn for a glimpse of a few seconds. From a balcony at the Estafeta corner you see the herd come up Mercaderes, take the turn and head up the street. It is expensive, but it is the comfortable and safe way to see it, especially with children or older travellers."
 preguntasFrecuentes:
 - pregunta: "What time do we need to be there?"
