@@ -7,7 +7,7 @@ slugs:
   en: thyssen-museum-small-group-tour
 duracion: 1.5 hours
 duracionMinutos: 90
-precioDesde: 44
+precioDesde: 48
 moneda: EUR
 idiomas:
 - en
@@ -102,7 +102,7 @@ numeroOpiniones: 90
 publicada: true
 destacada: true
 fecha: '2026-10-04'
-fecha_actualizacion: '2026-10-04'
+fecha_actualizacion: '2027-01-01'
 variantes:
 - thyssen-museum-entry-ticket
 ---

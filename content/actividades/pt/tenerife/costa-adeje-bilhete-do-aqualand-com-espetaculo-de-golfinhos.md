@@ -2,7 +2,7 @@
 titulo: 'Costa Adeje: bilhete do Aqualand com espetáculo de golfinhos'
 slug: costa-adeje-bilhete-do-aqualand-com-espetaculo-de-golfinhos
 ciudad: tenerife
-descripcion: Entrada no Aqualand Costa Adeje com todas as atrações aquáticas para todas as idades, o espetáculo de golfinhos e estacionamento. Avaliação de 4,3/5 em 1.135 opiniões. Desde 37 €.
+descripcion: Entrada no Aqualand Costa Adeje com todas as atrações aquáticas para todas as idades, o espetáculo de golfinhos e estacionamento. Avaliação de 4,3/5 em 1.135 opiniões. Desde 39 €.
 slugs:
   es: costa-adeje-entrada-a-aqualand-con-espectaculo-de-delfines
   en: costa-adeje-aqualand-water-park-ticket-with-dolphin-show
@@ -12,7 +12,7 @@ slugs:
   pt: costa-adeje-bilhete-do-aqualand-com-espetaculo-de-golfinhos
 duracion: 7 horas
 duracionMinutos: 420
-precioDesde: 37
+precioDesde: 39
 moneda: EUR
 proveedor: getyourguide
 urlReserva: https://www.getyourguide.com/es-es/activity-t259152/?partner_id=C71NOAW
@@ -80,4 +80,5 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 ---

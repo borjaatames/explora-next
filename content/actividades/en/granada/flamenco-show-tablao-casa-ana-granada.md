@@ -12,7 +12,7 @@ slugs:
   pt: espetaculo-flamenco-tradicional-tablao-casa-ana-granada
 duracion: 1 hour
 duracionMinutos: 60
-precioDesde: 18
+precioDesde: 20
 moneda: EUR
 idiomas:
 - es
@@ -76,7 +76,7 @@ opinionEditorial: 'Of the tablaos in Granada''s historic centre, this is the mos
   Compared to La Alboreá (which has 5,480 reviews versus Casa Ana''s 435), La Alboreá is more tested by volume. But both share a similar format and the real difference is room size: Casa Ana is smaller and more intimate, La Alboreá larger with more ticket options.
 
 
-  At €18 it''s the cheapest option in the centre and the only fully accessible one alongside Teatro Flamenco (which reaches €20 in PROMO without a drink). For travellers who want a traditional tablao with no fuss, no menu or ticket categories, this is the direct route. The catch: the show is in Spanish only and under-6s aren''t admitted.
+  At €20 it''s the cheapest option in the centre and the only fully accessible one alongside Teatro Flamenco (which reaches €20 in PROMO without a drink). For travellers who want a traditional tablao with no fuss, no menu or ticket categories, this is the direct route. The catch: the show is in Spanish only and under-6s aren''t admitted.
 
   '
 atraccionesRelacionadas:
@@ -113,7 +113,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-05-16'
-fecha_actualizacion: '2026-05-16'
+fecha_actualizacion: '2027-01-01'
 ---
 
 Intimate tablao in Granada's historic centre. Curtain, dynamic lighting and small capacity. Wheelchair accessible, the most comfortable and close-up central option alongside Teatro Flamenco.

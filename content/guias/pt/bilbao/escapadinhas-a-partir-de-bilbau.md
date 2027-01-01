@@ -4,7 +4,7 @@ descripcion: "As melhores escapadinhas de um dia a partir de Bilbau: Gaztelugatx
 categoria: "bilbao"
 slug: "escapadinhas-a-partir-de-bilbau"
 fecha: "2026-08-24"
-fecha_actualizacion: "2026-11-01"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -25,7 +25,7 @@ slugs:
   it: gite-da-bilbao
   pt: escapadinhas-a-partir-de-bilbau
 reservasArriba: true
-respuestaCorta: 'A escapadinha-estrela é **San Juan de Gaztelugatxe** (45 min): a entrada é gratuita, mas na época alta exige **reserva por horário** (todos os dias de 15 de junho a 20 de setembro, na Semana Santa, em fins de semana prolongados e em muitos fins de semana). Combine-a com Bermeo, Mundaka e Gernika numa excursão desde 45 €. **San Sebastián** fica a uma hora e faz-se bem num dia, por conta própria ou com tour (desde 45 €).'
+respuestaCorta: 'A escapadinha-estrela é **San Juan de Gaztelugatxe** (45 min): a entrada é gratuita, mas na época alta exige **reserva por horário** (todos os dias de 15 de junho a 20 de setembro, na Semana Santa, em fins de semana prolongados e em muitos fins de semana). Combine-a com Bermeo, Mundaka e Gernika numa excursão desde 49 €. **San Sebastián** fica a uma hora e faz-se bem num dia, por conta própria ou com tour (desde 45 €).'
 actividades:
   - gaztelugatxe-bermeo-mundaka-guernica-desde-bilbao
   - san-sebastian-hondarribia-getaria-desde-bilbao
@@ -39,7 +39,7 @@ actividades:
 
 | Atividade | Avaliação | Desde |
 | --- | --- | --- |
-| [Gaztelugatxe, Bermeo, Mundaka e Guernica com txakoli](/en/cities/bilbao/activities/gaztelugatxe-bermeo-mundaka-guernica-from-bilbao) | 4,7★ (3.229) | 45 € |
+| [Gaztelugatxe, Bermeo, Mundaka e Guernica com txakoli](/en/cities/bilbao/activities/gaztelugatxe-bermeo-mundaka-guernica-from-bilbao) | 4,7★ (3.229) | 49 € |
 | [San Sebastián, Hondarribia e Getaria](/en/cities/bilbao/activities/san-sebastian-hondarribia-getaria-from-bilbao) | 4,6★ (1.022) | 35 € |
 | [Biarritz, Saint-Jean-de-Luz e San Sebastián](/en/cities/bilbao/activities/biarritz-saint-jean-de-luz-san-sebastian-from-bilbao) | 4,7★ (898) | 70 € |
 

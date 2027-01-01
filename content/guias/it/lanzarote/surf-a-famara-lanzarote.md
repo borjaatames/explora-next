@@ -1,11 +1,11 @@
 ---
 titulo: 'Surf a Famara (Lanzarote): lezioni, quando andare e cosa aspettarsi'
 descripcion: 'Guida al surf a Lanzarote: perché Famara è il posto migliore per imparare, prezzi delle lezioni, cosa includono, come arrivare e periodo migliore.'
-respuestaCorta: Il posto per imparare il surf a Lanzarote è **Famara**, una spiaggia di 6 km a nord-ovest con fondale sabbioso e onde quasi tutto l'anno. Le lezioni durano **2-4 ore** e costano **44-50 €** con tavola, muta e istruttore; alcune includono il **prelievo dagli hotel del sud** e il video. I reef break come La Santa sono solo per esperti.
+respuestaCorta: Il posto per imparare il surf a Lanzarote è **Famara**, una spiaggia di 6 km a nord-ovest con fondale sabbioso e onde quasi tutto l'anno. Le lezioni durano **2-4 ore** e costano **50 €** con tavola, muta e istruttore; alcune includono il **prelievo dagli hotel del sud** e il video. I reef break come La Santa sono solo per esperti.
 categoria: lanzarote
 slug: surf-a-famara-lanzarote
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false

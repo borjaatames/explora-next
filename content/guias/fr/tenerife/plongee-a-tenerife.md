@@ -1,11 +1,11 @@
 ---
 titulo: 'Plongée à Tenerife : baptême de plongée, où le faire et à quel prix'
 descripcion: 'Plonger pour la première fois à Tenerife : qu''est-ce qu''un baptême, où le faire, avec les tortues ou depuis la plage, prix, âge minimum et alternatives sans plonger.'
-respuestaCorta: 'Pour une première plongée à Tenerife, un **baptême** suffit : briefing, exercices en faible profondeur et une plongée de **40-50 minutes** avec un moniteur, sans niveau requis. Comptez dès **70-75 €**, surtout à **Costa Adeje, Los Cristianos, Las Galletas et Abades**. Il faut **savoir nager** et avoir en général **10 ans ou plus**.'
+respuestaCorta: 'Pour une première plongée à Tenerife, un **baptême** suffit : briefing, exercices en faible profondeur et une plongée de **40-50 minutes** avec un moniteur, sans niveau requis. Comptez dès **56-80 €**, surtout à **Costa Adeje, Los Cristianos, Las Galletas et Abades**. Il faut **savoir nager** et avoir en général **10 ans ou plus**.'
 categoria: tenerife
 slug: plongee-a-tenerife
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -53,12 +53,12 @@ imagen_alt: Plongeur faisant le signe OK sous l'eau à Tenerife
 | Activité | Note | Dès |
 | --- | --- | --- |
 | [Costa Adeje : baptême de plongée et snorkeling avec les tortues](/fr/cities/tenerife/activities/costa-adeje-bapteme-plongee-snorkeling-tortues) | 4,7★ (2 025) | 75 € |
-| [Tenerife : baptême de plongée pour débutants près des tortues](/fr/cities/tenerife/activities/tenerife-bapteme-de-plongee-pour-debutants-pres-des-tortues) | 4,8★ (916) | 70 € |
+| [Tenerife : baptême de plongée pour débutants près des tortues](/fr/cities/tenerife/activities/tenerife-bapteme-de-plongee-pour-debutants-pres-des-tortues) | 4,8★ (916) | 56 € |
 | [Las Galletas : baptême de plongée avec un moniteur rien que pour vous](/fr/cities/tenerife/activities/las-galletas-bapteme-de-plongee-avec-moniteur-dedie) | 5,0★ (110) | 120 € |
 | [Tenerife : baptême de plongée pour débutants depuis le bord](/fr/cities/tenerife/activities/tenerife-bapteme-de-plongee-pour-debutants-depuis-le-bord) | 4,8★ (357) | 75 € |
 | [Tenerife : baptême de plongée sur la plage d'Abades](/fr/cities/tenerife/activities/tenerife-bapteme-de-plongee-sur-la-plage-d-abades) | 4,7★ (171) | 85 € |
 | [Los Cristianos : expérience de plongée pour tous niveaux](/fr/cities/tenerife/activities/los-cristianos-experience-de-plongee-pour-tous-niveaux) | 4,9★ (142) | 87 € |
-| [Tenerife : baptême de plongée en petit groupe](/fr/cities/tenerife/activities/tenerife-bapteme-de-plongee-en-petit-groupe) | 4,7★ (91) | 72 € |
+| [Tenerife : baptême de plongée en petit groupe](/fr/cities/tenerife/activities/tenerife-bapteme-de-plongee-en-petit-groupe) | 4,7★ (91) | 80 € |
 | [Tenerife : plongée privée avec votre moniteur et photos](/fr/cities/tenerife/activities/tenerife-plongee-privee-avec-votre-moniteur-et-photos) | 4,8★ (121) | 97 € |
 
 L'essentiel : pour une première fois, le **baptême avec les tortues** à Costa Adeje est le plus prisé. Pour une eau calme, la **baie d'Abades** est très abritée ; et pour un suivi individuel, il existe des **baptêmes privés**.

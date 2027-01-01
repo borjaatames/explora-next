@@ -1,11 +1,11 @@
 ---
 titulo: 'Surfen in Famara (Lanzarote): Kurse, beste Zeit und was dich erwartet'
 descripcion: 'Ratgeber zum Surfen auf Lanzarote: warum Famara der beste Ort zum Lernen ist, Kurspreise, was enthalten ist, Anreise und beste Jahreszeit.'
-respuestaCorta: Surfen lernt man auf Lanzarote in **Famara**, einem 6 km langen Strand im Nordwesten mit Sandgrund und fast das ganze Jahr Wellen. Kurse dauern **2-4 Stunden** und kosten **44-50 €** mit Brett, Neoprenanzug und Lehrer; manche bieten **Abholung an Hotels im Süden** und Video. Riffbreaks wie La Santa sind nur für Könner.
+respuestaCorta: Surfen lernt man auf Lanzarote in **Famara**, einem 6 km langen Strand im Nordwesten mit Sandgrund und fast das ganze Jahr Wellen. Kurse dauern **2-4 Stunden** und kosten **50 €** mit Brett, Neoprenanzug und Lehrer; manche bieten **Abholung an Hotels im Süden** und Video. Riffbreaks wie La Santa sind nur für Könner.
 categoria: lanzarote
 slug: surfen-famara-lanzarote
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -35,7 +35,7 @@ faq:
 - pregunta: Warum lernt man in Famara surfen?
   respuesta: Weil es ein sehr langer Strand mit Sandgrund ist, fast das ganze Jahr Wellen in verschiedenen Größen hat und es im Ort Caleta de Famara viele Schulen gibt. Die Lehrer wählen jeden Tag den Abschnitt mit passenden Wellen.
 - pregunta: Was kostet ein Surfkurs auf Lanzarote?
-  respuesta: 44-50 € pro Person für einen Kurs von 2-4 Stunden, mit Brett, Neoprenanzug und Lehrer. Manche bieten Transfer ab Puerto del Carmen, Costa Teguise oder Playa Blanca.
+  respuesta: 50 € pro Person für einen Kurs von 2-4 Stunden, mit Brett, Neoprenanzug und Lehrer. Manche bieten Transfer ab Puerto del Carmen, Costa Teguise oder Playa Blanca.
 - pregunta: Wie komme ich nach Famara?
   respuesta: Mit dem Auto etwa 30 Minuten von Arrecife und Costa Teguise, etwas länger von Puerto del Carmen oder Playa Blanca. Mehrere Schulen holen dich am Hotel ab.
 - pregunta: Ist Baden in Famara gefährlich?

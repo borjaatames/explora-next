@@ -1,11 +1,11 @@
 ---
 titulo: 'Excursiones en barco en Lanzarote: catamarán a Papagayo y otras salidas'
 descripcion: 'Guía de excursiones en barco en Lanzarote: catamarán a las playas de Papagayo, minicrucero, kayak, salida a La Graciosa, puertos de salida, precios y consejos.'
-respuestaCorta: 'La excursión en barco más popular de Lanzarote es el **catamarán a las playas de Papagayo**, en el extremo sur: sale de **Puerto del Carmen, Puerto Calero o Playa Blanca**, dura unas **4 horas** con baño, comida y bebida y cuesta **66-85 €**. Desde Playa Blanca hay **minicruceros** más cortos desde **35 €** y salidas en **kayak** desde **45 €**.'
+respuestaCorta: 'La excursión en barco más popular de Lanzarote es el **catamarán a las playas de Papagayo**, en el extremo sur: sale de **Puerto del Carmen, Puerto Calero o Playa Blanca**, dura unas **4 horas** con baño, comida y bebida y cuesta **66-85 €**. Desde Playa Blanca hay **minicruceros** más cortos desde **35 €** y salidas en **kayak** desde **50 €**.'
 categoria: lanzarote
 slug: excursiones-en-barco-lanzarote-papagayo
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -55,7 +55,7 @@ imagen_alt: Catamarán fondeado en aguas claras en la costa sur de Lanzarote
 | [Puerto del Carmen: catamarán a las playas de Papagayo con almuerzo y barra libre](/ciudades/lanzarote/actividades/catamaran-papagayo-puerto-del-carmen-almuerzo) | 4,4★ (1.143) | 66 € |
 | [Papagayo: catamarán desde Puerto Calero con tobogán, almuerzo y bebidas](/ciudades/lanzarote/actividades/catamaran-papagayo-puerto-calero-tobogan-almuerzo) | 4,8★ (437) | 85 € |
 | [Playa Blanca: minicrucero a Papagayo con baño](/ciudades/lanzarote/actividades/minicrucero-papagayo-playa-blanca) | 4,7★ (436) | 35 € |
-| [Papagayo: kayak y esnórquel con fotos desde Playa Blanca](/ciudades/lanzarote/actividades/kayak-esnorquel-papagayo-fotos-playa-blanca) | 4,8★ (516) | 45 € |
+| [Papagayo: kayak y esnórquel con fotos desde Playa Blanca](/ciudades/lanzarote/actividades/kayak-esnorquel-papagayo-fotos-playa-blanca) | 4,8★ (516) | 50 € |
 | [La Graciosa: catamarán con almuerzo, baño y kayak](/ciudades/lanzarote/actividades/la-graciosa-catamaran-almuerzo) | 4,6★ (2.132) | 66 € |
 | [Lanzarote: kayak y esnórquel en la playa de Papagayo](/ciudades/lanzarote/actividades/kayak-esnorquel-papagayo) | 4,7★ (162) | 45 € |
 | [Puerto del Carmen: catamarán con deportes acuáticos](/ciudades/lanzarote/actividades/puerto-del-carmen-catamaran-con-deportes-acuaticos) | 4,5★ (83) | 100 € |

@@ -26,7 +26,7 @@ slugs:
   it: maiorca-con-bambini
   pt: maiorca-com-criancas
 reservasArriba: true
-respuestaCorta: "Logez dans le **nord (Alcúdia)**, avec ses plages aux eaux peu profondes, et ne cherchez pas à voir toute l'île. Les incontournables : le [**train de Sóller**](/en/cities/mallorca/activities/soller-train-tram-half-day-from-the-north) (demi-journée depuis le nord, à partir de 56 €), les [**grottes du Drach**](/en/cities/mallorca/activities/drach-caves-from-alcudia) avec concert en barque (57 €) et le [**Palma Aquarium**](/en/cities/mallorca/activities/palma-aquarium-entry-ticket) pour un jour nuageux (30,50 €)."
+respuestaCorta: "Logez dans le **nord (Alcúdia)**, avec ses plages aux eaux peu profondes, et ne cherchez pas à voir toute l'île. Les incontournables : le [**train de Sóller**](/en/cities/mallorca/activities/soller-train-tram-half-day-from-the-north) (demi-journée depuis le nord, à partir de 60 €), les [**grottes du Drach**](/en/cities/mallorca/activities/drach-caves-from-alcudia) avec concert en barque (57 €) et le [**Palma Aquarium**](/en/cities/mallorca/activities/palma-aquarium-entry-ticket) pour un jour nuageux (30,50 €)."
 opciones:
   - ficha: tren-soller-tranvia-medio-dia-desde-el-norte
     etiqueta: Train de Sóller
@@ -63,10 +63,10 @@ faq:
 | Idée | Activité | À partir de |
 | --- | --- | --- |
 | Jour nuageux | [Palma Aquarium](/en/cities/mallorca/activities/palma-aquarium-entry-ticket), 4,5★ (3 744) | 30,50 € |
-| Train de Sóller depuis le nord | [Train et tramway de Sóller, demi-journée](/en/cities/mallorca/activities/soller-train-tram-half-day-from-the-north), 4,4★ (381) | 56 € |
+| Train de Sóller depuis le nord | [Train et tramway de Sóller, demi-journée](/en/cities/mallorca/activities/soller-train-tram-half-day-from-the-north), 4,4★ (381) | 60 € |
 | Train, tramway et bateau | [Tour de l'île avec le train de Sóller](/fr/cities/mallorca/activities/majorque-tour-ile-train-soller-tramway-bateau), 4,4★ (4 540) | 103 € |
 | Grottes avec concert en barque | [Grottes du Drach depuis Alcúdia](/en/cities/mallorca/activities/drach-caves-from-alcudia), 4,3★ (641) | 57 € |
-| Grottes depuis Palma | [Grottes du Drach avec concert et traversée en barque](/fr/cities/mallorca/activities/grottes-du-drach-concert-barque-depuis-palma), 4,4★ (1 489) | 54 € |
+| Grottes depuis Palma | [Grottes du Drach avec concert et traversée en barque](/fr/cities/mallorca/activities/grottes-du-drach-concert-barque-depuis-palma), 4,4★ (1 489) | 57 € |
 | Dauphins sauvages | [Observation des dauphins depuis Alcúdia](/en/cities/mallorca/activities/alcudia-dolphin-watching), 4,8★ (3 435) | 90 € |
 | Aventure dans les arbres | [Forestal Park](/fr/cities/mallorca/activities/forestal-park-majorque-parcours-accrobranche), 4,8★ (277) | 26 € |
 
@@ -85,7 +85,7 @@ Limitez les excursions à **45 minutes de route maximum**. Marineland et le West
 Le train en bois de 1912 traverse la Tramuntana de Palma à Sóller en une heure environ ; un tramway d'époque continue jusqu'au port. Trois façons de le faire :
 
 - **Par vous-même depuis Palma :** 30 € l'aller-retour, 23 € l'aller simple (tarifs 2026). Le tramway de Sóller au port coûte 10 € par trajet, à acheter à bord, ou 40 € pour un aller-retour combiné train et tramway. Parmi les départs du matin depuis Palma : 10 h 10, 10 h 50 et 12 h 15. Asseyez-vous à droite à l'aller pour la vue sur les montagnes.
-- **Demi-journée depuis le nord (à partir de 56 €) :** prise en charge à Alcúdia, Port de Pollença, Can Picafort ou Playa de Muro, 5-6 heures, avec un guide qui gère toutes les correspondances. Vous êtes de retour pour la plage de l'après-midi. La meilleure option depuis le nord.
+- **Demi-journée depuis le nord (à partir de 60 €) :** prise en charge à Alcúdia, Port de Pollença, Can Picafort ou Playa de Muro, 5-6 heures, avec un guide qui gère toutes les correspondances. Vous êtes de retour pour la plage de l'après-midi. La meilleure option depuis le nord.
 - **Tour complet de l'île (à partir de 103 €) :** 8 heures depuis le sud de Majorque, avec en plus un bateau le long de la côte et Lluc. Long pour de jeunes enfants, et l'autocar emprunte la route en lacets de Sa Calobra.
 
 Les voitures en bois deviennent chaudes en été : prenez de l'eau et choisissez un départ le matin.
@@ -100,7 +100,7 @@ Les grottes du Drach, à Porto Cristo, abritent l'un des plus grands lacs souter
 - **Horaires des séances :** du 16 mars au 31 octobre à 10 h, 11 h, 12 h, 14 h, 15 h, 16 h et 17 h ; en hiver, seulement à 10 h 30, 12 h, 14 h et 15 h 30.
 - **Environ une heure à l'intérieur**, à 17-21 °C toute l'année : prévoyez une veste légère.
 - **Environ 300 marches** et un sol humide : prenez un porte-bébé, pas une poussette.
-- **Option excursion (à partir de 54 €) :** transport depuis Alcúdia ou Palma, entrée sans faire la queue au guichet et traversée en barque, environ 5 heures. Intéressant sans voiture.
+- **Option excursion (à partir de 57 €) :** transport depuis Alcúdia ou Palma, entrée sans faire la queue au guichet et traversée en barque, environ 5 heures. Intéressant sans voiture.
 
 [actividad: cuevas-del-drach-desde-alcudia]
 

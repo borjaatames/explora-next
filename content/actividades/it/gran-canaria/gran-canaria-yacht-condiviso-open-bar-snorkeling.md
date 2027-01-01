@@ -12,7 +12,7 @@ slugs:
   pt: gran-canaria-iate-partilhado-bar-aberto-snorkel
 duracion: 4 ore
 duracionMinutos: 240
-precioDesde: 68
+precioDesde: 80
 moneda: EUR
 idiomas:
 - en
@@ -90,7 +90,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-10-31'
-fecha_actualizacion: '2026-11-05'
+fecha_actualizacion: '2027-01-01'
 imagen: /images/actividades/gran-canaria/yate/fgc-yate-navegando-mar-abierto.webp
 imagenAlt: "Yacht a motore che naviga in mare aperto"
 galeria:

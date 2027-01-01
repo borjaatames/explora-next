@@ -49,7 +49,7 @@ La tarde del 5 de enero los Reyes Magos cruzan el centro de Valencia entre carro
 | Plan | Duración | Precio desde |
 | --- | --- | --- |
 | [Valencia en familia: tour privado con churros y Museo de las Ciencias](/ciudades/valencia/actividades/valencia-tour-privado-familias-churros-museo-ciencias) | 3 h | 90 € por persona |
-| [Tuk-tuk privado por Valencia](/ciudades/valencia/actividades/tuk-tuk-privado-valencia-1-hora), 4,80★ (117) | 1 h | 30 € por persona |
+| [Tuk-tuk privado por Valencia](/ciudades/valencia/actividades/tuk-tuk-privado-valencia-1-hora), 4,80★ (117) | 1 h | 23 € por persona |
 
 **Ojo con el 5 de enero:** por la tarde el centro está cortado al tráfico, así que deja el tuk-tuk para la mañana o para otro día.
 

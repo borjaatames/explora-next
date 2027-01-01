@@ -5,7 +5,7 @@ respuestaCorta: "Comincia alle 9:30 al **Guggenheim** (calcola 2 h-2 h 30), pass
 categoria: "bilbao"
 slug: "bilbao-in-un-giorno"
 fecha: "2026-05-22"
-fecha_actualizacion: "2026-10-14"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -45,10 +45,10 @@ actividades:
 | [Tour a piedi del Casco Viejo](/en/cities/bilbao/activities/bilbao-old-town-walking-tour) | 4,7★ (449) | 42 € |
 | [Guggenheim Bilbao: tour VIP in piccolo gruppo con biglietto](/it/cities/bilbao/activities/guggenheim-bilbao-tour-vip-piccolo-gruppo) | 4,5★ (763) | 95 € |
 | [Visita guidata al Guggenheim con biglietto (solo in spagnolo)](/en/cities/bilbao/activities/guggenheim-bilbao-guided-tour-spanish) (solo in spagnolo) | 4,9★ (182) | 49 € |
-| [Tour gastronomico di pintxos con vino](/en/cities/bilbao/activities/bilbao-pintxos-food-tour-wine) | 4,9★ (1.041) | 95 € |
+| [Tour gastronomico di pintxos con vino](/en/cities/bilbao/activities/bilbao-pintxos-food-tour-wine) | 4,9★ (1.041) | 110 € |
 | [Giro in barca sulla ría (1 h o 2 h)](/it/cities/bilbao/activities/bilbao-giro-in-barca-ria-portugalete) | 4,2★ (3.389) | 15 € |
 | [Museo e stadio del San Mamés](/en/cities/bilbao/activities/san-mames-stadium-museum-tour) | 4,8★ (1.710) | 16,50 € |
-| [Gaztelugatxe, Bermeo, Mundaka e Guernica con txakoli](/en/cities/bilbao/activities/gaztelugatxe-bermeo-mundaka-guernica-from-bilbao) | 4,7★ (3.229) | 45 € |
+| [Gaztelugatxe, Bermeo, Mundaka e Guernica con txakoli](/en/cities/bilbao/activities/gaztelugatxe-bermeo-mundaka-guernica-from-bilbao) | 4,7★ (3.229) | 49 € |
 
 Il fascino di Bilbao sta nel contrasto: il titanio futurista di Gehry su una sponda del fiume, le medievali Sette Strade sull'altra e, in mezzo, una delle migliori scene di pintxos d'Europa. Chi la vede di corsa si ferma alla foto del museo; chi resta a pranzo e sale ad Artxanda si porta a casa la città intera.
 

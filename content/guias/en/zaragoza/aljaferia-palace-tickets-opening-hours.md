@@ -6,7 +6,7 @@ respuestaCorta: "General admission to the **Aljafería** costs **€7** and the 
 categoria: "zaragoza"
 slug: "aljaferia-palace-tickets-opening-hours"
 fecha: "2026-12-11"
-fecha_actualizacion: "2026-12-11"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -56,7 +56,7 @@ faq:
 
 | If you want… | Option | From |
 | --- | --- | --- |
-| At your own pace, with audio guide and virtual reality | [Zaragoza: Aljafería Palace with ticket, audio guide and VR](/en/cities/zaragoza/activities/zaragoza-aljaferia-ticket-audio-guide-vr) | €28 |
+| At your own pace, with audio guide and virtual reality | [Zaragoza: Aljafería Palace with ticket, audio guide and VR](/en/cities/zaragoza/activities/zaragoza-aljaferia-ticket-audio-guide-vr) | €35 |
 | See it as part of a city tour | [Zaragoza monumental: tour with an official guide](/en/cities/zaragoza/activities/zaragoza-monumental-tour-official-guide), 4.4★ (51) | €9.25 |
 
 ## Prices and free days

@@ -1,6 +1,6 @@
 ---
 titulo: "Madrid: Private Full-Day Car Tour with Driver"
-metaDescription: "Madrid full day by private car with driver: 8 hours for the Royal Palace, museums, Retiro and more at your pace, with hotel pickup. From €565 per group."
+metaDescription: "Madrid full day by private car with driver: 8 hours for the Royal Palace, museums, Retiro and more at your pace, with hotel pickup. From €574 per group."
 slug: madrid-private-car-tour-full-day
 ciudad: madrid
 descripcion: "Private full-day car tour of Madrid with a driver. 8 hours, with an English-speaking driver and pickup at your accommodation."
@@ -9,7 +9,7 @@ slugs:
   en: madrid-private-car-tour-full-day
 duracion: "8 hours"
 duracionMinutos: 480
-precioDesde: 565
+precioDesde: 574
 moneda: EUR
 idiomas: []
 proveedor: bokun
@@ -45,18 +45,18 @@ informacionImportante:
   - "Comfortable shoes"
   - "Your booking voucher on your phone"
   aTenerEnCuenta:
-  - "The price is per group, not per person: €566 for 2 and €568 for 4"
+  - "The price is per group, not per person: €574 for 2 and €576 for 4"
   - "The driver speaks English; not an official guide"
 accesibilidad: "If you need special accessibility, write to us before booking and we will check with the operator."
 politicaCancelacion: "Free cancellation with a full refund if you cancel more than 24 hours in advance. No refund within 24 hours of the start."
 preguntasFrecuentes:
 - pregunta: "How much does it cost?"
-  respuesta: "It is a price per group: €566 for 2 and €568 for 4."
+  respuesta: "It is a price per group: €574 for 2 and €576 for 4."
 - pregunta: "Where does it start?"
   respuesta: "Give your accommodation when booking and the operator will pick you up there."
 - pregunta: "Can I cancel?"
   respuesta: "Yes, free of charge up to 24 hours before."
-opinionEditorial: "8 hours, with a car and driver just for your group and without sharing with other travellers.\n\nFrom €566 for 2 people. It is a product we have just added and it has no published reviews yet."
+opinionEditorial: "8 hours, with a car and driver just for your group and without sharing with other travellers.\n\nFrom €574 for 2 people. It is a product we have just added and it has no published reviews yet."
 atraccionesRelacionadas:
 - centro
 categoria: toursCiudad
@@ -83,14 +83,14 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-12-10'
-fecha_actualizacion: '2026-12-10'
+fecha_actualizacion: '2027-01-01'
 privada: true
 precioPorGrupo: true
 preciosGrupo:
 - personas: 2
-  total: 566
+  total: 574
 - personas: 4
-  total: 568
+  total: 576
 ---
 
 ## The itinerary
@@ -122,5 +122,5 @@ The driver speaks English and gives you pointers on the way, but is not an offic
 ## How it works
 
 - Duration: **8 hours**.
-- Price per group: €566 for 2 and €568 for 4.
+- Price per group: €574 for 2 and €576 for 4.
 - Cancellation: free up to 24 hours before.

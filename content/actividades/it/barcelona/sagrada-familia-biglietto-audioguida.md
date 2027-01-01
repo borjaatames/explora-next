@@ -69,7 +69,7 @@ preguntasFrecuentes:
 - pregunta: Che differenza c'è con una visita guidata?
   respuesta: 'Qui non c''è una guida in persona: entri al tuo ritmo e l''audioguida ti spiega quello che vedi. È l''opzione più economica e flessibile. Se preferisci una guida ufficiale che ti racconti dal vivo il simbolismo, guarda le visite guidate.'
 - pregunta: Con quanto anticipo devo prenotare?
-  respuesta: 'Il prima possibile. La Sagrada Família ha fasce orarie a capienza limitata e si vende solo online. Nel 2026, Anno di Gaudí, la domanda è eccezionale e le fasce si esauriscono settimane prima: prenota con 4-8 settimane di anticipo, di più per i ponti e l''estate.'
+  respuesta: 'Il prima possibile. La Sagrada Família ha fasce orarie a capienza limitata e si vende solo online. La domanda è alta e le fasce si esauriscono settimane prima: prenota con 4-8 settimane di anticipo, di più per i ponti e l''estate.'
 - pregunta: È accessibile in sedia a rotelle?
   respuesta: 'La basilica sì: è accessibile e l''ingresso è gratuito per le persone con mobilità ridotta. Non è accessibile la salita alle torri.'
 variantes: []
@@ -97,6 +97,7 @@ numeroOpiniones: 113748
 publicada: true
 destacada: false
 fecha: '2026-11-05'
+fecha_actualizacion: '2027-01-01'
 galeria:
 - src: /images/actividades/barcelona/sagrada-familia/fachada-nacimiento-estanque.webp
   alt: La facciata della Natività della Sagrada Família vista dal laghetto di Plaça de Gaudí

@@ -1,11 +1,11 @@
 ---
 titulo: 'Quad e buggy a Tenerife: percorsi al Teide, prezzi e requisiti'
 descripcion: 'Escursioni in quad e buggy a Tenerife: percorsi al Teide di giorno o al tramonto, quad o buggy, prezzi, patente ed età minima.'
-respuestaCorta: 'I percorsi in **quad e buggy** salgono dal sud (Chío, Arona, La Escalona) o dal nord (Puerto de la Cruz) verso il **Parco Nazionale del Teide**, sempre su **strada**: nel parco è vietato uscire dall''asfalto. Durano **3-4 ore** e costano da **55-60 €** a persona in quad o **circa 150-200 € per buggy** biposto. Chi guida deve avere la **patente**.'
+respuestaCorta: 'I percorsi in **quad e buggy** salgono dal sud (Chío, Arona, La Escalona) o dal nord (Puerto de la Cruz) verso il **Parco Nazionale del Teide**, sempre su **strada**: nel parco è vietato uscire dall''asfalto. Durano **3-4 ore** e costano da **55-60 €** a persona in quad o **circa 140-200 € per buggy** biposto. Chi guida deve avere la **patente**.'
 categoria: tenerife
 slug: quad-e-buggy-a-tenerife
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -55,7 +55,7 @@ imagen_alt: Buggy su una strada vulcanica del Teide
 | [Teide in quad da Chío: di giorno o al tramonto](/it/cities/tenerife/activities/quad-teide-da-chio) | 4,7★ (1.640) | 55 € |
 | [Tenerife: quad guidato di 3 ore fino al Teide, di giorno o al tramonto](/it/cities/tenerife/activities/tenerife-quad-guidato-teide-3-ore-giorno-o-tramonto-quadhub) | 4,7★ (1.487) | 100 € |
 | [Tenerife: tour guidato in buggy nel Parco Nazionale del Teide](/it/cities/tenerife/activities/tenerife-tour-guidato-in-buggy-nel-parco-nazionale-del-teide) | 4,6★ (853) | 210 € a gruppo |
-| [Tenerife: tour in buggy al Teide al mattino o al tramonto](/it/cities/tenerife/activities/tenerife-tour-in-buggy-al-teide-al-mattino-o-al-tramonto) | 4,8★ (549) | 200 € a gruppo |
+| [Tenerife: tour in buggy al Teide al mattino o al tramonto](/it/cities/tenerife/activities/tenerife-tour-in-buggy-al-teide-al-mattino-o-al-tramonto) | 4,8★ (549) | 140 € a gruppo |
 | [Tenerife: tour in buggy nel Parco Nazionale del Teide, di giorno o al tramonto](/it/cities/tenerife/activities/tenerife-tour-in-buggy-nel-parco-nazionale-del-teide-di-giorno-o-al-tramonto) | 4,9★ (170) | 159 € a gruppo |
 | [Tenerife: giro in quad sul Teide al mattino o al tramonto da La Escalona](/it/cities/tenerife/activities/tenerife-giro-in-quad-sul-teide-al-mattino-o-al-tramonto-da-la-escalona) | 4,8★ (359) | 64 € |
 | [Teide in quad da Arona: di giorno o al tramonto](/it/cities/tenerife/activities/quad-teide-da-arona) | 4,4★ (813) | 60 € |

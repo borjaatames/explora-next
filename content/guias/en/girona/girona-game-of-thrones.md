@@ -24,7 +24,7 @@ faq:
   - pregunta: "How long does the Game of Thrones walking route take?"
     respuesta: "About 2 hours at a relaxed pace: all the locations sit within a 500-metre radius, five minutes apart. Start at 9:00 and you'll reach the Cathedral steps before the groups and finish on the walls by late morning. The Pujada de Sant Domènec steps and the climb onto the walls are steep: with a pushchair or reduced mobility, skip them."
   - pregunta: "Is a guided Game of Thrones tour in Girona worth it?"
-    respuesta: "If you're a fan, yes: many corners were digitally altered and are hard to recognise on your own. The small-group tour (4.9★, from €32) lasts 2 hours with up to 10 people, and the guide shows you each scene on an iPad. For families or groups of four or more, the private tour costs €260 per group (up to 8 people) and lasts 2 h 30; neither includes monument tickets."
+    respuesta: "If you're a fan, yes: many corners were digitally altered and are hard to recognise on your own. The small-group tour (4.9★, from €25) lasts 2 hours with up to 10 people, and the guide shows you each scene on an iPad. For families or groups of four or more, the private tour costs €260 per group (up to 8 people) and lasts 2 h 30; neither includes monument tickets."
   - pregunta: "What time should I go to the Cathedral steps for photos without crowds?"
     respuesta: "Before 9:30 or after 19:00. The 90 steps that played the Great Sept of Baelor fill with groups from 11:00, and at midday your photos come out with a hundred people."
 slugs:
@@ -35,7 +35,7 @@ slugs:
   it: girona-trono-di-spade
   pt: girona-guerra-dos-tronos
 reservasArriba: true
-respuestaCorta: 'Girona played **Braavos and King''s Landing** in season six. The locations (the Cathedral steps, El Call, Sant Pere de Galligants, the houses on the Onyar) are five minutes apart: you can see them on foot in a morning, for free. With a guide, the **small-group tour** (4.9★, from €32) compares each scene with the real spot on an iPad.'
+respuestaCorta: 'Girona played **Braavos and King''s Landing** in season six. The locations (the Cathedral steps, El Call, Sant Pere de Galligants, the houses on the Onyar) are five minutes apart: you can see them on foot in a morning, for free. With a guide, the **small-group tour** (4.9★, from €25) compares each scene with the real spot on an iPad.'
 actividades:
   - girona-juego-de-tronos-tour-grupo-reducido
   - girona-juego-de-tronos-tour-privado
@@ -51,7 +51,7 @@ imagen_alt: "The steps of Girona Cathedral"
 
 | Plan | Activity | From |
 | --- | --- | --- |
-| Top rated | [Game of Thrones small-group tour](/en/cities/girona/activities/girona-game-of-thrones-small-group-tour), 4.9★ (951) | €32 |
+| Top rated | [Game of Thrones small-group tour](/en/cities/girona/activities/girona-game-of-thrones-small-group-tour), 4.9★ (951) | €25 |
 | Just your group | [Private Game of Thrones tour](/en/cities/girona/activities/girona-game-of-thrones-private-tour), price per group | €260 |
 | Girona history plus locations | [Barri Vell walking tour](/en/cities/girona/activities/girona-walking-tour-small-group), 4.8★ (826) | €35 |
 | The cathedral inside | [Cathedral, Art Museum and Sant Feliu](/en/cities/girona/activities/girona-cathedral-art-museum-sant-feliu-ticket), 4.5★ (195) | €12 |

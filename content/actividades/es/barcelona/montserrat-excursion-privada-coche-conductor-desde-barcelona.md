@@ -8,7 +8,7 @@ slugs:
   en: montserrat-private-day-trip-car-driver-from-barcelona
 duracion: "8 horas"
 duracionMinutos: 480
-precioDesde: 843
+precioDesde: 908
 moneda: EUR
 idiomas: []
 proveedor: bokun
@@ -41,18 +41,18 @@ informacionImportante:
   - "Calzado cómodo"
   - "El bono de la reserva en el móvil"
   aTenerEnCuenta:
-  - "El precio es por grupo, no por persona: 884 € para 2 y 844 € para 4"
+  - "El precio es por grupo, no por persona: 908 € para 2 y 908 € para 4"
   - "El conductor habla inglés; no es un guía oficial"
 accesibilidad: "Si necesitas accesibilidad especial, escríbenos antes de reservar y lo consultamos con el operador."
 politicaCancelacion: "Cancelación gratuita con reembolso íntegro si cancelas con más de 24 horas de antelación. Dentro de las 24 horas previas no hay reembolso."
 preguntasFrecuentes:
 - pregunta: "¿Cuánto cuesta?"
-  respuesta: "Es un precio por grupo: 884 € para 2 y 844 € para 4."
+  respuesta: "Es un precio por grupo: 908 € para 2 y 908 € para 4."
 - pregunta: "¿Dónde empieza?"
   respuesta: "Indica tu alojamiento al reservar y el operador te recogerá allí."
 - pregunta: "¿Puedo cancelar?"
   respuesta: "Sí, gratis hasta 24 horas antes."
-opinionEditorial: "8 horas, con coche y conductor solo para vuestro grupo y sin compartir con otros viajeros.\n\nSale desde 884 € para 2 personas. Es un producto que acabamos de incorporar y aún no tiene opiniones publicadas."
+opinionEditorial: "8 horas, con coche y conductor solo para vuestro grupo y sin compartir con otros viajeros.\n\nSale desde 908 € para 2 personas. Es un producto que acabamos de incorporar y aún no tiene opiniones publicadas."
 atraccionesRelacionadas:
 - montserrat
 categoria: excursionesDia
@@ -79,14 +79,14 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-12-10'
-fecha_actualizacion: '2026-12-10'
+fecha_actualizacion: '2027-01-01'
 privada: true
 precioPorGrupo: true
 preciosGrupo:
 - personas: 2
-  total: 884
+  total: 908
 - personas: 4
-  total: 844
+  total: 908
 ---
 
 ## El recorrido
@@ -116,5 +116,5 @@ El conductor habla inglés y os orienta durante el trayecto, pero no es un guía
 ## Cómo funciona
 
 - Duración: **8 horas**.
-- Precio por grupo: 884 € para 2 y 844 € para 4.
+- Precio por grupo: 908 € para 2 y 908 € para 4.
 - Cancelación: gratis hasta 24 horas antes.

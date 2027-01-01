@@ -8,7 +8,7 @@ slugs:
   en: pueblos-blancos-ronda-day-trip-from-seville
 duracion: 10 horas
 duracionMinutos: 600
-precioDesde: 47.4
+precioDesde: 68
 moneda: EUR
 idiomas:
 - es
@@ -131,7 +131,7 @@ numeroOpiniones: 4289
 publicada: true
 destacada: true
 fecha: '2026-05-17'
-fecha_actualizacion: '2026-05-17'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## Qué vas a ver

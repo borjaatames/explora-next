@@ -1,11 +1,11 @@
 ---
 titulo: 'Surf à Famara (Lanzarote) : cours, quand y aller et à quoi s''attendre'
 descripcion: 'Guide du surf à Lanzarote : pourquoi Famara est le meilleur endroit pour apprendre, prix des cours, ce qui est inclus, comment y aller et meilleure saison.'
-respuestaCorta: L'endroit pour apprendre le surf à Lanzarote, c'est **Famara**, une plage de 6 km au nord-ouest au fond sableux et aux vagues presque toute l'année. Les cours durent **2 à 4 heures** et coûtent **44-50 €** avec planche, combinaison et moniteur ; certains incluent la **prise en charge dans les hôtels du sud** et la vidéo. Les reef breaks comme La Santa sont réservés aux experts.
+respuestaCorta: L'endroit pour apprendre le surf à Lanzarote, c'est **Famara**, une plage de 6 km au nord-ouest au fond sableux et aux vagues presque toute l'année. Les cours durent **2 à 4 heures** et coûtent **50 €** avec planche, combinaison et moniteur ; certains incluent la **prise en charge dans les hôtels du sud** et la vidéo. Les reef breaks comme La Santa sont réservés aux experts.
 categoria: lanzarote
 slug: surf-a-famara-lanzarote
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -53,7 +53,7 @@ imagen_alt: Surfeur sur une vague sur la côte de Lanzarote
 | [La première école de surf de Lanzarote : cours de 2 ou 4 heures à Famara](/fr/cities/lanzarote/activities/la-premiere-ecole-de-surf-de-lanzarote-cours-de-2-ou-4-heures-a-famara) | 4,9★ (331) | 45 € |
 | [Famara : cours de surf avec prise en charge et vidéos](/fr/cities/lanzarote/activities/famara-cours-de-surf-avec-prise-en-charge-et-videos) | 4,7★ (216) | 50 € |
 | [Lanzarote : cours de surf de 2 ou 4 heures à Famara](/fr/cities/lanzarote/activities/lanzarote-cours-de-surf-de-2-ou-4-heures-a-famara) | 4,9★ (95) | 50 € |
-| [Famara : cours de surf tous niveaux avec une équipe locale](/fr/cities/lanzarote/activities/famara-cours-de-surf-tous-niveaux-avec-une-equipe-locale) | 4,9★ (81) | 44 € |
+| [Famara : cours de surf tous niveaux avec une équipe locale](/fr/cities/lanzarote/activities/famara-cours-de-surf-tous-niveaux-avec-une-equipe-locale) | 4,9★ (81) | 50 € |
 | [Famara : cours de surf de 2 h 30 avec Kalufa Surf School](/fr/cities/lanzarote/activities/famara-cours-de-surf-de-2-h-30-avec-kalufa-surf-school) | 4,9★ (43) | 50 € |
 | [Famara : cours de surf tous niveaux avec un moniteur expérimenté](/fr/cities/lanzarote/activities/famara-cours-de-surf-tous-niveaux-avec-un-moniteur-experimente) | 4,9★ (35) | 50 € |
 | [Lanzarote : cours de surf à Famara](/fr/cities/lanzarote/activities/lanzarote-cours-de-surf-a-famara) | 4,9★ (246) | 50 € |

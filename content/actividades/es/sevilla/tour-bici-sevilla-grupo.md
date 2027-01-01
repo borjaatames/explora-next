@@ -8,7 +8,7 @@ slugs:
   en: seville-bike-tour-group
 duracion: 3 horas
 duracionMinutos: 180
-precioDesde: 28
+precioDesde: 35
 moneda: EUR
 idiomas:
 - en
@@ -102,7 +102,7 @@ numeroOpiniones: 1636
 publicada: false
 destacada: false
 fecha: '2026-10-04'
-fecha_actualizacion: '2026-10-04'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## Qué vas a hacer

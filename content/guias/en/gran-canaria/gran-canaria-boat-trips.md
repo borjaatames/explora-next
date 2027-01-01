@@ -5,7 +5,7 @@ respuestaCorta: 'Almost all boat trips leave from **south-west Gran Canaria**: *
 categoria: gran-canaria
 slug: gran-canaria-boat-trips
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -55,7 +55,7 @@ imagen_alt: Catamaran anchored in turquoise water off the south coast of Gran Ca
 | [Gran Canaria: dolphin and whale catamaran cruise with snorkeling](/en/cities/gran-canaria/activities/gran-canaria-dolphin-catamaran-snorkeling) | 4.4★ (6,154) | €38 |
 | [Gran Canaria: Afrikat catamaran cruise with food and drinks](/en/cities/gran-canaria/activities/afrikat-catamaran-cruise-puerto-rico-food-drinks) | 4.6★ (1,116) | €77 |
 | [Gran Canaria: luxury morning catamaran cruise with lunch](/en/cities/gran-canaria/activities/gran-canaria-luxury-catamaran-cruise-lunch) | 4.8★ (1,066) | €84 |
-| [Gran Canaria: shared yacht trip with open bar, snacks and snorkeling](/en/cities/gran-canaria/activities/gran-canaria-shared-yacht-trip-lunch-snorkeling) | 4.7★ (896) | €68 |
+| [Gran Canaria: shared yacht trip with open bar, snacks and snorkeling](/en/cities/gran-canaria/activities/gran-canaria-shared-yacht-trip-lunch-snorkeling) | 4.7★ (896) | €80 |
 | [Puerto Rico, Gran Canaria: Boat Trip with Tapas and Snorkelling](/en/cities/gran-canaria/activities/puerto-rico-gran-canaria-boat-trip-with-tapas-and-snorkelling) | 4.5★ (704) | €48 |
 | [Puerto Rico, Gran Canaria: Boat Trip with Tapas and Drinks](/en/cities/gran-canaria/activities/puerto-rico-gran-canaria-boat-trip-with-tapas-and-drinks) | 4.6★ (392) | €59 |
 | [Gran Canaria: Private Yacht Charter for up to 8 with Open Bar](/en/cities/gran-canaria/activities/gran-canaria-private-yacht-charter-for-up-to-8-with-open-bar) | 4.9★ (129) | €540 per group |

@@ -26,7 +26,7 @@ slugs:
   it: maiorca-con-bambini
   pt: maiorca-com-criancas
 reservasArriba: true
-respuestaCorta: 'Stay in the **north (Alcúdia)**, with shallow-water beaches, and don''t try to see the whole island. The must-dos: the [**Sóller train**](/en/cities/mallorca/activities/soller-train-tram-half-day-from-the-north) (half day from the north, from €56), the [**Caves of Drach**](/en/cities/mallorca/activities/drach-caves-from-alcudia) with a boat concert (€57) and [**Palma Aquarium**](/en/cities/mallorca/activities/palma-aquarium-entry-ticket) for a cloudy day (€30.50).'
+respuestaCorta: 'Stay in the **north (Alcúdia)**, with shallow-water beaches, and don''t try to see the whole island. The must-dos: the [**Sóller train**](/en/cities/mallorca/activities/soller-train-tram-half-day-from-the-north) (half day from the north, from €60), the [**Caves of Drach**](/en/cities/mallorca/activities/drach-caves-from-alcudia) with a boat concert (€57) and [**Palma Aquarium**](/en/cities/mallorca/activities/palma-aquarium-entry-ticket) for a cloudy day (€30.50).'
 opciones:
   - ficha: tren-soller-tranvia-medio-dia-desde-el-norte
     etiqueta: Sóller train
@@ -63,10 +63,10 @@ faq:
 | Plan | Activity | From |
 | --- | --- | --- |
 | Cloudy day | [Palma Aquarium](/en/cities/mallorca/activities/palma-aquarium-entry-ticket), 4.5★ (3,744) | €30.5 |
-| Sóller train from the north | [Sóller train and tram, half day](/en/cities/mallorca/activities/soller-train-tram-half-day-from-the-north), 4.4★ (381) | €56 |
+| Sóller train from the north | [Sóller train and tram, half day](/en/cities/mallorca/activities/soller-train-tram-half-day-from-the-north), 4.4★ (381) | €60 |
 | Train, tram and boat | [Island tour with the Sóller train](/en/cities/mallorca/activities/mallorca-island-tour-soller-train-tram-boat), 4.4★ (4,540) | €103 |
 | Caves with a boat concert | [Drach Caves from Alcúdia](/en/cities/mallorca/activities/drach-caves-from-alcudia), 4.3★ (641) | €57 |
-| Caves from Palma | [Drach Caves with concert and boat ride](/en/cities/mallorca/activities/drach-caves-concert-boat-from-palma), 4.4★ (1,489) | €54 |
+| Caves from Palma | [Drach Caves with concert and boat ride](/en/cities/mallorca/activities/drach-caves-concert-boat-from-palma), 4.4★ (1,489) | €57 |
 | Wild dolphins | [Dolphin watching from Alcúdia](/en/cities/mallorca/activities/alcudia-dolphin-watching), 4.8★ (3,435) | €90 |
 | Treetop adventure | [Forestal Park](/en/cities/mallorca/activities/forestal-park-mallorca-adventure), 4.8★ (277) | €26 |
 
@@ -85,7 +85,7 @@ Keep day trips to **45 minutes' drive at most**. Marineland and Western Water Pa
 The 1912 wooden train crosses the Tramuntana from Palma to Sóller in about an hour; a vintage tram continues to the port. Three ways to do it:
 
 - **On your own from Palma:** €30 return, €23 one way (as of 2026). The tram from Sóller to the port is €10 each way, bought on board, or €40 for a train and tram return combined. Morning departures from Palma include 10:10, 10:50 and 12:15. Sit on the right on the way up for the mountain views.
-- **Half day from the north (from €56):** pickup in Alcúdia, Port de Pollença, Can Picafort or Playa de Muro, 5–6 hours, with a guide handling every connection. You're back for the afternoon beach. The best option from the north.
+- **Half day from the north (from €60):** pickup in Alcúdia, Port de Pollença, Can Picafort or Playa de Muro, 5–6 hours, with a guide handling every connection. You're back for the afternoon beach. The best option from the north.
 - **Full island tour (from €103):** 8 hours from southern Mallorca, adding a coastal boat and Lluc. Long for young children, and the coach takes the Sa Calobra hairpin road.
 
 The wooden carriages get hot in summer: take water and pick a morning departure.
@@ -100,7 +100,7 @@ The Caves of Drach in Porto Cristo hold one of Europe's largest underground lake
 - **Session times:** from 16 March to 31 October at 10:00, 11:00, 12:00, 14:00, 15:00, 16:00 and 17:00; in winter only 10:30, 12:00, 14:00 and 15:30.
 - **About an hour inside**, at 17–21 °C all year: bring a light jacket.
 - **About 300 steps** and a damp floor: use a baby carrier, not a pushchair.
-- **Tour option (from €54):** transport from Alcúdia or Palma, skip-the-ticket-line entry and the boat crossing, about 5 hours. Worth it without a car.
+- **Tour option (from €57):** transport from Alcúdia or Palma, skip-the-ticket-line entry and the boat crossing, about 5 hours. Worth it without a car.
 
 [actividad: cuevas-del-drach-desde-alcudia]
 

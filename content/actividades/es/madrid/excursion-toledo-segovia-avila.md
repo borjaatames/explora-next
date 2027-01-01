@@ -8,7 +8,7 @@ slugs:
   en: toledo-segovia-avila-from-madrid
 duracion: 12 horas
 duracionMinutos: 720
-precioDesde: 78
+precioDesde: 83
 moneda: EUR
 idiomas:
 - es
@@ -121,7 +121,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-05-05'
-fecha_actualizacion: '2026-10-25'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## Qué vas a ver

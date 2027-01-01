@@ -8,7 +8,7 @@ slugs:
   en: ubeda-baeza-private-day-trip-from-granada
 duracion: 7 hours
 duracionMinutos: 420
-precioDesde: 388
+precioDesde: 490
 moneda: EUR
 idiomas:
 - es
@@ -16,7 +16,7 @@ idiomas:
 proveedor: bokun
 urlReserva: ''
 cancelacionGratuita: true
-horasCancelacion: 24
+horasCancelacion: 72
 minimoPersonas: 2
 highlights:
 - Private trip with transfers and a guide just for your party
@@ -48,20 +48,20 @@ informacionImportante:
   - Lunch, between Úbeda and Baeza, isn't included
   - Departures are currently available in November and December; for 2027 check the calendar
 accesibilidad: The operator doesn't state that it is wheelchair accessible; check before booking.
-politicaCancelacion: Free cancellation with a full refund up to 24 hours before. No refund within 24 hours of the start.
+politicaCancelacion: Free cancellation with a full refund up to 72 hours before. No refund within 72 hours of the start.
 preguntasFrecuentes:
 - pregunta: How much is it for two?
-  respuesta: From €388 per person, €776 in total for two. For 4 people it's €844 in total (€211 each). The exact price shows in the calendar.
+  respuesta: From €490 per person, €980 in total for two. For 4 people it's €1,196 in total (€299 each). The exact price shows in the calendar.
 - pregunta: Are tickets included?
   respuesta: Yes, tickets to the monuments visited in Úbeda and Baeza are included.
 - pregunta: Is lunch included?
   respuesta: No. There's a lunch stop between Úbeda and Baeza, but you pay for it separately.
 - pregunta: Can I cancel?
-  respuesta: Yes. Free cancellation with a full refund up to 24 hours before the start.
+  respuesta: Yes. Free cancellation with a full refund up to 72 hours before the start.
 opinionEditorial: 'Úbeda and Baeza are two of Spain''s loveliest Renaissance towns, and they''re awkward to reach from Granada by public transport. This trip solves that with a private car and guide, plus the tickets, of which there are several.
 
 
-  For two it''s €388 each; for four it drops to €211. It''s a good plan for small groups who want to see Andalusia''s Renaissance calmly and without driving.'
+  For two it''s €490 each; for four it drops to €299. It''s a good plan for small groups who want to see Andalusia''s Renaissance calmly and without driving.'
 atraccionesRelacionadas:
 - excursiones
 categoria: excursionesDia
@@ -93,7 +93,7 @@ galeria:
 - src: /images/actividades/granada/ubeda/ubeda-pexels-35267673.webp
   alt: 'Renaissance courtyard of the Hospital de Santiago in Úbeda'
 bokunProductId: 949538
-fecha_actualizacion: '2026-10-24'
+fecha_actualizacion: '2027-01-01'
 privada: true
 ---
 

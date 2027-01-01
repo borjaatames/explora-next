@@ -43,7 +43,6 @@ detallesPracticos:
   confirmacionInmediata: true
 informacionImportante:
   aTenerEnCuenta:
-  - "Au 20 novembre 2026, les premières dates disponibles commencent le 1er janvier 2027"
   - "Prévoyez un repas ou de quoi déjeuner à El Rocío"
   - "Non accessible en fauteuil roulant"
 politicaCancelacion: "Annulation gratuite jusqu'à 24 heures avant, avec remboursement intégral."
@@ -84,4 +83,5 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-11-20'
+fecha_actualizacion: '2027-01-01'
 ---

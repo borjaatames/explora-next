@@ -1,11 +1,11 @@
 ---
 titulo: 'Surf em Famara (Lanzarote): aulas, quando ir e o que esperar'
 descripcion: 'Guia de surf em Lanzarote: porque Famara é o melhor sítio para aprender, preços das aulas, o que incluem, como chegar e melhor época.'
-respuestaCorta: O sítio para aprender surf em Lanzarote é **Famara**, uma praia de 6 km no noroeste com fundo de areia e ondas quase todo o ano. As aulas duram **2-4 horas** e custam **44-50 €** com prancha, fato e monitor; algumas incluem **recolha nos hotéis do sul** e vídeo. As ondas de recife, como La Santa, são só para experientes.
+respuestaCorta: O sítio para aprender surf em Lanzarote é **Famara**, uma praia de 6 km no noroeste com fundo de areia e ondas quase todo o ano. As aulas duram **2-4 horas** e custam **50 €** com prancha, fato e monitor; algumas incluem **recolha nos hotéis do sul** e vídeo. As ondas de recife, como La Santa, são só para experientes.
 categoria: lanzarote
 slug: surf-em-famara-lanzarote
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false

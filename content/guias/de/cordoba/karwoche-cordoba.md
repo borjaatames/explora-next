@@ -5,7 +5,7 @@ metaTitle: "Karwoche Córdoba 2027: Termine und Prozessionen"
 categoria: "cordoba"
 slug: "karwoche-cordoba"
 fecha: "2026-12-06"
-fecha_actualizacion: "2026-12-06"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -52,7 +52,7 @@ In Córdoba haben alle Bruderschaften dasselbe Ziel: die Mezquita-Kathedrale. Ei
 | --- | --- | --- |
 | [Mezquita-Kathedrale: Führung ohne Anstehen](/en/cities/cordoba/activities/mosque-cathedral-skip-the-line-guided-tour), 4,60★ (10.966) | 1 h 30 min | 32 € |
 | [Mezquita, Judenviertel und Alcázar mit Guide](/en/cities/cordoba/activities/mosque-jewish-quarter-alcazar-skip-line-tour), 4,60★ (5.779) | 3 h 30 min | 49 € |
-| [Patios von Córdoba: Tour mit Eintritt](/en/cities/cordoba/activities/cordoba-patios-tour-with-tickets), 4,30★ (1.106) | 2 h | 19 € |
+| [Patios von Córdoba: Tour mit Eintritt](/en/cities/cordoba/activities/cordoba-patios-tour-with-tickets), 4,30★ (1.106) | 2 h | 20 € |
 | [Medina Azahara: Führung](/en/cities/cordoba/activities/medina-azahara-3-hour-guided-tour), 4,60★ (1.034) | 3 h | 18 € |
 
 **Achtung bei der Mezquita-Kathedrale:** In der Karwoche ändert sie ihre Öffnungszeiten und schließt früher. Buchen Sie den Besuch für den Vormittag; Einzelheiten stehen in unserem Guide [Mezquita-Kathedrale besuchen](/de/guides/cordoba/mezquita-catedral-besichtigen).

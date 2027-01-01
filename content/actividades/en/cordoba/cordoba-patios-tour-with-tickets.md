@@ -8,7 +8,7 @@ slugs:
   en: cordoba-patios-tour-with-tickets
 duracion: 2 hours
 duracionMinutos: 120
-precioDesde: 19
+precioDesde: 20
 moneda: EUR
 idiomas:
 - en
@@ -97,7 +97,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-10-07'
-fecha_actualizacion: '2026-10-07'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## What you will see

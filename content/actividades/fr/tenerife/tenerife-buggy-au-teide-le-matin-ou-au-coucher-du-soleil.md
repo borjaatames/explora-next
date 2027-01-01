@@ -2,7 +2,7 @@
 titulo: 'Tenerife : buggy au Teide le matin ou au coucher du soleil'
 slug: tenerife-buggy-au-teide-le-matin-ou-au-coucher-du-soleil
 ciudad: tenerife
-descripcion: Trois heures au volant d'un buggy au-dessus des nuages dans le parc national du Teide, le matin ou au coucher du soleil, avec des guides qui racontent l'histoire du volcan, arrêts photo, boissons offertes et prise en charge en option. 4,8/5 sur 549 avis. Dès 200 € par groupe.
+descripcion: Trois heures au volant d'un buggy au-dessus des nuages dans le parc national du Teide, le matin ou au coucher du soleil, avec des guides qui racontent l'histoire du volcan, arrêts photo, boissons offertes et prise en charge en option. 4,8/5 sur 549 avis. Dès 140 € par groupe.
 slugs:
   es: tenerife-buggy-por-el-teide-por-la-manana-o-al-atardecer
   en: tenerife-teide-buggy-tour-in-the-morning-or-at-sunset
@@ -11,7 +11,7 @@ slugs:
   it: tenerife-tour-in-buggy-al-teide-al-mattino-o-al-tramonto
 duracion: 3 heures
 duracionMinutos: 180
-precioDesde: 200
+precioDesde: 140
 moneda: EUR
 idiomas:
 - en
@@ -85,4 +85,5 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-11-22'
+fecha_actualizacion: '2027-01-01'
 ---

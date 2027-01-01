@@ -16,7 +16,7 @@ idiomas:
 proveedor: bokun
 urlReserva: ''
 cancelacionGratuita: true
-horasCancelacion: 24
+horasCancelacion: 72
 minimoPersonas: 2
 highlights:
 - Visita privada de 2 horas solo para tu grupo, con entradas incluidas
@@ -48,7 +48,7 @@ informacionImportante:
   - El transporte hasta La Cartuja no está incluido
   - Los menores tienen que ir acompañados de un adulto
 accesibilidad: Accesible en silla de ruedas y con carrito de bebé.
-politicaCancelacion: Cancelación gratuita con reembolso íntegro si cancelas con 24 horas de antelación. Dentro de las 24 horas previas no hay reembolso.
+politicaCancelacion: Cancelación gratuita con reembolso íntegro si cancelas con 72 horas de antelación. Dentro de las 72 horas previas no hay reembolso.
 preguntasFrecuentes:
 - pregunta: ¿Cuánto cuesta para dos personas?
   respuesta: Desde 166 € por persona, 332 € en total para dos. Para 4 personas sale a 360 € en total, unos 90 € por persona.
@@ -57,7 +57,7 @@ preguntasFrecuentes:
 - pregunta: ¿Qué se ve en la visita?
   respuesta: Las huertas y los jardines, la sala capitular con las criptas de los fundadores, el claustro mudéjar y los hornos de la antigua fábrica de loza. El monasterio alberga hoy el Centro Andaluz de Arte Contemporáneo, y sus salas se usan como espacio expositivo.
 - pregunta: ¿Puedo cancelar?
-  respuesta: Sí, gratis hasta 24 horas antes, con reembolso completo.
+  respuesta: Sí, gratis hasta 72 horas antes, con reembolso completo.
 opinionEditorial: 'La Cartuja es uno de los monumentos menos visitados de Sevilla para todo lo que cuenta: aquí preparó Colón su segundo viaje, aquí reposaron sus restos durante treinta años, fue cuartel francés y acabó convertida en la fábrica de loza de Pickman, cuyos hornos siguen en pie. Sin guía se entiende a medias; con guía privado, en dos horas tienes toda la historia.
 
 
@@ -93,7 +93,7 @@ galeria:
 - src: "/images/actividades/sevilla/santa-cruz/barrio-santa-cruz-sevilla-callejon-agua-2023an002-hero.webp"
   alt: "Callejón del Agua en el barrio de Santa Cruz"
 bokunProductId: 933450
-fecha_actualizacion: '2026-10-24'
+fecha_actualizacion: '2027-01-01'
 privada: true
 ---
 

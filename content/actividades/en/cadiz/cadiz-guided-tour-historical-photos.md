@@ -8,7 +8,7 @@ slugs:
   en: cadiz-guided-tour-historical-photos
 duracion: 2 hours
 duracionMinutos: 120
-precioDesde: 10
+precioDesde: 12
 moneda: EUR
 idiomas:
 - es
@@ -76,7 +76,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-10-31'
-fecha_actualizacion: '2026-10-31'
+fecha_actualizacion: '2027-01-01'
 imagen: /images/actividades/cadiz/mar/caleta-balneario.webp
 imagenAlt: "La Caleta beach and the La Palma bathhouse in Cádiz"
 galeria:

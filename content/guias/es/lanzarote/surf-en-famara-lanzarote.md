@@ -1,11 +1,11 @@
 ---
 titulo: 'Surf en Famara (Lanzarote): clases, cuándo ir y qué esperar'
 descripcion: 'Guía de surf en Lanzarote: por qué Famara es el mejor sitio para aprender, cuánto cuestan las clases, qué incluyen, cómo llegar y mejor época.'
-respuestaCorta: El sitio para aprender surf en Lanzarote es **Famara**, una playa de 6 km en el noroeste con fondo de arena y olas casi todo el año. Las clases duran **2-4 horas** y cuestan **44-50 €** con tabla, neopreno y monitor; algunas incluyen **recogida en los hoteles del sur** y vídeo. Las zonas de roca, como La Santa, son solo para expertos.
+respuestaCorta: El sitio para aprender surf en Lanzarote es **Famara**, una playa de 6 km en el noroeste con fondo de arena y olas casi todo el año. Las clases duran **2-4 horas** y cuestan **50 €** con tabla, neopreno y monitor; algunas incluyen **recogida en los hoteles del sur** y vídeo. Las zonas de roca, como La Santa, son solo para expertos.
 categoria: lanzarote
 slug: surf-en-famara-lanzarote
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -53,7 +53,7 @@ imagen_alt: Surfista cogiendo una ola en la costa de Lanzarote
 | [La primera escuela de surf de Lanzarote: clases de 2 o 4 horas en Famara](/ciudades/lanzarote/actividades/la-primera-escuela-de-surf-de-lanzarote-clases-de-2-o-4-horas-en-famara) | 4,9★ (331) | 45 € |
 | [Famara: clase de surf con recogida y vídeos](/ciudades/lanzarote/actividades/famara-clase-de-surf-con-recogida-y-videos) | 4,7★ (216) | 50 € |
 | [Lanzarote: clases de surf de 2 o 4 horas en Famara](/ciudades/lanzarote/actividades/lanzarote-clases-de-surf-de-2-o-4-horas-en-famara) | 4,9★ (95) | 50 € |
-| [Famara: clases de surf para todos los niveles con un equipo local](/ciudades/lanzarote/actividades/famara-clases-de-surf-para-todos-los-niveles-con-un-equipo-local) | 4,9★ (81) | 44 € |
+| [Famara: clases de surf para todos los niveles con un equipo local](/ciudades/lanzarote/actividades/famara-clases-de-surf-para-todos-los-niveles-con-un-equipo-local) | 4,9★ (81) | 50 € |
 | [Famara: clase de surf de 2,5 horas con Kalufa Surf School](/ciudades/lanzarote/actividades/famara-clase-de-surf-de-2-5-horas-con-kalufa-surf-school) | 4,9★ (43) | 50 € |
 | [Famara: clases de surf para todos los niveles con un monitor experimentado](/ciudades/lanzarote/actividades/famara-clases-de-surf-para-todos-los-niveles-con-un-monitor-experimentado) | 4,9★ (35) | 50 € |
 

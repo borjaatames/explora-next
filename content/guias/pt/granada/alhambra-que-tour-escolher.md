@@ -2,11 +2,11 @@
 titulo: 'Visita guiada à Alhambra: que tour escolher (e porque a maioria é igual)'
 descripcion: 'Visita guiada à Alhambra: seis tours fazem o mesmo percurso de 3 horas, de 49 a 99 €. Qual reservar e quando compensa a visita noturna ou o tour privado.'
 metaTitle: 'Visita guiada Alhambra: que tour escolher'
-respuestaCorta: 'Seis dos tours são **o mesmo percurso de 3 horas** (Alcazaba, Palácios Nasridas e Generalife) a preços de 49 a 99 €, por isso reserve o mais barato com lugar na sua data, normalmente **Visita guiada Alhambra e Generalife desde 49 €** ou **Bilhete e tour guiado desde 50 €**. Só a **visita noturna**, o **tour privado** e o bilhete para os jardins são realmente diferentes. Reserve com semanas: os horários dos Nasridas esgotam.'
+respuestaCorta: 'Seis dos tours são **o mesmo percurso de 3 horas** (Alcazaba, Palácios Nasridas e Generalife) a preços de 49 a 99 €, por isso reserve o mais barato com lugar na sua data, normalmente **Visita guiada Alhambra e Generalife desde 49 €** ou **Bilhete e tour guiado desde 55 €**. Só a **visita noturna**, o **tour privado** e o bilhete para os jardins são realmente diferentes. Reserve com semanas: os horários dos Nasridas esgotam.'
 categoria: "granada"
 slug: "alhambra-que-tour-escolher"
 fecha: "2026-06-14"
-fecha_actualizacion: "2026-11-07"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -59,14 +59,14 @@ Estas seis fichas descrevem o mesmo percurso — Alcazaba, Palácios Nasridas e 
 | Tour | Preço desde | Nota real |
 |---|---|---|
 | [Alhambra e Palácios Nacéridas: tour privado sem filas](/pt/cities/granada/activities/alhambra-palacios-nasridas-tour-privado-sem-filas) | 278 € por grupo | Tour privado de cerca de 3 horas só para o seu grupo |
-| [Bilhete e tour guiado](/en/cities/granada/activities/alhambra-entry-and-guided-tour) (só em espanhol e inglês) | 50 € | Uma das duas mais baratas das seis. Sem extras a mais, tempo livre no final |
+| [Bilhete e tour guiado](/en/cities/granada/activities/alhambra-entry-and-guided-tour) (só em espanhol e inglês) | 55 € | Uma das duas mais baratas das seis. Sem extras a mais, tempo livre no final |
 | [Alhambra em grupo reduzido](/en/cities/granada/activities/alhambra-small-group-tour) | 55 € | Dedica mais tempo ao Generalife (perto de 1 hora, mais do que os restantes) |
 | [Visita guiada Alhambra e Generalife](/en/cities/granada/activities/alhambra-generalife-guided-tour) | 49 € | A mais barata das seis. Distribuição padrão das três zonas |
-| [Palácios Nasridas sem filas](/en/cities/granada/activities/alhambra-nasrid-palaces-skip-the-line) | 53 € | Mesmo percurso, preço intermédio-alto |
+| [Palácios Nasridas sem filas](/en/cities/granada/activities/alhambra-nasrid-palaces-skip-the-line) | 55 € | Mesmo percurso, preço intermédio-alto |
 | [Tour guiado com bilhetes](/en/cities/granada/activities/alhambra-guided-tour-with-tickets) | 99 € | Mesmo percurso, o preço mais alto do grupo |
 | [Sem esperas Palácios Nasridas](/en/cities/granada/activities/alhambra-skip-the-wait-nasrid-palaces) | 96 € | Dos mais caros do grupo, sem diferença de conteúdo que o justifique |
 
-**Recomendação honesta**: neste tour padrão, o que realmente determina a sua experiência é o horário de entrada nos Palácios Nasridas (é atribuído da mesma forma, compre onde comprar), não o operador. Reserve a opção mais barata que tenha disponibilidade para a sua data — normalmente [Bilhete e tour guiado](/en/cities/granada/activities/alhambra-entry-and-guided-tour) (50 €) ou [Visita guiada Alhambra e Generalife](/en/cities/granada/activities/alhambra-generalife-guided-tour) (49 €). A única variação real que encontrámos é que a de [grupo reduzido](/en/cities/granada/activities/alhambra-small-group-tour) passa mais tempo no Generalife, se os jardins lhe interessarem mais do que os Palácios.
+**Recomendação honesta**: neste tour padrão, o que realmente determina a sua experiência é o horário de entrada nos Palácios Nasridas (é atribuído da mesma forma, compre onde comprar), não o operador. Reserve a opção mais barata que tenha disponibilidade para a sua data — normalmente [Bilhete e tour guiado](/en/cities/granada/activities/alhambra-entry-and-guided-tour) (55 €) ou [Visita guiada Alhambra e Generalife](/en/cities/granada/activities/alhambra-generalife-guided-tour) (49 €). A única variação real que encontrámos é que a de [grupo reduzido](/en/cities/granada/activities/alhambra-small-group-tour) passa mais tempo no Generalife, se os jardins lhe interessarem mais do que os Palácios.
 
 ### As 3 opções que são mesmo diferentes
 

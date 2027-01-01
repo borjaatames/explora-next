@@ -4,7 +4,7 @@ descripcion: "Les meilleures plages de Cadix et de la Costa de la Luz : La Calet
 categoria: "cadiz"
 slug: "plages-cadix-costa-de-la-luz"
 fecha: "2026-06-24"
-fecha_actualizacion: "2026-10-11"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -39,7 +39,7 @@ actividades:
 
 | Activité | Note | À partir de |
 | --- | --- | --- |
-| [Croisière en catamaran au coucher du soleil avec cava](/fr/cities/cadiz/activities/cadiz-croisiere-catamaran-coucher-soleil) | 4,6★ (856) | 24,50 € |
+| [Croisière en catamaran au coucher du soleil avec cava](/fr/cities/cadiz/activities/cadiz-croisiere-catamaran-coucher-soleil) | 4,6★ (856) | 27 € |
 | [Barbate : observation des dauphins et des baleines au large du cap Trafalgar](/en/cities/cadiz/activities/dolphin-whale-watching-trafalgar-barbate) | 4,1★ (792) | 50 € |
 | [Tour en catamaran dans la baie de Cadix](/fr/cities/cadiz/activities/cadiz-balade-catamaran-baie) | 4,5★ (453) | 19 € |
 

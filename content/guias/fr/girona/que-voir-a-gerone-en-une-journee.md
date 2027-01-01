@@ -55,7 +55,7 @@ imagen_alt: "L'Onyar et ses maisons colorées à Gérone"
 | Formule | Activité | À partir de |
 | --- | --- | --- |
 | L'essentiel avec un guide | [Visite à pied du Barri Vell en petit groupe](/en/cities/girona/activities/girona-walking-tour-small-group), 4,8★ (826) | 35 € |
-| Pour les fans de la série | [Visite Game of Thrones](/en/cities/girona/activities/girona-game-of-thrones-small-group-tour), 4,9★ (951) | 32 € |
+| Pour les fans de la série | [Visite Game of Thrones](/en/cities/girona/activities/girona-game-of-thrones-small-group-tour), 4,9★ (951) | 25 € |
 | Cathédrale et musées | [Cathédrale, Museu d'Art et Sant Feliu](/fr/cities/girona/activities/gerone-billet-cathedrale-musee-art-sant-feliu), 4,5★ (195) | 12 € |
 | Le quartier juif avec un guide | [Visite de la Gérone juive et du Call](/en/cities/girona/activities/jewish-girona-guided-tour), 4,9★ (140) | 45 € |
 | À votre rythme | [Audioguide autoguidé avec l'appli DareMapp](/fr/cities/girona/activities/gerone-visite-autoguidee-application-daremapp) | 5 € |

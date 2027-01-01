@@ -12,7 +12,7 @@ slugs:
   it: formentera-catamarano-soste-bagno-traghetto-ritorno
 duracion: 10 horas
 duracionMinutos: 600
-precioDesde: 89
+precioDesde: 99
 moneda: EUR
 idiomas:
 - es
@@ -95,7 +95,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-10-31'
-fecha_actualizacion: '2026-10-31'
+fecha_actualizacion: '2027-01-01'
 imagen: /images/actividades/ibiza/catamaran/fi2-catamaran-navegando-aerea.webp
 imagenAlt: "Catamarã visto de cima no mar"
 galeria:

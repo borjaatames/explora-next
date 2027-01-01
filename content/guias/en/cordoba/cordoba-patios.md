@@ -4,7 +4,7 @@ descripcion: "The Patios of Córdoba: May festival dates and hours, the best qua
 categoria: "cordoba"
 slug: "cordoba-patios"
 fecha: "2026-08-30"
-fecha_actualizacion: "2026-12-31"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -22,7 +22,7 @@ slugs:
   fr: patios-de-cordoue
   it: patios-di-cordova
   pt: patios-de-cordova
-respuestaCorta: 'The **Patio Festival** runs for two weeks in early May (4–17 May in 2026): private houses open their courtyards **free**, from 11:00 to 14:00 and 18:00 to 22:00. Go first thing or in the evening. The rest of the year, the **Viana Palace** has 12 patios (from €8.50), and a **guided tour of five San Basilio patios** costs from €19.'
+respuestaCorta: 'The **Patio Festival** runs for two weeks in early May (4–17 May in 2026): private houses open their courtyards **free**, from 11:00 to 14:00 and 18:00 to 22:00. Go first thing or in the evening. The rest of the year, the **Viana Palace** has 12 patios (from €8.50), and a **guided tour of five San Basilio patios** costs from €20.'
 reservasArriba: true
 actividades:
   - patios-cordobeses-tour-con-entradas
@@ -37,7 +37,7 @@ imagen_alt: "Alley with blue flowerpots in Córdoba's Jewish quarter"
 
 | Activity | Rating | From |
 | --- | --- | --- |
-| [Authentic patios tour with tickets, 2 hours](/en/cities/cordoba/activities/cordoba-patios-tour-with-tickets) | 4.3★ (1,106) | €19 |
+| [Authentic patios tour with tickets, 2 hours](/en/cities/cordoba/activities/cordoba-patios-tour-with-tickets) | 4.3★ (1,106) | €20 |
 
 The tour takes you into **five private patios** in San Basilio (Alcázar Viejo), where the owners explain how they water and look after hundreds of pots. It meets by the Mosque and ends at the Santos Mártires hermitage by the Guadalquivir. During the festival it switches to the San Francisco and Santiago quarters. Free cancellation up to 24 hours before; it runs rain or shine.
 

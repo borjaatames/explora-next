@@ -8,7 +8,7 @@ slugs:
   en: cordoba-rooftops-private-sunset-tour-wine
 duracion: 2 horas y 30 minutos
 duracionMinutos: 150
-precioDesde: 174
+precioDesde: 183
 moneda: EUR
 idiomas:
 - es
@@ -49,7 +49,7 @@ informacionImportante:
   aTenerEnCuenta:
   - Mínimo 2 personas (máximo 6). Solo de lunes a viernes
   - 'Empieza al atardecer: del 1 de octubre al 31 de mayo a las 18:00; del 1 de junio al 30 de septiembre a las 19:30'
-  - 'Precio por persona: unos 174 € en pareja y unos 112 € si sois 4'
+  - 'Precio por persona: unos 183 € en pareja y unos 112 € si sois 4'
 accesibilidad: El operador no indica que sea accesible en silla de ruedas.
 politicaCancelacion: Cancelación gratuita con reembolso íntegro si cancelas con 24 horas de antelación. Dentro de las 24 horas previas no hay reembolso.
 preguntasFrecuentes:
@@ -60,11 +60,11 @@ preguntasFrecuentes:
 - pregunta: ¿Pueden venir menores?
   respuesta: No, es solo para mayores de 18 años (incluye vino).
 - pregunta: ¿Cuánto cuesta?
-  respuesta: 'Es privado: unos 174 € por persona en pareja (348 € en total) y unos 112 € por persona si sois 4. Mínimo 2 y máximo 6 personas.'
+  respuesta: 'Es privado: unos 183 € por persona en pareja (366 € en total) y unos 112 € por persona si sois 4. Mínimo 2 y máximo 6 personas.'
 opinionEditorial: 'Es la visita más original que vas a encontrar en Córdoba: en vez de patios y callejas, la ciudad desde los tejados, con la Mezquita-Catedral y el Puente Romano a tus pies. El final, con una copa de Montilla-Moriles mientras se pone el sol, es lo que la hace redonda.
 
 
-  Tiene sentido como segunda o tercera actividad en la ciudad, cuando ya has visto lo esencial a pie de calle. En pareja sale por unos 174 € por persona; en grupo de 4, unos 112 €. Aún no tiene opiniones publicadas.'
+  Tiene sentido como segunda o tercera actividad en la ciudad, cuando ya has visto lo esencial a pie de calle. En pareja sale por unos 183 € por persona; en grupo de 4, unos 112 €. Aún no tiene opiniones publicadas.'
 atraccionesRelacionadas:
 - mezquita-catedral
 categoria: toursCiudad
@@ -96,7 +96,7 @@ galeria:
   alt: 'Torre de la Mezquita-Catedral, frente al tablao'
 bokunProductId: 934216
 bokunPedirPersonas: true
-fecha_actualizacion: '2026-10-24'
+fecha_actualizacion: '2027-01-01'
 privada: true
 ---
 

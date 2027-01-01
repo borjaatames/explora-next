@@ -5,7 +5,7 @@ metaTitle: "Holy Week Córdoba 2027: dates and processions"
 categoria: "cordoba"
 slug: "holy-week-cordoba"
 fecha: "2026-12-06"
-fecha_actualizacion: "2026-12-06"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -52,7 +52,7 @@ In Córdoba every brotherhood has the same destination: the Mosque-Cathedral. Se
 | --- | --- | --- |
 | [Mosque-Cathedral: skip-the-line guided tour](/en/cities/cordoba/activities/mosque-cathedral-skip-the-line-guided-tour), 4.60★ (10,966) | 1 h 30 min | €32 |
 | [Mosque-Cathedral, Jewish Quarter and Alcázar with a guide](/en/cities/cordoba/activities/mosque-jewish-quarter-alcazar-skip-line-tour), 4.60★ (5,779) | 3 h 30 min | €49 |
-| [Córdoba patios: tour with tickets](/en/cities/cordoba/activities/cordoba-patios-tour-with-tickets), 4.30★ (1,106) | 2 h | €19 |
+| [Córdoba patios: tour with tickets](/en/cities/cordoba/activities/cordoba-patios-tour-with-tickets), 4.30★ (1,106) | 2 h | €20 |
 | [Medina Azahara: guided tour](/en/cities/cordoba/activities/medina-azahara-3-hour-guided-tour), 4.60★ (1,034) | 3 h | €18 |
 
 **Mind the Mosque-Cathedral:** during Holy Week its hours change and it closes earlier. Book your visit for the morning; details are in our guide on [how to visit the Mosque-Cathedral](/en/guides/cordoba/mosque-cathedral-how-to-visit).

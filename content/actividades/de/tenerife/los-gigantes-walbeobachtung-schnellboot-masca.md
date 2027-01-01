@@ -12,7 +12,7 @@ slugs:
   pt: baleias-golfinhos-los-gigantes-banho-masca
 duracion: 2 Stunden
 duracionMinutos: 120
-precioDesde: 28
+precioDesde: 30
 moneda: EUR
 idiomas:
 - en
@@ -108,7 +108,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-10-24'
-fecha_actualizacion: '2026-10-24'
+fecha_actualizacion: '2027-01-01'
 avisoReserva: Die Crew spricht Spanisch und Englisch; Erklärungen auf Deutsch gibt es nicht. Tiere und Klippen genießt du aber auch ohne Sprachkenntnisse.
 ---
 

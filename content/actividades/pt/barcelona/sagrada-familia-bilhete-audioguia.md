@@ -69,7 +69,7 @@ preguntasFrecuentes:
 - pregunta: Em que é diferente de uma visita guiada?
   respuesta: 'Aqui não há guia presencial: entra ao seu ritmo e a audioguia vai explicando. É a opção mais económica e flexível. Se prefere que um guia oficial lhe conte o simbolismo ao vivo, veja as visitas guiadas.'
 - pregunta: Com quanta antecedência devo reservar?
-  respuesta: 'O mais cedo possível. A Sagrada Família funciona por horários com lotação limitada e só se vende online. Em 2026, Ano Gaudí, a procura é excecional e os horários esgotam com semanas de antecedência: reserve com 4-8 semanas, ou mais se for num fim de semana prolongado ou no verão.'
+  respuesta: 'O mais cedo possível. A Sagrada Família funciona por horários com lotação limitada e só se vende online. A procura é alta e os horários esgotam com semanas de antecedência: reserve com 4-8 semanas, ou mais se for num fim de semana prolongado ou no verão.'
 - pregunta: É acessível em cadeira de rodas?
   respuesta: 'A basílica sim: é acessível e a entrada é gratuita para pessoas com mobilidade reduzida. O que não é acessível é a subida às torres.'
 variantes: []
@@ -122,7 +122,7 @@ galeria:
   alt: A basílica da Sagrada Família com as suas torres, em Barcelona
 guiasRelacionadas:
 - sagrada-familia-que-bilhete-escolher
-fecha_actualizacion: '2026-11-05'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## O que vai ver

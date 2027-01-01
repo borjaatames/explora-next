@@ -17,7 +17,7 @@ proveedor: bokun
 bokunProductId: 933462
 urlReserva: ''
 cancelacionGratuita: true
-horasCancelacion: 24
+horasCancelacion: 72
 minimoPersonas: 2
 highlights:
 - Private 2-hour tour just for your group
@@ -46,7 +46,7 @@ detallesPracticos:
   ticketMovil: true
   confirmacionInmediata: true
   accesibleSilla: false
-politicaCancelacion: Free cancellation up to 24 hours before the start, with a full refund.
+politicaCancelacion: Free cancellation up to 72 hours before the start, with a full refund.
 opinionEditorial: Itálica is only 9 km from Seville and can be seen well in 2 hours, but without context it's just a field of stones. With a private guide you understand what you're looking at and go at your own pace. Note that transport is up to you, although the bus from Plaza de Armas works well.
 preguntasFrecuentes:
 - pregunta: How much does it cost for two people?
@@ -58,7 +58,7 @@ preguntasFrecuentes:
 - pregunta: Where do we meet the guide?
   respuesta: At the entrance to the Itálica archaeological site in Santiponce.
 - pregunta: Can I cancel?
-  respuesta: Yes. Cancellation is free up to 24 hours before the start, with a full refund.
+  respuesta: Yes. Cancellation is free up to 72 hours before the start, with a full refund.
 atraccionesRelacionadas:
 - excursiones
 - monumentos
@@ -87,7 +87,7 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-10-10'
-fecha_actualizacion: '2026-10-10'
+fecha_actualizacion: '2027-01-01'
 privada: true
 ---
 

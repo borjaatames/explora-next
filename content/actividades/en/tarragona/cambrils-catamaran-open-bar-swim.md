@@ -12,7 +12,7 @@ slugs:
   pt: catamara-cambrils-bar-aberto-banho
 duracion: 3 hours
 duracionMinutos: 180
-precioDesde: 35
+precioDesde: 41
 moneda: EUR
 idiomas:
 - en
@@ -70,7 +70,7 @@ preguntasFrecuentes:
   respuesta: By local bus (every 20 minutes) or a pre-booked taxi.
 - pregunta: Is there a vegetarian option?
   respuesta: Yes, request it in advance with your booking number.
-opinionEditorial: 'It''s the Costa Daurada''s most-booked sea trip, with over 2,000 reviews: open bar, swim and food for about €35. Take a midday departure so the burger is included.'
+opinionEditorial: 'It''s the Costa Daurada''s most-booked sea trip, with over 2,000 reviews: open bar, swim and food for about €41. Take a midday departure so the burger is included.'
 guiasRelacionadas:
 - tarragona-in-one-day
 categoria: agua
@@ -113,7 +113,7 @@ atraccionesRelacionadas:
 publicada: true
 destacada: false
 fecha: '2026-10-07'
-fecha_actualizacion: '2026-10-25'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## What you will see

@@ -8,7 +8,7 @@ slugs:
   en: ubeda-baeza-private-day-trip-from-granada
 duracion: 7 horas
 duracionMinutos: 420
-precioDesde: 388
+precioDesde: 490
 moneda: EUR
 idiomas:
 - es
@@ -16,7 +16,7 @@ idiomas:
 proveedor: bokun
 urlReserva: ''
 cancelacionGratuita: true
-horasCancelacion: 24
+horasCancelacion: 72
 minimoPersonas: 2
 highlights:
 - Excursión privada con traslados y guía solo para tu grupo
@@ -48,20 +48,20 @@ informacionImportante:
   - La comida, entre Úbeda y Baeza, no está incluida
   - A fecha de hoy hay salidas en noviembre y diciembre; para 2027 consulta el calendario
 accesibilidad: El operador no indica que sea accesible en silla de ruedas; consúltalo antes de reservar.
-politicaCancelacion: Cancelación gratuita con reembolso íntegro si cancelas con 24 horas de antelación. Dentro de las 24 horas previas no hay reembolso.
+politicaCancelacion: Cancelación gratuita con reembolso íntegro si cancelas con 72 horas de antelación. Dentro de las 72 horas previas no hay reembolso.
 preguntasFrecuentes:
 - pregunta: ¿Cuánto cuesta para dos personas?
-  respuesta: Desde 388 € por persona, 776 € en total para dos. Con 4 personas sale a 844 € en total (211 € por persona). El precio exacto aparece en el calendario.
+  respuesta: Desde 490 € por persona, 980 € en total para dos. Con 4 personas sale a 1.196 € en total (299 € por persona). El precio exacto aparece en el calendario.
 - pregunta: ¿Están incluidas las entradas?
   respuesta: Sí, las entradas a los monumentos de Úbeda y Baeza que se visitan van incluidas.
 - pregunta: ¿Incluye la comida?
   respuesta: No. Se para a comer entre la visita a Úbeda y la de Baeza, pero la comida va aparte.
 - pregunta: ¿Puedo cancelar?
-  respuesta: Sí. La cancelación es gratuita hasta 24 horas antes del inicio, con reembolso completo.
+  respuesta: Sí. La cancelación es gratuita hasta 72 horas antes del inicio, con reembolso completo.
 opinionEditorial: 'Úbeda y Baeza son dos de las ciudades renacentistas más bonitas de España y quedan a una distancia incómoda de Granada para hacerlas en transporte público. Esta excursión lo resuelve con coche y guía privados y con las entradas ya incluidas, que en Úbeda y Baeza suman varias.
 
 
-  Para dos personas sale a 388 € por cabeza; con cuatro baja a 211 €. Es un buen plan para grupos pequeños que quieren ver el Renacimiento andaluz con calma y sin conducir.'
+  Para dos personas sale a 490 € por cabeza; con cuatro baja a 299 €. Es un buen plan para grupos pequeños que quieren ver el Renacimiento andaluz con calma y sin conducir.'
 atraccionesRelacionadas:
 - excursiones
 categoria: excursionesDia
@@ -93,7 +93,7 @@ galeria:
 - src: /images/actividades/granada/ubeda/ubeda-pexels-35267673.webp
   alt: 'Patio renacentista del Hospital de Santiago en Úbeda'
 bokunProductId: 949538
-fecha_actualizacion: '2026-10-24'
+fecha_actualizacion: '2027-01-01'
 privada: true
 ---
 

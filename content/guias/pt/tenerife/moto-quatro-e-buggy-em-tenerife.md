@@ -1,11 +1,11 @@
 ---
 titulo: 'Moto quatro e buggy em Tenerife: rotas ao Teide, preços e requisitos'
 descripcion: 'Passeios de moto quatro e buggy em Tenerife: rotas ao Teide de dia ou ao pôr do sol, moto quatro ou buggy, preços, carta e idade mínima.'
-respuestaCorta: 'As rotas de **moto quatro e buggy** sobem do sul (Chío, Arona, La Escalona) ou do norte (Puerto de la Cruz) até ao **Parque Nacional do Teide**, sempre por **estrada**: dentro do parque é proibido sair do asfalto. Duram **3-4 horas** e custam desde **55-60 €** por pessoa de moto quatro ou **cerca de 150-200 € por buggy** de dois lugares. O condutor precisa de **carta de condução**.'
+respuestaCorta: 'As rotas de **moto quatro e buggy** sobem do sul (Chío, Arona, La Escalona) ou do norte (Puerto de la Cruz) até ao **Parque Nacional do Teide**, sempre por **estrada**: dentro do parque é proibido sair do asfalto. Duram **3-4 horas** e custam desde **55-60 €** por pessoa de moto quatro ou **cerca de 140-200 € por buggy** de dois lugares. O condutor precisa de **carta de condução**.'
 categoria: tenerife
 slug: moto-quatro-e-buggy-em-tenerife
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false

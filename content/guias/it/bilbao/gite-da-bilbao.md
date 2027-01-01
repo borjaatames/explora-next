@@ -4,7 +4,7 @@ descripcion: "Le migliori gite di un giorno da Bilbao: Gaztelugatxe, San Sebasti
 categoria: "bilbao"
 slug: "gite-da-bilbao"
 fecha: "2026-08-24"
-fecha_actualizacion: "2026-11-01"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -25,7 +25,7 @@ slugs:
   it: gite-da-bilbao
   pt: escapadinhas-a-partir-de-bilbau
 reservasArriba: true
-respuestaCorta: 'La gita di punta è **San Juan de Gaztelugatxe** (45 min): l''ingresso è gratuito ma in alta stagione richiede una **prenotazione per fascia oraria** (tutti i giorni dal 15 giugno al 20 settembre, a Pasqua, nei ponti e in molti fine settimana). Abbinala a Bermeo, Mundaka e Gernika in un''escursione da 45 €. **San Sebastián** è a un''ora e si fa bene in giornata, per conto tuo o con un tour (da 45 €).'
+respuestaCorta: 'La gita di punta è **San Juan de Gaztelugatxe** (45 min): l''ingresso è gratuito ma in alta stagione richiede una **prenotazione per fascia oraria** (tutti i giorni dal 15 giugno al 20 settembre, a Pasqua, nei ponti e in molti fine settimana). Abbinala a Bermeo, Mundaka e Gernika in un''escursione da 49 €. **San Sebastián** è a un''ora e si fa bene in giornata, per conto tuo o con un tour (da 45 €).'
 actividades:
   - gaztelugatxe-bermeo-mundaka-guernica-desde-bilbao
   - san-sebastian-hondarribia-getaria-desde-bilbao
@@ -39,7 +39,7 @@ actividades:
 
 | Attività | Valutazione | Da |
 | --- | --- | --- |
-| [Gaztelugatxe, Bermeo, Mundaka e Guernica con txakoli](/en/cities/bilbao/activities/gaztelugatxe-bermeo-mundaka-guernica-from-bilbao) | 4,7★ (3.229) | 45 € |
+| [Gaztelugatxe, Bermeo, Mundaka e Guernica con txakoli](/en/cities/bilbao/activities/gaztelugatxe-bermeo-mundaka-guernica-from-bilbao) | 4,7★ (3.229) | 49 € |
 | [San Sebastián, Hondarribia e Getaria](/it/cities/bilbao/activities/san-sebastian-hondarribia-getaria-escursione-da-bilbao) | 4,6★ (1.022) | 35 € |
 | [Biarritz, Saint-Jean-de-Luz e San Sebastián](/en/cities/bilbao/activities/biarritz-saint-jean-de-luz-san-sebastian-from-bilbao) | 4,7★ (898) | 70 € |
 

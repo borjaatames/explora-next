@@ -5,7 +5,7 @@ respuestaCorta: 'As melhores praias de Cádis são **La Caleta** e La Victoria, 
 categoria: "cadiz"
 slug: "praias-de-cadis-costa-de-la-luz"
 fecha: "2026-06-24"
-fecha_actualizacion: "2026-10-11"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -39,7 +39,7 @@ actividades:
 
 | Atividade | Avaliação | Desde |
 | --- | --- | --- |
-| [Passeio de catamarã ao pôr do sol com cava](/pt/cities/cadiz/activities/cadis-catamara-por-do-sol-cava) | 4,6★ (856) | 24,5 € |
+| [Passeio de catamarã ao pôr do sol com cava](/pt/cities/cadiz/activities/cadis-catamara-por-do-sol-cava) | 4,6★ (856) | 27 € |
 | [Barbate: observação de golfinhos e baleias no cabo Trafalgar](/pt/cities/cadiz/activities/barbate-observacao-golfinhos-baleias-trafalgar) | 4,1★ (792) | 50 € |
 | [Tour de catamarã pela baía](/pt/cities/cadiz/activities/cadis-passeio-catamara-baia) | 4,5★ (453) | 19 € |
 

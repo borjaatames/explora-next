@@ -1,11 +1,11 @@
 ---
 titulo: 'Bootsausflüge auf Lanzarote: Katamaran nach Papagayo und mehr'
 descripcion: 'Ratgeber zu Bootsausflügen auf Lanzarote: Katamaran zu den Papagayo-Stränden, Minikreuzfahrt, Kajak, Tagestour nach La Graciosa, Häfen, Preise und Tipps.'
-respuestaCorta: 'Der beliebteste Bootsausflug auf Lanzarote ist der **Katamaran zu den Papagayo-Stränden** an der Südspitze: Start in **Puerto del Carmen, Puerto Calero oder Playa Blanca**, Dauer etwa **4 Stunden** mit Baden, Essen und Getränken, Preis **66-85 €**. Ab Playa Blanca gibt es kürzere **Minikreuzfahrten** ab **35 €** und **Kajaktouren** ab **45 €**.'
+respuestaCorta: 'Der beliebteste Bootsausflug auf Lanzarote ist der **Katamaran zu den Papagayo-Stränden** an der Südspitze: Start in **Puerto del Carmen, Puerto Calero oder Playa Blanca**, Dauer etwa **4 Stunden** mit Baden, Essen und Getränken, Preis **66-85 €**. Ab Playa Blanca gibt es kürzere **Minikreuzfahrten** ab **35 €** und **Kajaktouren** ab **50 €**.'
 categoria: lanzarote
 slug: bootsausfluege-lanzarote-papagayo
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -55,7 +55,7 @@ imagen_alt: Katamaran vor Anker in klarem Wasser an der Südküste Lanzarotes
 | [Puerto del Carmen: Katamaran zu den Papagayo-Stränden mit Mittagessen und Open Bar](/de/cities/lanzarote/activities/puerto-del-carmen-katamaran-papagayo-mit-mittagessen) | 4,4★ (1.143) | 66 € |
 | [Papagayo: Katamaran ab Puerto Calero mit Wasserrutsche, Mittagessen und Getränken](/de/cities/lanzarote/activities/papagayo-katamaran-ab-puerto-calero-mit-rutsche) | 4,8★ (437) | 85 € |
 | [Playa Blanca: Minikreuzfahrt nach Papagayo mit Badestopp](/de/cities/lanzarote/activities/playa-blanca-minikreuzfahrt-papagayo) | 4,7★ (436) | 35 € |
-| [Papagayo: Kajak- und Schnorcheltour mit Fotos ab Playa Blanca](/de/cities/lanzarote/activities/papagayo-kajak-schnorcheln-playa-blanca) | 4,8★ (516) | 45 € |
+| [Papagayo: Kajak- und Schnorcheltour mit Fotos ab Playa Blanca](/de/cities/lanzarote/activities/papagayo-kajak-schnorcheln-playa-blanca) | 4,8★ (516) | 50 € |
 | [La Graciosa: Katamaranausflug mit Mittagessen, Baden und Kajaks](/de/cities/lanzarote/activities/la-graciosa-katamaran-ausflug-mit-mittagessen) | 4,6★ (2.132) | 66 € |
 | [Lanzarote: Kajak- und Schnorcheltour am Strand von Papagayo](/de/cities/lanzarote/activities/papagayo-kajak-schnorcheln-sandos) | 4,7★ (162) | 45 € |
 | [Puerto del Carmen: Katamaranfahrt mit Wassersport](/de/cities/lanzarote/activities/puerto-del-carmen-katamaranfahrt-mit-wassersport) | 4,5★ (83) | 100 € |

@@ -12,7 +12,7 @@ slugs:
   pt: papagayo-caiaque-snorkel-fotografias-playa-blanca
 duracion: 3 Stunden 30 Minuten
 duracionMinutos: 210
-precioDesde: 45
+precioDesde: 50
 moneda: EUR
 idiomas:
 - es
@@ -67,7 +67,7 @@ preguntasFrecuentes:
   respuesta: Ja, ab 5 Jahren.
 - pregunta: Kosten die Fotos extra?
   respuesta: Nein, die Fotos sind im Preis enthalten.
-opinionEditorial: Mit 4,8 von 5 aus über 500 Bewertungen ist es eine der am besten bewerteten Aktivitäten im Süden von Lanzarote, und unter den Klippen nach Papagayo zu paddeln ist viel schöner als die Schotterpiste. Für 45 € mit Fotos und Picknick ein sehr gutes Preis-Leistungs-Verhältnis.
+opinionEditorial: Mit 4,8 von 5 aus über 500 Bewertungen ist es eine der am besten bewerteten Aktivitäten im Süden von Lanzarote, und unter den Klippen nach Papagayo zu paddeln ist viel schöner als die Schotterpiste. Für 50 € mit Fotos und Picknick ein sehr gutes Preis-Leistungs-Verhältnis.
 guiasRelacionadas:
 - was-sehen-auf-lanzarote
 categoria: agua
@@ -84,7 +84,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-10-31'
-fecha_actualizacion: '2026-10-31'
+fecha_actualizacion: '2027-01-01'
 imagen: /images/actividades/lanzarote/papagayo/flz-cala-turquesa.webp
 imagenAlt: Bucht mit türkisem Wasser in Papagayo
 galeria:

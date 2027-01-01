@@ -8,7 +8,7 @@ slugs:
   es: sagrada-familia-tour-con-torre
 duracion: 1h 30min - 2h
 duracionMinutos: 90
-precioDesde: 47
+precioDesde: 60
 moneda: EUR
 idiomas:
 - es
@@ -122,7 +122,7 @@ galeria:
   alt: Interior stained-glass windows of the Sagrada Familia with saints' names inscribed
 guiasRelacionadas:
 - sagrada-familia-which-ticket-to-choose
-fecha_actualizacion: '2026-10-25'
+fecha_actualizacion: '2027-01-01'
 alternativa:
   slug: sagrada-familia-small-group-tour
   motivo: 'Sagrada Familia tickets and tours on GetYourGuide sell out one to two weeks ahead. If your date is gone, this small-group visit (4.7 from 3,700+ reviews) includes skip-the-line entry and has its own allocation:'

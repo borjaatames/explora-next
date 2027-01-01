@@ -1,11 +1,11 @@
 ---
 titulo: 'Scuba diving in Tenerife: try dives, where to go and prices'
 descripcion: 'Guide to diving in Tenerife for the first time: what a try dive is, where to do it, with turtles or from the shore, prices, minimum age and non-diving alternatives.'
-respuestaCorta: 'To dive for the first time in Tenerife, a **try dive** is enough: a briefing, practice in shallow water and a **40-50-minute** dive with an instructor, no certificate needed. It costs from **€70-75** and is mostly done in **Costa Adeje, Los Cristianos, Las Galletas and Abades**. You must **be able to swim** and usually be **10 or older**.'
+respuestaCorta: 'To dive for the first time in Tenerife, a **try dive** is enough: a briefing, practice in shallow water and a **40-50-minute** dive with an instructor, no certificate needed. It costs from **€56-80** and is mostly done in **Costa Adeje, Los Cristianos, Las Galletas and Abades**. You must **be able to swim** and usually be **10 or older**.'
 categoria: tenerife
 slug: scuba-diving-tenerife
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -53,11 +53,11 @@ imagen_alt: Diver making the OK sign underwater in Tenerife
 | Activity | Rating | From |
 | --- | --- | --- |
 | [Costa Adeje: try scuba and snorkel with turtles](/en/cities/tenerife/activities/scuba-snorkel-turtles-costa-adeje) | 4.7★ (2,025) | €75 |
-| [Tenerife: Beginner Scuba Dive at a Turtle Spot](/en/cities/tenerife/activities/tenerife-beginner-scuba-dive-at-a-turtle-spot) | 4.8★ (916) | €70 |
+| [Tenerife: Beginner Scuba Dive at a Turtle Spot](/en/cities/tenerife/activities/tenerife-beginner-scuba-dive-at-a-turtle-spot) | 4.8★ (916) | €56 |
 | [Tenerife: Beginner Scuba Diving Experience from the Shore](/en/cities/tenerife/activities/tenerife-beginner-scuba-diving-experience-from-the-shore) | 4.8★ (357) | €75 |
 | [Tenerife: Beginner Scuba Diving at Abades Beach](/en/cities/tenerife/activities/tenerife-beginner-scuba-diving-at-abades-beach) | 4.7★ (171) | €85 |
 | [Los Cristianos: Scuba Diving Experience for All Levels](/en/cities/tenerife/activities/los-cristianos-scuba-diving-experience-for-all-levels) | 4.9★ (142) | €87 |
-| [Tenerife: Small-Group Beginner Diving Experience](/en/cities/tenerife/activities/tenerife-small-group-beginner-diving-experience) | 4.7★ (91) | €72 |
+| [Tenerife: Small-Group Beginner Diving Experience](/en/cities/tenerife/activities/tenerife-small-group-beginner-diving-experience) | 4.7★ (91) | €80 |
 | [Tenerife: Private Scuba Diving with Your Own Instructor and Photos](/en/cities/tenerife/activities/tenerife-private-scuba-diving-with-your-own-instructor-and-photos) | 4.8★ (121) | €97 |
 | [Tenerife: 50-minute submarine dive](/en/cities/tenerife/activities/tenerife-submarine-dive-50-minutes) | 4.8★ (2,670) | €61 |
 

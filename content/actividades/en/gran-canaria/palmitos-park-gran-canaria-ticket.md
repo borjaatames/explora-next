@@ -12,7 +12,7 @@ slugs:
   pt: gran-canaria-palmitos-park-bilhete
 duracion: Full day
 duracionMinutos: 360
-precioDesde: 39
+precioDesde: 40
 moneda: EUR
 idiomas:
 - es
@@ -122,7 +122,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-10-17'
-fecha_actualizacion: '2026-10-17'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## Gran Canaria's finest nature park

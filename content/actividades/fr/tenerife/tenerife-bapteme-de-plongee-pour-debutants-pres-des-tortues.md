@@ -2,7 +2,7 @@
 titulo: 'Tenerife : baptême de plongée pour débutants près des tortues'
 slug: tenerife-bapteme-de-plongee-pour-debutants-pres-des-tortues
 ciudad: tenerife
-descripcion: Deux heures de baptême de plongée pour débutants sur la côte sud de Tenerife, avec trajet en bateau rapide, un moniteur certifié pour deux plongeurs, briefing de sécurité détaillé et équipement complet. 4,8/5 sur 916 avis. Dès 70 €.
+descripcion: Deux heures de baptême de plongée pour débutants sur la côte sud de Tenerife, avec trajet en bateau rapide, un moniteur certifié pour deux plongeurs, briefing de sécurité détaillé et équipement complet. 4,8/5 sur 916 avis. Dès 56 €.
 slugs:
   es: tenerife-bautismo-de-buceo-en-una-zona-de-tortugas
   en: tenerife-beginner-scuba-dive-at-a-turtle-spot
@@ -12,7 +12,7 @@ slugs:
   pt: tenerife-batismo-de-mergulho-numa-zona-de-tartarugas
 duracion: 2 heures
 duracionMinutos: 120
-precioDesde: 70
+precioDesde: 56
 moneda: EUR
 proveedor: getyourguide
 urlReserva: https://www.getyourguide.com/es-es/activity-t487177/?partner_id=C71NOAW
@@ -83,4 +83,5 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-11-22'
+fecha_actualizacion: '2027-01-01'
 ---

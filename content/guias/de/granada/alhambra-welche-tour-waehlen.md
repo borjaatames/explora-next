@@ -28,7 +28,7 @@ slugs:
   it: alhambra-quale-tour-scegliere
   pt: alhambra-que-tour-escolher
 reservasArriba: true
-respuestaCorta: 'Sechs der angebotenen Führungen sind **dieselbe 3-Stunden-Route** (Alcazaba, Nasridenpaläste und Generalife) zu Preisen zwischen 49 und 99 €. Buch also die günstigste mit freiem Platz an deinem Datum, meist **Führung durch Alhambra und Nasridenpaläste ab 49 €** oder **Eintritt und Führung ab 50 €**. Wirklich anders sind nur der **Nachtbesuch**, die **Privatführung** und das Ticket für die Gärten. Buch Wochen im Voraus: Die Zeitfenster der Nasridenpaläste sind schnell weg.'
+respuestaCorta: 'Sechs der angebotenen Führungen sind **dieselbe 3-Stunden-Route** (Alcazaba, Nasridenpaläste und Generalife) zu Preisen zwischen 49 und 99 €. Buch also die günstigste mit freiem Platz an deinem Datum, meist **Führung durch Alhambra und Nasridenpaläste ab 49 €** oder **Eintritt und Führung ab 55 €**. Wirklich anders sind nur der **Nachtbesuch**, die **Privatführung** und das Ticket für die Gärten. Buch Wochen im Voraus: Die Zeitfenster der Nasridenpaläste sind schnell weg.'
 actividades:
   - entrada-y-tour-guiado-alhambra
   - alhambra-grupo-reducido
@@ -49,7 +49,7 @@ opciones:
     etiqueta: Bei Nacht
 faq:
   - pregunta: "Welche Alhambra Führung ist die beste?"
-    respuesta: "Bei der Standardführung (Alcazaba, Nasridenpaläste und Generalife, etwa 3 Stunden) bestimmt vor allem dein Zeitfenster für die Nasridenpaläste das Erlebnis, nicht der Anbieter. Buch die günstigste Option mit Platz an deinem Datum, meist Eintritt und Führung (50 €) oder die Führung durch Alhambra und Nasridenpaläste (49 €)."
+    respuesta: "Bei der Standardführung (Alcazaba, Nasridenpaläste und Generalife, etwa 3 Stunden) bestimmt vor allem dein Zeitfenster für die Nasridenpaläste das Erlebnis, nicht der Anbieter. Buch die günstigste Option mit Platz an deinem Datum, meist Eintritt und Führung (55 €) oder die Führung durch Alhambra und Nasridenpaläste (49 €)."
   - pregunta: "Was sieht man beim Nachtbesuch der Alhambra?"
     respuesta: "Nur die beleuchteten Nasridenpaläste. Alcazaba und Generalife sind nachts geschlossen. Der Nachtbesuch dauert rund 90 Minuten statt 3 Stunden und ist eine Ergänzung zum Tagesbesuch oder die Alternative, wenn tagsüber keine Zeitfenster mehr frei sind."
   - pregunta: "Was muss ich zur Alhambra Führung mitbringen?"
@@ -71,11 +71,11 @@ Diese sechs Angebote beschreiben dieselbe Route: Alcazaba, Nasridenpaläste und 
 | [Granada: Alhambra mit Führung, Nasridenpaläste, Alcazaba und Generalife](/de/cities/granada/activities/alhambra-fuehrung-nasridenpalaeste-generalife) | 55 € | Inklusive Tickets für die Palacios Nazaríes, die Alcazaba und den Generalife |
 | [Alhambra in kleiner Gruppe](/en/cities/granada/activities/alhambra-small-group-tour) | 55 € | Mehr Zeit im Generalife (fast 1 Stunde, mehr als die anderen) |
 | [Führung durch Alhambra und Nasridenpaläste](/de/cities/granada/activities/alhambra-generalife-fuehrung) | 49 € | Die günstigste der sechs. Übliche Aufteilung auf die drei Bereiche |
-| [Nasridenpaläste ohne Anstehen](/en/cities/granada/activities/alhambra-nasrid-palaces-skip-the-line) | 53 € | Gleiche Route, Preis im mittleren bis oberen Bereich |
+| [Nasridenpaläste ohne Anstehen](/en/cities/granada/activities/alhambra-nasrid-palaces-skip-the-line) | 55 € | Gleiche Route, Preis im mittleren bis oberen Bereich |
 | [Führung mit Tickets](/en/cities/granada/activities/alhambra-guided-tour-with-tickets) | 99 € | Gleiche Route, der höchste Preis der Gruppe |
 | [Führung ohne Warten, Nasridenpaläste](/de/cities/granada/activities/alhambra-nasridenpalaeste-fuehrung-ohne-warten) | 96 € | Eine der teuersten der Gruppe, ohne inhaltlichen Unterschied, der das rechtfertigt |
 
-**Unsere ehrliche Empfehlung:** Bei dieser Standardführung bestimmt vor allem dein Zeitfenster für die Nasridenpaläste das Erlebnis (es wird gleich zugeteilt, egal wo du buchst), nicht der Anbieter. Buch die günstigste Option, die an deinem Datum noch Platz hat, meist [Eintritt und Führung](/en/cities/granada/activities/alhambra-entry-and-guided-tour) (50 €) oder die [Führung durch Alhambra und Nasridenpaläste](/de/cities/granada/activities/alhambra-generalife-fuehrung) (49 €). Der einzige echte Unterschied, den wir gefunden haben: Die Tour [in kleiner Gruppe](/en/cities/granada/activities/alhambra-small-group-tour) bleibt länger im Generalife, falls dir die Gärten wichtiger sind als die Paläste.
+**Unsere ehrliche Empfehlung:** Bei dieser Standardführung bestimmt vor allem dein Zeitfenster für die Nasridenpaläste das Erlebnis (es wird gleich zugeteilt, egal wo du buchst), nicht der Anbieter. Buch die günstigste Option, die an deinem Datum noch Platz hat, meist [Eintritt und Führung](/en/cities/granada/activities/alhambra-entry-and-guided-tour) (55 €) oder die [Führung durch Alhambra und Nasridenpaläste](/de/cities/granada/activities/alhambra-generalife-fuehrung) (49 €). Der einzige echte Unterschied, den wir gefunden haben: Die Tour [in kleiner Gruppe](/en/cities/granada/activities/alhambra-small-group-tour) bleibt länger im Generalife, falls dir die Gärten wichtiger sind als die Paläste.
 
 [actividad: entrada-y-tour-guiado-alhambra]
 

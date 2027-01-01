@@ -63,7 +63,7 @@ El Palacio Real de Madrid vende entradas con hora en la web oficial de Patrimoni
 | La más elegida | [Visita guiada sin colas con Armería Real](/ciudades/madrid/actividades/palacio-real-visita-guiada-golden-tour), 4,8★ (4.060) | 36 € |
 | Grupo con guía experto | [Tour premium con entradas sin colas](/ciudades/madrid/actividades/palacio-real-tour-premium-skip-line), 5★ (59) | 45 € |
 | Palacio y centro histórico | [Palacio Real y Catedral de la Almudena](/ciudades/madrid/actividades/palacio-real-catedral-almudena-tour), 4,5★ (9) | 54 € |
-| Solo para vosotros | [Visita privada con guía oficial](/ciudades/madrid/actividades/palacio-real-visita-privada-guia-oficial) | 148,44 € |
+| Solo para vosotros | [Visita privada con guía oficial](/ciudades/madrid/actividades/palacio-real-visita-privada-guia-oficial) | 140,63 € |
 
 ## 1. Vuelve a mirar la web oficial
 

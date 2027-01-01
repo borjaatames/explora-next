@@ -5,7 +5,7 @@ metaTitle: "Tenerife o Gran Canaria? Quale scegliere"
 categoria: "tenerife"
 slug: "tenerife-o-gran-canaria"
 fecha: "2026-12-06"
-fecha_actualizacion: "2026-12-06"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -58,7 +58,7 @@ Sono le due isole più visitate delle Canarie e si somigliano meno di quanto si 
 | [Tenerife: Teide, Masca, Icod e Garachico](/en/cities/tenerife/activities/tenerife-teide-masca-icod-garachico-tour), 4,60★ (3.282) | 9 h | 58 € |
 | [Tenerife: biglietto Siam Park](/en/cities/tenerife/activities/siam-park-tickets), 4,50★ (18.955) | 1 giorno | 44 € |
 | [Gran Canaria: giro dell'isola in un giorno](/en/cities/gran-canaria/activities/gran-canaria-day-tour-from-the-south), 4,20★ (2.173) | 8 h | 44 € |
-| [Gran Canaria: buggy tra i barrancos](/en/cities/gran-canaria/activities/gran-canaria-off-road-buggy-tour), 4,80★ (3.728) | 2 h | 65 € |
+| [Gran Canaria: buggy tra i barrancos](/en/cities/gran-canaria/activities/gran-canaria-off-road-buggy-tour), 4,80★ (3.728) | 2 h | 75 € |
 | [Gran Canaria: giro in cammello tra le dune](/en/cities/gran-canaria/activities/maspalomas-dunes-camel-ride), 4,50★ (5.263) | 30 min | 18 € |
 
 ## Quale scegliere? La risposta rapida

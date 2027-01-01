@@ -12,7 +12,7 @@ slugs:
   pt: catedral-granada-bilhete-audioguia
 duracion: 1 hour
 duracionMinutos: 60
-precioDesde: 10
+precioDesde: 14
 moneda: EUR
 idiomas:
 - es
@@ -98,7 +98,7 @@ atraccionesRelacionadas:
 publicada: true
 destacada: false
 fecha: '2026-10-17'
-fecha_actualizacion: '2026-10-17'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## What you'll see

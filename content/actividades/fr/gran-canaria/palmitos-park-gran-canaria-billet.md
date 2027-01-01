@@ -12,7 +12,7 @@ slugs:
   pt: gran-canaria-palmitos-park-bilhete
 duracion: 1 jour
 duracionMinutos: 360
-precioDesde: 39
+precioDesde: 40
 moneda: EUR
 idiomas:
 - es
@@ -118,7 +118,7 @@ atraccionesRelacionadas:
 publicada: true
 destacada: false
 fecha: '2026-11-04'
-fecha_actualizacion: '2026-11-04'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## Ce que vous verrez

@@ -2,7 +2,7 @@
 titulo: 'Abades : snorkeling guidé avec photos'
 slug: abades-snorkeling-guide-avec-photos
 ciudad: tenerife
-descripcion: Snorkeling guidé au large de la Playa Abades, sur la côte est de Tenerife, parmi les poissons colorés et le récif, avec des chances de voir tortues, raies et poulpes, combinaison incluse et photos et vidéos HD offertes. 4,8/5 sur 450 avis. Dès 30 €.
+descripcion: Snorkeling guidé au large de la Playa Abades, sur la côte est de Tenerife, parmi les poissons colorés et le récif, avec des chances de voir tortues, raies et poulpes, combinaison incluse et photos et vidéos HD offertes. 4,8/5 sur 450 avis. Dès 33 €.
 slugs:
   es: abades-esnorquel-guiado-con-fotos
   en: abades-guided-snorkelling-tour-with-photos
@@ -12,7 +12,7 @@ slugs:
   pt: abades-snorkel-guiado-com-fotos
 duracion: 1 h 30
 duracionMinutos: 90
-precioDesde: 30
+precioDesde: 33
 moneda: EUR
 proveedor: getyourguide
 urlReserva: https://www.getyourguide.com/es-es/activity-t433674/?partner_id=C71NOAW
@@ -90,4 +90,5 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-11-22'
+fecha_actualizacion: '2027-01-01'
 ---

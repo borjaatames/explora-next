@@ -69,7 +69,7 @@ preguntasFrecuentes:
 - pregunta: ¿Qué diferencia hay con una visita guiada?
   respuesta: 'Aquí no hay guía en persona: entras a tu ritmo y la audioguía te va explicando lo que ves. Es la opción más económica y flexible. Si prefieres que un guía oficial te cuente el simbolismo en directo, mira nuestras visitas guiadas.'
 - pregunta: ¿Con cuánta antelación debo reservar?
-  respuesta: 'Cuanto antes. La Sagrada Familia funciona con franjas horarias de aforo limitado y solo se vende online. En 2026, con el Año Gaudí, la demanda es excepcional y las franjas se agotan con semanas de antelación: reserva con 4-8 semanas de margen, más si vas en puente o verano.'
+  respuesta: 'Cuanto antes. La Sagrada Familia funciona con franjas horarias de aforo limitado y solo se vende online. La demanda es alta y las franjas se agotan con semanas de antelación: reserva con 4-8 semanas de margen, más si vas en puente o verano.'
 - pregunta: ¿Es accesible para sillas de ruedas?
   respuesta: 'La basílica sí: es accesible y la entrada es gratuita para personas con movilidad reducida. Lo que no es accesible es la subida a las torres.'
 variantes: []
@@ -124,7 +124,7 @@ galeria:
   alt: Fachada de la Sagrada Familia de Barcelona con torres góticas y elementos arquitectónicos modernistas
 guiasRelacionadas:
 - sagrada-familia-que-entrada-elegir
-fecha_actualizacion: '2026-10-25'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## Qué vas a ver

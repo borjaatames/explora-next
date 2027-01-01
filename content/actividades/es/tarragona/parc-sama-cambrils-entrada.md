@@ -25,7 +25,6 @@ highlights:
 - Ciervos, faisanes y pavos reales en libertad
 - Aviario y proyectos de conservación
 - Museo del Aceite y Museo del Vermut con degustación
-- Programa especial por el Año Gaudí 2026
 incluye:
 - Entrada al Parc Samà
 - Visita y degustación de productos locales en el Museo del Aceite (Mas del Miu) y el Museo del Vermut (Yzaguirre)
@@ -49,14 +48,14 @@ informacionImportante:
   aTenerEnCuenta:
   - La entrada es válida un día y la visita es libre, sin guía
   - El parque está en las afueras de Cambrils, en la carretera de Vinyols
-  - En 2026 hay actividades especiales por el Año Gaudí, como el mirador reabierto de la Torre Angulo
+  - El mirador de la Torre Angulo reabrió en 2026, con motivo del Año Gaudí
 accesibilidad: Accesible en silla de ruedas según el proveedor.
 politicaCancelacion: Cancelación gratuita hasta 24 horas antes, con reembolso íntegro.
 preguntasFrecuentes:
 - pregunta: ¿La visita es guiada?
   respuesta: No, se recorre por libre con la entrada; el parque tiene miradores y puntos señalizados.
 - pregunta: ¿Qué relación tiene con Gaudí?
-  respuesta: Por el Año Gaudí 2026 el parque ha preparado una ruta temática, espejos en las grutas para ver sus formas y la reapertura del mirador de la Torre Angulo.
+  respuesta: Por el Año Gaudí 2026 el parque preparó una ruta temática, espejos en las grutas para ver sus formas y la reapertura del mirador de la Torre Angulo.
 - pregunta: ¿Incluye los museos?
   respuesta: Sí, la entrada incluye la visita y la degustación en el Museo del Aceite y el Museo del Vermut.
 - pregunta: ¿Es buen plan con niños?
@@ -76,7 +75,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-10-31'
-fecha_actualizacion: '2026-10-31'
+fecha_actualizacion: '2027-01-01'
 imagen: /images/actividades/tarragona/parc-sama/fta-lago-puente-palmeras-parc-sama.webp
 imagenAlt: "Lago con puente de madera y palmeras en el Parc Samà"
 galeria:

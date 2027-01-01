@@ -18,7 +18,7 @@ idiomas:
 proveedor: bokun
 urlReserva: ''
 cancelacionGratuita: true
-horasCancelacion: 24
+horasCancelacion: 72
 minimoPersonas: 2
 highlights:
 - Private guided visit, just your party
@@ -48,7 +48,7 @@ informacionImportante:
   - Transfer to the bodega is not included
   - Children must be accompanied by an adult
 accesibilidad: The operator does not state that it is wheelchair accessible.
-politicaCancelacion: Free cancellation with a full refund up to 24 hours before. No refund within 24 hours of the start.
+politicaCancelacion: Free cancellation with a full refund up to 72 hours before. No refund within 72 hours of the start.
 preguntasFrecuentes:
 - pregunta: Which bodega is it?
   respuesta: The Real Tesoro bodega, one of the largest in Jerez de la Frontera.
@@ -92,7 +92,7 @@ galeria:
 - src: /images/actividades/jerez-de-la-frontera/centro/flamenco-publico-hero.webp
   alt: 'Audience enjoying a flamenco show in Jerez'
 bokunProductId: 83913
-fecha_actualizacion: '2026-10-24'
+fecha_actualizacion: '2027-01-01'
 privada: true
 ---
 

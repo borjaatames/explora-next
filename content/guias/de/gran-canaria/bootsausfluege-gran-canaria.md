@@ -5,7 +5,7 @@ respuestaCorta: 'Fast alle Bootsausflüge starten im **Südwesten Gran Canarias*
 categoria: gran-canaria
 slug: bootsausfluege-gran-canaria
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -55,7 +55,7 @@ imagen_alt: Katamaran vor Anker in türkisfarbenem Wasser an der Südküste Gran
 | [Gran Canaria: Katamaranfahrt zu Delfinen und Walen mit Schnorcheln](/de/cities/gran-canaria/activities/gran-canaria-delfine-katamaran-schnorcheln) | 4,4★ (6.154) | 38 € |
 | [Gran Canaria: Katamaranfahrt mit der Afrikat, Essen und Getränken](/de/cities/gran-canaria/activities/gran-canaria-katamaran-afrikat-essen-getraenke) | 4,6★ (1.116) | 77 € |
 | [Gran Canaria: Luxus-Katamarantour am Vormittag mit Mittagessen](/de/cities/gran-canaria/activities/gran-canaria-luxus-katamaran-mit-mittagessen) | 4,8★ (1.066) | 84 € |
-| [Gran Canaria: Yachtausflug in kleiner Gruppe mit Open Bar, Snacks und Schnorcheln](/de/cities/gran-canaria/activities/gran-canaria-yachtausflug-schnorcheln-puerto-rico) | 4,7★ (896) | 68 € |
+| [Gran Canaria: Yachtausflug in kleiner Gruppe mit Open Bar, Snacks und Schnorcheln](/de/cities/gran-canaria/activities/gran-canaria-yachtausflug-schnorcheln-puerto-rico) | 4,7★ (896) | 80 € |
 | [Puerto Rico, Gran Canaria: Bootstour mit Tapas und Getränken](/de/cities/gran-canaria/activities/puerto-rico-gran-canaria-bootstour-mit-tapas-und-getraenken) | 4,6★ (392) | 59 € |
 | [Gran Canaria: Katamaran-Tour mit Mittagessen zu unberührten Stränden](/de/cities/gran-canaria/activities/gran-canaria-katamaran-tour-mit-mittagessen-zu-unberuehrten-straenden) | 4,7★ (318) | 79 € |
 | [Gran Canaria: private Yachtcharter für bis zu 8 mit Open Bar](/de/cities/gran-canaria/activities/gran-canaria-private-yachtcharter-fuer-bis-zu-8-mit-open-bar) | 4,9★ (129) | 540 € pro Gruppe |

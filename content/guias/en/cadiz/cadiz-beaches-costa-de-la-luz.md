@@ -4,7 +4,7 @@ descripcion: "The best beaches of Cádiz and the Costa de la Luz: La Caleta, La 
 categoria: "cadiz"
 slug: "cadiz-beaches-costa-de-la-luz"
 fecha: "2026-06-24"
-fecha_actualizacion: "2026-10-11"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -39,7 +39,7 @@ actividades:
 
 | Activity | Rating | From |
 | --- | --- | --- |
-| [Sunset catamaran cruise with cava](/en/cities/cadiz/activities/cadiz-sunset-catamaran-cruise) | 4.6★ (856) | €24.5 |
+| [Sunset catamaran cruise with cava](/en/cities/cadiz/activities/cadiz-sunset-catamaran-cruise) | 4.6★ (856) | €27 |
 | [Barbate: dolphin and whale watching off Cape Trafalgar](/en/cities/cadiz/activities/dolphin-whale-watching-trafalgar-barbate) | 4.1★ (792) | €50 |
 | [Bay of Cádiz catamaran tour](/en/cities/cadiz/activities/cadiz-bay-catamaran-tour) | 4.5★ (453) | €19 |
 

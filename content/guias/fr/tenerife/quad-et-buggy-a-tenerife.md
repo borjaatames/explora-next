@@ -1,11 +1,11 @@
 ---
 titulo: 'Quad et buggy à Tenerife : itinéraires vers le Teide, prix et conditions'
 descripcion: 'Excursions en quad et buggy à Tenerife : routes vers le Teide de jour ou au coucher du soleil, quad ou buggy, prix, permis et âge minimum.'
-respuestaCorta: 'Les sorties en **quad et buggy** montent du sud (Chío, Arona, La Escalona) ou du nord (Puerto de la Cruz) vers le **parc national du Teide**, toujours sur **route** : il est interdit de sortir du bitume dans le parc. Elles durent **3-4 heures** et coûtent dès **55-60 €** par personne en quad ou **environ 150-200 € par buggy** biplace. Le conducteur doit avoir le **permis**.'
+respuestaCorta: 'Les sorties en **quad et buggy** montent du sud (Chío, Arona, La Escalona) ou du nord (Puerto de la Cruz) vers le **parc national du Teide**, toujours sur **route** : il est interdit de sortir du bitume dans le parc. Elles durent **3-4 heures** et coûtent dès **55-60 €** par personne en quad ou **environ 140-200 € par buggy** biplace. Le conducteur doit avoir le **permis**.'
 categoria: tenerife
 slug: quad-et-buggy-a-tenerife
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -56,7 +56,7 @@ imagen_alt: Buggy sur une route volcanique du Teide
 | [Le Teide en quad depuis Chío : en journée ou au coucher du soleil](/fr/cities/tenerife/activities/teide-en-quad-depuis-chio) | 4,7★ (1 640) | 55 € |
 | [Tenerife : quad guidé de 3 h jusqu'au Teide, jour ou coucher du soleil](/fr/cities/tenerife/activities/tenerife-quad-guide-teide-3-h-jour-ou-coucher-soleil-quadhub) | 4,7★ (1 487) | 100 € |
 | [Tenerife : excursion guidée en buggy dans le parc national du Teide](/fr/cities/tenerife/activities/tenerife-excursion-guidee-en-buggy-dans-le-parc-national-du-teide) | 4,6★ (853) | 210 € par groupe |
-| [Tenerife : buggy au Teide le matin ou au coucher du soleil](/fr/cities/tenerife/activities/tenerife-buggy-au-teide-le-matin-ou-au-coucher-du-soleil) | 4,8★ (549) | 200 € par groupe |
+| [Tenerife : buggy au Teide le matin ou au coucher du soleil](/fr/cities/tenerife/activities/tenerife-buggy-au-teide-le-matin-ou-au-coucher-du-soleil) | 4,8★ (549) | 140 € par groupe |
 | [Tenerife : buggy dans le parc national du Teide, de jour ou au coucher du soleil](/fr/cities/tenerife/activities/tenerife-buggy-dans-le-parc-national-du-teide-de-jour-ou-au-coucher-du-soleil) | 4,9★ (170) | 159 € par groupe |
 | [Tenerife : quad jusqu'au Teide le matin ou au coucher du soleil depuis La Escalona](/fr/cities/tenerife/activities/tenerife-quad-jusqu-au-teide-le-matin-ou-au-coucher-du-soleil-depuis-la-escalona) | 4,8★ (359) | 64 € |
 | [Le Teide en quad depuis Arona : en journée ou au coucher du soleil](/fr/cities/tenerife/activities/teide-en-quad-depuis-arona) | 4,4★ (813) | 60 € |

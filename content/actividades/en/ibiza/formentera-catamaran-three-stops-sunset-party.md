@@ -12,7 +12,7 @@ slugs:
   pt: formentera-catamara-tres-paragens-festa-por-do-sol
 duracion: 12 hours
 duracionMinutos: 720
-precioDesde: 99
+precioDesde: 109
 moneda: EUR
 idiomas:
 - en
@@ -100,7 +100,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-10-31'
-fecha_actualizacion: '2026-10-31'
+fecha_actualizacion: '2027-01-01'
 imagen: /images/actividades/ibiza/catamaran/fi2-catamaran-fondeado-turquesa.webp
 imagenAlt: "Catamaran anchored in turquoise water"
 galeria:

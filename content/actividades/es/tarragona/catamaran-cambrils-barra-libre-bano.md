@@ -12,7 +12,7 @@ slugs:
   pt: catamara-cambrils-bar-aberto-banho
 duracion: 3 horas
 duracionMinutos: 180
-precioDesde: 35
+precioDesde: 41
 moneda: EUR
 idiomas:
 - es
@@ -70,7 +70,7 @@ preguntasFrecuentes:
   respuesta: En bus urbano (cada 20 minutos) o en taxi reservado con antelación.
 - pregunta: ¿Hay opción vegetariana?
   respuesta: Sí, pidiéndola antes con tu número de reserva.
-opinionEditorial: 'Es el plan de mar más reservado de la Costa Dorada, con más de 2.000 reseñas: barra libre, baño y comida por unos 35 €. Coge la salida de mediodía para que incluya la hamburguesa.'
+opinionEditorial: 'Es el plan de mar más reservado de la Costa Dorada, con más de 2.000 reseñas: barra libre, baño y comida por unos 41 €. Coge la salida de mediodía para que incluya la hamburguesa.'
 guiasRelacionadas:
 - tarragona-en-un-dia
 categoria: agua
@@ -113,7 +113,7 @@ atraccionesRelacionadas:
 publicada: true
 destacada: false
 fecha: '2026-10-07'
-fecha_actualizacion: '2026-10-25'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## Qué vas a ver

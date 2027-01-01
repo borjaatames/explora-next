@@ -14,7 +14,7 @@ idiomas: []
 proveedor: bokun
 urlReserva: ''
 cancelacionGratuita: true
-horasCancelacion: 24
+horasCancelacion: 72
 minimoPersonas: 2
 highlights:
 - Recogida en tu hotel o apartamento de Sevilla
@@ -45,7 +45,7 @@ informacionImportante:
   - 'Dos turnos: 11:00 (con comida) o 17:30 (con cena)'
   - Los menores tienen que ir acompañados de un adulto
 accesibilidad: El operador indica que es accesible en silla de ruedas y con carrito de bebé.
-politicaCancelacion: Cancelación gratuita con reembolso íntegro si cancelas con 24 horas de antelación. Dentro de las 24 horas previas no hay reembolso.
+politicaCancelacion: Cancelación gratuita con reembolso íntegro si cancelas con 72 horas de antelación. Dentro de las 72 horas previas no hay reembolso.
 preguntasFrecuentes:
 - pregunta: ¿Cuánto cuesta para dos personas?
   respuesta: Desde 398 € por persona, 796 € en total para dos. Para 4 personas sale a 876 € en total, unos 219 € por persona.
@@ -54,7 +54,7 @@ preguntasFrecuentes:
 - pregunta: ¿Nos recogen en el hotel?
   respuesta: Sí, la recogida en tu hotel o apartamento de Sevilla está incluida.
 - pregunta: ¿Puedo cancelar?
-  respuesta: Sí, gratis hasta 24 horas antes, con reembolso completo.
+  respuesta: Sí, gratis hasta 72 horas antes, con reembolso completo.
 opinionEditorial: 'Es una experiencia muy completa: mercado, cocina de verdad en una casa andaluza y un cocinero con décadas de oficio que desmonta los tópicos de paella y sangría. Comes lo que preparas, así que es también la comida o la cena del día.
 
 
@@ -92,7 +92,7 @@ galeria:
 - src: https://imgcdn.bokun.tools/00a38fb3-24ee-443a-86d0-d6ebba4f8592.jpg
   alt: 'Alumnos cocinando con gorro de cocina'
 bokunProductId: 933459
-fecha_actualizacion: '2026-10-24'
+fecha_actualizacion: '2027-01-01'
 privada: true
 ---
 

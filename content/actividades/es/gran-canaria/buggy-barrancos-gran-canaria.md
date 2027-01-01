@@ -10,7 +10,7 @@ slugs:
   fr: gran-canaria-excursion-buggy-tout-terrain-ravins
 duracion: 2-2,5 horas
 duracionMinutos: 135
-precioDesde: 65
+precioDesde: 75
 moneda: EUR
 idiomas:
 - es
@@ -112,7 +112,7 @@ atraccionesRelacionadas:
 publicada: true
 destacada: false
 fecha: '2026-10-07'
-fecha_actualizacion: '2026-10-25'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## Qué vas a ver

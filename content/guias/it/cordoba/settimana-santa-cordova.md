@@ -5,7 +5,7 @@ metaTitle: "Settimana Santa Cordova 2027: date e processioni"
 categoria: "cordoba"
 slug: "settimana-santa-cordova"
 fecha: "2026-12-06"
-fecha_actualizacion: "2026-12-06"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -52,7 +52,7 @@ A Cordova tutte le confraternite hanno la stessa meta: la Moschea-Cattedrale. Ve
 | --- | --- | --- |
 | [Moschea-Cattedrale: visita guidata salta fila](/en/cities/cordoba/activities/mosque-cathedral-skip-the-line-guided-tour), 4,60★ (10.966) | 1 h 30 min | 32 € |
 | [Moschea-Cattedrale, quartiere ebraico e Alcázar con guida](/en/cities/cordoba/activities/mosque-jewish-quarter-alcazar-skip-line-tour), 4,60★ (5.779) | 3 h 30 min | 49 € |
-| [Patios di Cordova: tour con ingressi](/en/cities/cordoba/activities/cordoba-patios-tour-with-tickets), 4,30★ (1.106) | 2 h | 19 € |
+| [Patios di Cordova: tour con ingressi](/en/cities/cordoba/activities/cordoba-patios-tour-with-tickets), 4,30★ (1.106) | 2 h | 20 € |
 | [Medina Azahara: visita guidata](/en/cities/cordoba/activities/medina-azahara-3-hour-guided-tour), 4,60★ (1.034) | 3 h | 18 € |
 
 **Attenzione alla Moschea-Cattedrale:** nella Settimana Santa cambia orario e chiude prima. Prenota la visita per la mattina; i dettagli sono nella nostra guida su [come visitare la Moschea-Cattedrale](/it/guides/cordoba/moschea-cattedrale-cordova-come-visitarla).

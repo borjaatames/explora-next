@@ -8,13 +8,13 @@ slugs:
   en: cordoba-patios-private-tour-axerquia
 duracion: 3 horas
 duracionMinutos: 180
-precioDesde: 123
+precioDesde: 177
 moneda: EUR
 idiomas: []
 proveedor: bokun
 urlReserva: ''
 cancelacionGratuita: true
-horasCancelacion: 24
+horasCancelacion: 72
 minimoPersonas: 2
 highlights:
 - Tour privado de 3 horas con guía local
@@ -44,24 +44,24 @@ informacionImportante:
   - Personas en silla de ruedas
   aTenerEnCuenta:
   - Mínimo 2 personas (máximo 9)
-  - 'Precio por persona: unos 123 € en pareja y unos 75 € si sois 4'
+  - 'Precio por persona: unos 177 € en pareja y unos 90 € si sois 4'
   - Los patios están en casas particulares cuyos dueños los abren a la visita
   - Los menores deben ir acompañados de un adulto
 accesibilidad: No es accesible en silla de ruedas. Sí se puede ir con carrito de bebé.
-politicaCancelacion: Cancelación gratuita con reembolso íntegro si cancelas con 24 horas de antelación. Dentro de las 24 horas previas no hay reembolso.
+politicaCancelacion: Cancelación gratuita con reembolso íntegro si cancelas con 72 horas de antelación. Dentro de las 72 horas previas no hay reembolso.
 preguntasFrecuentes:
 - pregunta: ¿Cuántos patios se visitan?
   respuesta: Tres patios de casas particulares del barrio de la Axerquía, con la entrada incluida.
 - pregunta: ¿Cuánto dura?
   respuesta: Unas 3 horas, a un ritmo tranquilo.
 - pregunta: ¿Cuánto cuesta?
-  respuesta: 'Es privado: unos 123 € por persona en pareja (246 € en total) y unos 75 € por persona si sois 4.'
+  respuesta: 'Es privado: unos 177 € por persona en pareja (354 € en total) y unos 90 € por persona si sois 4.'
 - pregunta: ¿Es accesible?
   respuesta: No es accesible en silla de ruedas; con carrito de bebé sí se puede.
 opinionEditorial: 'Los patios son lo más bonito de Córdoba fuera de la Mezquita, y en este tour los ves por dentro, en casas donde todavía vive gente, con un guía que explica su origen romano y andalusí. Se hace en la Axerquía, lejos de la Judería más turística.
 
 
-  Tiene más sentido en primavera, cuando las flores están en su mejor momento, pero los patios se cuidan todo el año. En pareja sale por unos 123 € por persona; en grupo de 4, unos 75 €. Aún no tiene opiniones publicadas.'
+  Tiene más sentido en primavera, cuando las flores están en su mejor momento, pero los patios se cuidan todo el año. En pareja sale por unos 177 € por persona; en grupo de 4, unos 90 €. Aún no tiene opiniones publicadas.'
 atraccionesRelacionadas:
 - patios
 categoria: toursCiudad
@@ -93,7 +93,7 @@ galeria:
 - src: https://imgcdn.bokun.tools/b41cbfe9-844b-4842-9b7a-ff732f715170.jpg
   alt: Patio con macetas colgadas en las paredes
 bokunProductId: 934217
-fecha_actualizacion: '2026-10-24'
+fecha_actualizacion: '2027-01-01'
 privada: true
 ---
 

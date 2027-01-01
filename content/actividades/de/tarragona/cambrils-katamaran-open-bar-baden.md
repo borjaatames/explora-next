@@ -12,7 +12,7 @@ slugs:
   pt: catamara-cambrils-bar-aberto-banho
 duracion: 3 Stunden
 duracionMinutos: 180
-precioDesde: 35
+precioDesde: 41
 moneda: EUR
 idiomas:
 - en
@@ -70,7 +70,7 @@ preguntasFrecuentes:
   respuesta: Mit dem Stadtbus (alle 20 Minuten) oder einem vorbestellten Taxi.
 - pregunta: Gibt es eine vegetarische Option?
   respuesta: Ja, frag vorher mit deiner Buchungsnummer danach.
-opinionEditorial: 'Der meistgebuchte Meeresausflug an der Costa Daurada mit über 2.000 Bewertungen: Open Bar, Baden und Essen für etwa 35 €. Nimm eine Abfahrt um die Mittagszeit, dann ist der Burger dabei.'
+opinionEditorial: 'Der meistgebuchte Meeresausflug an der Costa Daurada mit über 2.000 Bewertungen: Open Bar, Baden und Essen für etwa 41 €. Nimm eine Abfahrt um die Mittagszeit, dann ist der Burger dabei.'
 guiasRelacionadas:
 - tarragona-in-einem-tag
 categoria: agua
@@ -113,7 +113,7 @@ atraccionesRelacionadas:
 publicada: true
 destacada: false
 fecha: '2026-10-07'
-fecha_actualizacion: '2026-10-25'
+fecha_actualizacion: '2027-01-01'
 avisoReserva: Die Crew spricht Spanisch, Englisch, Französisch und Niederländisch; Erklärungen auf Deutsch gibt es nicht. Für Baden, Essen und Getränke brauchst du aber keine Sprachkenntnisse.
 ---
 

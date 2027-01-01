@@ -2,7 +2,7 @@
 titulo: 'Costa Adeje: Ticket für den Wasserpark Aqualand mit Delfinshow'
 slug: costa-adeje-ticket-fuer-den-wasserpark-aqualand-mit-delfinshow
 ciudad: tenerife
-descripcion: Eintritt in den Aqualand Costa Adeje mit allen Wasserattraktionen für jedes Alter, Delfinshow und Parkplatz. 4,3/5 bei 1.135 Bewertungen. Ab 37 €.
+descripcion: Eintritt in den Aqualand Costa Adeje mit allen Wasserattraktionen für jedes Alter, Delfinshow und Parkplatz. 4,3/5 bei 1.135 Bewertungen. Ab 39 €.
 slugs:
   es: costa-adeje-entrada-a-aqualand-con-espectaculo-de-delfines
   en: costa-adeje-aqualand-water-park-ticket-with-dolphin-show
@@ -12,7 +12,7 @@ slugs:
   pt: costa-adeje-bilhete-do-aqualand-com-espetaculo-de-golfinhos
 duracion: 7 Stunden
 duracionMinutos: 420
-precioDesde: 37
+precioDesde: 39
 moneda: EUR
 proveedor: getyourguide
 urlReserva: https://www.getyourguide.com/es-es/activity-t259152/?partner_id=C71NOAW
@@ -80,4 +80,5 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-11-22'
+fecha_actualizacion: '2027-01-01'
 ---

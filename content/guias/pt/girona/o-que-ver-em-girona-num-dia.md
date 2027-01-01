@@ -54,7 +54,7 @@ imagen_alt: "O rio Onyar e as suas casas coloridas em Girona"
 | Plano | Atividade | Desde |
 | --- | --- | --- |
 | O essencial com guia | [Visita a pé ao Barri Vell em grupo reduzido](/en/cities/girona/activities/girona-walking-tour-small-group), 4,8★ (826) | 35 € |
-| Para fãs da série | [Tour de Guerra dos Tronos](/en/cities/girona/activities/girona-game-of-thrones-small-group-tour), 4,9★ (951) | 32 € |
+| Para fãs da série | [Tour de Guerra dos Tronos](/en/cities/girona/activities/girona-game-of-thrones-small-group-tour), 4,9★ (951) | 25 € |
 | Catedral e museus | [Catedral, Museu de Arte e Sant Feliu](/en/cities/girona/activities/girona-cathedral-art-museum-sant-feliu-ticket), 4,5★ (195) | 12 € |
 | Bairro judeu com guia | [Visita à Girona judaica e ao Call](/en/cities/girona/activities/jewish-girona-guided-tour), 4,9★ (140) | 45 € |
 | Ao seu ritmo | [Audioguia autoguiado com a app DareMapp](/pt/cities/girona/activities/tour-autoguiado-daremapp-girona) | 5 € |

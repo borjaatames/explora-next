@@ -11,7 +11,7 @@ slugs:
   it: aqualand-maspalomas-biglietto
   pt: maspalomas-aqualand-bilhete
 duracion: Biglietto valido 1 giorno
-precioDesde: 41
+precioDesde: 42
 moneda: EUR
 idiomas:
 - es
@@ -104,7 +104,7 @@ atraccionesRelacionadas:
 publicada: true
 destacada: false
 fecha: '2026-10-24'
-fecha_actualizacion: '2026-10-24'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## Cosa vedrai

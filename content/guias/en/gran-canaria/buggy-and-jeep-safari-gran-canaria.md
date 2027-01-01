@@ -1,11 +1,11 @@
 ---
 titulo: 'Buggy tours and jeep safaris in Gran Canaria: southern ravine routes'
 descripcion: 'Guide to buggy tours and jeep safaris in Gran Canaria: where they go, how long they last, prices, what licence you need and whether to drive or ride along.'
-respuestaCorta: '**Buggy tours** follow dirt tracks through the ravines of southern Gran Canaria near **Maspalomas** and last **2-3 hours**: from **€65** per person or about **€150** per 4-seat buggy. A **jeep safari** (5 hours, from **€69**) takes you with a driver up to reservoirs, valleys and mountain villages. You need a car licence to drive a buggy.'
+respuestaCorta: '**Buggy tours** follow dirt tracks through the ravines of southern Gran Canaria near **Maspalomas** and last **2-3 hours**: from **€75** per person or about **€150** per 4-seat buggy. A **jeep safari** (5 hours, from **€69**) takes you with a driver up to reservoirs, valleys and mountain villages. You need a car licence to drive a buggy.'
 categoria: gran-canaria
 slug: buggy-and-jeep-safari-gran-canaria
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -33,7 +33,7 @@ faq:
 - pregunta: Do I need a licence to drive a buggy in Gran Canaria?
   respuesta: Yes, to drive you need a valid car driving licence (and to carry it). Passengers don't need one; the minimum age for passengers depends on the operator.
 - pregunta: How much does a buggy tour in Gran Canaria cost?
-  respuesta: 2-3-hour tours cost from about €65 per person in a shared buggy, or €120-150 per 2- or 4-seat buggy. A half-day jeep safari with a driver is about €69 per person.
+  respuesta: 2-3-hour tours cost from about €75 per person in a shared buggy, or €120-150 per 2- or 4-seat buggy. A half-day jeep safari with a driver is about €69 per person.
 - pregunta: Buggy or jeep safari?
   respuesta: 'A buggy is driving and adrenaline on tracks, in 2-3 hours. A jeep safari is more relaxed: you''re driven, you see more scenery in half a day and stop at viewpoints and villages. With children or if you don''t want to drive, choose the jeep.'
 - pregunta: What should I wear on a buggy tour?
@@ -48,7 +48,7 @@ imagen_alt: Buggy on a dirt track among the mountains of southern Gran Canaria
 
 | Activity | Rating | From |
 | --- | --- | --- |
-| [Gran Canaria: off-road buggy tour through the southern ravines](/en/cities/gran-canaria/activities/gran-canaria-off-road-buggy-tour) | 4.8★ (3,728) | €65 |
+| [Gran Canaria: off-road buggy tour through the southern ravines](/en/cities/gran-canaria/activities/gran-canaria-off-road-buggy-tour) | 4.8★ (3,728) | €75 |
 | [Southern Gran Canaria: jeep safari through valleys, reservoirs and villages](/en/cities/gran-canaria/activities/southern-gran-canaria-jeep-safari) | 4.5★ (1,443) | €69 |
 | [From Maspalomas: 4-Seater Buggy Tour through Volcanic Landscapes](/en/cities/gran-canaria/activities/from-maspalomas-4-seater-buggy-tour-through-volcanic-landscapes) | 4.3★ (259) | €150 per group |
 | [Gran Canaria: 100% Off-Road Guided Buggy Tour with Pick-Up from Las Palmas](/en/cities/gran-canaria/activities/gran-canaria-100-off-road-guided-buggy-tour-with-pick-up-from-las-palmas) | 4.4★ (248) | €120 |

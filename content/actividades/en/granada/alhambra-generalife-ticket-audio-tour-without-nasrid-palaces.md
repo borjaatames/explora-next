@@ -2,12 +2,12 @@
 titulo: 'Alhambra and Generalife: ticket and audio tour (no Nasrid Palaces)'
 slug: alhambra-generalife-ticket-audio-tour-without-nasrid-palaces
 ciudad: granada
-descripcion: Alhambra ticket with the Alcazaba, Generalife, Partal and Palace of Charles V, plus a self-guided audio tour in English. Nasrid Palaces not included. From €30.
+descripcion: Alhambra ticket with the Alcazaba, Generalife, Partal and Palace of Charles V, plus a self-guided audio tour in English. Nasrid Palaces not included. From €32.
 slugs:
   en: alhambra-generalife-ticket-audio-tour-without-nasrid-palaces
 duracion: 2 hours
 duracionMinutos: 120
-precioDesde: 30
+precioDesde: 32
 moneda: EUR
 idiomas:
 - en
@@ -48,7 +48,7 @@ politicaCancelacion: Free cancellation up to 24 hours before the start, with a f
 opinionEditorial: 'Important: this ticket does not include the Nasrid Palaces, the most famous part of the Alhambra. It is a good option when tickets with the palaces are sold out, but if you can find them, they are worth it.'
 preguntasFrecuentes:
 - pregunta: How much does it cost?
-  respuesta: From €30 per person.
+  respuesta: From €32 per person.
 - pregunta: Is the entry ticket included?
   respuesta: 'Yes: entry to the Alhambra gardens ticket: Alcazaba, Generalife, Palace of Charles V, Partal and Alhambra Museum (no Nasrid Palaces).'
 - pregunta: Is there a guide?
@@ -85,6 +85,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-11-17'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## What you will see

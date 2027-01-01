@@ -42,7 +42,6 @@ noIncluye:
 - Écouteurs (l'audioguide est une application — apportez les vôtres)
 - Nourriture et boissons (interdit de manger à l'intérieur du palais)
 - Transport jusqu'au palais
-- 'Exposition spéciale « Cayetana, Grande de España » (mars-août 2026) : déjà incluse dans l''entrée générale'
 puntoEncuentro:
   texto: Rendez-vous directement à l'**entrée principale du Palacio de las Dueñas**, calle Dueñas 5, dans le quartier de l'Encarnación-Regina (nord du centre historique). Il n'y a pas de point de rendez-vous avec un guide — vous entrez à votre rythme dans le créneau réservé, audioguide téléchargeable au guichet.
   descripcionGuia: 'Las Dueñas se trouve au nord du centre historique, entre Las Setas et le quartier de la Macarena. Bus : lignes 27, 32 (arrêt Encarnación, 8 min à pied). Tramway MetroCentro : arrêt Plaza Nueva (15 min à pied — le bus est préférable). Le palais n''a pas de parking public — utilisez le parking Encarnación ou venez à pied depuis la cathédrale (15 min). La façade extérieure est très discrète — un grand portail aux armes de la Maison d''Albe — mais l''intérieur est l''un des ensembles architecturaux les plus impressionnants de Séville. Horaires : octobre-mars 10 h-18 h, avril-septembre 10 h-19 h. Dernière entrée 45 min avant la fermeture. Comptez 60 à 75 min avec l''audioguide.'
@@ -91,7 +90,7 @@ variantes: []
 opinionEditorial: 'Le **palais le plus intime et le mieux conservé de la noblesse sévillane encore vivante** — Las Dueñas est la résidence sévillane de la **Maison d''Albe** (la plus ancienne lignée de la noblesse espagnole, depuis 1429) et la maison natale d''**Antonio Machado** en 1875. Construit entre les XVe et XVIe siècles sur un ancien couvent de dominicaines, il associe architecture gothico-mudéjare (XVe siècle), Renaissance italienne et transformations du XIXe siècle. Pour **15 €**, vous accédez à 9 patios, 3 jardins, 11 cours, la chapelle, des salons décorés avec la collection personnelle de Cayetana (18e duchesse d''Albe) + un audioguide en 6 langues + un Wi-Fi gratuit — l''un des meilleurs rapports qualité-prix parmi les demeures nobles visitables d''Europe.
 
 
-  **Ce qui le distingue de la Casa de Pilatos :** alors que Pilatos, c''est l''architecture des XVe-XVIe siècles avec des sculptures gréco-romaines + le cinéma, Las Dueñas, c''est l''histoire nobiliaire moderne (XIXe-XXe siècles) + Antonio Machado + la décoration personnelle du XXe siècle. L''audioguide raconte des anecdotes sur des visiteurs célèbres (Jackie Kennedy, Grace Kelly, Rainier III de Monaco, Édouard VIII et Wallis Simpson) qui donnent vie à chaque salon. L''exposition temporaire **« Cayetana, Grande de España »** (mars-août 2026) — qui commémore le centenaire de la naissance de la 18e duchesse — présente 200 pièces personnelles (œuvres d''art, objets intimes, robes de haute couture) incluses dans l''entrée générale.
+  **Ce qui le distingue de la Casa de Pilatos :** alors que Pilatos, c''est l''architecture des XVe-XVIe siècles avec des sculptures gréco-romaines + le cinéma, Las Dueñas, c''est l''histoire nobiliaire moderne (XIXe-XXe siècles) + Antonio Machado + la décoration personnelle du XXe siècle. L''audioguide raconte des anecdotes sur des visiteurs célèbres (Jackie Kennedy, Grace Kelly, Rainier III de Monaco, Édouard VIII et Wallis Simpson) qui donnent vie à chaque salon.
 
 
   **Pour qui c''est fait :** les amateurs d''histoire de la noblesse espagnole (Maison d''Albe), les admirateurs du poète Antonio Machado, les photographes de patios sévillans, les curieux de la haute société du XXe siècle, les voyageurs intéressés par le mobilier et la décoration du XIXe siècle. **Pour qui ce n''est pas fait :** les visiteurs qui ont déjà fait Pilatos et cherchent quelque chose de radicalement différent (les deux partagent le format « palais privé sévillan »), les familles avec des enfants de moins de 8 ans peu patients avec les audioguides, les visiteurs très pressés disposant de moins d''1 h. **Conseil pour le lundi :** venez le lundi après-midi (de 16 h à la fermeture) — l''entrée est gratuite (seulement 1 € de frais de gestion), une belle politique de la Fondation Casa de Alba.
@@ -130,7 +129,7 @@ publicada: true
 indexar: false
 destacada: true
 fecha: '2026-05-17'
-fecha_actualizacion: '2026-05-17'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## Ce que vous allez voir
@@ -143,7 +142,6 @@ Une **entrée autoguidée au Palacio de las Dueñas** — résidence sévillane 
 - **Salons décorés** avec la collection personnelle de Cayetana, 18e duchesse d'Albe : meubles des XIXe-XXe siècles, robes de haute couture, portraits de famille, objets intimes.
 - **Chapelle et salon de la famille** avec vitraux et autel privé.
 - **Plaque d'Antonio Machado** signalant la chambre où il est né en 1875.
-- **Exposition temporaire « Cayetana, Grande de España »** (mars-août 2026) : 200 pièces personnelles — incluse dans l'entrée générale.
 
 ## Comment ça se passe
 

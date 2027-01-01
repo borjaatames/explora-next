@@ -5,7 +5,7 @@ respuestaCorta: 'Pour voir Grande Canarie, il vous faut **quatre ou cinq jours**
 categoria: gran-canaria
 slug: que-voir-a-grande-canarie
 fecha: "2026-09-08"
-fecha_actualizacion: "2026-10-16"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -54,7 +54,7 @@ imagen_alt: "La place Santa Ana à Vegueta, Las Palmas de Gran Canaria"
 
 | Activité | Note | À partir de |
 | --- | --- | --- |
-| [Buggy tout-terrain dans les ravins du sud](/fr/cities/gran-canaria/activities/gran-canaria-excursion-buggy-tout-terrain-ravins) | 4,8★ (3 728) | 65 € |
+| [Buggy tout-terrain dans les ravins du sud](/fr/cities/gran-canaria/activities/gran-canaria-excursion-buggy-tout-terrain-ravins) | 4,8★ (3 728) | 75 € |
 | [Catamaran pour voir dauphins et baleines avec snorkeling](/en/cities/gran-canaria/activities/gran-canaria-dolphin-catamaran-snorkeling) | 4,4★ (6 154) | 38 € |
 | [Coucher de soleil dans les sommets et observation des étoiles](/en/cities/gran-canaria/activities/gran-canaria-sunset-stargazing-tour) | 4,8★ (302) | 45 € |
 | [Excursion d'une journée depuis Las Palmas : Guayadeque, Maspalomas et Mogán](/en/cities/gran-canaria/activities/gran-canaria-day-tour-from-las-palmas) | 4,6★ (716) | 48 € |

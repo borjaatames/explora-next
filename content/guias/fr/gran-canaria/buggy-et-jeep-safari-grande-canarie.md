@@ -1,11 +1,11 @@
 ---
 titulo: 'Buggy et jeep safari à Grande Canarie : les ravins du sud'
 descripcion: 'Guide des sorties en buggy et jeep safari à Grande Canarie : où elles vont, durée, prix, permis nécessaire et comment choisir entre conduire ou être passager.'
-respuestaCorta: 'Les sorties en **buggy** empruntent des pistes de terre dans les ravins du sud de Grande Canarie, près de **Maspalomas**, et durent **2-3 heures** : à partir de **65 €** par personne ou environ **150 €** par buggy 4 places. Le **jeep safari** (5 heures, dès **69 €**) vous emmène avec chauffeur vers les barrages, vallées et villages de montagne. Il faut le permis B pour conduire un buggy.'
+respuestaCorta: 'Les sorties en **buggy** empruntent des pistes de terre dans les ravins du sud de Grande Canarie, près de **Maspalomas**, et durent **2-3 heures** : à partir de **75 €** par personne ou environ **150 €** par buggy 4 places. Le **jeep safari** (5 heures, dès **69 €**) vous emmène avec chauffeur vers les barrages, vallées et villages de montagne. Il faut le permis B pour conduire un buggy.'
 categoria: gran-canaria
 slug: buggy-et-jeep-safari-grande-canarie
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -33,7 +33,7 @@ faq:
 - pregunta: Faut-il un permis pour conduire un buggy à Grande Canarie ?
   respuesta: Oui, pour conduire il faut un permis de conduire voiture valide (et l'avoir sur soi). Les passagers n'en ont pas besoin ; l'âge minimum des passagers dépend de l'opérateur.
 - pregunta: Combien coûte une sortie en buggy à Grande Canarie ?
-  respuesta: Les sorties de 2-3 heures coûtent à partir d'environ 65 € par personne en buggy partagé, ou 120 à 150 € par buggy de 2 ou 4 places. Un jeep safari d'une demi-journée avec chauffeur coûte environ 69 € par personne.
+  respuesta: Les sorties de 2-3 heures coûtent à partir d'environ 75 € par personne en buggy partagé, ou 120 à 150 € par buggy de 2 ou 4 places. Un jeep safari d'une demi-journée avec chauffeur coûte environ 69 € par personne.
 - pregunta: Buggy ou jeep safari ?
   respuesta: 'Le buggy, c''est conduire et l''adrénaline sur les pistes, en 2-3 heures. Le jeep safari est plus tranquille : on vous conduit, vous voyez plus de paysages en une demi-journée et vous vous arrêtez aux belvédères et dans les villages. Avec des enfants ou si vous ne voulez pas conduire, préférez le jeep.'
 - pregunta: Comment s'habiller pour une sortie en buggy ?
@@ -48,7 +48,7 @@ imagen_alt: Buggy sur une piste de terre dans les montagnes du sud de Grande Can
 
 | Activité | Note | Dès |
 | --- | --- | --- |
-| [Gran Canaria : excursion en buggy tout-terrain dans les ravins du sud](/fr/cities/gran-canaria/activities/gran-canaria-excursion-buggy-tout-terrain-ravins) | 4,8★ (3 728) | 65 € |
+| [Gran Canaria : excursion en buggy tout-terrain dans les ravins du sud](/fr/cities/gran-canaria/activities/gran-canaria-excursion-buggy-tout-terrain-ravins) | 4,8★ (3 728) | 75 € |
 | [Depuis Maspalomas : buggy 4 places dans les paysages volcaniques](/fr/cities/gran-canaria/activities/depuis-maspalomas-buggy-4-places-dans-les-paysages-volcaniques) | 4,3★ (259) | 150 € par groupe |
 | [Grande Canarie : excursion en buggy original des années 70 dans l'arrière-pays de Mogán](/fr/cities/gran-canaria/activities/grande-canarie-excursion-en-buggy-original-des-annees-70) | 4,9★ (106) | 140 € par groupe |
 

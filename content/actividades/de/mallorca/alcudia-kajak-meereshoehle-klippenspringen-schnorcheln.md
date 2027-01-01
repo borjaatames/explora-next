@@ -10,7 +10,7 @@ slugs:
   de: alcudia-kajak-meereshoehle-klippenspringen-schnorcheln
 duracion: 3 Stunden
 duracionMinutos: 180
-precioDesde: 70
+precioDesde: 74
 moneda: EUR
 idiomas:
 - es
@@ -90,7 +90,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-10-31'
-fecha_actualizacion: '2026-10-31'
+fecha_actualizacion: '2027-01-01'
 imagen: /images/actividades/mallorca/fma-kayak-alcudia/kayaks-amarillos-acantilado.webp
 imagenAlt: Gelbe Kajaks auf dem Meer an einer Felsküste
 galeria:

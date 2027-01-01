@@ -5,7 +5,7 @@ metaTitle: 'Alhambra tickets sold out: what to do'
 categoria: granada
 slug: alhambra-tickets-sold-out
 fecha: "2026-05-26"
-fecha_actualizacion: "2026-11-06"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -63,7 +63,7 @@ Alhambra tickets can be bought **up to a year ahead**, and in spring, on Spanish
 
 | If you want… | Option | From |
 | --- | --- | --- |
-| Entry included with a guide | [Entry and guided tour with the Nasrid Palaces](/en/cities/granada/activities/alhambra-entry-and-guided-tour), 4.7★ (3,516) | €50 |
+| Entry included with a guide | [Entry and guided tour with the Nasrid Palaces](/en/cities/granada/activities/alhambra-entry-and-guided-tour), 4.7★ (3,516) | €55 |
 | The most popular | [Alhambra and Nasrid Palaces guided tour](/en/cities/granada/activities/alhambra-generalife-guided-tour), 4.7★ (21,100) | €49 |
 | Small group | [Alhambra and Nasrid Palaces small-group tour](/en/cities/granada/activities/alhambra-small-group-tour), 4.8★ (890) | €55 |
 | If only evenings are left | [Night visit to the Nasrid Palaces](/en/cities/granada/activities/alhambra-night-tour), 4.9★ (288) | €54 |
@@ -84,7 +84,7 @@ The **Granada Card** has its own allocation of Alhambra tickets, so it may have 
 
 ## 3. A guided tour with entry included
 
-This is often the way in when everything else fails: licensed operators sell the tour with your Nasrid time included. They don't buy tickets in advance (they book them when you reserve, with each visitor's details), so they don't always have places, but sometimes they do when the official site is sold out. It costs more than the ticket alone (from about €50), but you skip the hunt and someone explains what you're seeing.
+This is often the way in when everything else fails: licensed operators sell the tour with your Nasrid time included. They don't buy tickets in advance (they book them when you reserve, with each visitor's details), so they don't always have places, but sometimes they do when the official site is sold out. It costs more than the ticket alone (from about €55), but you skip the hunt and someone explains what you're seeing.
 
 Before paying, check two things on the listing: that it clearly says **"includes the Nasrid Palaces"** and that the ticket is included. Some tours only cover the gardens or the free area.
 

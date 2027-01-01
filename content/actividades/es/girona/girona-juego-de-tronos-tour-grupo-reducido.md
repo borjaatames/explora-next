@@ -8,7 +8,7 @@ slugs:
   en: girona-game-of-thrones-small-group-tour
 duracion: 2 horas
 duracionMinutos: 120
-precioDesde: 32
+precioDesde: 25
 moneda: EUR
 idiomas:
 - es
@@ -100,7 +100,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-10-04'
-fecha_actualizacion: '2026-10-04'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## Los escenarios que vas a ver

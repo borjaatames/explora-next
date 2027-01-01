@@ -8,7 +8,7 @@ slugs:
   en: gaztelugatxe-bermeo-mundaka-guernica-from-bilbao
 duracion: 10 hours
 duracionMinutos: 600
-precioDesde: 45
+precioDesde: 49
 moneda: EUR
 idiomas:
 - en
@@ -105,7 +105,7 @@ numeroOpiniones: 3229
 publicada: true
 destacada: false
 fecha: '2026-10-04'
-fecha_actualizacion: '2026-10-25'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## What you will see

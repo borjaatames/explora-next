@@ -12,7 +12,7 @@ slugs:
   pt: aquario-barcelona-bilhete
 duracion: 2-3 hours
 duracionMinutos: 150
-precioDesde: 30
+precioDesde: 31
 moneda: EUR
 idiomas:
 - es
@@ -98,7 +98,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-10-17'
-fecha_actualizacion: '2026-10-17'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## What you'll see

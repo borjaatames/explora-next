@@ -17,7 +17,7 @@ idiomas:
 proveedor: bokun
 urlReserva: ''
 cancelacionGratuita: true
-horasCancelacion: 24
+horasCancelacion: 72
 highlights:
 - Private Pferdekutsche nur für euch, bis zu 4 Personen
 - Ein Guide mit Kenntnissen der andalusischen Geschichte erklärt die Orte am Weg
@@ -50,7 +50,7 @@ informacionImportante:
   - Kinder nur in Begleitung eines Erwachsenen
   - Laut Veranstalter sind die Pferde durch das spanische Tierschutzgesetz geschützt, mit eigenen Ruhebereichen und Arbeitszeiten
 accesibilidad: Nicht für Rollstühle oder Kinderwagen geeignet.
-politicaCancelacion: Kostenlose Stornierung mit voller Rückerstattung bis 24 Stunden vorher. Innerhalb von 24 Stunden vor Beginn keine Erstattung.
+politicaCancelacion: Kostenlose Stornierung mit voller Rückerstattung bis 72 Stunden vorher. Innerhalb von 72 Stunden vor Beginn keine Erstattung.
 preguntasFrecuentes:
 - pregunta: Ist der Preis pro Person oder pro Kutsche?
   respuesta: 'Pro Kutsche: insgesamt 298 € für eine private Kutsche mit bis zu 4 Personen. Wähl bei der Buchung 1 Person, wie es der Veranstalter verlangt.'
@@ -59,7 +59,7 @@ preguntasFrecuentes:
 - pregunta: Wo beginnt die Fahrt?
   respuesta: In der Calle Adriano 33 im Viertel El Arenal, nahe der Stierkampfarena Maestranza.
 - pregunta: Kann ich stornieren?
-  respuesta: Ja, kostenlos bis 24 Stunden vorher, mit voller Rückerstattung. Innerhalb von 24 Stunden vor Beginn keine Erstattung.
+  respuesta: Ja, kostenlos bis 72 Stunden vorher, mit voller Rückerstattung. Innerhalb von 72 Stunden vor Beginn keine Erstattung.
 opinionEditorial: 'Eine Kutschfahrt ist einer der Klassiker in Sevilla, und diese ist besser, als eine Kutsche auf der Straße anzuhalten: Ein Guide fährt mit und erklärt die Stadt unterwegs, und die Kutsche gehört nur euch. Zum Schluss gibt es ein Glas Wein aus der Region.
 
 
@@ -91,7 +91,7 @@ galeria:
 - src: /images/actividades/sevilla/maestranza/plaza-toros-maestranza-sevilla-explore-iconic-its-stunning-hero.webp
   alt: Die Stierkampfarena Maestranza in Sevilla
 bokunProductId: 933447
-fecha_actualizacion: '2026-10-24'
+fecha_actualizacion: '2027-01-01'
 privada: true
 precioPorGrupo: true
 avisoReserva: Der Guide spricht Spanisch und Englisch, nicht Deutsch. Die Fahrt genießt du aber auch ohne Erklärungen.

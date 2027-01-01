@@ -8,7 +8,7 @@ slugs:
   en: figueres-dali-museum-private-day-trip-from-barcelona
 duracion: "8 horas"
 duracionMinutos: 480
-precioDesde: 758
+precioDesde: 816
 moneda: EUR
 idiomas: []
 proveedor: bokun
@@ -40,18 +40,18 @@ informacionImportante:
   - "Calzado cómodo"
   - "El bono de la reserva en el móvil"
   aTenerEnCuenta:
-  - "El precio es por grupo, no por persona: 758 € para 2 y 760 € para 4"
+  - "El precio es por grupo, no por persona: 816 € para 2 y 816 € para 4"
   - "El conductor habla inglés; no es un guía oficial"
 accesibilidad: "Si necesitas accesibilidad especial, escríbenos antes de reservar y lo consultamos con el operador."
 politicaCancelacion: "Cancelación gratuita con reembolso íntegro si cancelas con más de 24 horas de antelación. Dentro de las 24 horas previas no hay reembolso."
 preguntasFrecuentes:
 - pregunta: "¿Cuánto cuesta?"
-  respuesta: "Es un precio por grupo: 758 € para 2 y 760 € para 4."
+  respuesta: "Es un precio por grupo: 816 € para 2 y 816 € para 4."
 - pregunta: "¿Dónde empieza?"
   respuesta: "Indica tu alojamiento al reservar y el operador te recogerá allí."
 - pregunta: "¿Puedo cancelar?"
   respuesta: "Sí, gratis hasta 24 horas antes."
-opinionEditorial: "8 horas, con coche y conductor solo para vuestro grupo y sin compartir con otros viajeros.\n\nSale desde 758 € para 2 personas. Es un producto que acabamos de incorporar y aún no tiene opiniones publicadas."
+opinionEditorial: "8 horas, con coche y conductor solo para vuestro grupo y sin compartir con otros viajeros.\n\nSale desde 816 € para 2 personas. Es un producto que acabamos de incorporar y aún no tiene opiniones publicadas."
 atraccionesRelacionadas:
 - dali
 categoria: excursionesDia
@@ -78,14 +78,14 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-12-10'
-fecha_actualizacion: '2026-12-10'
+fecha_actualizacion: '2027-01-01'
 privada: true
 precioPorGrupo: true
 preciosGrupo:
 - personas: 2
-  total: 758
+  total: 816
 - personas: 4
-  total: 760
+  total: 816
 ---
 
 ## El recorrido
@@ -114,5 +114,5 @@ El conductor habla inglés y os orienta durante el trayecto, pero no es un guía
 ## Cómo funciona
 
 - Duración: **8 horas**.
-- Precio por grupo: 758 € para 2 y 760 € para 4.
+- Precio por grupo: 816 € para 2 y 816 € para 4.
 - Cancelación: gratis hasta 24 horas antes.

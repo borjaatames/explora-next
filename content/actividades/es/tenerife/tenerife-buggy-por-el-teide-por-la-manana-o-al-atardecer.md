@@ -2,7 +2,7 @@
 titulo: 'Tenerife: buggy por el Teide por la mañana o al atardecer'
 slug: tenerife-buggy-por-el-teide-por-la-manana-o-al-atardecer
 ciudad: tenerife
-descripcion: Tres horas al volante de un buggy por encima de las nubes en el Parque Nacional del Teide, por la mañana o al atardecer, con guías expertos que cuentan la historia del volcán, paradas para fotos, bebidas gratis y recogida opcional en el hotel. Valoración de 4,8/5 en 549 opiniones. Desde 200 € por grupo.
+descripcion: Tres horas al volante de un buggy por encima de las nubes en el Parque Nacional del Teide, por la mañana o al atardecer, con guías expertos que cuentan la historia del volcán, paradas para fotos, bebidas gratis y recogida opcional en el hotel. Valoración de 4,8/5 en 549 opiniones. Desde 140 € por grupo.
 slugs:
   es: tenerife-buggy-por-el-teide-por-la-manana-o-al-atardecer
   en: tenerife-teide-buggy-tour-in-the-morning-or-at-sunset
@@ -11,7 +11,7 @@ slugs:
   it: tenerife-tour-in-buggy-al-teide-al-mattino-o-al-tramonto
 duracion: 3 horas
 duracionMinutos: 180
-precioDesde: 200
+precioDesde: 140
 moneda: EUR
 idiomas:
 - en
@@ -85,4 +85,5 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 ---

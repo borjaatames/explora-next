@@ -5,7 +5,7 @@ respuestaCorta: 'Vá de balcão em balcão pela **Plaza Nueva e pelo Casco Viejo
 categoria: "bilbao"
 slug: "pintxos-em-bilbau"
 fecha: "2026-06-11"
-fecha_actualizacion: "2026-10-02"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -37,7 +37,7 @@ actividades:
 
 | Atividade | Avaliação | Desde |
 | --- | --- | --- |
-| [Tour de pintxos com vinho](/en/cities/bilbao/activities/bilbao-pintxos-food-tour-wine) | 4,9★ (1.041) | 95 € |
+| [Tour de pintxos com vinho](/en/cities/bilbao/activities/bilbao-pintxos-food-tour-wine) | 4,9★ (1.041) | 110 € |
 | [Aula de cozinha de pintxos (em inglês)](/en/cities/bilbao/activities/bilbao-pintxos-cooking-class) | 4,8★ (70) | 80 € |
 
 A regra número um: **mexa-se**. A graça é provar a especialidade de cada bar, não ficar num só. E os melhores pintxos muitas vezes não estão à vista no balcão: pedem-se quentes.

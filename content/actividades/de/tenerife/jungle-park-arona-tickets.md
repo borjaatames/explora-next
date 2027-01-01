@@ -12,7 +12,7 @@ slugs:
   pt: jungle-park-arona-bilhete-zoo
 duracion: 1 Tag
 duracionMinutos: 360
-precioDesde: 36
+precioDesde: 37
 moneda: EUR
 idiomas: []
 proveedor: getyourguide
@@ -100,7 +100,7 @@ atraccionesRelacionadas:
 publicada: true
 destacada: false
 fecha: '2026-11-04'
-fecha_actualizacion: '2026-11-04'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## Was Sie sehen

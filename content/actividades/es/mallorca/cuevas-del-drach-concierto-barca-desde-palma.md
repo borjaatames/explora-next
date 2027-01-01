@@ -10,7 +10,7 @@ slugs:
   fr: grottes-du-drach-concert-barque-depuis-palma
 duracion: 5 horas
 duracionMinutos: 300
-precioDesde: 54
+precioDesde: 57
 moneda: EUR
 idiomas:
 - es
@@ -109,7 +109,7 @@ numeroOpiniones: 1489
 publicada: true
 destacada: false
 fecha: '2026-10-04'
-fecha_actualizacion: '2026-10-04'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## Qué vas a ver

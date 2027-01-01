@@ -59,7 +59,7 @@ Organizar algo para um grupo de amigos, uma família grande ou uma equipa de tra
 | [El Escorial e Cuelgamuros, em privado](/en/cities/madrid/activities/el-escorial-royal-monastery-private-day-tour) | 5h30 | 1920 € para 6 | Excursão de um dia com recolha e bilhetes |
 | [Tabernas centenárias, tour privado](/en/cities/madrid/activities/madrid-oldest-taverns-private-tour) | 2h10 | 127 € por pessoa | Copos depois do trabalho ou jantar de equipa |
 | [Madrid judaico, tour privado](/en/cities/madrid/activities/madrid-jewish-history-private-walking-tour) | 2 h | 450 € para 6 | Grupos interessados em história |
-| [Palácio Real, visita privada](/en/cities/madrid/activities/royal-palace-madrid-private-tour) | 2h30 | 148,44 € por pessoa | Uma visita cultural à hora que escolherem |
+| [Palácio Real, visita privada](/en/cities/madrid/activities/royal-palace-madrid-private-tour) | 2h30 | 140,63 € por pessoa | Uma visita cultural à hora que escolherem |
 | [Workshop de paella e sangria](/en/cities/madrid/activities/madrid-paella-sangria-workshop-city-center) | 3 h | 59 € por pessoa | Team building informal (grupo partilhado) |
 | [Adega familiar com sommelier](/en/cities/madrid/activities/madrid-family-winery-half-day-sommelier-tasting) | 4h30 | 110 € por pessoa | Grupos de até 8 |
 
@@ -115,7 +115,7 @@ Um motorista e um **guia oficial** vão buscar-vos ao hotel às 9h00 ou às 10h0
 
 ## Visitas culturais privadas
 
-A **visita privada ao Palácio Real** (148,44 € por pessoa, mínimo 2) inclui guia oficial, entrada sem fila e recolha no hotel, e são vocês que escolhem a hora de início. A visita privada ao **Museu do Prado** (146 € por pessoa) dura três horas. Ambas são indicadas para clientes ou colegas em Madrid em viagem de negócios com uma manhã livre.
+A **visita privada ao Palácio Real** (140,63 € por pessoa, mínimo 2) inclui guia oficial, entrada sem fila e recolha no hotel, e são vocês que escolhem a hora de início. A visita privada ao **Museu do Prado** (146 € por pessoa) dura três horas. Ambas são indicadas para clientes ou colegas em Madrid em viagem de negócios com uma manhã livre.
 
 [actividad: palacio-real-visita-privada-guia-oficial]
 

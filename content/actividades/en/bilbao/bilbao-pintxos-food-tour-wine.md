@@ -8,7 +8,7 @@ slugs:
   en: bilbao-pintxos-food-tour-wine
 duracion: 3 hours
 duracionMinutos: 180
-precioDesde: 95
+precioDesde: 110
 moneda: EUR
 idiomas:
 - en
@@ -98,7 +98,7 @@ numeroOpiniones: 1041
 publicada: true
 destacada: false
 fecha: '2026-10-04'
-fecha_actualizacion: '2026-10-04'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## What you will see

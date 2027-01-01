@@ -1,11 +1,11 @@
 ---
 titulo: 'Mergulho em Tenerife: batismo de mergulho, onde fazer e quanto custa'
 descripcion: 'Mergulhar pela primeira vez em Tenerife: o que é um batismo, onde fazer, com tartarugas ou a partir da costa, preços, idade mínima e alternativas sem mergulhar.'
-respuestaCorta: 'Para mergulhar pela primeira vez em Tenerife basta um **batismo de mergulho**: explicação, prática em pouca profundidade e um mergulho de **40-50 minutos** com instrutor, sem certificação. Custa desde **70-75 €** e faz-se sobretudo em **Costa Adeje, Los Cristianos, Las Galletas e Abades**. É preciso **saber nadar** e, normalmente, ter **10 anos ou mais**.'
+respuestaCorta: 'Para mergulhar pela primeira vez em Tenerife basta um **batismo de mergulho**: explicação, prática em pouca profundidade e um mergulho de **40-50 minutos** com instrutor, sem certificação. Custa desde **56-80 €** e faz-se sobretudo em **Costa Adeje, Los Cristianos, Las Galletas e Abades**. É preciso **saber nadar** e, normalmente, ter **10 anos ou mais**.'
 categoria: tenerife
 slug: mergulho-em-tenerife
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -53,11 +53,11 @@ imagen_alt: Mergulhador a fazer o sinal de OK debaixo de água em Tenerife
 | Atividade | Avaliação | Desde |
 | --- | --- | --- |
 | [Costa Adeje: batismo de mergulho e snorkel com tartarugas](/pt/cities/tenerife/activities/batismo-mergulho-snorkel-tartarugas-costa-adeje) | 4,7★ (2.025) | 75 € |
-| [Tenerife: batismo de mergulho numa zona de tartarugas](/pt/cities/tenerife/activities/tenerife-batismo-de-mergulho-numa-zona-de-tartarugas) | 4,8★ (916) | 70 € |
+| [Tenerife: batismo de mergulho numa zona de tartarugas](/pt/cities/tenerife/activities/tenerife-batismo-de-mergulho-numa-zona-de-tartarugas) | 4,8★ (916) | 56 € |
 | [Tenerife: batismo de mergulho a partir da costa](/pt/cities/tenerife/activities/tenerife-batismo-de-mergulho-a-partir-da-costa) | 4,8★ (357) | 75 € |
 | [Tenerife: batismo de mergulho na praia de Abades](/pt/cities/tenerife/activities/tenerife-batismo-de-mergulho-na-praia-de-abades) | 4,7★ (171) | 85 € |
 | [Los Cristianos: experiência de mergulho para todos os níveis](/pt/cities/tenerife/activities/los-cristianos-experiencia-de-mergulho-para-todos-os-niveis) | 4,9★ (142) | 87 € |
-| [Tenerife: batismo de mergulho em grupo reduzido](/pt/cities/tenerife/activities/tenerife-batismo-de-mergulho-em-grupo-reduzido) | 4,7★ (91) | 72 € |
+| [Tenerife: batismo de mergulho em grupo reduzido](/pt/cities/tenerife/activities/tenerife-batismo-de-mergulho-em-grupo-reduzido) | 4,7★ (91) | 80 € |
 | [Tenerife: mergulho privado com o seu próprio instrutor e fotos](/pt/cities/tenerife/activities/tenerife-mergulho-privado-com-o-seu-proprio-instrutor-e-fotos) | 4,8★ (121) | 97 € |
 | [Tenerife: imersão de 50 minutos num submarino](/pt/cities/tenerife/activities/submarino-tenerife-imersao-50-minutos) | 4,8★ (2.670) | 61 € |
 

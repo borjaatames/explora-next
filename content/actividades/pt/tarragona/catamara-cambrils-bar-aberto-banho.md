@@ -12,7 +12,7 @@ slugs:
   pt: catamara-cambrils-bar-aberto-banho
 duracion: 3 horas
 duracionMinutos: 180
-precioDesde: 35
+precioDesde: 41
 moneda: EUR
 idiomas:
 - es
@@ -70,7 +70,7 @@ preguntasFrecuentes:
   respuesta: De autocarro urbano (a cada 20 minutos) ou de táxi reservado com antecedência.
 - pregunta: Há opção vegetariana?
   respuesta: Sim, pedindo-a antes com o seu número de reserva.
-opinionEditorial: 'É o programa de mar mais reservado da Costa Dourada, com mais de 2.000 avaliações: bar aberto, banho e comida por cerca de 35 €. Escolha a saída do meio do dia para que inclua o hambúrguer.'
+opinionEditorial: 'É o programa de mar mais reservado da Costa Dourada, com mais de 2.000 avaliações: bar aberto, banho e comida por cerca de 41 €. Escolha a saída do meio do dia para que inclua o hambúrguer.'
 guiasRelacionadas:
 - tarragona-num-dia
 categoria: agua
@@ -113,7 +113,7 @@ atraccionesRelacionadas:
 publicada: true
 destacada: false
 fecha: '2026-10-07'
-fecha_actualizacion: '2026-10-25'
+fecha_actualizacion: '2027-01-01'
 avisoReserva: "A tripulação ou o guia fala espanhol, inglês, francês e neerlandês: não há explicações em português."
 ---
 

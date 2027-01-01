@@ -1,11 +1,11 @@
 ---
 titulo: "Les patios de Cordoue : quand et comment les voir (festival et toute l'année)"
 descripcion: "Guide des patios de Cordoue : ce qu'est la fête des Patios (mai), les quartiers où les voir (San Basilio, Santa Marina), le palais de Viana et comment les visiter sans faire la queue."
-respuestaCorta: 'La **fête des Patios** dure deux semaines début mai (du 4 au 17 en 2026) : les maisons ouvrent leurs patios **gratuitement**, de 11 h à 14 h et de 18 h à 22 h. Allez-y tôt le matin ou en fin de journée. Le reste de l''année, le **palais de Viana** compte douze patios (8,50 €) et une **visite guidée de cinq patios de San Basilio** coûte à partir de 19 €.'
+respuestaCorta: 'La **fête des Patios** dure deux semaines début mai (du 4 au 17 en 2026) : les maisons ouvrent leurs patios **gratuitement**, de 11 h à 14 h et de 18 h à 22 h. Allez-y tôt le matin ou en fin de journée. Le reste de l''année, le **palais de Viana** compte douze patios (8,50 €) et une **visite guidée de cinq patios de San Basilio** coûte à partir de 20 €.'
 categoria: "cordoba"
 slug: "patios-de-cordoue"
 fecha: "2026-08-30"
-fecha_actualizacion: "2026-10-20"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -37,7 +37,7 @@ imagen_alt: "Ruelle ornée de pots de fleurs bleus dans le quartier juif de Cord
 
 | Activité | Note | À partir de |
 | --- | --- | --- |
-| [Les authentiques patios de Cordoue, visite de 2 heures avec entrées](/en/cities/cordoba/activities/cordoba-patios-tour-with-tickets) | 4,3★ (1 106) | 19 € |
+| [Les authentiques patios de Cordoue, visite de 2 heures avec entrées](/en/cities/cordoba/activities/cordoba-patios-tour-with-tickets) | 4,3★ (1 106) | 20 € |
 
 L'essentiel : si vous venez en mai, vous vivrez la Cordoue la plus belle de l'année (mais aussi la plus fréquentée) ; si vous venez à une autre période, vous ne serez pas privé de patios pour autant.
 

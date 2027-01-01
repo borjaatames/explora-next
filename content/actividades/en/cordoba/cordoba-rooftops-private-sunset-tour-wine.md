@@ -8,7 +8,7 @@ slugs:
   en: cordoba-rooftops-private-sunset-tour-wine
 duracion: 2 hours 30 minutes
 duracionMinutos: 150
-precioDesde: 174
+precioDesde: 183
 moneda: EUR
 idiomas:
 - es
@@ -49,7 +49,7 @@ informacionImportante:
   aTenerEnCuenta:
   - Minimum 2 people (maximum 6). Monday to Friday only
   - 'Starts at sunset: 6pm from 1 October to 31 May; 7:30pm from 1 June to 30 September'
-  - 'Price per person: about €174 for two and about €112 for four'
+  - 'Price per person: about €183 for two and about €112 for four'
 accesibilidad: The operator does not state that it is wheelchair accessible.
 politicaCancelacion: Free cancellation with a full refund up to 24 hours before. No refund within 24 hours of the start.
 preguntasFrecuentes:
@@ -60,11 +60,11 @@ preguntasFrecuentes:
 - pregunta: Can children join?
   respuesta: No, it's for over-18s only (wine is included).
 - pregunta: How much does it cost?
-  respuesta: 'It''s private: about €174 per person for two (€348 in total) and about €112 per person for four. Minimum 2, maximum 6.'
+  respuesta: 'It''s private: about €183 per person for two (€366 in total) and about €112 per person for four. Minimum 2, maximum 6.'
 opinionEditorial: 'The most original tour you''ll find in Córdoba: instead of patios and alleys, the city from its rooftops, with the Mosque-Cathedral and the Roman Bridge at your feet. Ending with a glass of Montilla-Moriles as the sun goes down is what makes it.
 
 
-  It works best as a second or third activity, once you''ve seen the essentials at street level. For two it''s about €174 per person; for four, about €112. No published reviews yet.'
+  It works best as a second or third activity, once you''ve seen the essentials at street level. For two it''s about €183 per person; for four, about €112. No published reviews yet.'
 atraccionesRelacionadas:
 - mezquita-catedral
 categoria: toursCiudad
@@ -96,7 +96,7 @@ galeria:
   alt: 'Mosque-Cathedral tower seen from a Jewish Quarter street'
 bokunProductId: 934216
 bokunPedirPersonas: true
-fecha_actualizacion: '2026-10-24'
+fecha_actualizacion: '2027-01-01'
 privada: true
 ---
 

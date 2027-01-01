@@ -5,7 +5,7 @@ respuestaCorta: 'Tarragona vê-se a pé num dia: comece às 9h30 no **anfiteatro
 categoria: "tarragona"
 slug: "tarragona-num-dia"
 fecha: "2026-08-17"
-fecha_actualizacion: "2026-10-22"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -47,7 +47,7 @@ actividades:
 | --- | --- | --- |
 | [Visita guiada a pé pela Tarraco romana](/en/cities/tarragona/activities/roman-tarraco-walking-tour) | 4,7★ (334) | 15 € |
 | [Bilhete da Catedral com audioguia](/en/cities/tarragona/activities/tarragona-cathedral-ticket-audio-guide) | 4,4★ (105) | 12,5 € |
-| [Passeio de catamarã com bar aberto, almoço e banho](/en/cities/tarragona/activities/cambrils-catamaran-open-bar-swim) | 4,5★ (2188) | 35 € |
+| [Passeio de catamarã com bar aberto, almoço e banho](/en/cities/tarragona/activities/cambrils-catamaran-open-bar-swim) | 4,5★ (2188) | 41 € |
 | [Safari guiado de moto 4 com recolha no hotel](/en/cities/tarragona/activities/salou-guided-quad-safari-hotel-pickup) | 4,8★ (1225) | 90 € |
 | [Visita às Bodegas Yzaguirre com prova de 5 vermutes](/en/cities/tarragona/activities/bodegas-yzaguirre-vermouth-tour-tasting) | 4,8★ (6) | 25 € |
 | [Passeio guiado de caiaque no rio Ebro até Miravet](/en/cities/tarragona/activities/ebro-river-kayak-tour-miravet) | 4,7★ (97) | 35 € |

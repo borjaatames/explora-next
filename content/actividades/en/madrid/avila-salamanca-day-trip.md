@@ -8,7 +8,7 @@ slugs:
   es: excursion-avila-salamanca
 duracion: 11 hours
 duracionMinutos: 660
-precioDesde: 69
+precioDesde: 92
 moneda: EUR
 idiomas:
 - es
@@ -124,7 +124,7 @@ numeroOpiniones: 579
 publicada: true
 destacada: false
 fecha: '2026-05-14'
-fecha_actualizacion: '2026-10-25'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## What you'll see

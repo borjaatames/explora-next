@@ -2,7 +2,7 @@
 titulo: 'Tenerife: Small-Group Beginner Diving Experience'
 slug: tenerife-small-group-beginner-diving-experience
 ciudad: tenerife
-descripcion: 'A 3-hour beginner diving experience with Ocean Dreams in Los Cristianos, no experience needed: learn the basic techniques and underwater signals, then a dive of 40 minutes to 1 hour in a small group with a professional instructor, with equipment, insurance, water and coffee. Rated 4.7/5 from 91 reviews. From €72.'
+descripcion: 'A 3-hour beginner diving experience with Ocean Dreams in Los Cristianos, no experience needed: learn the basic techniques and underwater signals, then a dive of 40 minutes to 1 hour in a small group with a professional instructor, with equipment, insurance, water and coffee. Rated 4.7/5 from 91 reviews. From €80.'
 slugs:
   es: tenerife-bautismo-de-buceo-en-grupo-reducido
   en: tenerife-small-group-beginner-diving-experience
@@ -12,7 +12,7 @@ slugs:
   pt: tenerife-batismo-de-mergulho-em-grupo-reduzido
 duracion: 3 hours
 duracionMinutos: 180
-precioDesde: 72
+precioDesde: 80
 moneda: EUR
 proveedor: getyourguide
 urlReserva: https://www.getyourguide.com/es-es/activity-t512767/?partner_id=C71NOAW
@@ -85,4 +85,5 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-11-22'
+fecha_actualizacion: '2027-01-01'
 ---

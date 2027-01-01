@@ -9,7 +9,7 @@ slugs:
   it: lezione-salsa-spiaggia-malvarrosa-valencia
 duracion: 1 ora
 duracionMinutos: 60
-precioDesde: 14
+precioDesde: 16
 moneda: EUR
 idiomas:
 - en
@@ -74,7 +74,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-10-31'
-fecha_actualizacion: '2026-10-31'
+fecha_actualizacion: '2027-01-01'
 imagen: /images/actividades/valencia/salsa/fvc-pies-pareja-bailando.webp
 imagenAlt: "Piedi di una coppia che balla insieme"
 galeria:

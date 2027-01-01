@@ -5,7 +5,7 @@ respuestaCorta: 'Ve de barra en barra por la **Plaza Nueva y el Casco Viejo**, o
 categoria: "bilbao"
 slug: "pintxos-bilbao"
 fecha: "2026-06-11"
-fecha_actualizacion: "2026-10-02"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -36,7 +36,7 @@ actividades:
 
 | Actividad | Valoración | Desde |
 | --- | --- | --- |
-| [Tour de pintxos con vino](/ciudades/bilbao/actividades/tour-pintxos-bilbao-vino) | 4,9★ (1.041) | 95 € |
+| [Tour de pintxos con vino](/ciudades/bilbao/actividades/tour-pintxos-bilbao-vino) | 4,9★ (1.041) | 110 € |
 
 La regla número uno: **muévete**. La gracia es probar la especialidad de cada bar, no quedarte en uno. Y los mejores pintxos muchas veces no están en la barra a la vista: se piden en caliente.
 

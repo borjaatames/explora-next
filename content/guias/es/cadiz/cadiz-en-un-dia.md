@@ -5,7 +5,7 @@ respuestaCorta: 'Cádiz se ve a pie en un día: **Catedral y Torre del Reloj** a
 categoria: "cadiz"
 slug: "cadiz-en-un-dia"
 fecha: "2026-09-13"
-fecha_actualizacion: "2026-10-07"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -44,7 +44,7 @@ actividades:
 | Actividad | Valoración | Desde |
 | --- | --- | --- |
 | [Tour guiado por el casco antiguo](/ciudades/cadiz/actividades/tour-guiado-cadiz-centro) | 4,7★ (225) | 20 € |
-| [Paseo en catamarán al atardecer con cava](/ciudades/cadiz/actividades/catamaran-cadiz-atardecer) | 4,6★ (856) | 24,5 € |
+| [Paseo en catamarán al atardecer con cava](/ciudades/cadiz/actividades/catamaran-cadiz-atardecer) | 4,6★ (856) | 27 € |
 | [Tour en catamarán por la bahía](/ciudades/cadiz/actividades/catamaran-bahia-de-cadiz) | 4,5★ (453) | 19 € |
 | [Jerez: tour por Bodegas Fundador con cata de jerez y brandy](/ciudades/jerez-de-la-frontera/actividades/bodegas-fundador-jerez-cata) | 4,8★ (959) | 18 € |
 | [Jerez: visita a la Yeguada de la Cartuja con exhibición](/ciudades/jerez-de-la-frontera/actividades/yeguada-de-la-cartuja-jerez) | 4,8★ (1.097) | 19,5 € |

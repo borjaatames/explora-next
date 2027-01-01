@@ -5,7 +5,7 @@ metaTitle: 'O que ver em Ávila num dia: muralha e roteiro'
 categoria: madrid
 slug: o-que-ver-em-avila-num-dia
 fecha: "2026-06-06"
-fecha_actualizacion: "2026-09-18"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: '2026-11-03'
 autor: Borja
 publicada: true
@@ -115,7 +115,7 @@ As estações de comboio e de autocarro ficam juntas, a leste e fora da muralha:
 
 ## Excursão organizada ou por conta própria
 
-Por conta própria, Ávila vê-se melhor: tempo para a muralha, almoço sem pressa e os Cuatro Postes ao pôr do sol. As excursões combinam-na com outra cidade e dão-lhe meio dia. Se a quer ver com Segóvia, a [excursão a Ávila e Segóvia com entradas](/en/cities/madrid/activities/avila-segovia-day-trip-with-tickets) (desde 79 €) inclui San Vicente, a Catedral e o Alcázar de Segóvia; a [opção económica](/en/cities/madrid/activities/avila-segovia-budget-day-trip) (desde 51 €) vê a muralha por fora. A de [Ávila e Salamanca](/en/cities/madrid/activities/avila-salamanca-day-trip) (desde 69 €) são 11 horas, com subida à muralha se escolher a opção com entradas.
+Por conta própria, Ávila vê-se melhor: tempo para a muralha, almoço sem pressa e os Cuatro Postes ao pôr do sol. As excursões combinam-na com outra cidade e dão-lhe meio dia. Se a quer ver com Segóvia, a [excursão a Ávila e Segóvia com entradas](/en/cities/madrid/activities/avila-segovia-day-trip-with-tickets) (desde 79 €) inclui San Vicente, a Catedral e o Alcázar de Segóvia; a [opção económica](/en/cities/madrid/activities/avila-segovia-budget-day-trip) (desde 51 €) vê a muralha por fora. A de [Ávila e Salamanca](/en/cities/madrid/activities/avila-salamanca-day-trip) (desde 92 €) são 11 horas, com subida à muralha se escolher a opção com entradas.
 
 ## Ávila, Segóvia ou Toledo
 

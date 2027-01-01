@@ -9,7 +9,7 @@ slugs:
   de: valencia-private-tuk-tuk-tour-1-stunde
 duracion: 1 Stunde
 duracionMinutos: 60
-precioDesde: 30
+precioDesde: 23
 moneda: EUR
 idiomas:
 - en
@@ -79,7 +79,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-10-31'
-fecha_actualizacion: '2026-10-31'
+fecha_actualizacion: '2027-01-01'
 privada: true
 imagen: /images/actividades/tenerife/tuk-tuk/ftc-tuk-tuk-detalle-frontal.webp
 imagenAlt: Nahaufnahme der Front eines Tuk-Tuks (Beispielbild)

@@ -12,7 +12,7 @@ slugs:
   pt: catamara-cambrils-bar-aberto-banho
 duracion: 3 heures
 duracionMinutos: 180
-precioDesde: 35
+precioDesde: 41
 moneda: EUR
 idiomas:
 - en
@@ -70,7 +70,7 @@ preguntasFrecuentes:
   respuesta: En bus local (toutes les 20 minutes) ou en taxi réservé à l'avance.
 - pregunta: Y a-t-il une option végétarienne ?
   respuesta: Oui, demandez-la à l'avance avec votre numéro de réservation.
-opinionEditorial: 'C''est la sortie en mer la plus réservée de la Costa Daurada, avec plus de 2 000 avis : open bar, baignade et repas pour environ 35 €. Prenez un départ de midi pour avoir le burger inclus.'
+opinionEditorial: 'C''est la sortie en mer la plus réservée de la Costa Daurada, avec plus de 2 000 avis : open bar, baignade et repas pour environ 41 €. Prenez un départ de midi pour avoir le burger inclus.'
 categoria: agua
 keywords:
 - catamaran cambrils
@@ -111,7 +111,7 @@ atraccionesRelacionadas:
 publicada: true
 destacada: false
 fecha: '2026-10-07'
-fecha_actualizacion: '2026-10-25'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## Ce que vous verrez

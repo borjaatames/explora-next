@@ -6,7 +6,7 @@ respuestaCorta: 'Der wichtigste Ausflug ab Valencia ist die **Albufera**, 20 Min
 categoria: "valencia"
 slug: "ausfluege-ab-valencia"
 fecha: "2026-08-31"
-fecha_actualizacion: "2026-11-01"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -41,7 +41,7 @@ imagen_alt: "Guadalest und sein Stausee"
 
 | Aktivität | Bewertung | Ab |
 | --- | --- | --- |
-| [Guadalest, Altea und Fuentes del Algar](/en/cities/valencia/activities/guadalest-altea-algar-falls-day-trip) | 4,7★ (553) | 30 € |
+| [Guadalest, Altea und Fuentes del Algar](/en/cities/valencia/activities/guadalest-altea-algar-falls-day-trip) | 4,7★ (553) | 39 € |
 | [Ausflug zur Cala Granadella in Jávea](/en/cities/valencia/activities/cala-granadella-javea-day-trip) | — | 85 € |
 | [Ausflug zu den Höhlen von San José ab Valencia](/en/cities/valencia/activities/san-jose-caves-day-trip) | 4,6★ (785) | 55 € |
 | [Ausflug nach Montanejos mit dem Bus](/en/cities/valencia/activities/montanejos-by-bus-day-trip) | — | 42 € |

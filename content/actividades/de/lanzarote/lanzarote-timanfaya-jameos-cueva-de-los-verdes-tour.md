@@ -66,7 +66,7 @@ accesibilidad: Nicht geeignet für Menschen mit eingeschränkter Mobilität oder
 politicaCancelacion: Kostenlose Stornierung bis 24 Stunden vorher mit voller Rückerstattung.
 preguntasFrecuentes:
 - pregunta: Sind alle drei Tickets inklusive?
-  respuesta: 'Ja: die Feuerberge (Timanfaya), die Cueva de los Verdes und die Jameos del Agua. Selbst gekauft kosten sie 2026 zusammen mindestens 64 € (30 + 17 + 17).'
+  respuesta: 'Ja: die Feuerberge (Timanfaya), die Cueva de los Verdes und die Jameos del Agua. Selbst gekauft kosten sie 2027 zusammen mindestens 64 € (30 + 17 + 17).'
 - pregunta: Ist das Mittagessen inklusive?
   respuesta: Nein. Es gibt einen einstündigen Mittagsstopp und ein optionales Buffet in einem örtlichen Restaurant, separat zu zahlen.
 - pregunta: Wie viel Zeit verbringt man an jedem Ort?
@@ -110,7 +110,7 @@ atraccionesRelacionadas:
 publicada: true
 destacada: true
 fecha: '2026-10-24'
-fecha_actualizacion: '2026-10-24'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## Was du siehst

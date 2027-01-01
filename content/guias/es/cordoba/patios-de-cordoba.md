@@ -1,11 +1,11 @@
 ---
 titulo: "Los Patios de Córdoba: cuándo verlos y cómo (festival y todo el año)"
 descripcion: "Guía de los Patios de Córdoba: qué es la Fiesta de los Patios (mayo), barrios para verlos (San Basilio, Santa Marina), el Palacio de Viana y cómo verlos sin colas."
-respuestaCorta: 'La **Fiesta de los Patios** dura dos semanas a principios de mayo (del 4 al 17 en 2026): las casas abren sus patios **gratis**, de 11:00 a 14:00 y de 18:00 a 22:00. Ve a primera hora o al caer la tarde. El resto del año, el **Palacio de Viana** tiene doce patios (8,50 €) y un **tour guiado por cinco patios de San Basilio** cuesta desde 19 €.'
+respuestaCorta: 'La **Fiesta de los Patios** dura dos semanas a principios de mayo (del 4 al 17 en 2026): las casas abren sus patios **gratis**, de 11:00 a 14:00 y de 18:00 a 22:00. Ve a primera hora o al caer la tarde. El resto del año, el **Palacio de Viana** tiene doce patios (8,50 €) y un **tour guiado por cinco patios de San Basilio** cuesta desde 20 €.'
 categoria: "cordoba"
 slug: "patios-de-cordoba"
 fecha: "2026-08-30"
-fecha_actualizacion: "2026-12-31"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -37,7 +37,7 @@ imagen_alt: "Calleja con macetas azules en la judería de Córdoba"
 
 | Actividad | Valoración | Desde |
 | --- | --- | --- |
-| [Los auténticos patios cordobeses, tour de 2 horas con entradas](/ciudades/cordoba/actividades/patios-cordobeses-tour-con-entradas) | 4,3★ (1.106) | 19 € |
+| [Los auténticos patios cordobeses, tour de 2 horas con entradas](/ciudades/cordoba/actividades/patios-cordobeses-tour-con-entradas) | 4,3★ (1.106) | 20 € |
 
 La clave: si vienes en mayo, vas a vivir la Córdoba más bonita del año (pero más llena); si vienes en otra época, no te quedas sin patios.
 

@@ -5,7 +5,7 @@ respuestaCorta: 'Las dunas son **gratis y abiertas todo el día**, pero son Rese
 categoria: gran-canaria
 slug: dunas-de-maspalomas
 fecha: "2026-06-21"
-fecha_actualizacion: "2026-10-14"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -50,7 +50,7 @@ imagen_alt: "Dunas de Maspalomas al atardecer"
 | --- | --- | --- |
 | [Paseo en camello por las Dunas de Maspalomas](/ciudades/gran-canaria/actividades/paseo-camello-dunas-maspalomas) | 4,5★ (5.263) | 18 € |
 | [Tour de 1 día desde Las Palmas: Guayadeque, Maspalomas y Mogán](/ciudades/gran-canaria/actividades/tour-gran-canaria-1-dia-desde-las-palmas) | 4,6★ (716) | 48 € |
-| [Buggy fuera de carretera por los barrancos del sur](/ciudades/gran-canaria/actividades/buggy-barrancos-gran-canaria) | 4,8★ (3.728) | 65 € |
+| [Buggy fuera de carretera por los barrancos del sur](/ciudades/gran-canaria/actividades/buggy-barrancos-gran-canaria) | 4,8★ (3.728) | 75 € |
 
 [actividad: paseo-camello-dunas-maspalomas]
 

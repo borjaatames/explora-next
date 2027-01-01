@@ -8,7 +8,7 @@ slugs:
   en: gran-canaria-rainforest-hike-eco-farm-rock-pools
 duracion: 8 horas
 duracionMinutos: 480
-precioDesde: 104
+precioDesde: 125
 moneda: EUR
 idiomas:
 - es
@@ -87,7 +87,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-10-31'
-fecha_actualizacion: '2026-10-31'
+fecha_actualizacion: '2027-01-01'
 imagen: /images/actividades/tenerife/teno/ftc-laurisilva-troncos-musgo.webp
 imagenAlt: 'Bosque de laurisilva con troncos cubiertos de musgo'
 galeria:

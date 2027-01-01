@@ -11,7 +11,7 @@ slugs:
   it: valencia-tour-in-bici-3-ore
 duracion: 3 Stunden
 duracionMinutos: 180
-precioDesde: 28
+precioDesde: 35
 moneda: EUR
 idiomas:
 - es
@@ -103,7 +103,7 @@ numeroOpiniones: 2474
 publicada: true
 destacada: false
 fecha: '2026-11-02'
-fecha_actualizacion: '2026-11-02'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## Was Sie sehen

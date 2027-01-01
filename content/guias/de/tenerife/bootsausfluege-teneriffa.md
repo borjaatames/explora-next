@@ -1,11 +1,11 @@
 ---
 titulo: 'Bootsausflüge auf Teneriffa: Katamaran, Segelboot oder Yacht – was passt?'
 descripcion: 'Bootsausflüge auf Teneriffa: Bootstypen, ab welchem Hafen, Dauer und Preise und was jede Option beinhaltet.'
-respuestaCorta: 'Bootsausflüge starten im **Süden Teneriffas**: **Puerto Colón** (Costa Adeje), **Los Cristianos** und **Los Gigantes**. Kurze Walbeobachtungen von 1,5-2 Stunden gibt es ab **28-35 €**; 3-4 Stunden auf **Katamaran oder Segelboot** mit Essen und Badestopp kosten **60-80 €**. Für ruhigeres Meer nimm eine Abfahrt am Vormittag.'
+respuestaCorta: 'Bootsausflüge starten im **Süden Teneriffas**: **Puerto Colón** (Costa Adeje), **Los Cristianos** und **Los Gigantes**. Kurze Walbeobachtungen von 1,5-2 Stunden gibt es ab **30-35 €**; 3-4 Stunden auf **Katamaran oder Segelboot** mit Essen und Badestopp kosten **60-80 €**. Für ruhigeres Meer nimm eine Abfahrt am Vormittag.'
 categoria: tenerife
 slug: bootsausfluege-teneriffa
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -37,7 +37,7 @@ faq:
 - pregunta: Wo starten die Bootsausflüge auf Teneriffa?
   respuesta: 'Fast alle im Süden und Südwesten: Puerto Colón (Costa Adeje), Los Cristianos und Los Gigantes. Einige kleine Boote fahren ab Las Galletas.'
 - pregunta: Was kostet ein Bootsausflug auf Teneriffa?
-  respuesta: Kurze Touren von 1,5-2 Stunden ab 28-35 € pro Person. 3-4 Stunden mit Essen, Getränken und Badestopp 60-80 €. Ein privates Boot kostet rund 450 € pro Gruppe.
+  respuesta: Kurze Touren von 1,5-2 Stunden ab 30-35 € pro Person. 3-4 Stunden mit Essen, Getränken und Badestopp 60-80 €. Ein privates Boot kostet rund 450 € pro Gruppe.
 - pregunta: Welches Boot bei Seekrankheit?
   respuesta: Ein Katamaran oder eine große, stabile Yacht und die erste Abfahrt am Morgen, wenn das Meer meist ruhiger ist. Setz dich in die Mitte und schau auf den Horizont.
 - pregunta: Sieht man auf jeder Tour Wale?
@@ -55,8 +55,8 @@ imagen_alt: Schoner mit Passagieren vor der Südküste Teneriffas
 | [Los Cristianos: Wal- und Delfinbeobachtung auf einer Öko-Yacht](/de/cities/tenerife/activities/los-cristianos-wale-delfine-oeko-yacht) | 4,7★ (19.490) | 30 € |
 | [Teneriffa: Walbeobachtung mit dem Katamaran ab Costa Adeje](/de/cities/tenerife/activities/costa-adeje-katamaran-walbeobachtung) | 4,7★ (4.314) | 35 € |
 | [Teneriffa: Walbeobachtung mit dem Katamaran und Buffet-Mittagessen](/de/cities/tenerife/activities/teneriffa-katamaran-walbeobachtung-buffet) | 4,8★ (2.242) | 63 € |
-| [Teneriffa: Segeltörn in Los Gigantes zur Wal- und Delfinbeobachtung](/de/cities/tenerife/activities/los-gigantes-segeltoern-wale-delfine) | 4,9★ (2.306) | 75 € |
-| [Los Gigantes: Walbeobachtung im Schnellboot und Baden in Masca](/de/cities/tenerife/activities/los-gigantes-walbeobachtung-schnellboot-masca) | 4,7★ (3.984) | 28 € |
+| [Teneriffa: Segeltörn in Los Gigantes zur Wal- und Delfinbeobachtung](/de/cities/tenerife/activities/los-gigantes-segeltoern-wale-delfine) | 4,9★ (2.306) | 80 € |
+| [Los Gigantes: Walbeobachtung im Schnellboot und Baden in Masca](/de/cities/tenerife/activities/los-gigantes-walbeobachtung-schnellboot-masca) | 4,7★ (3.984) | 30 € |
 | [Los Gigantes: Wal- und Delfintour auf einem Piratenschiff](/de/cities/tenerife/activities/los-gigantes-wal-und-delfintour-auf-einem-piratenschiff) | 4,6★ (2.593) | 35 € |
 | [Teneriffa: Wal- und Delfinfahrt mit Unterwasserfenstern, Essen und Baden](/de/cities/tenerife/activities/teneriffa-wal-und-delfinfahrt-mit-unterwasserfenstern-essen-und-baden) | 4,5★ (1.830) | 50 € |
 | [Teneriffa: Segeltörn zu Walen und Delfinen mit Getränken und Snacks](/de/cities/tenerife/activities/teneriffa-segeltoern-zu-walen-und-delfinen-mit-getraenken-und-snacks) | 4,5★ (3.128) | 65 € |

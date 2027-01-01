@@ -8,7 +8,7 @@ slugs:
   en: figueres-dali-museum-private-day-trip-from-barcelona
 duracion: "8 hours"
 duracionMinutos: 480
-precioDesde: 758
+precioDesde: 816
 moneda: EUR
 idiomas: []
 proveedor: bokun
@@ -45,18 +45,18 @@ informacionImportante:
   - "Comfortable shoes"
   - "Your booking voucher on your phone"
   aTenerEnCuenta:
-  - "The price is per group, not per person: €758 for 2 and €760 for 4"
+  - "The price is per group, not per person: €816 for 2 and €816 for 4"
   - "The driver speaks English; not an official guide"
 accesibilidad: "If you need special accessibility, write to us before booking and we will check with the operator."
 politicaCancelacion: "Free cancellation with a full refund if you cancel more than 24 hours in advance. No refund within 24 hours of the start."
 preguntasFrecuentes:
 - pregunta: "How much does it cost?"
-  respuesta: "It is a price per group: €758 for 2 and €760 for 4."
+  respuesta: "It is a price per group: €816 for 2 and €816 for 4."
 - pregunta: "Where does it start?"
   respuesta: "Give your accommodation when booking and the operator will pick you up there."
 - pregunta: "Can I cancel?"
   respuesta: "Yes, free of charge up to 24 hours before."
-opinionEditorial: "8 hours, with a car and driver just for your group and without sharing with other travellers.\n\nFrom €758 for 2 people. It is a product we have just added and it has no published reviews yet."
+opinionEditorial: "8 hours, with a car and driver just for your group and without sharing with other travellers.\n\nFrom €816 for 2 people. It is a product we have just added and it has no published reviews yet."
 atraccionesRelacionadas:
 - dali
 categoria: excursionesDia
@@ -83,14 +83,14 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-12-10'
-fecha_actualizacion: '2026-12-10'
+fecha_actualizacion: '2027-01-01'
 privada: true
 precioPorGrupo: true
 preciosGrupo:
 - personas: 2
-  total: 758
+  total: 816
 - personas: 4
-  total: 760
+  total: 816
 ---
 
 ## The itinerary
@@ -119,5 +119,5 @@ The driver speaks English and gives you pointers on the way, but is not an offic
 ## How it works
 
 - Duration: **8 hours**.
-- Price per group: €758 for 2 and €760 for 4.
+- Price per group: €816 for 2 and €816 for 4.
 - Cancellation: free up to 24 hours before.

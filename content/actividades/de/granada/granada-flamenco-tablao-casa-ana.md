@@ -12,7 +12,7 @@ slugs:
   de: granada-flamenco-tablao-casa-ana
 duracion: 1 Stunde
 duracionMinutos: 60
-precioDesde: 18
+precioDesde: 20
 moneda: EUR
 idiomas:
 - es
@@ -70,7 +70,7 @@ variantes:
 - granada-flamenco-show-alborea
 - granada-flamenco-show-sensaciones-teatro
 - sacromonte-flamenco-cueva-los-amayas
-opinionEditorial: 'Unter den Tablaos in der Altstadt von Granada ist dieses das intimste. Der Saal ist kleiner als im Teatro Flamenco Granada oder in La Alboreá, sodass Sie näher an der Bühne sitzen und die Kraft der Künstler stärker spüren. Es ist rollstuhlgerecht – eines der wenigen im Angebot –, und die 4,8 mit der Auszeichnung «Bestbewertet» bei GetYourGuide bestätigen die Qualität. La Alboreá ist durch das Volumen erprobter, der eigentliche Unterschied liegt aber in der Saalgröße. Ab 18 € eine der günstigsten Optionen im Zentrum. Für alle, die ein traditionelles Tablao ohne Menüs oder Ticketkategorien suchen, ist das die direkte Wahl. Der Haken: Die Moderation ist nur auf Spanisch, und Kinder unter 6 Jahren haben keinen Zutritt.'
+opinionEditorial: 'Unter den Tablaos in der Altstadt von Granada ist dieses das intimste. Der Saal ist kleiner als im Teatro Flamenco Granada oder in La Alboreá, sodass Sie näher an der Bühne sitzen und die Kraft der Künstler stärker spüren. Es ist rollstuhlgerecht – eines der wenigen im Angebot –, und die 4,8 mit der Auszeichnung «Bestbewertet» bei GetYourGuide bestätigen die Qualität. La Alboreá ist durch das Volumen erprobter, der eigentliche Unterschied liegt aber in der Saalgröße. Ab 20 € eine der günstigsten Optionen im Zentrum. Für alle, die ein traditionelles Tablao ohne Menüs oder Ticketkategorien suchen, ist das die direkte Wahl. Der Haken: Die Moderation ist nur auf Spanisch, und Kinder unter 6 Jahren haben keinen Zutritt.'
 guiasRelacionadas:
 - granada-in-2-tagen
 categoria: espectaculos
@@ -106,7 +106,7 @@ atraccionesRelacionadas:
 publicada: true
 destacada: false
 fecha: '2026-11-04'
-fecha_actualizacion: '2026-11-04'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## Was Sie sehen

@@ -25,7 +25,6 @@ highlights:
 - Veados, faisões e pavões em liberdade
 - Aviário e projetos de conservação
 - Museu do Azeite e Museu do Vermute com degustação
-- Programa especial pelo Ano Gaudí 2026
 incluye:
 - Entrada no Parc Samà
 - Visita e degustação de produtos locais no Museu do Azeite (Mas del Miu) e no Museu do Vermute (Yzaguirre)
@@ -49,7 +48,7 @@ informacionImportante:
   aTenerEnCuenta:
   - O bilhete é válido por um dia e a visita é livre, sem guia
   - O parque fica nos arredores de Cambrils, na estrada de Vinyols
-  - Em 2026 há atividades especiais pelo Ano Gaudí, como o miradouro reaberto da Torre Angulo
+  - O miradouro da Torre Angulo reabriu em 2026, por ocasião do Ano Gaudí
 accesibilidad: Acessível em cadeira de rodas, segundo o fornecedor.
 politicaCancelacion: Cancelamento gratuito até 24 horas antes, com reembolso total.
 preguntasFrecuentes:
@@ -76,7 +75,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-10-31'
-fecha_actualizacion: '2026-10-31'
+fecha_actualizacion: '2027-01-01'
 imagen: /images/actividades/tarragona/parc-sama/fta-lago-puente-palmeras-parc-sama.webp
 imagenAlt: "Lago com ponte de madeira e palmeiras no Parc Samà"
 galeria:

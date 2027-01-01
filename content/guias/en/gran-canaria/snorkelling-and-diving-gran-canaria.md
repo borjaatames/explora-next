@@ -5,7 +5,7 @@ respuestaCorta: For **snorkelling**, the easiest spot is **Las Canteras** (Las P
 categoria: gran-canaria
 slug: snorkelling-and-diving-gran-canaria
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -58,7 +58,7 @@ imagen_alt: Diver beside a school of fish in Gran Canaria waters
 | [Gran Canaria: Discover Scuba Diving Beginner Programme](/en/cities/gran-canaria/activities/gran-canaria-discover-scuba-diving-beginner-programme) | 4.5★ (107) | €99 |
 | [Gran Canaria: Learn to Dive with an Expert at a Sheltered Beach](/en/cities/gran-canaria/activities/gran-canaria-learn-to-dive-with-an-expert-at-a-sheltered-beach) | 4.5★ (133) | €85 |
 | [Gran Canaria: Snorkelling Boat Trip on the West Coast](/en/cities/gran-canaria/activities/gran-canaria-snorkelling-boat-trip-on-the-west-coast) | 4.6★ (69) | €69 |
-| [Gran Canaria: shared yacht trip with open bar, snacks and snorkeling](/en/cities/gran-canaria/activities/gran-canaria-shared-yacht-trip-lunch-snorkeling) | 4.7★ (896) | €68 |
+| [Gran Canaria: shared yacht trip with open bar, snacks and snorkeling](/en/cities/gran-canaria/activities/gran-canaria-shared-yacht-trip-lunch-snorkeling) | 4.7★ (896) | €80 |
 | [Puerto Rico, Gran Canaria: Boat Trip with Tapas and Snorkelling](/en/cities/gran-canaria/activities/puerto-rico-gran-canaria-boat-trip-with-tapas-and-snorkelling) | 4.5★ (704) | €48 |
 
 The key: if you want to **see fish without fuss**, do a guided snorkel at Las Canteras or on a boat trip. If you'd like to **try diving**, a 3-hour try dive is the safest way to start.

@@ -66,7 +66,7 @@ accesibilidad: No apto para personas con movilidad reducida ni en silla de rueda
 politicaCancelacion: Cancelación gratuita hasta 24 horas antes, con reembolso íntegro.
 preguntasFrecuentes:
 - pregunta: ¿Están incluidas las tres entradas?
-  respuesta: 'Sí: Montañas del Fuego (Timanfaya), Cueva de los Verdes y Jameos del Agua. Compradas por tu cuenta en 2026 suman 64 € como mínimo (30 + 17 + 17).'
+  respuesta: 'Sí: Montañas del Fuego (Timanfaya), Cueva de los Verdes y Jameos del Agua. Compradas por tu cuenta en 2027 suman 64 € como mínimo (30 + 17 + 17).'
 - pregunta: ¿Está incluida la comida?
   respuesta: No. Hay una parada de una hora para comer y un bufé opcional en un restaurante local que se paga aparte.
 - pregunta: ¿Cuánto tiempo se pasa en cada sitio?
@@ -110,7 +110,7 @@ atraccionesRelacionadas:
 publicada: true
 destacada: true
 fecha: '2026-10-24'
-fecha_actualizacion: '2026-10-24'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## Qué vas a ver

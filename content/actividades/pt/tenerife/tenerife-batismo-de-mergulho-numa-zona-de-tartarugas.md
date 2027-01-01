@@ -2,7 +2,7 @@
 titulo: 'Tenerife: batismo de mergulho numa zona de tartarugas'
 slug: tenerife-batismo-de-mergulho-numa-zona-de-tartarugas
 ciudad: tenerife
-descripcion: Batismo de mergulho de duas horas para principiantes na costa sul de Tenerife, com chegada em lancha rápida, um instrutor certificado por cada dois mergulhadores, briefing de segurança detalhado e equipamento completo. Avaliação de 4,8/5 em 916 opiniões. Desde 70 €.
+descripcion: Batismo de mergulho de duas horas para principiantes na costa sul de Tenerife, com chegada em lancha rápida, um instrutor certificado por cada dois mergulhadores, briefing de segurança detalhado e equipamento completo. Avaliação de 4,8/5 em 916 opiniões. Desde 56 €.
 slugs:
   es: tenerife-bautismo-de-buceo-en-una-zona-de-tortugas
   en: tenerife-beginner-scuba-dive-at-a-turtle-spot
@@ -12,7 +12,7 @@ slugs:
   pt: tenerife-batismo-de-mergulho-numa-zona-de-tartarugas
 duracion: 2 horas
 duracionMinutos: 120
-precioDesde: 70
+precioDesde: 56
 moneda: EUR
 proveedor: getyourguide
 urlReserva: https://www.getyourguide.com/es-es/activity-t487177/?partner_id=C71NOAW
@@ -83,4 +83,5 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 ---

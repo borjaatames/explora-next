@@ -2,11 +2,11 @@
 titulo: "Patios von Córdoba: das Patio-Fest im Mai und Patios das ganze Jahr"
 descripcion: "Patios von Córdoba: das Patio-Fest im Mai (gratis, 11–14 und 18–22 Uhr), die besten Viertel San Basilio und Santa Marina und der Palacio de Viana ab 8,50 €."
 metaTitle: "Patios Córdoba: Patio-Fest im Mai"
-respuestaCorta: 'Das **Patio-Fest (Fiesta de los Patios)** dauert zwei Wochen Anfang Mai (2026 vom 4. bis 17. Mai): Die Häuser öffnen ihre Innenhöfe **gratis**, von 11:00 bis 14:00 und von 18:00 bis 22:00 Uhr. Geh früh am Morgen oder am frühen Abend. Den Rest des Jahres hat der **Palacio de Viana** zwölf Patios (8,50 €), und eine **Führung durch fünf Patios in San Basilio** kostet ab 19 €.'
+respuestaCorta: 'Das **Patio-Fest (Fiesta de los Patios)** dauert zwei Wochen Anfang Mai (2026 vom 4. bis 17. Mai): Die Häuser öffnen ihre Innenhöfe **gratis**, von 11:00 bis 14:00 und von 18:00 bis 22:00 Uhr. Geh früh am Morgen oder am frühen Abend. Den Rest des Jahres hat der **Palacio de Viana** zwölf Patios (8,50 €), und eine **Führung durch fünf Patios in San Basilio** kostet ab 20 €.'
 categoria: "cordoba"
 slug: "patios-von-cordoba"
 fecha: "2026-08-30"
-fecha_actualizacion: "2026-10-20"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -39,7 +39,7 @@ reservasArriba: true
 
 | Aktivität | Bewertung | Ab |
 | --- | --- | --- |
-| [Die echten Patios von Córdoba, 2-stündige Tour mit Eintritt](/en/cities/cordoba/activities/cordoba-patios-tour-with-tickets) | 4,3★ (1.106) | 19 € |
+| [Die echten Patios von Córdoba, 2-stündige Tour mit Eintritt](/en/cities/cordoba/activities/cordoba-patios-tour-with-tickets) | 4,3★ (1.106) | 20 € |
 
 Das Wichtigste: Wenn du im Mai kommst, erlebst du das schönste Córdoba des Jahres (aber auch das vollste); wenn du zu einer anderen Zeit kommst, musst du trotzdem nicht auf Patios verzichten.
 

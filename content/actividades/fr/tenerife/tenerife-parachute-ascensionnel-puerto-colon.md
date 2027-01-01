@@ -45,7 +45,6 @@ detallesPracticos:
   confirmacionInmediata: true
 informacionImportante:
   aTenerEnCuenta:
-  - "Au 20 novembre 2026, les premières dates disponibles commencent le 21 décembre"
   - "10 personnes maximum sur le bateau"
   - "Non accessible en fauteuil roulant"
 politicaCancelacion: "Annulation gratuite jusqu'à 24 heures avant, avec remboursement intégral."
@@ -86,4 +85,5 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-11-20'
+fecha_actualizacion: '2027-01-01'
 ---

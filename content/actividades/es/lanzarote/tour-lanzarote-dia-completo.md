@@ -60,7 +60,7 @@ accesibilidad: No recomendado para personas con movilidad reducida por las escal
 politicaCancelacion: Cancelación gratuita hasta 24 horas antes, con reembolso íntegro.
 preguntasFrecuentes:
 - pregunta: ¿El precio incluye las entradas?
-  respuesta: 'Depende de la opción: puedes reservar sin entradas, con dos o con las tres. Por separado, en 2026 cuestan 30 € (Montañas del Fuego), 17 € (Cueva de los Verdes) y desde 17 € (Jameos del Agua).'
+  respuesta: 'Depende de la opción: puedes reservar sin entradas, con dos o con las tres. Por separado, en 2027 cuestan 30 € (Montañas del Fuego), 17 € (Cueva de los Verdes) y desde 17 € (Jameos del Agua).'
 - pregunta: ¿Está incluida la comida?
   respuesta: No. Se para a comer después de visitar La Geria y cada uno paga lo suyo.
 - pregunta: ¿Dónde me recogen?
@@ -109,7 +109,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-10-24'
-fecha_actualizacion: '2026-10-24'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## Qué vas a ver
@@ -125,7 +125,7 @@ Una vuelta a la isla en nueve horas que junta los dos lados de Lanzarote: el sur
 
 Hay recogida en cinco zonas: **Playa Honda, Arrecife, Playa Blanca, Costa Teguise y Puerto del Carmen**. El día anterior, hacia las 15:00, el operador te escribe por WhatsApp con la hora y el punto, que no siempre coincide con la puerta del hotel.
 
-Al reservar eliges entre tres opciones: **sin entradas, con dos o con las tres** (Timanfaya, Jameos del Agua y Cueva de los Verdes). Si vas con entradas, el grupo pasa por un acceso aparte, sin la cola general. Por libre, en 2026 la entrada a las Montañas del Fuego cuesta 30 €, la de la Cueva de los Verdes 17 € y la de los Jameos desde 17 €; en las dos primeras hay que comprarla online con hora.
+Al reservar eliges entre tres opciones: **sin entradas, con dos o con las tres** (Timanfaya, Jameos del Agua y Cueva de los Verdes). Si vas con entradas, el grupo pasa por un acceso aparte, sin la cola general. Por libre, en 2027 la entrada a las Montañas del Fuego cuesta 30 €, la de la Cueva de los Verdes 17 € y la de los Jameos desde 17 €; en las dos primeras hay que comprarla online con hora.
 
 La comida **no está incluida**: se para después de La Geria, donde según la descripción del operador se prueba el vino de un productor local. El paseo en camello en Timanfaya es opcional y se paga aparte. Lleva calzado cómodo: en la Cueva de los Verdes se camina alrededor de un kilómetro con escaleras y techos bajos.
 

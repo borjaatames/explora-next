@@ -8,7 +8,7 @@ slugs:
   es: entrada-y-tour-guiado-alhambra
 duracion: 3 hours
 duracionMinutos: 180
-precioDesde: 50
+precioDesde: 55
 moneda: EUR
 idiomas:
 - es
@@ -60,7 +60,7 @@ preguntasFrecuentes:
 - pregunta: Why is it the cheapest?
   respuesta: Because of the format. It's an entry ticket with a group guided tour, with no pickup or added services, from an operator with high volume (over 3,500 reviews). The content — Nasrid Palaces, Alcazaba and Generalife — is the same as on more expensive visits; what it doesn't include are the small-group or private extras.
 - pregunta: Is the value for money genuinely good?
-  respuesta: 'It''s its strong point: in the reviews, the value-for-money score is among the highest in the comparison, and the guide score is higher still. At €50 it''s hard to ask for more in a guided visit to the Alhambra. GetYourGuide''s «Top rated» badge points the same way.'
+  respuesta: 'It''s its strong point: in the reviews, the value-for-money score is among the highest in the comparison, and the guide score is higher still. At €55 it''s hard to ask for more in a guided visit to the Alhambra. GetYourGuide''s «Top rated» badge points the same way.'
 - pregunta: What does the 2-day cancellation window mean?
   respuesta: It means that to cancel and receive the 60% refund you must do so 48 hours in advance, not 24 like other visits on this page. If you need room to decide until the last day, keep this in mind; in exchange, the refund percentage here is slightly higher.
 - pregunta: Is it wheelchair accessible?
@@ -74,7 +74,7 @@ variantes:
 - alhambra-small-group-tour
 - alhambra-guided-tour-with-tickets
 avisoReserva: Alhambra tickets sell out weeks in advance
-opinionEditorial: 'This is the most economical option in the comparison, and not because it cuts corners on what matters: it takes you to the three areas that genuinely count — Nasrid Palaces, Alcazaba and Generalife — with an official guide, for €50. What it lacks are the extras: no small group, no pickup, no added services. If your priority is to see the Alhambra well explained at the best price, this is the pick.
+opinionEditorial: 'This is the most economical option in the comparison, and not because it cuts corners on what matters: it takes you to the three areas that genuinely count — Nasrid Palaces, Alcazaba and Generalife — with an official guide, for €55. What it lacks are the extras: no small group, no pickup, no added services. If your priority is to see the Alhambra well explained at the best price, this is the pick.
 
 
   And the numbers back it up: over 3,500 reviews, a «Top rated» badge and — most tellingly — one of the best value-for-money scores in the comparison. It''s one of the few cases where «cheap» and «well rated» line up.
@@ -129,7 +129,7 @@ fecha: '2026-05-14'
 guiasRelacionadas:
 - alhambra-how-to-visit
 - alhambra-which-tour-to-choose
-fecha_actualizacion: '2026-10-25'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## What you'll see

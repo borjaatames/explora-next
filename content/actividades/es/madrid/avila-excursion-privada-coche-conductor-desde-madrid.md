@@ -8,7 +8,7 @@ slugs:
   en: avila-private-day-trip-car-driver-from-madrid
 duracion: "7 horas"
 duracionMinutos: 420
-precioDesde: 600
+precioDesde: 628
 moneda: EUR
 idiomas: []
 proveedor: bokun
@@ -40,18 +40,18 @@ informacionImportante:
   - "Calzado cómodo"
   - "El bono de la reserva en el móvil"
   aTenerEnCuenta:
-  - "El precio es por grupo, no por persona: 600 € para 2 y 600 € para 4"
+  - "El precio es por grupo, no por persona: 628 € para 2 y 628 € para 4"
   - "El conductor habla inglés; no es un guía oficial"
 accesibilidad: "Si necesitas accesibilidad especial, escríbenos antes de reservar y lo consultamos con el operador."
 politicaCancelacion: "Cancelación gratuita con reembolso íntegro si cancelas con más de 24 horas de antelación. Dentro de las 24 horas previas no hay reembolso."
 preguntasFrecuentes:
 - pregunta: "¿Cuánto cuesta?"
-  respuesta: "Es un precio por grupo: 600 € para 2 y 600 € para 4."
+  respuesta: "Es un precio por grupo: 628 € para 2 y 628 € para 4."
 - pregunta: "¿Dónde empieza?"
   respuesta: "Indica tu alojamiento al reservar y el operador te recogerá allí."
 - pregunta: "¿Puedo cancelar?"
   respuesta: "Sí, gratis hasta 24 horas antes."
-opinionEditorial: "7 horas, con coche y conductor solo para vuestro grupo y sin compartir con otros viajeros.\n\nSale desde 600 € para 2 personas. Es un producto que acabamos de incorporar y aún no tiene opiniones publicadas."
+opinionEditorial: "7 horas, con coche y conductor solo para vuestro grupo y sin compartir con otros viajeros.\n\nSale desde 628 € para 2 personas. Es un producto que acabamos de incorporar y aún no tiene opiniones publicadas."
 atraccionesRelacionadas:
 - avila
 categoria: excursionesDia
@@ -78,14 +78,14 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-12-10'
-fecha_actualizacion: '2026-12-10'
+fecha_actualizacion: '2027-01-01'
 privada: true
 precioPorGrupo: true
 preciosGrupo:
 - personas: 2
-  total: 600
+  total: 628
 - personas: 4
-  total: 600
+  total: 628
 ---
 
 ## El recorrido
@@ -115,5 +115,5 @@ El conductor habla inglés y os orienta durante el trayecto, pero no es un guía
 ## Cómo funciona
 
 - Duración: **7 horas**.
-- Precio por grupo: 600 € para 2 y 600 € para 4.
+- Precio por grupo: 628 € para 2 y 628 € para 4.
 - Cancelación: gratis hasta 24 horas antes.

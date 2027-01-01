@@ -5,7 +5,7 @@ respuestaCorta: 'Presque toutes les sorties en bateau partent du **sud-ouest de 
 categoria: gran-canaria
 slug: excursions-en-bateau-grande-canarie
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -55,7 +55,7 @@ imagen_alt: Catamaran au mouillage dans une eau turquoise au large du sud de Gra
 | [Grande Canarie : catamaran dauphins et baleines avec snorkeling](/fr/cities/gran-canaria/activities/grande-canarie-catamaran-dauphins-snorkeling) | 4,4★ (6 154) | 38 € |
 | [Grande Canarie : croisière en catamaran Afrikat avec repas et boissons](/fr/cities/gran-canaria/activities/puerto-rico-catamaran-afrikat-repas-boissons) | 4,6★ (1 116) | 77 € |
 | [Gran Canaria : croisière matinale en catamaran de luxe avec déjeuner](/fr/cities/gran-canaria/activities/gran-canaria-croisiere-catamaran-luxe-dejeuner) | 4,8★ (1 066) | 84 € |
-| [Grande Canarie : sortie en yacht partagé avec open bar, en-cas et snorkeling](/fr/cities/gran-canaria/activities/grande-canarie-yacht-partage-open-bar-snorkeling) | 4,7★ (896) | 68 € |
+| [Grande Canarie : sortie en yacht partagé avec open bar, en-cas et snorkeling](/fr/cities/gran-canaria/activities/grande-canarie-yacht-partage-open-bar-snorkeling) | 4,7★ (896) | 80 € |
 | [Grande Canarie : catamaran depuis Pasito Blanco avec open bar et snorkeling](/fr/cities/gran-canaria/activities/grande-canarie-catamaran-depuis-pasito-blanco-open-bar-et-snorkeling) | 4,8★ (317) | 60 € |
 | [Grande Canarie : 4 heures en bateau avec snorkeling et déjeuner depuis Puerto Rico](/fr/cities/gran-canaria/activities/grande-canarie-sortie-bateau-snorkeling-depuis-puerto-rico-dejeuner) | 4,5★ (227) | 75 € |
 | [Grande Canarie : sortie en catamaran avec déjeuner vers les plages sauvages](/fr/cities/gran-canaria/activities/grande-canarie-sortie-en-catamaran-avec-dejeuner-vers-les-plages-sauvages) | 4,7★ (318) | 79 € |

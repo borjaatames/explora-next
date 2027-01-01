@@ -12,7 +12,7 @@ slugs:
   pt: formentera-catamara-paragens-banho-ferry-regresso
 duracion: 10 horas
 duracionMinutos: 600
-precioDesde: 89
+precioDesde: 99
 moneda: EUR
 idiomas:
 - es
@@ -97,7 +97,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-10-31'
-fecha_actualizacion: '2026-10-31'
+fecha_actualizacion: '2027-01-01'
 imagen: /images/actividades/ibiza/catamaran/fi2-catamaran-navegando-aerea.webp
 imagenAlt: "Catamarán visto desde el aire en mar abierto"
 galeria:

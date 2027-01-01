@@ -9,7 +9,7 @@ slugs:
   fr: nord-de-lanzarote-excursion-petit-groupe
 duracion: 5 heures
 duracionMinutos: 300
-precioDesde: 64
+precioDesde: 75
 moneda: EUR
 idiomas:
 - fr
@@ -81,7 +81,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-10-31'
-fecha_actualizacion: '2026-10-31'
+fecha_actualizacion: '2027-01-01'
 imagen: /images/actividades/lanzarote/famara/flz-vista-macizo.webp
 imagenAlt: "Caleta de Famara vue depuis le sommet du massif de Famara"
 galeria:

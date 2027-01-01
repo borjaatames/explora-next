@@ -5,7 +5,7 @@ metaTitle: "Palma Cruise Port Guide: Getting to Town and What to See"
 categoria: "mallorca"
 slug: "palma-cruise-port-guide"
 fecha: "2026-06-01"
-fecha_actualizacion: "2026-10-30"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -123,7 +123,7 @@ If you'd rather not juggle timetables, the bus-and-tram tour of Valldemossa and 
 | [Guided old town walking tour](/en/cities/mallorca/activities/palma-old-town-guided-walking-tour), 4.9★ (914) | 1 hr 45 min | €39 |
 | [Walking tour with cathedral entry and ensaïmada](/en/cities/mallorca/activities/palma-walking-tour-cathedral-ensaimada), 4.8★ (237) | 2 hr 30 min | €39 |
 | [Old town food tour](/en/cities/mallorca/activities/palma-old-town-food-walking-tour), 4.6★ (663) | 3 hr | €65 |
-| [Drach Caves with concert, from Palma](/en/cities/mallorca/activities/drach-caves-concert-boat-from-palma), 4.4★ (1,489) | 5 hr, leaves 9:30 | €54 |
+| [Drach Caves with concert, from Palma](/en/cities/mallorca/activities/drach-caves-concert-boat-from-palma), 4.4★ (1,489) | 5 hr, leaves 9:30 | €57 |
 | [Valldemossa, Sóller and Port de Sóller by bus and tram](/en/cities/mallorca/activities/valldemossa-soller-port-soller-bus-tram-tour), 4.7★ (829) | 6 hr | €49 |
 
 The Drach Caves trip leaves central Palma at 9:30 and is back in the early afternoon, so it only works if you disembark early and sail in the evening.

@@ -14,7 +14,7 @@ idiomas: []
 proveedor: bokun
 urlReserva: ''
 cancelacionGratuita: true
-horasCancelacion: 24
+horasCancelacion: 72
 minimoPersonas: 2
 highlights:
 - 4 tapas and 4 drinks per person across 4 Triana bars
@@ -44,7 +44,7 @@ informacionImportante:
   - Let the operator know when booking whether you'd like the 13:00 or 19:30 slot
   - Children must be accompanied by an adult
 accesibilidad: The operator states it is wheelchair and pushchair accessible.
-politicaCancelacion: Free cancellation with a full refund up to 24 hours before. No refund within 24 hours of the start.
+politicaCancelacion: Free cancellation with a full refund up to 72 hours before. No refund within 72 hours of the start.
 preguntasFrecuentes:
 - pregunta: How much is it for two?
   respuesta: From €211 per person, €422 in total for two. For 4 people it's €392 in total, about €98 each.
@@ -53,7 +53,7 @@ preguntasFrecuentes:
 - pregunta: Where does it go?
   respuesta: 'Around Triana: Triana Bridge, Calle Betis, Bar Santa Ana, Triana Market, the old Inquisition alley and Las Golondrinas tavern, where it ends.'
 - pregunta: Can I cancel?
-  respuesta: Yes, free of charge up to 24 hours before, with a full refund.
+  respuesta: Yes, free of charge up to 72 hours before, with a full refund.
 opinionEditorial: 'Triana is Seville''s best neighbourhood for tapas away from the crowds, and this tour goes to taverns that still feel local: Santa Ana, the market and Las Golondrinas, something of an institution. The guide explains where each dish comes from and why Andalusian food is far more than paella and sangria.
 
 
@@ -88,7 +88,7 @@ galeria:
 - src: /images/actividades/sevilla/triana/puente-triana-atardecer.webp
   alt: 'The Triana bridge at sunset'
 bokunProductId: 933456
-fecha_actualizacion: '2026-10-24'
+fecha_actualizacion: '2027-01-01'
 privada: true
 ---
 

@@ -75,7 +75,7 @@ opciones:
 | [Private guided horse carriage](/en/cities/sevilla/activities/seville-private-horse-carriage-ride-guide) | 1 h 30 min | €149 (€298) | €74.50 (€298) | €99.33 (2 carriages, €596) |
 | Street horse carriage | Varies | Council-regulated fare: ask first | — | — |
 | [Walking tour, max. 10](/en/cities/sevilla/activities/seville-small-group-city-highlights-walking-tour) | 2 h | €25 | €25 | €25 |
-| [Group bike tour](/en/cities/sevilla/activities/seville-bike-tour-group) (in English) | 3 h | €28 | €28 | €28 |
+| [Group bike tour](/en/cities/sevilla/activities/seville-bike-tour-group) (in English) | 3 h | €35 | €35 | €35 |
 
 "From" prices on our tour pages as of 1 November 2026; for the tuk tuks we use the per-group-size price bands shown on the page. Tuk tuks and carriages take a maximum of 4 passengers per vehicle.
 

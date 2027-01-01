@@ -5,7 +5,7 @@ respuestaCorta: 'Cádiz''s old town is walked in a day: the **Cathedral and Cloc
 categoria: "cadiz"
 slug: "cadiz-in-one-day"
 fecha: "2026-09-13"
-fecha_actualizacion: "2026-10-07"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -44,7 +44,7 @@ actividades:
 | Activity | Rating | From |
 | --- | --- | --- |
 | [Guided walking tour of the old town](/en/cities/cadiz/activities/cadiz-guided-walking-tour) | 4.7★ (225) | €20 |
-| [Sunset catamaran cruise with cava](/en/cities/cadiz/activities/cadiz-sunset-catamaran-cruise) | 4.6★ (856) | €24.5 |
+| [Sunset catamaran cruise with cava](/en/cities/cadiz/activities/cadiz-sunset-catamaran-cruise) | 4.6★ (856) | €27 |
 | [Bay of Cádiz catamaran tour](/en/cities/cadiz/activities/cadiz-bay-catamaran-tour) | 4.5★ (453) | €19 |
 | [Jerez: Bodegas Fundador tour with sherry and brandy tasting](/en/cities/jerez-de-la-frontera/activities/bodegas-fundador-jerez-tasting-tour) | 4.8★ (959) | €18 |
 | [Jerez: Yeguada de la Cartuja stud tour and show](/en/cities/jerez-de-la-frontera/activities/yeguada-de-la-cartuja-jerez-tour) | 4.8★ (1,097) | €19.5 |

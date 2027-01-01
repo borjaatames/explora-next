@@ -75,7 +75,7 @@ opciones:
 | [Calèche privée avec guide](/en/cities/sevilla/activities/seville-private-horse-carriage-ride-guide) | 1 h 30 | 149 € (298 €) | 74,50 € (298 €) | 99,33 € (2 calèches, 596 €) |
 | Calèche de station | Variable | Tarif municipal : demandez avant | — | — |
 | [Visite à pied, groupe de 10 max.](/en/cities/sevilla/activities/seville-small-group-city-highlights-walking-tour) | 2 h | 25 € | 25 € | 25 € |
-| [Tour à vélo en groupe](/en/cities/sevilla/activities/seville-bike-tour-group) (en anglais) | 3 h | 28 € | 28 € | 28 € |
+| [Tour à vélo en groupe](/en/cities/sevilla/activities/seville-bike-tour-group) (en anglais) | 3 h | 35 € | 35 € | 35 € |
 
 Prix « à partir de » de nos fiches au 1er novembre 2026 ; pour les tuk-tuks, nous utilisons les tranches par nombre de personnes publiées sur la fiche. Tuk-tuk et calèche accueillent au maximum 4 passagers par véhicule.
 

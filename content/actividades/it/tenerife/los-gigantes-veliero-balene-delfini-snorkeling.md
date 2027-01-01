@@ -12,7 +12,7 @@ slugs:
   pt: veleiro-los-gigantes-baleias-golfinhos-snorkel
 duracion: 3 ore
 duracionMinutos: 180
-precioDesde: 75
+precioDesde: 80
 moneda: EUR
 idiomas:
 - es
@@ -111,7 +111,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-11-05'
-fecha_actualizacion: '2026-11-05'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## Cosa vedrai

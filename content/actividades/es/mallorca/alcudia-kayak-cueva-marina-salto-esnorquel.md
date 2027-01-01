@@ -10,7 +10,7 @@ slugs:
   fr: alcudia-kayak-grotte-marine-saut-falaise-snorkeling
 duracion: 3 horas
 duracionMinutos: 180
-precioDesde: 70
+precioDesde: 74
 moneda: EUR
 idiomas:
 - es
@@ -90,7 +90,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-10-31'
-fecha_actualizacion: '2026-10-31'
+fecha_actualizacion: '2027-01-01'
 imagen: /images/actividades/mallorca/fma-kayak-alcudia/kayaks-amarillos-acantilado.webp
 imagenAlt: "Kayaks amarillos en el mar junto a una costa de rocas"
 galeria:

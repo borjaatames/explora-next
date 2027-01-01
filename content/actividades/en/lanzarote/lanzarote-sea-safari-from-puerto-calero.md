@@ -2,14 +2,14 @@
 titulo: 'Lanzarote: Sea Safari from Puerto Calero'
 slug: lanzarote-sea-safari-from-puerto-calero
 ciudad: lanzarote
-descripcion: A 3-hour sea safari from Puerto Calero on an 8.6-metre motor trimaran for up to 15 people, along Lanzarote's volcanic cliffs, looking for whales and dolphins with a marine biologist on board and a hydrophone to listen to the cetaceans. Rated 4.2/5 from 352 reviews. From €60.
+descripcion: A 3-hour sea safari from Puerto Calero on an 8.6-metre motor trimaran for up to 15 people, along Lanzarote's volcanic cliffs, looking for whales and dolphins with a marine biologist on board and a hydrophone to listen to the cetaceans. Rated 4.2/5 from 352 reviews. From €67.
 slugs:
   es: lanzarote-safari-maritimo-desde-puerto-calero
   en: lanzarote-sea-safari-from-puerto-calero
   de: lanzarote-meeressafari-ab-puerto-calero
 duracion: 3 hours
 duracionMinutos: 180
-precioDesde: 60
+precioDesde: 67
 moneda: EUR
 idiomas:
 - es
@@ -81,4 +81,5 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-11-22'
+fecha_actualizacion: '2027-01-01'
 ---

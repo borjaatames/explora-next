@@ -2,7 +2,7 @@
 titulo: 'Costa Adeje : billet pour le parc aquatique Aqualand avec spectacle de dauphins'
 slug: costa-adeje-billet-pour-le-parc-aquatique-aqualand-avec-spectacle-de-dauphins
 ciudad: tenerife
-descripcion: Entrée à l'Aqualand Costa Adeje avec toutes les attractions aquatiques pour tous les âges, le spectacle de dauphins et le parking. 4,3/5 sur 1.135 avis. Dès 37 €.
+descripcion: Entrée à l'Aqualand Costa Adeje avec toutes les attractions aquatiques pour tous les âges, le spectacle de dauphins et le parking. 4,3/5 sur 1.135 avis. Dès 39 €.
 slugs:
   es: costa-adeje-entrada-a-aqualand-con-espectaculo-de-delfines
   en: costa-adeje-aqualand-water-park-ticket-with-dolphin-show
@@ -12,7 +12,7 @@ slugs:
   pt: costa-adeje-bilhete-do-aqualand-com-espetaculo-de-golfinhos
 duracion: 7 heures
 duracionMinutos: 420
-precioDesde: 37
+precioDesde: 39
 moneda: EUR
 proveedor: getyourguide
 urlReserva: https://www.getyourguide.com/es-es/activity-t259152/?partner_id=C71NOAW
@@ -80,4 +80,5 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-11-22'
+fecha_actualizacion: '2027-01-01'
 ---

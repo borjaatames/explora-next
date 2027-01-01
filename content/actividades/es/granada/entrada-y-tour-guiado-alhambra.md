@@ -8,7 +8,7 @@ slugs:
   en: alhambra-entry-and-guided-tour
 duracion: 3 horas
 duracionMinutos: 180
-precioDesde: 50
+precioDesde: 55
 moneda: EUR
 idiomas:
 - es
@@ -60,7 +60,7 @@ preguntasFrecuentes:
 - pregunta: ¿Por qué es la más barata?
   respuesta: Por el formato. Es una entrada con tour guiado en grupo, sin extras de recogida ni servicios añadidos, de un operador con mucho volumen (más de 3.500 reseñas). El contenido —Palacios Nazaríes, Alcazaba y Generalife— es el mismo que en visitas más caras; lo que no incluye son los plus de grupo reducido o privado.
 - pregunta: ¿La calidad-precio es buena de verdad?
-  respuesta: 'Es su punto fuerte: en las reseñas, la valoración de relación calidad-precio es de las más altas de nuestra selección, y la del guía aún más. Por 50 € es difícil pedir más en una visita guiada a la Alhambra. La etiqueta «Mejor valorados» de GetYourGuide va en la misma línea.'
+  respuesta: 'Es su punto fuerte: en las reseñas, la valoración de relación calidad-precio es de las más altas de nuestra selección, y la del guía aún más. Por 55 € es difícil pedir más en una visita guiada a la Alhambra. La etiqueta «Mejor valorados» de GetYourGuide va en la misma línea.'
 - pregunta: ¿Qué significa la ventana de cancelación de 2 días?
   respuesta: Que para cancelar y recibir el reembolso del 60 % tienes que hacerlo con 48 horas de antelación, no con 24 como en otras visitas de esta página. Si necesitas margen para decidir hasta el último día, tenlo en cuenta; a cambio, el porcentaje de reembolso aquí es algo mayor.
 - pregunta: ¿Es accesible para sillas de ruedas?
@@ -74,7 +74,7 @@ variantes:
 - alhambra-grupo-reducido
 - alhambra-tour-guiado-con-entradas
 avisoReserva: Las entradas de la Alhambra se agotan con semanas de antelación
-opinionEditorial: 'Es la opción más económica de nuestra selección, y no porque recorte en lo importante: te lleva a las tres zonas que de verdad importan —Palacios Nazaríes, Alcazaba y Generalife— con guía oficial, por 50 €. Lo que no tiene son los extras: ni grupo reducido, ni recogida, ni servicios añadidos. Si tu prioridad es ver la Alhambra bien explicada al mejor precio, esta es la apuesta.
+opinionEditorial: 'Es la opción más económica de nuestra selección, y no porque recorte en lo importante: te lleva a las tres zonas que de verdad importan —Palacios Nazaríes, Alcazaba y Generalife— con guía oficial, por 55 €. Lo que no tiene son los extras: ni grupo reducido, ni recogida, ni servicios añadidos. Si tu prioridad es ver la Alhambra bien explicada al mejor precio, esta es la apuesta.
 
 
   Y los números la respaldan: más de 3.500 reseñas, etiqueta de «Mejor valorados» y —lo más relevante— una de las mejores notas de nuestra selección en relación calidad-precio. Es de los pocos casos en que «lo barato» y «lo bien valorado» coinciden.
@@ -129,7 +129,7 @@ fecha: '2026-05-14'
 guiasRelacionadas:
 - alhambra-como-visitar
 - alhambra-que-tour-elegir
-fecha_actualizacion: '2026-10-25'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## Qué vas a ver

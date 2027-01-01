@@ -25,7 +25,6 @@ highlights:
 - Cerfs, faisans et paons en liberté
 - Volière et projets de conservation
 - Musée de l'Huile et musée du Vermouth avec dégustation
-- Programme spécial pour l'Année Gaudí 2026
 incluye:
 - Entrée au Parc Samà
 - Visite et dégustation de produits locaux au musée de l'Huile (Mas del Miu) et au musée du Vermouth (Yzaguirre)
@@ -49,7 +48,7 @@ informacionImportante:
   aTenerEnCuenta:
   - Le billet est valable une journée et la visite est libre
   - Le parc se trouve en périphérie de Cambrils, sur la route de Vinyols
-  - En 2026, des activités spéciales sont prévues pour l'Année Gaudí, dont la réouverture du belvédère de la Torre Angulo
+  - Le belvédère de la Torre Angulo a rouvert en 2026, à l'occasion de l'Année Gaudí
   - Visite libre, sans guide ni audioguide en français
 accesibilidad: Accessible en fauteuil roulant selon le prestataire.
 politicaCancelacion: Annulation gratuite jusqu'à 24 heures avant, avec remboursement intégral.
@@ -57,7 +56,7 @@ preguntasFrecuentes:
 - pregunta: Est-ce une visite guidée ?
   respuesta: Non, vous visitez par vous-même avec le billet ; le parc dispose de belvédères et d'arrêts balisés.
 - pregunta: Quel est le lien avec Gaudí ?
-  respuesta: Pour l'Année Gaudí 2026, le parc propose un parcours thématique, des miroirs dans les grottes pour en révéler les formes et la réouverture du belvédère de la Torre Angulo.
+  respuesta: Pour l'Année Gaudí 2026, le parc a proposé un parcours thématique, des miroirs dans les grottes pour en révéler les formes et la réouverture du belvédère de la Torre Angulo.
 - pregunta: Les musées sont-ils inclus ?
   respuesta: Oui, le billet comprend une visite avec dégustation au musée de l'Huile et au musée du Vermouth.
 - pregunta: Est-ce bien avec des enfants ?
@@ -77,7 +76,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-11-05'
-fecha_actualizacion: '2026-11-05'
+fecha_actualizacion: '2027-01-01'
 imagen: /images/actividades/tarragona/parc-sama/fta-lago-puente-palmeras-parc-sama.webp
 imagenAlt: "Lac avec un pont en bois et des palmiers au Parc Samà"
 galeria:

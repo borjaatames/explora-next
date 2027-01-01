@@ -4,7 +4,7 @@ descripcion: "Pintxos in Bilbao: where to bar-hop (Plaza Nueva, Old Town, Ensanc
 categoria: "bilbao"
 slug: "bilbao-pintxos"
 fecha: "2026-06-11"
-fecha_actualizacion: "2026-10-02"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -37,7 +37,7 @@ actividades:
 
 | Activity | Rating | From |
 | --- | --- | --- |
-| [Pintxos food tour with wine](/en/cities/bilbao/activities/bilbao-pintxos-food-tour-wine) | 4.9★ (1,041) | €95 |
+| [Pintxos food tour with wine](/en/cities/bilbao/activities/bilbao-pintxos-food-tour-wine) | 4.9★ (1,041) | €110 |
 | [Pintxos cooking class](/en/cities/bilbao/activities/bilbao-pintxos-cooking-class) | 4.8★ (70) | €80 |
 
 **Which one?** The food tour (3 hours) takes you through authentic bars in several neighbourhoods with a local guide, and includes 9 pintxos (a full meal) and 5 drinks, among them local wine. It's the easy choice for a first night if you don't want to work out which bar does what. The cooking class (2.5 hours, in English) is hands-on: you make 4 Basque pintxos with a chef and eat them with 3 drinks, an Idiazabal cheese board and dessert. Both have free cancellation up to 24 hours before.

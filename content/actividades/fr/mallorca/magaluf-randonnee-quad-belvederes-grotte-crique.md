@@ -10,7 +10,7 @@ slugs:
   fr: magaluf-randonnee-quad-belvederes-grotte-crique
 duracion: 2 h 30 min
 duracionMinutos: 150
-precioDesde: 49
+precioDesde: 56
 moneda: EUR
 idiomas:
 - fr
@@ -83,7 +83,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-10-31'
-fecha_actualizacion: '2026-10-31'
+fecha_actualizacion: '2027-01-01'
 imagen: /images/actividades/mallorca/fma-quad-magaluf/quad-azul-costa.webp
 imagenAlt: 'Quad garé sur des rochers au bord de la mer'
 galeria:

@@ -8,7 +8,7 @@ slugs:
   en: guadalest-altea-algar-falls-day-trip
 duracion: 11 hours
 duracionMinutos: 660
-precioDesde: 30
+precioDesde: 39
 moneda: EUR
 idiomas:
 - en
@@ -115,7 +115,7 @@ atraccionesRelacionadas:
 publicada: true
 destacada: false
 fecha: '2026-10-07'
-fecha_actualizacion: '2026-10-07'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## What you will see

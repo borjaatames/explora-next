@@ -12,7 +12,7 @@ slugs:
   de: portaventura-ferrari-land-tickets
 duracion: 1–3 Tage
 duracionMinutos: 480
-precioDesde: 39
+precioDesde: 46
 moneda: EUR
 idiomas:
 - es
@@ -103,7 +103,7 @@ atraccionesRelacionadas:
 publicada: true
 destacada: false
 fecha: '2026-11-04'
-fecha_actualizacion: '2026-11-04'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## Was Sie sehen

@@ -1,11 +1,11 @@
 ---
 titulo: 'Excursiones en barco en Tenerife: catamarán, velero o yate, cuál elegir'
 descripcion: 'Guía de excursiones en barco en Tenerife: tipos de barco, desde qué puerto salir, cuánto duran y cuestan, y qué incluye cada opción para acertar.'
-respuestaCorta: 'Las excursiones en barco salen del **sur de Tenerife**: **Puerto Colón** (Costa Adeje), **Los Cristianos** y **Los Gigantes**. Las de 1,5-2 horas para ver cetáceos cuestan desde **28-35 €**; las de 3-4 horas en **catamarán o velero** con comida y baño, entre **60 y 80 €**. Para mar tranquilo, elige la salida de la mañana.'
+respuestaCorta: 'Las excursiones en barco salen del **sur de Tenerife**: **Puerto Colón** (Costa Adeje), **Los Cristianos** y **Los Gigantes**. Las de 1,5-2 horas para ver cetáceos cuestan desde **30-35 €**; las de 3-4 horas en **catamarán o velero** con comida y baño, entre **60 y 80 €**. Para mar tranquilo, elige la salida de la mañana.'
 categoria: tenerife
 slug: excursiones-en-barco-tenerife
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -37,7 +37,7 @@ faq:
 - pregunta: ¿Desde dónde salen los barcos en Tenerife?
   respuesta: 'Casi todos salen del sur y el suroeste: Puerto Colón (Costa Adeje), Los Cristianos y Los Gigantes. Algunos barcos pequeños salen de Las Galletas.'
 - pregunta: ¿Cuánto cuesta una excursión en barco en Tenerife?
-  respuesta: Las salidas cortas de 1,5-2 horas cuestan desde 28-35 € por persona. Las de 3-4 horas con comida, bebida y parada de baño, entre 60 y 80 €. Un barco privado ronda los 450 € por grupo.
+  respuesta: Las salidas cortas de 1,5-2 horas cuestan desde 30-35 € por persona. Las de 3-4 horas con comida, bebida y parada de baño, entre 60 y 80 €. Un barco privado ronda los 450 € por grupo.
 - pregunta: ¿Qué barco es mejor si me mareo?
   respuesta: Un catamarán o un yate grande y estable, y la salida de primera hora, cuando el mar suele estar más tranquilo. Siéntate en el centro y mira al horizonte.
 - pregunta: ¿Se ven ballenas en todas las excursiones?
@@ -55,8 +55,8 @@ imagen_alt: Goleta con pasajeros navegando frente a la costa sur de Tenerife
 | [Los Cristianos: avistamiento de ballenas y delfines en yate ecológico](/ciudades/tenerife/actividades/avistamiento-ballenas-delfines-yate-ecologico) | 4,7★ (19.490) | 30 € |
 | [Tenerife: tour de avistamiento de ballenas en catamarán](/ciudades/tenerife/actividades/catamaran-avistamiento-ballenas-costa-adeje) | 4,7★ (4.314) | 35 € |
 | [Tenerife: catamarán largo con avistamiento de ballenas y buffet](/ciudades/tenerife/actividades/catamaran-ballenas-buffet-tenerife) | 4,8★ (2.242) | 63 € |
-| [Tenerife: velero en Los Gigantes para ver ballenas y delfines](/ciudades/tenerife/actividades/velero-los-gigantes-ballenas-delfines-esnorquel) | 4,9★ (2.306) | 75 € |
-| [Los Gigantes: ballenas y delfines en lancha y baño en Masca](/ciudades/tenerife/actividades/ballenas-delfines-los-gigantes-bano-masca) | 4,7★ (3.984) | 28 € |
+| [Tenerife: velero en Los Gigantes para ver ballenas y delfines](/ciudades/tenerife/actividades/velero-los-gigantes-ballenas-delfines-esnorquel) | 4,9★ (2.306) | 80 € |
+| [Los Gigantes: ballenas y delfines en lancha y baño en Masca](/ciudades/tenerife/actividades/ballenas-delfines-los-gigantes-bano-masca) | 4,7★ (3.984) | 30 € |
 | [Los Gigantes: avistamiento de ballenas y delfines en barco pirata](/ciudades/tenerife/actividades/los-gigantes-avistamiento-de-ballenas-y-delfines-en-barco-pirata) | 4,6★ (2.593) | 35 € |
 | [Tenerife: crucero de ballenas y delfines con ventanas submarinas, almuerzo y baño](/ciudades/tenerife/actividades/tenerife-crucero-de-ballenas-y-delfines-con-ventanas-submarinas-almuerzo-y-bano) | 4,5★ (1.830) | 50 € |
 | [Tenerife: avistamiento de ballenas y delfines en velero con bebidas y aperitivos](/ciudades/tenerife/actividades/tenerife-avistamiento-de-ballenas-y-delfines-en-velero-con-bebidas-y-aperitivos) | 4,5★ (3.128) | 65 € |

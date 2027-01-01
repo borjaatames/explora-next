@@ -2,7 +2,7 @@
 titulo: 'Abades: Guided Snorkelling Tour with Photos'
 slug: abades-guided-snorkelling-tour-with-photos
 ciudad: tenerife
-descripcion: Guided snorkel off Playa Abades, on Tenerife's east coast, among colourful fish and reef, with a chance of turtles, rays and octopus, wetsuit included and free high-quality photos and videos. Rated 4.8/5 from 450 reviews. From €30.
+descripcion: Guided snorkel off Playa Abades, on Tenerife's east coast, among colourful fish and reef, with a chance of turtles, rays and octopus, wetsuit included and free high-quality photos and videos. Rated 4.8/5 from 450 reviews. From €33.
 slugs:
   es: abades-esnorquel-guiado-con-fotos
   en: abades-guided-snorkelling-tour-with-photos
@@ -12,7 +12,7 @@ slugs:
   pt: abades-snorkel-guiado-com-fotos
 duracion: 1 h 30 min
 duracionMinutos: 90
-precioDesde: 30
+precioDesde: 33
 moneda: EUR
 proveedor: getyourguide
 urlReserva: https://www.getyourguide.com/es-es/activity-t433674/?partner_id=C71NOAW
@@ -90,4 +90,5 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-11-22'
+fecha_actualizacion: '2027-01-01'
 ---

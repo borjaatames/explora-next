@@ -5,7 +5,7 @@ respuestaCorta: Para hacer **esnórquel**, lo más fácil es **Las Canteras** (L
 categoria: gran-canaria
 slug: esnorquel-y-buceo-en-gran-canaria
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -58,7 +58,7 @@ imagen_alt: Buceador junto a un banco de peces en aguas de Gran Canaria
 | [Gran Canaria: programa de iniciación Discover Scuba Diving](/ciudades/gran-canaria/actividades/gran-canaria-programa-de-iniciacion-discover-scuba-diving) | 4,5★ (107) | 99 € |
 | [Gran Canaria: aprende a bucear con un experto en una playa resguardada](/ciudades/gran-canaria/actividades/gran-canaria-aprende-a-bucear-con-un-experto-en-una-playa-resguardada) | 4,5★ (133) | 85 € |
 | [Gran Canaria: excursión en barco con esnórquel por la costa oeste](/ciudades/gran-canaria/actividades/gran-canaria-excursion-en-barco-con-esnorquel-por-la-costa-oeste) | 4,6★ (69) | 69 € |
-| [Gran Canaria: excursión en yate compartido con barra libre, comida y esnórquel](/ciudades/gran-canaria/actividades/yate-compartido-gran-canaria-comida-esnorquel) | 4,7★ (896) | 68 € |
+| [Gran Canaria: excursión en yate compartido con barra libre, comida y esnórquel](/ciudades/gran-canaria/actividades/yate-compartido-gran-canaria-comida-esnorquel) | 4,7★ (896) | 80 € |
 | [Puerto Rico, Gran Canaria: paseo en barco con tapas y esnórquel](/ciudades/gran-canaria/actividades/puerto-rico-gran-canaria-paseo-en-barco-con-tapas-y-esnorquel) | 4,5★ (704) | 48 € |
 
 La clave: si quieres **ver peces sin complicarte**, haz esnórquel guiado en Las Canteras o en una salida en barco. Si te apetece **probar el buceo**, un bautismo de 3 horas es la forma más segura de empezar.

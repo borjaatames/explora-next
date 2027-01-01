@@ -18,7 +18,7 @@ idiomas:
 proveedor: bokun
 urlReserva: ''
 cancelacionGratuita: true
-horasCancelacion: 24
+horasCancelacion: 72
 minimoPersonas: 2
 highlights:
 - Visita guiada privada, solo para tu grupo
@@ -48,7 +48,7 @@ informacionImportante:
   - El traslado hasta la bodega no está incluido
   - Los menores deben ir acompañados de un adulto
 accesibilidad: El operador no indica que sea accesible en silla de ruedas.
-politicaCancelacion: Cancelación gratuita con reembolso íntegro si cancelas con 24 horas de antelación. Dentro de las 24 horas previas no hay reembolso.
+politicaCancelacion: Cancelación gratuita con reembolso íntegro si cancelas con 72 horas de antelación. Dentro de las 72 horas previas no hay reembolso.
 preguntasFrecuentes:
 - pregunta: ¿Qué bodega es?
   respuesta: La bodega Real Tesoro, una de las mayores de Jerez de la Frontera.
@@ -92,7 +92,7 @@ galeria:
 - src: /images/actividades/jerez-de-la-frontera/centro/flamenco-publico-hero.webp
   alt: 'Público disfrutando de un espectáculo flamenco en Jerez'
 bokunProductId: 83913
-fecha_actualizacion: '2026-10-24'
+fecha_actualizacion: '2027-01-01'
 privada: true
 ---
 

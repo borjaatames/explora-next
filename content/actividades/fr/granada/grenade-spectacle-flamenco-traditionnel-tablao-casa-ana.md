@@ -12,7 +12,7 @@ slugs:
   pt: espetaculo-flamenco-tradicional-tablao-casa-ana-granada
 duracion: 1 heure
 duracionMinutos: 60
-precioDesde: 18
+precioDesde: 20
 moneda: EUR
 idiomas:
 - es
@@ -76,7 +76,7 @@ opinionEditorial: 'Parmi les tablaos du centre historique de Grenade, c''est le 
   Si on le compare à La Alboreá (5 480 avis contre 435 pour Casa Ana), La Alboreá est plus éprouvée en volume. Mais les deux partagent un format similaire et la vraie différence tient à la taille de la salle : Casa Ana est plus petit et plus intimiste, La Alboreá plus grand avec davantage de formules.
 
 
-  À 18 €, c''est l''option la plus économique du centre et la seule entièrement accessible avec le Teatro Flamenco (qui atteint 20 € en formule PROMO sans boisson). Pour qui cherche un tablao traditionnel sans complications, sans options de menu ni catégories de billets, c''est le choix direct. Le bémol : le spectacle est uniquement en espagnol et les enfants de moins de 6 ans ne peuvent pas entrer.
+  À 20 €, c''est l''option la plus économique du centre et la seule entièrement accessible avec le Teatro Flamenco (qui atteint 20 € en formule PROMO sans boisson). Pour qui cherche un tablao traditionnel sans complications, sans options de menu ni catégories de billets, c''est le choix direct. Le bémol : le spectacle est uniquement en espagnol et les enfants de moins de 6 ans ne peuvent pas entrer.
 
   '
 atraccionesRelacionadas:
@@ -113,7 +113,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-05-16'
-fecha_actualizacion: '2026-05-16'
+fecha_actualizacion: '2027-01-01'
 ---
 
 Un tablao intimiste dans le centre historique de Grenade. Rideau de scène, éclairage dynamique et jauge réduite. Accessible en fauteuil roulant, c'est le plus confortable et le plus intimiste du centre avec le Teatro Flamenco.

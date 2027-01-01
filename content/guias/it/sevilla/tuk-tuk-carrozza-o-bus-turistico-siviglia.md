@@ -75,7 +75,7 @@ opciones:
 | [Carrozza a cavalli privata con guida](/en/cities/sevilla/activities/seville-private-horse-carriage-ride-guide) | 1 h 30 min | 149 € (298 €) | 74,50 € (298 €) | 99,33 € (2 carrozze, 596 €) |
 | Carrozza a cavalli in sosta per strada | Variabile | Tariffa comunale: chiedi prima | — | — |
 | [Tour a piedi, gruppo di max 10](/en/cities/sevilla/activities/seville-small-group-city-highlights-walking-tour) | 2 h | 25 € | 25 € | 25 € |
-| [Tour in bici di gruppo](/en/cities/sevilla/activities/seville-bike-tour-group) (in inglese) | 3 h | 28 € | 28 € | 28 € |
+| [Tour in bici di gruppo](/en/cities/sevilla/activities/seville-bike-tour-group) (in inglese) | 3 h | 35 € | 35 € | 35 € |
 
 Prezzi «da» delle nostre schede al 1° novembre 2026; per i tuk tuk usiamo le fasce per numero di persone pubblicate nella scheda. Tuk tuk e carrozza portano al massimo 4 passeggeri per veicolo.
 

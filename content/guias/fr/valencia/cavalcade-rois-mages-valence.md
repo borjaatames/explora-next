@@ -50,7 +50,7 @@ Le soir du 5 janvier, les Rois mages traversent le centre de Valence entre chars
 | Activité | Durée | Prix à partir de |
 | --- | --- | --- |
 | [Valence en famille : visite privée avec churros et musée des Sciences](/en/cities/valencia/activities/valencia-private-family-tour-churros-science-museum) | 3 h | 90 € par personne |
-| [Tuk-tuk privé dans Valence](/en/cities/valencia/activities/valencia-private-tuk-tuk-tour-1-hour), 4,80★ (117) | 1 h | 30 € par personne |
+| [Tuk-tuk privé dans Valence](/en/cities/valencia/activities/valencia-private-tuk-tuk-tour-1-hour), 4,80★ (117) | 1 h | 23 € par personne |
 | [Atelier paella avec tapas et boissons](/en/cities/valencia/activities/valencia-evening-paella-workshop-tapas-drinks), 4,90★ (434) | 3 h | 65 € |
 
 **Attention au 5 janvier :** l'après-midi, le centre est fermé à la circulation ; gardez donc le tuk-tuk pour le matin ou un autre jour.

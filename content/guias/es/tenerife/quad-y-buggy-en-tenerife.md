@@ -1,11 +1,11 @@
 ---
 titulo: 'Quad y buggy en Tenerife: rutas al Teide, precios y requisitos'
 descripcion: 'Excursiones en quad y buggy por Tenerife: rutas al Teide, de día o al atardecer, diferencias entre quad y buggy, precios, carné y edad mínima.'
-respuestaCorta: 'Las rutas en **quad y buggy** suben desde el sur (Chío, Arona, La Escalona) o el norte (Puerto de la Cruz) hacia el **Parque Nacional del Teide**, siempre por **carretera**: dentro del parque está prohibido salirse del asfalto. Duran **3-4 horas** y cuestan desde **55-60 €** por persona en quad o **unos 150-200 € por buggy** de dos plazas. El conductor necesita **carné de conducir**.'
+respuestaCorta: 'Las rutas en **quad y buggy** suben desde el sur (Chío, Arona, La Escalona) o el norte (Puerto de la Cruz) hacia el **Parque Nacional del Teide**, siempre por **carretera**: dentro del parque está prohibido salirse del asfalto. Duran **3-4 horas** y cuestan desde **55-60 €** por persona en quad o **unos 140-200 € por buggy** de dos plazas. El conductor necesita **carné de conducir**.'
 categoria: tenerife
 slug: quad-y-buggy-en-tenerife
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -55,7 +55,7 @@ imagen_alt: Buggy en una carretera volcánica del Teide
 | [Tenerife: safari en quad de 4 horas al Teide con recogida](/ciudades/tenerife/actividades/tenerife-safari-en-quad-de-4-horas-al-teide-con-recogida) | 4,8★ (1.710) | 104 € |
 | [Teide en quad desde Chío: de día o al atardecer](/ciudades/tenerife/actividades/quad-teide-desde-chio) | 4,7★ (1.640) | 55 € |
 | [Tenerife: excursión guiada en buggy por el Parque Nacional del Teide](/ciudades/tenerife/actividades/tenerife-excursion-guiada-en-buggy-por-el-parque-nacional-del-teide) | 4,6★ (853) | 210 € por grupo |
-| [Tenerife: buggy por el Teide por la mañana o al atardecer](/ciudades/tenerife/actividades/tenerife-buggy-por-el-teide-por-la-manana-o-al-atardecer) | 4,8★ (549) | 200 € por grupo |
+| [Tenerife: buggy por el Teide por la mañana o al atardecer](/ciudades/tenerife/actividades/tenerife-buggy-por-el-teide-por-la-manana-o-al-atardecer) | 4,8★ (549) | 140 € por grupo |
 | [Tenerife: ruta en buggy por el Parque Nacional del Teide, de día o al atardecer](/ciudades/tenerife/actividades/tenerife-ruta-en-buggy-por-el-parque-nacional-del-teide-de-dia-o-al-atardecer) | 4,9★ (170) | 159 € por grupo |
 | [Tenerife: quad al Teide por la mañana o al atardecer desde La Escalona](/ciudades/tenerife/actividades/tenerife-quad-al-teide-por-la-manana-o-al-atardecer-desde-la-escalona) | 4,8★ (359) | 64 € |
 | [Teide en quad desde Arona: de día o al atardecer](/ciudades/tenerife/actividades/quad-teide-desde-arona) | 4,4★ (813) | 60 € |

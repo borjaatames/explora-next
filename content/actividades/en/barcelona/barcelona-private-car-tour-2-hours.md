@@ -1,6 +1,6 @@
 ---
 titulo: "Barcelona in 2 Hours: Private Car Tour with Driver"
-metaDescription: "The best of Barcelona in 2 hours by private car with driver: Sagrada Família, Passeig de Gràcia and Montjuïc, with hotel pickup. From €236 per group."
+metaDescription: "The best of Barcelona in 2 hours by private car with driver: Sagrada Família, Passeig de Gràcia and Montjuïc, with hotel pickup. From €254 per group."
 slug: barcelona-private-car-tour-2-hours
 ciudad: barcelona
 descripcion: "Private car tour of Barcelona with a driver. 2 hours, with an English-speaking driver and pickup at your accommodation."
@@ -9,7 +9,7 @@ slugs:
   en: barcelona-private-car-tour-2-hours
 duracion: "2 hours"
 duracionMinutos: 120
-precioDesde: 236
+precioDesde: 254
 moneda: EUR
 idiomas: []
 proveedor: bokun
@@ -46,18 +46,18 @@ informacionImportante:
   - "Comfortable shoes"
   - "Your booking voucher on your phone"
   aTenerEnCuenta:
-  - "The price is per group, not per person: €236 for 2 and €236 for 4"
+  - "The price is per group, not per person: €254 for 2 and €256 for 4"
   - "The driver speaks English; not an official guide"
 accesibilidad: "If you need special accessibility, write to us before booking and we will check with the operator."
 politicaCancelacion: "Free cancellation with a full refund if you cancel more than 24 hours in advance. No refund within 24 hours of the start."
 preguntasFrecuentes:
 - pregunta: "How much does it cost?"
-  respuesta: "It is a price per group: €236 for 2 and €236 for 4."
+  respuesta: "It is a price per group: €254 for 2 and €256 for 4."
 - pregunta: "Where does it start?"
   respuesta: "Give your accommodation when booking and the operator will pick you up there."
 - pregunta: "Can I cancel?"
   respuesta: "Yes, free of charge up to 24 hours before."
-opinionEditorial: "2 hours, with a car and driver just for your group and without sharing with other travellers.\n\nFrom €236 for 2 people. It is a product we have just added and it has no published reviews yet."
+opinionEditorial: "2 hours, with a car and driver just for your group and without sharing with other travellers.\n\nFrom €254 for 2 people. It is a product we have just added and it has no published reviews yet."
 atraccionesRelacionadas:
 - centro
 categoria: toursCiudad
@@ -84,14 +84,14 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-12-10'
-fecha_actualizacion: '2026-12-10'
+fecha_actualizacion: '2027-01-01'
 privada: true
 precioPorGrupo: true
 preciosGrupo:
 - personas: 2
-  total: 236
+  total: 254
 - personas: 4
-  total: 236
+  total: 256
 ---
 
 ## The itinerary
@@ -124,5 +124,5 @@ The driver speaks English and gives you pointers on the way, but is not an offic
 ## How it works
 
 - Duration: **2 hours**.
-- Price per group: €236 for 2 and €236 for 4.
+- Price per group: €254 for 2 and €256 for 4.
 - Cancellation: free up to 24 hours before.

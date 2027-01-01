@@ -69,7 +69,7 @@ preguntasFrecuentes:
 - pregunta: Was ist der Unterschied zu einer Führung?
   respuesta: 'Hier gibt es keinen Guide vor Ort: Du gehst in deinem Tempo hinein, und der Audioguide erklärt unterwegs. Es ist die günstigste und flexibelste Option. Wenn dir lieber ein offizieller Guide die Symbolik live erklärt, schau dir die Führungen an.'
 - pregunta: Wie weit im Voraus sollte ich buchen?
-  respuesta: 'So früh wie möglich. Die Sagrada Família arbeitet mit Zeitfenstern mit begrenzter Kapazität und wird nur online verkauft. 2026, im Gaudí-Jahr, ist die Nachfrage außergewöhnlich, und die Zeitfenster sind Wochen im Voraus ausverkauft: Buch 4-8 Wochen vorher, mehr an langen Wochenenden oder im Sommer.'
+  respuesta: 'So früh wie möglich. Die Sagrada Família arbeitet mit Zeitfenstern mit begrenzter Kapazität und wird nur online verkauft. Die Nachfrage ist hoch, und die Zeitfenster sind Wochen im Voraus ausverkauft: Buch 4-8 Wochen vorher, mehr an langen Wochenenden oder im Sommer.'
 - pregunta: Ist es rollstuhlgerecht?
   respuesta: 'Die Basilika ja: Sie ist barrierefrei, und Besucher mit eingeschränkter Mobilität haben freien Eintritt. Nicht barrierefrei ist der Aufstieg auf die Türme.'
 avisoReserva: In der Hochsaison ist die Sagrada Família Wochen im Voraus ausverkauft
@@ -123,7 +123,7 @@ galeria:
   alt: Die Basilika Sagrada Família mit ihren filigranen Türmen, Barcelona
 guiasRelacionadas:
 - sagrada-familia-welches-ticket-waehlen
-fecha_actualizacion: '2026-10-25'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## Was du siehst

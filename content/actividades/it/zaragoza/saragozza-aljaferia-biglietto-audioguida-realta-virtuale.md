@@ -2,7 +2,7 @@
 titulo: "Saragozza: Palazzo dell'Aljafería con biglietto, audioguida e realtà virtuale"
 slug: saragozza-aljaferia-biglietto-audioguida-realta-virtuale
 ciudad: zaragoza
-descripcion: "Ingresso al palazzo islamico dell'Aljafería, poi residenza reale e oggi parlamento d'Aragona, con audioguida ed esperienza di realtà virtuale. Da 28 €."
+descripcion: "Ingresso al palazzo islamico dell'Aljafería, poi residenza reale e oggi parlamento d'Aragona, con audioguida ed esperienza di realtà virtuale. Da 35 €."
 slugs:
   es: zaragoza-aljaferia-entrada-audioguia-realidad-virtual
   en: zaragoza-aljaferia-ticket-audio-guide-vr
@@ -12,7 +12,7 @@ slugs:
   pt: saragoca-aljaferia-bilhete-audioguia-realidade-virtual
 duracion: "1 ora"
 duracionMinutos: 60
-precioDesde: 28
+precioDesde: 35
 moneda: EUR
 idiomas:
 - "es"
@@ -50,7 +50,7 @@ accesibilidad: "Verifica l'accessibilità con l'operatore prima di prenotare."
 politicaCancelacion: "Cancellazione gratuita fino a 24 ore prima, con rimborso completo."
 preguntasFrecuentes:
 - pregunta: "Quanto costa?"
-  respuesta: "Da 28 € a persona su GetYourGuide."
+  respuesta: "Da 35 € a persona su GetYourGuide."
 - pregunta: "Posso cancellare?"
   respuesta: "Sì, gratis fino a 24 ore prima."
 opinionEditorial: "La realtà virtuale aiuta a immaginare il palazzo in epoca islamica."
@@ -84,7 +84,7 @@ atraccionesRelacionadas:
 publicada: true
 destacada: false
 fecha: '2026-12-10'
-fecha_actualizacion: '2026-12-10'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## Cosa vedrai

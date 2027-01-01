@@ -5,7 +5,7 @@ metaTitle: 'Bilhetes Alhambra esgotados: o que fazer'
 categoria: granada
 slug: alhambra-bilhetes-esgotados
 fecha: "2026-05-26"
-fecha_actualizacion: "2026-11-06"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -64,7 +64,7 @@ Os bilhetes da Alhambra podem ser comprados **com até três meses de antecedên
 | Se procura… | Opção | Desde |
 | --- | --- | --- |
 | Entrar com guia, em privado | [Alhambra e Palácios Nacéridas: tour privado sem filas](/pt/cities/granada/activities/alhambra-palacios-nasridas-tour-privado-sem-filas) | 278 € por grupo |
-| Entrar com guia | [Bilhete e tour guiado com Palácios Nasridas](/en/cities/granada/activities/alhambra-entry-and-guided-tour) (só em espanhol e inglês), 4,7★ (3.516) | 50 € |
+| Entrar com guia | [Bilhete e tour guiado com Palácios Nasridas](/en/cities/granada/activities/alhambra-entry-and-guided-tour) (só em espanhol e inglês), 4,7★ (3.516) | 55 € |
 | A mais escolhida | [Visita guiada à Alhambra e aos Nasridas](/en/cities/granada/activities/alhambra-generalife-guided-tour), 4,7★ (21.100) | 49 € |
 | Grupo pequeno | [Alhambra e Palácios Nasridas em grupo reduzido](/en/cities/granada/activities/alhambra-small-group-tour), 4,8★ (890) | 55 € |
 | Se só restarem noites | [Visita noturna aos Palácios Nasridas](/en/cities/granada/activities/alhambra-night-tour), 4,9★ (288) | 54 € |
@@ -85,7 +85,7 @@ O **Granada Card** reserva uma quota própria de bilhetes para a Alhambra, por i
 
 ## 3. Uma visita guiada com o bilhete incluído
 
-Muitas vezes é a forma de entrar quando tudo o resto falha: os operadores autorizados vendem-lhe a visita com a hora dos Nasridas incluída. Não compram os bilhetes com antecedência, mas no momento da reserva, com os dados de cada visitante: por isso nem sempre têm lugares, mas às vezes têm quando o site oficial está esgotado. Custa mais do que o bilhete avulso (desde cerca de 50 €), mas poupa-se à procura e alguém lhe explica o que está a ver.
+Muitas vezes é a forma de entrar quando tudo o resto falha: os operadores autorizados vendem-lhe a visita com a hora dos Nasridas incluída. Não compram os bilhetes com antecedência, mas no momento da reserva, com os dados de cada visitante: por isso nem sempre têm lugares, mas às vezes têm quando o site oficial está esgotado. Custa mais do que o bilhete avulso (desde cerca de 55 €), mas poupa-se à procura e alguém lhe explica o que está a ver.
 
 Antes de pagar, confirme duas coisas na ficha: que diga claramente **«inclui Palácios Nasridas»** e que o bilhete esteja incluído. Há tours que só percorrem os jardins ou a zona gratuita.
 

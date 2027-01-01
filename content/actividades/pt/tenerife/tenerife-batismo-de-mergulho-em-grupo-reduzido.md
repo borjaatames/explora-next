@@ -2,7 +2,7 @@
 titulo: 'Tenerife: batismo de mergulho em grupo reduzido'
 slug: tenerife-batismo-de-mergulho-em-grupo-reduzido
 ciudad: tenerife
-descripcion: 'Batismo de mergulho de 3 horas com a Ocean Dreams em Los Cristianos, sem experiência: aprenda as técnicas básicas e os sinais debaixo de água e depois um mergulho de 40 minutos a 1 hora em grupo reduzido com um instrutor profissional, com equipamento, seguro, água e café. Avaliação de 4,7/5 em 91 opiniões. Desde 72 €.'
+descripcion: 'Batismo de mergulho de 3 horas com a Ocean Dreams em Los Cristianos, sem experiência: aprenda as técnicas básicas e os sinais debaixo de água e depois um mergulho de 40 minutos a 1 hora em grupo reduzido com um instrutor profissional, com equipamento, seguro, água e café. Avaliação de 4,7/5 em 91 opiniões. Desde 80 €.'
 slugs:
   es: tenerife-bautismo-de-buceo-en-grupo-reducido
   en: tenerife-small-group-beginner-diving-experience
@@ -12,7 +12,7 @@ slugs:
   pt: tenerife-batismo-de-mergulho-em-grupo-reduzido
 duracion: 3 horas
 duracionMinutos: 180
-precioDesde: 72
+precioDesde: 80
 moneda: EUR
 proveedor: getyourguide
 urlReserva: https://www.getyourguide.com/es-es/activity-t512767/?partner_id=C71NOAW
@@ -85,4 +85,5 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 ---

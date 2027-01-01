@@ -42,7 +42,6 @@ noIncluye:
 - Headphones (audio guide is app — bring your own)
 - Food and drink (NOT allowed inside the palace)
 - Transport to the palace
-- '«Cayetana, Grandee of Spain» special exhibition (March-August 2026): already included in general entry'
 puntoEncuentro:
   texto: Head directly to the **main entrance of Palacio de Las Dueñas** at calle Dueñas 5, in the Encarnación-Regina neighbourhood (north of the historic centre). There's no guide meeting point — you enter at your own pace within the booked time slot, audio guide downloadable at the booth.
   descripcionGuia: 'Las Dueñas is north of the historic centre, between Las Setas and the Macarena area. Bus: lines 27, 32 (Encarnación stop, 8 min walk). MetroCentro tram: Plaza Nueva stop (15 min walk — bus preferable). The palace has NO public parking — use Encarnación parking or walk from the Cathedral (15 min). The exterior facade is very discreet — a portal with the House of Alba coat of arms — but the interior is one of Seville''s most impressive architectural complexes. Hours: October-March 10:00-18:00, April-September 10:00-19:00. Last entry 45 min before closing. Allow 60-75 min with audio guide.'
@@ -91,7 +90,7 @@ variantes: []
 opinionEditorial: 'The **most intimate and best-preserved palace of Seville''s living nobility** — Las Dueñas is the Seville residence of the **House of Alba** (Spain''s oldest noble lineage, since 1429) and birthplace of **Antonio Machado** in 1875. Built between the 15th-16th centuries on a former Dominican convent, it combines Gothic-Mudejar architecture (15th c.), Italian Renaissance and 19th-century reforms. For **€15** you access 9 courtyards, 3 gardens, 11 lesser patios, chapel, halls decorated with Cayetana''s personal collection (18th Duchess of Alba) + audio guide in 6 languages + free WiFi — one of European visitable nobility''s best quality-to-price ratios.
 
 
-  **The differentiator vs. Casa de Pilatos:** while Pilatos is 15th-16th-century architecture with Greco-Roman sculptures + cinema, Las Dueñas is modern noble history (19th-20th c.) + Antonio Machado + 20th-century personal decoration. The audio guide tells anecdotes about famous visitors (Jackie Kennedy, Grace Kelly, Rainier III of Monaco, Edward VIII and Wallis Simpson) that bring each hall to life. The temporary exhibition **«Cayetana, Grandee of Spain»** (March-August 2026) — commemorating the centenary of the 18th Duchess''s birth — displays 200 personal pieces (artworks, intimate objects, haute couture dresses) included in general entry.
+  **The differentiator vs. Casa de Pilatos:** while Pilatos is 15th-16th-century architecture with Greco-Roman sculptures + cinema, Las Dueñas is modern noble history (19th-20th c.) + Antonio Machado + 20th-century personal decoration. The audio guide tells anecdotes about famous visitors (Jackie Kennedy, Grace Kelly, Rainier III of Monaco, Edward VIII and Wallis Simpson) that bring each hall to life.
 
 
   **Who it''s for:** Spanish nobility history lovers (House of Alba), fans of poet Antonio Machado, photographers of Sevillian courtyards, curious travellers exploring 20th-century high society, anyone interested in 19th-century furniture and decor. **Who it''s NOT for:** visitors who already did Pilatos and want something radically different (both share the «private Sevillian palace» format), families with children under 8 lacking patience for audio guides, very rushed visitors with less than 1 h available. **MONDAY TIP:** go Monday afternoon (16:00 to closing) — entry is FREE (just €1 admin fee) thanks to the Fundación Casa de Alba''s open-access policy.
@@ -130,7 +129,7 @@ publicada: true
 indexar: false
 destacada: true
 fecha: '2026-05-17'
-fecha_actualizacion: '2026-05-17'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## What you'll see
@@ -143,7 +142,6 @@ A **self-guided entry to Palacio de Las Dueñas** — Seville residence of the *
 - **Decorated halls** with Cayetana's personal collection (18th Duchess of Alba): 19th-20th century furniture, haute couture dresses, family portraits, intimate objects.
 - **Chapel and family room** with stained glass and private altar.
 - **Antonio Machado plaque** marking the room where he was born in 1875.
-- **«Cayetana, Grandee of Spain» temporary exhibition** (March-August 2026): 200 personal pieces — included in general entry.
 
 ## How it works
 

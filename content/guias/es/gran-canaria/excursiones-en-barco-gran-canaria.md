@@ -5,7 +5,7 @@ respuestaCorta: 'Casi todas las excursiones en barco salen del **suroeste de Gra
 categoria: gran-canaria
 slug: excursiones-en-barco-gran-canaria
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -55,7 +55,7 @@ imagen_alt: Catamarán fondeado en aguas turquesa frente a la costa sur de Gran 
 | [Gran Canaria: catamarán para ver delfines y ballenas con esnórquel](/ciudades/gran-canaria/actividades/catamaran-delfines-esnorquel-gran-canaria) | 4,4★ (6.154) | 38 € |
 | [Gran Canaria: crucero en catamarán Afrikat con comida y bebidas](/ciudades/gran-canaria/actividades/catamaran-afrikat-puerto-rico-comida-bebidas) | 4,6★ (1.116) | 77 € |
 | [Gran Canaria: crucero de mañana en catamarán de lujo con almuerzo](/ciudades/gran-canaria/actividades/catamaran-lujo-gran-canaria-almuerzo) | 4,8★ (1.066) | 84 € |
-| [Gran Canaria: excursión en yate compartido con barra libre, comida y esnórquel](/ciudades/gran-canaria/actividades/yate-compartido-gran-canaria-comida-esnorquel) | 4,7★ (896) | 68 € |
+| [Gran Canaria: excursión en yate compartido con barra libre, comida y esnórquel](/ciudades/gran-canaria/actividades/yate-compartido-gran-canaria-comida-esnorquel) | 4,7★ (896) | 80 € |
 | [Puerto Rico, Gran Canaria: paseo en barco con tapas y esnórquel](/ciudades/gran-canaria/actividades/puerto-rico-gran-canaria-paseo-en-barco-con-tapas-y-esnorquel) | 4,5★ (704) | 48 € |
 | [Puerto Rico, Gran Canaria: paseo en barco con tapas y bebidas](/ciudades/gran-canaria/actividades/puerto-rico-gran-canaria-paseo-en-barco-con-tapas-y-bebidas) | 4,6★ (392) | 59 € |
 | [Gran Canaria: yate privado para hasta 8 con barra libre](/ciudades/gran-canaria/actividades/gran-canaria-yate-privado-para-hasta-8-con-barra-libre) | 4,9★ (129) | 540 € por grupo |

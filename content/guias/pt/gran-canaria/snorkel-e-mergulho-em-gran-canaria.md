@@ -5,7 +5,7 @@ respuestaCorta: Para fazer **snorkel**, o mais fácil é **Las Canteras** (Las P
 categoria: gran-canaria
 slug: snorkel-e-mergulho-em-gran-canaria
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -58,7 +58,7 @@ imagen_alt: Mergulhador junto a um cardume nas águas de Gran Canaria
 | [Gran Canaria: programa de iniciação Discover Scuba Diving](/pt/cities/gran-canaria/activities/gran-canaria-programa-de-iniciacao-discover-scuba-diving) | 4,5★ (107) | 99 € |
 | [Gran Canaria: aprenda a mergulhar com um especialista numa praia abrigada](/pt/cities/gran-canaria/activities/gran-canaria-aprenda-a-mergulhar-com-um-especialista-numa-praia-abrigada) | 4,5★ (133) | 85 € |
 | [Gran Canaria: passeio de barco com snorkel na costa oeste](/pt/cities/gran-canaria/activities/gran-canaria-passeio-de-barco-com-snorkel-na-costa-oeste) | 4,6★ (69) | 69 € |
-| [Gran Canária: excursão de iate partilhado com bar aberto, comida e snorkel](/pt/cities/gran-canaria/activities/gran-canaria-iate-partilhado-bar-aberto-snorkel) | 4,7★ (896) | 68 € |
+| [Gran Canária: excursão de iate partilhado com bar aberto, comida e snorkel](/pt/cities/gran-canaria/activities/gran-canaria-iate-partilhado-bar-aberto-snorkel) | 4,7★ (896) | 80 € |
 
 Resumindo: se queres **ver peixes sem complicações**, faz snorkel guiado em Las Canteras ou numa saída de barco. Se te apetece **experimentar o mergulho**, um batismo de 3 horas é a forma mais segura de começar.
 

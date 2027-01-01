@@ -4,7 +4,7 @@ descripcion: "Qué ver en Córdoba en un día: Mezquita-Catedral, Judería, Alc�
 categoria: "cordoba"
 slug: "cordoba-en-un-dia"
 fecha: "2026-05-02"
-fecha_actualizacion: "2026-10-18"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-10-28"
 autor: Borja
 publicada: true
@@ -65,7 +65,7 @@ imagen_alt: "La Mezquita-Catedral y el Puente Romano de Córdoba sobre el Guadal
 | --- | --- | --- |
 | [Tour guiado por la Mezquita-Catedral sin colas](/ciudades/cordoba/actividades/mezquita-catedral-tour-guiado-sin-colas) | 4,6★ (10.966) | 32 € |
 | [Tour por la Mezquita y la Judería con entradas](/ciudades/cordoba/actividades/mezquita-juderia-tour-a-pie) | 4,5★ (2.200) | 34 € |
-| [Los auténticos patios cordobeses, tour de 2 horas con entradas](/ciudades/cordoba/actividades/patios-cordobeses-tour-con-entradas) | 4,3★ (1.106) | 19 € |
+| [Los auténticos patios cordobeses, tour de 2 horas con entradas](/ciudades/cordoba/actividades/patios-cordobeses-tour-con-entradas) | 4,3★ (1.106) | 20 € |
 | [Tour guiado de 3 horas a Medina Azahara](/ciudades/cordoba/actividades/medina-azahara-tour-guiado-3-horas) | 4,6★ (1.034) | 18 € |
 | [Espectáculo ecuestre en las Caballerizas Reales](/ciudades/cordoba/actividades/espectaculo-ecuestre-caballerizas-reales) | 4,5★ (2.910) | 18,5 € |
 | [Espectáculo de flamenco en el Tablao Cardenal con bebida](/ciudades/cordoba/actividades/espectaculo-flamenco-tablao-cardenal) | 4,8★ (1.167) | 25 € |

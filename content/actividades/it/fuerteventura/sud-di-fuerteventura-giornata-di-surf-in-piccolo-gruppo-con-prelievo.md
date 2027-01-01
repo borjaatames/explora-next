@@ -2,7 +2,7 @@
 titulo: 'Sud di Fuerteventura: giornata di surf in piccolo gruppo con prelievo'
 slug: sud-di-fuerteventura-giornata-di-surf-in-piccolo-gruppo-con-prelievo
 ciudad: fuerteventura
-descripcion: Una lezione di surf di 3 ore in piccolo gruppo con Flow Surf Project, nello spot migliore per le condizioni del giorno e il tuo livello, con istruttori esperti, muta, tavola e prelievo davanti al tuo hotel a Jandía, Costa Calma, La Pared o Tarajalejo (circa 30 minuti a tratta). 4,9/5 su 38 recensioni. Da 51 €.
+descripcion: Una lezione di surf di 3 ore in piccolo gruppo con Flow Surf Project, nello spot migliore per le condizioni del giorno e il tuo livello, con istruttori esperti, muta, tavola e prelievo davanti al tuo hotel a Jandía, Costa Calma, La Pared o Tarajalejo (circa 30 minuti a tratta). 4,9/5 su 38 recensioni. Da 55 €.
 slugs:
   es: sur-de-fuerteventura-dia-de-surf-en-grupo-reducido-con-recogida-en-el-hotel
   en: south-fuerteventura-small-group-surf-day-with-hotel-pick-up
@@ -12,7 +12,7 @@ slugs:
   pt: sul-de-fuerteventura-dia-de-surf-em-grupo-reduzido-com-recolha-no-hotel
 duracion: 3 h 30 min
 duracionMinutos: 210
-precioDesde: 51
+precioDesde: 55
 moneda: EUR
 proveedor: getyourguide
 urlReserva: https://www.getyourguide.com/es-es/activity-t655560/?partner_id=C71NOAW
@@ -89,4 +89,5 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-11-22'
+fecha_actualizacion: '2027-01-01'
 ---

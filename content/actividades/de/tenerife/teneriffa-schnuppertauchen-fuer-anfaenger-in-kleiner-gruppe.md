@@ -2,7 +2,7 @@
 titulo: 'Teneriffa: Schnuppertauchen für Anfänger in kleiner Gruppe'
 slug: teneriffa-schnuppertauchen-fuer-anfaenger-in-kleiner-gruppe
 ciudad: tenerife
-descripcion: 'Ein 3-stündiges Schnuppertauchen mit Ocean Dreams in Los Cristianos, ohne Vorkenntnisse: Grundtechniken und Unterwasserzeichen lernen, dann ein Tauchgang von 40 Minuten bis 1 Stunde in kleiner Gruppe mit professionellem Lehrer, mit Ausrüstung, Versicherung, Wasser und Kaffee. 4,7/5 bei 91 Bewertungen. Ab 72 €.'
+descripcion: 'Ein 3-stündiges Schnuppertauchen mit Ocean Dreams in Los Cristianos, ohne Vorkenntnisse: Grundtechniken und Unterwasserzeichen lernen, dann ein Tauchgang von 40 Minuten bis 1 Stunde in kleiner Gruppe mit professionellem Lehrer, mit Ausrüstung, Versicherung, Wasser und Kaffee. 4,7/5 bei 91 Bewertungen. Ab 80 €.'
 slugs:
   es: tenerife-bautismo-de-buceo-en-grupo-reducido
   en: tenerife-small-group-beginner-diving-experience
@@ -12,7 +12,7 @@ slugs:
   pt: tenerife-batismo-de-mergulho-em-grupo-reduzido
 duracion: 3 Stunden
 duracionMinutos: 180
-precioDesde: 72
+precioDesde: 80
 moneda: EUR
 proveedor: getyourguide
 urlReserva: https://www.getyourguide.com/es-es/activity-t512767/?partner_id=C71NOAW
@@ -85,4 +85,5 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-11-22'
+fecha_actualizacion: '2027-01-01'
 ---

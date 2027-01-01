@@ -1,11 +1,11 @@
 ---
 titulo: 'Excursions en bateau à Tenerife : catamaran, voilier ou yacht, lequel choisir'
 descripcion: 'Guide des excursions en bateau à Tenerife : types de bateau, port de départ, durée, prix et ce qu''inclut chaque formule.'
-respuestaCorta: 'Les excursions partent du **sud de Tenerife** : **Puerto Colón** (Costa Adeje), **Los Cristianos** et **Los Gigantes**. Les sorties courtes de 1 h 30 à 2 h pour voir les cétacés coûtent dès **28-35 €** ; les sorties de 3-4 heures en **catamaran ou voilier** avec repas et baignade, entre **60 et 80 €**. Pour une mer calme, partez le matin.'
+respuestaCorta: 'Les excursions partent du **sud de Tenerife** : **Puerto Colón** (Costa Adeje), **Los Cristianos** et **Los Gigantes**. Les sorties courtes de 1 h 30 à 2 h pour voir les cétacés coûtent dès **30-35 €** ; les sorties de 3-4 heures en **catamaran ou voilier** avec repas et baignade, entre **60 et 80 €**. Pour une mer calme, partez le matin.'
 categoria: tenerife
 slug: excursions-en-bateau-tenerife
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -37,7 +37,7 @@ faq:
 - pregunta: D'où partent les bateaux à Tenerife ?
   respuesta: 'Presque tous du sud et du sud-ouest : Puerto Colón (Costa Adeje), Los Cristianos et Los Gigantes. Quelques petits bateaux partent de Las Galletas.'
 - pregunta: Combien coûte une excursion en bateau à Tenerife ?
-  respuesta: Les sorties courtes de 1 h 30 à 2 h coûtent dès 28-35 € par personne. Celles de 3-4 heures avec repas, boissons et baignade, entre 60 et 80 €. Un bateau privé coûte environ 450 € par groupe.
+  respuesta: Les sorties courtes de 1 h 30 à 2 h coûtent dès 30-35 € par personne. Celles de 3-4 heures avec repas, boissons et baignade, entre 60 et 80 €. Un bateau privé coûte environ 450 € par groupe.
 - pregunta: Quel bateau choisir si j'ai le mal de mer ?
   respuesta: Un catamaran ou un grand yacht stable, et le premier départ de la journée, quand la mer est souvent plus calme. Asseyez-vous au centre et regardez l'horizon.
 - pregunta: Voit-on des baleines à chaque sortie ?
@@ -55,8 +55,8 @@ imagen_alt: Goélette avec des passagers au large de la côte sud de Tenerife
 | [Los Cristianos : observation des baleines et des dauphins en éco-yacht](/fr/cities/tenerife/activities/los-cristianos-observation-baleines-dauphins-eco-yacht) | 4,7★ (19 490) | 30 € |
 | [Tenerife : observation des baleines en catamaran depuis Costa Adeje](/fr/cities/tenerife/activities/costa-adeje-catamaran-observation-baleines) | 4,7★ (4 314) | 35 € |
 | [Tenerife : observation des baleines en catamaran avec déjeuner buffet](/fr/cities/tenerife/activities/tenerife-catamaran-baleines-dejeuner-buffet) | 4,8★ (2 242) | 63 € |
-| [Tenerife : voilier à Los Gigantes pour voir baleines et dauphins](/fr/cities/tenerife/activities/los-gigantes-voilier-baleines-dauphins) | 4,9★ (2 306) | 75 € |
-| [Los Gigantes : baleines en hors-bord et baignade à Masca](/fr/cities/tenerife/activities/los-gigantes-baleines-hors-bord-baignade-masca) | 4,7★ (3 984) | 28 € |
+| [Tenerife : voilier à Los Gigantes pour voir baleines et dauphins](/fr/cities/tenerife/activities/los-gigantes-voilier-baleines-dauphins) | 4,9★ (2 306) | 80 € |
+| [Los Gigantes : baleines en hors-bord et baignade à Masca](/fr/cities/tenerife/activities/los-gigantes-baleines-hors-bord-baignade-masca) | 4,7★ (3 984) | 30 € |
 | [Los Gigantes : baleines et dauphins à bord d'un bateau pirate](/fr/cities/tenerife/activities/los-gigantes-baleines-et-dauphins-a-bord-d-un-bateau-pirate) | 4,6★ (2 593) | 35 € |
 | [Tenerife : croisière baleines et dauphins avec hublots sous-marins, repas et baignade](/fr/cities/tenerife/activities/tenerife-croisiere-baleines-et-dauphins-avec-hublots-sous-marins-repas-et-baigna) | 4,5★ (1 830) | 50 € |
 | [Tenerife : voilier baleines et dauphins avec boissons et en-cas](/fr/cities/tenerife/activities/tenerife-voilier-baleines-et-dauphins-avec-boissons-et-en-cas) | 4,5★ (3 128) | 65 € |

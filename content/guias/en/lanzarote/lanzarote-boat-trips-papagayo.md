@@ -1,11 +1,11 @@
 ---
 titulo: 'Lanzarote boat trips: catamaran to Papagayo and other outings'
 descripcion: 'Guide to boat trips in Lanzarote: catamaran to the Papagayo beaches, mini-cruise, kayaking, La Graciosa day trip, departure ports, prices and tips.'
-respuestaCorta: 'Lanzarote''s most popular boat trip is the **catamaran to the Papagayo beaches** at the southern tip: it leaves from **Puerto del Carmen, Puerto Calero or Playa Blanca**, lasts about **4 hours** with a swim, food and drinks, and costs **€66-85**. From Playa Blanca there are shorter **mini-cruises** from **€35** and **kayak** trips from **€45**.'
+respuestaCorta: 'Lanzarote''s most popular boat trip is the **catamaran to the Papagayo beaches** at the southern tip: it leaves from **Puerto del Carmen, Puerto Calero or Playa Blanca**, lasts about **4 hours** with a swim, food and drinks, and costs **€66-85**. From Playa Blanca there are shorter **mini-cruises** from **€35** and **kayak** trips from **€50**.'
 categoria: lanzarote
 slug: lanzarote-boat-trips-papagayo
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -55,7 +55,7 @@ imagen_alt: Catamaran anchored in clear water on the south coast of Lanzarote
 | [Puerto del Carmen: catamaran to the Papagayo beaches with lunch and open bar](/en/cities/lanzarote/activities/papagayo-catamaran-trip-puerto-del-carmen-lunch) | 4.4★ (1,143) | €66 |
 | [Papagayo: catamaran from Puerto Calero with sea slide, lunch and drinks](/en/cities/lanzarote/activities/papagayo-catamaran-puerto-calero-slide-lunch) | 4.8★ (437) | €85 |
 | [Playa Blanca: Papagayo mini-cruise with a swim stop](/en/cities/lanzarote/activities/papagayo-beach-cruise-playa-blanca) | 4.7★ (436) | €35 |
-| [Papagayo: kayak and snorkel tour with photos from Playa Blanca](/en/cities/lanzarote/activities/papagayo-kayak-snorkel-photos-playa-blanca) | 4.8★ (516) | €45 |
+| [Papagayo: kayak and snorkel tour with photos from Playa Blanca](/en/cities/lanzarote/activities/papagayo-kayak-snorkel-photos-playa-blanca) | 4.8★ (516) | €50 |
 | [La Graciosa: catamaran cruise with lunch, swimming and kayaks](/en/cities/lanzarote/activities/la-graciosa-catamaran-cruise-lunch) | 4.6★ (2,132) | €66 |
 | [Lanzarote: kayak and snorkel tour at Papagayo beach](/en/cities/lanzarote/activities/papagayo-kayak-snorkel-tour) | 4.7★ (162) | €45 |
 | [Puerto del Carmen: Catamaran Trip with Water Sports](/en/cities/lanzarote/activities/puerto-del-carmen-catamaran-trip-with-water-sports) | 4.5★ (83) | €100 |

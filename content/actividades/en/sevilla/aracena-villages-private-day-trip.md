@@ -8,7 +8,7 @@ slugs:
   en: aracena-villages-private-day-trip
 duracion: "8 hours and 30 minutes"
 duracionMinutos: 510
-precioDesde: 756
+precioDesde: 840
 moneda: EUR
 idiomas:
 - de
@@ -44,18 +44,18 @@ informacionImportante:
   - "Comfortable shoes"
   - "Your booking voucher on your phone"
   aTenerEnCuenta:
-  - "The price is per group, not per person: €756 for 2, €840 for 4 and €888 for 6"
+  - "The price is per group, not per person: €884 for 2, €840 for 4 and €888 for 6"
   - "Minimum 2 people"
 accesibilidad: "If you need special accessibility, write to us before booking and we will check with the operator."
 politicaCancelacion: "Free cancellation with a full refund if you cancel more than 24 hours in advance. No refund within 24 hours of the start."
 preguntasFrecuentes:
 - pregunta: "How much does it cost?"
-  respuesta: "It is a price per group: €756 for 2, €840 for 4 and €888 for 6."
+  respuesta: "It is a price per group: €884 for 2, €840 for 4 and €888 for 6."
 - pregunta: "Where does it start?"
   respuesta: "Give your accommodation when booking and the operator will pick you up there."
 - pregunta: "Can I cancel?"
   respuesta: "Yes, free of charge up to 24 hours before."
-opinionEditorial: "8 hours and 30 minutes, with a guide and transport just for your group and without sharing with other travellers.\n\nFrom €756 for 2 people. It is a product we have just added and it has no published reviews yet."
+opinionEditorial: "8 hours and 30 minutes, with a guide and transport just for your group and without sharing with other travellers.\n\nFrom €884 for 2 people. It is a product we have just added and it has no published reviews yet."
 atraccionesRelacionadas:
 - aracena
 categoria: excursionesDia
@@ -82,12 +82,12 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-12-10'
-fecha_actualizacion: '2026-12-10'
+fecha_actualizacion: '2027-01-01'
 privada: true
 precioPorGrupo: true
 preciosGrupo:
 - personas: 2
-  total: 756
+  total: 884
 - personas: 4
   total: 840
 - personas: 6
@@ -121,5 +121,5 @@ After pickup at your accommodation, the day takes in **Almonaster la Real**, wit
 ## How it works
 
 - Duration: **8 hours and 30 minutes**.
-- Price per group: €756 for 2, €840 for 4 and €888 for 6.
+- Price per group: €884 for 2, €840 for 4 and €888 for 6.
 - Cancellation: free up to 24 hours before.

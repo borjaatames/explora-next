@@ -12,7 +12,7 @@ slugs:
   it: formentera-catamarano-3-soste-festa-tramonto
 duracion: 12 horas
 duracionMinutos: 720
-precioDesde: 99
+precioDesde: 109
 moneda: EUR
 idiomas:
 - en
@@ -98,7 +98,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-10-31'
-fecha_actualizacion: '2026-10-31'
+fecha_actualizacion: '2027-01-01'
 imagen: /images/actividades/ibiza/catamaran/fi2-catamaran-fondeado-turquesa.webp
 imagenAlt: "Catamarã fundeado em águas turquesa"
 galeria:

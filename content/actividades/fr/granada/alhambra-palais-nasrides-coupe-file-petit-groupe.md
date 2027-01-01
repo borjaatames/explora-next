@@ -9,7 +9,7 @@ slugs:
   fr: alhambra-palais-nasrides-coupe-file-petit-groupe
 duracion: 3 heures
 duracionMinutos: 180
-precioDesde: 53
+precioDesde: 55
 moneda: EUR
 idiomas:
 - es
@@ -77,7 +77,7 @@ avisoReserva: Les billets de l'Alhambra s'épuisent des semaines à l'avance
 opinionEditorial: 'Cette visite occupe l''échelon intermédiaire du catalogue : elle coûte plus cher que l''option en grand groupe, mais vous rejoignez un petit groupe avec entrée prioritaire. La question n''est pas de savoir si elle est bonne — elle l''est, avec plus de 8 400 avis et sa meilleure note justement pour le guide — mais si le format réduit vaut le prix pour vous.
 
 
-  Et ici, soyons clairs : son point le plus faible dans les avis est le rapport qualité-prix. Non pas parce que la visite déçoit, mais parce qu''à 53 € vous payez la taille du groupe plus que le contenu, qui est en substance le même que celui des options moins chères. Si vous voyagez en couple ou en petit groupe et que la proximité avec le guide est ce qui compte, c''est un bon choix. Si votre budget est serré et qu''un groupe de 25 à 30 personnes ne vous dérange pas, vous économiserez pas mal avec une autre option.
+  Et ici, soyons clairs : son point le plus faible dans les avis est le rapport qualité-prix. Non pas parce que la visite déçoit, mais parce qu''à 55 € vous payez la taille du groupe plus que le contenu, qui est en substance le même que celui des options moins chères. Si vous voyagez en couple ou en petit groupe et que la proximité avec le guide est ce qui compte, c''est un bon choix. Si votre budget est serré et qu''un groupe de 25 à 30 personnes ne vous dérange pas, vous économiserez pas mal avec une autre option.
 
 
   Un point en sa faveur : les informations que l''opérateur donne avant la réservation sont parmi les plus complètes du catalogue — il explique très clairement le fonctionnement du créneau des palais nasrides et le caractère nominatif du billet. Pour une première visite à l''Alhambra, ce niveau de détail est bienvenu.
@@ -124,7 +124,7 @@ numeroOpiniones: 8443
 publicada: true
 destacada: false
 fecha: '2026-05-14'
-fecha_actualizacion: '2026-10-25'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## Ce que vous verrez
@@ -153,7 +153,7 @@ L'entrée est **prioritaire** : vous évitez la file de la billetterie. Cela dit
 
 ## Pour qui je ne la recommande PAS
 
-- Si votre budget est serré. À 53 €, vous payez la taille du groupe ; la [visite guidée en grand groupe](/fr/cities/granada/activities/visite-guidee-alhambra-palais-nasrides-generalife) couvre la même chose pour nettement moins.
+- Si votre budget est serré. À 55 €, vous payez la taille du groupe ; la [visite guidée en grand groupe](/fr/cities/granada/activities/visite-guidee-alhambra-palais-nasrides-generalife) couvre la même chose pour nettement moins.
 - Si vous avez besoin d'un guide en allemand ou en italien : cette option ne propose que l'espagnol, l'anglais et le français.
 - Si vous voulez une visite entièrement à votre rythme. Pour cela, il existe la [visite privée](/fr/cities/granada/activities/visite-privee-alhambra-palais-nasrides), avec un guide rien que pour vous.
 - Si vous avez besoin d'une accessibilité en fauteuil roulant garantie : l'opérateur ne la précise pas et le terrain est irrégulier.

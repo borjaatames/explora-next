@@ -8,7 +8,7 @@ slugs:
   en: santiago-cathedral-full-tour-portico-roofs-museum
 duracion: 4 horas
 duracionMinutos: 240
-precioDesde: 44
+precioDesde: 45
 moneda: EUR
 idiomas:
 - es
@@ -76,7 +76,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-10-31'
-fecha_actualizacion: '2026-10-31'
+fecha_actualizacion: '2027-01-01'
 imagen: /images/actividades/santiago-de-compostela/cubiertas/obradoiro-desde-arriba.webp
 imagenAlt: "Torres del Obradoiro vistas desde las cubiertas de la catedral de Santiago"
 galeria:

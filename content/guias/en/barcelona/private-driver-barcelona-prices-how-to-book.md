@@ -1,6 +1,6 @@
 ---
 titulo: 'Private driver in Barcelona: prices and how to book'
-descripcion: 'A private car with driver in Barcelona: €236 for 2 hours, €415 for half a day and €700 for a full day, per vehicle. What is included, day trips and how to book.'
+descripcion: 'A private car with driver in Barcelona: €254 for 2 hours, €415 for half a day and €754 for a full day, per vehicle. What is included, day trips and how to book.'
 metaTitle: 'Private driver in Barcelona: prices'
 categoria: barcelona
 slug: private-driver-barcelona-prices-how-to-book
@@ -22,7 +22,7 @@ slugs:
   es: chofer-privado-barcelona-precios-como-reservar
   en: private-driver-barcelona-prices-how-to-book
 reservasArriba: true
-respuestaCorta: 'A private car with driver in Barcelona costs **€236 for 2 hours**, **€415 for half a day (4 hours)** and **€700 for a full day (8 hours)**. The price is **per vehicle**, the same for 2 or 4 people, and includes pickup from your accommodation, fuel and tolls. Tickets are not included, and the driver is not a guide.'
+respuestaCorta: 'A private car with driver in Barcelona costs **€254 for 2 hours**, **€415 for half a day (4 hours)** and **€754 for a full day (8 hours)**. The price is **per vehicle**, the same for 2 or 4 people, and includes pickup from your accommodation, fuel and tolls. Tickets are not included, and the driver is not a guide.'
 actividades:
   - barcelona-private-car-tour-2-hours
   - barcelona-private-car-tour-half-day
@@ -32,7 +32,7 @@ actividades:
   - girona-private-day-trip-car-driver-from-barcelona
 faq:
 - pregunta: How much does a private driver in Barcelona cost?
-  respuesta: '€236 for 2 hours, €415 for 4 hours and €700 for 8 hours, per vehicle rather than per person. The 3-hour night tour costs €336. Day trips to Montserrat, Girona or the Costa Brava run from €815 to €884.'
+  respuesta: '€254 for 2 hours, €415 for 4 hours and €754 for 8 hours, per vehicle rather than per person. The 3-hour night tour costs €362. Day trips to Montserrat, Girona or the Costa Brava run from €815 to €924.'
 - pregunta: Does the driver act as a guide?
   respuesta: 'No. According to the operator, the driver speaks English and is not an official guide: they drive you, wait for you and pick you up, but do not go into the monuments with you. If you want commentary, book a guided visit separately.'
 - pregunta: What does the price include?
@@ -54,13 +54,13 @@ Hiring a private driver in Barcelona does two jobs: it lets you see a lot of the
 
 | If you want… | Option | Per vehicle |
 | --- | --- | --- |
-| The essentials in little time | [Barcelona in 2 hours by car with driver](/en/cities/barcelona/activities/barcelona-private-car-tour-2-hours) | €236 |
+| The essentials in little time | [Barcelona in 2 hours by car with driver](/en/cities/barcelona/activities/barcelona-private-car-tour-2-hours) | €254 |
 | The city with stops | [Half day by car with driver (4 h)](/en/cities/barcelona/activities/barcelona-private-car-tour-half-day) | €415 |
-| A car at your disposal | [Full day by car with driver (8 h)](/en/cities/barcelona/activities/barcelona-private-car-tour-full-day) | €700 |
-| The city lit up | [Barcelona by night by car with driver (3 h)](/en/cities/barcelona/activities/barcelona-by-night-private-car-tour) | €336 |
-| Montserrat without train times | [Private day trip to Montserrat (8 h)](/en/cities/barcelona/activities/montserrat-private-day-trip-car-driver-from-barcelona) | from €843 |
+| A car at your disposal | [Full day by car with driver (8 h)](/en/cities/barcelona/activities/barcelona-private-car-tour-full-day) | €754 |
+| The city lit up | [Barcelona by night by car with driver (3 h)](/en/cities/barcelona/activities/barcelona-by-night-private-car-tour) | €362 |
+| Montserrat without train times | [Private day trip to Montserrat (8 h)](/en/cities/barcelona/activities/montserrat-private-day-trip-car-driver-from-barcelona) | from €908 |
 | Girona at your own pace | [Private day trip to Girona (7 h)](/en/cities/barcelona/activities/girona-private-day-trip-car-driver-from-barcelona) | €815 |
-| Coves and coastal villages | [Private day trip to the Costa Brava (7 h)](/en/cities/barcelona/activities/costa-brava-private-day-trip-from-barcelona) | €858 |
+| Coves and coastal villages | [Private day trip to the Costa Brava (7 h)](/en/cities/barcelona/activities/costa-brava-private-day-trip-from-barcelona) | €924 |
 
 ## 1. What is included (and what isn't)
 
@@ -72,9 +72,9 @@ All the options in the table work the same way: a **private car with driver**, *
 
 ## 2. Two hours, half a day or a full day
 
-- **2 hours (€236):** a drive through the essentials, with the Sagrada Familia, Passeig de Gràcia and the views from Montjuïc. Good as a first look or if you are short of time.
+- **2 hours (€254):** a drive through the essentials, with the Sagrada Familia, Passeig de Gràcia and the views from Montjuïc. Good as a first look or if you are short of time.
 - **Half day, 4 hours (€415):** enough to add stops and get out of the car without rushing.
-- **Full day, 8 hours (€700):** the car is at your disposal all day. The option if you want to combine several neighbourhoods or fit in visits you have booked yourself.
+- **Full day, 8 hours (€754):** the car is at your disposal all day. The option if you want to combine several neighbourhoods or fit in visits you have booked yourself.
 
 Per hour, the full day is the cheapest: €87.50 against €118 for the 2-hour service.
 
@@ -84,9 +84,9 @@ Per hour, the full day is the cheapest: €87.50 against €118 for the 2-hour s
 
 Outside the city is where a private car makes the biggest difference: you leave when it suits you, with no changes, and come back when you like within the hours you booked.
 
-- **Montserrat (8 hours):** from €843.
+- **Montserrat (8 hours):** from €908.
 - **Girona (7 hours):** €815.
-- **Costa Brava (7 hours):** €858.
+- **Costa Brava (7 hours):** €924.
 
 Split between four, that is €204 to €215 each. To decide whether it beats a group trip, the sums are in [private or group day trip from Barcelona](/en/guides/barcelona/private-or-group-day-trip-from-barcelona).
 
@@ -113,4 +113,4 @@ You book on each service's page: pick the date, time and number of people in the
 
 ## In one sentence
 
-A private driver in Barcelona costs €236 for 2 hours, €415 for half a day and €700 for a full day, per vehicle and with pickup from your accommodation; it is transport, not a guided visit, so if you want commentary book a guide as well.
+A private driver in Barcelona costs €254 for 2 hours, €415 for half a day and €754 for a full day, per vehicle and with pickup from your accommodation; it is transport, not a guided visit, so if you want commentary book a guide as well.

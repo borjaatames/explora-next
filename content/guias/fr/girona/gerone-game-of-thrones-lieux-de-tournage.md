@@ -24,7 +24,7 @@ faq:
   - pregunta: "Combien de temps faut-il pour faire l'itinéraire Game of Thrones à pied ?"
     respuesta: "Environ 2 heures sans se presser : tous les lieux se trouvent dans un rayon de 500 mètres, à cinq minutes les uns des autres. En commençant à 9 h, vous arrivez à l'escalier avant les groupes et terminez sur les remparts en milieu de matinée. Les escaliers de la Pujada de Sant Domènec et la montée aux remparts sont raides : avec une poussette ou à mobilité réduite, sautez-les."
   - pregunta: "Une visite guidée Game of Thrones à Gérone vaut-elle le coup ?"
-    respuesta: "Si vous êtes fan, oui : beaucoup d'endroits ont été retouchés numériquement et il est difficile de les reconnaître seul. La visite en petit groupe (4,9★, à partir de 32 €) dure 2 heures, avec 10 personnes maximum, et le guide vous montre chaque scène sur un iPad. Pour les familles ou les groupes de quatre ou plus, la visite privée coûte 260 € par groupe (jusqu'à 8 personnes) et dure 2 h 30 ; aucune n'inclut d'entrées aux monuments."
+    respuesta: "Si vous êtes fan, oui : beaucoup d'endroits ont été retouchés numériquement et il est difficile de les reconnaître seul. La visite en petit groupe (4,9★, à partir de 25 €) dure 2 heures, avec 10 personnes maximum, et le guide vous montre chaque scène sur un iPad. Pour les familles ou les groupes de quatre ou plus, la visite privée coûte 260 € par groupe (jusqu'à 8 personnes) et dure 2 h 30 ; aucune n'inclut d'entrées aux monuments."
   - pregunta: "À quelle heure aller à l'escalier de la cathédrale pour faire des photos sans personne ?"
     respuesta: "Avant 9 h 30 ou après 19 h. L'escalier, de 90 marches, qui a servi de Grand Septuaire de Baelor, se remplit de groupes à partir de 11 h et, à midi, les photos se font avec cent personnes."
 slugs:
@@ -35,7 +35,7 @@ slugs:
   it: girona-trono-di-spade
   pt: girona-guerra-dos-tronos
 reservasArriba: true
-respuestaCorta: 'Gérone a joué **Braavos et Port-Réal** dans la sixième saison. Les lieux de tournage (l''escalier de la cathédrale, El Call, Sant Pere de Galligants, les maisons de l''Onyar) sont à cinq minutes les uns des autres : on les voit à pied en une matinée et sans rien payer. Avec un guide, la **visite en petit groupe** (4,9★, à partir de 32 €) compare chaque scène avec le lieu réel sur un iPad.'
+respuestaCorta: 'Gérone a joué **Braavos et Port-Réal** dans la sixième saison. Les lieux de tournage (l''escalier de la cathédrale, El Call, Sant Pere de Galligants, les maisons de l''Onyar) sont à cinq minutes les uns des autres : on les voit à pied en une matinée et sans rien payer. Avec un guide, la **visite en petit groupe** (4,9★, à partir de 25 €) compare chaque scène avec le lieu réel sur un iPad.'
 actividades:
   - girona-juego-de-tronos-tour-grupo-reducido
   - girona-juego-de-tronos-tour-privado
@@ -52,7 +52,7 @@ imagen_alt: "L'escalier de la cathédrale de Gérone"
 
 | Formule | Activité | À partir de |
 | --- | --- | --- |
-| La mieux notée | [Visite Game of Thrones en petit groupe](/en/cities/girona/activities/girona-game-of-thrones-small-group-tour), 4,9★ (951) | 32 € |
+| La mieux notée | [Visite Game of Thrones en petit groupe](/en/cities/girona/activities/girona-game-of-thrones-small-group-tour), 4,9★ (951) | 25 € |
 | Rien que pour votre groupe | [Visite privée Game of Thrones](/en/cities/girona/activities/girona-game-of-thrones-private-tour), prix par groupe | 260 € |
 | Histoire de Gérone et lieux de tournage | [Visite à pied du Barri Vell](/en/cities/girona/activities/girona-walking-tour-small-group), 4,8★ (826) | 35 € |
 | La cathédrale de l'intérieur | [Cathédrale, Museu d'Art et Sant Feliu](/fr/cities/girona/activities/gerone-billet-cathedrale-musee-art-sant-feliu), 4,5★ (195) | 12 € |

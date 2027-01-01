@@ -5,7 +5,7 @@ respuestaCorta: 'Les dunes sont **gratuites et ouvertes toute la journée**, mai
 categoria: gran-canaria
 slug: dunes-de-maspalomas-comment-les-visiter
 fecha: "2026-06-21"
-fecha_actualizacion: "2026-10-14"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -50,7 +50,7 @@ imagen_alt: "Les dunes de Maspalomas au coucher du soleil"
 | --- | --- | --- |
 | [Balade à dos de dromadaire dans les dunes de Maspalomas](/en/cities/gran-canaria/activities/maspalomas-dunes-camel-ride) | 4,5★ (5 263) | 18 € |
 | [Excursion d'une journée depuis Las Palmas : Guayadeque, Maspalomas et Mogán](/en/cities/gran-canaria/activities/gran-canaria-day-tour-from-las-palmas) | 4,6★ (716) | 48 € |
-| [Buggy tout-terrain dans les ravins du sud](/fr/cities/gran-canaria/activities/gran-canaria-excursion-buggy-tout-terrain-ravins) | 4,8★ (3 728) | 65 € |
+| [Buggy tout-terrain dans les ravins du sud](/fr/cities/gran-canaria/activities/gran-canaria-excursion-buggy-tout-terrain-ravins) | 4,8★ (3 728) | 75 € |
 
 [actividad: paseo-camello-dunas-maspalomas]
 

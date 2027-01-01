@@ -1,11 +1,11 @@
 ---
 titulo: "Os Pátios de Córdova: quando e como vê-los (festival e todo o ano)"
 descripcion: "Guia dos Pátios de Córdova: o que é a Festa dos Pátios (maio), bairros para os ver (San Basilio, Santa Marina), o Palacio de Viana e como vê-los sem filas."
-respuestaCorta: 'A **Festa dos Pátios** dura duas semanas no início de maio (de 4 a 17 em 2026): as casas abrem os pátios **de graça**, das 11h00 às 14h00 e das 18h00 às 22h00. Vá logo de manhã ou ao cair da tarde. No resto do ano, o **Palacio de Viana** tem doze pátios (8,50 €) e um **tour guiado por cinco pátios de San Basilio** custa desde 19 €.'
+respuestaCorta: 'A **Festa dos Pátios** dura duas semanas no início de maio (de 4 a 17 em 2026): as casas abrem os pátios **de graça**, das 11h00 às 14h00 e das 18h00 às 22h00. Vá logo de manhã ou ao cair da tarde. No resto do ano, o **Palacio de Viana** tem doze pátios (8,50 €) e um **tour guiado por cinco pátios de San Basilio** custa desde 20 €.'
 categoria: "cordoba"
 slug: "patios-de-cordova"
 fecha: "2026-08-30"
-fecha_actualizacion: "2026-10-20"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -37,7 +37,7 @@ imagen_alt: "Ruela com vasos azuis na judiaria de Córdova"
 
 | Atividade | Avaliação | Desde |
 | --- | --- | --- |
-| [Os autênticos pátios cordoveses, tour de 2 horas com bilhetes](/en/cities/cordoba/activities/cordoba-patios-tour-with-tickets) | 4,3★ (1.106) | 19 € |
+| [Os autênticos pátios cordoveses, tour de 2 horas com bilhetes](/en/cities/cordoba/activities/cordoba-patios-tour-with-tickets) | 4,3★ (1.106) | 20 € |
 
 O essencial: se vier em maio, vai viver a Córdova mais bonita do ano (mas mais cheia); se vier noutra época, não fica sem pátios.
 

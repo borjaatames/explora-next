@@ -17,7 +17,7 @@ idiomas:
 proveedor: bokun
 urlReserva: ''
 cancelacionGratuita: true
-horasCancelacion: 24
+horasCancelacion: 72
 highlights:
 - Private horse carriage just for your party, up to 4 people
 - A guide versed in Andalusian history explains the places you pass
@@ -50,7 +50,7 @@ informacionImportante:
   - Children must be accompanied by an adult
   - The operator states the horses are protected under Spain's Animal Protection Law, with their own rest areas and working hours
 accesibilidad: Not wheelchair or pushchair accessible.
-politicaCancelacion: Free cancellation with a full refund up to 24 hours before. No refund within 24 hours of the start.
+politicaCancelacion: Free cancellation with a full refund up to 72 hours before. No refund within 72 hours of the start.
 preguntasFrecuentes:
 - pregunta: Is the price per person or per carriage?
   respuesta: 'Per carriage: €298 in total for a private carriage of up to 4 people. Select 1 person when booking, as the operator asks.'
@@ -59,7 +59,7 @@ preguntasFrecuentes:
 - pregunta: Where does it start?
   respuesta: At Calle Adriano 33, in the El Arenal district, near the Maestranza bullring.
 - pregunta: Can I cancel?
-  respuesta: Yes, free of charge up to 24 hours before, with a full refund. No refund within 24 hours of the start.
+  respuesta: Yes, free of charge up to 72 hours before, with a full refund. No refund within 72 hours of the start.
 opinionEditorial: 'A carriage ride is one of Seville''s classic experiences, and this one beats hailing a carriage in the street: a guide rides with you and explains the city as you go, and the carriage is yours alone. It ends with a glass of local wine.
 
 
@@ -91,7 +91,7 @@ galeria:
 - src: /images/actividades/sevilla/maestranza/plaza-toros-maestranza-sevilla-explore-iconic-its-stunning-hero.webp
   alt: 'Maestranza bullring in Seville'
 bokunProductId: 933447
-fecha_actualizacion: '2026-10-24'
+fecha_actualizacion: '2027-01-01'
 privada: true
 precioPorGrupo: true
 ---

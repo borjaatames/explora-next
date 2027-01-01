@@ -4,7 +4,7 @@ descripcion: "The best day trips from Valencia: La Albufera, Sagunto, Xàtiva, P
 categoria: "valencia"
 slug: "day-trips-from-valencia"
 fecha: "2026-08-31"
-fecha_actualizacion: "2026-11-01"
+fecha_actualizacion: "2027-01-01"
 respuestaCorta: 'The best day trip from Valencia is **La Albufera**, 20 minutes away: a boat ride among the rice fields and paella in El Palmar. For history, **Sagunto** (30 minutes by train) and **Xàtiva** (45 minutes) have hilltop castles; for a beach with a castle, **Peñíscola**, an hour and a half north.'
 autor: Borja
 publicada: true
@@ -39,7 +39,7 @@ imagen_alt: "Guadalest and its reservoir"
 
 | Activity | Rating | From |
 | --- | --- | --- |
-| [Guadalest, Altea and Algar Falls](/en/cities/valencia/activities/guadalest-altea-algar-falls-day-trip) | 4.7★ (553) | €30 |
+| [Guadalest, Altea and Algar Falls](/en/cities/valencia/activities/guadalest-altea-algar-falls-day-trip) | 4.7★ (553) | €39 |
 | [Cala Granadella Day Trip from Valencia](/en/cities/valencia/activities/cala-granadella-javea-day-trip) | — | €85 |
 | [San José Caves Day Trip from Valencia](/en/cities/valencia/activities/san-jose-caves-day-trip) | 4.6★ (785) | €55 |
 | [Montanejos by Bus Day Trip](/en/cities/valencia/activities/montanejos-by-bus-day-trip) | — | €42 |

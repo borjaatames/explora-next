@@ -14,7 +14,7 @@ idiomas: []
 proveedor: bokun
 urlReserva: ''
 cancelacionGratuita: true
-horasCancelacion: 24
+horasCancelacion: 72
 minimoPersonas: 2
 highlights:
 - Pickup from your hotel or apartment in Seville
@@ -45,7 +45,7 @@ informacionImportante:
   - 'Two slots: 11:00 (with lunch) or 17:30 (with dinner)'
   - Children must be accompanied by an adult
 accesibilidad: The operator states it is wheelchair and pushchair accessible.
-politicaCancelacion: Free cancellation with a full refund up to 24 hours before. No refund within 24 hours of the start.
+politicaCancelacion: Free cancellation with a full refund up to 72 hours before. No refund within 72 hours of the start.
 preguntasFrecuentes:
 - pregunta: How much is it for two?
   respuesta: From €398 per person, €796 in total for two. For 4 people it's €876 in total, about €219 each.
@@ -54,7 +54,7 @@ preguntasFrecuentes:
 - pregunta: Is hotel pickup included?
   respuesta: Yes, pickup from your hotel or apartment in Seville is included.
 - pregunta: Can I cancel?
-  respuesta: Yes, free of charge up to 24 hours before, with a full refund.
+  respuesta: Yes, free of charge up to 72 hours before, with a full refund.
 opinionEditorial: 'It''s a very complete experience: a market, real cooking in an Andalusian home and a cook with decades of experience who dismantles the paella-and-sangria clichés. You eat what you make, so it doubles as lunch or dinner.
 
 
@@ -92,7 +92,7 @@ galeria:
 - src: https://imgcdn.bokun.tools/00a38fb3-24ee-443a-86d0-d6ebba4f8592.jpg
   alt: 'Students cooking in kitchen caps'
 bokunProductId: 933459
-fecha_actualizacion: '2026-10-24'
+fecha_actualizacion: '2027-01-01'
 privada: true
 ---
 

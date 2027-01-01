@@ -4,7 +4,7 @@ descripcion: "A guide to PortAventura World: the three parks, tickets from €55
 categoria: "tarragona"
 slug: "portaventura-world-guide"
 fecha: "2026-09-08"
-fecha_actualizacion: "2026-10-19"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -37,7 +37,7 @@ actividades:
 
 | Activity | Rating | From |
 | --- | --- | --- |
-| [PortAventura and Ferrari Land 1, 2 or 3-day ticket](/en/cities/tarragona/activities/portaventura-ferrari-land-ticket) | 4.3★ (2,697) | €39 |
+| [PortAventura and Ferrari Land 1, 2 or 3-day ticket](/en/cities/tarragona/activities/portaventura-ferrari-land-ticket) | 4.3★ (2,697) | €46 |
 | [PortAventura + Ferrari Land + Caribe Aquatic Park ticket](/en/cities/tarragona/activities/portaventura-ferrari-caribe-aquatic-ticket) | 4.4★ (711) | €76 |
 
 Which one to buy:

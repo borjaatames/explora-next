@@ -1,11 +1,11 @@
 ---
 titulo: 'Buceo en Tenerife: bautismo de buceo, dónde hacerlo y cuánto cuesta'
 descripcion: 'Guía para bucear en Tenerife por primera vez: qué es un bautismo, dónde hacerlo, con tortugas o desde la orilla, precios, edad mínima y alternativas sin bucear.'
-respuestaCorta: 'Para bucear por primera vez en Tenerife basta un **bautismo de buceo**: explicación, práctica en poca profundidad y una inmersión de **40-50 minutos** con instructor, sin título previo. Cuesta desde **70-75 €** y se hace sobre todo en **Costa Adeje, Los Cristianos, Las Galletas y Abades**. Piden **saber nadar** y, normalmente, **10 años o más**.'
+respuestaCorta: 'Para bucear por primera vez en Tenerife basta un **bautismo de buceo**: explicación, práctica en poca profundidad y una inmersión de **40-50 minutos** con instructor, sin título previo. Cuesta desde **56-80 €** y se hace sobre todo en **Costa Adeje, Los Cristianos, Las Galletas y Abades**. Piden **saber nadar** y, normalmente, **10 años o más**.'
 categoria: tenerife
 slug: buceo-en-tenerife
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -53,11 +53,11 @@ imagen_alt: Buceador haciendo la señal de OK bajo el agua en Tenerife
 | Actividad | Valoración | Desde |
 | --- | --- | --- |
 | [Costa Adeje: bautismo de buceo y esnórquel con tortugas](/ciudades/tenerife/actividades/buceo-esnorquel-tortugas-costa-adeje) | 4,7★ (2.025) | 75 € |
-| [Tenerife: bautismo de buceo en una zona de tortugas](/ciudades/tenerife/actividades/tenerife-bautismo-de-buceo-en-una-zona-de-tortugas) | 4,8★ (916) | 70 € |
+| [Tenerife: bautismo de buceo en una zona de tortugas](/ciudades/tenerife/actividades/tenerife-bautismo-de-buceo-en-una-zona-de-tortugas) | 4,8★ (916) | 56 € |
 | [Tenerife: bautismo de buceo desde la orilla](/ciudades/tenerife/actividades/tenerife-bautismo-de-buceo-desde-la-orilla) | 4,8★ (357) | 75 € |
 | [Tenerife: bautismo de buceo en la playa de Abades](/ciudades/tenerife/actividades/tenerife-bautismo-de-buceo-en-la-playa-de-abades) | 4,7★ (171) | 85 € |
 | [Los Cristianos: experiencia de buceo para todos los niveles](/ciudades/tenerife/actividades/los-cristianos-experiencia-de-buceo-para-todos-los-niveles) | 4,9★ (142) | 87 € |
-| [Tenerife: bautismo de buceo en grupo reducido](/ciudades/tenerife/actividades/tenerife-bautismo-de-buceo-en-grupo-reducido) | 4,7★ (91) | 72 € |
+| [Tenerife: bautismo de buceo en grupo reducido](/ciudades/tenerife/actividades/tenerife-bautismo-de-buceo-en-grupo-reducido) | 4,7★ (91) | 80 € |
 | [Tenerife: buceo privado con tu propio instructor y fotos](/ciudades/tenerife/actividades/tenerife-buceo-privado-con-tu-propio-instructor-y-fotos) | 4,8★ (121) | 97 € |
 | [Tenerife: inmersión de 50 minutos en submarino](/ciudades/tenerife/actividades/submarino-tenerife-inmersion-50-minutos) | 4,8★ (2.670) | 61 € |
 

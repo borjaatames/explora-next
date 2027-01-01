@@ -5,7 +5,7 @@ respuestaCorta: 'Quasi tutte le gite in barca partono dal **sud-ovest di Gran Ca
 categoria: gran-canaria
 slug: gite-in-barca-gran-canaria
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -55,7 +55,7 @@ imagen_alt: Catamarano all'ancora in acque turchesi al largo della costa sud di 
 | [Gran Canaria: catamarano per delfini e balene con snorkeling](/it/cities/gran-canaria/activities/gran-canaria-catamarano-delfini-snorkeling) | 4,4★ (6.154) | 38 € |
 | [Gran Canaria: crociera in catamarano Afrikat con pranzo e bevande](/it/cities/gran-canaria/activities/puerto-rico-catamarano-afrikat-pranzo-bevande) | 4,6★ (1.116) | 77 € |
 | [Gran Canaria: crociera mattutina in catamarano di lusso con pranzo](/it/cities/gran-canaria/activities/gran-canaria-catamarano-lusso-pranzo) | 4,8★ (1.066) | 84 € |
-| [Gran Canaria: gita in yacht condiviso con open bar, stuzzichini e snorkeling](/it/cities/gran-canaria/activities/gran-canaria-yacht-condiviso-open-bar-snorkeling) | 4,7★ (896) | 68 € |
+| [Gran Canaria: gita in yacht condiviso con open bar, stuzzichini e snorkeling](/it/cities/gran-canaria/activities/gran-canaria-yacht-condiviso-open-bar-snorkeling) | 4,7★ (896) | 80 € |
 | [Gran Canaria: catamarano da Pasito Blanco con open bar e snorkeling](/it/cities/gran-canaria/activities/gran-canaria-catamarano-da-pasito-blanco-open-bar-e-snorkeling) | 4,8★ (317) | 60 € |
 | [Gran Canaria: yacht privato fino a 8 persone con open bar](/it/cities/gran-canaria/activities/gran-canaria-yacht-privato-fino-a-8-persone-con-open-bar) | 4,9★ (129) | 540 € a gruppo |
 | [Gran Canaria: gita in barca con snorkeling sulla costa ovest](/it/cities/gran-canaria/activities/gran-canaria-gita-in-barca-con-snorkeling-sulla-costa-ovest) | 4,6★ (69) | 69 € |

@@ -2,7 +2,7 @@
 titulo: 'Alternative Tenerife: private tour of hidden places, coast to Teide'
 slug: alternative-tenerife-private-tour-hidden-places
 ciudad: tenerife
-descripcion: 'Private 8-hour car tour of the Tenerife most visitors drive past: Arco de Tajao, ancient caves, an abandoned dam and leprosarium, Punta de Abona lighthouse, Güímar Valley and up to Izaña and Teide. Guide in English. €150 per person, 1 to 4 people.'
+descripcion: 'Private 8-hour car tour of the Tenerife most visitors drive past: Arco de Tajao, ancient caves, an abandoned dam and leprosarium, Punta de Abona lighthouse, Güímar Valley and up to Izaña and Teide. Guide in English. €150 in total for 1 or 2 people, €250 for 4.'
 slugs:
   en: alternative-tenerife-private-tour-hidden-places
 duracion: 8 hours
@@ -15,6 +15,7 @@ proveedor: bokun
 bokunProductId: 1321075
 urlReserva: ''
 cancelacionGratuita: true
+horasCancelacion: 48
 highlights:
 - 'Private tour by car for 1 to 4 people, with pickup'
 - 'Arco de Tajao, a natural rock arch near the east coast'
@@ -48,15 +49,15 @@ informacionImportante:
   noAptoPara:
   - 'Wheelchair users'
   aTenerEnCuenta:
-  - 'Price in November 2026: €150 per person; the tour is private for 1 to 4 people'
+  - 'Price per group, not per person: €150 for 1 or 2 people, €204 for 3 and €250 for 4'
   - 'Some stops are fixed and others are chosen on the day depending on time, weather and access'
   - 'Several places are abandoned buildings or rough paths: you only go where it is safe on the day'
 accesibilidad: 'Not wheelchair accessible: several stops involve short walks on uneven ground.'
 politicaCancelacion: 'Free cancellation up to 48 hours before the start.'
-opinionEditorial: 'This is not the Tenerife of the brochures, and that is the point. The route mixes odd and slightly eerie places on the dry east coast (the arch, the caves, the abandoned leprosarium) with the climb to Izaña and Teide, so in one day you see two islands. It works best for people who have already done the classic Teide and Masca tours or who like photography and abandoned places. At €150 per person it is better value for 3 or 4 people than for a couple. If it is your first visit and you want the postcard highlights, choose a classic Teide tour first.'
+opinionEditorial: 'This is not the Tenerife of the brochures, and that is the point. The route mixes odd and slightly eerie places on the dry east coast (the arch, the caves, the abandoned leprosarium) with the climb to Izaña and Teide, so in one day you see two islands. It works best for people who have already done the classic Teide and Masca tours or who like photography and abandoned places. At €150 in total for two it is good value for a private tour, and cheaper still per person for 3 or 4. If it is your first visit and you want the postcard highlights, choose a classic Teide tour first.'
 preguntasFrecuentes:
 - pregunta: 'How much does it cost?'
-  respuesta: '€150 per person (November 2026). The tour is private, for groups of 1 to 4 people.'
+  respuesta: 'The price is per group: €150 in total for 1 or 2 people, €204 for 3 and €250 for 4. The tour is private.'
 - pregunta: 'Is pickup included?'
   respuesta: 'Yes. The guide picks you up at your accommodation; give the address when you book.'
 - pregunta: 'Which language does the guide speak?'
@@ -103,9 +104,18 @@ galeria:
   alt: 'View down the Güímar Valley from the pine forest'
 atraccionesRelacionadas:
 - teide
+precioPorGrupo: true
+preciosGrupo:
+- personas: 2
+  total: 150
+- personas: 3
+  total: 204
+- personas: 4
+  total: 250
 publicada: true
 destacada: false
 fecha: '2026-11-27'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## What you will do
@@ -116,7 +126,7 @@ From the ocean you climb through the **Güímar Valley**, with an optional stop 
 
 ## How it works
 
-The tour is **private for 1 to 4 people** and lasts about **8 hours**, by car with an English-speaking guide. You are **picked up at your accommodation**. It costs **€150 per person** and includes parking; food, drinks and any entry fees are extra. Some stops are fixed and others depend on weather and access on the day, and at the abandoned sites you only go where it is safe. Free cancellation up to 48 hours before.
+The tour is **private for 1 to 4 people** and lasts about **8 hours**, by car with an English-speaking guide. You are **picked up at your accommodation**. It costs **€150 in total for 1 or 2 people, €204 for 3 and €250 for 4** and includes parking; food, drinks and any entry fees are extra. Some stops are fixed and others depend on weather and access on the day, and at the abandoned sites you only go where it is safe. Free cancellation up to 48 hours before.
 
 ## Who I recommend it to
 

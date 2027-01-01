@@ -12,7 +12,7 @@ slugs:
   pt: portaventura-ferrari-land-bilhete-1-2-3-dias
 duracion: 1-3 days
 duracionMinutos: 480
-precioDesde: 39
+precioDesde: 46
 moneda: EUR
 idiomas:
 - en
@@ -103,7 +103,7 @@ atraccionesRelacionadas:
 publicada: true
 destacada: false
 fecha: '2026-10-07'
-fecha_actualizacion: '2026-10-07'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## What you will see

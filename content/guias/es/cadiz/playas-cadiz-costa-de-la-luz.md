@@ -5,7 +5,7 @@ respuestaCorta: 'Las mejores playas de Cádiz son **La Caleta** y La Victoria en
 categoria: "cadiz"
 slug: "playas-cadiz-costa-de-la-luz"
 fecha: "2026-06-24"
-fecha_actualizacion: "2026-10-11"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -39,7 +39,7 @@ actividades:
 
 | Actividad | Valoración | Desde |
 | --- | --- | --- |
-| [Paseo en catamarán al atardecer con cava](/ciudades/cadiz/actividades/catamaran-cadiz-atardecer) | 4,6★ (856) | 24,5 € |
+| [Paseo en catamarán al atardecer con cava](/ciudades/cadiz/actividades/catamaran-cadiz-atardecer) | 4,6★ (856) | 27 € |
 | [Barbate: avistamiento de delfines y ballenas en el cabo Trafalgar](/ciudades/cadiz/actividades/avistamiento-delfines-trafalgar-barbate) | 4,1★ (792) | 50 € |
 | [Tour en catamarán por la bahía](/ciudades/cadiz/actividades/catamaran-bahia-de-cadiz) | 4,5★ (453) | 19 € |
 

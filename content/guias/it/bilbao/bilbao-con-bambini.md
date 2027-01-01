@@ -5,7 +5,7 @@ respuestaCorta: 'Bilbao è molto comoda con i bambini: pianeggiante lungo la rí
 categoria: "bilbao"
 slug: "bilbao-con-bambini"
 fecha: "2026-05-11"
-fecha_actualizacion: "2026-10-22"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -40,7 +40,7 @@ actividades:
 | --- | --- | --- |
 | [Giro in barca sulla ría (1 h o 2 h)](/it/cities/bilbao/activities/bilbao-giro-in-barca-ria-portugalete) | 4,2★ (3.389) | 15 € |
 | [Museo e stadio del San Mamés](/en/cities/bilbao/activities/san-mames-stadium-museum-tour) | 4,8★ (1.710) | 16,5 € |
-| [Gaztelugatxe, Bermeo, Mundaka e Guernica con txakoli](/en/cities/bilbao/activities/gaztelugatxe-bermeo-mundaka-guernica-from-bilbao) | 4,7★ (3.229) | 45 € |
+| [Gaztelugatxe, Bermeo, Mundaka e Guernica con txakoli](/en/cities/bilbao/activities/gaztelugatxe-bermeo-mundaka-guernica-from-bilbao) | 4,7★ (3.229) | 49 € |
 
 La chiave è alternare: una mattina di ría e sculture, un pomeriggio di parco o spiaggia. E approfittare del fatto che i trasporti pubblici mettono tutto a portata di mano.
 

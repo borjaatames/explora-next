@@ -42,7 +42,6 @@ noIncluye:
 - Kopfhörer (der Audioguide ist eine App, bring eigene mit)
 - Essen und Trinken (im Palast NICHT erlaubt)
 - Anfahrt zum Palast
-- 'Sonderausstellung «Cayetana, Grande von Spanien» (März-August 2026): im normalen Eintritt enthalten'
 puntoEncuentro:
   texto: 'Geh direkt zum **Haupteingang des Palacio de Las Dueñas** in der Calle Dueñas 5, im Viertel Encarnación-Regina (nördlich der Altstadt). Es gibt keinen Treffpunkt mit Guide: Du gehst in deinem gebuchten Zeitfenster in deinem Tempo hinein, den Audioguide lädst du an der Kasse herunter.'
   descripcionGuia: 'Las Dueñas liegt nördlich der Altstadt, zwischen den Setas und dem Viertel Macarena. Bus: Linien 27, 32 (Haltestelle Encarnación, 8 Min. zu Fuß). Straßenbahn MetroCentro: Haltestelle Plaza Nueva (15 Min. zu Fuß, besser den Bus nehmen). Der Palast hat KEINEN öffentlichen Parkplatz: Nutz das Parkhaus Encarnación oder geh von der Kathedrale zu Fuß (15 Min.). Die Fassade ist sehr unauffällig, ein Portal mit dem Wappen des Hauses Alba, aber innen ist es eine der beeindruckendsten Anlagen Sevillas. Öffnungszeiten: Oktober-März 10:00-18:00 Uhr, April-September 10:00-19:00 Uhr. Letzter Einlass 45 Min. vor Schließung. Plane mit Audioguide 60-75 Min. ein.'
@@ -90,7 +89,7 @@ preguntasFrecuentes:
 opinionEditorial: 'Der **persönlichste und am besten erhaltene Palast des heute noch bewohnenden Adels in Sevilla**: Las Dueñas ist die Residenz des **Hauses Alba** (ältestes Adelsgeschlecht Spaniens, seit 1429) und das Geburtshaus von **Antonio Machado** (1875). Erbaut im 15. und 16. Jahrhundert auf einem ehemaligen Dominikanerinnenkloster, verbindet er gotisch-mudéjare Architektur (15. Jh.), italienische Renaissance und Umbauten aus dem 19. Jahrhundert. Für **15 €** siehst du 9 Innenhöfe, 3 Gärten, 11 kleinere Patios, die Kapelle und Säle mit Cayetanas persönlicher Sammlung (18. Herzogin von Alba), dazu Audioguide in 6 Sprachen und kostenloses WLAN: eines der besten Preis-Leistungs-Verhältnisse bei Adelspalästen in Europa.
 
 
-  **Der Unterschied zur Casa de Pilatos:** Pilatos steht für Architektur des 15.-16. Jahrhunderts mit griechisch-römischen Skulpturen und Kino, Las Dueñas für die neuere Adelsgeschichte (19.-20. Jh.), Antonio Machado und persönliche Einrichtung des 20. Jahrhunderts. Der Audioguide erzählt Anekdoten über berühmte Gäste (Jackie Kennedy, Grace Kelly, Rainier III. von Monaco, Eduard VIII. und Wallis Simpson), die jeden Saal lebendig machen. Die Sonderausstellung **«Cayetana, Grande von Spanien»** (März-August 2026) zum 100. Geburtstag der 18. Herzogin zeigt 200 persönliche Stücke (Kunstwerke, private Gegenstände, Haute-Couture-Kleider) und ist im normalen Eintritt enthalten.
+  **Der Unterschied zur Casa de Pilatos:** Pilatos steht für Architektur des 15.-16. Jahrhunderts mit griechisch-römischen Skulpturen und Kino, Las Dueñas für die neuere Adelsgeschichte (19.-20. Jh.), Antonio Machado und persönliche Einrichtung des 20. Jahrhunderts. Der Audioguide erzählt Anekdoten über berühmte Gäste (Jackie Kennedy, Grace Kelly, Rainier III. von Monaco, Eduard VIII. und Wallis Simpson), die jeden Saal lebendig machen.
 
 
   **Für wen:** Fans der spanischen Adelsgeschichte (Haus Alba) und des Dichters Antonio Machado, Fotografen sevillanischer Innenhöfe, Neugierige, die die High Society des 20. Jahrhunderts interessiert, und alle, die Möbel und Einrichtung des 19. Jahrhunderts mögen. **Für wen nicht:** Wer schon in der Casa de Pilatos war und etwas ganz anderes sucht (beide sind private Adelspaläste), Familien mit Kindern unter 8, denen die Geduld für einen Audioguide fehlt, und sehr eilige Besucher mit weniger als 1 Std. Zeit. **MONTAGS-TIPP:** Geh am Montagnachmittag (16:00 Uhr bis Schließung): Der Eintritt ist dank der Fundación Casa de Alba KOSTENLOS (nur 1 € Bearbeitungsgebühr).
@@ -129,7 +128,7 @@ publicada: true
 indexar: false
 destacada: true
 fecha: '2026-05-17'
-fecha_actualizacion: '2026-05-17'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## Was du siehst
@@ -142,7 +141,6 @@ Ein **Eintritt auf eigene Faust in den Palacio de Las Dueñas**, die Residenz de
 - **Gestalteten Sälen** mit Cayetanas persönlicher Sammlung (18. Herzogin von Alba): Möbel aus dem 19.-20. Jahrhundert, Haute-Couture-Kleider, Familienporträts, private Gegenstände.
 - **Kapelle und Familiensaal** mit Buntglasfenstern und privatem Altar.
 - **Gedenktafel für Antonio Machado** in dem Raum, in dem er 1875 geboren wurde.
-- **Sonderausstellung «Cayetana, Grande von Spanien»** (März-August 2026): 200 persönliche Stücke, im normalen Eintritt enthalten.
 
 ## So läuft es ab
 

@@ -12,7 +12,7 @@ slugs:
   de: aquarium-barcelona-tickets
 duracion: 2–3 Stunden
 duracionMinutos: 150
-precioDesde: 30
+precioDesde: 31
 moneda: EUR
 idiomas:
 - es
@@ -103,7 +103,7 @@ atraccionesRelacionadas:
 publicada: true
 destacada: false
 fecha: '2026-11-04'
-fecha_actualizacion: '2026-11-04'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## Was Sie sehen

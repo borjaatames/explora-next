@@ -2,7 +2,7 @@
 titulo: 'Costa Adeje: entrada a Aqualand con espectáculo de delfines'
 slug: costa-adeje-entrada-a-aqualand-con-espectaculo-de-delfines
 ciudad: tenerife
-descripcion: Entrada a Aqualand Costa Adeje con todas las atracciones acuáticas para todas las edades, el espectáculo de delfines y aparcamiento. Valoración de 4,3/5 en 1.135 opiniones. Desde 37 €.
+descripcion: Entrada a Aqualand Costa Adeje con todas las atracciones acuáticas para todas las edades, el espectáculo de delfines y aparcamiento. Valoración de 4,3/5 en 1.135 opiniones. Desde 39 €.
 slugs:
   es: costa-adeje-entrada-a-aqualand-con-espectaculo-de-delfines
   en: costa-adeje-aqualand-water-park-ticket-with-dolphin-show
@@ -12,7 +12,7 @@ slugs:
   pt: costa-adeje-bilhete-do-aqualand-com-espetaculo-de-golfinhos
 duracion: 7 horas
 duracionMinutos: 420
-precioDesde: 37
+precioDesde: 39
 moneda: EUR
 proveedor: getyourguide
 urlReserva: https://www.getyourguide.com/es-es/activity-t259152/?partner_id=C71NOAW
@@ -80,4 +80,5 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 ---

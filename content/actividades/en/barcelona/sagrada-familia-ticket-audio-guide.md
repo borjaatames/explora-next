@@ -69,7 +69,7 @@ preguntasFrecuentes:
 - pregunta: How is this different from a guided tour?
   respuesta: 'There is no in-person guide here: you enter at your own pace and the audio guide explains as you go. It is the most affordable and flexible option. If you prefer an official guide telling you the symbolism live, check the guided tours.'
 - pregunta: How far in advance should I book?
-  respuesta: 'As early as possible. The Sagrada Familia runs on limited-capacity time slots and is only sold online. In 2026, with the Gaudí Year, demand is exceptional and slots sell out weeks ahead: book 4-8 weeks in advance, more if you go on a long weekend or in summer.'
+  respuesta: 'As early as possible. The Sagrada Familia runs on limited-capacity time slots and is only sold online. Demand is high and slots sell out weeks ahead: book 4-8 weeks in advance, more if you go on a long weekend or in summer.'
 - pregunta: Is it wheelchair accessible?
   respuesta: 'The basilica is: it is accessible and entry is free for visitors with reduced mobility. What is not accessible is going up the towers.'
 variantes: []
@@ -124,7 +124,7 @@ galeria:
   alt: Sagrada Familia basilica with intricate Gothic spires, Barcelona
 guiasRelacionadas:
 - sagrada-familia-which-ticket-to-choose
-fecha_actualizacion: '2026-10-25'
+fecha_actualizacion: '2027-01-01'
 alternativa:
   slug: sagrada-familia-small-group-tour
   motivo: 'Sagrada Familia tickets and tours on GetYourGuide sell out one to two weeks ahead. If your date is gone, this small-group visit (4.7 from 3,700+ reviews) includes skip-the-line entry and has its own allocation:'

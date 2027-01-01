@@ -54,7 +54,7 @@ imagen_alt: "The Onyar river and its colourful houses in Girona"
 | Plan | Activity | From |
 | --- | --- | --- |
 | The essentials with a guide | [Barri Vell small-group walking tour](/en/cities/girona/activities/girona-walking-tour-small-group), 4.8★ (826) | €35 |
-| For fans of the show | [Game of Thrones tour](/en/cities/girona/activities/girona-game-of-thrones-small-group-tour), 4.9★ (951) | €32 |
+| For fans of the show | [Game of Thrones tour](/en/cities/girona/activities/girona-game-of-thrones-small-group-tour), 4.9★ (951) | €25 |
 | Cathedral and museums | [Cathedral, Art Museum and Sant Feliu](/en/cities/girona/activities/girona-cathedral-art-museum-sant-feliu-ticket), 4.5★ (195) | €12 |
 | Jewish quarter with a guide | [Jewish Girona and the Call tour](/en/cities/girona/activities/jewish-girona-guided-tour), 4.9★ (140) | €45 |
 | At your own pace | [Self-guided audio tour with the DareMapp app](/en/cities/girona/activities/self-guided-tour-daremapp-girona) | €5 |

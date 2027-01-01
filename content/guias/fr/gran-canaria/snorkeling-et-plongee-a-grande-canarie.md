@@ -5,7 +5,7 @@ respuestaCorta: Pour le **snorkeling**, le plus simple est **Las Canteras** (Las
 categoria: gran-canaria
 slug: snorkeling-et-plongee-a-grande-canarie
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -58,7 +58,7 @@ imagen_alt: Plongeur à côté d'un banc de poissons dans les eaux de Grande Can
 | [Gran Canaria : programme débutant Discover Scuba Diving](/fr/cities/gran-canaria/activities/gran-canaria-programme-debutant-discover-scuba-diving) | 4,5★ (107) | 99 € |
 | [Gran Canaria : apprendre à plonger avec un expert sur une plage abritée](/fr/cities/gran-canaria/activities/gran-canaria-apprendre-a-plonger-avec-un-expert-sur-une-plage-abritee) | 4,5★ (133) | 85 € |
 | [Gran Canaria : sortie en bateau avec snorkeling sur la côte ouest](/fr/cities/gran-canaria/activities/gran-canaria-sortie-en-bateau-avec-snorkeling-sur-la-cote-ouest) | 4,6★ (69) | 69 € |
-| [Grande Canarie : sortie en yacht partagé avec open bar, en-cas et snorkeling](/fr/cities/gran-canaria/activities/grande-canarie-yacht-partage-open-bar-snorkeling) | 4,7★ (896) | 68 € |
+| [Grande Canarie : sortie en yacht partagé avec open bar, en-cas et snorkeling](/fr/cities/gran-canaria/activities/grande-canarie-yacht-partage-open-bar-snorkeling) | 4,7★ (896) | 80 € |
 
 L'essentiel : pour **voir des poissons sans complication**, faites un snorkeling guidé à Las Canteras ou lors d'une sortie en bateau. Pour **essayer la plongée**, un baptême de 3 heures est la façon la plus sûre de commencer.
 

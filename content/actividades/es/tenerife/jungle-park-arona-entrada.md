@@ -12,7 +12,7 @@ slugs:
   pt: jungle-park-arona-bilhete-zoo
 duracion: 1 día
 duracionMinutos: 360
-precioDesde: 36
+precioDesde: 37
 moneda: EUR
 idiomas: []
 proveedor: getyourguide
@@ -84,7 +84,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-10-31'
-fecha_actualizacion: '2026-10-31'
+fecha_actualizacion: '2027-01-01'
 imagen: /images/actividades/tenerife/jungle-park/ftc-jungle-park-entrada-aguilas.webp
 imagenAlt: "Entrada de Las Águilas Jungle Park, en Arona, con dos grandes esculturas de águilas"
 galeria:

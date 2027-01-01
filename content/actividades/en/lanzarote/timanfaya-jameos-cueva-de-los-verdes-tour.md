@@ -66,7 +66,7 @@ accesibilidad: Not suitable for people with reduced mobility or wheelchair users
 politicaCancelacion: Free cancellation up to 24 hours before, with a full refund.
 preguntasFrecuentes:
 - pregunta: Are all three tickets included?
-  respuesta: 'Yes: the Fire Mountains (Timanfaya), Cueva de los Verdes and Jameos del Agua. Bought yourself in 2026 they add up to at least €64 (30 + 17 + 17).'
+  respuesta: 'Yes: the Fire Mountains (Timanfaya), Cueva de los Verdes and Jameos del Agua. Bought yourself in 2027 they add up to at least €64 (30 + 17 + 17).'
 - pregunta: Is lunch included?
   respuesta: No. There's a one-hour lunch stop and an optional buffet at a local restaurant, paid separately.
 - pregunta: How long do you spend at each place?
@@ -110,7 +110,7 @@ atraccionesRelacionadas:
 publicada: true
 destacada: true
 fecha: '2026-10-24'
-fecha_actualizacion: '2026-10-24'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## What you'll see

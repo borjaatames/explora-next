@@ -4,7 +4,7 @@ descripcion: "Le migliori spiagge di Cadice e della Costa de la Luz: La Caleta, 
 categoria: "cadiz"
 slug: "spiagge-cadice-costa-de-la-luz"
 fecha: "2026-06-24"
-fecha_actualizacion: "2026-10-11"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -39,7 +39,7 @@ actividades:
 
 | Attività | Valutazione | Da |
 | --- | --- | --- |
-| [Catamarano al tramonto con cava](/it/cities/cadiz/activities/cadice-crociera-in-catamarano-al-tramonto) | 4,6★ (856) | 24,50 € |
+| [Catamarano al tramonto con cava](/it/cities/cadiz/activities/cadice-crociera-in-catamarano-al-tramonto) | 4,6★ (856) | 27 € |
 | [Barbate: avvistamento di delfini e balene al largo di Capo Trafalgar](/en/cities/cadiz/activities/dolphin-whale-watching-trafalgar-barbate) | 4,1★ (792) | 50 € |
 | [Giro in catamarano nella baia di Cadice](/it/cities/cadiz/activities/cadice-giro-in-catamarano-baia) | 4,5★ (453) | 19 € |
 

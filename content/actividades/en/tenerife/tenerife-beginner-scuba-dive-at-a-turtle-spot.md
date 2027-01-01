@@ -2,7 +2,7 @@
 titulo: 'Tenerife: Beginner Scuba Dive at a Turtle Spot'
 slug: tenerife-beginner-scuba-dive-at-a-turtle-spot
 ciudad: tenerife
-descripcion: Two-hour try dive for beginners off the south coast of Tenerife, reached by speedboat, with one certified instructor for every two divers, a detailed safety briefing and full equipment. Rated 4.8/5 from 916 reviews. From €70.
+descripcion: Two-hour try dive for beginners off the south coast of Tenerife, reached by speedboat, with one certified instructor for every two divers, a detailed safety briefing and full equipment. Rated 4.8/5 from 916 reviews. From €56.
 slugs:
   es: tenerife-bautismo-de-buceo-en-una-zona-de-tortugas
   en: tenerife-beginner-scuba-dive-at-a-turtle-spot
@@ -12,7 +12,7 @@ slugs:
   pt: tenerife-batismo-de-mergulho-numa-zona-de-tartarugas
 duracion: 2 hours
 duracionMinutos: 120
-precioDesde: 70
+precioDesde: 56
 moneda: EUR
 proveedor: getyourguide
 urlReserva: https://www.getyourguide.com/es-es/activity-t487177/?partner_id=C71NOAW
@@ -83,4 +83,5 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-11-22'
+fecha_actualizacion: '2027-01-01'
 ---

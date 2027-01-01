@@ -5,7 +5,7 @@ metaTitle: 'Ávila Day Trip from Madrid: Walls & Route'
 categoria: madrid
 slug: avila-day-trip-from-madrid
 fecha: "2026-06-06"
-fecha_actualizacion: "2026-09-18"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: '2026-11-03'
 autor: Borja
 publicada: true
@@ -114,7 +114,7 @@ This is not a high-speed line: the train is a regional one, so the timetable is 
 
 ## Guided tour or on your own?
 
-On your own, Ávila is better: time on the walls, an unhurried lunch and the Cuatro Postes at sunset. Tours pair it with another city and give it half a day. If you want to see it with Segovia, the [Ávila and Segovia day trip with tickets](/en/cities/madrid/activities/avila-segovia-day-trip-with-tickets) (from €79) includes San Vicente, the cathedral and Segovia's Alcázar; the [budget option](/en/cities/madrid/activities/avila-segovia-budget-day-trip) (from €51) sees the walls from outside. The [Ávila and Salamanca day trip](/en/cities/madrid/activities/avila-salamanca-day-trip) (from €69) is 11 hours, with the walls included if you choose the option with tickets.
+On your own, Ávila is better: time on the walls, an unhurried lunch and the Cuatro Postes at sunset. Tours pair it with another city and give it half a day. If you want to see it with Segovia, the [Ávila and Segovia day trip with tickets](/en/cities/madrid/activities/avila-segovia-day-trip-with-tickets) (from €79) includes San Vicente, the cathedral and Segovia's Alcázar; the [budget option](/en/cities/madrid/activities/avila-segovia-budget-day-trip) (from €51) sees the walls from outside. The [Ávila and Salamanca day trip](/en/cities/madrid/activities/avila-salamanca-day-trip) (from €92) is 11 hours, with the walls included if you choose the option with tickets.
 
 ## Ávila, Segovia or Toledo?
 

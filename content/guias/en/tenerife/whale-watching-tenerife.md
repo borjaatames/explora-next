@@ -1,10 +1,10 @@
 ---
 titulo: 'Whale and dolphin watching in Tenerife: how to choose a boat'
-descripcion: 'Whale watching in Tenerife: five boat trips compared (€28 to €63 per person), which port to pick, the legal rules for boats, when to go and seasickness tips.'
+descripcion: 'Whale watching in Tenerife: five boat trips compared (€30 to €63 per person), which port to pick, the legal rules for boats, when to go and seasickness tips.'
 categoria: tenerife
 slug: whale-watching-tenerife
 fecha: "2026-06-30"
-fecha_actualizacion: "2026-09-19"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -52,7 +52,7 @@ imagen_alt: "Pilot whale surfacing off Tenerife"
 | Trip | Port | Duration | Rating | From |
 | --- | --- | --- | --- | --- |
 | [Eco-yacht whale and dolphin watching](/en/cities/tenerife/activities/eco-yacht-whale-dolphin-watching-tenerife) | Los Cristianos | 1.5 h | 4.7★ (19,490) | €30 |
-| [Whale watching at the Los Gigantes cliffs](/en/cities/tenerife/activities/whale-watching-los-gigantes-tenerife) | Los Gigantes | 2-3 h | 4.7★ (5,888) | €28 |
+| [Whale watching at the Los Gigantes cliffs](/en/cities/tenerife/activities/whale-watching-los-gigantes-tenerife) | Los Gigantes | 2-3 h | 4.7★ (5,888) | €30 |
 | [Catamaran whale watching, Costa Adeje](/en/cities/tenerife/activities/catamaran-whale-watching-costa-adeje) | Puerto Colón or Los Cristianos | 3 h | 4.7★ (4,314) | €35 |
 | [Catamaran whale watching with buffet lunch](/en/cities/tenerife/activities/catamaran-whale-watching-buffet-tenerife) | South coast (Costa Adeje area) | 5-6 h | 4.8★ (2,242) | €63 |
 | [Private boat from Las Galletas](/en/cities/tenerife/activities/private-whale-watching-boat-las-galletas-tenerife) | Las Galletas | 2 or 3 h | — | €450 per boat |

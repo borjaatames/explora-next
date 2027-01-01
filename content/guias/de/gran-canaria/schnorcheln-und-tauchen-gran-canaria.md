@@ -5,7 +5,7 @@ respuestaCorta: Zum **Schnorcheln** ist **Las Canteras** (Las Palmas) am einfach
 categoria: gran-canaria
 slug: schnorcheln-und-tauchen-gran-canaria
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -58,7 +58,7 @@ imagen_alt: Taucher neben einem Fischschwarm in den Gewässern Gran Canarias
 | [Gran Canaria: Discover-Scuba-Diving-Programm für Anfänger](/de/cities/gran-canaria/activities/gran-canaria-discover-scuba-diving-programm-fuer-anfaenger) | 4,5★ (107) | 99 € |
 | [Gran Canaria: Tauchen lernen mit einem Experten an einem geschützten Strand](/de/cities/gran-canaria/activities/gran-canaria-tauchen-lernen-mit-einem-experten-an-einem-geschuetzten-strand) | 4,5★ (133) | 85 € |
 | [Gran Canaria: Bootsausflug mit Schnorcheln an der Westküste](/de/cities/gran-canaria/activities/gran-canaria-bootsausflug-mit-schnorcheln-an-der-westkueste) | 4,6★ (69) | 69 € |
-| [Gran Canaria: Yachtausflug in kleiner Gruppe mit Open Bar, Snacks und Schnorcheln](/de/cities/gran-canaria/activities/gran-canaria-yachtausflug-schnorcheln-puerto-rico) | 4,7★ (896) | 68 € |
+| [Gran Canaria: Yachtausflug in kleiner Gruppe mit Open Bar, Snacks und Schnorcheln](/de/cities/gran-canaria/activities/gran-canaria-yachtausflug-schnorcheln-puerto-rico) | 4,7★ (896) | 80 € |
 
 Kurz gesagt: Willst du **ohne Aufwand Fische sehen**, schnorchle geführt in Las Canteras oder bei einer Bootstour. Willst du **Tauchen ausprobieren**, ist ein 3-stündiges Schnuppertauchen der sicherste Einstieg.
 

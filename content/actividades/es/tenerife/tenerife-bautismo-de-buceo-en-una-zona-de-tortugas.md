@@ -2,7 +2,7 @@
 titulo: 'Tenerife: bautismo de buceo en una zona de tortugas'
 slug: tenerife-bautismo-de-buceo-en-una-zona-de-tortugas
 ciudad: tenerife
-descripcion: Bautismo de buceo de dos horas para principiantes frente a la costa sur de Tenerife, con llegada en lancha rápida, un instructor titulado por cada dos buceadores, charla de seguridad detallada y equipo completo. Valoración de 4,8/5 en 916 opiniones. Desde 70 €.
+descripcion: Bautismo de buceo de dos horas para principiantes frente a la costa sur de Tenerife, con llegada en lancha rápida, un instructor titulado por cada dos buceadores, charla de seguridad detallada y equipo completo. Valoración de 4,8/5 en 916 opiniones. Desde 56 €.
 slugs:
   es: tenerife-bautismo-de-buceo-en-una-zona-de-tortugas
   en: tenerife-beginner-scuba-dive-at-a-turtle-spot
@@ -12,7 +12,7 @@ slugs:
   pt: tenerife-batismo-de-mergulho-numa-zona-de-tartarugas
 duracion: 2 horas
 duracionMinutos: 120
-precioDesde: 70
+precioDesde: 56
 moneda: EUR
 proveedor: getyourguide
 urlReserva: https://www.getyourguide.com/es-es/activity-t487177/?partner_id=C71NOAW
@@ -83,4 +83,5 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 ---

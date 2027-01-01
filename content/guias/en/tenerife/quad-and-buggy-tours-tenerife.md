@@ -1,11 +1,11 @@
 ---
 titulo: 'Quad and buggy tours in Tenerife: Teide routes, prices and requirements'
 descripcion: 'Quad and buggy tours in Tenerife: routes to Teide by day or at sunset, quad vs buggy, prices, driving licence and minimum age.'
-respuestaCorta: '**Quad and buggy** routes go up from the south (Chío, Arona, La Escalona) or the north (Puerto de la Cruz) to **Teide National Park**, always on **roads**: off-road driving is banned inside the park. They last **3-4 hours** and cost from **€55-60** per person by quad or **around €150-200 per two-seater buggy**. The driver needs a **driving licence**.'
+respuestaCorta: '**Quad and buggy** routes go up from the south (Chío, Arona, La Escalona) or the north (Puerto de la Cruz) to **Teide National Park**, always on **roads**: off-road driving is banned inside the park. They last **3-4 hours** and cost from **€55-60** per person by quad or **around €140-200 per two-seater buggy**. The driver needs a **driving licence**.'
 categoria: tenerife
 slug: quad-and-buggy-tours-tenerife
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -55,7 +55,7 @@ imagen_alt: Buggy on a volcanic road in Teide
 | [Tenerife: 4-Hour Quad Safari to Teide with Pick-Up](/en/cities/tenerife/activities/tenerife-4-hour-quad-safari-to-teide-with-pick-up) | 4.8★ (1,710) | €104 |
 | [Teide by quad from Chío: daytime or sunset](/en/cities/tenerife/activities/teide-quad-tour-from-chio) | 4.7★ (1,640) | €55 |
 | [Tenerife: Guided Buggy Tour in Teide National Park](/en/cities/tenerife/activities/tenerife-guided-buggy-tour-in-teide-national-park) | 4.6★ (853) | €210 per group |
-| [Tenerife: Teide Buggy Tour in the Morning or at Sunset](/en/cities/tenerife/activities/tenerife-teide-buggy-tour-in-the-morning-or-at-sunset) | 4.8★ (549) | €200 per group |
+| [Tenerife: Teide Buggy Tour in the Morning or at Sunset](/en/cities/tenerife/activities/tenerife-teide-buggy-tour-in-the-morning-or-at-sunset) | 4.8★ (549) | €140 per group |
 | [Tenerife: Buggy Tour in Teide National Park, by Day or at Sunset](/en/cities/tenerife/activities/tenerife-buggy-tour-in-teide-national-park-by-day-or-at-sunset) | 4.9★ (170) | €159 per group |
 | [Tenerife: Teide Quad Ride in the Morning or at Sunset from La Escalona](/en/cities/tenerife/activities/tenerife-teide-quad-ride-in-the-morning-or-at-sunset-from-la-escalona) | 4.8★ (359) | €64 |
 | [Teide by quad from Arona: daytime or sunset](/en/cities/tenerife/activities/teide-quad-tour-from-arona) | 4.4★ (813) | €60 |

@@ -5,7 +5,7 @@ respuestaCorta: 'Lo mejor para esnórquel y kayak está en el **sur y suroeste**
 categoria: tenerife
 slug: esnorquel-y-kayak-en-tenerife
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -54,7 +54,7 @@ imagen_alt: Tortuga marina nadando sobre un fondo de arena
 | --- | --- | --- |
 | [Los Cristianos: kayak y esnórquel con fotos y vídeos incluidos](/ciudades/tenerife/actividades/kayak-esnorquel-los-cristianos) | 4,7★ (12.364) | 23 € |
 | [Tenerife: esnórquel en una zona marina protegida con vídeos gratis](/ciudades/tenerife/actividades/tenerife-esnorquel-en-una-zona-marina-protegida-con-videos-gratis) | 4,9★ (762) | 38 € |
-| [Abades: esnórquel guiado con fotos](/ciudades/tenerife/actividades/abades-esnorquel-guiado-con-fotos) | 4,8★ (450) | 30 € |
+| [Abades: esnórquel guiado con fotos](/ciudades/tenerife/actividades/abades-esnorquel-guiado-con-fotos) | 4,8★ (450) | 33 € |
 | [Tenerife: safari en kayak y esnórquel en una reserva marina](/ciudades/tenerife/actividades/tenerife-safari-en-kayak-y-esnorquel-en-una-reserva-marina) | 4,5★ (3.569) | 25 € |
 | [Tenerife: kayak y esnórquel en Los Cristianos con cueva de Palm-Mar](/ciudades/tenerife/actividades/kayak-esnorquel-los-cristianos-cueva-palm-mar) | 4,8★ (962) | 45 € |
 | [Costa Adeje: bautismo de buceo y esnórquel con tortugas](/ciudades/tenerife/actividades/buceo-esnorquel-tortugas-costa-adeje) | 4,7★ (2.025) | 75 € |

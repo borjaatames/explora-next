@@ -5,7 +5,7 @@ metaTitle: "Arrecife Kreuzfahrt-Landgang: Tipps für Lanzarote"
 categoria: "lanzarote"
 slug: "arrecife-kreuzfahrt-landgang"
 fecha: "2026-12-06"
-fecha_actualizacion: "2026-12-06"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -57,7 +57,7 @@ Lanzarote ist eine kleine Insel, und das kommt Kreuzfahrtgästen entgegen: Vom H
 | [Timanfaya, La Geria und El Golfo als Halbtagestour](/en/cities/lanzarote/activities/timanfaya-la-geria-half-day-tour), 4,5★ (793) | 5 Std. 30 Min. | 63 € |
 | [Nationalpark Timanfaya als Halbtagestour](/en/cities/lanzarote/activities/timanfaya-national-park-half-day-tour), 4,3★ (2.901) | 4-6 Std. | 59 € |
 | [Cueva de los Verdes und Jameos del Agua als Halbtagestour](/en/cities/lanzarote/activities/cueva-de-los-verdes-jameos-del-agua-half-day-tour), 4,4★ (416) | 5 Std. | 63 € |
-| [Der Norden Lanzarotes in kleiner Gruppe](/en/cities/lanzarote/activities/northern-lanzarote-small-group-tour), 4,7★ (174) | 5 Std. | 64 € |
+| [Der Norden Lanzarotes in kleiner Gruppe](/en/cities/lanzarote/activities/northern-lanzarote-small-group-tour), 4,7★ (174) | 5 Std. | 75 € |
 | [Weingut Finca Testeina mit Wein- und Schokoladenprobe](/en/cities/lanzarote/activities/finca-testeina-vineyard-wine-chocolate-tasting), 4,8★ (504) | 1 Std. 30 Min. | 24 € |
 
 **Wichtig:** Diese Ausflüge holen an Hotels und Haltepunkten in Arrecife, Costa Teguise und Puerto del Carmen ab, nicht am Schiff. Prüfe vor der Buchung den Haltepunkt in Arrecife, der deiner Pier am nächsten liegt, und die Rückkehrzeit.

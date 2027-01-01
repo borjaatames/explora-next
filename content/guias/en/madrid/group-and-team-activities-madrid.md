@@ -59,7 +59,7 @@ Planning something for a group of friends, a big family or a work team in Madrid
 | [El Escorial and Cuelgamuros, private](/en/cities/madrid/activities/el-escorial-royal-monastery-private-day-tour) | 5 h 30 min | €1,920 for 6 | Day trip with pick-up and tickets |
 | [Century-old taverns, private tour](/en/cities/madrid/activities/madrid-oldest-taverns-private-tour) | 2 h 10 min | €127 per person | After-work drinks or a team dinner |
 | [Jewish Madrid, private tour](/en/cities/madrid/activities/madrid-jewish-history-private-walking-tour) | 2 h | €450 for 6 | History-minded groups |
-| [Royal Palace, private visit](/en/cities/madrid/activities/royal-palace-madrid-private-tour) | 2 h 30 min | €148.44 per person | A cultural visit at a time you choose |
+| [Royal Palace, private visit](/en/cities/madrid/activities/royal-palace-madrid-private-tour) | 2 h 30 min | €140.63 per person | A cultural visit at a time you choose |
 | [Paella and sangria workshop](/en/cities/madrid/activities/madrid-paella-sangria-workshop-city-center) | 3 h | €59 per person | Informal team building (shared group) |
 | [Family winery with a sommelier](/en/cities/madrid/activities/madrid-family-winery-half-day-sommelier-tasting) | 4 h 30 min | €110 per person | Groups of up to 8 |
 
@@ -115,7 +115,7 @@ A driver and an **official guide** pick you up at your hotel at 9 am or 10 am an
 
 ## Private cultural visits
 
-The **private Royal Palace visit** (€148.44 per person, minimum 2) includes an official guide, skip-the-line entry and hotel pick-up, and you choose the start time. The **Prado Museum** private visit (€146 per person) lasts three hours. Both suit clients or colleagues in town on business with a free morning.
+The **private Royal Palace visit** (€140.63 per person, minimum 2) includes an official guide, skip-the-line entry and hotel pick-up, and you choose the start time. The **Prado Museum** private visit (€146 per person) lasts three hours. Both suit clients or colleagues in town on business with a free morning.
 
 [actividad: palacio-real-visita-privada-guia-oficial]
 

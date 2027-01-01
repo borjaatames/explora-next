@@ -2,7 +2,7 @@
 titulo: 'Teneriffa: Schnuppertauchen für Anfänger bei den Schildkröten'
 slug: teneriffa-schnuppertauchen-fuer-anfaenger-bei-den-schildkroeten
 ciudad: tenerife
-descripcion: Zwei Stunden Schnuppertauchen für Anfänger an der Südküste Teneriffas, mit dem Schnellboot zum Tauchplatz, einem zertifizierten Tauchlehrer für je zwei Taucher, ausführlicher Sicherheitseinweisung und kompletter Ausrüstung. 4,8/5 bei 916 Bewertungen. Ab 70 €.
+descripcion: Zwei Stunden Schnuppertauchen für Anfänger an der Südküste Teneriffas, mit dem Schnellboot zum Tauchplatz, einem zertifizierten Tauchlehrer für je zwei Taucher, ausführlicher Sicherheitseinweisung und kompletter Ausrüstung. 4,8/5 bei 916 Bewertungen. Ab 56 €.
 slugs:
   es: tenerife-bautismo-de-buceo-en-una-zona-de-tortugas
   en: tenerife-beginner-scuba-dive-at-a-turtle-spot
@@ -12,7 +12,7 @@ slugs:
   pt: tenerife-batismo-de-mergulho-numa-zona-de-tartarugas
 duracion: 2 Stunden
 duracionMinutos: 120
-precioDesde: 70
+precioDesde: 56
 moneda: EUR
 proveedor: getyourguide
 urlReserva: https://www.getyourguide.com/es-es/activity-t487177/?partner_id=C71NOAW
@@ -83,4 +83,5 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-11-22'
+fecha_actualizacion: '2027-01-01'
 ---

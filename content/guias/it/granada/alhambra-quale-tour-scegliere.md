@@ -25,7 +25,7 @@ slugs:
   fr: alhambra-quelle-visite-choisir
   it: alhambra-quale-tour-scegliere
   pt: alhambra-que-tour-escolher
-respuestaCorta: 'Sei dei tour dell''Alhambra in vendita sono **lo stesso percorso di 3 ore** (Alcazaba, Palazzi Nasridi, Generalife) a prezzi tra 49 e 99 €, quindi prenota il più economico con posti nella tua data, di solito **Visita guidata al Generalife da 49 €** o **Ingresso e visita guidata da 50 €**. Solo la **visita notturna**, il **tour privato** e il **biglietto per i soli giardini** sono davvero diversi. Prenota con settimane di anticipo: le fasce orarie dei Palazzi Nasridi si esauriscono.'
+respuestaCorta: 'Sei dei tour dell''Alhambra in vendita sono **lo stesso percorso di 3 ore** (Alcazaba, Palazzi Nasridi, Generalife) a prezzi tra 49 e 99 €, quindi prenota il più economico con posti nella tua data, di solito **Visita guidata al Generalife da 49 €** o **Ingresso e visita guidata da 55 €**. Solo la **visita notturna**, il **tour privato** e il **biglietto per i soli giardini** sono davvero diversi. Prenota con settimane di anticipo: le fasce orarie dei Palazzi Nasridi si esauriscono.'
 reservasArriba: true
 actividades:
   - entrada-y-tour-guiado-alhambra
@@ -61,11 +61,11 @@ Queste sei offerte descrivono lo stesso percorso — Alcazaba, Palazzi Nasridi e
 | [Granada: Alhambra con guida, Palazzi Nasridi, Alcazaba e Generalife](/it/cities/granada/activities/granada-alhambra-visita-guidata-nasridi-alcazaba-generalife) | 55 € | Biglietti inclusi per i Palazzi Nasridi, l'Alcazaba e il Generalife |
 | [Visita guidata al Generalife](/it/cities/granada/activities/visita-guidata-alhambra-generalife) | 49 € | Il più economico dei sei. Ripartizione standard tra le tre aree |
 | [Alhambra e Palazzi Nasridi: tour privato salta la fila](/it/cities/granada/activities/alhambra-palazzi-nasridi-tour-privato-salta-fila) | 278 € per gruppo | Tour privato di circa 3 ore solo per il tuo gruppo |
-| [Palazzi Nasridi salta la fila](/en/cities/granada/activities/alhambra-nasrid-palaces-skip-the-line) (solo in spagnolo, inglese e francese) | 53 € | Stesso percorso, prezzo medio-alto |
+| [Palazzi Nasridi salta la fila](/en/cities/granada/activities/alhambra-nasrid-palaces-skip-the-line) (solo in spagnolo, inglese e francese) | 55 € | Stesso percorso, prezzo medio-alto |
 | [Visita guidata con biglietti](/en/cities/granada/activities/alhambra-guided-tour-with-tickets) | 99 € | Stesso percorso, il prezzo più alto del gruppo |
 | [Senza attese, Palazzi Nasridi](/it/cities/granada/activities/alhambra-palazzi-nasridi-visita-guidata-senza-attese) | 96 € | Tra i più cari del gruppo, senza differenze di contenuto che lo giustifichino |
 
-**Consiglio onesto**: in questo tour standard, ciò che determina davvero la tua esperienza è la fascia oraria d'ingresso ai Palazzi Nasridi che ti viene assegnata (è la stessa con qualunque operatore prenoti), non l'operatore in sé. Prenota quello più economico e con disponibilità nella tua data — di solito [Ingresso e visita guidata](/en/cities/granada/activities/alhambra-entry-and-guided-tour) (50 €) o [Visita guidata al Generalife](/it/cities/granada/activities/visita-guidata-alhambra-generalife) (49 €). L'unica differenza reale che abbiamo trovato è che [il tour in piccolo gruppo](/en/cities/granada/activities/alhambra-small-group-tour) dedica più tempo al Generalife, se per te i giardini contano più dei Palazzi.
+**Consiglio onesto**: in questo tour standard, ciò che determina davvero la tua esperienza è la fascia oraria d'ingresso ai Palazzi Nasridi che ti viene assegnata (è la stessa con qualunque operatore prenoti), non l'operatore in sé. Prenota quello più economico e con disponibilità nella tua data — di solito [Ingresso e visita guidata](/en/cities/granada/activities/alhambra-entry-and-guided-tour) (55 €) o [Visita guidata al Generalife](/it/cities/granada/activities/visita-guidata-alhambra-generalife) (49 €). L'unica differenza reale che abbiamo trovato è che [il tour in piccolo gruppo](/en/cities/granada/activities/alhambra-small-group-tour) dedica più tempo al Generalife, se per te i giardini contano più dei Palazzi.
 
 [actividad: alhambra-entry-and-guided-tour]
 

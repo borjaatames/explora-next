@@ -5,7 +5,7 @@ metaTitle: 'Entrada nominativa Alhambra: nombre, DNI y pasaporte'
 categoria: granada
 slug: alhambra-entrada-nominativa-dni-pasaporte
 fecha: "2026-07-04"
-fecha_actualizacion: "2026-10-03"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: '2026-11-08'
 autor: Borja
 publicada: true
@@ -58,7 +58,7 @@ Las **entradas de la Alhambra son nominativas**: cada una lleva el nombre y el n
 
 | Si buscas… | Opción | Desde |
 | --- | --- | --- |
-| Entrar con guía | [Entrada y tour guiado con Palacios Nazaríes](/ciudades/granada/actividades/entrada-y-tour-guiado-alhambra), 4,7★ (3.516) | 50 € |
+| Entrar con guía | [Entrada y tour guiado con Palacios Nazaríes](/ciudades/granada/actividades/entrada-y-tour-guiado-alhambra), 4,7★ (3.516) | 55 € |
 | La más elegida | [Visita guiada a la Alhambra y los Nazaríes](/ciudades/granada/actividades/visita-guiada-alhambra-generalife), 4,7★ (21.100) | 49 € |
 | Grupo pequeño | [Alhambra y Palacios Nazaríes en grupo reducido](/ciudades/granada/actividades/alhambra-grupo-reducido), 4,8★ (890) | 55 € |
 | Si solo quedan noches | [Visita nocturna a los Palacios Nazaríes](/ciudades/granada/actividades/alhambra-visita-nocturna), 4,9★ (288) | 54 € |

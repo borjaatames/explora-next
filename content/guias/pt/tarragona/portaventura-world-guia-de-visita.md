@@ -5,7 +5,7 @@ respuestaCorta: 'O PortAventura World tem três parques: o PortAventura Park, o 
 categoria: "tarragona"
 slug: "portaventura-world-guia-de-visita"
 fecha: "2026-09-08"
-fecha_actualizacion: "2026-10-19"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -37,7 +37,7 @@ actividades:
 
 | Atividade | Avaliação | Desde |
 | --- | --- | --- |
-| [Bilhete para o PortAventura e Ferrari Land de 1, 2 ou 3 dias](/pt/cities/tarragona/activities/portaventura-ferrari-land-bilhete-1-2-3-dias) | 4,3★ (2.697) | 39 € |
+| [Bilhete para o PortAventura e Ferrari Land de 1, 2 ou 3 dias](/pt/cities/tarragona/activities/portaventura-ferrari-land-bilhete-1-2-3-dias) | 4,3★ (2.697) | 46 € |
 
 A regra de ouro: **um dia por parque**. Tentar ver tudo num dia é a receita para acabar de rastos e sem andar no melhor.
 

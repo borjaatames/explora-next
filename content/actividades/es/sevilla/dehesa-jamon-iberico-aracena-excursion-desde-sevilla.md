@@ -8,7 +8,7 @@ slugs:
   en: iberian-ham-farm-aracena-day-trip-from-seville
 duracion: 8 horas
 duracionMinutos: 480
-precioDesde: 422
+precioDesde: 446
 moneda: EUR
 idiomas:
 - es
@@ -53,7 +53,7 @@ politicaCancelacion: Cancelación gratuita hasta 24 horas antes del inicio, con 
 opinionEditorial: Para quien le guste comer, ver de dónde sale el jamón ibérico, con los cerdos sueltos bajo las encinas, cambia la forma de entenderlo. La sierra de Aracena además es preciosa y muy poco conocida por el turismo internacional. Es una excursión privada y por tanto cara; tiene más sentido en grupo.
 preguntasFrecuentes:
 - pregunta: ¿Cuánto cuesta para dos personas?
-  respuesta: Desde 422 € por persona, 844 € en total para dos. El precio total cambia según el número de personas y aparece en el calendario al elegir fecha y grupo.
+  respuesta: Desde 446 € por persona, 892 € en total para dos. El precio total cambia según el número de personas y aparece en el calendario al elegir fecha y grupo.
 - pregunta: ¿Qué se visita?
   respuesta: Una dehesa familiar de cerdo ibérico en la zona de Aracena y un secadero, donde se explica el proceso del jamón y se hace la cata. Después, paseo guiado por Aracena y su castillo, tiempo libre para compras y parada en Alájar.
 - pregunta: ¿Está incluida la comida?
@@ -100,7 +100,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-10-10'
-fecha_actualizacion: '2026-10-10'
+fecha_actualizacion: '2027-01-01'
 privada: true
 ---
 

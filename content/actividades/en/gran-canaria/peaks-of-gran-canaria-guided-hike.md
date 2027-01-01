@@ -9,7 +9,7 @@ slugs:
   de: gran-canaria-gipfelwanderung-mit-bergfuehrer
 duracion: 8 hours
 duracionMinutos: 480
-precioDesde: 70
+precioDesde: 80
 moneda: EUR
 idiomas:
 - en
@@ -87,7 +87,7 @@ atraccionesRelacionadas:
 publicada: true
 destacada: false
 fecha: '2026-10-31'
-fecha_actualizacion: '2026-10-31'
+fecha_actualizacion: '2027-01-01'
 imagen: /images/actividades/gran-canaria/roque-nublo/fgc-sendero-pinar-roque-nublo.webp
 imagenAlt: "Trail through Canary pines with Roque Nublo behind"
 galeria:

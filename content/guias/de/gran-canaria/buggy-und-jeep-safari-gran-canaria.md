@@ -1,11 +1,11 @@
 ---
 titulo: 'Buggy-Touren und Jeep-Safari auf Gran Canaria: durch die Schluchten des Südens'
 descripcion: 'Ratgeber zu Buggy-Touren und Jeep-Safaris auf Gran Canaria: Strecken, Dauer, Preise, welcher Führerschein nötig ist und ob du selbst fährst oder mitfährst.'
-respuestaCorta: '**Buggy-Touren** führen über Schotterpisten durch die Schluchten im Süden Gran Canarias bei **Maspalomas** und dauern **2-3 Stunden**: ab **65 €** pro Person oder etwa **150 €** pro 4-Sitzer-Buggy. Eine **Jeep-Safari** (5 Stunden, ab **69 €**) bringt dich mit Fahrer zu Stauseen, Tälern und Bergdörfern. Zum Buggyfahren brauchst du einen Autoführerschein.'
+respuestaCorta: '**Buggy-Touren** führen über Schotterpisten durch die Schluchten im Süden Gran Canarias bei **Maspalomas** und dauern **2-3 Stunden**: ab **75 €** pro Person oder etwa **150 €** pro 4-Sitzer-Buggy. Eine **Jeep-Safari** (5 Stunden, ab **69 €**) bringt dich mit Fahrer zu Stauseen, Tälern und Bergdörfern. Zum Buggyfahren brauchst du einen Autoführerschein.'
 categoria: gran-canaria
 slug: buggy-und-jeep-safari-gran-canaria
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -33,7 +33,7 @@ faq:
 - pregunta: Brauche ich einen Führerschein für den Buggy auf Gran Canaria?
   respuesta: Ja, zum Fahren brauchst du einen gültigen Autoführerschein (und musst ihn dabeihaben). Beifahrer brauchen keinen; das Mindestalter für Mitfahrer hängt vom Anbieter ab.
 - pregunta: Was kostet eine Buggy-Tour auf Gran Canaria?
-  respuesta: Touren von 2-3 Stunden kosten ab etwa 65 € pro Person im geteilten Buggy oder 120-150 € pro Buggy mit 2 oder 4 Sitzen. Eine halbtägige Jeep-Safari mit Fahrer kostet etwa 69 € pro Person.
+  respuesta: Touren von 2-3 Stunden kosten ab etwa 75 € pro Person im geteilten Buggy oder 120-150 € pro Buggy mit 2 oder 4 Sitzen. Eine halbtägige Jeep-Safari mit Fahrer kostet etwa 69 € pro Person.
 - pregunta: Buggy oder Jeep-Safari?
   respuesta: 'Der Buggy heißt selbst fahren und Adrenalin auf Pisten, in 2-3 Stunden. Die Jeep-Safari ist entspannter: Du wirst gefahren, siehst in einem halben Tag mehr Landschaft und hältst an Aussichtspunkten und in Dörfern. Mit Kindern oder ohne Lust aufs Fahren: lieber Jeep.'
 - pregunta: Was ziehe ich zur Buggy-Tour an?
@@ -48,7 +48,7 @@ imagen_alt: Buggy auf einer Schotterpiste in den Bergen im Süden Gran Canarias
 
 | Aktivität | Bewertung | Ab |
 | --- | --- | --- |
-| [Gran Canaria: Offroad-Buggytour durch die Schluchten im Süden](/de/cities/gran-canaria/activities/gran-canaria-buggy-tour-offroad-schluchten) | 4,8★ (3.728) | 65 € |
+| [Gran Canaria: Offroad-Buggytour durch die Schluchten im Süden](/de/cities/gran-canaria/activities/gran-canaria-buggy-tour-offroad-schluchten) | 4,8★ (3.728) | 75 € |
 | [Süden von Gran Canaria: Jeepsafari durch Täler, Stauseen und Dörfer](/de/cities/gran-canaria/activities/gran-canaria-jeepsafari-im-sueden) | 4,5★ (1.443) | 69 € |
 | [Gran Canaria: Buggy-Tour offroad mit Hoteltransfer](/de/cities/gran-canaria/activities/gran-canaria-buggy-tour-offroad-buggy-pirates) | 4,8★ (1.072) | 70 € |
 | [Ab Maspalomas: Buggytour im Viersitzer durch Vulkanlandschaften](/de/cities/gran-canaria/activities/ab-maspalomas-buggytour-im-viersitzer-durch-vulkanlandschaften) | 4,3★ (259) | 150 € pro Gruppe |

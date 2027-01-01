@@ -66,7 +66,7 @@ accesibilidad: Ne convient pas aux personnes à mobilité réduite ni aux person
 politicaCancelacion: Annulation gratuite jusqu'à 24 heures avant, avec remboursement intégral.
 preguntasFrecuentes:
 - pregunta: Les trois billets sont-ils inclus ?
-  respuesta: 'Oui : les Montagnes de Feu (Timanfaya), la Cueva de los Verdes et Jameos del Agua. Achetés par vous-même en 2026, ils coûtent au moins 64 € au total (30 + 17 + 17).'
+  respuesta: 'Oui : les Montagnes de Feu (Timanfaya), la Cueva de los Verdes et Jameos del Agua. Achetés par vous-même en 2027, ils coûtent au moins 64 € au total (30 + 17 + 17).'
 - pregunta: Le déjeuner est-il inclus ?
   respuesta: Non. Une pause déjeuner d'une heure est prévue, avec un buffet facultatif dans un restaurant local, à payer à part.
 - pregunta: Combien de temps passe-t-on à chaque endroit ?
@@ -107,7 +107,7 @@ atraccionesRelacionadas:
 publicada: true
 destacada: true
 fecha: '2026-10-24'
-fecha_actualizacion: '2026-10-24'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## Ce que vous verrez

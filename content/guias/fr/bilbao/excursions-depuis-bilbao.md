@@ -4,7 +4,7 @@ descripcion: "Les meilleures excursions d'une journée depuis Bilbao : Gazteluga
 categoria: "bilbao"
 slug: "excursions-depuis-bilbao"
 fecha: "2026-08-24"
-fecha_actualizacion: "2026-11-01"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -25,7 +25,7 @@ slugs:
   it: gite-da-bilbao
   pt: escapadinhas-a-partir-de-bilbau
 reservasArriba: true
-respuestaCorta: 'L''excursion phare est **San Juan de Gaztelugatxe** (45 min) : l''entrée est gratuite mais, en haute saison, elle exige une **réservation par créneau horaire** (tous les jours du 15 juin au 20 septembre, à la Semaine sainte, pendant les ponts et de nombreux week-ends). Combinez-la avec Bermeo, Mundaka et Gernika dans une excursion à partir de 45 €. **Saint-Sébastien** est à une heure et se visite bien dans la journée, par vos propres moyens ou en excursion (à partir de 45 €).'
+respuestaCorta: 'L''excursion phare est **San Juan de Gaztelugatxe** (45 min) : l''entrée est gratuite mais, en haute saison, elle exige une **réservation par créneau horaire** (tous les jours du 15 juin au 20 septembre, à la Semaine sainte, pendant les ponts et de nombreux week-ends). Combinez-la avec Bermeo, Mundaka et Gernika dans une excursion à partir de 49 €. **Saint-Sébastien** est à une heure et se visite bien dans la journée, par vos propres moyens ou en excursion (à partir de 45 €).'
 actividades:
   - gaztelugatxe-bermeo-mundaka-guernica-desde-bilbao
   - san-sebastian-hondarribia-getaria-desde-bilbao
@@ -39,7 +39,7 @@ actividades:
 
 | Activité | Note | À partir de |
 | --- | --- | --- |
-| [Gaztelugatxe, Bermeo, Mundaka et Guernica avec txakoli](/en/cities/bilbao/activities/gaztelugatxe-bermeo-mundaka-guernica-from-bilbao) | 4,7★ (3 229) | 45 € |
+| [Gaztelugatxe, Bermeo, Mundaka et Guernica avec txakoli](/en/cities/bilbao/activities/gaztelugatxe-bermeo-mundaka-guernica-from-bilbao) | 4,7★ (3 229) | 49 € |
 | [Saint-Sébastien, Hondarribia et Getaria](/en/cities/bilbao/activities/san-sebastian-hondarribia-getaria-from-bilbao) | 4,6★ (1 022) | 35 € |
 | [Biarritz, Saint-Jean-de-Luz et Saint-Sébastien](/en/cities/bilbao/activities/biarritz-saint-jean-de-luz-san-sebastian-from-bilbao) | 4,7★ (898) | 70 € |
 

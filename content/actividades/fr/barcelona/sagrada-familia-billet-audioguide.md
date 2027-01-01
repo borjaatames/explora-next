@@ -69,7 +69,7 @@ preguntasFrecuentes:
 - pregunta: Quelle différence avec une visite guidée ?
   respuesta: 'Ici, pas de guide en personne : vous visitez à votre rythme et l''audioguide vous explique au fur et à mesure. C''est l''option la moins chère et la plus souple. Si vous préférez qu''un guide officiel vous explique la symbolique en direct, regardez les visites guidées.'
 - pregunta: Combien de temps à l'avance faut-il réserver ?
-  respuesta: 'Le plus tôt possible. La Sagrada Família fonctionne avec des créneaux à capacité limitée, vendus uniquement en ligne. En 2026, Année Gaudí, la demande est exceptionnelle et les créneaux sont complets des semaines à l''avance : réservez 4 à 8 semaines avant, davantage pour un pont ou l''été.'
+  respuesta: 'Le plus tôt possible. La Sagrada Família fonctionne avec des créneaux à capacité limitée, vendus uniquement en ligne. La demande est forte et les créneaux sont complets des semaines à l''avance : réservez 4 à 8 semaines avant, davantage pour un pont ou l''été.'
 - pregunta: Est-ce accessible en fauteuil roulant ?
   respuesta: 'La basilique, oui : elle est accessible et l''entrée est gratuite pour les personnes à mobilité réduite. La montée dans les tours, en revanche, ne l''est pas.'
 variantes: []
@@ -124,7 +124,7 @@ galeria:
   alt: La basilique de la Sagrada Família et ses flèches ouvragées, à Barcelone
 guiasRelacionadas:
 - sagrada-familia-quel-billet-choisir
-fecha_actualizacion: '2026-11-05'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## Ce que vous verrez

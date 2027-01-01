@@ -8,7 +8,7 @@ slugs:
   es: excursion-toledo-segovia-avila
 duracion: 12 hours
 duracionMinutos: 720
-precioDesde: 78
+precioDesde: 83
 moneda: EUR
 idiomas:
 - en
@@ -120,7 +120,7 @@ numeroOpiniones: 1330
 publicada: true
 destacada: false
 fecha: '2026-05-05'
-fecha_actualizacion: '2026-10-25'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## What you will see

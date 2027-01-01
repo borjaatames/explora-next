@@ -14,7 +14,7 @@ idiomas: []
 proveedor: bokun
 urlReserva: ''
 cancelacionGratuita: true
-horasCancelacion: 24
+horasCancelacion: 72
 minimoPersonas: 2
 highlights:
 - Private tour, just your party
@@ -47,7 +47,7 @@ informacionImportante:
   - Tell the operator about allergies, intolerances or if you want the vegetarian option when booking
   - Children must be accompanied by an adult
 accesibilidad: The operator does not state that it is wheelchair accessible.
-politicaCancelacion: Free cancellation with a full refund up to 24 hours before. No refund within 24 hours of the start.
+politicaCancelacion: Free cancellation with a full refund up to 72 hours before. No refund within 72 hours of the start.
 preguntasFrecuentes:
 - pregunta: What will we eat and drink?
   respuesta: 'Three tapas and drinks per person across three traditional taverns: some well-known Córdoba dishes and others most visitors never come across.'
@@ -96,7 +96,7 @@ galeria:
 - src: https://imgcdn.bokun.tools/c16a3fe5-5325-4312-9556-74a59869f2b4.jpg
   alt: A tapa served on a tavern counter with barrels behind
 bokunProductId: 83911
-fecha_actualizacion: '2026-10-24'
+fecha_actualizacion: '2027-01-01'
 privada: true
 ---
 

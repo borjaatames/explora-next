@@ -4,7 +4,7 @@ descripcion: "Las mejores escapadas de un día desde Bilbao: Gaztelugatxe, San S
 categoria: "bilbao"
 slug: "escapadas-desde-bilbao"
 fecha: "2026-08-24"
-fecha_actualizacion: "2026-11-01"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -25,7 +25,7 @@ slugs:
   it: gite-da-bilbao
   pt: escapadinhas-a-partir-de-bilbau
 reservasArriba: true
-respuestaCorta: 'La escapada estrella es **San Juan de Gaztelugatxe** (45 min): la entrada es gratis pero en temporada alta exige **reserva por franja horaria** (a diario del 15 de junio al 20 de septiembre, Semana Santa, puentes y muchos fines de semana). Combínala con Bermeo, Mundaka y Gernika en una excursión desde 45 €. **San Sebastián** está a una hora y se hace bien en el día, por libre o con tour (desde 45 €).'
+respuestaCorta: 'La escapada estrella es **San Juan de Gaztelugatxe** (45 min): la entrada es gratis pero en temporada alta exige **reserva por franja horaria** (a diario del 15 de junio al 20 de septiembre, Semana Santa, puentes y muchos fines de semana). Combínala con Bermeo, Mundaka y Gernika en una excursión desde 49 €. **San Sebastián** está a una hora y se hace bien en el día, por libre o con tour (desde 45 €).'
 actividades:
   - gaztelugatxe-bermeo-mundaka-guernica-desde-bilbao
   - san-sebastian-hondarribia-getaria-desde-bilbao
@@ -48,7 +48,7 @@ faq:
 
 | Actividad | Valoración | Desde |
 | --- | --- | --- |
-| [Gaztelugatxe, Bermeo, Mundaka y Guernica con txakoli](/ciudades/bilbao/actividades/gaztelugatxe-bermeo-mundaka-guernica-desde-bilbao) | 4,7★ (3.229) | 45 € |
+| [Gaztelugatxe, Bermeo, Mundaka y Guernica con txakoli](/ciudades/bilbao/actividades/gaztelugatxe-bermeo-mundaka-guernica-desde-bilbao) | 4,7★ (3.229) | 49 € |
 | [San Sebastián, Hondarribia y Getaria](/ciudades/bilbao/actividades/san-sebastian-hondarribia-getaria-desde-bilbao) | 4,6★ (1.022) | 35 € |
 | [Biarritz, San Juan de Luz y San Sebastián](/ciudades/bilbao/actividades/biarritz-san-juan-de-luz-san-sebastian-desde-bilbao) | 4,7★ (898) | 70 € |
 

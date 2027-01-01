@@ -16,7 +16,7 @@ idiomas:
 proveedor: bokun
 urlReserva: ''
 cancelacionGratuita: true
-horasCancelacion: 24
+horasCancelacion: 72
 minimoPersonas: 2
 highlights:
 - 2-hour private visit just for your party, tickets included
@@ -48,7 +48,7 @@ informacionImportante:
   - Transport to La Cartuja is not included
   - Children must be accompanied by an adult
 accesibilidad: Wheelchair and pushchair accessible.
-politicaCancelacion: Free cancellation with a full refund up to 24 hours before. No refund within 24 hours of the start.
+politicaCancelacion: Free cancellation with a full refund up to 72 hours before. No refund within 72 hours of the start.
 preguntasFrecuentes:
 - pregunta: How much is it for two?
   respuesta: From €166 per person, €332 in total for two. For 4 people it's €360 in total, about €90 each.
@@ -57,7 +57,7 @@ preguntasFrecuentes:
 - pregunta: What do you see?
   respuesta: The orchards and gardens, the chapter house with the founders' crypts, the Mudéjar cloister and the old pottery kilns. The monastery now houses the Andalusian Centre of Contemporary Art, and its rooms are used as exhibition space.
 - pregunta: Can I cancel?
-  respuesta: Yes, free of charge up to 24 hours before, with a full refund.
+  respuesta: Yes, free of charge up to 72 hours before, with a full refund.
 opinionEditorial: 'La Cartuja is one of Seville''s least-visited monuments given how much history it holds: Columbus planned his second voyage here, his remains lay here for thirty years, it served as a French barracks and ended up as the Pickman pottery factory, whose kilns still stand. On your own you''d only get half the story; with a private guide you get all of it in two hours.
 
 
@@ -93,7 +93,7 @@ galeria:
 - src: "/images/actividades/sevilla/santa-cruz/barrio-santa-cruz-sevilla-callejon-agua-2023an002-hero.webp"
   alt: "Callejón del Agua in the Santa Cruz quarter"
 bokunProductId: 933450
-fecha_actualizacion: '2026-10-24'
+fecha_actualizacion: '2027-01-01'
 privada: true
 ---
 

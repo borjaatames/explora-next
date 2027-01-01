@@ -5,7 +5,7 @@ respuestaCorta: 'O melhor para snorkel e caiaque fica no **sul e sudoeste**: **L
 categoria: tenerife
 slug: snorkel-e-caiaque-em-tenerife
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -53,7 +53,7 @@ imagen_alt: Tartaruga marinha a nadar sobre fundo de areia
 | Atividade | Avaliação | Desde |
 | --- | --- | --- |
 | [Los Cristianos: tour de kayak e snorkel com fotos e vídeos grátis](/pt/cities/tenerife/activities/los-cristianos-kayak-snorkel) | 4,7★ (12.364) | 23 € |
-| [Abades: snorkel guiado com fotos](/pt/cities/tenerife/activities/abades-snorkel-guiado-com-fotos) | 4,8★ (450) | 30 € |
+| [Abades: snorkel guiado com fotos](/pt/cities/tenerife/activities/abades-snorkel-guiado-com-fotos) | 4,8★ (450) | 33 € |
 | [Tenerife: safari de caiaque e snorkel numa reserva marinha](/pt/cities/tenerife/activities/tenerife-safari-de-caiaque-e-snorkel-numa-reserva-marinha) | 4,5★ (3.569) | 25 € |
 | [Tenerife: caiaque e snorkel em Los Cristianos com a gruta de Palm-Mar](/pt/cities/tenerife/activities/caiaque-snorkel-los-cristianos-gruta-palm-mar) | 4,8★ (962) | 45 € |
 | [Costa Adeje: batismo de mergulho e snorkel com tartarugas](/pt/cities/tenerife/activities/batismo-mergulho-snorkel-tartarugas-costa-adeje) | 4,7★ (2.025) | 75 € |

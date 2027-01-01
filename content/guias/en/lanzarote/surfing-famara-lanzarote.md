@@ -1,11 +1,11 @@
 ---
 titulo: 'Surfing in Famara (Lanzarote): lessons, when to go and what to expect'
 descripcion: 'Guide to surfing in Lanzarote: why Famara is the best place to learn, lesson prices, what''s included, how to get there and the best season.'
-respuestaCorta: The place to learn to surf in Lanzarote is **Famara**, a 6 km beach in the north-west with a sandy bottom and waves almost all year. Lessons last **2-4 hours** and cost **€44-50** with board, wetsuit and instructor; some include **pick-up from southern hotels** and video. Reef breaks such as La Santa are for experts only.
+respuestaCorta: The place to learn to surf in Lanzarote is **Famara**, a 6 km beach in the north-west with a sandy bottom and waves almost all year. Lessons last **2-4 hours** and cost **€50** with board, wetsuit and instructor; some include **pick-up from southern hotels** and video. Reef breaks such as La Santa are for experts only.
 categoria: lanzarote
 slug: surfing-famara-lanzarote
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -35,7 +35,7 @@ faq:
 - pregunta: Why learn to surf at Famara?
   respuesta: Because it's a very long beach with a sandy bottom, waves of different sizes almost all year and plenty of schools in the village of Caleta de Famara. Instructors pick the area with suitable waves each day.
 - pregunta: How much does a surf lesson in Lanzarote cost?
-  respuesta: €44-50 per person for a 2-4-hour lesson, with board, wetsuit and instructor. Some include transfer from Puerto del Carmen, Costa Teguise or Playa Blanca.
+  respuesta: €50 per person for a 2-4-hour lesson, with board, wetsuit and instructor. Some include transfer from Puerto del Carmen, Costa Teguise or Playa Blanca.
 - pregunta: How do I get to Famara?
   respuesta: By car it's about 30 minutes from Arrecife and Costa Teguise, and a bit more from Puerto del Carmen or Playa Blanca. Several schools offer hotel pick-up.
 - pregunta: Is it dangerous to swim at Famara?
@@ -53,7 +53,7 @@ imagen_alt: Surfer riding a wave on the coast of Lanzarote
 | [Lanzarote's First Surf School: 2- or 4-Hour Lessons at Famara](/en/cities/lanzarote/activities/lanzarote-s-first-surf-school-2-or-4-hour-lessons-at-famara) | 4.9★ (331) | €45 |
 | [Famara: Surf Lesson with Pick-Up and Videos](/en/cities/lanzarote/activities/famara-surf-lesson-with-pick-up-and-videos) | 4.7★ (216) | €50 |
 | [Lanzarote: 2 or 4-Hour Surf Lessons in Famara](/en/cities/lanzarote/activities/lanzarote-2-or-4-hour-surf-lessons-in-famara) | 4.9★ (95) | €50 |
-| [Famara: Surf Lessons for All Levels with a Local Team](/en/cities/lanzarote/activities/famara-surf-lessons-for-all-levels-with-a-local-team) | 4.9★ (81) | €44 |
+| [Famara: Surf Lessons for All Levels with a Local Team](/en/cities/lanzarote/activities/famara-surf-lessons-for-all-levels-with-a-local-team) | 4.9★ (81) | €50 |
 | [Famara: 2.5-Hour Surf Lesson with Kalufa Surf School](/en/cities/lanzarote/activities/famara-2-5-hour-surf-lesson-with-kalufa-surf-school) | 4.9★ (43) | €50 |
 | [Famara: Surf Lessons for All Levels with an Experienced Instructor](/en/cities/lanzarote/activities/famara-surf-lessons-for-all-levels-with-an-experienced-instructor) | 4.9★ (35) | €50 |
 

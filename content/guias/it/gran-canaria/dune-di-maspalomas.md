@@ -5,7 +5,7 @@ respuestaCorta: 'Le dune sono **gratuite e aperte tutto il giorno**, ma sono una
 categoria: gran-canaria
 slug: dune-di-maspalomas
 fecha: "2026-06-21"
-fecha_actualizacion: "2026-10-14"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -50,7 +50,7 @@ imagen_alt: "Dune di Maspalomas al tramonto"
 | --- | --- | --- |
 | [Passeggiata in cammello sulle Dune di Maspalomas](/en/cities/gran-canaria/activities/maspalomas-dunes-camel-ride) | 4,5★ (5.263) | 18 € |
 | [Tour di 1 giorno da Las Palmas: Guayadeque, Maspalomas e Mogán](/en/cities/gran-canaria/activities/gran-canaria-day-tour-from-las-palmas) | 4,6★ (716) | 48 € |
-| [Buggy fuoristrada nei barrancos del sud](/en/cities/gran-canaria/activities/gran-canaria-off-road-buggy-tour) | 4,8★ (3.728) | 65 € |
+| [Buggy fuoristrada nei barrancos del sud](/en/cities/gran-canaria/activities/gran-canaria-off-road-buggy-tour) | 4,8★ (3.728) | 75 € |
 
 [actividad: paseo-camello-dunas-maspalomas]
 

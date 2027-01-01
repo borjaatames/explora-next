@@ -5,7 +5,7 @@ respuestaCorta: 'The best snorkelling and kayaking is in the **south and south-w
 categoria: tenerife
 slug: snorkelling-and-kayaking-tenerife
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -54,7 +54,7 @@ imagen_alt: Sea turtle swimming over a sandy seabed
 | --- | --- | --- |
 | [Los Cristianos: kayak and snorkel tour with free photos and videos](/en/cities/tenerife/activities/los-cristianos-kayak-snorkel-tour) | 4.7★ (12,364) | €23 |
 | [Tenerife: Snorkelling in a Marine Protected Area with Free Videos](/en/cities/tenerife/activities/tenerife-snorkelling-in-a-marine-protected-area-with-free-videos) | 4.9★ (762) | €38 |
-| [Abades: Guided Snorkelling Tour with Photos](/en/cities/tenerife/activities/abades-guided-snorkelling-tour-with-photos) | 4.8★ (450) | €30 |
+| [Abades: Guided Snorkelling Tour with Photos](/en/cities/tenerife/activities/abades-guided-snorkelling-tour-with-photos) | 4.8★ (450) | €33 |
 | [Tenerife: Kayak Safari and Snorkelling in a Marine Reserve](/en/cities/tenerife/activities/tenerife-kayak-safari-and-snorkelling-in-a-marine-reserve) | 4.5★ (3,569) | €25 |
 | [Tenerife: kayak and snorkel in Los Cristianos with the Palm-Mar cave](/en/cities/tenerife/activities/los-cristianos-kayak-snorkel-palm-mar-cave) | 4.8★ (962) | €45 |
 | [Costa Adeje: try scuba and snorkel with turtles](/en/cities/tenerife/activities/scuba-snorkel-turtles-costa-adeje) | 4.7★ (2,025) | €75 |

@@ -5,7 +5,7 @@ metaTitle: "Arrecife cruise port (Lanzarote): what to do on your stop"
 categoria: "lanzarote"
 slug: "arrecife-cruise-port-guide"
 fecha: "2026-12-06"
-fecha_actualizacion: "2026-12-06"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -57,7 +57,7 @@ Lanzarote is a small island, and that works in a cruise passenger's favour: from
 | [Timanfaya, La Geria and El Golfo half-day tour](/en/cities/lanzarote/activities/timanfaya-la-geria-half-day-tour), 4.5★ (793) | 5 h 30 min | 63 € |
 | [Timanfaya National Park half-day tour](/en/cities/lanzarote/activities/timanfaya-national-park-half-day-tour), 4.3★ (2,901) | 4-6 h | 59 € |
 | [Cueva de los Verdes and Jameos del Agua half-day tour](/en/cities/lanzarote/activities/cueva-de-los-verdes-jameos-del-agua-half-day-tour), 4.4★ (416) | 5 h | 63 € |
-| [Northern Lanzarote small-group tour](/en/cities/lanzarote/activities/northern-lanzarote-small-group-tour), 4.7★ (174) | 5 h | 64 € |
+| [Northern Lanzarote small-group tour](/en/cities/lanzarote/activities/northern-lanzarote-small-group-tour), 4.7★ (174) | 5 h | 75 € |
 | [Finca Testeina vineyard with wine and chocolate tasting](/en/cities/lanzarote/activities/finca-testeina-vineyard-wine-chocolate-tasting), 4.8★ (504) | 1 h 30 min | 24 € |
 
 **Important:** these tours pick up at hotels and stops in Arrecife, Costa Teguise and Puerto del Carmen, not at the ship. Before you book, check the Arrecife stop nearest your pier and the return time.

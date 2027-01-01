@@ -2,11 +2,11 @@
 titulo: 'Visita guiada Alhambra: qué tour elegir (y cuáles son el mismo)'
 descripcion: 'Visita guiada a la Alhambra: seis de los tours son el mismo recorrido de 3 horas, de 49 a 99 €. Cuál reservar y cuándo compensan la nocturna o el tour privado.'
 metaTitle: 'Visita guiada Alhambra: qué tour elegir'
-respuestaCorta: 'Seis de los tours son **el mismo recorrido de 3 horas** (Alcazaba, Palacios Nazaríes y Generalife) a precios de 49 a 99 €, así que reserva el más barato con plaza en tu fecha, normalmente **Visita guiada Alhambra y Generalife desde 49 €** o **Entrada y tour guiado desde 50 €**. Solo la **visita nocturna**, el **tour privado** y la entrada a los jardines son de verdad distintos. Reserva con semanas: las franjas de los Nazaríes se agotan.'
+respuestaCorta: 'Seis de los tours son **el mismo recorrido de 3 horas** (Alcazaba, Palacios Nazaríes y Generalife) a precios de 49 a 99 €, así que reserva el más barato con plaza en tu fecha, normalmente **Visita guiada Alhambra y Generalife desde 49 €** o **Entrada y tour guiado desde 55 €**. Solo la **visita nocturna**, el **tour privado** y la entrada a los jardines son de verdad distintos. Reserva con semanas: las franjas de los Nazaríes se agotan.'
 categoria: "granada"
 slug: "alhambra-que-tour-elegir"
 fecha: "2026-06-14"
-fecha_actualizacion: "2026-11-07"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -58,14 +58,14 @@ Estas seis fichas describen el mismo recorrido — Alcazaba, Palacios Nazaríes 
 
 | Tour | Precio desde | Nota real |
 |---|---|---|
-| [Entrada y tour guiado](/ciudades/granada/actividades/entrada-y-tour-guiado-alhambra) | 50€ | De las dos más baratas de las seis. Sin extras de más, tiempo libre al final |
+| [Entrada y tour guiado](/ciudades/granada/actividades/entrada-y-tour-guiado-alhambra) | 55€ | De las dos más baratas de las seis. Sin extras de más, tiempo libre al final |
 | [Alhambra en grupo reducido](/ciudades/granada/actividades/alhambra-grupo-reducido) | 55€ | Dedica más tiempo al Generalife (cerca de 1 hora, más que el resto) |
 | [Visita guiada Alhambra y Generalife](/ciudades/granada/actividades/visita-guiada-alhambra-generalife) | 49€ | La más barata de las seis. Reparto estándar de las tres zonas |
-| [Palacios Nazaríes sin colas](/ciudades/granada/actividades/alhambra-palacios-nazaries-sin-colas) | 53€ | Mismo recorrido, precio intermedio-alto |
+| [Palacios Nazaríes sin colas](/ciudades/granada/actividades/alhambra-palacios-nazaries-sin-colas) | 55€ | Mismo recorrido, precio intermedio-alto |
 | [Tour guiado con entradas](/ciudades/granada/actividades/alhambra-tour-guiado-con-entradas) | 99€ | Mismo recorrido, el precio más alto del grupo |
 | [Sin esperas Palacios Nazaríes](/ciudades/granada/actividades/alhambra-sin-esperas-palacios-nazaries) | 96€ | De los más caros del grupo, sin diferencia de contenido que lo justifique |
 
-**Recomendación honesta**: para este tour estándar, lo que de verdad determina tu experiencia es la franja horaria de entrada a los Palacios Nazaríes (se asigna igual la compres donde la compres), no el operador. Reserva la opción más barata que tenga disponibilidad para tu fecha — normalmente [Entrada y tour guiado](/ciudades/granada/actividades/entrada-y-tour-guiado-alhambra) (50€) o [Visita guiada Alhambra y Generalife](/ciudades/granada/actividades/visita-guiada-alhambra-generalife) (49€). La única variación real que encontramos es que la de [grupo reducido](/ciudades/granada/actividades/alhambra-grupo-reducido) dedica más rato al Generalife si los jardines te importan más que los Palacios.
+**Recomendación honesta**: para este tour estándar, lo que de verdad determina tu experiencia es la franja horaria de entrada a los Palacios Nazaríes (se asigna igual la compres donde la compres), no el operador. Reserva la opción más barata que tenga disponibilidad para tu fecha — normalmente [Entrada y tour guiado](/ciudades/granada/actividades/entrada-y-tour-guiado-alhambra) (55€) o [Visita guiada Alhambra y Generalife](/ciudades/granada/actividades/visita-guiada-alhambra-generalife) (49€). La única variación real que encontramos es que la de [grupo reducido](/ciudades/granada/actividades/alhambra-grupo-reducido) dedica más rato al Generalife si los jardines te importan más que los Palacios.
 
 ### Las 3 opciones que sí son distintas
 

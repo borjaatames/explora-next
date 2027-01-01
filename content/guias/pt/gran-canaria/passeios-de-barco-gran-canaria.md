@@ -5,7 +5,7 @@ respuestaCorta: 'Quase todos os passeios de barco saem do **sudoeste de Gran Can
 categoria: gran-canaria
 slug: passeios-de-barco-gran-canaria
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -55,7 +55,7 @@ imagen_alt: Catamarã ancorado em águas turquesa ao largo da costa sul de Gran 
 | [Gran Canária: catamarã para ver golfinhos e baleias com snorkel](/pt/cities/gran-canaria/activities/gran-canaria-catamara-golfinhos-baleias-snorkel) | 4,4★ (6.154) | 38 € |
 | [Gran Canária: cruzeiro no catamarã Afrikat com refeição e bebidas](/pt/cities/gran-canaria/activities/puerto-rico-catamara-afrikat-almoco-bebidas) | 4,6★ (1.116) | 77 € |
 | [Gran Canária: cruzeiro da manhã em catamarã de luxo com almoço](/pt/cities/gran-canaria/activities/gran-canaria-catamara-luxo-almoco) | 4,8★ (1.066) | 84 € |
-| [Gran Canária: excursão de iate partilhado com bar aberto, comida e snorkel](/pt/cities/gran-canaria/activities/gran-canaria-iate-partilhado-bar-aberto-snorkel) | 4,7★ (896) | 68 € |
+| [Gran Canária: excursão de iate partilhado com bar aberto, comida e snorkel](/pt/cities/gran-canaria/activities/gran-canaria-iate-partilhado-bar-aberto-snorkel) | 4,7★ (896) | 80 € |
 | [Gran Canaria: iate privado para até 8 com bar aberto](/pt/cities/gran-canaria/activities/gran-canaria-iate-privado-para-ate-8-com-bar-aberto) | 4,9★ (129) | 540 € por grupo |
 | [Gran Canaria: passeio de barco com snorkel na costa oeste](/pt/cities/gran-canaria/activities/gran-canaria-passeio-de-barco-com-snorkel-na-costa-oeste) | 4,6★ (69) | 69 € |
 

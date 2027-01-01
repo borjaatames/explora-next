@@ -5,7 +5,7 @@ respuestaCorta: 'Vai di bancone in bancone tra **Plaza Nueva e il Casco Viejo**,
 categoria: "bilbao"
 slug: "pintxos-a-bilbao"
 fecha: "2026-06-11"
-fecha_actualizacion: "2026-10-02"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -37,7 +37,7 @@ actividades:
 
 | Attività | Valutazione | Da |
 | --- | --- | --- |
-| [Tour di pintxos con vino](/en/cities/bilbao/activities/bilbao-pintxos-food-tour-wine) | 4,9★ (1.041) | 95 € |
+| [Tour di pintxos con vino](/en/cities/bilbao/activities/bilbao-pintxos-food-tour-wine) | 4,9★ (1.041) | 110 € |
 | [Corso di cucina di pintxos (in inglese)](/en/cities/bilbao/activities/bilbao-pintxos-cooking-class) | 4,8★ (70) | 80 € |
 
 La regola numero uno: **muoviti**. Il bello è assaggiare la specialità di ogni bar, non restare in uno solo. E spesso i pintxos migliori non sono in vista sul bancone: si ordinano caldi.

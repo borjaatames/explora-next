@@ -2,7 +2,7 @@
 titulo: 'Tenerife : baptême de plongée en petit groupe'
 slug: tenerife-bapteme-de-plongee-en-petit-groupe
 ciudad: tenerife
-descripcion: 'Un baptême de plongée de 3 heures avec Ocean Dreams à Los Cristianos, sans expérience : apprenez les techniques de base et les signes sous l''eau, puis une plongée de 40 minutes à 1 heure en petit groupe avec un moniteur professionnel, avec équipement, assurance, eau et café. 4,7/5 sur 91 avis. Dès 72 €.'
+descripcion: 'Un baptême de plongée de 3 heures avec Ocean Dreams à Los Cristianos, sans expérience : apprenez les techniques de base et les signes sous l''eau, puis une plongée de 40 minutes à 1 heure en petit groupe avec un moniteur professionnel, avec équipement, assurance, eau et café. 4,7/5 sur 91 avis. Dès 80 €.'
 slugs:
   es: tenerife-bautismo-de-buceo-en-grupo-reducido
   en: tenerife-small-group-beginner-diving-experience
@@ -12,7 +12,7 @@ slugs:
   pt: tenerife-batismo-de-mergulho-em-grupo-reduzido
 duracion: 3 heures
 duracionMinutos: 180
-precioDesde: 72
+precioDesde: 80
 moneda: EUR
 proveedor: getyourguide
 urlReserva: https://www.getyourguide.com/es-es/activity-t512767/?partner_id=C71NOAW
@@ -85,4 +85,5 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-11-22'
+fecha_actualizacion: '2027-01-01'
 ---

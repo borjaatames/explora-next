@@ -60,7 +60,7 @@ Organiser quelque chose pour un groupe d'amis, une grande famille ou une équipe
 | [Tavernes centenaires, balade privée](/en/cities/madrid/activities/madrid-oldest-taverns-private-tour) | 2 h 10 min | 127 € par personne | Afterwork ou dîner d'équipe |
 | [Madrid juif, visite privée](/en/cities/madrid/activities/madrid-jewish-history-private-walking-tour) | 2 h | 450 € pour 6 | Groupes passionnés d'histoire |
 | [Madrid impériale : Palais royal et Madrid des Habsbourg en privé](/fr/cities/madrid/activities/madrid-imperial-palais-royal-habsbourg-visite-privee) | 3 h | 360 € par groupe | Visite privée avec guide officiel francophone |
-| [Palais royal, visite privée](/en/cities/madrid/activities/royal-palace-madrid-private-tour) (uniquement en espagnol, anglais et italien) | 2 h 30 min | 148,44 € par personne | Visite culturelle à l'heure de votre choix |
+| [Palais royal, visite privée](/en/cities/madrid/activities/royal-palace-madrid-private-tour) (uniquement en espagnol, anglais et italien) | 2 h 30 min | 140,63 € par personne | Visite culturelle à l'heure de votre choix |
 | [Atelier paella et sangria](/en/cities/madrid/activities/madrid-paella-sangria-workshop-city-center) | 3 h | 59 € par personne | Team building informel (groupe partagé) |
 | [Bodega familiale avec sommelier](/en/cities/madrid/activities/madrid-family-winery-half-day-sommelier-tasting) | 4 h 30 min | 110 € par personne | Groupes jusqu'à 8 |
 
@@ -116,7 +116,7 @@ Le chauffeur et un **guide officiel** viennent vous chercher à l'hôtel à 9 h 
 
 ## Visites culturelles privées
 
-La **visite privée du Palais royal** (148,44 € par personne, minimum 2) comprend un guide officiel, l'entrée sans file d'attente et la prise en charge à l'hôtel, et vous choisissez l'heure de début. Celle du **musée du Prado** (146 € par personne) dure trois heures. Ce sont de bonnes options pour des clients ou des visiteurs en déplacement professionnel qui ont une matinée libre.
+La **visite privée du Palais royal** (140,63 € par personne, minimum 2) comprend un guide officiel, l'entrée sans file d'attente et la prise en charge à l'hôtel, et vous choisissez l'heure de début. Celle du **musée du Prado** (146 € par personne) dure trois heures. Ce sont de bonnes options pour des clients ou des visiteurs en déplacement professionnel qui ont une matinée libre.
 
 [actividad: palacio-real-visita-privada-guia-oficial]
 

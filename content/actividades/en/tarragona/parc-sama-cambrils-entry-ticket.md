@@ -25,7 +25,6 @@ highlights:
 - Free-roaming deer, pheasants and peacocks
 - Aviary and conservation projects
 - Oil Museum and Vermouth Museum with tasting
-- Special programme for Gaudí Year 2026
 incluye:
 - Entry to Parc Samà
 - Visit and tasting of local products at the Oil Museum (Mas del Miu) and the Vermouth Museum (Yzaguirre)
@@ -49,14 +48,14 @@ informacionImportante:
   aTenerEnCuenta:
   - The ticket is valid for one day and the visit is self-guided
   - The park is on the outskirts of Cambrils, on the Vinyols road
-  - In 2026 there are special activities for Gaudí Year, including the reopened Torre Angulo viewpoint
+  - The Torre Angulo viewpoint reopened in 2026 for Gaudí Year
 accesibilidad: Wheelchair accessible according to the provider.
 politicaCancelacion: Free cancellation up to 24 hours before, with a full refund.
 preguntasFrecuentes:
 - pregunta: Is it a guided visit?
   respuesta: No, you explore on your own with the ticket; the park has signposted viewpoints and stops.
 - pregunta: What's the link with Gaudí?
-  respuesta: For Gaudí Year 2026 the park has a themed trail, mirrors in the grottoes to show their shapes and the reopened Torre Angulo viewpoint.
+  respuesta: For Gaudí Year 2026 the park set up a themed trail, put mirrors in the grottoes to show their shapes and reopened the Torre Angulo viewpoint.
 - pregunta: Are the museums included?
   respuesta: Yes, the ticket includes a visit and tasting at the Oil Museum and the Vermouth Museum.
 - pregunta: Is it good with kids?
@@ -76,7 +75,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-10-31'
-fecha_actualizacion: '2026-10-31'
+fecha_actualizacion: '2027-01-01'
 imagen: /images/actividades/tarragona/parc-sama/fta-lago-puente-palmeras-parc-sama.webp
 imagenAlt: "Lake with a wooden bridge and palm trees in Parc Samà"
 galeria:

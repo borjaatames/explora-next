@@ -5,7 +5,7 @@ respuestaCorta: 'Tarragona se ve a pie en un día: empieza a las 9:30 en el **an
 categoria: "tarragona"
 slug: "tarragona-en-un-dia"
 fecha: "2026-08-17"
-fecha_actualizacion: "2026-10-22"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -47,7 +47,7 @@ actividades:
 | --- | --- | --- |
 | [Tour guiado a pie por la Tarraco romana](/ciudades/tarragona/actividades/tour-tarraco-romana-a-pie) | 4,7★ (334) | 15 € |
 | [Entrada a la catedral con audioguía](/ciudades/tarragona/actividades/catedral-tarragona-entrada-audioguia) | 4,4★ (105) | 12,5 € |
-| [Paseo en catamarán con barra libre, comida y baño](/ciudades/tarragona/actividades/catamaran-cambrils-barra-libre-bano) | 4,5★ (2.188) | 35 € |
+| [Paseo en catamarán con barra libre, comida y baño](/ciudades/tarragona/actividades/catamaran-cambrils-barra-libre-bano) | 4,5★ (2.188) | 41 € |
 | [Safari guiado en quad con recogida en el hotel](/ciudades/tarragona/actividades/quad-safari-salou-recogida-hotel) | 4,8★ (1.225) | 90 € |
 | [Visita a Bodegas Yzaguirre con cata de 5 vermuts](/ciudades/tarragona/actividades/bodegas-yzaguirre-vermut-visita-cata) | 4,8★ (6) | 25 € |
 | [Tour guiado en kayak por el río Ebro hasta Miravet](/ciudades/tarragona/actividades/kayak-rio-ebro-miravet) | 4,7★ (97) | 35 € |

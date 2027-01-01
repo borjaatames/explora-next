@@ -8,7 +8,7 @@ slugs:
   en: iberian-ham-farm-aracena-day-trip-from-seville
 duracion: 8 hours
 duracionMinutos: 480
-precioDesde: 422
+precioDesde: 446
 moneda: EUR
 idiomas:
 - es
@@ -53,7 +53,7 @@ politicaCancelacion: Free cancellation up to 24 hours before the start, with a f
 opinionEditorial: For food lovers, seeing where Iberian ham comes from, with the pigs roaming free under the holm oaks, changes the way you understand it. The Aracena mountains are also beautiful and little known to international visitors. It's a private trip and therefore expensive; it makes more sense for a group.
 preguntasFrecuentes:
 - pregunta: How much does it cost for two people?
-  respuesta: From €422 per person, €844 in total for two. The total price changes with the number of people and shows in the calendar when you choose the date and group size.
+  respuesta: From €446 per person, €892 in total for two. The total price changes with the number of people and shows in the calendar when you choose the date and group size.
 - pregunta: What do you visit?
   respuesta: A family Iberian pig farm near Aracena and a curing house, where the ham-making process is explained and you do the tasting. Then a guided walk around Aracena and its castle, free time for shopping and a stop in Alájar.
 - pregunta: Is lunch included?
@@ -100,7 +100,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-10-10'
-fecha_actualizacion: '2026-10-10'
+fecha_actualizacion: '2027-01-01'
 privada: true
 ---
 

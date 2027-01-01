@@ -5,7 +5,7 @@ respuestaCorta: 'Le meilleur snorkeling et kayak se trouve au **sud et sud-ouest
 categoria: tenerife
 slug: snorkeling-et-kayak-a-tenerife
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -55,7 +55,7 @@ imagen_alt: Tortue marine nageant au-dessus d'un fond sableux
 | [Los Cristianos : sortie en kayak et snorkeling avec photos et vidéos offertes](/fr/cities/tenerife/activities/los-cristianos-kayak-snorkeling-photos-offertes) | 4,7★ (12 364) | 23 € |
 | [Tenerife : snorkeling dans une aire marine protégée avec vidéos offertes](/fr/cities/tenerife/activities/tenerife-snorkeling-dans-une-aire-marine-protegee-avec-videos-offertes) | 4,9★ (762) | 38 € |
 | [Tenerife : kayak et snorkeling avec les tortues à Los Cristianos](/fr/cities/tenerife/activities/tenerife-kayak-et-snorkeling-avec-les-tortues-los-cristianos) | 4,7★ (150) | 45 € |
-| [Abades : snorkeling guidé avec photos](/fr/cities/tenerife/activities/abades-snorkeling-guide-avec-photos) | 4,8★ (450) | 30 € |
+| [Abades : snorkeling guidé avec photos](/fr/cities/tenerife/activities/abades-snorkeling-guide-avec-photos) | 4,8★ (450) | 33 € |
 | [Tenerife : safari en kayak et snorkeling dans une réserve marine](/fr/cities/tenerife/activities/tenerife-safari-en-kayak-et-snorkeling-dans-une-reserve-marine) | 4,5★ (3 569) | 25 € |
 | [Tenerife : kayak et snorkeling à Los Cristianos avec la grotte de Palm-Mar](/fr/cities/tenerife/activities/kayak-snorkeling-los-cristianos-grotte-palm-mar) | 4,8★ (962) | 45 € |
 | [Costa Adeje : baptême de plongée et snorkeling avec les tortues](/fr/cities/tenerife/activities/costa-adeje-bapteme-plongee-snorkeling-tortues) | 4,7★ (2 025) | 75 € |

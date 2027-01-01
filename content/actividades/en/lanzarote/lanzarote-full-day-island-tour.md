@@ -60,7 +60,7 @@ accesibilidad: Not recommended for people with reduced mobility because of the s
 politicaCancelacion: Free cancellation up to 24 hours before, with a full refund.
 preguntasFrecuentes:
 - pregunta: Does the price include tickets?
-  respuesta: 'It depends on the option: you can book with no tickets, two or all three. Bought separately in 2026 they cost €30 (Fire Mountains), €17 (Cueva de los Verdes) and from €17 (Jameos del Agua).'
+  respuesta: 'It depends on the option: you can book with no tickets, two or all three. Bought separately in 2027 they cost €30 (Fire Mountains), €17 (Cueva de los Verdes) and from €17 (Jameos del Agua).'
 - pregunta: Is lunch included?
   respuesta: No. There's a lunch stop after La Geria and everyone pays for their own.
 - pregunta: Where is pickup?
@@ -109,7 +109,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-10-24'
-fecha_actualizacion: '2026-10-24'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## What you'll see
@@ -125,7 +125,7 @@ A nine-hour loop of the island that brings together both sides of Lanzarote: the
 
 Pickup is from five areas: **Playa Honda, Arrecife, Playa Blanca, Costa Teguise and Puerto del Carmen**. The day before, around 15:00, the operator sends you a WhatsApp with the time and place, which isn't always your hotel door.
 
-When booking you choose from three options: **no tickets, two tickets or all three** (Timanfaya, Jameos del Agua and Cueva de los Verdes). With tickets, the group uses a separate entrance and skips the general queue. Bought yourself in 2026, the Fire Mountains ticket costs €30, Cueva de los Verdes €17 and Jameos from €17; the first two must be bought online for a time slot.
+When booking you choose from three options: **no tickets, two tickets or all three** (Timanfaya, Jameos del Agua and Cueva de los Verdes). With tickets, the group uses a separate entrance and skips the general queue. Bought yourself in 2027, the Fire Mountains ticket costs €30, Cueva de los Verdes €17 and Jameos from €17; the first two must be bought online for a time slot.
 
 **Lunch is not included**: there's a stop after La Geria, where according to the operator's description you taste wine from a local producer. The camel ride in Timanfaya is optional and paid separately. Wear comfortable shoes: in Cueva de los Verdes you walk about a kilometre with stairs and low ceilings.
 

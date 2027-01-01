@@ -6,7 +6,7 @@ respuestaCorta: "La entrada general a la **Aljafería** cuesta **7 €** y la vi
 categoria: "zaragoza"
 slug: "palacio-de-la-aljaferia-entradas-horarios"
 fecha: "2026-12-11"
-fecha_actualizacion: "2026-12-11"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -58,7 +58,7 @@ faq:
 | --- | --- | --- |
 | Entrada y visita guiada | [Zaragoza: entrada y visita guiada al Palacio de la Aljafería](/ciudades/zaragoza/actividades/zaragoza-aljaferia-entrada-visita-guiada), 4,6★ (96) | 22 € |
 | Otra visita guiada con entrada | [Zaragoza: visita guiada al Palacio de la Aljafería con entrada](/ciudades/zaragoza/actividades/zaragoza-aljaferia-visita-guiada-entrada), 4,8★ (128) | 22 € |
-| A tu ritmo, con audioguía y realidad virtual | [Zaragoza: Palacio de la Aljafería con entrada, audioguía y realidad virtual](/ciudades/zaragoza/actividades/zaragoza-aljaferia-entrada-audioguia-realidad-virtual) | 28 € |
+| A tu ritmo, con audioguía y realidad virtual | [Zaragoza: Palacio de la Aljafería con entrada, audioguía y realidad virtual](/ciudades/zaragoza/actividades/zaragoza-aljaferia-entrada-audioguia-realidad-virtual) | 35 € |
 | Verla dentro de un tour por la ciudad | [Zaragoza monumental: tour con guía oficial](/ciudades/zaragoza/actividades/zaragoza-monumental-tour-guia-oficial), 4,4★ (51) | 9,25 € |
 
 ## Precios y días gratis

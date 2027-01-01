@@ -4,7 +4,7 @@ descripcion: "Depuis Grenade, l'Alpujarra en groupe coûte 71 € et Ronda ou le
 categoria: "granada"
 slug: "excursion-privee-ou-en-groupe-depuis-grenade"
 fecha: "2026-06-20"
-fecha_actualizacion: "2026-09-16"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -73,7 +73,7 @@ opciones:
 | L'Alpujarra | [71 €](/en/cities/granada/activities/alpujarra-mountain-villages-day-trip) · [115 €](/en/cities/granada/activities/alpujarra-originals-curated-villages-day-trip) groupe plus réduit | [320 €](/en/cities/granada/activities/alpujarra-private-day-trip-from-granada) (640 € au total) | 200 € (800 €) | 160 € (960 €) |
 | Ronda | [135 €](/en/cities/granada/activities/ronda-day-trip-from-granada) | [270 €](/en/cities/granada/activities/ronda-private-day-trip-from-granada) sans guide (540 €) · 350 € avec guide (700 €) | 210 € (840 €) · 250 € avec guide (1 000 €) | 170 € (1 020 €) sans guide |
 | Caminito del Rey | [135 €](/en/cities/granada/activities/caminito-del-rey-day-trip-from-granada) avec déjeuner | [340 €](/en/cities/granada/activities/caminito-del-rey-from-granada-private-transport) (680 €) | 210 € (840 €) | 150 € (900 €) |
-| Úbeda et Baeza | [135 €](/en/cities/granada/activities/ubeda-baeza-renaissance-day-trip) | [388 €](/en/cities/granada/activities/ubeda-baeza-private-day-trip-from-granada) (776 €) | 211 € (844 €) | — |
+| Úbeda et Baeza | [135 €](/en/cities/granada/activities/ubeda-baeza-renaissance-day-trip) | [490 €](/en/cities/granada/activities/ubeda-baeza-private-day-trip-from-granada) (776 €) | 211 € (844 €) | — |
 | Cordoue | — | [400 €](/en/cities/granada/activities/cordoba-private-day-trip-from-granada) (800 €) | 260 € (1 040 €) | 200 € (1 200 €) |
 | Nerja et Frigiliana | — | [350 €](/en/cities/granada/activities/nerja-frigiliana-private-day-trip-from-granada) (700 €) | 220 € (880 €) | 160 € (960 €) |
 | Malaga | — | [392 €](/en/cities/granada/activities/malaga-private-day-trip-from-granada) (784 €) | 208 € (832 €) | — |

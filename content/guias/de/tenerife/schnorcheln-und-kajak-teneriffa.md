@@ -5,7 +5,7 @@ respuestaCorta: 'Am besten schnorchelt und paddelt man im **Süden und Südweste
 categoria: tenerife
 slug: schnorcheln-und-kajak-teneriffa
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -55,7 +55,7 @@ imagen_alt: Meeresschildkröte über Sandboden
 | [Los Cristianos: Kajak- und Schnorcheltour mit kostenlosen Fotos und Videos](/de/cities/tenerife/activities/los-cristianos-kajak-schnorcheln-fotos) | 4,7★ (12.364) | 23 € |
 | [Teneriffa: Schnorcheln im Meeresschutzgebiet mit Gratisvideos](/de/cities/tenerife/activities/teneriffa-schnorcheln-im-meeresschutzgebiet-mit-gratisvideos) | 4,9★ (762) | 38 € |
 | [Teneriffa: Kajak und Schnorcheln bei den Schildkröten in Los Cristianos](/de/cities/tenerife/activities/teneriffa-kajak-und-schnorcheln-mit-schildkroeten-los-cristianos) | 4,7★ (150) | 45 € |
-| [Abades: geführte Schnorcheltour mit Fotos](/de/cities/tenerife/activities/abades-gefuehrte-schnorcheltour-mit-fotos) | 4,8★ (450) | 30 € |
+| [Abades: geführte Schnorcheltour mit Fotos](/de/cities/tenerife/activities/abades-gefuehrte-schnorcheltour-mit-fotos) | 4,8★ (450) | 33 € |
 | [Teneriffa: Kajak-Safari und Schnorcheln im Meeresschutzgebiet](/de/cities/tenerife/activities/teneriffa-kajak-safari-und-schnorcheln-im-meeresschutzgebiet) | 4,5★ (3.569) | 25 € |
 | [Teneriffa: Kajak und Schnorcheln in Los Cristianos mit der Höhle von Palm-Mar](/de/cities/tenerife/activities/los-cristianos-kajak-schnorcheln-hoehle-palm-mar) | 4,8★ (962) | 45 € |
 | [Costa Adeje: Schnuppertauchen und Schnorcheln mit Schildkröten](/de/cities/tenerife/activities/costa-adeje-schnuppertauchen-schildkroeten) | 4,7★ (2.025) | 75 € |

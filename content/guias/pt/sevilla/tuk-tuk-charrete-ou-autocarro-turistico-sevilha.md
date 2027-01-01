@@ -75,7 +75,7 @@ opciones:
 | [Charrete privada com guia](/en/cities/sevilla/activities/seville-private-horse-carriage-ride-guide) | 1h30 | 149 € (298 €) | 74,50 € (298 €) | 99,33 € (2 charretes, 596 €) |
 | Charrete de praça | Variável | Tarifa municipal: pergunte antes | — | — |
 | [Tour a pé, grupo de máx. 10](/en/cities/sevilla/activities/seville-small-group-city-highlights-walking-tour) | 2 h | 25 € | 25 € | 25 € |
-| [Tour de bicicleta em grupo](/en/cities/sevilla/activities/seville-bike-tour-group) (em inglês) | 3 h | 28 € | 28 € | 28 € |
+| [Tour de bicicleta em grupo](/en/cities/sevilla/activities/seville-bike-tour-group) (em inglês) | 3 h | 35 € | 35 € | 35 € |
 
 Preços «desde» das nossas fichas a 1 de novembro de 2026; nos tuk-tuks usamos os escalões por número de pessoas que a ficha publica. Tuk-tuk e charrete levam no máximo 4 passageiros por veículo.
 

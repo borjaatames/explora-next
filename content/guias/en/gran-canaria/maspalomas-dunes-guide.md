@@ -5,7 +5,7 @@ metaTitle: 'Maspalomas Dunes: free access, paths, rules, fines'
 categoria: gran-canaria
 slug: maspalomas-dunes-guide
 fecha: "2026-06-21"
-fecha_actualizacion: "2026-10-14"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -51,7 +51,7 @@ imagen_alt: "The Maspalomas dunes in the late afternoon"
 | --- | --- | --- |
 | [Camel ride through the Maspalomas Dunes](/en/cities/gran-canaria/activities/maspalomas-dunes-camel-ride) | 4.5★ (5,263) | €18 |
 | [Day tour from Las Palmas: Guayadeque, Maspalomas and Mogán](/en/cities/gran-canaria/activities/gran-canaria-day-tour-from-las-palmas) | 4.6★ (716) | €48 |
-| [Off-road buggy tour through the southern ravines](/en/cities/gran-canaria/activities/gran-canaria-off-road-buggy-tour) | 4.8★ (3,728) | €65 |
+| [Off-road buggy tour through the southern ravines](/en/cities/gran-canaria/activities/gran-canaria-off-road-buggy-tour) | 4.8★ (3,728) | €75 |
 
 [actividad: paseo-camello-dunas-maspalomas]
 
@@ -111,8 +111,8 @@ If you're staying in Las Palmas and don't have a car, the **day tour** (7.5 hour
 
 - **Meloneras and the lighthouse**: a promenade with restaurants for dinner after sunset.
 - **Puerto de Mogán**: 30 minutes by car.
-- **Palmitos Park**: a zoo and botanical park in a ravine inland from Maspalomas; [tickets from €39](/en/cities/gran-canaria/activities/palmitos-park-gran-canaria-ticket).
-- **The ravines**: the Fataga ravine starts right behind Maspalomas, and the **buggy tour** (2-2.5 hours, from €65, hotel pickup in the south) is a fast way into them. More ideas in [what to see in Gran Canaria](/en/guides/gran-canaria/what-to-see-in-gran-canaria).
+- **Palmitos Park**: a zoo and botanical park in a ravine inland from Maspalomas; [tickets from €40](/en/cities/gran-canaria/activities/palmitos-park-gran-canaria-ticket).
+- **The ravines**: the Fataga ravine starts right behind Maspalomas, and the **buggy tour** (2-2.5 hours, from €75, hotel pickup in the south) is a fast way into them. More ideas in [what to see in Gran Canaria](/en/guides/gran-canaria/what-to-see-in-gran-canaria).
 
 ## In one sentence
 

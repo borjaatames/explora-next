@@ -5,7 +5,7 @@ metaTitle: "Porto de Palma em cruzeiro: o que fazer na escala"
 categoria: "mallorca"
 slug: "porto-de-palma-cruzeiros-o-que-fazer"
 fecha: "2026-06-01"
-fecha_actualizacion: "2026-10-30"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -123,7 +123,7 @@ A **linha 203 do TIB** sai da Estació Intermodal (Plaça d'Espanya) para Vallde
 | [Visita guiada a pé pelo centro histórico](/en/cities/mallorca/activities/palma-old-town-guided-walking-tour), 4,9★ (914) | 1 h 45 min | 39 € |
 | [Tour a pé com entrada na Catedral e ensaimada](/en/cities/mallorca/activities/palma-walking-tour-cathedral-ensaimada), 4,8★ (237) | 2 h 30 min | 39 € |
 | [Tour gastronómico pelo centro histórico](/en/cities/mallorca/activities/palma-old-town-food-walking-tour), 4,6★ (663) | 3 h | 65 € |
-| [Cuevas del Drach com concerto, a partir de Palma](/en/cities/mallorca/activities/drach-caves-concert-boat-from-palma), 4,4★ (1.489) | 5 h, sai às 9h30 | 54 € |
+| [Cuevas del Drach com concerto, a partir de Palma](/en/cities/mallorca/activities/drach-caves-concert-boat-from-palma), 4,4★ (1.489) | 5 h, sai às 9h30 | 57 € |
 | [Valldemossa, Sóller e Port de Sóller de autocarro e elétrico](/en/cities/mallorca/activities/valldemossa-soller-port-soller-bus-tram-tour), 4,7★ (829) | 6 h | 49 € |
 
 As Cuevas del Drach saem às 9h30 do centro de Palma e regressam ao início da tarde: só lhe servem se desembarcar cedo e zarpar à tarde.

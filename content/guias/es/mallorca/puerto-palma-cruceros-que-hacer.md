@@ -5,7 +5,7 @@ metaTitle: "Puerto de Palma en crucero: qué hacer en la escala"
 categoria: "mallorca"
 slug: "puerto-palma-cruceros-que-hacer"
 fecha: "2026-06-01"
-fecha_actualizacion: "2026-10-30"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -114,7 +114,7 @@ La **línea 203 del TIB** sale de la Estació Intermodal (Plaça d'Espanya) haci
 | Excursión | Duración | Precio desde |
 | --- | --- | --- |
 | [Tour a pie con entrada a la Catedral y ensaimada](/ciudades/mallorca/actividades/palma-tour-catedral-ensaimada-grupo-reducido), 4,8★ (237) | 2 h 30 min | 39 € |
-| [Cuevas del Drach con concierto, desde Palma](/ciudades/mallorca/actividades/cuevas-del-drach-concierto-barca-desde-palma), 4,4★ (1.489) | 5 h, sale a las 9:30 | 54 € |
+| [Cuevas del Drach con concierto, desde Palma](/ciudades/mallorca/actividades/cuevas-del-drach-concierto-barca-desde-palma), 4,4★ (1.489) | 5 h, sale a las 9:30 | 57 € |
 | [Mallorca: vuelta a la isla en tren de Sóller, tranvía y barco](/ciudades/mallorca/actividades/mallorca-vuelta-isla-tren-soller-tranvia-barco), 4,4★ (4.540) | 8 h | 103 € |
 
 Las Cuevas del Drach salen a las 9:30 del centro de Palma y vuelven a primera hora de la tarde: solo te sirven si desembarcas pronto y zarpas por la tarde.

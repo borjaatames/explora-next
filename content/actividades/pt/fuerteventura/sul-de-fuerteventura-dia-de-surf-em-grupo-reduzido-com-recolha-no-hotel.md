@@ -2,7 +2,7 @@
 titulo: 'Sul de Fuerteventura: dia de surf em grupo reduzido com recolha no hotel'
 slug: sul-de-fuerteventura-dia-de-surf-em-grupo-reduzido-com-recolha-no-hotel
 ciudad: fuerteventura
-descripcion: Aula de surf de 3 horas em grupo reduzido com a Flow Surf Project, no melhor spot conforme as condições do dia e o seu nível, com instrutores experientes, fato, prancha e recolha em frente ao seu hotel em Jandía, Costa Calma, La Pared ou Tarajalejo (cerca de 30 minutos por trajeto). Avaliação de 4,9/5 em 38 opiniões. Desde 51 €.
+descripcion: Aula de surf de 3 horas em grupo reduzido com a Flow Surf Project, no melhor spot conforme as condições do dia e o seu nível, com instrutores experientes, fato, prancha e recolha em frente ao seu hotel em Jandía, Costa Calma, La Pared ou Tarajalejo (cerca de 30 minutos por trajeto). Avaliação de 4,9/5 em 38 opiniões. Desde 55 €.
 slugs:
   es: sur-de-fuerteventura-dia-de-surf-en-grupo-reducido-con-recogida-en-el-hotel
   en: south-fuerteventura-small-group-surf-day-with-hotel-pick-up
@@ -12,7 +12,7 @@ slugs:
   pt: sul-de-fuerteventura-dia-de-surf-em-grupo-reduzido-com-recolha-no-hotel
 duracion: 3 h 30 min
 duracionMinutos: 210
-precioDesde: 51
+precioDesde: 55
 moneda: EUR
 proveedor: getyourguide
 urlReserva: https://www.getyourguide.com/es-es/activity-t655560/?partner_id=C71NOAW
@@ -89,4 +89,5 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 ---

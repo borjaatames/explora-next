@@ -2,7 +2,7 @@
 titulo: 'Tenerife: prova di immersione per principianti in piccolo gruppo'
 slug: tenerife-prova-di-immersione-per-principianti-in-piccolo-gruppo
 ciudad: tenerife
-descripcion: 'Una prova di immersione di 3 ore con Ocean Dreams a Los Cristianos, senza esperienza: impara le tecniche di base e i segnali subacquei, poi un''immersione da 40 minuti a 1 ora in piccolo gruppo con un istruttore professionista, con attrezzatura, assicurazione, acqua e caffè. 4,7/5 su 91 recensioni. Da 72 €.'
+descripcion: 'Una prova di immersione di 3 ore con Ocean Dreams a Los Cristianos, senza esperienza: impara le tecniche di base e i segnali subacquei, poi un''immersione da 40 minuti a 1 ora in piccolo gruppo con un istruttore professionista, con attrezzatura, assicurazione, acqua e caffè. 4,7/5 su 91 recensioni. Da 80 €.'
 slugs:
   es: tenerife-bautismo-de-buceo-en-grupo-reducido
   en: tenerife-small-group-beginner-diving-experience
@@ -12,7 +12,7 @@ slugs:
   pt: tenerife-batismo-de-mergulho-em-grupo-reduzido
 duracion: 3 ore
 duracionMinutos: 180
-precioDesde: 72
+precioDesde: 80
 moneda: EUR
 proveedor: getyourguide
 urlReserva: https://www.getyourguide.com/es-es/activity-t512767/?partner_id=C71NOAW
@@ -85,4 +85,5 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-11-22'
+fecha_actualizacion: '2027-01-01'
 ---

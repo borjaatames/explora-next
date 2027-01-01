@@ -2,7 +2,7 @@
 titulo: 'Tenerife: bautismo de buceo en grupo reducido'
 slug: tenerife-bautismo-de-buceo-en-grupo-reducido
 ciudad: tenerife
-descripcion: 'Bautismo de buceo de 3 horas con Ocean Dreams en Los Cristianos, sin experiencia previa: aprende las técnicas básicas y las señales bajo el agua y después una inmersión de 40 minutos a 1 hora en grupo reducido con un instructor profesional, con equipo, seguro, agua y café. Valoración de 4,7/5 en 91 opiniones. Desde 72 €.'
+descripcion: 'Bautismo de buceo de 3 horas con Ocean Dreams en Los Cristianos, sin experiencia previa: aprende las técnicas básicas y las señales bajo el agua y después una inmersión de 40 minutos a 1 hora en grupo reducido con un instructor profesional, con equipo, seguro, agua y café. Valoración de 4,7/5 en 91 opiniones. Desde 80 €.'
 slugs:
   es: tenerife-bautismo-de-buceo-en-grupo-reducido
   en: tenerife-small-group-beginner-diving-experience
@@ -12,7 +12,7 @@ slugs:
   pt: tenerife-batismo-de-mergulho-em-grupo-reduzido
 duracion: 3 horas
 duracionMinutos: 180
-precioDesde: 72
+precioDesde: 80
 moneda: EUR
 proveedor: getyourguide
 urlReserva: https://www.getyourguide.com/es-es/activity-t512767/?partner_id=C71NOAW
@@ -85,4 +85,5 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 ---

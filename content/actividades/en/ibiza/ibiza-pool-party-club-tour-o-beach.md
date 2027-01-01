@@ -9,7 +9,7 @@ slugs:
   de: ibiza-pool-party-club-tour-o-beach
 duracion: 4 hours
 duracionMinutos: 240
-precioDesde: 49
+precioDesde: 65
 moneda: EUR
 idiomas: []
 proveedor: getyourguide
@@ -76,7 +76,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-10-31'
-fecha_actualizacion: '2026-10-31'
+fecha_actualizacion: '2027-01-01'
 imagen: /images/actividades/ibiza/fiesta/fi2-globos-piscina.webp
 imagenAlt: "Colourful balloons floating in a pool"
 galeria:

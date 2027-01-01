@@ -1,11 +1,11 @@
 ---
 titulo: 'Tenerife boat trips: catamaran, sailing boat or yacht, which to choose'
 descripcion: 'Guide to boat trips in Tenerife: types of boat, which port to leave from, how long they last and cost, and what each option includes.'
-respuestaCorta: 'Boat trips leave from **the south of Tenerife**: **Puerto Colón** (Costa Adeje), **Los Cristianos** and **Los Gigantes**. Short 1.5-2-hour whale-watching trips start at **€28-35**; 3-4-hour **catamaran or sailing** trips with food and a swim cost **€60-80**. For calmer seas, pick a morning departure.'
+respuestaCorta: 'Boat trips leave from **the south of Tenerife**: **Puerto Colón** (Costa Adeje), **Los Cristianos** and **Los Gigantes**. Short 1.5-2-hour whale-watching trips start at **€30-35**; 3-4-hour **catamaran or sailing** trips with food and a swim cost **€60-80**. For calmer seas, pick a morning departure.'
 categoria: tenerife
 slug: tenerife-boat-trips
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -37,7 +37,7 @@ faq:
 - pregunta: Where do boat trips leave from in Tenerife?
   respuesta: 'Almost all leave from the south and south-west: Puerto Colón (Costa Adeje), Los Cristianos and Los Gigantes. Some small boats leave from Las Galletas.'
 - pregunta: How much does a boat trip in Tenerife cost?
-  respuesta: Short 1.5-2-hour trips start at €28-35 per person. 3-4-hour trips with food, drinks and a swim stop cost €60-80. A private boat costs around €450 per group.
+  respuesta: Short 1.5-2-hour trips start at €30-35 per person. 3-4-hour trips with food, drinks and a swim stop cost €60-80. A private boat costs around €450 per group.
 - pregunta: Which boat is best if I get seasick?
   respuesta: A catamaran or a large, stable yacht, and the first departure of the day, when the sea is usually calmer. Sit in the middle and look at the horizon.
 - pregunta: Will I see whales on every trip?
@@ -55,8 +55,8 @@ imagen_alt: Schooner with passengers sailing off the south coast of Tenerife
 | [Los Cristianos: whale and dolphin watching on an eco-yacht](/en/cities/tenerife/activities/eco-yacht-whale-dolphin-watching-tenerife) | 4.7★ (19,490) | €30 |
 | [Tenerife: Catamaran whale watching, Costa Adeje](/en/cities/tenerife/activities/catamaran-whale-watching-costa-adeje) | 4.7★ (4,314) | €35 |
 | [Tenerife: Catamaran whale watching with buffet lunch](/en/cities/tenerife/activities/catamaran-whale-watching-buffet-tenerife) | 4.8★ (2,242) | €63 |
-| [Tenerife: Los Gigantes sailing trip to see whales and dolphins](/en/cities/tenerife/activities/los-gigantes-sailing-whale-watching-snorkel) | 4.9★ (2,306) | €75 |
-| [Los Gigantes: whale watching by speedboat and Masca swim](/en/cities/tenerife/activities/los-gigantes-whale-watching-masca-swim) | 4.7★ (3,984) | €28 |
+| [Tenerife: Los Gigantes sailing trip to see whales and dolphins](/en/cities/tenerife/activities/los-gigantes-sailing-whale-watching-snorkel) | 4.9★ (2,306) | €80 |
+| [Los Gigantes: whale watching by speedboat and Masca swim](/en/cities/tenerife/activities/los-gigantes-whale-watching-masca-swim) | 4.7★ (3,984) | €30 |
 | [Los Gigantes: Whale and Dolphin Trip on a Pirate Ship](/en/cities/tenerife/activities/los-gigantes-whale-and-dolphin-trip-on-a-pirate-ship) | 4.6★ (2,593) | €35 |
 | [Tenerife: Whale and Dolphin Cruise with Underwater Windows, Lunch and Swim](/en/cities/tenerife/activities/tenerife-whale-and-dolphin-cruise-with-underwater-windows-lunch-and-swim) | 4.5★ (1,830) | €50 |
 | [Tenerife: Whale and Dolphin Sailing Trip with Drinks and Snacks](/en/cities/tenerife/activities/tenerife-whale-and-dolphin-sailing-trip-with-drinks-and-snacks) | 4.5★ (3,128) | €65 |

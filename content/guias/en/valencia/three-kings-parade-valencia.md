@@ -50,7 +50,7 @@ On the evening of 5 January the Three Kings cross the centre of Valencia with fl
 | Plan | Duration | Price from |
 | --- | --- | --- |
 | [Valencia for families: private tour with churros and the Science Museum](/en/cities/valencia/activities/valencia-private-family-tour-churros-science-museum) | 3 h | €90 per person |
-| [Private tuk-tuk tour of Valencia](/en/cities/valencia/activities/valencia-private-tuk-tuk-tour-1-hour), 4.80★ (117) | 1 h | €30 per person |
+| [Private tuk-tuk tour of Valencia](/en/cities/valencia/activities/valencia-private-tuk-tuk-tour-1-hour), 4.80★ (117) | 1 h | €23 per person |
 | [Paella workshop with tapas and drinks](/en/cities/valencia/activities/valencia-evening-paella-workshop-tapas-drinks), 4.90★ (434) | 3 h | €65 |
 
 **Mind 5 January:** in the afternoon the centre is closed to traffic, so keep the tuk-tuk for the morning or another day.

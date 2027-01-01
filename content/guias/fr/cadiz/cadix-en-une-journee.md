@@ -5,7 +5,7 @@ respuestaCorta: 'Cadix se visite à pied en une journée : **cathédrale et Torr
 categoria: "cadiz"
 slug: "cadix-en-une-journee"
 fecha: "2026-09-13"
-fecha_actualizacion: "2026-10-07"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -44,7 +44,7 @@ actividades:
 | Activité | Note | À partir de |
 | --- | --- | --- |
 | [Visite guidée de la vieille ville](/en/cities/cadiz/activities/cadiz-guided-walking-tour) | 4,7★ (225) | 20 € |
-| [Promenade en catamaran au coucher du soleil avec cava](/fr/cities/cadiz/activities/cadiz-croisiere-catamaran-coucher-soleil) | 4,6★ (856) | 24,5 € |
+| [Promenade en catamaran au coucher du soleil avec cava](/fr/cities/cadiz/activities/cadiz-croisiere-catamaran-coucher-soleil) | 4,6★ (856) | 27 € |
 | [Tour en catamaran dans la baie](/fr/cities/cadiz/activities/cadiz-balade-catamaran-baie) | 4,5★ (453) | 19 € |
 | [Jerez : visite des Bodegas Fundador avec dégustation de xérès et de brandy](/en/cities/jerez-de-la-frontera/activities/bodegas-fundador-jerez-tasting-tour) | 4,8★ (959) | 18 € |
 | [Jerez : visite de la Yeguada de la Cartuja avec démonstration](/en/cities/jerez-de-la-frontera/activities/yeguada-de-la-cartuja-jerez-tour) | 4,8★ (1 097) | 19,5 € |

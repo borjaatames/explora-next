@@ -1,11 +1,11 @@
 ---
 titulo: 'Gite in barca a Lanzarote: catamarano a Papagayo e altre uscite'
 descripcion: 'Guida alle gite in barca a Lanzarote: catamarano alle spiagge di Papagayo, minicrociera, kayak, giornata a La Graciosa, porti di partenza, prezzi e consigli.'
-respuestaCorta: 'La gita in barca più richiesta di Lanzarote è il **catamarano alle spiagge di Papagayo**, all''estremità sud: parte da **Puerto del Carmen, Puerto Calero o Playa Blanca**, dura circa **4 ore** con bagno, pranzo e bevande e costa **66-85 €**. Da Playa Blanca ci sono **minicrociere** più brevi da **35 €** e uscite in **kayak** da **45 €**.'
+respuestaCorta: 'La gita in barca più richiesta di Lanzarote è il **catamarano alle spiagge di Papagayo**, all''estremità sud: parte da **Puerto del Carmen, Puerto Calero o Playa Blanca**, dura circa **4 ore** con bagno, pranzo e bevande e costa **66-85 €**. Da Playa Blanca ci sono **minicrociere** più brevi da **35 €** e uscite in **kayak** da **50 €**.'
 categoria: lanzarote
 slug: gite-in-barca-lanzarote-papagayo
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -55,7 +55,7 @@ imagen_alt: Catamarano all'ancora in acque limpide sulla costa sud di Lanzarote
 | [Puerto del Carmen: catamarano alle spiagge di Papagayo con pranzo e open bar](/it/cities/lanzarote/activities/catamarano-papagayo-puerto-del-carmen-pranzo) | 4,4★ (1.143) | 66 € |
 | [Papagayo: catamarano da Puerto Calero con scivolo in mare, pranzo e bevande](/it/cities/lanzarote/activities/catamarano-papagayo-puerto-calero-scivolo-pranzo) | 4,8★ (437) | 85 € |
 | [Playa Blanca: minicrociera a Papagayo con sosta per il bagno](/it/cities/lanzarote/activities/playa-blanca-minicrociera-papagayo-bagno) | 4,7★ (436) | 35 € |
-| [Papagayo: tour in kayak e snorkeling con foto da Playa Blanca](/it/cities/lanzarote/activities/papagayo-kayak-snorkeling-foto-playa-blanca) | 4,8★ (516) | 45 € |
+| [Papagayo: tour in kayak e snorkeling con foto da Playa Blanca](/it/cities/lanzarote/activities/papagayo-kayak-snorkeling-foto-playa-blanca) | 4,8★ (516) | 50 € |
 | [La Graciosa: crociera in catamarano con pranzo, bagno e kayak](/it/cities/lanzarote/activities/la-graciosa-crociera-catamarano-pranzo) | 4,6★ (2.132) | 66 € |
 | [Lanzarote: tour in kayak e snorkeling alla spiaggia di Papagayo](/it/cities/lanzarote/activities/tour-kayak-snorkeling-papagayo) | 4,7★ (162) | 45 € |
 

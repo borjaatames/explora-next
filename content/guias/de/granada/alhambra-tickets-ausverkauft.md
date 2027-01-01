@@ -5,7 +5,7 @@ metaTitle: 'Alhambra Tickets ausverkauft: was tun?'
 categoria: granada
 slug: alhambra-tickets-ausverkauft
 fecha: "2026-05-26"
-fecha_actualizacion: "2026-11-06"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -64,7 +64,7 @@ Tickets für die Alhambra kannst du **bis zu einem Jahr im Voraus** kaufen, und 
 | Wenn du … suchst | Option | Ab |
 | --- | --- | --- |
 | Sicher hinein, mit Guide | [Führung ohne Warten durch die Alhambra und die Nasridenpaläste](/de/cities/granada/activities/alhambra-nasridenpalaeste-fuehrung-ohne-warten), 4,8★ (432) | 96 € |
-| Sicher hinein, mit Guide | [Ticket und Führung mit Nasridenpalästen](/en/cities/granada/activities/alhambra-entry-and-guided-tour) (nur auf Spanisch und Englisch), 4,7★ (3.516) | 50 € |
+| Sicher hinein, mit Guide | [Ticket und Führung mit Nasridenpalästen](/en/cities/granada/activities/alhambra-entry-and-guided-tour) (nur auf Spanisch und Englisch), 4,7★ (3.516) | 55 € |
 | Die beliebteste Option | [Führung durch Alhambra und Nasridenpaläste](/en/cities/granada/activities/alhambra-generalife-guided-tour), 4,7★ (21.100) | 49 € |
 | Kleine Gruppe | [Granada: Alhambra mit Führung, Nasridenpaläste, Alcazaba und Generalife](/de/cities/granada/activities/alhambra-fuehrung-nasridenpalaeste-generalife), 4,7★ (2.448) | 55 € |
 | Wenn nur noch Abende frei sind | [Nachtbesuch der Nasridenpaläste](/en/cities/granada/activities/alhambra-night-tour), 4,9★ (288) | 54 € |
@@ -85,7 +85,7 @@ Die **Granada Card** hat ein eigenes Kontingent an Alhambra-Tickets und kann des
 
 ## 3. Eine Führung mit inkludiertem Ticket
 
-Das ist oft der Weg hinein, wenn alles andere scheitert: Autorisierte Anbieter verkaufen dir den Besuch mit Uhrzeit für die Nasridenpaläste. Sie kaufen die Tickets nicht im Voraus, sondern bei deiner Buchung mit den Daten jedes Besuchers, und haben deshalb nicht immer Plätze, manchmal aber schon, wenn die offizielle Seite ausverkauft ist. Er kostet mehr als das Einzelticket (ab etwa 50 €), aber du sparst dir die Suche, und jemand erklärt dir, was du siehst.
+Das ist oft der Weg hinein, wenn alles andere scheitert: Autorisierte Anbieter verkaufen dir den Besuch mit Uhrzeit für die Nasridenpaläste. Sie kaufen die Tickets nicht im Voraus, sondern bei deiner Buchung mit den Daten jedes Besuchers, und haben deshalb nicht immer Plätze, manchmal aber schon, wenn die offizielle Seite ausverkauft ist. Er kostet mehr als das Einzelticket (ab etwa 55 €), aber du sparst dir die Suche, und jemand erklärt dir, was du siehst.
 
 Prüf vor dem Bezahlen zwei Dinge in der Beschreibung: dass dort klar **„inklusive Nasridenpaläste“** steht und dass das Ticket inbegriffen ist. Manche Touren führen nur durch die Gärten oder den kostenlosen Bereich.
 

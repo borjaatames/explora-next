@@ -14,7 +14,7 @@ idiomas: []
 proveedor: bokun
 urlReserva: ''
 cancelacionGratuita: true
-horasCancelacion: 24
+horasCancelacion: 72
 minimoPersonas: 2
 highlights:
 - 4 tapas y 4 bebidas por persona en 4 bares de Triana
@@ -44,7 +44,7 @@ informacionImportante:
   - Indica al reservar si prefieres el turno de las 13:00 o el de las 19:30
   - Los menores tienen que ir acompañados de un adulto
 accesibilidad: El operador indica que es accesible en silla de ruedas y con carrito de bebé.
-politicaCancelacion: Cancelación gratuita con reembolso íntegro si cancelas con 24 horas de antelación. Dentro de las 24 horas previas no hay reembolso.
+politicaCancelacion: Cancelación gratuita con reembolso íntegro si cancelas con 72 horas de antelación. Dentro de las 72 horas previas no hay reembolso.
 preguntasFrecuentes:
 - pregunta: ¿Cuánto cuesta para dos personas?
   respuesta: Desde 211 € por persona, 422 € en total para dos. Para 4 personas sale a 392 € en total, unos 98 € por persona.
@@ -53,7 +53,7 @@ preguntasFrecuentes:
 - pregunta: ¿Por dónde va?
   respuesta: 'Por Triana: el Puente de Triana, la calle Betis, el bar Santa Ana, el Mercado de Triana, el antiguo callejón de la Inquisición y la taberna Las Golondrinas, donde se acaba.'
 - pregunta: ¿Puedo cancelar?
-  respuesta: Sí, gratis hasta 24 horas antes, con reembolso completo.
+  respuesta: Sí, gratis hasta 72 horas antes, con reembolso completo.
 opinionEditorial: 'Triana es el mejor barrio de Sevilla para tapear sin turistas alrededor, y este tour va a tabernas que siguen siendo de barrio: el Santa Ana, el mercado y Las Golondrinas, que es casi una institución. El guía explica de dónde viene cada plato y por qué la cocina andaluza es mucho más que paella y sangría.
 
 
@@ -88,7 +88,7 @@ galeria:
 - src: /images/actividades/sevilla/triana/puente-triana-atardecer.webp
   alt: 'El puente de Triana al atardecer'
 bokunProductId: 933456
-fecha_actualizacion: '2026-10-24'
+fecha_actualizacion: '2027-01-01'
 privada: true
 ---
 

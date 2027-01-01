@@ -4,7 +4,7 @@ descripcion: 'Roque Nublo hike: the booking needed from 9:00 to 17:00, where to 
 categoria: gran-canaria
 slug: roque-nublo-hike
 fecha: "2026-08-25"
-fecha_actualizacion: "2026-11-13"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -53,7 +53,7 @@ imagen_alt: "Roque Nublo on the summit of Gran Canaria"
 | [Roque Nublo, Pico de las Nieves and Tejeda day tour from Las Palmas](/en/cities/gran-canaria/activities/roque-nublo-pico-de-las-nieves-tour-from-las-palmas) | 4.7★ (1,283) | €48 |
 | [Summit sunset and stargazing tour](/en/cities/gran-canaria/activities/gran-canaria-sunset-stargazing-tour) | 4.8★ (302) | €45 |
 | [Jeep safari through southern valleys and villages](/en/cities/gran-canaria/activities/southern-gran-canaria-jeep-safari) | 4.5★ (1,443) | €69 |
-| [Off-road buggy tour through the southern ravines](/en/cities/gran-canaria/activities/gran-canaria-off-road-buggy-tour) | 4.8★ (3,728) | €65 |
+| [Off-road buggy tour through the southern ravines](/en/cities/gran-canaria/activities/gran-canaria-off-road-buggy-tour) | 4.8★ (3,728) | €75 |
 
 [actividad: roque-nublo-pico-nieves-desde-las-palmas]
 

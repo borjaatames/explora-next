@@ -8,13 +8,13 @@ slugs:
   en: cordoba-patios-private-tour-axerquia
 duracion: 3 hours
 duracionMinutos: 180
-precioDesde: 123
+precioDesde: 177
 moneda: EUR
 idiomas: []
 proveedor: bokun
 urlReserva: ''
 cancelacionGratuita: true
-horasCancelacion: 24
+horasCancelacion: 72
 minimoPersonas: 2
 highlights:
 - 3-hour private tour with a local guide
@@ -44,24 +44,24 @@ informacionImportante:
   - Wheelchair users
   aTenerEnCuenta:
   - Minimum 2 people (maximum 9)
-  - 'Price per person: about €123 for two and about €75 for four'
+  - 'Price per person: about €177 for two and about €90 for four'
   - The patios are in private homes whose owners open them for the visit
   - Children must be accompanied by an adult
 accesibilidad: Not wheelchair accessible. Strollers are fine.
-politicaCancelacion: Free cancellation with a full refund up to 24 hours before. No refund within 24 hours of the start.
+politicaCancelacion: Free cancellation with a full refund up to 72 hours before. No refund within 72 hours of the start.
 preguntasFrecuentes:
 - pregunta: How many patios do we visit?
   respuesta: Three patios in private homes in the Axerquía quarter, entry included.
 - pregunta: How long is it?
   respuesta: About 3 hours, at a relaxed pace.
 - pregunta: How much does it cost?
-  respuesta: 'It''s private: about €123 per person for two (€246 in total) and about €75 per person for four.'
+  respuesta: 'It''s private: about €177 per person for two (€354 in total) and about €90 per person for four.'
 - pregunta: Is it accessible?
   respuesta: It's not wheelchair accessible; strollers are fine.
 opinionEditorial: 'After the Mosque, the patios are the loveliest thing in Córdoba, and here you see them from the inside, in homes where people still live, with a guide who explains their Roman and Moorish roots. It runs in the Axerquía, away from the busier Jewish Quarter.
 
 
-  It''s at its best in spring when the flowers peak, but the patios are tended all year. For two it''s about €123 per person; for four, about €75. No published reviews yet.'
+  It''s at its best in spring when the flowers peak, but the patios are tended all year. For two it''s about €177 per person; for four, about €90. No published reviews yet.'
 atraccionesRelacionadas:
 - patios
 categoria: toursCiudad
@@ -92,7 +92,7 @@ galeria:
 - src: https://imgcdn.bokun.tools/b41cbfe9-844b-4842-9b7a-ff732f715170.jpg
   alt: Patio with pots hanging on the walls
 bokunProductId: 934217
-fecha_actualizacion: '2026-10-24'
+fecha_actualizacion: '2027-01-01'
 privada: true
 ---
 

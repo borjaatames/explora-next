@@ -5,7 +5,7 @@ metaTitle: "Semana Santa Córdoba 2027: fechas y procesiones"
 categoria: "cordoba"
 slug: "semana-santa-cordoba"
 fecha: "2026-12-06"
-fecha_actualizacion: "2026-12-06"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -52,7 +52,7 @@ En Córdoba todas las hermandades tienen el mismo destino: la Mezquita-Catedral.
 | --- | --- | --- |
 | [Mezquita-Catedral: visita guiada sin colas](/ciudades/cordoba/actividades/mezquita-catedral-tour-guiado-sin-colas), 4,60★ (10.966) | 1 h 30 min | 32 € |
 | [Mezquita, Judería y Alcázar con guía](/ciudades/cordoba/actividades/mezquita-juderia-alcazar-tour-guiado-sin-colas), 4,60★ (5.779) | 3 h 30 min | 49 € |
-| [Patios cordobeses: tour con entradas](/ciudades/cordoba/actividades/patios-cordobeses-tour-con-entradas), 4,30★ (1.106) | 2 h | 19 € |
+| [Patios cordobeses: tour con entradas](/ciudades/cordoba/actividades/patios-cordobeses-tour-con-entradas), 4,30★ (1.106) | 2 h | 20 € |
 | [Medina Azahara: visita guiada](/ciudades/cordoba/actividades/medina-azahara-tour-guiado-3-horas), 4,60★ (1.034) | 3 h | 18 € |
 
 **Ojo con la Mezquita-Catedral:** en Semana Santa cambia de horario y cierra antes. Reserva la visita para la mañana; los detalles, en nuestra guía de [cómo visitar la Mezquita-Catedral](/guias/cordoba/mezquita-catedral-como-visitar).

@@ -1,11 +1,11 @@
 ---
 titulo: 'Passeios de barco em Tenerife: catamarã, veleiro ou iate, qual escolher'
 descripcion: 'Guia dos passeios de barco em Tenerife: tipos de barco, de que porto sair, duração, preços e o que inclui cada opção.'
-respuestaCorta: 'Os passeios de barco saem do **sul de Tenerife**: **Puerto Colón** (Costa Adeje), **Los Cristianos** e **Los Gigantes**. As saídas curtas de 1,5-2 horas para ver cetáceos custam desde **28-35 €**; as de 3-4 horas em **catamarã ou veleiro** com almoço e banho, entre **60 e 80 €**. Para mar calmo, escolha a saída da manhã.'
+respuestaCorta: 'Os passeios de barco saem do **sul de Tenerife**: **Puerto Colón** (Costa Adeje), **Los Cristianos** e **Los Gigantes**. As saídas curtas de 1,5-2 horas para ver cetáceos custam desde **30-35 €**; as de 3-4 horas em **catamarã ou veleiro** com almoço e banho, entre **60 e 80 €**. Para mar calmo, escolha a saída da manhã.'
 categoria: tenerife
 slug: passeios-de-barco-tenerife
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -37,7 +37,7 @@ faq:
 - pregunta: De onde saem os barcos em Tenerife?
   respuesta: 'Quase todos do sul e sudoeste: Puerto Colón (Costa Adeje), Los Cristianos e Los Gigantes. Alguns barcos pequenos saem de Las Galletas.'
 - pregunta: Quanto custa um passeio de barco em Tenerife?
-  respuesta: As saídas curtas de 1,5-2 horas custam desde 28-35 € por pessoa. As de 3-4 horas com almoço, bebidas e banho, entre 60 e 80 €. Um barco privado custa cerca de 450 € por grupo.
+  respuesta: As saídas curtas de 1,5-2 horas custam desde 30-35 € por pessoa. As de 3-4 horas com almoço, bebidas e banho, entre 60 e 80 €. Um barco privado custa cerca de 450 € por grupo.
 - pregunta: Que barco escolher se enjoar?
   respuesta: Um catamarã ou um iate grande e estável, e a primeira saída do dia, quando o mar costuma estar mais calmo. Sente-se no meio e olhe para o horizonte.
 - pregunta: Veem-se baleias em todos os passeios?
@@ -55,8 +55,8 @@ imagen_alt: Escuna com passageiros ao largo da costa sul de Tenerife
 | [Los Cristianos: observação de baleias e golfinhos num iate ecológico](/pt/cities/tenerife/activities/observacao-baleias-golfinhos-iate-ecologico-los-cristianos) | 4,7★ (19.490) | 30 € |
 | [Tenerife: passeio de observação de baleias em catamarã](/pt/cities/tenerife/activities/catamara-observacao-baleias-costa-adeje) | 4,7★ (4.314) | 35 € |
 | [Tenerife: catamarã longo com observação de baleias e buffet](/pt/cities/tenerife/activities/catamara-baleias-buffet-tenerife) | 4,8★ (2.242) | 63 € |
-| [Tenerife: veleiro em Los Gigantes para ver baleias e golfinhos](/pt/cities/tenerife/activities/veleiro-los-gigantes-baleias-golfinhos-snorkel) | 4,9★ (2.306) | 75 € |
-| [Los Gigantes: baleias e golfinhos de lancha e banho em Masca](/pt/cities/tenerife/activities/baleias-golfinhos-los-gigantes-banho-masca) | 4,7★ (3.984) | 28 € |
+| [Tenerife: veleiro em Los Gigantes para ver baleias e golfinhos](/pt/cities/tenerife/activities/veleiro-los-gigantes-baleias-golfinhos-snorkel) | 4,9★ (2.306) | 80 € |
+| [Los Gigantes: baleias e golfinhos de lancha e banho em Masca](/pt/cities/tenerife/activities/baleias-golfinhos-los-gigantes-banho-masca) | 4,7★ (3.984) | 30 € |
 | [Costa Adeje: cruzeiro ecológico de golfinhos e baleias](/pt/cities/tenerife/activities/cruzeiro-ecologico-golfinhos-baleias-costa-adeje) | 4,6★ (5.872) | 47 € |
 | [Costa Adeje: cruzeiro de iate com atividades aquáticas](/pt/cities/tenerife/activities/costa-adeje-cruzeiro-de-iate-com-atividades-aquaticas) | 4,8★ (164) | 80 € |
 

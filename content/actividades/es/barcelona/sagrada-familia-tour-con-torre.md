@@ -8,7 +8,7 @@ slugs:
   en: sagrada-familia-tour-with-tower-access
 duracion: 1h 30min - 2h
 duracionMinutos: 90
-precioDesde: 47
+precioDesde: 60
 moneda: EUR
 idiomas:
 - es
@@ -122,7 +122,7 @@ galeria:
   alt: Vidrieras interiores de la Sagrada Familia con los nombres de santos grabados
 guiasRelacionadas:
 - sagrada-familia-que-entrada-elegir
-fecha_actualizacion: '2026-10-25'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## Qué vas a ver

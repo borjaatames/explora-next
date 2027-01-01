@@ -6,7 +6,7 @@ respuestaCorta: "L'ingresso generale all'**Aljafería** costa **7 €** e la vis
 categoria: "zaragoza"
 slug: "palazzo-dell-aljaferia-biglietti-orari"
 fecha: "2026-12-11"
-fecha_actualizacion: "2026-12-11"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -56,7 +56,7 @@ faq:
 
 | Se cerchi… | Opzione | Da |
 | --- | --- | --- |
-| Con i tuoi tempi, con audioguida e realtà virtuale | [Saragozza: Palazzo dell'Aljafería con biglietto, audioguida e realtà virtuale](/it/cities/zaragoza/activities/saragozza-aljaferia-biglietto-audioguida-realta-virtuale) | 28 € |
+| Con i tuoi tempi, con audioguida e realtà virtuale | [Saragozza: Palazzo dell'Aljafería con biglietto, audioguida e realtà virtuale](/it/cities/zaragoza/activities/saragozza-aljaferia-biglietto-audioguida-realta-virtuale) | 35 € |
 | Vederla in un tour della città | [Zaragoza monumental: tour with an official guide](/en/cities/zaragoza/activities/zaragoza-monumental-tour-official-guide), 4,4★ (51) | 9.25 € |
 
 ## Prezzi e giorni gratuiti

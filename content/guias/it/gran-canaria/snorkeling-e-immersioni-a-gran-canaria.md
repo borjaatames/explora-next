@@ -5,7 +5,7 @@ respuestaCorta: Per lo **snorkeling** il posto più facile è **Las Canteras** (
 categoria: gran-canaria
 slug: snorkeling-e-immersioni-a-gran-canaria
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -58,7 +58,7 @@ imagen_alt: Subacqueo accanto a un banco di pesci nelle acque di Gran Canaria
 | [Gran Canaria: programma per principianti Discover Scuba Diving](/it/cities/gran-canaria/activities/gran-canaria-programma-per-principianti-discover-scuba-diving) | 4,5★ (107) | 99 € |
 | [Gran Canaria: impara a immergerti con un esperto in una spiaggia riparata](/it/cities/gran-canaria/activities/gran-canaria-impara-a-immergerti-con-un-esperto-in-una-spiaggia-riparata) | 4,5★ (133) | 85 € |
 | [Gran Canaria: gita in barca con snorkeling sulla costa ovest](/it/cities/gran-canaria/activities/gran-canaria-gita-in-barca-con-snorkeling-sulla-costa-ovest) | 4,6★ (69) | 69 € |
-| [Gran Canaria: gita in yacht condiviso con open bar, stuzzichini e snorkeling](/it/cities/gran-canaria/activities/gran-canaria-yacht-condiviso-open-bar-snorkeling) | 4,7★ (896) | 68 € |
+| [Gran Canaria: gita in yacht condiviso con open bar, stuzzichini e snorkeling](/it/cities/gran-canaria/activities/gran-canaria-yacht-condiviso-open-bar-snorkeling) | 4,7★ (896) | 80 € |
 
 In breve: se vuoi **vedere i pesci senza complicazioni**, fai snorkeling guidato a Las Canteras o in un'uscita in barca. Se vuoi **provare le immersioni**, un battesimo di 3 ore è il modo più sicuro per iniziare.
 

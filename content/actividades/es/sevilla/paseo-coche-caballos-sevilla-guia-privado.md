@@ -17,7 +17,7 @@ idiomas:
 proveedor: bokun
 urlReserva: ''
 cancelacionGratuita: true
-horasCancelacion: 24
+horasCancelacion: 72
 highlights:
 - Coche de caballos privado solo para tu grupo, hasta 4 personas
 - Te acompaña un guía experto en historia de Andalucía que explica los lugares por los que pasáis
@@ -50,7 +50,7 @@ informacionImportante:
   - Los menores tienen que ir acompañados de un adulto
   - El operador indica que los caballos están protegidos por la Ley de Protección Animal, con zonas de descanso y horarios de trabajo propios
 accesibilidad: No es accesible en silla de ruedas ni con carrito de bebé.
-politicaCancelacion: Cancelación gratuita con reembolso íntegro si cancelas con 24 horas de antelación. Dentro de las 24 horas previas no hay reembolso.
+politicaCancelacion: Cancelación gratuita con reembolso íntegro si cancelas con 72 horas de antelación. Dentro de las 72 horas previas no hay reembolso.
 preguntasFrecuentes:
 - pregunta: ¿El precio es por persona o por coche?
   respuesta: Por coche. Son 298 € en total para un coche privado de hasta 4 personas. Al reservar se indica 1 persona, como pide el operador.
@@ -59,7 +59,7 @@ preguntasFrecuentes:
 - pregunta: ¿Dónde empieza?
   respuesta: En la calle Adriano 33, en el barrio del Arenal, cerca de la Maestranza.
 - pregunta: ¿Puedo cancelar?
-  respuesta: Sí, gratis hasta 24 horas antes, con reembolso completo. Dentro de las 24 horas previas no hay reembolso.
+  respuesta: Sí, gratis hasta 72 horas antes, con reembolso completo. Dentro de las 72 horas previas no hay reembolso.
 opinionEditorial: 'El coche de caballos es uno de los paseos más clásicos de Sevilla, y este tiene una ventaja sobre el que se coge en la calle: va un guía contigo que explica la ciudad mientras avanzáis, y el coche es solo para tu grupo. Al final se brinda con un vino de la zona.
 
 
@@ -91,7 +91,7 @@ galeria:
 - src: /images/actividades/sevilla/maestranza/plaza-toros-maestranza-sevilla-explore-iconic-its-stunning-hero.webp
   alt: 'Plaza de toros de la Real Maestranza de Sevilla'
 bokunProductId: 933447
-fecha_actualizacion: '2026-10-24'
+fecha_actualizacion: '2027-01-01'
 privada: true
 precioPorGrupo: true
 ---

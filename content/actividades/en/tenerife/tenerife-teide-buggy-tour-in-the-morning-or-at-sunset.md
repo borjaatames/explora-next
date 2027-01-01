@@ -2,7 +2,7 @@
 titulo: 'Tenerife: Teide Buggy Tour in the Morning or at Sunset'
 slug: tenerife-teide-buggy-tour-in-the-morning-or-at-sunset
 ciudad: tenerife
-descripcion: Three hours driving a buggy up above the clouds in Teide National Park, morning or sunset, with expert guides who tell the story of the volcano, photo stops, free drinks and optional hotel pick-up. Rated 4.8/5 from 549 reviews. From €200 per group.
+descripcion: Three hours driving a buggy up above the clouds in Teide National Park, morning or sunset, with expert guides who tell the story of the volcano, photo stops, free drinks and optional hotel pick-up. Rated 4.8/5 from 549 reviews. From €140 per group.
 slugs:
   es: tenerife-buggy-por-el-teide-por-la-manana-o-al-atardecer
   en: tenerife-teide-buggy-tour-in-the-morning-or-at-sunset
@@ -11,7 +11,7 @@ slugs:
   it: tenerife-tour-in-buggy-al-teide-al-mattino-o-al-tramonto
 duracion: 3 hours
 duracionMinutos: 180
-precioDesde: 200
+precioDesde: 140
 moneda: EUR
 idiomas:
 - en
@@ -85,4 +85,5 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-11-22'
+fecha_actualizacion: '2027-01-01'
 ---

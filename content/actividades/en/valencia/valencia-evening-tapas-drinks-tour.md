@@ -9,7 +9,7 @@ slugs:
   fr: valence-tour-tapas-boissons-soiree
 duracion: 3 hours
 duracionMinutos: 180
-precioDesde: 69
+precioDesde: 75
 moneda: EUR
 idiomas:
 - en
@@ -84,7 +84,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-10-31'
-fecha_actualizacion: '2026-10-31'
+fecha_actualizacion: '2027-01-01'
 imagen: /images/actividades/valencia/tapas/fvc-bar-tapas-lleno-noche.webp
 imagenAlt: "Lively tapas bar interior at night"
 galeria:

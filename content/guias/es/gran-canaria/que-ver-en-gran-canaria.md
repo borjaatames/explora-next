@@ -5,7 +5,7 @@ respuestaCorta: 'Para ver Gran Canaria necesitas **cuatro o cinco días**: el su
 categoria: gran-canaria
 slug: que-ver-en-gran-canaria
 fecha: "2026-09-08"
-fecha_actualizacion: "2026-10-16"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -54,7 +54,7 @@ imagen_alt: "Plaza de Santa Ana en Vegueta, Las Palmas de Gran Canaria"
 
 | Actividad | Valoración | Desde |
 | --- | --- | --- |
-| [Buggy fuera de carretera por los barrancos del sur](/ciudades/gran-canaria/actividades/buggy-barrancos-gran-canaria) | 4,8★ (3.728) | 65 € |
+| [Buggy fuera de carretera por los barrancos del sur](/ciudades/gran-canaria/actividades/buggy-barrancos-gran-canaria) | 4,8★ (3.728) | 75 € |
 | [Catamarán para ver delfines y ballenas con esnórquel](/ciudades/gran-canaria/actividades/catamaran-delfines-esnorquel-gran-canaria) | 4,4★ (6.154) | 38 € |
 | [Atardecer en las cumbres y observación de estrellas](/ciudades/gran-canaria/actividades/atardecer-estrellas-gran-canaria-telescopios) | 4,8★ (302) | 45 € |
 | [Tour de 1 día desde Las Palmas: Guayadeque, Maspalomas y Mogán](/ciudades/gran-canaria/actividades/tour-gran-canaria-1-dia-desde-las-palmas) | 4,6★ (716) | 48 € |

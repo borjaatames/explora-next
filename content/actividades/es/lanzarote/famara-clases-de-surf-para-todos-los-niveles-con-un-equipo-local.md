@@ -2,14 +2,14 @@
 titulo: 'Famara: clases de surf para todos los niveles con un equipo local'
 slug: famara-clases-de-surf-para-todos-los-niveles-con-un-equipo-local
 ciudad: lanzarote
-descripcion: 'Clase de surf de 2 horas con Momo Surf School en Famara, escuela local y familiar: calentamiento, teoría y práctica en el agua con monitor titulado, tabla adaptada a tu nivel, neopreno, licra y seguro de responsabilidad civil, en grupos reducidos. Valoración de 4,9/5 en 81 opiniones. Desde 44 €.'
+descripcion: 'Clase de surf de 2 horas con Momo Surf School en Famara, escuela local y familiar: calentamiento, teoría y práctica en el agua con monitor titulado, tabla adaptada a tu nivel, neopreno, licra y seguro de responsabilidad civil, en grupos reducidos. Valoración de 4,9/5 en 81 opiniones. Desde 50 €.'
 slugs:
   es: famara-clases-de-surf-para-todos-los-niveles-con-un-equipo-local
   en: famara-surf-lessons-for-all-levels-with-a-local-team
   fr: famara-cours-de-surf-tous-niveaux-avec-une-equipe-locale
 duracion: 2 horas
 duracionMinutos: 120
-precioDesde: 44
+precioDesde: 50
 moneda: EUR
 idiomas:
 - fr
@@ -87,4 +87,5 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 ---

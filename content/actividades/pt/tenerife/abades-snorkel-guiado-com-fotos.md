@@ -2,7 +2,7 @@
 titulo: 'Abades: snorkel guiado com fotos'
 slug: abades-snorkel-guiado-com-fotos
 ciudad: tenerife
-descripcion: Snorkel guiado em frente à praia de Abades, na costa leste de Tenerife, entre peixes coloridos e recife, com hipótese de ver tartarugas, raias e polvos, fato incluído e fotos e vídeos de alta qualidade grátis. Avaliação de 4,8/5 em 450 opiniões. Desde 30 €.
+descripcion: Snorkel guiado em frente à praia de Abades, na costa leste de Tenerife, entre peixes coloridos e recife, com hipótese de ver tartarugas, raias e polvos, fato incluído e fotos e vídeos de alta qualidade grátis. Avaliação de 4,8/5 em 450 opiniões. Desde 33 €.
 slugs:
   es: abades-esnorquel-guiado-con-fotos
   en: abades-guided-snorkelling-tour-with-photos
@@ -12,7 +12,7 @@ slugs:
   pt: abades-snorkel-guiado-com-fotos
 duracion: 1 h 30 min
 duracionMinutos: 90
-precioDesde: 30
+precioDesde: 33
 moneda: EUR
 proveedor: getyourguide
 urlReserva: https://www.getyourguide.com/es-es/activity-t433674/?partner_id=C71NOAW
@@ -90,4 +90,5 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 ---

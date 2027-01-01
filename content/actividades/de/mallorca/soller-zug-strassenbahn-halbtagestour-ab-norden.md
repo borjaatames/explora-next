@@ -9,7 +9,7 @@ slugs:
   de: soller-zug-strassenbahn-halbtagestour-ab-norden
 duracion: 5–6 Stunden
 duracionMinutos: 330
-precioDesde: 56
+precioDesde: 60
 moneda: EUR
 idiomas:
 - en
@@ -112,7 +112,7 @@ numeroOpiniones: 381
 publicada: true
 destacada: false
 fecha: '2026-10-04'
-fecha_actualizacion: '2026-10-04'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## Was du siehst

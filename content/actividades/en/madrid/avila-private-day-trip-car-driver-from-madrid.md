@@ -8,7 +8,7 @@ slugs:
   en: avila-private-day-trip-car-driver-from-madrid
 duracion: "7 hours"
 duracionMinutos: 420
-precioDesde: 600
+precioDesde: 628
 moneda: EUR
 idiomas: []
 proveedor: bokun
@@ -44,18 +44,18 @@ informacionImportante:
   - "Comfortable shoes"
   - "Your booking voucher on your phone"
   aTenerEnCuenta:
-  - "The price is per group, not per person: €600 for 2 and €600 for 4"
+  - "The price is per group, not per person: €628 for 2 and €628 for 4"
   - "The driver speaks English; not an official guide"
 accesibilidad: "If you need special accessibility, write to us before booking and we will check with the operator."
 politicaCancelacion: "Free cancellation with a full refund if you cancel more than 24 hours in advance. No refund within 24 hours of the start."
 preguntasFrecuentes:
 - pregunta: "How much does it cost?"
-  respuesta: "It is a price per group: €600 for 2 and €600 for 4."
+  respuesta: "It is a price per group: €628 for 2 and €628 for 4."
 - pregunta: "Where does it start?"
   respuesta: "Give your accommodation when booking and the operator will pick you up there."
 - pregunta: "Can I cancel?"
   respuesta: "Yes, free of charge up to 24 hours before."
-opinionEditorial: "7 hours, with a car and driver just for your group and without sharing with other travellers.\n\nFrom €600 for 2 people. It is a product we have just added and it has no published reviews yet."
+opinionEditorial: "7 hours, with a car and driver just for your group and without sharing with other travellers.\n\nFrom €628 for 2 people. It is a product we have just added and it has no published reviews yet."
 atraccionesRelacionadas:
 - avila
 categoria: excursionesDia
@@ -82,14 +82,14 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-12-10'
-fecha_actualizacion: '2026-12-10'
+fecha_actualizacion: '2027-01-01'
 privada: true
 precioPorGrupo: true
 preciosGrupo:
 - personas: 2
-  total: 600
+  total: 628
 - personas: 4
-  total: 600
+  total: 628
 ---
 
 ## The itinerary
@@ -119,5 +119,5 @@ The driver speaks English and gives you pointers on the way, but is not an offic
 ## How it works
 
 - Duration: **7 hours**.
-- Price per group: €600 for 2 and €600 for 4.
+- Price per group: €628 for 2 and €628 for 4.
 - Cancellation: free up to 24 hours before.

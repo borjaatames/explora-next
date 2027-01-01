@@ -5,7 +5,7 @@ respuestaCorta: 'La gita imperdibile da Valencia è l''**Albufera**, a 20 minuti
 categoria: "valencia"
 slug: "gite-da-valencia"
 fecha: "2026-08-31"
-fecha_actualizacion: "2026-11-01"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -39,7 +39,7 @@ imagen_alt: "Guadalest e il suo bacino artificiale"
 
 | Attività | Valutazione | Da |
 | --- | --- | --- |
-| [Guadalest, Altea e Fuentes del Algar](/en/cities/valencia/activities/guadalest-altea-algar-falls-day-trip) | 4,7★ (553) | 30 € |
+| [Guadalest, Altea e Fuentes del Algar](/en/cities/valencia/activities/guadalest-altea-algar-falls-day-trip) | 4,7★ (553) | 39 € |
 | [Escursione alla Cala Granadella a Jávea](/en/cities/valencia/activities/cala-granadella-javea-day-trip) | — | 85 € |
 | [Escursione alle Cuevas de San José da Valencia](/en/cities/valencia/activities/san-jose-caves-day-trip) | 4,6★ (785) | 55 € |
 | [Escursione a Montanejos in bus](/en/cities/valencia/activities/montanejos-by-bus-day-trip) | — | 42 € |

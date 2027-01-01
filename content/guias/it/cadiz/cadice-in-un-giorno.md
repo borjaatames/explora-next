@@ -5,7 +5,7 @@ respuestaCorta: "Il centro storico di Cadice si gira in un giorno: la **Cattedra
 categoria: "cadiz"
 slug: "cadice-in-un-giorno"
 fecha: "2026-09-13"
-fecha_actualizacion: "2026-10-07"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -44,7 +44,7 @@ actividades:
 | Attività | Valutazione | Da |
 | --- | --- | --- |
 | [Tour guidato a piedi del centro storico](/en/cities/cadiz/activities/cadiz-guided-walking-tour) | 4,7★ (225) | 20 € |
-| [Crociera in catamarano al tramonto con cava](/it/cities/cadiz/activities/cadice-crociera-in-catamarano-al-tramonto) | 4,6★ (856) | 24,50 € |
+| [Crociera in catamarano al tramonto con cava](/it/cities/cadiz/activities/cadice-crociera-in-catamarano-al-tramonto) | 4,6★ (856) | 27 € |
 | [Giro in catamarano nella baia di Cadice](/it/cities/cadiz/activities/cadice-giro-in-catamarano-baia) | 4,5★ (453) | 19 € |
 | [Jerez: visita alle Bodegas Fundador con degustazione di sherry e brandy](/en/cities/jerez-de-la-frontera/activities/bodegas-fundador-jerez-tasting-tour) | 4,8★ (959) | 18 € |
 | [Jerez: visita all'allevamento Yeguada de la Cartuja e spettacolo](/en/cities/jerez-de-la-frontera/activities/yeguada-de-la-cartuja-jerez-tour) | 4,8★ (1.097) | 19,50 € |

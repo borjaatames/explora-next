@@ -2,7 +2,7 @@
 titulo: "Zaragoza: Aljafería Palace with ticket, audio guide and VR"
 slug: zaragoza-aljaferia-ticket-audio-guide-vr
 ciudad: zaragoza
-descripcion: "Entry to the Islamic Aljafería Palace, later a royal residence and now the Aragon parliament, with an audio guide and a virtual reality experience. From €28."
+descripcion: "Entry to the Islamic Aljafería Palace, later a royal residence and now the Aragon parliament, with an audio guide and a virtual reality experience. From €35."
 slugs:
   es: zaragoza-aljaferia-entrada-audioguia-realidad-virtual
   en: zaragoza-aljaferia-ticket-audio-guide-vr
@@ -12,7 +12,7 @@ slugs:
   pt: saragoca-aljaferia-bilhete-audioguia-realidade-virtual
 duracion: "1 hour"
 duracionMinutos: 60
-precioDesde: 28
+precioDesde: 35
 moneda: EUR
 idiomas:
 - "es"
@@ -50,7 +50,7 @@ accesibilidad: "Check accessibility with the operator before booking."
 politicaCancelacion: "Free cancellation up to 24 hours before, with a full refund."
 preguntasFrecuentes:
 - pregunta: "How much does it cost?"
-  respuesta: "From €28 per person on GetYourGuide."
+  respuesta: "From €35 per person on GetYourGuide."
 - pregunta: "Can I cancel?"
   respuesta: "Yes, free of charge up to 24 hours before."
 opinionEditorial: "The VR helps you picture the palace in its Islamic heyday."
@@ -84,7 +84,7 @@ atraccionesRelacionadas:
 publicada: true
 destacada: false
 fecha: '2026-12-10'
-fecha_actualizacion: '2026-12-10'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## What you will see

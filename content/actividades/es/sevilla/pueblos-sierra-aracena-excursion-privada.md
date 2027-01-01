@@ -8,7 +8,7 @@ slugs:
   en: aracena-villages-private-day-trip
 duracion: "8 horas y 30 minutos"
 duracionMinutos: 510
-precioDesde: 756
+precioDesde: 840
 moneda: EUR
 idiomas:
 - de
@@ -44,18 +44,18 @@ informacionImportante:
   - "Calzado cómodo"
   - "El bono de la reserva en el móvil"
   aTenerEnCuenta:
-  - "El precio es por grupo, no por persona: 756 € para 2, 840 € para 4 y 888 € para 6"
+  - "El precio es por grupo, no por persona: 884 € para 2, 840 € para 4 y 888 € para 6"
   - "Mínimo 2 personas"
 accesibilidad: "Si necesitas accesibilidad especial, escríbenos antes de reservar y lo consultamos con el operador."
 politicaCancelacion: "Cancelación gratuita con reembolso íntegro si cancelas con más de 24 horas de antelación. Dentro de las 24 horas previas no hay reembolso."
 preguntasFrecuentes:
 - pregunta: "¿Cuánto cuesta?"
-  respuesta: "Es un precio por grupo: 756 € para 2, 840 € para 4 y 888 € para 6."
+  respuesta: "Es un precio por grupo: 884 € para 2, 840 € para 4 y 888 € para 6."
 - pregunta: "¿Dónde empieza?"
   respuesta: "Indica tu alojamiento al reservar y el operador te recogerá allí."
 - pregunta: "¿Puedo cancelar?"
   respuesta: "Sí, gratis hasta 24 horas antes."
-opinionEditorial: "8 horas y 30 minutos, con guía y transporte solo para vuestro grupo y sin compartir con otros viajeros.\n\nSale desde 756 € para 2 personas. Es un producto que acabamos de incorporar y aún no tiene opiniones publicadas."
+opinionEditorial: "8 horas y 30 minutos, con guía y transporte solo para vuestro grupo y sin compartir con otros viajeros.\n\nSale desde 884 € para 2 personas. Es un producto que acabamos de incorporar y aún no tiene opiniones publicadas."
 atraccionesRelacionadas:
 - aracena
 categoria: excursionesDia
@@ -82,12 +82,12 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-12-10'
-fecha_actualizacion: '2026-12-10'
+fecha_actualizacion: '2027-01-01'
 privada: true
 precioPorGrupo: true
 preciosGrupo:
 - personas: 2
-  total: 756
+  total: 884
 - personas: 4
   total: 840
 - personas: 6
@@ -121,5 +121,5 @@ Tras la recogida en vuestro alojamiento, el día pasa por **Almonaster la Real**
 ## Cómo funciona
 
 - Duración: **8 horas y 30 minutos**.
-- Precio por grupo: 756 € para 2, 840 € para 4 y 888 € para 6.
+- Precio por grupo: 884 € para 2, 840 € para 4 y 888 € para 6.
 - Cancelación: gratis hasta 24 horas antes.

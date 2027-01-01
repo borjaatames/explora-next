@@ -2,7 +2,7 @@
 titulo: 'Tenerife: tour in buggy al Teide al mattino o al tramonto'
 slug: tenerife-tour-in-buggy-al-teide-al-mattino-o-al-tramonto
 ciudad: tenerife
-descripcion: Tre ore alla guida di un buggy sopra le nuvole nel Parco Nazionale del Teide, al mattino o al tramonto, con guide che raccontano la storia del vulcano, soste per le foto, bevande gratuite e prelievo facoltativo. 4,8/5 su 549 recensioni. Da 200 € a gruppo.
+descripcion: Tre ore alla guida di un buggy sopra le nuvole nel Parco Nazionale del Teide, al mattino o al tramonto, con guide che raccontano la storia del vulcano, soste per le foto, bevande gratuite e prelievo facoltativo. 4,8/5 su 549 recensioni. Da 140 € a gruppo.
 slugs:
   es: tenerife-buggy-por-el-teide-por-la-manana-o-al-atardecer
   en: tenerife-teide-buggy-tour-in-the-morning-or-at-sunset
@@ -11,7 +11,7 @@ slugs:
   it: tenerife-tour-in-buggy-al-teide-al-mattino-o-al-tramonto
 duracion: 3 ore
 duracionMinutos: 180
-precioDesde: 200
+precioDesde: 140
 moneda: EUR
 idiomas:
 - en
@@ -85,4 +85,5 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-11-22'
+fecha_actualizacion: '2027-01-01'
 ---

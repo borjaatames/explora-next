@@ -6,7 +6,7 @@ respuestaCorta: "A entrada geral na **Aljafería** custa **7 €** e a visita gu
 categoria: "zaragoza"
 slug: "palacio-da-aljaferia-bilhetes-horarios"
 fecha: "2026-12-11"
-fecha_actualizacion: "2026-12-11"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -56,7 +56,7 @@ faq:
 
 | Se procura… | Opção | Desde |
 | --- | --- | --- |
-| Ao seu ritmo, com audioguia e realidade virtual | [Saragoça: Palácio da Aljafería com bilhete, audioguia e realidade virtual](/pt/cities/zaragoza/activities/saragoca-aljaferia-bilhete-audioguia-realidade-virtual) | 28 € |
+| Ao seu ritmo, com audioguia e realidade virtual | [Saragoça: Palácio da Aljafería com bilhete, audioguia e realidade virtual](/pt/cities/zaragoza/activities/saragoca-aljaferia-bilhete-audioguia-realidade-virtual) | 35 € |
 | Vê-la num tour pela cidade | [Zaragoza monumental: tour with an official guide](/en/cities/zaragoza/activities/zaragoza-monumental-tour-official-guide), 4,4★ (51) | 9.25 € |
 
 ## Preços e dias grátis

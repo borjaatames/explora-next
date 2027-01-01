@@ -59,7 +59,7 @@ Organizar algo para un grupo de amigos, una familia grande o un equipo de trabaj
 | [El Escorial y Cuelgamuros, privado](/ciudades/madrid/actividades/tour-privado-escorial-monasterio-real) | 5 h 30 min | 1.920 € para 6 | Excursión de día con recogida y entradas |
 | [Tabernas centenarias, paseo privado](/ciudades/madrid/actividades/tour-privado-tabernas-centenarias-madrid) | 2 h 10 min | 127 € por persona | Afterwork o cena de equipo |
 | [Madrid judío, tour privado](/ciudades/madrid/actividades/tour-privado-historia-judia-madrid) | 2 h | 450 € para 6 | Grupos con interés por la historia |
-| [Palacio Real, visita privada](/ciudades/madrid/actividades/palacio-real-visita-privada-guia-oficial) | 2 h 30 min | 148,44 € por persona | Visita cultural a la hora que elijáis |
+| [Palacio Real, visita privada](/ciudades/madrid/actividades/palacio-real-visita-privada-guia-oficial) | 2 h 30 min | 140,63 € por persona | Visita cultural a la hora que elijáis |
 | [Taller de paella y sangría](/ciudades/madrid/actividades/taller-paella-sangria-madrid-centro) | 3 h | 59 € por persona | Team building informal (grupo compartido) |
 | [Bodega familiar con sumiller](/ciudades/madrid/actividades/bodega-familiar-madrid-cata-sumiller-medio-dia) | 4 h 30 min | 110 € por persona | Grupos de hasta 8 |
 
@@ -115,7 +115,7 @@ El conductor y un **guía oficial** os recogen en el hotel a las 9:00 o a las 10
 
 ## Visitas culturales privadas
 
-La **visita privada al Palacio Real** (148,44 € por persona, mínimo 2) incluye guía oficial, entrada sin colas y recogida en el hotel, y elegís la hora de inicio. La del **Museo del Prado** (146 € por persona) dura tres horas. Son buena opción para clientes o visitantes que vienen por trabajo y tienen una mañana libre.
+La **visita privada al Palacio Real** (140,63 € por persona, mínimo 2) incluye guía oficial, entrada sin colas y recogida en el hotel, y elegís la hora de inicio. La del **Museo del Prado** (146 € por persona) dura tres horas. Son buena opción para clientes o visitantes que vienen por trabajo y tienen una mañana libre.
 
 [actividad: palacio-real-visita-privada-guia-oficial]
 

@@ -12,7 +12,7 @@ slugs:
   pt: catamara-cambrils-bar-aberto-banho
 duracion: 3 ore
 duracionMinutos: 180
-precioDesde: 35
+precioDesde: 41
 moneda: EUR
 idiomas:
 - es
@@ -70,7 +70,7 @@ preguntasFrecuentes:
   respuesta: Con l'autobus urbano (ogni 20 minuti) o in taxi prenotato in anticipo.
 - pregunta: C'è un'opzione vegetariana?
   respuesta: Sì, richiedendola prima con il numero di prenotazione.
-opinionEditorial: 'È l''attività in mare più prenotata della Costa Dorada, con oltre 2.000 recensioni: open bar, bagno e pranzo per circa 35 €. Scegli la partenza di mezzogiorno, così è incluso l''hamburger.'
+opinionEditorial: 'È l''attività in mare più prenotata della Costa Dorada, con oltre 2.000 recensioni: open bar, bagno e pranzo per circa 41 €. Scegli la partenza di mezzogiorno, così è incluso l''hamburger.'
 categoria: agua
 keywords:
 - catamarano cambrils
@@ -111,7 +111,7 @@ atraccionesRelacionadas:
 publicada: true
 destacada: false
 fecha: '2026-10-07'
-fecha_actualizacion: '2026-10-25'
+fecha_actualizacion: '2027-01-01'
 avisoReserva: "L'equipaggio o la guida parla spagnolo, inglese, francese e olandese: non ci sono spiegazioni in italiano."
 ---
 

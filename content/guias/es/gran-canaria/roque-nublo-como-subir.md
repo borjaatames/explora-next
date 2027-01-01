@@ -4,7 +4,7 @@ descripcion: 'Guía para subir al Roque Nublo: la reserva obligatoria de 9:00 a 
 categoria: gran-canaria
 slug: roque-nublo-como-subir
 fecha: "2026-08-25"
-fecha_actualizacion: "2026-11-13"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -52,7 +52,7 @@ imagen_alt: "El Roque Nublo en la cumbre de Gran Canaria"
 | --- | --- | --- |
 | [Atardecer en las cumbres y observación de estrellas](/ciudades/gran-canaria/actividades/atardecer-estrellas-gran-canaria-telescopios) | 4,8★ (302) | 45 € |
 | [Jeep safari por valles, presas y pueblos del sur](/ciudades/gran-canaria/actividades/jeep-safari-sur-gran-canaria) | 4,5★ (1.443) | 69 € |
-| [Buggy fuera de carretera por los barrancos del sur](/ciudades/gran-canaria/actividades/buggy-barrancos-gran-canaria) | 4,8★ (3.728) | 65 € |
+| [Buggy fuera de carretera por los barrancos del sur](/ciudades/gran-canaria/actividades/buggy-barrancos-gran-canaria) | 4,8★ (3.728) | 75 € |
 
 [actividad: roque-nublo-pico-nieves-desde-las-palmas]
 

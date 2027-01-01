@@ -12,7 +12,7 @@ slugs:
   pt: baleias-golfinhos-los-gigantes-banho-masca
 duracion: 2 horas
 duracionMinutos: 120
-precioDesde: 28
+precioDesde: 30
 moneda: EUR
 idiomas:
 - es
@@ -108,7 +108,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-10-24'
-fecha_actualizacion: '2026-10-24'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## Qué vas a ver

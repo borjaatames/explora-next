@@ -4,7 +4,7 @@ descripcion: "Bilbao with kids: the Artxanda funicular, Guggenheim sculptures, t
 categoria: "bilbao"
 slug: "bilbao-with-kids"
 fecha: "2026-05-11"
-fecha_actualizacion: "2026-10-22"
+fecha_actualizacion: "2027-01-01"
 respuestaCorta: 'Bilbao is easy with kids: flat along the river, with the **Artxanda funicular** (3 minutes up, every 15 minutes), the free **Guggenheim sculptures** outside and family beaches at **Plentzia and Gorliz** about 40 minutes away by metro line 1. Buy a **Barik card** (€3) on arrival; one card covers the whole family on metro, tram and funicular.'
 autor: Borja
 publicada: true
@@ -49,7 +49,7 @@ faq:
 | --- | --- | --- |
 | [Estuary boat tour (1 h or 2 h)](/en/cities/bilbao/activities/bilbao-estuary-boat-tour-portugalete) | 4.2★ (3,389) | €15 |
 | [San Mamés museum and stadium](/en/cities/bilbao/activities/san-mames-stadium-museum-tour) | 4.8★ (1,710) | €16.5 |
-| [Gaztelugatxe, Bermeo, Mundaka and Guernica with txakoli](/en/cities/bilbao/activities/gaztelugatxe-bermeo-mundaka-guernica-from-bilbao) | 4.7★ (3,229) | €45 |
+| [Gaztelugatxe, Bermeo, Mundaka and Guernica with txakoli](/en/cities/bilbao/activities/gaztelugatxe-bermeo-mundaka-guernica-from-bilbao) | 4.7★ (3,229) | €49 |
 
 The key is to alternate: a morning of river and sculptures, an afternoon of park or beach. And to make the most of public transport putting everything within reach.
 

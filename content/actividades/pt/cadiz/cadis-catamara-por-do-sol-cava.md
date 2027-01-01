@@ -12,7 +12,7 @@ slugs:
   pt: cadis-catamara-por-do-sol-cava
 duracion: 1,5 horas
 duracionMinutos: 90
-precioDesde: 24.5
+precioDesde: 27
 moneda: EUR
 idiomas:
 - es
@@ -106,7 +106,7 @@ atraccionesRelacionadas:
 publicada: true
 destacada: false
 fecha: '2026-10-07'
-fecha_actualizacion: '2026-10-25'
+fecha_actualizacion: '2027-01-01'
 avisoReserva: "A tripulação ou o guia fala espanhol, inglês, alemão, italiano e francês: não há explicações em português."
 ---
 

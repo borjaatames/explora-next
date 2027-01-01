@@ -9,7 +9,7 @@ slugs:
   de: ibiza-pool-party-club-tour-o-beach
 duracion: 4 horas
 duracionMinutos: 240
-precioDesde: 49
+precioDesde: 65
 moneda: EUR
 idiomas: []
 proveedor: getyourguide
@@ -60,7 +60,7 @@ preguntasFrecuentes:
   respuesta: Sí, hay que tener 18 años y llevar documento de identidad.
 - pregunta: ¿Puedo ir solo?
   respuesta: Sí, la ruta está pensada para conocer a otros viajeros, con anfitriones que animan el grupo.
-opinionEditorial: Por 49 € juntas en una sola reserva la entrada a O Beach y a una discoteca grande, así que tiene sentido si ibas a hacer las dos cosas. Es un plan para quien viene a Ibiza de fiesta y con ganas de grupo, no para quien busca la Ibiza tranquila.
+opinionEditorial: Por 65 € juntas en una sola reserva la entrada a O Beach y a una discoteca grande, así que tiene sentido si ibas a hacer las dos cosas. Es un plan para quien viene a Ibiza de fiesta y con ganas de grupo, no para quien busca la Ibiza tranquila.
 guiasRelacionadas:
 - que-ver-en-ibiza
 categoria: nocturno
@@ -76,7 +76,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-10-31'
-fecha_actualizacion: '2026-10-31'
+fecha_actualizacion: '2027-01-01'
 imagen: /images/actividades/ibiza/fiesta/fi2-globos-piscina.webp
 imagenAlt: "Globos de colores flotando en una piscina"
 galeria:

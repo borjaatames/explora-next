@@ -4,7 +4,7 @@ descripcion: "Bilbao avec des enfants : le funiculaire d'Artxanda, les sculpture
 categoria: "bilbao"
 slug: "bilbao-avec-des-enfants"
 fecha: "2026-05-11"
-fecha_actualizacion: "2026-10-22"
+fecha_actualizacion: "2027-01-01"
 respuestaCorta: "Bilbao est facile avec des enfants : plate le long de la ria, avec le **funiculaire d'Artxanda** (3 minutes de montée, toutes les 15 minutes), les **sculptures du Guggenheim** gratuites à l'extérieur et les plages familiales de **Plentzia et Gorliz** à environ 40 minutes par la ligne 1 du métro. Achetez une **carte Barik** (3 €) à l'arrivée ; une seule carte suffit pour toute la famille dans le métro, le tramway et le funiculaire."
 autor: Borja
 publicada: true
@@ -40,7 +40,7 @@ actividades:
 | --- | --- | --- |
 | [Balade en bateau sur la ria (1 h ou 2 h)](/fr/cities/bilbao/activities/bilbao-balade-bateau-ria-portugalete) | 4,2★ (3 389) | 15 € |
 | [Musée et stade de San Mamés](/fr/cities/bilbao/activities/san-mames-visite-stade-musee-athletic) | 4,8★ (1 710) | 16,50 € |
-| [Gaztelugatxe, Bermeo, Mundaka et Guernica avec txakoli](/en/cities/bilbao/activities/gaztelugatxe-bermeo-mundaka-guernica-from-bilbao) | 4,7★ (3 229) | 45 € |
+| [Gaztelugatxe, Bermeo, Mundaka et Guernica avec txakoli](/en/cities/bilbao/activities/gaztelugatxe-bermeo-mundaka-guernica-from-bilbao) | 4,7★ (3 229) | 49 € |
 
 La clé est d'alterner : une matinée de ria et de sculptures, un après-midi de parc ou de plage. Et de profiter des transports en commun, qui mettent tout à portée de main.
 

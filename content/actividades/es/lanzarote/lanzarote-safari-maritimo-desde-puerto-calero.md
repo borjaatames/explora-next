@@ -2,14 +2,14 @@
 titulo: 'Lanzarote: safari marítimo desde Puerto Calero'
 slug: lanzarote-safari-maritimo-desde-puerto-calero
 ciudad: lanzarote
-descripcion: Safari marítimo de 3 horas desde Puerto Calero en un trimarán a motor de 8,6 metros para hasta 15 personas, junto a los acantilados volcánicos de Lanzarote, en busca de ballenas y delfines con un biólogo marino a bordo y un hidrófono para escuchar a los cetáceos. Valoración de 4,2/5 en 352 opiniones. Desde 60 €.
+descripcion: Safari marítimo de 3 horas desde Puerto Calero en un trimarán a motor de 8,6 metros para hasta 15 personas, junto a los acantilados volcánicos de Lanzarote, en busca de ballenas y delfines con un biólogo marino a bordo y un hidrófono para escuchar a los cetáceos. Valoración de 4,2/5 en 352 opiniones. Desde 67 €.
 slugs:
   es: lanzarote-safari-maritimo-desde-puerto-calero
   en: lanzarote-sea-safari-from-puerto-calero
   de: lanzarote-meeressafari-ab-puerto-calero
 duracion: 3 horas
 duracionMinutos: 180
-precioDesde: 60
+precioDesde: 67
 moneda: EUR
 idiomas:
 - es
@@ -81,4 +81,5 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 ---

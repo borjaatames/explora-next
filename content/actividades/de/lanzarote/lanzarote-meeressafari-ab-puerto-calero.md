@@ -2,14 +2,14 @@
 titulo: 'Lanzarote: Meeressafari ab Puerto Calero'
 slug: lanzarote-meeressafari-ab-puerto-calero
 ciudad: lanzarote
-descripcion: Eine 3-stündige Meeressafari ab Puerto Calero auf einem 8,6 Meter langen Motortrimaran für bis zu 15 Personen, entlang der vulkanischen Klippen Lanzarotes auf der Suche nach Walen und Delfinen, mit Meeresbiologe an Bord und Hydrofon, um die Wale zu hören. 4,2/5 bei 352 Bewertungen. Ab 60 €.
+descripcion: Eine 3-stündige Meeressafari ab Puerto Calero auf einem 8,6 Meter langen Motortrimaran für bis zu 15 Personen, entlang der vulkanischen Klippen Lanzarotes auf der Suche nach Walen und Delfinen, mit Meeresbiologe an Bord und Hydrofon, um die Wale zu hören. 4,2/5 bei 352 Bewertungen. Ab 67 €.
 slugs:
   es: lanzarote-safari-maritimo-desde-puerto-calero
   en: lanzarote-sea-safari-from-puerto-calero
   de: lanzarote-meeressafari-ab-puerto-calero
 duracion: 3 Stunden
 duracionMinutos: 180
-precioDesde: 60
+precioDesde: 67
 moneda: EUR
 idiomas:
 - es
@@ -81,4 +81,5 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-11-22'
+fecha_actualizacion: '2027-01-01'
 ---

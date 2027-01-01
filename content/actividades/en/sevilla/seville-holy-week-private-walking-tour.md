@@ -17,7 +17,7 @@ proveedor: bokun
 bokunProductId: 933455
 urlReserva: ''
 cancelacionGratuita: true
-horasCancelacion: 24
+horasCancelacion: 72
 minimoPersonas: 2
 highlights:
 - Private local guide, in English or Spanish
@@ -45,7 +45,7 @@ detallesPracticos:
   ticketMovil: true
   confirmacionInmediata: true
   accesibleSilla: false
-politicaCancelacion: Free cancellation up to 24 hours before the start, with a full refund.
+politicaCancelacion: Free cancellation up to 72 hours before the start, with a full refund.
 avisoReserva: 'This tour is designed for Seville’s Holy Week, 21 to 28 March 2027. The calendar shows other dates, but without processions in the streets: if you book outside those days, check with us first what it includes.'
 opinionEditorial: 'Seville’s Holy Week is overwhelming if you do not know what you are looking at: brotherhoods, timetables, floats and closed streets. With a local guide and a visit inside a brotherhood it makes sense and is far more enjoyable.'
 preguntasFrecuentes:
@@ -56,7 +56,7 @@ preguntasFrecuentes:
 - pregunta: Where does it start?
   respuesta: At Hotel Inglaterra, on Plaza Nueva.
 - pregunta: Can I cancel?
-  respuesta: Yes. Cancellation is free up to 24 hours before the start, with a full refund.
+  respuesta: Yes. Cancellation is free up to 72 hours before the start, with a full refund.
 atraccionesRelacionadas:
 - semana-santa
 categoria: visitasGuiadas
@@ -85,7 +85,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-11-05'
-fecha_actualizacion: '2026-11-05'
+fecha_actualizacion: '2027-01-01'
 privada: true
 precioPorGrupo: true
 preciosGrupo:

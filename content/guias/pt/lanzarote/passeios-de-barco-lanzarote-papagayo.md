@@ -1,11 +1,11 @@
 ---
 titulo: 'Passeios de barco em Lanzarote: catamarã a Papagayo e outras saídas'
 descripcion: 'Guia de passeios de barco em Lanzarote: catamarã às praias de Papagayo, minicruzeiro, caiaque, dia em La Graciosa, portos de saída, preços e dicas.'
-respuestaCorta: 'O passeio de barco mais popular de Lanzarote é o **catamarã às praias de Papagayo**, no extremo sul: sai de **Puerto del Carmen, Puerto Calero ou Playa Blanca**, dura cerca de **4 horas** com banho, refeição e bebidas e custa **66-85 €**. A partir de Playa Blanca há **minicruzeiros** mais curtos desde **35 €** e saídas de **caiaque** desde **45 €**.'
+respuestaCorta: 'O passeio de barco mais popular de Lanzarote é o **catamarã às praias de Papagayo**, no extremo sul: sai de **Puerto del Carmen, Puerto Calero ou Playa Blanca**, dura cerca de **4 horas** com banho, refeição e bebidas e custa **66-85 €**. A partir de Playa Blanca há **minicruzeiros** mais curtos desde **35 €** e saídas de **caiaque** desde **50 €**.'
 categoria: lanzarote
 slug: passeios-de-barco-lanzarote-papagayo
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -55,7 +55,7 @@ imagen_alt: Catamarã ancorado em águas límpidas na costa sul de Lanzarote
 | [Puerto del Carmen: catamarã às praias de Papagayo com almoço e bar aberto](/pt/cities/lanzarote/activities/puerto-del-carmen-catamara-praias-papagayo-almoco-bar-aberto) | 4,4★ (1.143) | 66 € |
 | [Papagayo: catamarã a partir de Puerto Calero com escorrega, almoço e bebidas](/pt/cities/lanzarote/activities/papagayo-catamara-puerto-calero-escorrega-almoco) | 4,8★ (437) | 85 € |
 | [Playa Blanca: minicruzeiro a Papagayo com banho](/pt/cities/lanzarote/activities/playa-blanca-minicruzeiro-papagayo-banho) | 4,7★ (436) | 35 € |
-| [Papagayo: caiaque e snorkel com fotografias a partir de Playa Blanca](/pt/cities/lanzarote/activities/papagayo-caiaque-snorkel-fotografias-playa-blanca) | 4,8★ (516) | 45 € |
+| [Papagayo: caiaque e snorkel com fotografias a partir de Playa Blanca](/pt/cities/lanzarote/activities/papagayo-caiaque-snorkel-fotografias-playa-blanca) | 4,8★ (516) | 50 € |
 | [La Graciosa: catamarã com almoço, banho e caiaque](/pt/cities/lanzarote/activities/la-graciosa-catamara-almoco-banho-caiaque) | 4,6★ (2.132) | 66 € |
 | [Lanzarote: caiaque e snorkel na praia de Papagayo](/pt/cities/lanzarote/activities/lanzarote-caiaque-snorkel-praia-papagayo) | 4,7★ (162) | 45 € |
 

@@ -8,7 +8,7 @@ slugs:
   en: altea-calpe-day-trip-from-alicante
 duracion: 8 horas 30 minutos
 duracionMinutos: 510
-precioDesde: 45
+precioDesde: 49
 moneda: EUR
 idiomas:
 - en
@@ -82,7 +82,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-10-31'
-fecha_actualizacion: '2026-10-31'
+fecha_actualizacion: '2027-01-01'
 imagen: /images/actividades/alicante/fal-calpe/fal-penon-ifach-barcos.webp
 imagenAlt: "Peñón de Ifach en Calpe con barcos fondeados"
 galeria:

@@ -42,7 +42,6 @@ noIncluye:
 - Auriculares (la audioguía es app — trae los tuyos)
 - Comida y bebida (NO permitido comer dentro del palacio)
 - Transporte hasta el palacio
-- 'Exposición especial «Cayetana, Grande de España» (marzo-agosto 2026): ya incluida en entrada general'
 puntoEncuentro:
   texto: Llega directamente a la **entrada principal del Palacio de Las Dueñas** en la calle Dueñas 5, en el barrio de la Encarnación-Regina (zona norte del centro histórico). No hay punto de encuentro con guía — entras a tu ritmo dentro del horario reservado, audioguía descargable en taquilla.
   descripcionGuia: 'Las Dueñas está al norte del centro histórico, entre Las Setas y la zona de la Macarena. Bus: líneas 27, 32 (parada Encarnación, 8 min andando). MetroCentro tranvía: parada Plaza Nueva (15 min andando — preferible bus). El palacio NO tiene parking público — usa parking Encarnación o llega andando desde la Catedral (15 min). La fachada exterior es muy discreta — un portalón con armas de la Casa de Alba — pero el interior es uno de los conjuntos arquitectónicos más impresionantes de Sevilla. Horario: octubre-marzo 10:00-18:00, abril-septiembre 10:00-19:00. Última entrada 45 min antes del cierre. Cuenta con 60-75 min con audioguía.'
@@ -91,7 +90,7 @@ variantes: []
 opinionEditorial: 'El **palacio más íntimo y mejor conservado de la nobleza viva de Sevilla** — Las Dueñas es la residencia sevillana de la **Casa de Alba** (linaje más antiguo de la nobleza española, desde 1429) y lugar de nacimiento de **Antonio Machado** en 1875. Construido entre los s. XV-XVI sobre un antiguo convento de dominicas, combina arquitectura gótico-mudéjar (s. XV), renacentista italiana y reformas del s. XIX. Por **15 €** accedes a 9 patios, 3 jardines, 11 corrales, capilla, salones decorados con la colección personal de Cayetana (18ª Duquesa de Alba) + audioguía en 6 idiomas + WiFi gratuita — uno de los mejores ratios calidad-precio de la nobleza europea visitable.
 
 
-  **Lo diferencial vs. Casa de Pilatos:** mientras Pilatos es arquitectura del s. XV-XVI con esculturas grecorromanas + cine, Las Dueñas es historia nobiliaria moderna (s. XIX-XX) + Antonio Machado + decoración personal del s. XX. La audioguía cuenta anécdotas de visitas célebres (Jackie Kennedy, Grace Kelly, Rainiero III de Mónaco, Eduardo VIII y Wallis Simpson) que dan vida a cada salón. La exposición temporal **«Cayetana, Grande de España»** (marzo-agosto 2026) — conmemorativa del centenario del nacimiento de la 18ª Duquesa — exhibe 200 piezas personales (obras de arte, objetos íntimos, vestidos de alta costura) incluidas en la entrada general.
+  **Lo diferencial vs. Casa de Pilatos:** mientras Pilatos es arquitectura del s. XV-XVI con esculturas grecorromanas + cine, Las Dueñas es historia nobiliaria moderna (s. XIX-XX) + Antonio Machado + decoración personal del s. XX. La audioguía cuenta anécdotas de visitas célebres (Jackie Kennedy, Grace Kelly, Rainiero III de Mónaco, Eduardo VIII y Wallis Simpson) que dan vida a cada salón.
 
 
   **Para quién es:** amantes de la historia nobiliaria española (Casa de Alba), fans del poeta Antonio Machado, fotógrafos de patios sevillanos, curiosos de la alta sociedad del s. XX, viajeros con interés en muebles y decoración decimonónica. **Para quién NO:** visitantes que ya hicieron Pilatos y buscan algo radicalmente distinto (los dos comparten el formato «palacio privado sevillano»), familias con niños menores de 8 sin paciencia para audioguías, visitantes muy ajetreados con menos de 1 h disponible. **CONSEJO LUNES:** ir lunes tarde (16:00 a cierre) — la entrada es GRATIS (solo 1 € de gastos de gestión) con buena política de la Fundación Casa de Alba.
@@ -130,7 +129,7 @@ publicada: true
 indexar: false
 destacada: true
 fecha: '2026-05-17'
-fecha_actualizacion: '2026-05-17'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## Qué vas a ver
@@ -143,7 +142,6 @@ Una **entrada autoguiada al Palacio de Las Dueñas** — residencia sevillana de
 - **Salones decorados** con la colección personal de Cayetana, 18ª Duquesa de Alba: muebles del s. XIX-XX, vestidos de alta costura, retratos familiares, objetos íntimos.
 - **Capilla y sala de la familia** con vidrieras y altar privado.
 - **Placa de Antonio Machado** señalando la habitación donde nació en 1875.
-- **Exposición temporal «Cayetana, Grande de España»** (marzo-agosto 2026): 200 piezas personales — incluida en la entrada general.
 
 ## Cómo funciona
 

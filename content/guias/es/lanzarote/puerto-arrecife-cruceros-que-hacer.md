@@ -5,7 +5,7 @@ metaTitle: "Crucero en Arrecife (Lanzarote): qué hacer en la escala"
 categoria: "lanzarote"
 slug: "puerto-arrecife-cruceros-que-hacer"
 fecha: "2026-12-06"
-fecha_actualizacion: "2026-12-06"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -57,7 +57,7 @@ Lanzarote es una isla pequeña y eso juega a favor del crucerista: desde el puer
 | [Timanfaya, La Geria y El Golfo en media jornada](/ciudades/lanzarote/actividades/timanfaya-la-geria-el-golfo-medio-dia), 4,5★ (793) | 5 h 30 min | 63 € |
 | [Parque Nacional de Timanfaya en medio día](/ciudades/lanzarote/actividades/timanfaya-tour-medio-dia), 4,3★ (2.901) | 4-6 h | 59 € |
 | [Cueva de los Verdes y Jameos del Agua en medio día](/ciudades/lanzarote/actividades/cueva-de-los-verdes-jameos-del-agua-medio-dia), 4,4★ (416) | 5 h | 63 € |
-| [Norte de la isla en grupo reducido](/ciudades/lanzarote/actividades/tour-norte-lanzarote-grupo-reducido), 4,7★ (174) | 5 h | 64 € |
+| [Norte de la isla en grupo reducido](/ciudades/lanzarote/actividades/tour-norte-lanzarote-grupo-reducido), 4,7★ (174) | 5 h | 75 € |
 | [Viñedo de Finca Testeina con cata de vino y chocolate](/ciudades/lanzarote/actividades/vinedo-finca-testeina-vino-chocolate), 4,8★ (504) | 1 h 30 min | 24 € |
 
 **Importante:** estas excursiones recogen en hoteles y paradas de Arrecife, Costa Teguise y Puerto del Carmen, no a pie de barco. Antes de reservar, comprueba la parada de Arrecife más cercana a tu muelle y la hora de vuelta.

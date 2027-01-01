@@ -5,7 +5,7 @@ metaTitle: 'Entradas Alhambra agotadas: qué hacer'
 categoria: granada
 slug: alhambra-entradas-agotadas
 fecha: "2026-05-26"
-fecha_actualizacion: "2026-11-06"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -63,7 +63,7 @@ Las entradas de la Alhambra se ponen a la venta **hasta con un año de antelaci�
 
 | Si buscas… | Opción | Desde |
 | --- | --- | --- |
-| Entrar con guía | [Entrada y tour guiado con Palacios Nazaríes](/ciudades/granada/actividades/entrada-y-tour-guiado-alhambra), 4,7★ (3.516) | 50 € |
+| Entrar con guía | [Entrada y tour guiado con Palacios Nazaríes](/ciudades/granada/actividades/entrada-y-tour-guiado-alhambra), 4,7★ (3.516) | 55 € |
 | La más elegida | [Visita guiada a la Alhambra y los Nazaríes](/ciudades/granada/actividades/visita-guiada-alhambra-generalife), 4,7★ (21.100) | 49 € |
 | Grupo pequeño | [Alhambra y Palacios Nazaríes en grupo reducido](/ciudades/granada/actividades/alhambra-grupo-reducido), 4,8★ (890) | 55 € |
 | Si solo quedan noches | [Visita nocturna a los Palacios Nazaríes](/ciudades/granada/actividades/alhambra-visita-nocturna), 4,9★ (288) | 54 € |
@@ -84,7 +84,7 @@ La **Granada Card** guarda un cupo propio de entradas a la Alhambra, así que pu
 
 ## 3. Una visita guiada con la entrada incluida
 
-Suele ser la mejor opción cuando todo lo demás falla: los operadores autorizados te venden la visita con la hora de los Nazaríes incluida. No compran las entradas por adelantado: las sacan al reservar, con los datos de cada visitante, y no tienen un cupo reservado, así que no siempre les queda sitio. Aun así, a veces tienen plazas cuando la web oficial ya no. Cuesta más que la entrada suelta (desde unos 50 €), pero te ahorras la búsqueda y alguien te explica lo que ves.
+Suele ser la mejor opción cuando todo lo demás falla: los operadores autorizados te venden la visita con la hora de los Nazaríes incluida. No compran las entradas por adelantado: las sacan al reservar, con los datos de cada visitante, y no tienen un cupo reservado, así que no siempre les queda sitio. Aun así, a veces tienen plazas cuando la web oficial ya no. Cuesta más que la entrada suelta (desde unos 55 €), pero te ahorras la búsqueda y alguien te explica lo que ves.
 
 Antes de pagar, comprueba dos cosas en la ficha: que diga claramente **«incluye Palacios Nazaríes»** y que la entrada vaya incluida. Hay tours que solo recorren los jardines o la zona gratuita.
 

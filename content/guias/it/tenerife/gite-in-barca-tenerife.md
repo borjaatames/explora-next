@@ -1,11 +1,11 @@
 ---
 titulo: 'Gite in barca a Tenerife: catamarano, barca a vela o yacht, quale scegliere'
 descripcion: 'Guida alle gite in barca a Tenerife: tipi di barca, da quale porto partire, durata, prezzi e cosa include ogni opzione.'
-respuestaCorta: 'Le gite in barca partono dal **sud di Tenerife**: **Puerto Colón** (Costa Adeje), **Los Cristianos** e **Los Gigantes**. Le uscite brevi di 1,5-2 ore per vedere i cetacei costano da **28-35 €**; quelle di 3-4 ore in **catamarano o barca a vela** con pranzo e bagno, tra **60 e 80 €**. Per un mare più calmo, scegli la partenza del mattino.'
+respuestaCorta: 'Le gite in barca partono dal **sud di Tenerife**: **Puerto Colón** (Costa Adeje), **Los Cristianos** e **Los Gigantes**. Le uscite brevi di 1,5-2 ore per vedere i cetacei costano da **30-35 €**; quelle di 3-4 ore in **catamarano o barca a vela** con pranzo e bagno, tra **60 e 80 €**. Per un mare più calmo, scegli la partenza del mattino.'
 categoria: tenerife
 slug: gite-in-barca-tenerife
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -37,7 +37,7 @@ faq:
 - pregunta: Da dove partono le barche a Tenerife?
   respuesta: 'Quasi tutte dal sud e dal sud-ovest: Puerto Colón (Costa Adeje), Los Cristianos e Los Gigantes. Alcune barche piccole partono da Las Galletas.'
 - pregunta: Quanto costa una gita in barca a Tenerife?
-  respuesta: Le uscite brevi di 1,5-2 ore costano da 28-35 € a persona. Quelle di 3-4 ore con pranzo, bevande e bagno, tra 60 e 80 €. Una barca privata costa circa 450 € a gruppo.
+  respuesta: Le uscite brevi di 1,5-2 ore costano da 30-35 € a persona. Quelle di 3-4 ore con pranzo, bevande e bagno, tra 60 e 80 €. Una barca privata costa circa 450 € a gruppo.
 - pregunta: Quale barca se soffro il mal di mare?
   respuesta: Un catamarano o uno yacht grande e stabile, e la prima partenza del giorno, quando il mare è di solito più calmo. Siediti al centro e guarda l'orizzonte.
 - pregunta: Si vedono le balene in ogni uscita?
@@ -55,8 +55,8 @@ imagen_alt: Goletta con passeggeri al largo della costa sud di Tenerife
 | [Los Cristianos: avvistamento di balene e delfini su uno yacht ecologico](/it/cities/tenerife/activities/avvistamento-balene-delfini-yacht-ecologico-los-cristianos) | 4,7★ (19.490) | 30 € |
 | [Tenerife: avvistamento di balene in catamarano, Costa Adeje](/it/cities/tenerife/activities/catamarano-avvistamento-balene-costa-adeje) | 4,7★ (4.314) | 35 € |
 | [Tenerife: avvistamento di balene in catamarano con pranzo a buffet](/it/cities/tenerife/activities/catamarano-balene-buffet-tenerife) | 4,8★ (2.242) | 63 € |
-| [Tenerife: gita in veliero da Los Gigantes per vedere balene e delfini](/it/cities/tenerife/activities/los-gigantes-veliero-balene-delfini-snorkeling) | 4,9★ (2.306) | 75 € |
-| [Los Gigantes: balene e delfini in motoscafo e bagno a Masca](/it/cities/tenerife/activities/los-gigantes-balene-delfini-motoscafo-bagno-masca) | 4,7★ (3.984) | 28 € |
+| [Tenerife: gita in veliero da Los Gigantes per vedere balene e delfini](/it/cities/tenerife/activities/los-gigantes-veliero-balene-delfini-snorkeling) | 4,9★ (2.306) | 80 € |
+| [Los Gigantes: balene e delfini in motoscafo e bagno a Masca](/it/cities/tenerife/activities/los-gigantes-balene-delfini-motoscafo-bagno-masca) | 4,7★ (3.984) | 30 € |
 | [Tenerife: crociera tra balene e delfini con oblò subacquei, pranzo e bagno](/it/cities/tenerife/activities/tenerife-crociera-tra-balene-e-delfini-con-oblo-subacquei-pranzo-e-bagno) | 4,5★ (1.830) | 50 € |
 | [Costa Adeje: crociera ecologica per vedere delfini e balene](/it/cities/tenerife/activities/costa-adeje-crociera-ecologica-delfini-balene) | 4,6★ (5.872) | 47 € |
 | [Costa Adeje: crociera divertente in yacht con attività acquatiche](/it/cities/tenerife/activities/costa-adeje-crociera-divertente-in-yacht-con-attivita-acquatiche) | 4,8★ (164) | 80 € |

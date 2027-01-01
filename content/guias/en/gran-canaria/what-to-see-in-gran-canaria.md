@@ -5,7 +5,7 @@ respuestaCorta: 'Plan **four or five days**: one for **Las Palmas** (Vegueta''s 
 categoria: gran-canaria
 slug: what-to-see-in-gran-canaria
 fecha: "2026-09-08"
-fecha_actualizacion: "2026-10-16"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -54,7 +54,7 @@ imagen_alt: "Plaza de Santa Ana in Vegueta, Las Palmas de Gran Canaria"
 
 | Activity | Rating | From |
 | --- | --- | --- |
-| [Off-road buggy tour through the southern ravines](/en/cities/gran-canaria/activities/gran-canaria-off-road-buggy-tour) | 4.8★ (3,728) | €65 |
+| [Off-road buggy tour through the southern ravines](/en/cities/gran-canaria/activities/gran-canaria-off-road-buggy-tour) | 4.8★ (3,728) | €75 |
 | [Dolphin and whale catamaran cruise with snorkeling](/en/cities/gran-canaria/activities/gran-canaria-dolphin-catamaran-snorkeling) | 4.4★ (6,154) | €38 |
 | [Summit sunset and stargazing tour](/en/cities/gran-canaria/activities/gran-canaria-sunset-stargazing-tour) | 4.8★ (302) | €45 |
 | [Day tour from Las Palmas: Guayadeque, Maspalomas and Mogán](/en/cities/gran-canaria/activities/gran-canaria-day-tour-from-las-palmas) | 4.6★ (716) | €48 |

@@ -2,14 +2,14 @@
 titulo: 'Famara: Surf Lessons for All Levels with a Local Team'
 slug: famara-surf-lessons-for-all-levels-with-a-local-team
 ciudad: lanzarote
-descripcion: 'A 2-hour surf lesson with Momo Surf School in Famara, a local family-run school: warm-up, theory and practice in the water with a certified instructor, board suited to your level, wetsuit, lycra and liability insurance, in small groups. Rated 4.9/5 from 81 reviews. From €44.'
+descripcion: 'A 2-hour surf lesson with Momo Surf School in Famara, a local family-run school: warm-up, theory and practice in the water with a certified instructor, board suited to your level, wetsuit, lycra and liability insurance, in small groups. Rated 4.9/5 from 81 reviews. From €50.'
 slugs:
   es: famara-clases-de-surf-para-todos-los-niveles-con-un-equipo-local
   en: famara-surf-lessons-for-all-levels-with-a-local-team
   fr: famara-cours-de-surf-tous-niveaux-avec-une-equipe-locale
 duracion: 2 hours
 duracionMinutos: 120
-precioDesde: 44
+precioDesde: 50
 moneda: EUR
 idiomas:
 - fr
@@ -87,4 +87,5 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-11-22'
+fecha_actualizacion: '2027-01-01'
 ---

@@ -5,7 +5,7 @@ respuestaCorta: 'Start at 9:30 at the **Guggenheim** (allow 2h-2h 30min), walk a
 categoria: "bilbao"
 slug: "bilbao-in-one-day"
 fecha: "2026-05-22"
-fecha_actualizacion: "2026-10-14"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -45,10 +45,10 @@ actividades:
 | [Old Town walking tour](/en/cities/bilbao/activities/bilbao-old-town-walking-tour) | 4.7★ (449) | €42 |
 | [Guggenheim Bilbao: art explained by artists](/en/cities/bilbao/activities/guggenheim-bilbao-art-explained-by-artists) | 4.9★ (129) | €90 |
 | [Guggenheim guided tour with ticket (Spanish only)](/en/cities/bilbao/activities/guggenheim-bilbao-guided-tour-spanish) (Spanish only) | 4.9★ (182) | €49 |
-| [Pintxos food tour with wine](/en/cities/bilbao/activities/bilbao-pintxos-food-tour-wine) | 4.9★ (1,041) | €95 |
+| [Pintxos food tour with wine](/en/cities/bilbao/activities/bilbao-pintxos-food-tour-wine) | 4.9★ (1,041) | €110 |
 | [Estuary boat tour (1 h or 2 h)](/en/cities/bilbao/activities/bilbao-estuary-boat-tour-portugalete) | 4.2★ (3,389) | €15 |
 | [San Mamés museum and stadium](/en/cities/bilbao/activities/san-mames-stadium-museum-tour) | 4.8★ (1,710) | €16.5 |
-| [Gaztelugatxe, Bermeo, Mundaka and Guernica with txakoli](/en/cities/bilbao/activities/gaztelugatxe-bermeo-mundaka-guernica-from-bilbao) | 4.7★ (3,229) | €45 |
+| [Gaztelugatxe, Bermeo, Mundaka and Guernica with txakoli](/en/cities/bilbao/activities/gaztelugatxe-bermeo-mundaka-guernica-from-bilbao) | 4.7★ (3,229) | €49 |
 
 **Guggenheim tickets sold out?** Here are [the alternatives that still work](/en/guides/bilbao/guggenheim-bilbao-tickets-sold-out).
 

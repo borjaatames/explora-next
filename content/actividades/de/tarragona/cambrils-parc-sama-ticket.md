@@ -25,7 +25,6 @@ highlights:
 - Frei laufende Hirsche, Fasane und Pfauen
 - Voliere und Artenschutzprojekte
 - Ölmuseum und Wermutmuseum mit Verkostung
-- Sonderprogramm zum Gaudí-Jahr 2026
 incluye:
 - Eintritt in den Parc Samà
 - Besuch und Verkostung lokaler Produkte im Ölmuseum (Mas del Miu) und im Wermutmuseum (Yzaguirre)
@@ -49,14 +48,14 @@ informacionImportante:
   aTenerEnCuenta:
   - Das Ticket gilt einen Tag, und der Besuch läuft auf eigene Faust
   - Der Park liegt am Stadtrand von Cambrils an der Straße nach Vinyols
-  - 2026 gibt es Sonderaktivitäten zum Gaudí-Jahr, darunter den wiedereröffneten Aussichtspunkt Torre Angulo
+  - Der Aussichtspunkt Torre Angulo wurde 2026 zum Gaudí-Jahr wiedereröffnet
 accesibilidad: Laut Anbieter rollstuhlgerecht.
 politicaCancelacion: Kostenlose Stornierung bis 24 Stunden vorher, mit voller Rückerstattung.
 preguntasFrecuentes:
 - pregunta: Ist es ein geführter Besuch?
   respuesta: Nein, du erkundest den Park auf eigene Faust mit dem Ticket; es gibt ausgeschilderte Aussichtspunkte und Stationen.
 - pregunta: Was hat der Park mit Gaudí zu tun?
-  respuesta: Zum Gaudí-Jahr 2026 hat der Park einen Themenweg, Spiegel in den Grotten, die ihre Formen zeigen, und den wiedereröffneten Aussichtspunkt Torre Angulo.
+  respuesta: Zum Gaudí-Jahr 2026 richtete der Park einen Themenweg und Spiegel in den Grotten ein, die ihre Formen zeigen, und öffnete den Aussichtspunkt Torre Angulo wieder.
 - pregunta: Sind die Museen inklusive?
   respuesta: Ja, das Ticket umfasst Besuch und Verkostung im Ölmuseum und im Wermutmuseum.
 - pregunta: Ist es gut für Kinder?
@@ -76,7 +75,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-10-31'
-fecha_actualizacion: '2026-10-31'
+fecha_actualizacion: '2027-01-01'
 imagen: /images/actividades/tarragona/parc-sama/fta-lago-puente-palmeras-parc-sama.webp
 imagenAlt: See mit Holzbrücke und Palmen im Parc Samà
 galeria:

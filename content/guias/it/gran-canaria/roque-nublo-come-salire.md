@@ -4,7 +4,7 @@ descripcion: 'Guida per salire al Roque Nublo: la prenotazione obbligatoria dall
 categoria: gran-canaria
 slug: roque-nublo-come-salire
 fecha: "2026-08-25"
-fecha_actualizacion: "2026-11-13"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -52,7 +52,7 @@ imagen_alt: "Il Roque Nublo sulla vetta di Gran Canaria"
 | --- | --- | --- |
 | [Tramonto sulle cime e osservazione delle stelle](/en/cities/gran-canaria/activities/gran-canaria-sunset-stargazing-tour) | 4,8★ (302) | 45 € |
 | [Jeep safari tra valli, dighe e paesi del sud](/it/cities/gran-canaria/activities/jeep-safari-sud-gran-canaria) | 4,5★ (1.443) | 69 € |
-| [Buggy fuoristrada nei barrancos del sud](/en/cities/gran-canaria/activities/gran-canaria-off-road-buggy-tour) | 4,8★ (3.728) | 65 € |
+| [Buggy fuoristrada nei barrancos del sud](/en/cities/gran-canaria/activities/gran-canaria-off-road-buggy-tour) | 4,8★ (3.728) | 75 € |
 
 [actividad: roque-nublo-pico-nieves-desde-las-palmas]
 

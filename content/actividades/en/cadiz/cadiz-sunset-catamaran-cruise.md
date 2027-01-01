@@ -12,7 +12,7 @@ slugs:
   pt: cadis-catamara-por-do-sol-cava
 duracion: 1.5 hours
 duracionMinutos: 90
-precioDesde: 24.5
+precioDesde: 27
 moneda: EUR
 idiomas:
 - en
@@ -109,7 +109,7 @@ atraccionesRelacionadas:
 publicada: true
 destacada: false
 fecha: '2026-10-07'
-fecha_actualizacion: '2026-10-25'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## What you will see

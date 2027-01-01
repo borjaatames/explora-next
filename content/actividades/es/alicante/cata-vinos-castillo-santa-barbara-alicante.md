@@ -8,7 +8,7 @@ slugs:
   en: alicante-santa-barbara-castle-wine-tasting
 duracion: 45 minutos
 duracionMinutos: 45
-precioDesde: 26
+precioDesde: 18
 moneda: EUR
 idiomas:
 - en
@@ -75,7 +75,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-10-31'
-fecha_actualizacion: '2026-10-31'
+fecha_actualizacion: '2027-01-01'
 imagen: /images/actividades/barcelona/vino/copas-vino-tinto-fila.webp
 imagenAlt: "Copas de vino tinto y blanco preparadas para una cata"
 galeria:

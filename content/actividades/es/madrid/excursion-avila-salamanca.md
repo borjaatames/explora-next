@@ -8,7 +8,7 @@ slugs:
   en: avila-salamanca-day-trip
 duracion: 11 horas
 duracionMinutos: 660
-precioDesde: 69
+precioDesde: 92
 moneda: EUR
 idiomas:
 - es
@@ -125,7 +125,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-05-14'
-fecha_actualizacion: '2026-10-25'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## Qué vas a ver

@@ -1,11 +1,11 @@
 ---
 titulo: 'Buggy y jeep safari en Gran Canaria: rutas por los barrancos del sur'
 descripcion: 'Guía de rutas en buggy y jeep safari en Gran Canaria: dónde se hacen, cuánto duran y cuestan, qué carnet necesitas y cómo elegir entre conducir o ir de pasajero.'
-respuestaCorta: 'Las rutas en **buggy** recorren pistas de tierra por los barrancos del sur de Gran Canaria, cerca de **Maspalomas**, y duran **2-3 horas**: desde **65 €** por persona o unos **150 €** por buggy de 4 plazas. El **jeep safari** (5 horas, desde **69 €**) sube con conductor a presas, valles y pueblos de montaña. Para conducir el buggy hace falta carnet de coche.'
+respuestaCorta: 'Las rutas en **buggy** recorren pistas de tierra por los barrancos del sur de Gran Canaria, cerca de **Maspalomas**, y duran **2-3 horas**: desde **75 €** por persona o unos **150 €** por buggy de 4 plazas. El **jeep safari** (5 horas, desde **69 €**) sube con conductor a presas, valles y pueblos de montaña. Para conducir el buggy hace falta carnet de coche.'
 categoria: gran-canaria
 slug: buggy-y-jeep-safari-gran-canaria
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -33,7 +33,7 @@ faq:
 - pregunta: ¿Necesito carnet para conducir un buggy en Gran Canaria?
   respuesta: Sí, para conducir hace falta carnet de coche en vigor (y llevarlo encima). Los acompañantes no necesitan carnet; la edad mínima para ir de pasajero depende de cada operador.
 - pregunta: ¿Cuánto cuesta una ruta en buggy en Gran Canaria?
-  respuesta: Las rutas de 2-3 horas cuestan desde unos 65 € por persona en buggy compartido, o entre 120 y 150 € por buggy de 2 o 4 plazas. Un jeep safari de medio día con conductor ronda los 69 € por persona.
+  respuesta: Las rutas de 2-3 horas cuestan desde unos 75 € por persona en buggy compartido, o entre 120 y 150 € por buggy de 2 o 4 plazas. Un jeep safari de medio día con conductor ronda los 69 € por persona.
 - pregunta: ¿Buggy o jeep safari?
   respuesta: 'El buggy es conducción y adrenalina por pistas, en 2-3 horas. El jeep safari es más tranquilo: te llevan, ves más paisaje en medio día y para en miradores y pueblos. Con niños o si no quieres conducir, mejor el jeep.'
 - pregunta: ¿Qué ropa llevo a una ruta en buggy?
@@ -48,7 +48,7 @@ imagen_alt: Buggy por una pista de tierra entre montañas del sur de Gran Canari
 
 | Actividad | Valoración | Desde |
 | --- | --- | --- |
-| [Gran Canaria: buggy fuera de carretera por los barrancos del sur](/ciudades/gran-canaria/actividades/buggy-barrancos-gran-canaria) | 4,8★ (3.728) | 65 € |
+| [Gran Canaria: buggy fuera de carretera por los barrancos del sur](/ciudades/gran-canaria/actividades/buggy-barrancos-gran-canaria) | 4,8★ (3.728) | 75 € |
 | [Sur de Gran Canaria: jeep safari por valles, presas y pueblos](/ciudades/gran-canaria/actividades/jeep-safari-sur-gran-canaria) | 4,5★ (1.443) | 69 € |
 | [Desde Maspalomas: ruta en buggy de 4 plazas por paisajes volcánicos](/ciudades/gran-canaria/actividades/desde-maspalomas-ruta-en-buggy-de-4-plazas-por-paisajes-volcanicos) | 4,3★ (259) | 150 € por grupo |
 | [Gran Canaria: ruta guiada en buggy 100% por pistas con recogida en Las Palmas](/ciudades/gran-canaria/actividades/gran-canaria-ruta-guiada-en-buggy-100-por-pistas-con-recogida-en-las-palmas) | 4,4★ (248) | 120 € |

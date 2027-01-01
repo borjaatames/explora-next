@@ -17,7 +17,7 @@ proveedor: bokun
 bokunProductId: 933455
 urlReserva: ''
 cancelacionGratuita: true
-horasCancelacion: 24
+horasCancelacion: 72
 minimoPersonas: 2
 highlights:
 - Guía local privado, en español o inglés
@@ -45,7 +45,7 @@ detallesPracticos:
   ticketMovil: true
   confirmacionInmediata: true
   accesibleSilla: false
-politicaCancelacion: Cancelación gratuita hasta 24 horas antes del inicio, con reembolso completo.
+politicaCancelacion: Cancelación gratuita hasta 72 horas antes del inicio, con reembolso completo.
 avisoReserva: 'Este recorrido está pensado para la Semana Santa de Sevilla, del 21 al 28 de marzo de 2027. El calendario muestra otras fechas, pero sin procesiones en la calle: si reservas fuera de esos días, confirma antes con nosotros qué incluye.'
 opinionEditorial: 'La Semana Santa de Sevilla abruma si no sabes qué estás viendo: cofradías, horarios, pasos y calles cortadas. Con un guía local y una hermandad por dentro se entiende y se disfruta mucho más.'
 preguntasFrecuentes:
@@ -56,7 +56,7 @@ preguntasFrecuentes:
 - pregunta: ¿Dónde empieza?
   respuesta: En el Hotel Inglaterra, en la Plaza Nueva.
 - pregunta: ¿Puedo cancelar?
-  respuesta: Sí. La cancelación es gratuita hasta 24 horas antes del inicio, con reembolso completo.
+  respuesta: Sí. La cancelación es gratuita hasta 72 horas antes del inicio, con reembolso completo.
 atraccionesRelacionadas:
 - semana-santa
 categoria: visitasGuiadas
@@ -85,7 +85,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-11-05'
-fecha_actualizacion: '2026-11-05'
+fecha_actualizacion: '2027-01-01'
 privada: true
 precioPorGrupo: true
 preciosGrupo:

@@ -12,7 +12,7 @@ slugs:
   pt: observacao-baleias-los-gigantes-tenerife
 duracion: 2-3 ore
 duracionMinutos: 150
-precioDesde: 28
+precioDesde: 30
 moneda: EUR
 idiomas:
 - es
@@ -106,7 +106,7 @@ avisoReserva: "La guida parla spagnolo e inglese: non ci sono spiegazioni in ita
 publicada: true
 destacada: true
 fecha: '2026-11-05'
-fecha_actualizacion: '2026-11-05'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## Il miglior avvistamento di cetacei di Tenerife

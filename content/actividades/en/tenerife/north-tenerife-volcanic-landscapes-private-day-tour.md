@@ -2,7 +2,7 @@
 titulo: 'North Tenerife and volcanic landscapes: private day tour'
 slug: north-tenerife-volcanic-landscapes-private-day-tour
 ciudad: tenerife
-descripcion: 'Private 8-hour car tour of the green north of Tenerife: Garachico and its lava pools, Icod de los Vinos and the Dragon Tree, Charco de la Laja, Rambla de Castro, La Orotava, and back through the pine forests of Teide. Guide in English. €150 per person, 1 to 4 people.'
+descripcion: 'Private 8-hour car tour of the green north of Tenerife: Garachico and its lava pools, Icod de los Vinos and the Dragon Tree, Charco de la Laja, Rambla de Castro, La Orotava, and back through the pine forests of Teide. Guide in English. €150 in total for 1 or 2 people, €250 for 4.'
 slugs:
   en: north-tenerife-volcanic-landscapes-private-day-tour
 duracion: 8 hours
@@ -15,6 +15,7 @@ proveedor: bokun
 bokunProductId: 1320993
 urlReserva: ''
 cancelacionGratuita: true
+horasCancelacion: 48
 highlights:
 - 'Private tour by car for 1 to 4 people, with pickup'
 - 'Garachico: historic centre, Castillo de San Miguel and the El Caletón lava pools'
@@ -48,15 +49,15 @@ informacionImportante:
   noAptoPara:
   - 'Wheelchair users'
   aTenerEnCuenta:
-  - 'Price in November 2026: €150 per person; the tour is private for 1 to 4 people'
+  - 'Price per group, not per person: €150 for 1 or 2 people, €204 for 3 and €250 for 4'
   - 'Lunch is in Icod de los Vinos or on the way, paid separately'
   - 'Entry to the Dragon Tree park and other sites is not included'
 accesibilidad: 'Not wheelchair accessible: it includes walks in old towns and along a coastal path.'
 politicaCancelacion: 'Free cancellation up to 48 hours before the start.'
-opinionEditorial: 'A good way to see that Tenerife is not just beaches and Teide. In one day you get the three nicest old towns of the north (Garachico, Icod and La Orotava), a wild stretch of coast and the drive back over Teide, without having to drive the mountain roads yourself. Being private, you set the pace and can linger where you like. For a couple, €300 is a fair price for a guided private day; for 3 or 4 it is clearly cheaper than most group alternatives with this much ground covered.'
+opinionEditorial: 'A good way to see that Tenerife is not just beaches and Teide. In one day you get the three nicest old towns of the north (Garachico, Icod and La Orotava), a wild stretch of coast and the drive back over Teide, without having to drive the mountain roads yourself. Being private, you set the pace and can linger where you like. For a couple, €150 in total is a very good price for a guided private day; for 3 or 4 it is clearly cheaper than most group alternatives with this much ground covered.'
 preguntasFrecuentes:
 - pregunta: 'How much does it cost?'
-  respuesta: '€150 per person (November 2026). The tour is private, for groups of 1 to 4 people.'
+  respuesta: 'The price is per group: €150 in total for 1 or 2 people, €204 for 3 and €250 for 4. The tour is private.'
 - pregunta: 'Is pickup included?'
   respuesta: 'Yes. The guide picks you up at your accommodation; give the address when you book.'
 - pregunta: 'Which language does the guide speak?'
@@ -102,9 +103,18 @@ galeria:
   alt: 'Lava field and pines in Teide National Park'
 atraccionesRelacionadas:
 - teide
+precioPorGrupo: true
+preciosGrupo:
+- personas: 2
+  total: 150
+- personas: 3
+  total: 204
+- personas: 4
+  total: 250
 publicada: true
 destacada: false
 fecha: '2026-11-27'
+fecha_actualizacion: '2027-01-01'
 ---
 
 ## What you will do
@@ -115,7 +125,7 @@ Next comes the wild north coast: the natural pool of **Charco de la Laja**, the 
 
 ## How it works
 
-The tour is **private for 1 to 4 people** and lasts about **8 hours**, by car with an English-speaking guide. You are **picked up at your accommodation**. It costs **€150 per person** and includes parking; food, drinks and entry fees are extra. Free cancellation up to 48 hours before.
+The tour is **private for 1 to 4 people** and lasts about **8 hours**, by car with an English-speaking guide. You are **picked up at your accommodation**. It costs **€150 in total for 1 or 2 people, €204 for 3 and €250 for 4** and includes parking; food, drinks and entry fees are extra. Free cancellation up to 48 hours before.
 
 ## Who I recommend it to
 

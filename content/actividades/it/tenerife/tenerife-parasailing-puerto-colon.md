@@ -45,7 +45,6 @@ detallesPracticos:
   confirmacionInmediata: true
 informacionImportante:
   aTenerEnCuenta:
-  - "Al 20 novembre 2026 le prime date disponibili partono dal 21 dicembre"
   - "Massimo 10 persone in barca"
   - "Non accessibile in sedia a rotelle"
 politicaCancelacion: "Cancellazione gratuita fino a 24 ore prima, con rimborso completo."
@@ -86,4 +85,5 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-11-20'
+fecha_actualizacion: '2027-01-01'
 ---

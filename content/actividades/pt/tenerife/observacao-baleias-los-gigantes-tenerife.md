@@ -12,7 +12,7 @@ slugs:
   pt: observacao-baleias-los-gigantes-tenerife
 duracion: 2-3 horas
 duracionMinutos: 150
-precioDesde: 28
+precioDesde: 30
 moneda: EUR
 idiomas:
 - es
@@ -105,7 +105,7 @@ atraccionesRelacionadas:
 publicada: true
 destacada: true
 fecha: '2026-10-17'
-fecha_actualizacion: '2026-10-23'
+fecha_actualizacion: '2027-01-01'
 avisoReserva: "A tripulação ou o guia fala espanhol e inglês: não há explicações em português."
 ---
 

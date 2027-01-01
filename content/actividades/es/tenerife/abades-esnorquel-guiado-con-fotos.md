@@ -2,7 +2,7 @@
 titulo: 'Abades: esnórquel guiado con fotos'
 slug: abades-esnorquel-guiado-con-fotos
 ciudad: tenerife
-descripcion: Esnórquel guiado frente a la playa de Abades, en la costa este de Tenerife, entre peces de colores y arrecife, con posibilidad de ver tortugas, rayas y pulpos, neopreno incluido y fotos y vídeos de alta calidad gratis. Valoración de 4,8/5 en 450 opiniones. Desde 30 €.
+descripcion: Esnórquel guiado frente a la playa de Abades, en la costa este de Tenerife, entre peces de colores y arrecife, con posibilidad de ver tortugas, rayas y pulpos, neopreno incluido y fotos y vídeos de alta calidad gratis. Valoración de 4,8/5 en 450 opiniones. Desde 33 €.
 slugs:
   es: abades-esnorquel-guiado-con-fotos
   en: abades-guided-snorkelling-tour-with-photos
@@ -12,7 +12,7 @@ slugs:
   pt: abades-snorkel-guiado-com-fotos
 duracion: 1 h 30 min
 duracionMinutos: 90
-precioDesde: 30
+precioDesde: 33
 moneda: EUR
 proveedor: getyourguide
 urlReserva: https://www.getyourguide.com/es-es/activity-t433674/?partner_id=C71NOAW
@@ -90,4 +90,5 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 ---

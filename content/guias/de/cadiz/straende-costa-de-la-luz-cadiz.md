@@ -6,7 +6,7 @@ respuestaCorta: 'Die besten Strände von Cádiz sind **La Caleta** und La Victor
 categoria: "cadiz"
 slug: "straende-costa-de-la-luz-cadiz"
 fecha: "2026-06-24"
-fecha_actualizacion: "2026-10-11"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -41,7 +41,7 @@ reservasArriba: true
 
 | Aktivität | Bewertung | Ab |
 | --- | --- | --- |
-| [Katamaranfahrt zum Sonnenuntergang mit Cava](/de/cities/cadiz/activities/cadiz-katamaran-sonnenuntergang-cava) | 4,6★ (856) | 24,5 € |
+| [Katamaranfahrt zum Sonnenuntergang mit Cava](/de/cities/cadiz/activities/cadiz-katamaran-sonnenuntergang-cava) | 4,6★ (856) | 27 € |
 | [Barbate: Delfin- und Walbeobachtung am Kap Trafalgar](/en/cities/cadiz/activities/dolphin-whale-watching-trafalgar-barbate) | 4,1★ (792) | 50 € |
 | [Katamarantour durch die Bucht](/de/cities/cadiz/activities/cadiz-katamaran-tour-bucht) | 4,5★ (453) | 19 € |
 

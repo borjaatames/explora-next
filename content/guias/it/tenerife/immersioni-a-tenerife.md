@@ -1,11 +1,11 @@
 ---
 titulo: 'Immersioni a Tenerife: prova di immersione, dove farla e quanto costa'
 descripcion: 'Immergersi per la prima volta a Tenerife: cos''è una prova, dove farla, con le tartarughe o da riva, prezzi, età minima e alternative senza immergersi.'
-respuestaCorta: 'Per la prima volta a Tenerife basta una **prova di immersione**: spiegazione, pratica in acqua bassa e un''immersione di **40-50 minuti** con istruttore, senza brevetto. Costa da **70-75 €** e si fa soprattutto a **Costa Adeje, Los Cristianos, Las Galletas e Abades**. Bisogna **saper nuotare** e di solito avere **almeno 10 anni**.'
+respuestaCorta: 'Per la prima volta a Tenerife basta una **prova di immersione**: spiegazione, pratica in acqua bassa e un''immersione di **40-50 minuti** con istruttore, senza brevetto. Costa da **56-80 €** e si fa soprattutto a **Costa Adeje, Los Cristianos, Las Galletas e Abades**. Bisogna **saper nuotare** e di solito avere **almeno 10 anni**.'
 categoria: tenerife
 slug: immersioni-a-tenerife
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -53,11 +53,11 @@ imagen_alt: Subacqueo che fa il segno OK sott'acqua a Tenerife
 | Attività | Valutazione | Da |
 | --- | --- | --- |
 | [Costa Adeje: battesimo subacqueo e snorkeling con le tartarughe](/it/cities/tenerife/activities/battesimo-sub-snorkeling-tartarughe-costa-adeje) | 4,7★ (2.025) | 75 € |
-| [Tenerife: immersione per principianti dove si vedono le tartarughe](/it/cities/tenerife/activities/tenerife-immersione-per-principianti-dove-si-vedono-le-tartarughe) | 4,8★ (916) | 70 € |
+| [Tenerife: immersione per principianti dove si vedono le tartarughe](/it/cities/tenerife/activities/tenerife-immersione-per-principianti-dove-si-vedono-le-tartarughe) | 4,8★ (916) | 56 € |
 | [Tenerife: battesimo del sub per principianti da riva](/it/cities/tenerife/activities/tenerife-battesimo-del-sub-per-principianti-da-riva) | 4,8★ (357) | 75 € |
 | [Tenerife: battesimo del sub per principianti alla spiaggia di Abades](/it/cities/tenerife/activities/tenerife-battesimo-del-sub-per-principianti-alla-spiaggia-di-abades) | 4,7★ (171) | 85 € |
 | [Los Cristianos: esperienza d'immersione per tutti i livelli](/it/cities/tenerife/activities/los-cristianos-esperienza-d-immersione-per-tutti-i-livelli) | 4,9★ (142) | 87 € |
-| [Tenerife: prova di immersione per principianti in piccolo gruppo](/it/cities/tenerife/activities/tenerife-prova-di-immersione-per-principianti-in-piccolo-gruppo) | 4,7★ (91) | 72 € |
+| [Tenerife: prova di immersione per principianti in piccolo gruppo](/it/cities/tenerife/activities/tenerife-prova-di-immersione-per-principianti-in-piccolo-gruppo) | 4,7★ (91) | 80 € |
 | [Tenerife: immersione privata con il tuo istruttore e foto](/it/cities/tenerife/activities/tenerife-immersione-privata-con-il-tuo-istruttore-e-foto) | 4,8★ (121) | 97 € |
 | [Tenerife: immersione di 50 minuti in sottomarino](/it/cities/tenerife/activities/tenerife-immersione-sottomarino-50-minuti) | 4,8★ (2.670) | 61 € |
 

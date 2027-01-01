@@ -2,7 +2,7 @@
 titulo: 'Playa de las Américas: aula de surf privada ou em grupo reduzido'
 slug: playa-de-las-americas-aula-de-surf-privada-ou-em-grupo-reduzido
 ciudad: tenerife
-descripcion: Aula de surf de duas horas na Playa de las Américas com instrutor certificado, 20 minutos de teoria, todo o material e acesso aos cacifos e duches da escola; privada ou em grupo reduzido. Avaliação de 4,8/5 em 1.274 opiniões. Desde 32 €.
+descripcion: Aula de surf de duas horas na Playa de las Américas com instrutor certificado, 20 minutos de teoria, todo o material e acesso aos cacifos e duches da escola; privada ou em grupo reduzido. Avaliação de 4,8/5 em 1.274 opiniões. Desde 36 €.
 slugs:
   es: playa-de-las-americas-clase-de-surf-privada-o-en-grupo-reducido
   en: playa-de-las-americas-private-or-small-group-surf-lesson
@@ -12,7 +12,7 @@ slugs:
   pt: playa-de-las-americas-aula-de-surf-privada-ou-em-grupo-reduzido
 duracion: 2 horas
 duracionMinutos: 120
-precioDesde: 32
+precioDesde: 36
 moneda: EUR
 proveedor: getyourguide
 urlReserva: https://www.getyourguide.com/es-es/activity-t443241/?partner_id=C71NOAW
@@ -95,4 +95,5 @@ galeria:
 publicada: true
 destacada: false
 fecha: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 ---

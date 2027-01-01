@@ -12,7 +12,7 @@ slugs:
   pt: papagayo-caiaque-snorkel-fotografias-playa-blanca
 duracion: 3 horas e 30 minutos
 duracionMinutos: 210
-precioDesde: 45
+precioDesde: 50
 moneda: EUR
 idiomas:
 - es
@@ -67,7 +67,7 @@ preguntasFrecuentes:
   respuesta: Sim, a partir dos 5 anos.
 - pregunta: As fotografias têm custo?
   respuesta: Não, as fotografias estão incluídas no preço.
-opinionEditorial: Com 4,8 em 5 e mais de 500 avaliações, é das atividades mais bem avaliadas do sul de Lanzarote, e chegar a Papagayo a remar sob as falésias é muito mais bonito do que fazê-lo pela estrada de terra. A 45 € com fotografias e piquenique, a relação qualidade-preço é muito boa.
+opinionEditorial: Com 4,8 em 5 e mais de 500 avaliações, é das atividades mais bem avaliadas do sul de Lanzarote, e chegar a Papagayo a remar sob as falésias é muito mais bonito do que fazê-lo pela estrada de terra. A 50 € com fotografias e piquenique, a relação qualidade-preço é muito boa.
 categoria: agua
 keywords:
 - caiaque papagayo
@@ -82,7 +82,7 @@ publicada: true
 indexar: false
 destacada: false
 fecha: '2026-10-31'
-fecha_actualizacion: '2026-10-31'
+fecha_actualizacion: '2027-01-01'
 imagen: /images/actividades/lanzarote/papagayo/flz-cala-turquesa.webp
 imagenAlt: "Enseada de águas turquesa em Papagayo"
 galeria:

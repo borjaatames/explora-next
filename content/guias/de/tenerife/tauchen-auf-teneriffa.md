@@ -1,11 +1,11 @@
 ---
 titulo: 'Tauchen auf Teneriffa: Schnuppertauchen, wo und was es kostet'
 descripcion: 'Erstmals tauchen auf Teneriffa: was Schnuppertauchen ist, wo, mit Schildkröten oder vom Ufer, Preise, Mindestalter und Alternativen ohne Tauchen.'
-respuestaCorta: 'Für das erste Mal reicht ein **Schnuppertauchgang**: Einweisung, Übung im flachen Wasser und ein Tauchgang von **40-50 Minuten** mit Tauchlehrer, ohne Schein. Ab **70-75 €**, vor allem in **Costa Adeje, Los Cristianos, Las Galletas und Abades**. Du musst **schwimmen können** und meist **mindestens 10 Jahre** alt sein.'
+respuestaCorta: 'Für das erste Mal reicht ein **Schnuppertauchgang**: Einweisung, Übung im flachen Wasser und ein Tauchgang von **40-50 Minuten** mit Tauchlehrer, ohne Schein. Ab **56-80 €**, vor allem in **Costa Adeje, Los Cristianos, Las Galletas und Abades**. Du musst **schwimmen können** und meist **mindestens 10 Jahre** alt sein.'
 categoria: tenerife
 slug: tauchen-auf-teneriffa
 fecha: '2026-11-23'
-fecha_actualizacion: '2026-11-23'
+fecha_actualizacion: '2027-01-01'
 autor: Borja
 publicada: true
 destacada: false
@@ -53,12 +53,12 @@ imagen_alt: Taucher zeigt unter Wasser das OK-Zeichen vor Teneriffa
 | Aktivität | Bewertung | Ab |
 | --- | --- | --- |
 | [Costa Adeje: Schnuppertauchen und Schnorcheln mit Schildkröten](/de/cities/tenerife/activities/costa-adeje-schnuppertauchen-schildkroeten) | 4,7★ (2.025) | 75 € |
-| [Teneriffa: Schnuppertauchen für Anfänger bei den Schildkröten](/de/cities/tenerife/activities/teneriffa-schnuppertauchen-fuer-anfaenger-bei-den-schildkroeten) | 4,8★ (916) | 70 € |
+| [Teneriffa: Schnuppertauchen für Anfänger bei den Schildkröten](/de/cities/tenerife/activities/teneriffa-schnuppertauchen-fuer-anfaenger-bei-den-schildkroeten) | 4,8★ (916) | 56 € |
 | [Costa Adeje: Schnuppertauchen für Anfänger mit Tauchlehrer](/de/cities/tenerife/activities/costa-adeje-schnuppertauchen-mit-padi-ssi-tauchlehrer) | 4,9★ (170) | 90 € |
 | [Teneriffa: Schnuppertauchen für Anfänger vom Ufer aus](/de/cities/tenerife/activities/teneriffa-schnuppertauchen-fuer-anfaenger-vom-ufer-aus) | 4,8★ (357) | 75 € |
 | [Teneriffa: Schnuppertauchen für Anfänger am Strand von Abades](/de/cities/tenerife/activities/teneriffa-schnuppertauchen-fuer-anfaenger-am-strand-von-abades) | 4,7★ (171) | 85 € |
 | [Los Cristianos: Taucherlebnis für alle Niveaus](/de/cities/tenerife/activities/los-cristianos-taucherlebnis-fuer-alle-niveaus) | 4,9★ (142) | 87 € |
-| [Teneriffa: Schnuppertauchen für Anfänger in kleiner Gruppe](/de/cities/tenerife/activities/teneriffa-schnuppertauchen-fuer-anfaenger-in-kleiner-gruppe) | 4,7★ (91) | 72 € |
+| [Teneriffa: Schnuppertauchen für Anfänger in kleiner Gruppe](/de/cities/tenerife/activities/teneriffa-schnuppertauchen-fuer-anfaenger-in-kleiner-gruppe) | 4,7★ (91) | 80 € |
 | [Teneriffa: privates Tauchen mit eigenem Lehrer und Fotos](/de/cities/tenerife/activities/teneriffa-privates-tauchen-mit-eigenem-lehrer-und-fotos) | 4,8★ (121) | 97 € |
 
 Der Kern: Für das erste Mal ist **Schnuppertauchen mit Schildkröten** in Costa Adeje am beliebtesten. Für ruhiges Wasser ist die **Bucht von Abades** sehr geschützt; und für persönliche Betreuung gibt es **private Schnuppertauchgänge**.

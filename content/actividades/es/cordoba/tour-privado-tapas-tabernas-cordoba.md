@@ -14,7 +14,7 @@ idiomas: []
 proveedor: bokun
 urlReserva: ''
 cancelacionGratuita: true
-horasCancelacion: 24
+horasCancelacion: 72
 minimoPersonas: 2
 highlights:
 - Tour privado, solo para tu grupo
@@ -47,7 +47,7 @@ informacionImportante:
   - Avisa al reservar de alergias, intolerancias o si queréis opción vegetariana
   - Los menores deben ir acompañados de un adulto
 accesibilidad: El operador no indica que sea accesible en silla de ruedas.
-politicaCancelacion: Cancelación gratuita con reembolso íntegro si cancelas con 24 horas de antelación. Dentro de las 24 horas previas no hay reembolso.
+politicaCancelacion: Cancelación gratuita con reembolso íntegro si cancelas con 72 horas de antelación. Dentro de las 72 horas previas no hay reembolso.
 preguntasFrecuentes:
 - pregunta: ¿Qué se come y se bebe?
   respuesta: 'Tres tapas y bebida por persona, repartidas en tres tabernas tradicionales: algunos platos muy conocidos de la cocina cordobesa y otros que el viajero no suele probar.'
@@ -96,7 +96,7 @@ galeria:
 - src: https://imgcdn.bokun.tools/c16a3fe5-5325-4312-9556-74a59869f2b4.jpg
   alt: Tapa servida en la barra de una taberna con barriles
 bokunProductId: 83911
-fecha_actualizacion: '2026-10-24'
+fecha_actualizacion: '2027-01-01'
 privada: true
 ---
 

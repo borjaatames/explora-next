@@ -59,7 +59,7 @@ Organizzare qualcosa per un gruppo di amici, una famiglia numerosa o una squadra
 | [El Escorial e Cuelgamuros, privato](/en/cities/madrid/activities/el-escorial-royal-monastery-private-day-tour) | 5 h 30 min | 1.920 € per 6 | Escursione con prelievo e biglietti |
 | [Taverne centenarie, tour privato](/it/cities/madrid/activities/madrid-tour-privato-taverne-storiche) | 2 h 10 min | 127 € a persona | Aperitivo dopo il lavoro o cena di squadra |
 | [Madrid ebraica, tour privato](/en/cities/madrid/activities/madrid-jewish-history-private-walking-tour) | 2 h | 450 € per 6 | Gruppi appassionati di storia |
-| [Palazzo Reale, visita privata](/it/cities/madrid/activities/palazzo-reale-madrid-tour-privato-guida-ufficiale) | 2 h 30 min | 148,44 € a persona | Una visita culturale all'orario che scegli |
+| [Palazzo Reale, visita privata](/it/cities/madrid/activities/palazzo-reale-madrid-tour-privato-guida-ufficiale) | 2 h 30 min | 140,63 € a persona | Una visita culturale all'orario che scegli |
 | [Tour enogastronomico a Madrid: bar nascosti, tapas e vino spagnolo](/it/cities/madrid/activities/madrid-tour-vini-tapas-bar-nascosti) | 3 h | 90 € a persona | Quattro soste in bar indipendenti, taverne tradizionali e banchi del mercato |
 | [Laboratorio di paella e sangria](/en/cities/madrid/activities/madrid-paella-sangria-workshop-city-center) (solo in spagnolo e inglese) | 3 h | 59 € a persona | Team building informale (gruppo condiviso) |
 | [Cantina familiare con sommelier](/en/cities/madrid/activities/madrid-family-winery-half-day-sommelier-tasting) | 4 h 30 min | 110 € a persona | Gruppi fino a 8 |
@@ -116,7 +116,7 @@ Un autista e una **guida ufficiale** vi prendono in hotel alle 9:00 o alle 10:00
 
 ## Visite culturali private
 
-La **visita privata al Palazzo Reale** (148,44 € a persona, minimo 2) include guida ufficiale, ingresso salta-fila e prelievo in hotel, e l'orario di inizio lo scegli tu. La visita privata al **Museo del Prado** (146 € a persona) dura tre ore. Entrambe sono adatte a clienti o colleghi in città per lavoro con una mattina libera.
+La **visita privata al Palazzo Reale** (140,63 € a persona, minimo 2) include guida ufficiale, ingresso salta-fila e prelievo in hotel, e l'orario di inizio lo scegli tu. La visita privata al **Museo del Prado** (146 € a persona) dura tre ore. Entrambe sono adatte a clienti o colleghi in città per lavoro con una mattina libera.
 
 [actividad: palacio-real-visita-privada-guia-oficial]
 
