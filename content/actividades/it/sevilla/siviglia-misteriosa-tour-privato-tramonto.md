@@ -68,7 +68,8 @@ keywords:
 - tour privato siviglia italiano
 imagen: /images/actividades/sevilla/fotos-biblioteca/sevilla-casa-pilatos-04.webp
 imagenAlt: 'Cortile della Casa de Pilatos a Siviglia'
-publicada: true
+publicada: false
+reemplazadaPor: siviglia-quartiere-ebraico-santa-cruz-tour-privato
 destacada: false
 fecha: '2026-11-05'
 galeria:

@@ -70,7 +70,7 @@ opciones:
 | Destino desde Sevilla | En grupo (por persona) | Privado, 2 personas | Privado, 4 personas | Privado, 6 personas |
 | --- | --- | --- | --- | --- |
 | Córdoba | [109 € en autocar](/ciudades/sevilla/actividades/cordoba-excursion-dia-completo-mezquita-desde-sevilla) | [216 €](/ciudades/sevilla/actividades/cordoba-en-tren-excursion-privada-desde-sevilla) (432 € total) | 167 € (668 €) | 147 € (882 €) |
-| Córdoba en coche privado | — | [379 €](/ciudades/sevilla/actividades/cordoba-excursion-privada-desde-sevilla) (758 €) | — | 160 € (960 €) |
+| Córdoba en coche privado | — | [390 €](/ciudades/sevilla/actividades/cordoba-excursion-privada-desde-sevilla-mezquita-juderia-guia) (780 €) | 240 € (960 €) | 170 € (1.020 €) |
 | Ronda (y pueblos blancos) | [47 €](/ciudades/sevilla/actividades/pueblos-blancos-ronda-excursion-dia-desde-sevilla) | [250 €](/ciudades/sevilla/actividades/ronda-excursion-privada-desde-sevilla-con-o-sin-guia) sin guía (500 €) | 180 € (720 €) | 125 € (750 €) |
 | Pueblos blancos y Ronda en privado | — | [389 €](/ciudades/sevilla/actividades/pueblos-blancos-ronda-excursion-privada-desde-sevilla) (778 €) | — | 160 € (960 €) |
 | Cádiz y Jerez | [95 €](/ciudades/sevilla/actividades/cadiz-jerez-frontera-excursion-dia-desde-sevilla) | [435 €](/ciudades/sevilla/actividades/cadiz-jerez-excursion-privada-desde-sevilla-bodega) (870 €) | 290 € (1.160 €) | 230 € (1.380 €) |
@@ -117,6 +117,6 @@ El caso que más se acerca es **Córdoba en tren con 6 personas**: 37 € más p
 2. **Dar por hecho que el privado lleva guía.** Mira la línea «incluye» de cada ficha: hay versiones solo con transporte.
 3. **Reservar privado viajando solo.** Pagas el precio de dos.
 4. **Olvidar el mínimo de idioma de los tours en grupo.** Si no se llega a 4 personas, el operador ofrece otro idioma, otra fecha o el reembolso.
-5. **Ir a Córdoba en coche privado siendo 2.** Por persona sale 379 €; la versión en tren cuesta 216 €.
+5. **Ir a Córdoba en coche privado siendo 2.** Por persona sale 390 €; la versión en tren cuesta 216 €.
 
 Si todavía no sabes adónde ir, en [excursiones desde Sevilla](/guias/sevilla/excursiones-desde-sevilla) comparamos destinos, tiempos y cómo llegar por libre. Todas las privadas están en [excursiones privadas desde Sevilla](/ciudades/sevilla/excursiones-privadas).

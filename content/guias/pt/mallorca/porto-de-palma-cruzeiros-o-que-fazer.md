@@ -47,7 +47,6 @@ actividades:
   - cuevas-del-drach-concierto-barca-desde-palma
   - valldemossa-soller-port-soller-autobus-tranvia
   - palma-tour-gastronomico-casco-antiguo
-  - cartuja-valldemossa-entrada-audioguia
 ---
 
 Palma é uma das escalas mais cómodas do Mediterrâneo: o porto fica dentro da baía, a Catedral vê-se do convés e em 20-30 minutos está no centro histórico sem precisar de excursão. Este guia diz-lhe onde atraca o seu navio, como chegar ao centro e o que dá tempo para ver consoante as horas que tiver.

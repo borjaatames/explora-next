@@ -100,7 +100,8 @@ ratingProveedor: 4.8
 numeroOpiniones: 110
 atraccionesRelacionadas:
 - vedra-atardecer
-publicada: true
+publicada: false
+reemplazadaPor: sant-antoni-bateau-coucher-soleil-cala-salada-cala-gracio
 indexar: false
 destacada: false
 fecha: '2026-11-05'

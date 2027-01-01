@@ -73,7 +73,7 @@ galeria:
   alt: Delfinário do Loro Parque
 - src: /images/actividades/tenerife/gomera/ferri-fred-olsen.webp
   alt: Ferry da Fred. Olsen a navegar entre Los Cristianos e La Gomera
-publicada: true
+publicada: false
 destacada: false
 fecha: '2026-11-23'
 ---

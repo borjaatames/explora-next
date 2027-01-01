@@ -43,7 +43,7 @@ actividades:
   - paseo-coche-caballos-sevilla-guia-privado
   - casa-de-la-memoria-flamenco-show-intimo-sevilla
   - clase-cocina-andaluza-casa-tradicional-sevilla
-  - sevilla-misteriosa-tour-privado-atardecer
+  - juderia-santa-cruz-sevilla-tour-privado
   - sevilla-guadalquivir-river-boat-tour
   - tablao-flamenco-el-arenal-sevilla-50-anos
   - setas-sevilla-metropol-parasol-entrada-mirador
@@ -59,7 +59,7 @@ Seville is one of the easiest cities in Spain for a couple's trip: the centre is
 | [Flamenco at Casa de la Memoria](/en/cities/sevilla/activities/seville-casa-de-la-memoria-flamenco-show-intimate) | 1 h | €48 | Close-up flamenco in a small room |
 | [Tablao El Arenal](/en/cities/sevilla/activities/seville-flamenco-show-tablao-el-arenal-historic) | 1 h | From €90 | A classic venue by the bullring |
 | [Andalusian cooking class in a house](/en/cities/sevilla/activities/andalusian-cooking-class-traditional-house-seville) | 5 h | €796 (€398 each) | Couples who love cooking |
-| [Mysterious Seville at sunset, private](/en/cities/sevilla/activities/mysterious-seville-private-tour-sunset) | 1 h 30 min | €125 per group | Legends at the loveliest hour |
+| [Jewish Quarter and Santa Cruz, private tour](/en/cities/sevilla/activities/seville-jewish-quarter-santa-cruz-private-tour) | 1 h 30 min | €145 per group | History and legends in narrow lanes |
 | [Guadalquivir cruise with a drink](/en/cities/sevilla/activities/seville-guadalquivir-river-boat-tour) | 1-1.5 h | €50 | A relaxed, affordable plan |
 | [Setas viewpoint](/en/cities/sevilla/activities/seville-setas-metropol-parasol-entry-ticket-viewpoint) | 40 min | €32 | Sunset on your own |
 
@@ -100,11 +100,11 @@ The **Andalusian cooking class** is a five-hour private experience: you are pick
 
 ## Lower-budget plans
 
-- **Mysterious Seville at sunset:** a private 90-minute walk through the legends, crimes and mysteries of the old town, from the steps of the Setas. €125 per group of 1 to 4, so €62.50 each for a couple.
+- **Jewish Quarter and Santa Cruz, private:** a 90-minute walk through the history, legends and hidden corners of the old Jewish Quarter, from Plaza del Triunfo. €145 per group of 1 to 4, so €72.50 each for a couple.
 - **Guadalquivir cruise:** 60 to 90 minutes from the Muelle de Turismo, with a live guide and one drink (soft drink, beer, wine or water), €25 per person.
 - **Setas viewpoint on your own:** €16 per person, with the ticket valid for two days from first use.
 
-[actividad: sevilla-misteriosa-tour-privado-atardecer]
+[actividad: juderia-santa-cruz-sevilla-tour-privado]
 
 ## A perfect evening for two
 

@@ -73,7 +73,7 @@ galeria:
   alt: Delfinario del Loro Parque
 - src: /images/actividades/tenerife/gomera/ferri-fred-olsen.webp
   alt: Traghetto Fred. Olsen tra Los Cristianos e La Gomera
-publicada: true
+publicada: false
 destacada: false
 fecha: '2026-11-22'
 ---

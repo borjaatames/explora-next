@@ -76,7 +76,7 @@ galeria:
   alt: Blue sea in front of a rocky coast, at water level
 - src: /images/actividades/gran-canaria/mar/puerto-rico-atardecer.webp
   alt: Puerto Rico de Gran Canaria at sunset
-publicada: true
+publicada: false
 destacada: false
 fecha: '2026-11-22'
 ---

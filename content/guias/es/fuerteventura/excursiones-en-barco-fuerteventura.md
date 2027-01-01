@@ -32,7 +32,6 @@ actividades:
 - catamaran-caleta-de-fuste-pozo-negro-paella
 - morro-jable-paseo-en-velero-con-almuerzo-y-bebidas
 - fuerteventura-catamaran-con-avistamiento-de-delfines-e-isla-de-lobos
-- fuerteventura-catamaran-a-vela-y-delfines
 faq:
 - pregunta: ¿Desde dónde salen los barcos en Fuerteventura?
   respuesta: 'Desde Morro Jable, en el sur; Caleta de Fuste, en el este cerca del aeropuerto; y Corralejo, en el norte. Elige el puerto más cercano a tu hotel: muchas salidas incluyen recogida.'
@@ -59,7 +58,6 @@ imagen_alt: Catamarán fondeado en aguas turquesa de Fuerteventura visto desde e
 | [Caleta de Fuste: catamarán a Pozo Negro con paella y bebidas](/ciudades/fuerteventura/actividades/catamaran-caleta-de-fuste-pozo-negro-paella) | 4,7★ (839) | 64 € |
 | [Morro Jable: paseo en velero con almuerzo y bebidas](/ciudades/fuerteventura/actividades/morro-jable-paseo-en-velero-con-almuerzo-y-bebidas) | 4,9★ (350) | 85 € |
 | [Fuerteventura: catamarán con avistamiento de delfines e isla de Lobos](/ciudades/fuerteventura/actividades/fuerteventura-catamaran-con-avistamiento-de-delfines-e-isla-de-lobos) | 4,6★ (545) | 75 € |
-| [Fuerteventura: catamarán a vela y delfines](/ciudades/fuerteventura/actividades/fuerteventura-catamaran-a-vela-y-delfines) | 4,7★ (107) | 99 € |
 
 La clave: elige el **puerto más cercano a tu hotel**. En el sur, Morro Jable; en el centro-este, Caleta de Fuste; en el norte, Corralejo y Lobos. Si solo quieres ver delfines, mira nuestra guía específica.
 

@@ -36,7 +36,7 @@ faq:
   - pregunta: "Can you get to Formentera from any area?"
     respuesta: "Ferries leave from Ibiza Town port and take 30 to 60 minutes. In season there are also boats from Sant Antoni and Santa Eulària."
 actividades:
-  - crucero-es-vedra-sant-antoni
+  - excursion-barco-formentera-todo-incluido-3-paradas
   - ferry-ida-vuelta-ibiza-formentera
   - kayak-cuevas-cala-codolar-esnorquel
 ---

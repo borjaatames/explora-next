@@ -25,10 +25,10 @@ slugs:
   pt: o-que-ver-em-ibiza
 reservasArriba: true
 actividades:
-  - crucero-es-vedra-sant-antoni
+  - excursion-barco-formentera-todo-incluido-3-paradas
   - ferry-ida-vuelta-ibiza-formentera
   - fiesta-en-barco-ibiza-dj-sant-antoni
-  - barco-atardecer-ibiza-bebidas-bano
+  - barco-atardecer-cala-salada-cala-gracio-sant-antoni
 imagen_portada: "/images/guias/que-ver-en-ibiza.jpg"
 imagen_alt: "Dalt Vila, la ville haute d'Ibiza"
 ---
@@ -39,8 +39,8 @@ imagen_alt: "Dalt Vila, la ville haute d'Ibiza"
 
 | Activité | Note | À partir de |
 | --- | --- | --- |
-| [Bateau vers Es Vedrà, Espalmador et Formentera avec repas](/en/cities/ibiza/activities/es-vedra-cruise-sant-antoni) | 4,1★ (1 335) | 155 € |
-| [Sortie en bateau au coucher du soleil avec boissons et baignade](/en/cities/ibiza/activities/ibiza-sunset-boat-trip-drinks-swim) | 4,8★ (110) | 70 € |
+| [Excursion en bateau tout compris d'une journée à Formentera](/en/cities/ibiza/activities/formentera-all-inclusive-boat-day-trip-3-stops) | 4,7★ (2 200) | 110 € |
+| [Bateau au coucher du soleil vers Cala Salada et Cala Gració](/en/cities/ibiza/activities/sant-antoni-cala-salada-gracio-sunset-boat) | 4,7★ (93) | 80 € |
 | [Billet de ferry aller-retour pour Formentera](/en/cities/ibiza/activities/ibiza-formentera-return-ferry-ticket) | 4,7★ (322) | 55 € |
 
 ## À quoi ressemble l'île et combien de jours prévoir

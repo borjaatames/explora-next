@@ -47,7 +47,6 @@ actividades:
   - cuevas-del-drach-concierto-barca-desde-palma
   - valldemossa-soller-port-soller-autobus-tranvia
   - palma-tour-gastronomico-casco-antiguo
-  - cartuja-valldemossa-entrada-audioguia
 ---
 
 Palma è uno degli scali più comodi del Mediterraneo: il porto è dentro la baia, la Cattedrale si vede dal ponte della nave e in 20-30 minuti sei nel centro storico senza bisogno di escursioni. Questa guida ti dice dove attracca la tua nave, come arrivare in centro e cosa riesci a vedere in base alle ore che hai.

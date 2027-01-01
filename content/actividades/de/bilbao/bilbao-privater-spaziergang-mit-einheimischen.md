@@ -78,7 +78,8 @@ ratingProveedor: 4.6
 numeroOpiniones: 343
 atraccionesRelacionadas:
 - casco-viejo
-publicada: true
+publicada: false
+reemplazadaPor: bilbao-private-altstadtfuehrung-ribera
 indexar: false
 destacada: false
 fecha: '2026-10-31'

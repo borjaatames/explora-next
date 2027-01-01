@@ -25,10 +25,10 @@ slugs:
 reservasArriba: true
 respuestaCorta: "Abseits der Partys passt das Wichtigste auf Ibiza in zwei oder drei Tage: ein Vormittag in **Dalt Vila**, der ummauerten Altstadt (Welterbe), ein Nachmittag in den Buchten im Südwesten mit **Sonnenuntergang vor Es Vedrà** und ein ganzer Tag auf **Formentera**, eine halbe Stunde mit der Fähre (Hin- und Rückfahrt ab 55 €). **Miete ein Auto oder einen Roller**: Die schönsten Buchten erreicht der Bus schlecht."
 actividades:
-  - crucero-es-vedra-sant-antoni
+  - excursion-barco-formentera-todo-incluido-3-paradas
   - ferry-ida-vuelta-ibiza-formentera
   - fiesta-en-barco-ibiza-dj-sant-antoni
-  - barco-atardecer-ibiza-bebidas-bano
+  - barco-atardecer-cala-salada-cala-gracio-sant-antoni
 imagen_portada: "/images/guias/que-ver-en-ibiza.jpg"
 imagen_alt: "Dalt Vila, die Altstadt von Ibiza"
 ---

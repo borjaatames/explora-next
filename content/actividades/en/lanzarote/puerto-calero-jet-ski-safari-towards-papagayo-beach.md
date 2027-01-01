@@ -79,7 +79,8 @@ galeria:
   alt: Lanzarote's south coast by the Papagayo beaches
 - src: /images/actividades/lanzarote/zonas/papagayo-acantilado.webp
   alt: Cliff and beach at Papagayo, in Los Ajaches
-publicada: true
+publicada: false
+reemplazadaPor: lanzarote-jet-ski-tour-puerto-del-carmen
 destacada: false
 fecha: '2026-11-22'
 ---

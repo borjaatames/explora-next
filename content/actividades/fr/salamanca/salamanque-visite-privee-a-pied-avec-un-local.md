@@ -74,7 +74,8 @@ numeroOpiniones: 102
 atraccionesRelacionadas:
 - casco-historico
 - plaza-mayor
-publicada: true
+publicada: false
+reemplazadaPor: salamanque-visite-privee-principaux-monuments
 indexar: false
 destacada: false
 fecha: '2026-10-31'

@@ -36,7 +36,7 @@ faq:
   - pregunta: "Pode-se ir a Formentera a partir de qualquer zona?"
     respuesta: "Os ferries saem do porto de Ibiza cidade e demoram entre 30 e 60 minutos. Na época também há barcos a partir de Sant Antoni e Santa Eulària."
 actividades:
-  - crucero-es-vedra-sant-antoni
+  - formentera-catamaran-paradas-bano-ferry-vuelta
   - ferry-ida-vuelta-ibiza-formentera
   - kayak-cuevas-cala-codolar-esnorquel
 ---

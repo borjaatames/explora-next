@@ -32,7 +32,6 @@ actividades:
 - catamaran-caleta-de-fuste-pozo-negro-paella
 - morro-jable-paseo-en-velero-con-almuerzo-y-bebidas
 - fuerteventura-catamaran-con-avistamiento-de-delfines-e-isla-de-lobos
-- fuerteventura-catamaran-a-vela-y-delfines
 faq:
 - pregunta: De onde saem os barcos em Fuerteventura?
   respuesta: 'De Morro Jable, no sul; de Caleta de Fuste, no leste perto do aeroporto; e de Corralejo, no norte. Escolhe o porto mais perto do teu hotel: muitas saídas incluem recolha.'

@@ -73,7 +73,7 @@ galeria:
   alt: Delfinarium des Loro Parque
 - src: /images/actividades/tenerife/gomera/ferri-fred-olsen.webp
   alt: Fred.-Olsen-Fähre auf dem Weg zwischen Los Cristianos und La Gomera
-publicada: true
+publicada: false
 destacada: false
 fecha: '2026-11-22'
 ---

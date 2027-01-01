@@ -32,7 +32,6 @@ actividades:
 - catamaran-caleta-de-fuste-pozo-negro-paella
 - morro-jable-paseo-en-velero-con-almuerzo-y-bebidas
 - fuerteventura-catamaran-con-avistamiento-de-delfines-e-isla-de-lobos
-- fuerteventura-catamaran-a-vela-y-delfines
 faq:
 - pregunta: Wo starten die Bootsausflüge auf Fuerteventura?
   respuesta: 'In Morro Jable im Süden, in Caleta de Fuste im Osten nahe dem Flughafen und in Corralejo im Norden. Wähle den Hafen nahe deinem Hotel: Viele Touren bieten Abholung.'

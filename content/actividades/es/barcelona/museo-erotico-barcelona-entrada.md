@@ -74,7 +74,7 @@ galeria:
   alt: "Museo Erótico de Barcelona (7)"
 - src: "/images/actividades/barcelona/rambla/rambla-pexels-35727858.webp"
   alt: "La Rambla con sus árboles"
-publicada: true
+publicada: false
 destacada: false
 fecha: '2026-12-10'
 fecha_actualizacion: '2026-12-10'

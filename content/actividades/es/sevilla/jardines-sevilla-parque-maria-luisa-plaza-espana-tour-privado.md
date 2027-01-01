@@ -68,7 +68,7 @@ keywords:
 - jardines de murillo sevilla
 imagen: /images/actividades/sevilla/plaza-espana/plaza-espana-sevilla-pabellon-central-torres-hero.webp
 imagenAlt: Plaza de España de Sevilla con sus dos torres y el canal
-publicada: true
+publicada: false
 indexar: false
 destacada: false
 fecha: '2026-10-24'

@@ -98,7 +98,7 @@ numeroOpiniones: 166
 atraccionesRelacionadas:
 - soller-tramuntana
 - tramuntana
-publicada: true
+publicada: false
 indexar: false
 destacada: false
 fecha: '2026-10-23'

@@ -78,7 +78,8 @@ ratingProveedor: 4.8
 numeroOpiniones: 315
 atraccionesRelacionadas:
 - centro-historico
-publicada: true
+publicada: false
+reemplazadaPor: valencia-tour-privado-2-horas-centro-historico
 indexar: false
 destacada: false
 fecha: '2026-10-31'

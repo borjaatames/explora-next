@@ -79,7 +79,8 @@ galeria:
   alt: Costa sur de Lanzarote junto a las playas de Papagayo
 - src: /images/actividades/lanzarote/zonas/papagayo-acantilado.webp
   alt: Acantilado y playa de Papagayo, en Los Ajaches
-publicada: true
+publicada: false
+reemplazadaPor: moto-de-agua-puerto-del-carmen-lanzarote
 destacada: false
 fecha: '2026-11-23'
 ---

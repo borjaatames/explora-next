@@ -70,7 +70,7 @@ opciones:
 | Destination from Seville | Group (per person) | Private, 2 people | Private, 4 people | Private, 6 people |
 | --- | --- | --- | --- | --- |
 | Córdoba | [€109 by coach](/en/cities/sevilla/activities/cordoba-full-day-essential-mezquita-tour-from-seville) | [€216](/en/cities/sevilla/activities/cordoba-by-train-private-day-trip-from-seville) (€432 total) | €167 (€668) | €147 (€882) |
-| Córdoba by private car | — | [€379](/en/cities/sevilla/activities/cordoba-private-day-trip-from-seville) (€758) | — | €160 (€960) |
+| Córdoba by private car | — | [€390](/en/cities/sevilla/activities/cordoba-private-day-trip-from-seville-mosque-jewish-quarter-guide) (€780) | €240 (€960) | €170 (€1,020) |
 | Ronda (and white villages) | [€47](/en/cities/sevilla/activities/pueblos-blancos-ronda-day-trip-from-seville) | [€250](/en/cities/sevilla/activities/ronda-private-day-trip-from-seville-with-or-without-guide) no guide (€500) | €180 (€720) | €125 (€750) |
 | White villages and Ronda, private | — | [€389](/en/cities/sevilla/activities/white-villages-ronda-private-day-trip-from-seville) (€778) | — | €160 (€960) |
 | Cádiz and Jerez | [€95](/en/cities/sevilla/activities/cadiz-jerez-de-la-frontera-day-trip-from-seville) | [€435](/en/cities/sevilla/activities/cadiz-jerez-private-day-trip-from-seville-winery) (€870) | €290 (€1,160) | €230 (€1,380) |
@@ -117,6 +117,6 @@ The closest case is **Córdoba by train for 6**: €37 more per head for a priva
 2. **Assuming private means guided.** Check the "includes" line on each page: some are transport only.
 3. **Booking private as a solo traveller.** You pay the price for two.
 4. **Forgetting the language minimum on group tours.** If fewer than 4 people book your language, the operator offers another language, another date or a refund.
-5. **Going to Córdoba by private car as a couple.** It's €379 each; the train version is €216.
+5. **Going to Córdoba by private car as a couple.** It's €390 each; the train version is €216.
 
 Still choosing where to go? [Day trips from Seville](/en/guides/sevilla/day-trips-from-seville) compares destinations, journey times and how to get there independently. All private trips are on [private tours from Seville](/en/cities/sevilla/private-tours).

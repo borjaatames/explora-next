@@ -31,7 +31,6 @@ actividades:
 - morro-jable-lancha-rapida-para-ver-delfines-y-ballenas
 - morro-jable-avistamiento-de-delfines-y-ballenas-en-barco-con-esnorquel
 - fuerteventura-catamaran-con-avistamiento-de-delfines-e-isla-de-lobos
-- fuerteventura-catamaran-a-vela-y-delfines
 faq:
 - pregunta: Welche Delfine sieht man auf Fuerteventura?
   respuesta: Vor allem Große Tümmler und Atlantische Fleckendelfine. Manchmal Grindwale und gelegentlich Furchenwale wie den Brydewal.

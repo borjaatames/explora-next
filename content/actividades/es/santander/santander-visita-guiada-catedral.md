@@ -77,7 +77,7 @@ galeria:
   alt: "Catedral de Santander (7)"
 - src: "https://imgcdn.bokun.tools/748f71cc-77bd-456c-b31f-c3c4bf92a1de.jpeg"
   alt: "Catedral de Santander (8)"
-publicada: true
+publicada: false
 destacada: false
 fecha: '2026-12-12'
 fecha_actualizacion: '2026-12-12'

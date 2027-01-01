@@ -100,7 +100,8 @@ galeria:
   alt: 'Callejuela encalada de la Judería'
 - src: https://imgcdn.bokun.tools/86559899-2561-4ab5-8c42-e4afbf08d611.jpeg
   alt: 'Torre campanario de la Mezquita-Catedral entre palmeras'
-publicada: true
+publicada: false
+reemplazadaPor: cordoba-excursion-privada-desde-sevilla-mezquita-juderia-guia
 destacada: false
 fecha: '2026-10-10'
 fecha_actualizacion: '2026-10-10'

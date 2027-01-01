@@ -100,7 +100,8 @@ atraccionesRelacionadas:
 - vedra-atardecer
 ratingProveedor: 4.1
 numeroOpiniones: 1335
-publicada: true
+publicada: false
+reemplazadaPor: formentera-catamara-paragens-banho-ferry-regresso
 destacada: false
 fecha: '2026-10-07'
 fecha_actualizacion: '2026-10-31'

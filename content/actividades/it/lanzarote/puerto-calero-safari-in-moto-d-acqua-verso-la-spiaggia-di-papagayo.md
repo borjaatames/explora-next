@@ -79,7 +79,8 @@ galeria:
   alt: La costa sud di Lanzarote vicino alle spiagge di Papagayo
 - src: /images/actividades/lanzarote/zonas/papagayo-acantilado.webp
   alt: Scogliera e spiaggia a Papagayo, nel parco di Los Ajaches
-publicada: true
+publicada: false
+reemplazadaPor: puerto-del-carmen-tour-moto-acqua-costa-lanzarote
 destacada: false
 fecha: '2026-11-22'
 ---

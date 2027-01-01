@@ -41,7 +41,7 @@ faq:
     respuesta: "From the revolving hatches (tornos) of enclosed convents such as San Leandro, famous for its yemas, and at the convent sweets fair held in the Real Alcázar around the Immaculate Conception holiday (5 to 8 December in 2023, with 20 convents). The 2026 dates haven't been announced yet."
 actividades:
   - tuk-tuk-privado-sevilla
-  - sevilla-misteriosa-tour-privado-atardecer
+  - juderia-santa-cruz-sevilla-tour-privado
   - casa-de-la-memoria-flamenco-show-intimo-sevilla
   - tapas-triana-tour-privado-tabernas-tradicionales
   - real-alcazar-sevilla-visita-privada-guia-oficial
@@ -93,9 +93,9 @@ To see the lights without battling crowds or walking miles, the **private electr
 5. **20:00, Las Setas or La Magdalena** for the Christmas market.
 6. **21:00, flamenco or tapas in Triana.**
 
-If you like the city after dark, the private **sunset legends tour** fits neatly before the light show: an hour and a half through the old town, €125 for a group of up to four.
+If you enjoy a good legend, the private **Jewish Quarter and Santa Cruz tour** fits neatly before the light show: an hour and a half through the old town, €145 for a group of up to four.
 
-[actividad: sevilla-misteriosa-tour-privado-atardecer]
+[actividad: juderia-santa-cruz-sevilla-tour-privado]
 
 ## Zambombas and flamenco
 

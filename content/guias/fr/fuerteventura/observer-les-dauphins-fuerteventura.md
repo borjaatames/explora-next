@@ -31,7 +31,6 @@ actividades:
 - morro-jable-lancha-rapida-para-ver-delfines-y-ballenas
 - morro-jable-avistamiento-de-delfines-y-ballenas-en-barco-con-esnorquel
 - fuerteventura-catamaran-con-avistamiento-de-delfines-e-isla-de-lobos
-- fuerteventura-catamaran-a-vela-y-delfines
 faq:
 - pregunta: Quels dauphins voit-on à Fuerteventura ?
   respuesta: Surtout des grands dauphins et des dauphins tachetés de l'Atlantique. Parfois des globicéphales et, plus rarement, des rorquals comme le rorqual de Bryde.

@@ -42,7 +42,7 @@ faq:
     respuesta: "Nas rodas dos conventos de clausura, como San Leandro, famoso pelas suas gemas, e na exposição e venda de doces conventuais que se realiza no Real Alcázar por volta do feriado da Imaculada Conceição (em 2023, de 5 a 8 de dezembro, com 20 conventos). As datas de 2026 ainda não foram publicadas."
 actividades:
   - tuk-tuk-privado-sevilla
-  - sevilla-misteriosa-tour-privado-atardecer
+  - juderia-santa-cruz-sevilla-tour-privado
   - casa-de-la-memoria-flamenco-show-intimo-sevilla
   - tapas-triana-tour-privado-tabernas-tradicionales
   - real-alcazar-sevilla-visita-privada-guia-oficial
@@ -94,9 +94,9 @@ Para o ver sem confusão e sem caminhar, o **tuk-tuk privado elétrico** percorr
 5. **20h00, Setas ou a Magdalena**, para o mercado de Natal.
 6. **21h00, flamenco ou tapas em Triana.**
 
-Se gosta da cidade à noite, o tour privado de **lendas ao entardecer** encaixa mesmo antes do mapping: hora e meia pelo centro histórico, 125 € por grupo de até quatro pessoas.
+Se gosta de lendas, o tour privado pela **judiaria e Santa Cruz** encaixa bem antes do mapping: hora e meia pelo centro histórico, 145 € por grupo de até quatro pessoas.
 
-[actividad: sevilla-misteriosa-tour-privado-atardecer]
+[actividad: juderia-santa-cruz-sevilla-tour-privado]
 
 ## Zambombas e flamenco
 

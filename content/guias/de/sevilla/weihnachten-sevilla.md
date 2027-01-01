@@ -41,7 +41,7 @@ faq:
     respuesta: "An den Drehfenstern (Tornos) der Klausurklöster, etwa San Leandro, berühmt für seine Yemas, und auf dem Verkauf von Klostergebäck im Real Alcázar rund um den Feiertag Mariä Empfängnis (2023 vom 5. bis 8. Dezember, mit 20 Klöstern). Die Termine für 2026 sind noch nicht bekannt."
 actividades:
   - tuk-tuk-privado-sevilla
-  - sevilla-misteriosa-tour-privado-atardecer
+  - juderia-santa-cruz-sevilla-tour-privado
   - casa-de-la-memoria-flamenco-show-intimo-sevilla
   - tapas-triana-tour-privado-tabernas-tradicionales
   - real-alcazar-sevilla-visita-privada-guia-oficial
@@ -93,9 +93,9 @@ Um die Lichter ohne Gedränge und lange Wege zu sehen: Das **private Elektro-Tuk
 5. **20:00 Uhr, Setas oder Magdalena** für den Weihnachtsmarkt.
 6. **21:00 Uhr, Flamenco oder Tapas in Triana.**
 
-Wer die Stadt im Dunkeln mag: Die private **Legenden-Tour zum Sonnenuntergang** passt genau vor die Lichtshow, anderthalb Stunden durch die Altstadt, 125 € für bis zu vier Personen.
+Wer Legenden mag: Die private **Tour durch das jüdische Viertel und Santa Cruz** passt gut vor die Lichtshow, anderthalb Stunden durch die Altstadt, 145 € für bis zu vier Personen.
 
-[actividad: sevilla-misteriosa-tour-privado-atardecer]
+[actividad: juderia-santa-cruz-sevilla-tour-privado]
 
 ## Zambombas und Flamenco
 

@@ -78,7 +78,7 @@ Siviglia non è una città da vedere ma da **vivere**: la luce sulla Giralda, gl
 
 **14:00 — Pranzo.** Non nei dehors di Plaza Virgen de los Reyes né in Mateos Gago: cinque minuti fino all'Arenal o attraversa il fiume fino a calle Pureza a Triana.
 
-**16:00 — Santa Cruz.** L'antica judería è il quartiere più turistico, non il più autentico, ma Plaza de Doña Elvira, i vicoli bianchi e l'**Hospital de los Venerables** (10 €, con il Centro Velázquez) valgono il pomeriggio. Se vuoi capire la storia ebraica del quartiere, c'è un [tour privato della judería](/en/cities/sevilla/activities/seville-jewish-quarter-santa-cruz-private-tour) di 1 h 30 a 125 € fino a 4 persone.
+**16:00 — Santa Cruz.** L'antica judería è il quartiere più turistico, non il più autentico, ma Plaza de Doña Elvira, i vicoli bianchi e l'**Hospital de los Venerables** (10 €, con il Centro Velázquez) valgono il pomeriggio. Se vuoi capire la storia ebraica del quartiere, c'è un [tour privato della judería](/en/cities/sevilla/activities/seville-jewish-quarter-santa-cruz-private-tour) di 1 h 30 a 145 € fino a 4 persone.
 
 **19:30 — Plaza de España al tramonto.** La cartolina di Siviglia, ma mai a mezzogiorno: senza ombra e con il sole a picco. Con la luce dorata sulle panchine delle province e le barche sul canale; dopo, il Parque de María Luisa.
 
@@ -110,7 +110,7 @@ Si pranza dalle 14:00 alle 16:00 e si cena dalle 21:00 alle 23:30; in estate, i 
 
 - **La Giralda a mezzogiorno:** 30-45 minuti di coda.
 - **Il flamenco con cena a Santa Cruz:** spettacolo debole e cena peggiore. Flamenco serio: [Casa de la Memoria](/it/cities/sevilla/activities/siviglia-casa-de-la-memoria-spettacolo-flamenco-intimo) o un teatro di Triana; [quale tablao scegliere](/it/guides/sevilla/flamenco-siviglia-quale-tablao-scegliere).
-- **I tour delle «leggende» in gruppi enormi con l'altoparlante:** se il tema ti attira, meglio in piccolo gruppo o in privato, come [Siviglia misteriosa al tramonto](/en/cities/sevilla/activities/mysterious-seville-private-tour-sunset).
+- **I tour delle «leggende» in gruppi enormi con l'altoparlante:** se il tema ti attira, meglio in piccolo gruppo o in privato, come il [tour del quartiere ebraico e Santa Cruz](/en/cities/sevilla/activities/seville-jewish-quarter-santa-cruz-private-tour).
 - **La paella:** è valenciana.
 
 ## Errori tipici

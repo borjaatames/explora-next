@@ -47,7 +47,6 @@ actividades:
   - cuevas-del-drach-concierto-barca-desde-palma
   - valldemossa-soller-port-soller-autobus-tranvia
   - palma-tour-gastronomico-casco-antiguo
-  - cartuja-valldemossa-entrada-audioguia
 ---
 
 Palma ist einer der bequemsten Kreuzfahrthäfen im Mittelmeer: Der Hafen liegt mitten in der Bucht, die Kathedrale siehst du schon vom Deck aus, und in 20-30 Minuten bist du ohne Schiffsausflug in der Altstadt. Hier erfährst du, wo dein Schiff anlegt, wie du ins Zentrum kommst und was in deine Liegezeit passt.

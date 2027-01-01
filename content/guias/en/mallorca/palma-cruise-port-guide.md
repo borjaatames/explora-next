@@ -47,7 +47,6 @@ actividades:
   - cuevas-del-drach-concierto-barca-desde-palma
   - valldemossa-soller-port-soller-autobus-tranvia
   - palma-tour-gastronomico-casco-antiguo
-  - cartuja-valldemossa-entrada-audioguia
 ---
 
 Palma is one of the easiest cruise calls in the Mediterranean: the port sits inside the bay, you can see the cathedral from the deck and you can be in the old town within 20-30 minutes without a ship's tour. This guide covers where your ship docks, how to get into town and what fits into the time you have.

@@ -36,7 +36,7 @@ faq:
   - pregunta: "¿Se puede ir de Ibiza a Formentera desde cualquier zona?"
     respuesta: "Los ferris salen del puerto de Ibiza ciudad y tardan entre 30 y 60 minutos. Desde Sant Antoni y Santa Eulària también hay barcos en temporada."
 actividades:
-  - crucero-es-vedra-sant-antoni
+  - excursion-barco-formentera-todo-incluido-3-paradas
   - ferry-ida-vuelta-ibiza-formentera
   - kayak-cuevas-cala-codolar-esnorquel
 ---

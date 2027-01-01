@@ -30,7 +30,6 @@ actividades:
   - barco-soller-sa-calobra
   - mallorca-vuelta-isla-tren-soller-tranvia-barco
   - tren-soller-tranvia-medio-dia-desde-el-norte
-  - cartuja-valldemossa-entrada-audioguia
 ---
 
 **La Serra de Tramuntana è la Maiorca che il turista da spiaggia non vede**, e per molti la migliore. Una catena montuosa **Patrimonio dell'Umanità** per il suo paesaggio culturale di terrazzamenti, muretti a secco e ulivi secolari, punteggiata di paesi di pietra a picco sul mare e strade da capogiro. Questa guida la ordina perché tu possa goderla in auto o con il mitico treno di Sóller, senza perdere l'essenziale.

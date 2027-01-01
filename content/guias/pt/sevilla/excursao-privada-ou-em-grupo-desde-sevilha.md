@@ -70,7 +70,7 @@ opciones:
 | Destino a partir de Sevilha | Em grupo (por pessoa) | Privado, 2 pessoas | Privado, 4 pessoas | Privado, 6 pessoas |
 | --- | --- | --- | --- | --- |
 | Córdova | [109 € de autocarro](/en/cities/sevilla/activities/cordoba-full-day-essential-mezquita-tour-from-seville) | [216 €](/en/cities/sevilla/activities/cordoba-by-train-private-day-trip-from-seville) (432 € total) | 167 € (668 €) | 147 € (882 €) |
-| Córdova de carro privado | — | [379 €](/en/cities/sevilla/activities/cordoba-private-day-trip-from-seville) (758 €) | — | 160 € (960 €) |
+| Córdova de carro privado | — | [390 €](/en/cities/sevilla/activities/cordoba-private-day-trip-from-seville-mosque-jewish-quarter-guide) (780 €) | 240 € (960 €) | 170 € (1.020 €) |
 | Ronda (e aldeias brancas) | [47 €](/en/cities/sevilla/activities/pueblos-blancos-ronda-day-trip-from-seville) | [250 €](/en/cities/sevilla/activities/ronda-private-day-trip-from-seville-with-or-without-guide) sem guia (500 €) | 180 € (720 €) | 125 € (750 €) |
 | Aldeias brancas e Ronda em privado | — | [389 €](/en/cities/sevilla/activities/white-villages-ronda-private-day-trip-from-seville) (778 €) | — | 160 € (960 €) |
 | Cádis e Jerez | [95 €](/en/cities/sevilla/activities/cadiz-jerez-de-la-frontera-day-trip-from-seville) | [435 €](/en/cities/sevilla/activities/cadiz-jerez-private-day-trip-from-seville-winery) (870 €) | 290 € (1.160 €) | 230 € (1.380 €) |
@@ -117,6 +117,6 @@ O caso que mais se aproxima é **Córdova de comboio com 6 pessoas**: mais 37 �
 2. **Dar como certo que o privado tem guia.** Veja a linha «inclui» de cada ficha: há versões só com transporte.
 3. **Reservar privado viajando sozinho.** Paga o preço de dois.
 4. **Esquecer o mínimo de idioma dos tours em grupo.** Se não se chegar a 4 pessoas, o operador oferece outra língua, outra data ou o reembolso.
-5. **Ir a Córdova de carro privado sendo 2.** Por pessoa fica em 379 €; a versão de comboio custa 216 €.
+5. **Ir a Córdova de carro privado sendo 2.** Por pessoa fica em 390 €; a versão de comboio custa 216 €.
 
 Se ainda não sabe para onde ir, em [excursões a partir de Sevilha](/pt/guides/sevilla/excursoes-a-partir-de-sevilha) comparamos destinos, tempos e como chegar por conta própria. Todas as atividades estão em [o que fazer em Sevilha](/pt/cities/sevilla/activities).

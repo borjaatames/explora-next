@@ -78,7 +78,7 @@ Sevilla no es una ciudad para verla sino para **vivirla**: la luz sobre la Giral
 
 **14:00 — Comer.** No en las terrazas de la Plaza Virgen de los Reyes ni en Mateos Gago: cinco minutos hasta el Arenal o cruza a la calle Pureza en Triana.
 
-**16:00 — Santa Cruz.** La antigua judería es el barrio más turístico, no el más auténtico, pero la Plaza de Doña Elvira, las callejas blancas y el **Hospital de los Venerables** (10 €, con el Centro Velázquez) merecen la tarde. Si quieres entender la historia judía del barrio, hay un [tour privado de la judería](/ciudades/sevilla/actividades/juderia-santa-cruz-sevilla-tour-privado) de 1 h 30 por 125 € para hasta 4 personas.
+**16:00 — Santa Cruz.** La antigua judería es el barrio más turístico, no el más auténtico, pero la Plaza de Doña Elvira, las callejas blancas y el **Hospital de los Venerables** (10 €, con el Centro Velázquez) merecen la tarde. Si quieres entender la historia judía del barrio, hay un [tour privado de la judería](/ciudades/sevilla/actividades/juderia-santa-cruz-sevilla-tour-privado) de 1 h 30 por 145 € para hasta 4 personas.
 
 **19:30 — Plaza de España al atardecer.** La postal de Sevilla, pero nunca a mediodía: sin sombra y con el sol de pleno. Con luz dorada sobre los bancos de las provincias y las barcas del canal; después, el Parque de María Luisa.
 
@@ -110,7 +110,7 @@ Se come de 14:00 a 16:00 y se cena de 21:00 a 23:30; en verano, los sitios auté
 
 - **La Giralda a mediodía:** 30-45 minutos de cola.
 - **El flamenco con cena en Santa Cruz:** show flojo y cena peor. Flamenco serio: [Casa de la Memoria](/ciudades/sevilla/actividades/casa-de-la-memoria-flamenco-show-intimo-sevilla) o un teatro de Triana; [qué tablao elegir](/guias/sevilla/flamenco-sevilla-que-tablao-elegir).
-- **Los tours de «leyendas» en grupos enormes con altavoz:** si te atrae el tema, mejor en grupo pequeño o en privado, como [Sevilla misteriosa al atardecer](/ciudades/sevilla/actividades/sevilla-misteriosa-tour-privado-atardecer).
+- **Los tours de «leyendas» en grupos enormes con altavoz:** si te atrae el tema, mejor en grupo pequeño o en privado, como el [tour de la judería y Santa Cruz](/ciudades/sevilla/actividades/juderia-santa-cruz-sevilla-tour-privado).
 - **La paella:** es valenciana.
 
 ## Errores típicos

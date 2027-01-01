@@ -31,9 +31,9 @@ const matter = require("gray-matter");
  */
 function obtenerActividadesDespublicadas() {
   const raiz = path.join(process.cwd(), "content", "actividades");
-  const resultado = { es: [], en: [] };
+  const resultado = { es: [], en: [], de: [], fr: [], it: [], pt: [] };
 
-  for (const idioma of ["es", "en"]) {
+  for (const idioma of Object.keys(resultado)) {
     const dirIdioma = path.join(raiz, idioma);
     if (!fs.existsSync(dirIdioma)) continue;
 
@@ -387,6 +387,26 @@ const nextConfig = {
         destination: destino,
         permanent: true,
       });
+    }
+
+    // Alemán, francés, italiano y portugués (1 ene 2027): mismo criterio. Hasta
+    // ahora estas URLs daban 404 al despublicar la ficha.
+    for (const idioma of ["de", "fr", "it", "pt"]) {
+      for (const { ciudad, slug, reemplazadaPor } of despublicadas[idioma]) {
+        const base = `/${idioma}/cities`;
+        const destino = reemplazadaPor
+          ? `${base}/${ciudad}/activities/${reemplazadaPor}`
+          : tieneActividadesPublicadas(idioma, ciudad)
+          ? `${base}/${ciudad}/activities`
+          : ciudadPublicada(idioma, ciudad)
+          ? `${base}/${ciudad}`
+          : base;
+        redirects.push({
+          source: `${base}/${ciudad}/activities/${slug}`,
+          destination: destino,
+          permanent: true,
+        });
+      }
     }
 
     // ── 3.5. URL histórica con typo indexada por Google (Search Console,

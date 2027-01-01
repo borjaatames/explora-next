@@ -70,7 +70,7 @@ opciones:
 | Destinazione da Siviglia | In gruppo (a persona) | Privato, 2 persone | Privato, 4 persone | Privato, 6 persone |
 | --- | --- | --- | --- | --- |
 | Cordova | [109 € in pullman](/en/cities/sevilla/activities/cordoba-full-day-essential-mezquita-tour-from-seville) | [216 €](/en/cities/sevilla/activities/cordoba-by-train-private-day-trip-from-seville) (432 € totale) | 167 € (668 €) | 147 € (882 €) |
-| Cordova in auto privata | — | [379 €](/en/cities/sevilla/activities/cordoba-private-day-trip-from-seville) (758 €) | — | 160 € (960 €) |
+| Cordova in auto privata | — | [390 €](/en/cities/sevilla/activities/cordoba-private-day-trip-from-seville-mosque-jewish-quarter-guide) (780 €) | 240 € (960 €) | 170 € (1.020 €) |
 | Ronda (e pueblos blancos) | [47 €](/en/cities/sevilla/activities/pueblos-blancos-ronda-day-trip-from-seville) | [250 €](/en/cities/sevilla/activities/ronda-private-day-trip-from-seville-with-or-without-guide) senza guida (500 €) | 180 € (720 €) | 125 € (750 €) |
 | Pueblos blancos e Ronda in privato | — | [389 €](/en/cities/sevilla/activities/white-villages-ronda-private-day-trip-from-seville) (778 €) | — | 160 € (960 €) |
 | Cadice e Jerez | [95 €](/en/cities/sevilla/activities/cadiz-jerez-de-la-frontera-day-trip-from-seville) | [435 €](/en/cities/sevilla/activities/cadiz-jerez-private-day-trip-from-seville-winery) (870 €) | 290 € (1.160 €) | 230 € (1.380 €) |
@@ -117,6 +117,6 @@ Il caso più vicino è **Cordova in treno con 6 persone**: 37 € in più a test
 2. **Dare per scontato che il privato includa la guida.** Guarda la voce «include» di ogni scheda: ci sono versioni con solo il trasporto.
 3. **Prenotare un privato viaggiando da soli.** Paghi il prezzo di due.
 4. **Dimenticare il minimo per lingua dei tour di gruppo.** Se non si arriva a 4 persone, l'operatore propone un'altra lingua, un'altra data o il rimborso.
-5. **Andare a Cordova in auto privata in 2.** A persona costa 379 €; la versione in treno costa 216 €.
+5. **Andare a Cordova in auto privata in 2.** A persona costa 390 €; la versione in treno costa 216 €.
 
 Se non sai ancora dove andare, in [escursioni da Siviglia](/it/guides/sevilla/escursioni-da-siviglia) confrontiamo destinazioni, tempi e come arrivarci per conto tuo. Tutte le private sono in [escursioni private da Siviglia](/it/cities/sevilla/private-tours).

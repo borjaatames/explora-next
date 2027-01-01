@@ -72,7 +72,8 @@ galeria:
   alt: Palmeras canarias en las laderas de Masca
 - src: /images/actividades/_shared/buggy/buggies-lejos-dunas-atardecer.webp
   alt: Buggies a lo lejos entre dunas al anochecer
-publicada: true
+publicada: false
+reemplazadaPor: tenerife-excursion-guiada-en-buggy-por-el-parque-nacional-del-teide
 destacada: false
 fecha: '2026-11-23'
 ---

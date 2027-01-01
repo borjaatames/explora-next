@@ -76,7 +76,8 @@ ratingProveedor: 4.6
 numeroOpiniones: 343
 atraccionesRelacionadas:
 - casco-viejo
-publicada: true
+publicada: false
+reemplazadaPor: bilbao-visite-privee-sur-mesure-guide-local
 indexar: false
 destacada: false
 fecha: '2026-10-31'

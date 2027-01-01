@@ -36,7 +36,7 @@ faq:
   - pregunta: "Kommt man von jeder Gegend nach Formentera?"
     respuesta: "Die Fähren starten im Hafen von Ibiza-Stadt und brauchen 30 bis 60 Minuten. In der Saison fahren auch Boote ab Sant Antoni und Santa Eulària."
 actividades:
-  - crucero-es-vedra-sant-antoni
+  - excursion-barco-formentera-todo-incluido-3-paradas
   - ferry-ida-vuelta-ibiza-formentera
   - kayak-cuevas-cala-codolar-esnorquel
 ---

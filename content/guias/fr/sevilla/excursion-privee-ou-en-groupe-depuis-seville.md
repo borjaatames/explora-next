@@ -70,7 +70,7 @@ opciones:
 | Destination depuis Séville | En groupe (par personne) | Privé, 2 personnes | Privé, 4 personnes | Privé, 6 personnes |
 | --- | --- | --- | --- | --- |
 | Cordoue | [109 € en autocar](/en/cities/sevilla/activities/cordoba-full-day-essential-mezquita-tour-from-seville) | [216 €](/en/cities/sevilla/activities/cordoba-by-train-private-day-trip-from-seville) (432 € au total) | 167 € (668 €) | 147 € (882 €) |
-| Cordoue en voiture privée | — | [379 €](/en/cities/sevilla/activities/cordoba-private-day-trip-from-seville) (758 €) | — | 160 € (960 €) |
+| Cordoue en voiture privée | — | [390 €](/en/cities/sevilla/activities/cordoba-private-day-trip-from-seville-mosque-jewish-quarter-guide) (780 €) | 240 € (960 €) | 170 € (1 020 €) |
 | Ronda (et villages blancs) | [47 €](/en/cities/sevilla/activities/pueblos-blancos-ronda-day-trip-from-seville) | [250 €](/en/cities/sevilla/activities/ronda-private-day-trip-from-seville-with-or-without-guide) sans guide (500 €) | 180 € (720 €) | 125 € (750 €) |
 | Villages blancs et Ronda en privé | — | [389 €](/en/cities/sevilla/activities/white-villages-ronda-private-day-trip-from-seville) (778 €) | — | 160 € (960 €) |
 | Cadix et Jerez | [95 €](/en/cities/sevilla/activities/cadiz-jerez-de-la-frontera-day-trip-from-seville) | [435 €](/en/cities/sevilla/activities/cadiz-jerez-private-day-trip-from-seville-winery) (870 €) | 290 € (1 160 €) | 230 € (1 380 €) |
@@ -117,6 +117,6 @@ Le cas le plus proche est **Cordoue en train à 6 personnes** : 37 € de plus p
 2. **Tenir pour acquis que le privé inclut un guide.** Regardez la ligne « inclus » de chaque fiche : certaines versions ne comprennent que le transport.
 3. **Réserver un privé en voyageant seul.** Vous payez le prix de deux.
 4. **Oublier le minimum par langue des visites en groupe.** Si le seuil de 4 personnes n'est pas atteint, l'opérateur propose une autre langue, une autre date ou le remboursement.
-5. **Aller à Cordoue en voiture privée à deux.** Cela revient à 379 € par personne ; la version en train coûte 216 €.
+5. **Aller à Cordoue en voiture privée à deux.** Cela revient à 390 € par personne ; la version en train coûte 216 €.
 
 Si vous ne savez pas encore où aller, dans [excursions depuis Séville](/fr/guides/sevilla/excursions-depuis-seville) nous comparons les destinations, les durées et comment y aller en autonomie. Toutes les excursions privées sont dans [excursions privées depuis Séville](/fr/cities/sevilla/private-tours).

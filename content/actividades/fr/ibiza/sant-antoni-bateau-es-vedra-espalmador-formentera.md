@@ -104,7 +104,8 @@ atraccionesRelacionadas:
 - vedra-atardecer
 ratingProveedor: 4.1
 numeroOpiniones: 1335
-publicada: true
+publicada: false
+reemplazadaPor: excursion-bateau-formentera-tout-compris-3-arrets
 destacada: false
 fecha: '2026-11-05'
 fecha_actualizacion: '2026-11-05'

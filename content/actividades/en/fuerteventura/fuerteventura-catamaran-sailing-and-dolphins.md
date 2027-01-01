@@ -64,7 +64,8 @@ galeria:
   alt: Aerial view of Sotavento beach and lagoon
 - src: /images/actividades/fuerteventura/catamaran-morrojable.webp
   alt: Catamaran sailing off the Jandía coast
-publicada: true
+publicada: false
+reemplazadaPor: morro-jable-sailing-dolphins-snorkelling
 destacada: false
 fecha: '2026-11-22'
 ---

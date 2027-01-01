@@ -65,7 +65,8 @@ keywords:
 - seville legends private tour
 imagen: /images/actividades/sevilla/fotos-biblioteca/sevilla-casa-pilatos-04.webp
 imagenAlt: 'Courtyard of the Casa de Pilatos in Seville'
-publicada: true
+publicada: false
+reemplazadaPor: seville-jewish-quarter-santa-cruz-private-tour
 destacada: false
 fecha: '2026-10-29'
 galeria:

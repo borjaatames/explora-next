@@ -78,7 +78,7 @@ Sevilha não é uma cidade para ver, mas para **viver**: a luz sobre a Giralda, 
 
 **14h00 — Almoçar.** Não nas esplanadas da Plaza Virgen de los Reyes nem em Mateos Gago: cinco minutos até ao Arenal ou atravesse até à calle Pureza em Triana.
 
-**16h00 — Santa Cruz.** A antiga judiaria é o bairro mais turístico, não o mais autêntico, mas a Plaza de Doña Elvira, as vielas brancas e o **Hospital de los Venerables** (10 €, com o Centro Velázquez) merecem a tarde. Se quiser perceber a história judaica do bairro, há um [tour privado da judiaria](/en/cities/sevilla/activities/seville-jewish-quarter-santa-cruz-private-tour) de 1h30 por 125 € para até 4 pessoas.
+**16h00 — Santa Cruz.** A antiga judiaria é o bairro mais turístico, não o mais autêntico, mas a Plaza de Doña Elvira, as vielas brancas e o **Hospital de los Venerables** (10 €, com o Centro Velázquez) merecem a tarde. Se quiser perceber a história judaica do bairro, há um [tour privado da judiaria](/en/cities/sevilla/activities/seville-jewish-quarter-santa-cruz-private-tour) de 1h30 por 145 € para até 4 pessoas.
 
 **19h30 — Plaza de España ao pôr do sol.** O postal de Sevilha, mas nunca ao meio-dia: sem sombra e com o sol a pique. Com luz dourada sobre os bancos das províncias e os barcos do canal; depois, o Parque de María Luisa.
 
@@ -110,7 +110,7 @@ Almoça-se das 14h00 às 16h00 e janta-se das 21h00 às 23h30; no verão, os sí
 
 - **A Giralda ao meio-dia:** 30-45 minutos de fila.
 - **O flamenco com jantar em Santa Cruz:** espetáculo fraco e jantar pior. Flamenco a sério: [Casa de la Memoria](/pt/cities/sevilla/activities/casa-de-la-memoria-espetaculo-flamenco-intimo-sevilha) ou um teatro de Triana; [que tablao escolher](/pt/guides/sevilla/flamenco-em-sevilha-que-tablao-escolher).
-- **Os tours de «lendas» em grupos enormes com altifalante:** se o tema o atrai, melhor em grupo pequeno ou em privado, como [Sevilha misteriosa ao entardecer](/en/cities/sevilla/activities/mysterious-seville-private-tour-sunset).
+- **Os tours de «lendas» em grupos enormes com altifalante:** se o tema o atrai, melhor em grupo pequeno ou em privado, como o [tour da judiaria e Santa Cruz](/en/cities/sevilla/activities/seville-jewish-quarter-santa-cruz-private-tour).
 - **A paella:** é valenciana.
 
 ## Erros típicos

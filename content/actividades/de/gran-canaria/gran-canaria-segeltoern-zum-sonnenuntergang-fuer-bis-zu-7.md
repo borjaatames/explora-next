@@ -76,7 +76,7 @@ galeria:
   alt: Blaues Meer vor einer felsigen Küste, auf Wasserhöhe
 - src: /images/actividades/gran-canaria/mar/puerto-rico-atardecer.webp
   alt: Sonnenuntergang in Puerto Rico de Gran Canaria
-publicada: true
+publicada: false
 destacada: false
 fecha: '2026-11-22'
 ---

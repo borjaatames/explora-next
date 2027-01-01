@@ -31,7 +31,6 @@ actividades:
 - morro-jable-lancha-rapida-para-ver-delfines-y-ballenas
 - morro-jable-avistamiento-de-delfines-y-ballenas-en-barco-con-esnorquel
 - fuerteventura-catamaran-con-avistamiento-de-delfines-e-isla-de-lobos
-- fuerteventura-catamaran-a-vela-y-delfines
 faq:
 - pregunta: Que golfinhos se vêem em Fuerteventura?
   respuesta: Sobretudo golfinhos-roazes e golfinhos-pintados-do-atlântico. Às vezes aparecem baleias-piloto e, ocasionalmente, baleias como a baleia-de-bryde.

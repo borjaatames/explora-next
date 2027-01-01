@@ -83,7 +83,8 @@ ratingProveedor: 4.7
 numeroOpiniones: 32
 atraccionesRelacionadas:
 - calas-barco
-publicada: true
+publicada: false
+reemplazadaPor: ibiza-barco-praias-grutas-sant-antoni
 indexar: false
 destacada: false
 fecha: '2026-10-31'

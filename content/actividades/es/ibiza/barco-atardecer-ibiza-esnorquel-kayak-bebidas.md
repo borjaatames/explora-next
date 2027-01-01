@@ -78,7 +78,8 @@ ratingProveedor: 4.7
 numeroOpiniones: 145
 atraccionesRelacionadas:
 - vedra-atardecer
-publicada: true
+publicada: false
+reemplazadaPor: velero-ibiza-mediodia-atardecer-barra-libre
 indexar: false
 destacada: false
 fecha: '2026-10-31'

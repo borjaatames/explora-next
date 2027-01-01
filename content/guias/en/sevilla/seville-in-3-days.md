@@ -114,7 +114,7 @@ Lunch is 2–4 PM and dinner 9–11:30 PM; in summer, authentic places close bet
 ## What we don't recommend
 
 - **Flamenco with dinner in Santa Cruz:** weak show, worse food. For serious flamenco, Casa de la Memoria or a theatre in Triana; see [which flamenco tablao to choose](/en/guides/sevilla/flamenco-seville-which-tablao-to-choose).
-- **"Legends" tours in huge groups with a loudspeaker:** if the theme appeals, go small-group or private, like [Mysterious Seville at sunset](/en/cities/sevilla/activities/mysterious-seville-private-tour-sunset).
+- **"Legends" tours in huge groups with a loudspeaker:** if the theme appeals, go small-group or private, like the [Jewish Quarter and Santa Cruz tour](/en/cities/sevilla/activities/seville-jewish-quarter-santa-cruz-private-tour).
 - **Paella:** it's Valencian.
 
 **Biggest mistake:** staying in the historic centre. Without Triana you miss half of Seville.

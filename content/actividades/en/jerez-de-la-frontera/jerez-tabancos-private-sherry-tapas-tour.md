@@ -70,7 +70,8 @@ keywords:
 - tapas and sherry jerez with guide
 imagen: /images/actividades/jerez/tabancos/tabanco-la-pandilla.webp
 imagenAlt: Wooden bar and beamed ceiling of Tabanco La Pandilla in Jerez de la Frontera
-publicada: true
+publicada: false
+reemplazadaPor: jerez-traditional-tapas-tour-sherry
 indexar: false
 destacada: false
 fecha: '2026-10-24'

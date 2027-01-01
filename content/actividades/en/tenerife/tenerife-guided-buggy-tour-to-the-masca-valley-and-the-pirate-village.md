@@ -72,7 +72,8 @@ galeria:
   alt: Canary palms on the slopes of Masca
 - src: /images/actividades/_shared/buggy/buggies-lejos-dunas-atardecer.webp
   alt: Buggies in the distance among dunes at dusk
-publicada: true
+publicada: false
+reemplazadaPor: tenerife-guided-buggy-tour-in-teide-national-park
 destacada: false
 fecha: '2026-11-22'
 ---

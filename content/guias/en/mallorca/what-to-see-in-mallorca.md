@@ -38,7 +38,6 @@ actividades:
   - catedral-palma-mallorca-entrada
   - mallorca-vuelta-isla-tren-soller-tranvia-barco
   - cuevas-del-drach-concierto-barca-desde-palma
-  - cartuja-valldemossa-entrada-audioguia
   - barco-soller-sa-calobra
   - tren-soller-tranvia-medio-dia-desde-el-norte
   - cuevas-del-drach-desde-alcudia

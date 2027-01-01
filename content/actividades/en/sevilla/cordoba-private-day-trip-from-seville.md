@@ -100,7 +100,8 @@ galeria:
   alt: 'Whitewashed alley in the Jewish Quarter'
 - src: https://imgcdn.bokun.tools/86559899-2561-4ab5-8c42-e4afbf08d611.jpeg
   alt: 'Bell tower of the Mosque-Cathedral among palm trees'
-publicada: true
+publicada: false
+reemplazadaPor: cordoba-private-day-trip-from-seville-mosque-jewish-quarter-guide
 destacada: false
 fecha: '2026-10-10'
 fecha_actualizacion: '2026-10-10'

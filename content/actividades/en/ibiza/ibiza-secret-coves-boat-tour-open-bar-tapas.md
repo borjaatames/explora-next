@@ -86,7 +86,8 @@ ratingProveedor: 4.8
 numeroOpiniones: 80
 atraccionesRelacionadas:
 - calas-barco
-publicada: true
+publicada: false
+reemplazadaPor: sant-antoni-cala-bassa-cala-conta-caves-boat
 indexar: false
 destacada: false
 fecha: '2026-10-31'

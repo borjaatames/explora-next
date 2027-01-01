@@ -28,14 +28,14 @@ reservasArriba: true
 opciones:
   - ficha: ruta-calas-ibiza-todo-incluido-paddle-esnorquel
     etiqueta: Top rated
-  - ficha: crucero-es-vedra-sant-antoni
+  - ficha: excursion-barco-formentera-todo-incluido-3-paradas
     etiqueta: Full day
   - ficha: kayak-cuevas-cala-codolar-esnorquel
     etiqueta: By kayak
 actividades:
   - kayak-cuevas-cala-codolar-esnorquel
-  - crucero-es-vedra-sant-antoni
-  - barco-atardecer-ibiza-bebidas-bano
+  - excursion-barco-formentera-todo-incluido-3-paradas
+  - barco-atardecer-cala-salada-cala-gracio-sant-antoni
 imagen_portada: "/images/guias/mejores-calas-ibiza.jpg"
 imagen_alt: "Cala Conta and its islet in Ibiza"
 ---
@@ -47,8 +47,8 @@ imagen_alt: "Cala Conta and its islet in Ibiza"
 | Activity | Rating | From |
 | --- | --- | --- |
 | [Sea kayak tour through caves with snorkelling from Cala Codolar](/en/cities/ibiza/activities/ibiza-sea-kayak-caves-snorkel-cala-codolar) | 4.8★ (333) | €50 |
-| [Boat to Es Vedrà, Espalmador and Formentera with meals](/en/cities/ibiza/activities/es-vedra-cruise-sant-antoni) | 4.1★ (1,335) | €155 |
-| [Sunset boat trip with drinks and swim stop](/en/cities/ibiza/activities/ibiza-sunset-boat-trip-drinks-swim) | 4.8★ (110) | €70 |
+| [All-inclusive boat day trip to Formentera](/en/cities/ibiza/activities/formentera-all-inclusive-boat-day-trip-3-stops) | 4.7★ (2,200) | €110 |
+| [Cala Salada and Cala Gració sunset boat trip](/en/cities/ibiza/activities/sant-antoni-cala-salada-gracio-sunset-boat) | 4.7★ (93) | €80 |
 
 A boat solves the parking problem and reaches coves you can't walk to. The island is small: the **south-west** holds the most photogenic coves and the sunsets; the **north** is calmer and wilder; the **south** has the trendy beaches by the salt flats.
 

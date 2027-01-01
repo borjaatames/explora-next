@@ -42,7 +42,7 @@ faq:
     respuesta: "Aux tours (guichets tournants) des couvents cloîtrés, comme San Leandro, célèbre pour ses yemas, et à l'exposition-vente de douceurs des couvents organisée au Real Alcázar autour du pont de l'Immaculée Conception (en 2023, du 5 au 8 décembre, avec 20 couvents). Les dates 2026 ne sont pas encore publiées."
 actividades:
   - tuk-tuk-privado-sevilla
-  - sevilla-misteriosa-tour-privado-atardecer
+  - juderia-santa-cruz-sevilla-tour-privado
   - casa-de-la-memoria-flamenco-show-intimo-sevilla
   - tapas-triana-tour-privado-tabernas-tradicionales
   - real-alcazar-sevilla-visita-privada-guia-oficial
@@ -94,9 +94,9 @@ Pour le voir sans bousculade et sans marcher, le **tuk-tuk électrique privé** 
 5. **20 h, Setas ou la Magdalena**, pour le marché de Noël.
 6. **21 h, flamenco ou tapas à Triana.**
 
-Si vous aimez la ville de nuit, le tour privé **des légendes au crépuscule** se cale juste avant le mapping : une heure et demie dans la vieille ville, 125 € par groupe jusqu'à quatre personnes.
+Si vous aimez les légendes, le tour privé **du quartier juif et de Santa Cruz** se cale bien avant le mapping : une heure et demie dans la vieille ville, 145 € par groupe jusqu'à quatre personnes.
 
-[actividad: sevilla-misteriosa-tour-privado-atardecer]
+[actividad: juderia-santa-cruz-sevilla-tour-privado]
 
 ## Zambombas et flamenco
 

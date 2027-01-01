@@ -28,14 +28,14 @@ reservasArriba: true
 opciones:
   - ficha: ruta-calas-ibiza-todo-incluido-paddle-esnorquel
     etiqueta: Mais bem avaliada
-  - ficha: crucero-es-vedra-sant-antoni
+  - ficha: formentera-catamaran-paradas-bano-ferry-vuelta
     etiqueta: Dia inteiro
   - ficha: kayak-cuevas-cala-codolar-esnorquel
     etiqueta: De caiaque
 actividades:
   - kayak-cuevas-cala-codolar-esnorquel
-  - crucero-es-vedra-sant-antoni
-  - barco-atardecer-ibiza-bebidas-bano
+  - formentera-catamaran-paradas-bano-ferry-vuelta
+  - barco-atardecer-cala-salada-cala-gracio-sant-antoni
 imagen_portada: "/images/guias/mejores-calas-ibiza.jpg"
 imagen_alt: "Cala Conta com o seu ilhéu em Ibiza"
 ---
@@ -47,7 +47,7 @@ imagen_alt: "Cala Conta com o seu ilhéu em Ibiza"
 | Atividade | Avaliação | Desde |
 | --- | --- | --- |
 | [Tour de caiaque por grutas marinhas com snorkel a partir de Cala Codolar](/pt/cities/ibiza/activities/ibiza-caiaque-grutas-marinhas-snorkel-cala-codolar) | 4,8★ (333) | 50 € |
-| [Barco a Es Vedrà, Espalmador e Formentera com refeições](/pt/cities/ibiza/activities/sant-antoni-barco-es-vedra-espalmador-formentera-refeicoes) | 4,1★ (1.335) | 155 € |
+| [Catamarã para Formentera com paragens para banhos e open bar](/pt/cities/ibiza/activities/formentera-catamara-paragens-banho-ferry-regresso) | 4,7★ (226) | 99 € |
 
 A ilha é pequena: o **sudoeste** concentra as calas mais fotogénicas e os pores do sol; o **norte** é mais tranquilo e selvagem; o **sul** tem as praias da moda junto às salinas.
 

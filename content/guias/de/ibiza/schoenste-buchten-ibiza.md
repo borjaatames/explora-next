@@ -31,14 +31,14 @@ slugs:
 opciones:
   - ficha: ruta-calas-ibiza-todo-incluido-paddle-esnorquel
     etiqueta: Bestbewertet
-  - ficha: crucero-es-vedra-sant-antoni
+  - ficha: excursion-barco-formentera-todo-incluido-3-paradas
     etiqueta: Ganzer Tag
   - ficha: kayak-cuevas-cala-codolar-esnorquel
     etiqueta: Mit dem Kajak
 actividades:
   - kayak-cuevas-cala-codolar-esnorquel
-  - crucero-es-vedra-sant-antoni
-  - barco-atardecer-ibiza-bebidas-bano
+  - excursion-barco-formentera-todo-incluido-3-paradas
+  - barco-atardecer-cala-salada-cala-gracio-sant-antoni
 imagen_portada: "/images/guias/mejores-calas-ibiza.jpg"
 imagen_alt: "Cala Conta mit ihrer Insel auf Ibiza"
 reservasArriba: true
@@ -51,7 +51,7 @@ reservasArriba: true
 | Aktivität | Bewertung | Ab |
 | --- | --- | --- |
 | [Kajaktour durch Meereshöhlen mit Schnorcheln ab Cala Codolar](/de/cities/ibiza/activities/ibiza-kajaktour-hoehlen-schnorcheln-cala-codolar) | 4,8★ (333) | 50 € |
-| [Boot nach Es Vedrà, Espalmador und Formentera mit Essen](/en/cities/ibiza/activities/es-vedra-cruise-sant-antoni) | 4,1★ (1.335) | 155 € |
+| [All-inclusive-Bootsausflug nach Formentera](/en/cities/ibiza/activities/formentera-all-inclusive-boat-day-trip-3-stops) | 4,7★ (2.200) | 110 € |
 
 Die Insel ist klein: Im **Südwesten** liegen die fotogensten Buchten und die Sonnenuntergänge, der **Norden** ist ruhiger und wilder, und im **Süden** findest du die angesagten Strände neben den Salinen.
 

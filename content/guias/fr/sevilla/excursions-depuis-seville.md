@@ -69,7 +69,7 @@ En **AVE**, Séville-Cordoue prend environ 45 minutes : c'est la seule de cette 
 
 - **En autonomie :** train et entrée à la Mosquée. Le moins cher si vous êtes 1 ou 2.
 - **En groupe :** [en autocar](/en/cities/sevilla/activities/cordoba-full-day-essential-mezquita-tour-from-seville) à partir de 109 €.
-- **En privé :** [Cordoue en train avec billets et visite privée](/en/cities/sevilla/activities/cordoba-by-train-private-day-trip-from-seville) (432 € le groupe de 2, 668 € celui de 4) ou [en voiture privée](/en/cities/sevilla/activities/cordoba-private-day-trip-from-seville) (à partir de 379 € par personne, minimum 2).
+- **En privé :** [Cordoue en train avec billets et visite privée](/en/cities/sevilla/activities/cordoba-by-train-private-day-trip-from-seville) (432 € le groupe de 2, 668 € celui de 4) ou [en voiture privée](/en/cities/sevilla/activities/cordoba-private-day-trip-from-seville-mosque-jewish-quarter-guide) avec guide (780 € le groupe de 2, 960 € celui de 4).
 
 ## Ronda et les villages blancs
 

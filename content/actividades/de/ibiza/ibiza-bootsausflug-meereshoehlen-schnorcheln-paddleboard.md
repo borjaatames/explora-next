@@ -98,7 +98,8 @@ atraccionesRelacionadas:
 - calas-barco
 ratingProveedor: 4.5
 numeroOpiniones: 49
-publicada: true
+publicada: false
+reemplazadaPor: ibiza-sup-schnorcheln-bootstour-hoehlen-fotos
 destacada: false
 fecha: '2026-10-07'
 fecha_actualizacion: '2026-10-31'

@@ -86,7 +86,8 @@ ratingProveedor: 4.7
 numeroOpiniones: 32
 atraccionesRelacionadas:
 - calas-barco
-publicada: true
+publicada: false
+reemplazadaPor: ibiza-beach-cave-boat-tour-sant-antoni
 destacada: false
 fecha: '2026-10-31'
 fecha_actualizacion: '2026-10-31'

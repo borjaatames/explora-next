@@ -66,7 +66,8 @@ keywords:
 - ruta misterio sevilla
 imagen: /images/actividades/sevilla/fotos-biblioteca/sevilla-casa-pilatos-04.webp
 imagenAlt: 'Patio de la Casa de Pilatos en Sevilla'
-publicada: true
+publicada: false
+reemplazadaPor: juderia-santa-cruz-sevilla-tour-privado
 destacada: false
 fecha: '2026-10-29'
 galeria:

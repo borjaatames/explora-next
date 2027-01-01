@@ -25,10 +25,10 @@ slugs:
   pt: o-que-ver-em-ibiza
 reservasArriba: true
 actividades:
-  - crucero-es-vedra-sant-antoni
+  - excursion-barco-formentera-todo-incluido-3-paradas
   - ferry-ida-vuelta-ibiza-formentera
   - fiesta-en-barco-ibiza-dj-sant-antoni
-  - barco-atardecer-ibiza-bebidas-bano
+  - barco-atardecer-cala-salada-cala-gracio-sant-antoni
 imagen_portada: "/images/guias/que-ver-en-ibiza.jpg"
 imagen_alt: "Dalt Vila, Ibiza's old upper town"
 ---
@@ -39,8 +39,8 @@ imagen_alt: "Dalt Vila, Ibiza's old upper town"
 
 | Activity | Rating | From |
 | --- | --- | --- |
-| [Boat to Es Vedrà, Espalmador and Formentera with meals](/en/cities/ibiza/activities/es-vedra-cruise-sant-antoni) | 4.1★ (1,335) | €155 |
-| [Sunset boat trip with drinks and swim stop](/en/cities/ibiza/activities/ibiza-sunset-boat-trip-drinks-swim) | 4.8★ (110) | €70 |
+| [All-inclusive boat day trip to Formentera](/en/cities/ibiza/activities/formentera-all-inclusive-boat-day-trip-3-stops) | 4.7★ (2,200) | €110 |
+| [Cala Salada and Cala Gració sunset boat trip](/en/cities/ibiza/activities/sant-antoni-cala-salada-gracio-sunset-boat) | 4.7★ (93) | €80 |
 | [Return ferry ticket to Formentera](/en/cities/ibiza/activities/ibiza-formentera-return-ferry-ticket) | 4.7★ (322) | €55 |
 
 The island is small and quickly covered: the **east and north** are quieter and more rural; the **south-west** holds the prettiest coves and the sunsets; **Eivissa** (the capital) keeps Dalt Vila and the port; and **San Antonio** is the nightlife hub. With a car or scooter and a good plan you can see it all in two or three days.

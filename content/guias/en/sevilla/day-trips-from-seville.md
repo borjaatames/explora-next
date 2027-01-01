@@ -67,7 +67,7 @@ By **high-speed train**, Seville to Córdoba takes about 45 minutes, so it's the
 
 - **On your own:** train plus a Mosque-Cathedral ticket. Cheapest for 1 or 2.
 - **Group tour:** [by coach](/en/cities/sevilla/activities/cordoba-full-day-essential-mezquita-tour-from-seville) from €109.
-- **Private:** [Córdoba by train with tickets and a private tour](/en/cities/sevilla/activities/cordoba-by-train-private-day-trip-from-seville) (€432 for a group of 2, €668 for 4) or [by private car](/en/cities/sevilla/activities/cordoba-private-day-trip-from-seville) (from €379 per person, minimum 2).
+- **Private:** [Córdoba by train with tickets and a private tour](/en/cities/sevilla/activities/cordoba-by-train-private-day-trip-from-seville) (€432 for a group of 2, €668 for 4) or [by private car](/en/cities/sevilla/activities/cordoba-private-day-trip-from-seville-mosque-jewish-quarter-guide) with a guide (€780 for a group of 2, €960 for 4).
 
 ## Ronda and the white villages
 

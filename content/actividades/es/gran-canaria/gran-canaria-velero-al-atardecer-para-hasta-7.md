@@ -76,7 +76,7 @@ galeria:
   alt: Mar azul frente a una costa rocosa, a ras de agua
 - src: /images/actividades/gran-canaria/mar/puerto-rico-atardecer.webp
   alt: Puerto Rico de Gran Canaria al atardecer
-publicada: true
+publicada: false
 destacada: false
 fecha: '2026-11-23'
 ---

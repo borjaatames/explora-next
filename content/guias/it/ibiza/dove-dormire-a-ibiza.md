@@ -36,7 +36,7 @@ faq:
   - pregunta: "Si va a Formentera da qualsiasi zona?"
     respuesta: "I traghetti partono dal porto di Ibiza città e impiegano da 30 a 60 minuti. In stagione ci sono barche anche da Sant Antoni e Santa Eulària."
 actividades:
-  - crucero-es-vedra-sant-antoni
+  - excursion-barco-formentera-todo-incluido-3-paradas
   - ferry-ida-vuelta-ibiza-formentera
   - kayak-cuevas-cala-codolar-esnorquel
 ---

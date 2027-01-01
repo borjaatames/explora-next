@@ -69,7 +69,7 @@ In **AVE**, Siviglia-Cordova è circa 45 minuti, quindi è l'unica di questa lis
 
 - **Per conto tuo:** treno e biglietto per la Mezquita. La soluzione più economica se siete in 1 o 2.
 - **In gruppo:** [in pullman](/en/cities/sevilla/activities/cordoba-full-day-essential-mezquita-tour-from-seville) da 109 €.
-- **In privato:** [Cordova in treno con biglietti e visita privata](/en/cities/sevilla/activities/cordoba-by-train-private-day-trip-from-seville) (432 € per un gruppo di 2, 668 € per uno di 4) o [in auto privata](/en/cities/sevilla/activities/cordoba-private-day-trip-from-seville) (da 379 € a persona, minimo 2).
+- **In privato:** [Cordova in treno con biglietti e visita privata](/en/cities/sevilla/activities/cordoba-by-train-private-day-trip-from-seville) (432 € per un gruppo di 2, 668 € per uno di 4) o [in auto privata](/en/cities/sevilla/activities/cordoba-private-day-trip-from-seville-mosque-jewish-quarter-guide) con guida (780 € per un gruppo di 2, 960 € per uno di 4).
 
 ## Ronda e i pueblos blancos
 

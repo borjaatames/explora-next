@@ -44,7 +44,6 @@ actividades:
   - catedral-palma-mallorca-entrada
   - palma-tour-catedral-ensaimada-grupo-reducido
   - cuevas-del-drach-concierto-barca-desde-palma
-  - cartuja-valldemossa-entrada-audioguia
 ---
 
 Palma es de las escalas más cómodas del Mediterráneo: el puerto está dentro de la bahía, la Catedral se ve desde la cubierta y en 20-30 minutos estás en el casco antiguo sin necesidad de excursión. Esta guía te dice dónde atraca tu barco, cómo llegar al centro y qué da tiempo a ver según las horas que tengas.

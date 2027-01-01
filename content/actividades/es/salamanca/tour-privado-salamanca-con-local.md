@@ -77,7 +77,8 @@ numeroOpiniones: 102
 atraccionesRelacionadas:
 - casco-historico
 - plaza-mayor
-publicada: true
+publicada: false
+reemplazadaPor: tour-privado-salamanca-monumentos-principales
 indexar: false
 destacada: false
 fecha: '2026-10-31'

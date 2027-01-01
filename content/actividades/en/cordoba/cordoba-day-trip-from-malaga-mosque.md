@@ -77,7 +77,7 @@ atraccionesRelacionadas:
 - mezquita
 - juderia
 - mezquita-catedral
-publicada: true
+publicada: false
 indexar: false
 destacada: false
 fecha: '2026-10-31'

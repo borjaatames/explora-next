@@ -28,14 +28,14 @@ reservasArriba: true
 opciones:
   - ficha: ruta-calas-ibiza-todo-incluido-paddle-esnorquel
     etiqueta: Mejor valorada
-  - ficha: crucero-es-vedra-sant-antoni
+  - ficha: excursion-barco-formentera-todo-incluido-3-paradas
     etiqueta: Día completo
   - ficha: kayak-cuevas-cala-codolar-esnorquel
     etiqueta: En kayak
 actividades:
   - kayak-cuevas-cala-codolar-esnorquel
-  - crucero-es-vedra-sant-antoni
-  - barco-atardecer-ibiza-bebidas-bano
+  - excursion-barco-formentera-todo-incluido-3-paradas
+  - barco-atardecer-cala-salada-cala-gracio-sant-antoni
 imagen_portada: "/images/guias/mejores-calas-ibiza.jpg"
 imagen_alt: "Cala Conta con su islote en Ibiza"
 ---
@@ -47,7 +47,7 @@ imagen_alt: "Cala Conta con su islote en Ibiza"
 | Actividad | Valoración | Desde |
 | --- | --- | --- |
 | [Tour en kayak por cuevas marinas con esnórquel desde Cala Codolar](/ciudades/ibiza/actividades/kayak-cuevas-cala-codolar-esnorquel) | 4,8★ (333) | 50 € |
-| [Barco a Es Vedrà, Espalmador y Formentera con comidas](/ciudades/ibiza/actividades/crucero-es-vedra-sant-antoni) | 4,1★ (1.335) | 155 € |
+| [Excursión de un día a Formentera en barco todo incluido](/ciudades/ibiza/actividades/excursion-barco-formentera-todo-incluido-3-paradas) | 4,7★ (2.200) | 110 € |
 
 La isla es pequeña: el **suroeste** concentra las calas más fotogénicas y los atardeceres; el **norte** es más tranquilo y agreste; el **sur** tiene las playas de moda junto a las salinas.
 

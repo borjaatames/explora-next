@@ -69,7 +69,7 @@ De **AVE**, Sevilha-Córdova são cerca de 45 minutos, por isso é a única dest
 
 - **Por conta própria:** comboio e bilhete da Mesquita. O mais barato se forem 1 ou 2.
 - **Em grupo:** [de autocarro](/en/cities/sevilla/activities/cordoba-full-day-essential-mezquita-tour-from-seville) desde 109 €.
-- **Em privado:** [Córdova de comboio com bilhetes e visita privada](/en/cities/sevilla/activities/cordoba-by-train-private-day-trip-from-seville) (432 € o grupo de 2, 668 € o de 4) ou [de carro privado](/en/cities/sevilla/activities/cordoba-private-day-trip-from-seville) (desde 379 € por pessoa, mínimo 2).
+- **Em privado:** [Córdova de comboio com bilhetes e visita privada](/en/cities/sevilla/activities/cordoba-by-train-private-day-trip-from-seville) (432 € o grupo de 2, 668 € o de 4) ou [de carro privado](/en/cities/sevilla/activities/cordoba-private-day-trip-from-seville-mosque-jewish-quarter-guide) com guia (780 € o grupo de 2, 960 € o de 4).
 
 ## Ronda e as aldeias brancas
 

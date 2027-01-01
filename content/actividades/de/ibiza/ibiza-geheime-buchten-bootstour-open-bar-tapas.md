@@ -86,7 +86,8 @@ ratingProveedor: 4.8
 numeroOpiniones: 80
 atraccionesRelacionadas:
 - calas-barco
-publicada: true
+publicada: false
+reemplazadaPor: sant-antoni-bootsausflug-cala-bassa-cala-conta-hoehlen
 indexar: false
 destacada: false
 fecha: '2026-10-31'

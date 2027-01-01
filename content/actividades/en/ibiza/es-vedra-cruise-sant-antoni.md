@@ -103,7 +103,8 @@ atraccionesRelacionadas:
 - vedra-atardecer
 ratingProveedor: 4.1
 numeroOpiniones: 1335
-publicada: true
+publicada: false
+reemplazadaPor: formentera-all-inclusive-boat-day-trip-3-stops
 destacada: false
 fecha: '2026-10-07'
 fecha_actualizacion: '2026-10-31'

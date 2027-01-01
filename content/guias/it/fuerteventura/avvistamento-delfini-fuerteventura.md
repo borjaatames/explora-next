@@ -31,7 +31,6 @@ actividades:
 - morro-jable-lancha-rapida-para-ver-delfines-y-ballenas
 - morro-jable-avistamiento-de-delfines-y-ballenas-en-barco-con-esnorquel
 - fuerteventura-catamaran-con-avistamiento-de-delfines-e-isla-de-lobos
-- fuerteventura-catamaran-a-vela-y-delfines
 faq:
 - pregunta: Quali delfini si vedono a Fuerteventura?
   respuesta: Soprattutto tursiopi e stenelle maculate atlantiche. A volte compaiono globicefali e, di rado, balenottere come quella di Bryde.

@@ -72,7 +72,7 @@ galeria:
   alt: "Erotic Museum of Barcelona (7)"
 - src: "/images/actividades/barcelona/rambla/rambla-pexels-35727858.webp"
   alt: "Tree-lined La Rambla with café terraces"
-publicada: true
+publicada: false
 destacada: false
 fecha: '2026-12-10'
 fecha_actualizacion: '2026-12-10'

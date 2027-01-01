@@ -42,7 +42,7 @@ faq:
     respuesta: "En los tornos de los conventos de clausura, como San Leandro, famoso por sus yemas, y en la exposición y venta de dulces de conventos que se celebra en el Real Alcázar en torno al puente de la Inmaculada (en 2023, del 5 al 8 de diciembre, con 20 conventos). Las fechas de 2026 aún no están publicadas."
 actividades:
   - tuk-tuk-privado-sevilla
-  - sevilla-misteriosa-tour-privado-atardecer
+  - juderia-santa-cruz-sevilla-tour-privado
   - casa-de-la-memoria-flamenco-show-intimo-sevilla
   - tapas-triana-tour-privado-tabernas-tradicionales
   - real-alcazar-sevilla-visita-privada-guia-oficial
@@ -94,9 +94,9 @@ Para verlo sin agobios y sin andar, el **tuk tuk privado eléctrico** recorre en
 5. **20:00, Setas o la Magdalena**, para el mercado navideño.
 6. **21:00, flamenco o tapas en Triana.**
 
-Si te gusta la ciudad de noche, el tour privado de **leyendas al atardecer** encaja justo antes del mapping: hora y media por el casco antiguo, 125 € por grupo de hasta cuatro personas.
+Si te gustan las leyendas, el tour privado por la **judería y Santa Cruz** encaja antes del mapping: hora y media por el casco antiguo, 145 € por grupo de hasta cuatro personas.
 
-[actividad: sevilla-misteriosa-tour-privado-atardecer]
+[actividad: juderia-santa-cruz-sevilla-tour-privado]
 
 ## Zambombas y flamenco
 

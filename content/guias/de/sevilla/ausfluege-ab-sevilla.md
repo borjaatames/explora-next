@@ -78,7 +78,7 @@ Mit dem **AVE** sind Sevilla-Córdoba etwa 45 Minuten, es ist also das einzige d
 
 - **Auf eigene Faust:** Zug und Mezquita-Ticket. Am günstigsten, wenn ihr 1 oder 2 seid.
 - **In der Gruppe:** [per Reisebus](/en/cities/sevilla/activities/cordoba-full-day-essential-mezquita-tour-from-seville) ab 109 €.
-- **Privat:** [Córdoba mit dem Zug mit Tickets und privater Führung](/en/cities/sevilla/activities/cordoba-by-train-private-day-trip-from-seville) (432 € die Gruppe von 2, 668 € die von 4) oder [im Privatauto](/en/cities/sevilla/activities/cordoba-private-day-trip-from-seville) (ab 379 € pro Person, mindestens 2).
+- **Privat:** [Córdoba mit dem Zug mit Tickets und privater Führung](/en/cities/sevilla/activities/cordoba-by-train-private-day-trip-from-seville) (432 € die Gruppe von 2, 668 € die von 4) oder [im Privatauto](/en/cities/sevilla/activities/cordoba-private-day-trip-from-seville-mosque-jewish-quarter-guide) mit Guide (780 € die Gruppe von 2, 960 € die von 4).
 
 ## Ronda und die weißen Dörfer
 

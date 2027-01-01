@@ -42,7 +42,7 @@ faq:
     respuesta: "Alle ruote dei conventi di clausura, come San Leandro, famoso per le sue yemas, e alla mostra-mercato dei dolci dei conventi che si tiene al Real Alcázar intorno al ponte dell'Immacolata (nel 2023, dal 5 all'8 dicembre, con 20 conventi). Le date del 2026 non sono ancora state pubblicate."
 actividades:
   - tuk-tuk-privado-sevilla
-  - sevilla-misteriosa-tour-privado-atardecer
+  - juderia-santa-cruz-sevilla-tour-privado
   - casa-de-la-memoria-flamenco-show-intimo-sevilla
   - tapas-triana-tour-privado-tabernas-tradicionales
   - real-alcazar-sevilla-visita-privada-guia-oficial
@@ -94,9 +94,9 @@ Per vederlo senza ressa e senza camminare, il **tuk tuk elettrico privato** perc
 5. **20:00, Setas o la Magdalena**, per il mercatino natalizio.
 6. **21:00, flamenco o tapas a Triana.**
 
-Se ti piace la città di notte, il tour privato delle **leggende al tramonto** si incastra proprio prima del mapping: un'ora e mezza nel centro storico, 125 € per un gruppo fino a quattro persone.
+Se ti piacciono le leggende, il tour privato del **quartiere ebraico e Santa Cruz** si incastra bene prima del mapping: un'ora e mezza nel centro storico, 145 € per un gruppo fino a quattro persone.
 
-[actividad: sevilla-misteriosa-tour-privado-atardecer]
+[actividad: juderia-santa-cruz-sevilla-tour-privado]
 
 ## Zambombas e flamenco
 

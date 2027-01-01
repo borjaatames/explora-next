@@ -78,7 +78,7 @@ Séville n'est pas une ville à voir mais à **vivre** : la lumière sur la Gira
 
 **14 h — Déjeuner.** Pas sur les terrasses de la Plaza Virgen de los Reyes ni rue Mateos Gago : cinq minutes jusqu'à l'Arenal ou traversez jusqu'à la calle Pureza à Triana.
 
-**16 h — Santa Cruz.** L'ancienne juiverie est le quartier le plus touristique, pas le plus authentique, mais la Plaza de Doña Elvira, les ruelles blanches et l'**Hospital de los Venerables** (10 €, avec le Centro Velázquez) méritent l'après-midi. Si vous voulez comprendre l'histoire juive du quartier, il existe un [tour privé de la juiverie](/en/cities/sevilla/activities/seville-jewish-quarter-santa-cruz-private-tour) de 1 h 30 pour 125 € jusqu'à 4 personnes.
+**16 h — Santa Cruz.** L'ancienne juiverie est le quartier le plus touristique, pas le plus authentique, mais la Plaza de Doña Elvira, les ruelles blanches et l'**Hospital de los Venerables** (10 €, avec le Centro Velázquez) méritent l'après-midi. Si vous voulez comprendre l'histoire juive du quartier, il existe un [tour privé de la juiverie](/en/cities/sevilla/activities/seville-jewish-quarter-santa-cruz-private-tour) de 1 h 30 pour 145 € jusqu'à 4 personnes.
 
 **19 h 30 — Plaza de España au coucher du soleil.** La carte postale de Séville, mais jamais à midi : pas d'ombre et le soleil en plein. Avec la lumière dorée sur les bancs des provinces et les barques du canal ; ensuite, le parc de María Luisa.
 
@@ -110,7 +110,7 @@ On déjeune de 14 h à 16 h et on dîne de 21 h à 23 h 30 ; en été, les adres
 
 - **La Giralda à midi :** 30 à 45 minutes de queue.
 - **Le flamenco avec dîner à Santa Cruz :** spectacle faible et dîner pire encore. Du flamenco sérieux : la [Casa de la Memoria](/fr/cities/sevilla/activities/seville-casa-de-la-memoria-spectacle-flamenco-intimiste) ou un théâtre de Triana ; [quel tablao choisir](/fr/guides/sevilla/flamenco-seville-quel-tablao-choisir).
-- **Les visites « légendes » en énormes groupes avec haut-parleur :** si le thème vous attire, mieux vaut un petit groupe ou le privé, comme [Séville mystérieuse au crépuscule](/en/cities/sevilla/activities/mysterious-seville-private-tour-sunset).
+- **Les visites « légendes » en énormes groupes avec haut-parleur :** si le thème vous attire, mieux vaut un petit groupe ou le privé, comme la [visite du quartier juif et de Santa Cruz](/en/cities/sevilla/activities/seville-jewish-quarter-santa-cruz-private-tour).
 - **La paella :** elle est valencienne.
 
 ## Erreurs fréquentes

@@ -46,7 +46,6 @@ actividades:
   - cuevas-del-drach-concierto-barca-desde-palma
   - valldemossa-soller-port-soller-autobus-tranvia
   - palma-tour-gastronomico-casco-antiguo
-  - cartuja-valldemossa-entrada-audioguia
 ---
 
 Palma est l'une des escales de croisière les plus simples de la Méditerranée : le port se trouve dans la baie, on voit la cathédrale depuis le pont et vous pouvez être dans la vieille ville en 20-30 minutes sans excursion du navire. Ce guide explique où accoste votre navire, comment rejoindre le centre et ce qui tient dans le temps dont vous disposez.

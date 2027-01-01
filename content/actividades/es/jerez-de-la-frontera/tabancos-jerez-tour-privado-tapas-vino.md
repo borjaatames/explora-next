@@ -70,7 +70,8 @@ keywords:
 - tapas y vino jerez con guia
 imagen: /images/actividades/jerez/tabancos/tabanco-la-pandilla.webp
 imagenAlt: Barra de madera y techo de vigas del Tabanco La Pandilla en Jerez de la Frontera
-publicada: true
+publicada: false
+reemplazadaPor: tour-tapas-jerez-tabancos-vino
 indexar: false
 destacada: false
 fecha: '2026-10-24'

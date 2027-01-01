@@ -99,7 +99,8 @@ ratingProveedor: 4.8
 numeroOpiniones: 110
 atraccionesRelacionadas:
 - vedra-atardecer
-publicada: true
+publicada: false
+reemplazadaPor: barco-atardecer-cala-salada-cala-gracio-sant-antoni
 indexar: false
 destacada: false
 fecha: '2026-10-07'

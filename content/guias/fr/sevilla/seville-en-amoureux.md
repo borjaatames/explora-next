@@ -43,7 +43,7 @@ actividades:
   - paseo-coche-caballos-sevilla-guia-privado
   - casa-de-la-memoria-flamenco-show-intimo-sevilla
   - clase-cocina-andaluza-casa-tradicional-sevilla
-  - sevilla-misteriosa-tour-privado-atardecer
+  - juderia-santa-cruz-sevilla-tour-privado
   - sevilla-guadalquivir-river-boat-tour
   - tablao-flamenco-el-arenal-sevilla-50-anos
   - setas-sevilla-metropol-parasol-entrada-mirador
@@ -59,7 +59,7 @@ Séville est l'une des villes les plus faciles pour un voyage en amoureux : le c
 | [Flamenco à la Casa de la Memoria](/fr/cities/sevilla/activities/seville-casa-de-la-memoria-spectacle-flamenco-intimiste) | 1 h | 48 € | Flamenco de près, dans une petite salle |
 | [Tablao El Arenal](/fr/cities/sevilla/activities/seville-tablao-flamenco-el-arenal-50-ans-maestranza) | 1 h | À partir de 90 € | Tablao classique à côté de la Maestranza |
 | [Cours de cuisine andalouse chez l'habitant](/en/cities/sevilla/activities/andalusian-cooking-class-traditional-house-seville) | 5 h | 796 € (398 € par personne) | Couples qui aiment cuisiner |
-| [Séville mystérieuse au crépuscule, en privé](/en/cities/sevilla/activities/mysterious-seville-private-tour-sunset) | 1 h 30 | 125 € par groupe | Des légendes à la plus belle heure |
+| [Quartier juif et Santa Cruz, visite privée](/en/cities/sevilla/activities/seville-jewish-quarter-santa-cruz-private-tour) | 1 h 30 | 145 € par groupe | Histoire et légendes dans les ruelles |
 | [Croisière sur le Guadalquivir avec boisson](/fr/cities/sevilla/activities/seville-croisiere-guidee-guadalquivir-boisson-incluse) | 1 h-1 h 30 | 50 € | Formule tranquille et économique |
 | [Belvédère des Setas](/fr/cities/sevilla/activities/seville-billet-setas-metropol-parasol-belvedere) | 40 min | 32 € | Coucher de soleil en autonomie |
 
@@ -100,11 +100,11 @@ Le **cours de cuisine andalouse** est une expérience privée de cinq heures : o
 
 ## Des activités pour un budget plus serré
 
-- **Séville mystérieuse au crépuscule :** balade privée d'une heure et demie autour des légendes, crimes et mystères du centre, au départ des escaliers des Setas. 125 € pour le groupe, de 1 à 4 personnes : en couple, cela revient à 62,50 € chacun.
+- **Quartier juif et Santa Cruz en privé :** balade d'une heure et demie à travers l'histoire, les légendes et les recoins cachés de l'ancien quartier juif, au départ de la Plaza del Triunfo. 145 € pour le groupe, de 1 à 4 personnes : en couple, cela revient à 72,50 € chacun.
 - **Croisière sur le Guadalquivir :** une heure ou une heure et demie depuis le Muelle de Turismo, avec un guide en direct et une boisson (soda, bière, vin ou eau), 25 € par personne.
 - **Belvédère des Setas en autonomie :** 16 € par personne, avec un billet valable deux jours à partir de la première activation.
 
-[actividad: sevilla-misteriosa-tour-privado-atardecer]
+[actividad: juderia-santa-cruz-sevilla-tour-privado]
 
 ## Une soirée parfaite en amoureux
 

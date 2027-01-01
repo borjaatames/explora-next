@@ -43,7 +43,7 @@ actividades:
   - paseo-coche-caballos-sevilla-guia-privado
   - casa-de-la-memoria-flamenco-show-intimo-sevilla
   - clase-cocina-andaluza-casa-tradicional-sevilla
-  - sevilla-misteriosa-tour-privado-atardecer
+  - juderia-santa-cruz-sevilla-tour-privado
   - sevilla-guadalquivir-river-boat-tour
   - tablao-flamenco-el-arenal-sevilla-50-anos
   - setas-sevilla-metropol-parasol-entrada-mirador
@@ -59,7 +59,7 @@ Sevilla es de las ciudades más fáciles para un viaje en pareja: el centro se r
 | [Flamenco en la Casa de la Memoria](/ciudades/sevilla/actividades/casa-de-la-memoria-flamenco-show-intimo-sevilla) | 1 h | 48 € | Flamenco cercano, en sala pequeña |
 | [Tablao El Arenal](/ciudades/sevilla/actividades/tablao-flamenco-el-arenal-sevilla-50-anos) | 1 h | Desde 90 € | Tablao clásico junto a la Maestranza |
 | [Clase de cocina andaluza en una casa](/ciudades/sevilla/actividades/clase-cocina-andaluza-casa-tradicional-sevilla) | 5 h | 796 € (398 € por persona) | Parejas a las que les gusta cocinar |
-| [Sevilla misteriosa al atardecer, privado](/ciudades/sevilla/actividades/sevilla-misteriosa-tour-privado-atardecer) | 1 h 30 min | 125 € por grupo | Leyendas a la hora más bonita |
+| [Judería y Santa Cruz, tour privado](/ciudades/sevilla/actividades/juderia-santa-cruz-sevilla-tour-privado) | 1 h 30 min | 145 € por grupo | Historia y leyendas en callejas |
 | [Crucero por el Guadalquivir con bebida](/ciudades/sevilla/actividades/sevilla-guadalquivir-river-boat-tour) | 1-1,5 h | 50 € | Plan tranquilo y económico |
 | [Mirador de las Setas](/ciudades/sevilla/actividades/setas-sevilla-metropol-parasol-entrada-mirador) | 40 min | 32 € | Atardecer por libre |
 
@@ -100,11 +100,11 @@ La **clase de cocina andaluza** es una experiencia privada de cinco horas: os re
 
 ## Planes con menos presupuesto
 
-- **Sevilla misteriosa al atardecer:** paseo privado de hora y media por leyendas, crímenes y misterios del centro, desde las escaleras de las Setas. 125 € para el grupo, de 1 a 4 personas, así que en pareja sale a 62,50 € cada uno.
+- **Judería y Santa Cruz en privado:** paseo de hora y media por la historia, las leyendas y los rincones escondidos de la antigua judería, desde la plaza del Triunfo. 145 € para el grupo, de 1 a 4 personas, así que en pareja sale a 72,50 € cada uno.
 - **Crucero por el Guadalquivir:** una hora u hora y media desde el Muelle de Turismo, con guía en directo y una bebida (refresco, cerveza, vino o agua), 25 € por persona.
 - **Mirador de las Setas por libre:** 16 € por persona, con la entrada válida dos días desde la primera activación.
 
-[actividad: sevilla-misteriosa-tour-privado-atardecer]
+[actividad: juderia-santa-cruz-sevilla-tour-privado]
 
 ## Una tarde perfecta en pareja
 

@@ -43,7 +43,7 @@ actividades:
   - paseo-coche-caballos-sevilla-guia-privado
   - casa-de-la-memoria-flamenco-show-intimo-sevilla
   - clase-cocina-andaluza-casa-tradicional-sevilla
-  - sevilla-misteriosa-tour-privado-atardecer
+  - juderia-santa-cruz-sevilla-tour-privado
   - sevilla-guadalquivir-river-boat-tour
   - tablao-flamenco-el-arenal-sevilla-50-anos
   - setas-sevilla-metropol-parasol-entrada-mirador
@@ -59,7 +59,7 @@ Siviglia è una delle città più facili per un viaggio in coppia: il centro si 
 | [Flamenco alla Casa de la Memoria](/it/cities/sevilla/activities/siviglia-casa-de-la-memoria-spettacolo-flamenco-intimo) | 1 h | 48 € | Flamenco da vicino, in una sala piccola |
 | [Tablao El Arenal](/it/cities/sevilla/activities/siviglia-tablao-flamenco-el-arenal-maestranza) | 1 h | Da 90 € | Tablao classico vicino alla Maestranza |
 | [Corso di cucina andalusa in una casa](/en/cities/sevilla/activities/andalusian-cooking-class-traditional-house-seville) | 5 h | 796 € (398 € a persona) | Coppie a cui piace cucinare |
-| [Siviglia misteriosa al tramonto, privato](/en/cities/sevilla/activities/mysterious-seville-private-tour-sunset) | 1 h 30 min | 125 € a gruppo | Leggende all'ora più bella |
+| [Quartiere ebraico e Santa Cruz, tour privato](/en/cities/sevilla/activities/seville-jewish-quarter-santa-cruz-private-tour) | 1 h 30 min | 145 € a gruppo | Storia e leggende tra i vicoli |
 | [Crociera sul Guadalquivir con bevanda](/it/cities/sevilla/activities/siviglia-crociera-guidata-guadalquivir-con-bevanda) | 1-1,5 h | 50 € | Proposta tranquilla ed economica |
 | [Belvedere delle Setas](/it/cities/sevilla/activities/siviglia-biglietto-setas-metropol-parasol-belvedere) | 40 min | 32 € | Tramonto per conto vostro |
 
@@ -100,11 +100,11 @@ Il **corso di cucina andalusa** è un'esperienza privata di cinque ore: vi vengo
 
 ## Proposte con meno budget
 
-- **Siviglia misteriosa al tramonto:** passeggiata privata di un'ora e mezza tra leggende, delitti e misteri del centro, dalle scale delle Setas. 125 € per il gruppo, da 1 a 4 persone, quindi in coppia sono 62,50 € a testa.
+- **Quartiere ebraico e Santa Cruz in privato:** passeggiata di un'ora e mezza tra la storia, le leggende e gli angoli nascosti dell'antico quartiere ebraico, da Plaza del Triunfo. 145 € per il gruppo, da 1 a 4 persone, quindi in coppia sono 72,50 € a testa.
 - **Crociera sul Guadalquivir:** un'ora o un'ora e mezza dal Muelle de Turismo, con guida dal vivo e una bevanda (bibita, birra, vino o acqua), 25 € a persona.
 - **Belvedere delle Setas per conto vostro:** 16 € a persona, con un biglietto valido due giorni dalla prima attivazione.
 
-[actividad: sevilla-misteriosa-tour-privado-atardecer]
+[actividad: juderia-santa-cruz-sevilla-tour-privado]
 
 ## Un pomeriggio perfetto in coppia
 

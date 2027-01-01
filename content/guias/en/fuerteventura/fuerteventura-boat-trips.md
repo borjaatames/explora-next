@@ -32,7 +32,6 @@ actividades:
 - catamaran-caleta-de-fuste-pozo-negro-paella
 - morro-jable-paseo-en-velero-con-almuerzo-y-bebidas
 - fuerteventura-catamaran-con-avistamiento-de-delfines-e-isla-de-lobos
-- fuerteventura-catamaran-a-vela-y-delfines
 faq:
 - pregunta: Where do boat trips leave from in Fuerteventura?
   respuesta: 'From Morro Jable in the south; Caleta de Fuste in the east near the airport; and Corralejo in the north. Choose the port closest to your hotel: many trips include pick-up.'
@@ -59,7 +58,6 @@ imagen_alt: Aerial view of a catamaran anchored in turquoise water in Fuertevent
 | [Caleta de Fuste: catamaran to Pozo Negro with paella and drinks](/en/cities/fuerteventura/activities/caleta-de-fuste-catamaran-pozo-negro-paella) | 4.7★ (839) | €64 |
 | [Morro Jable: Sailing Trip with Lunch and Drinks](/en/cities/fuerteventura/activities/morro-jable-sailing-trip-with-lunch-and-drinks) | 4.9★ (350) | €85 |
 | [Fuerteventura: Dolphin-Watching and Lobos Island Catamaran Trip](/en/cities/fuerteventura/activities/fuerteventura-dolphin-watching-and-lobos-island-catamaran-trip) | 4.6★ (545) | €75 |
-| [Fuerteventura: Catamaran Sailing and Dolphins](/en/cities/fuerteventura/activities/fuerteventura-catamaran-sailing-and-dolphins) | 4.7★ (107) | €99 |
 
 The key: choose the **port closest to your hotel**. In the south, Morro Jable; in the centre-east, Caleta de Fuste; in the north, Corralejo and Lobos. If you only want to see dolphins, see our dedicated guide.
 

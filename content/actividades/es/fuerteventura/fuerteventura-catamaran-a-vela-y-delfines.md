@@ -64,7 +64,8 @@ galeria:
   alt: Vista aérea de la playa y la laguna de Sotavento
 - src: /images/actividades/fuerteventura/catamaran-morrojable.webp
   alt: Catamarán navegando frente a la costa de Jandía
-publicada: true
+publicada: false
+reemplazadaPor: velero-morro-jable-delfines-esnorquel
 destacada: false
 fecha: '2026-11-23'
 ---

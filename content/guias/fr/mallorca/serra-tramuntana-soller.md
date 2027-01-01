@@ -30,7 +30,6 @@ actividades:
   - barco-soller-sa-calobra
   - mallorca-vuelta-isla-tren-soller-tranvia-barco
   - tren-soller-tranvia-medio-dia-desde-el-norte
-  - cartuja-valldemossa-entrada-audioguia
 ---
 
 **La Serra de Tramuntana est la Majorque que le touriste balnéaire ne voit jamais**, et pour beaucoup, la plus belle. Une chaîne de montagnes inscrite au **patrimoine mondial** pour son paysage culturel de terrasses, de murets de pierre sèche et d'oliviers centenaires, parsemée de villages de pierre perchés au-dessus de la mer et de routes vertigineuses. Ce guide l'organise pour que vous en profitiez en voiture ou à bord du mythique train de Sóller, sans manquer l'essentiel.

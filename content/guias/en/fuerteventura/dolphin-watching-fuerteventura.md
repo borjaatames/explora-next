@@ -31,14 +31,13 @@ actividades:
 - morro-jable-lancha-rapida-para-ver-delfines-y-ballenas
 - morro-jable-avistamiento-de-delfines-y-ballenas-en-barco-con-esnorquel
 - fuerteventura-catamaran-con-avistamiento-de-delfines-e-isla-de-lobos
-- fuerteventura-catamaran-a-vela-y-delfines
 faq:
 - pregunta: Which dolphins can you see in Fuerteventura?
   respuesta: Mainly bottlenose dolphins and Atlantic spotted dolphins. Sometimes pilot whales appear and, occasionally, rorquals such as Bryde's whale.
 - pregunta: Where do dolphin-watching boats leave from?
   respuesta: Most leave from Morro Jable harbour in the south. There are also catamarans from Corralejo that look for dolphins on the way to Lobos island.
 - pregunta: How much does dolphin watching in Fuerteventura cost?
-  respuesta: 2-hour boat or speedboat trips cost €45-50 per person. A 3.5-hour sailboat or a 4-5-hour catamaran costs €75-99.
+  respuesta: 2-hour boat or speedboat trips cost €45-50 per person. A 3.5-hour sailboat or a 4-5-hour catamaran costs €75-88.
 - pregunta: Am I guaranteed to see dolphins?
   respuesta: No, they're wild animals and no operator can guarantee it, although they're seen often off Jandía.
 imagen_portada: /images/actividades/fuerteventura/delfines/ffv-delfines-nadando.webp
@@ -57,7 +56,6 @@ imagen_alt: Dolphins swimming off the south coast of Fuerteventura
 | [Morro Jable: Speedboat Trip to Spot Dolphins and Whales](/en/cities/fuerteventura/activities/morro-jable-speedboat-trip-to-spot-dolphins-and-whales) | 4.6★ (45) | €45 |
 | [Morro Jable: Dolphin and Whale-Watching Boat Trip with Snorkelling](/en/cities/fuerteventura/activities/morro-jable-dolphin-and-whale-watching-boat-trip-with-snorkelling) | 4.5★ (95) | €49 |
 | [Fuerteventura: Dolphin-Watching and Lobos Island Catamaran Trip](/en/cities/fuerteventura/activities/fuerteventura-dolphin-watching-and-lobos-island-catamaran-trip) | 4.6★ (545) | €75 |
-| [Fuerteventura: Catamaran Sailing and Dolphins](/en/cities/fuerteventura/activities/fuerteventura-catamaran-sailing-and-dolphins) | 4.7★ (107) | €99 |
 
 The key: if you're staying in the south, **go from Morro Jable**: a 2-hour trip is enough. If you're staying in the north, choose a **catamaran from Corralejo** that combines dolphins and Lobos.
 

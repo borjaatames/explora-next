@@ -36,7 +36,7 @@ faq:
   - pregunta: "Peut-on rejoindre Formentera depuis n’importe quel secteur ?"
     respuesta: "Les ferries partent du port d’Ibiza ville et mettent 30 à 60 minutes. En saison, des bateaux partent aussi de Sant Antoni et de Santa Eulària."
 actividades:
-  - crucero-es-vedra-sant-antoni
+  - excursion-barco-formentera-todo-incluido-3-paradas
   - ferry-ida-vuelta-ibiza-formentera
   - kayak-cuevas-cala-codolar-esnorquel
 ---

@@ -31,14 +31,13 @@ actividades:
 - morro-jable-lancha-rapida-para-ver-delfines-y-ballenas
 - morro-jable-avistamiento-de-delfines-y-ballenas-en-barco-con-esnorquel
 - fuerteventura-catamaran-con-avistamiento-de-delfines-e-isla-de-lobos
-- fuerteventura-catamaran-a-vela-y-delfines
 faq:
 - pregunta: ¿Qué delfines se ven en Fuerteventura?
   respuesta: Sobre todo delfines mulares y delfines moteados del Atlántico. A veces aparecen calderones y, de forma ocasional, rorcuales como el de Bryde.
 - pregunta: ¿Desde dónde salen los barcos para ver delfines?
   respuesta: La mayoría sale del puerto de Morro Jable, en el sur. También hay catamaranes desde Corralejo que buscan delfines de camino a la isla de Lobos.
 - pregunta: ¿Cuánto cuesta ver delfines en Fuerteventura?
-  respuesta: Las salidas de 2 horas en barco o lancha rápida cuestan entre 45 y 50 € por persona. Un velero de 3,5 horas o un catamarán de 4-5 horas, entre 75 y 99 €.
+  respuesta: Las salidas de 2 horas en barco o lancha rápida cuestan entre 45 y 50 € por persona. Un velero de 3,5 horas o un catamarán de 4-5 horas, entre 75 y 88 €.
 - pregunta: ¿Es seguro que veré delfines?
   respuesta: No, son animales salvajes y ningún operador puede garantizarlo, aunque frente a Jandía se ven con frecuencia.
 imagen_portada: /images/actividades/fuerteventura/delfines/ffv-delfines-nadando.webp
@@ -57,7 +56,6 @@ imagen_alt: Delfines nadando en el mar frente a la costa sur de Fuerteventura
 | [Morro Jable: lancha rápida para ver delfines y ballenas](/ciudades/fuerteventura/actividades/morro-jable-lancha-rapida-para-ver-delfines-y-ballenas) | 4,6★ (45) | 45 € |
 | [Morro Jable: avistamiento de delfines y ballenas en barco con esnórquel](/ciudades/fuerteventura/actividades/morro-jable-avistamiento-de-delfines-y-ballenas-en-barco-con-esnorquel) | 4,5★ (95) | 49 € |
 | [Fuerteventura: catamarán con avistamiento de delfines e isla de Lobos](/ciudades/fuerteventura/actividades/fuerteventura-catamaran-con-avistamiento-de-delfines-e-isla-de-lobos) | 4,6★ (545) | 75 € |
-| [Fuerteventura: catamarán a vela y delfines](/ciudades/fuerteventura/actividades/fuerteventura-catamaran-a-vela-y-delfines) | 4,7★ (107) | 99 € |
 
 La clave: si te alojas en el sur, **sal desde Morro Jable**: basta una salida de 2 horas. Si te alojas en el norte, elige un **catamarán desde Corralejo** que combine delfines y Lobos.
 
