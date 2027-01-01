@@ -4,7 +4,7 @@ descripcion: "Christmas in Seville 2026: free Plaza de San Francisco light show 
 categoria: "sevilla"
 slug: "christmas-in-seville"
 fecha: "2026-05-14"
-fecha_actualizacion: "2026-12-03"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-12-03"
 autor: Borja
 publicada: true
@@ -36,7 +36,7 @@ faq:
   - pregunta: "Is the Real Alcázar open at Christmas?"
     respuesta: "It's closed on 25 December, 1 January and 6 January, and opens shorter hours on 24 and 31 December. The rest of the winter it's open 9:30 to 17:00, with last entry an hour before. At night its gardens host the Naturaleza Encendida light trail, ticketed separately."
   - pregunta: "What time is the Three Kings Parade in Seville?"
-    respuesta: "It's run by the Ateneo on 5 January. In 2026 it left the old Tobacco Factory at 16:15, crossed the centre (Campana, San Pablo, Reyes Católicos), went over to Triana and got back around 22:00, with 33 floats. On the eve, 4 January, the Royal Herald parades through the city."
+    respuesta: "It's run by the Ateneo on 5 January. In 2027 it leaves the Casino de la Exposición at 16:00, crosses the centre (La Campana at about 18:45), goes over to Triana and ends around 22:00, with 33 floats. On the eve, 4 January, the Royal Herald parades through the city."
   - pregunta: "Where can I buy convent sweets in Seville?"
     respuesta: "From the revolving hatches (tornos) of enclosed convents such as San Leandro, famous for its yemas, and at the convent sweets fair held in the Real Alcázar around the Immaculate Conception holiday (5 to 8 December in 2023, with 20 convents). The 2026 dates haven't been announced yet."
 actividades:
@@ -117,7 +117,7 @@ A **zambomba** is a party of flamenco Christmas carols, with tambourines, anís 
 | Cathedral and Giralda | Depends on services | Depends on services | Depends on services | Depends on services |
 
 - **Real Alcázar:** October to March, 9:30 to 17:00.
-- **Cathedral:** Monday to Saturday 10:45 to 18:00 and Sundays 14:30 to 19:00; €13 online. From 4 to 7 December 2026 the visit has special hours for an international congress of brotherhoods, and on 8 December it is suspended: check the cathedral website if you go those days. On major feast days the visit can change, so check the calendar on catedraldesevilla.es before you go.
+- **Cathedral:** Monday to Saturday 10:45 to 18:00 and Sundays 14:30 to 19:00; €13 online. On major feast days the visit can change, so check the calendar on catedraldesevilla.es before you go.
 
 December tickets are in high demand, so the **private Alcázar tour with an official guide** locks in your day and time.
 
@@ -127,7 +127,7 @@ December tickets are in high demand, so the **private Alcázar tour with an offi
 
 - **Midnight chimes:** on **Plaza Nueva**, in front of City Hall.
 - **Royal Herald:** on 4 January he rides through the city announcing the Kings.
-- **Three Kings Parade (5 January):** in 2026 it left the old Tobacco Factory at **16:15**, went along Menéndez Pelayo, Feria, Campana, San Pablo and Reyes Católicos, crossed to Triana and got back around 22:00, with 33 floats. For a good view without the crush, pick a stretch outside the centre, such as Ronda de Capuchinos.
+- **Three Kings Parade (5 January):** in 2027 it leaves the Casino de la Exposición at **16:00**, goes along Menéndez Pelayo, Feria, Campana, San Pablo and Reyes Católicos, crosses to Triana and ends around 22:00, with 33 floats. For a good view without the crush, pick a stretch outside the centre, such as Ronda de Capuchinos.
 
 ## If you have a spare day
 

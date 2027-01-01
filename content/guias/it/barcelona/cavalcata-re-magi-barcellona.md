@@ -1,11 +1,11 @@
 ---
 titulo: "Cavalcata dei Re Magi a Barcellona 2027: orario, percorso e dove vederla"
-descripcion: "Cavalcata dei Re Magi di Barcellona 2027: martedì 5 gennaio. I Re arrivano in barca al Portal de la Pau e la cavalcata va dalla Ciutadella a Montjuïc. Orari del 2026, dove mettersi, metro e consigli con i bambini."
+descripcion: "Cavalcata dei Re Magi di Barcellona 2027: martedì 5 gennaio. I Re arrivano in barca al Portal de la Pau e la cavalcata va dalla Ciutadella a Montjuïc. Orari ufficiali, dove mettersi, metro e consigli con i bambini."
 metaTitle: "Cavalcata dei Re Magi Barcellona 2027: orario e percorso"
 categoria: "barcelona"
 slug: "cavalcata-re-magi-barcellona"
 fecha: "2026-12-06"
-fecha_actualizacion: "2026-12-06"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -27,12 +27,12 @@ slugs:
   it: cavalcata-re-magi-barcellona
   pt: cavalgada-reis-magos-barcelona
 reservasArriba: true
-respuestaCorta: "La Cavalcata dei Re Magi di Barcellona (Cavalcada de Reis) è **martedì 5 gennaio 2027**. Il Comune non ha ancora pubblicato gli orari; nel 2026 i Re **arrivarono in barca al Portal de la Pau alle 16:30** e la cavalcata partì alle **18:00** dall'avinguda del Marquès de l'Argentera, accanto alla **Ciutadella**, per finire verso le 21:10 alla **Fontana Magica di Montjuïc**. È **gratis**."
+respuestaCorta: "La Cavalcata dei Re Magi di Barcellona (Cavalcada de Reis) è **martedì 5 gennaio 2027**. I Re **arrivano in barca al Portal de la Pau alle 16:30** e la cavalcata parte alle **18:00** dall'avinguda del Marquès de l'Argentera, accanto alla **Ciutadella**, per finire verso le 21:10 alla **Fontana Magica di Montjuïc**. È **gratis**."
 faq:
   - pregunta: "A che ora è la Cavalcata dei Re Magi di Barcellona 2027?"
-    respuesta: "Martedì 5 gennaio 2027. Gli orari ufficiali non sono pubblicati; nel 2026 l'arrivo via mare fu alle 16:30 e la cavalcata attraversò la città dalle 18:00 alle 21:10."
+    respuesta: "Martedì 5 gennaio 2027. I Re arrivano via mare alle 16:30 e la cavalcata attraversa la città dalle 18:00 alle 21:10 circa."
   - pregunta: "Qual è il percorso?"
-    respuesta: "Nel 2026 andò dall'avinguda del Marquès de l'Argentera alla Fontana Magica di Montjuïc, per il passeig de Colom, il Paral·lel, Sant Antoni, il carrer de Sepúlveda e plaça d'Espanya. Quello del 2027 è da confermare."
+    respuesta: "Va dall'avinguda del Marquès de l'Argentera alla Fontana Magica di Montjuïc, per il passeig de Colom, il Paral·lel, Sant Antoni, il carrer de Sepúlveda e plaça d'Espanya. È lo stesso percorso del 2026."
   - pregunta: "Dove conviene vederla?"
     respuesta: "Sul Paral·lel o in carrer de Sepúlveda c'è più spazio che sul passeig de Colom. Con bambini piccoli, le cavalcate di quartiere sono più brevi e tranquille."
   - pregunta: "Bisogna pagare o prenotare?"
@@ -60,12 +60,12 @@ A Barcellona i Re Magi arrivano dal mare. Sbarcano al porto, il sindaco consegna
 | | |
 | --- | --- |
 | **Data** | Martedì 5 gennaio 2027 |
-| **Partenza** | Da confermare (18:00 nel 2026). Avinguda del Marquès de l'Argentera, accanto al parco della Ciutadella |
-| **Percorso** | Da confermare. Nel 2026: passeig de Colom, avinguda del Paral·lel, Sant Antoni, carrer de Sepúlveda e plaça d'Espanya |
-| **Arrivo** | Fontana Magica di Montjuïc (avinguda de la Reina Maria Cristina); verso le 21:10 nel 2026 |
+| **Partenza** | 18:00. Avinguda del Marquès de l'Argentera, accanto al parco della Ciutadella |
+| **Percorso** | Passeig de Colom (18:35), monumento a Colombo (18:55), avinguda del Paral·lel con ronda de Sant Pau (19:30), mercato di Sant Antoni (19:45) e carrer de Sepúlveda (20:10-20:30) |
+| **Arrivo** | Fontana Magica di Montjuïc (avinguda de la Reina Maria Cristina); verso le 21:10 |
 | **Prezzo** | Gratis |
 
-Prima della cavalcata, i Re arrivano in barca al Portal de la Pau, in fondo alla Rambla (alle 16:30 nel 2026). Il Comune pubblica percorso, orari di passaggio e zone riservate alle persone con mobilità ridotta a fine dicembre su barcelona.cat/nadal.
+Prima della cavalcata, i Re arrivano in barca al Portal de la Pau, in fondo alla Rambla (alle 16:30). Gli orari di passaggio sono indicativi; cambi dell'ultimo minuto e zone riservate alle persone con mobilità ridotta sono su barcelona.cat/nadal.
 
 ## Dove mettersi?
 

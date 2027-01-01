@@ -5,7 +5,7 @@ metaTitle: "Three Kings Parade Valencia 2027: time and route"
 categoria: "valencia"
 slug: "three-kings-parade-valencia"
 fecha: "2026-12-06"
-fecha_actualizacion: "2026-12-06"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -49,7 +49,7 @@ On the evening of 5 January the Three Kings cross the centre of Valencia with fl
 
 | Plan | Duration | Price from |
 | --- | --- | --- |
-| [Valencia for families: private tour with churros and the Science Museum](/en/cities/valencia/activities/valencia-private-family-tour-churros-science-museum) | 3 h | €82 per person |
+| [Valencia for families: private tour with churros and the Science Museum](/en/cities/valencia/activities/valencia-private-family-tour-churros-science-museum) | 3 h | €90 per person |
 | [Private tuk-tuk tour of Valencia](/en/cities/valencia/activities/valencia-private-tuk-tuk-tour-1-hour), 4.80★ (117) | 1 h | €30 per person |
 | [Paella workshop with tapas and drinks](/en/cities/valencia/activities/valencia-evening-paella-workshop-tapas-drinks), 4.90★ (434) | 3 h | €65 |
 
@@ -65,7 +65,7 @@ On the evening of 5 January the Three Kings cross the centre of Valencia with fl
 | **Finish** | Plaza del Ayuntamiento and Avenida del Marqués de Sotelo |
 | **Price** | Free |
 
-The floats gather beforehand on Paseo de la Alameda. The Kings' arrival by sea at the port, usually in the early afternoon, is still to be confirmed for 2027: the city council publishes the full programme in late December.
+The floats gather beforehand on Paseo de la Alameda. Before that, at **16:30**, the Kings arrive by boat at the Marina Norte. Chairs can be hired along the route for €5.
 
 ## Where to stand?
 

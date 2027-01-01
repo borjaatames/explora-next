@@ -4,7 +4,7 @@ descripcion: "Navidad en Sevilla 2026: mapping de San Francisco (18:30-22:15), F
 categoria: "sevilla"
 slug: "navidad-sevilla"
 fecha: "2026-05-14"
-fecha_actualizacion: "2026-12-03"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-12-03"
 autor: Borja
 publicada: true
@@ -37,7 +37,7 @@ faq:
   - pregunta: "¿Abre el Real Alcázar en Navidad?"
     respuesta: "Cierra el 25 de diciembre, el 1 de enero y el 6 de enero, y el 24 y el 31 de diciembre tiene horario reducido. El resto del invierno abre de 9:30 a 17:00, con última entrada una hora antes. Por la noche, sus jardines acogen el espectáculo de luz Naturaleza Encendida, con entrada aparte."
   - pregunta: "¿A qué hora es la Cabalgata de Reyes de Sevilla?"
-    respuesta: "La organiza el Ateneo el 5 de enero. En 2026 salió a las 16:15 de la antigua Fábrica de Tabacos, pasó por el centro (Campana, San Pablo, Reyes Católicos), cruzó a Triana y volvió hacia las 22:00, con 33 carrozas. La víspera, el 4 de enero, recorre la ciudad el Heraldo Real."
+    respuesta: "La organiza el Ateneo el 5 de enero. En 2027 sale a las 16:00 del Casino de la Exposición, pasa por el centro (Campana, hacia las 18:45), cruza a Triana y termina hacia las 22:00, con 33 carrozas. La víspera, el 4 de enero, recorre la ciudad el Heraldo Real."
   - pregunta: "¿Dónde comprar dulces de convento en Sevilla?"
     respuesta: "En los tornos de los conventos de clausura, como San Leandro, famoso por sus yemas, y en la exposición y venta de dulces de conventos que se celebra en el Real Alcázar en torno al puente de la Inmaculada (en 2023, del 5 al 8 de diciembre, con 20 conventos). Las fechas de 2026 aún no están publicadas."
 actividades:
@@ -118,7 +118,7 @@ La **zambomba** es una fiesta de villancicos flamencos con panderetas, botellas 
 | Catedral y Giralda | Según cultos | Según cultos | Según cultos | Según cultos |
 
 - **Real Alcázar:** de octubre a marzo, de 9:30 a 17:00.
-- **Catedral:** de lunes a sábado de 10:45 a 18:00 y domingos de 14:30 a 19:00; 13 € en línea. Del 4 al 7 de diciembre de 2026 la visita tiene horario especial por un congreso internacional de hermandades y el 8 de diciembre se suspende: mira la web de la Catedral si vas esos días. En fiestas litúrgicas la visita cultural puede cambiar: consulta la agenda de catedraldesevilla.es antes de ir.
+- **Catedral:** de lunes a sábado de 10:45 a 18:00 y domingos de 14:30 a 19:00; 13 € en línea. En fiestas litúrgicas la visita cultural puede cambiar: consulta la agenda de catedraldesevilla.es antes de ir.
 
 Con las entradas de diciembre muy demandadas, la **visita privada al Alcázar con guía oficial** te asegura el día y la hora.
 
@@ -128,7 +128,7 @@ Con las entradas de diciembre muy demandadas, la **visita privada al Alcázar co
 
 - **Campanadas:** en la **Plaza Nueva**, frente al Ayuntamiento.
 - **Heraldo Real:** el 4 de enero recorre la ciudad anunciando a los Reyes.
-- **Cabalgata del Ateneo (5 de enero):** en 2026 salió a las **16:15** de la antigua Fábrica de Tabacos, recorrió Menéndez Pelayo, Feria, Campana, San Pablo y Reyes Católicos, cruzó a Triana y volvió hacia las 22:00. Desfilaron 33 carrozas. Para ver bien sin aglomeraciones, mejor un tramo fuera del centro, como la Ronda de Capuchinos.
+- **Cabalgata del Ateneo (5 de enero):** en 2027 sale a las **16:00** del Casino de la Exposición, recorre Menéndez Pelayo, Feria, Campana, San Pablo y Reyes Católicos, cruza a Triana y termina hacia las 22:00. Desfilan 33 carrozas. Para ver bien sin aglomeraciones, mejor un tramo fuera del centro, como la Ronda de Capuchinos.
 
 ## Si tienes un día libre
 

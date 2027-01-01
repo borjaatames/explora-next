@@ -4,7 +4,7 @@ descripcion: "Weihnachten in Sevilla 2026: Lichtshow an der Plaza de San Francis
 categoria: "sevilla"
 slug: "weihnachten-sevilla"
 fecha: "2026-05-14"
-fecha_actualizacion: "2026-12-03"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-12-03"
 autor: Borja
 publicada: true
@@ -36,7 +36,7 @@ faq:
   - pregunta: "Hat der Real Alcázar an Weihnachten geöffnet?"
     respuesta: "Am 25. Dezember, 1. Januar und 6. Januar ist er geschlossen, am 24. und 31. Dezember gelten verkürzte Zeiten. Sonst im Winter 9:30 bis 17:00 Uhr, letzter Einlass eine Stunde vorher. Abends gibt es in den Gärten die Lichtshow Naturaleza Encendida mit eigenem Ticket."
   - pregunta: "Wann ist der Dreikönigsumzug in Sevilla?"
-    respuesta: "Er wird vom Ateneo am 5. Januar organisiert. 2026 startete er um 16:15 Uhr an der alten Tabakfabrik, zog durch das Zentrum (Campana, San Pablo, Reyes Católicos), über den Fluss nach Triana und kam gegen 22:00 Uhr zurück, mit 33 Wagen. Am Vorabend, dem 4. Januar, zieht der Königliche Herold durch die Stadt."
+    respuesta: "Er wird vom Ateneo am 5. Januar organisiert. 2027 startet er um 16:00 Uhr am Casino de la Exposición, zieht durch das Zentrum (Campana gegen 18:45 Uhr), über den Fluss nach Triana und endet gegen 22:00 Uhr, mit 33 Wagen. Am Vorabend, dem 4. Januar, zieht der Königliche Herold durch die Stadt."
   - pregunta: "Wo kauft man Klostergebäck in Sevilla?"
     respuesta: "An den Drehfenstern (Tornos) der Klausurklöster, etwa San Leandro, berühmt für seine Yemas, und auf dem Verkauf von Klostergebäck im Real Alcázar rund um den Feiertag Mariä Empfängnis (2023 vom 5. bis 8. Dezember, mit 20 Klöstern). Die Termine für 2026 sind noch nicht bekannt."
 actividades:
@@ -127,7 +127,7 @@ Die Dezember-Tickets sind gefragt, deshalb sichert dir die **private Alcázar-F�
 
 - **Glockenschläge:** auf der **Plaza Nueva** vor dem Rathaus.
 - **Königlicher Herold:** Am 4. Januar zieht er durch die Stadt und kündigt die Könige an.
-- **Dreikönigsumzug (5. Januar):** 2026 Start um **16:15 Uhr** an der alten Tabakfabrik, über Menéndez Pelayo, Feria, Campana, San Pablo und Reyes Católicos nach Triana und gegen 22:00 Uhr zurück, mit 33 Wagen. Gute Sicht ohne Gedränge hast du außerhalb des Zentrums, etwa an der Ronda de Capuchinos.
+- **Dreikönigsumzug (5. Januar):** 2027 Start um **16:00 Uhr** am Casino de la Exposición, über Menéndez Pelayo, Feria, Campana, San Pablo und Reyes Católicos nach Triana, Ende gegen 22:00 Uhr, mit 33 Wagen. Gute Sicht ohne Gedränge hast du außerhalb des Zentrums, etwa an der Ronda de Capuchinos.
 
 ## Wenn du einen Tag übrig hast
 

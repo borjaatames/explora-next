@@ -1,11 +1,11 @@
 ---
 titulo: "Cavalgada dos Reis Magos em Sevilha 2027: horário, percurso e onde ver"
-descripcion: "Cavalgada dos Reis Magos de Sevilha 2027: terça-feira, 5 de janeiro, com nova partida do Casino de la Exposición. Percurso previsto pela Macarena, Campana, Triana e Los Remedios, onde ficar e conselhos com crianças."
+descripcion: "Cavalgada dos Reis Magos de Sevilha 2027: terça-feira, 5 de janeiro, com nova partida do Casino de la Exposición. Percurso oficial pela Macarena, Campana, Triana e Los Remedios, onde ficar e conselhos com crianças."
 metaTitle: "Cavalgada dos Reis Magos Sevilha 2027: horário e percurso"
 categoria: "sevilla"
 slug: "cavalgada-reis-magos-sevilha"
 fecha: "2026-12-06"
-fecha_actualizacion: "2026-12-06"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -27,10 +27,10 @@ slugs:
   it: cavalcata-re-magi-siviglia
   pt: cavalgada-reis-magos-sevilha
 reservasArriba: true
-respuestaCorta: "A Cavalgada dos Reis Magos de Sevilha (Cabalgata de Reyes), organizada pelo Ateneo, é na **terça-feira, 5 de janeiro de 2027**. Este ano **sai do Casino de la Exposición**, e não da universidade. A hora está **por confirmar** (em 2026 saiu às 16h15) e dura mais de seis horas: passa pela **Macarena**, pela **Campana**, por **Triana** e por **Los Remedios**. É **grátis**. Com crianças, o melhor é vê-la nos primeiros troços."
+respuestaCorta: "A Cavalgada dos Reis Magos de Sevilha (Cabalgata de Reyes), organizada pelo Ateneo, é na **terça-feira, 5 de janeiro de 2027**. Este ano **sai do Casino de la Exposición**, e não da universidade. Sai às **16h00** e dura mais de seis horas: passa pela **Macarena**, pela **Campana**, por **Triana** e por **Los Remedios**. É **grátis**. Com crianças, o melhor é vê-la nos primeiros troços."
 faq:
   - pregunta: "A que horas é a Cavalgada dos Reis Magos de Sevilha em 2027?"
-    respuesta: "Na terça-feira, 5 de janeiro de 2027. O Ateneo ainda não publicou a hora de partida; em 2026 foi às 16h15 e a cavalgada regressou por volta das 22h00."
+    respuesta: "Na terça-feira, 5 de janeiro de 2027. Sai às 16h00, passa pela Campana por volta das 18h45 e termina entre as 22h00 e as 22h15."
   - pregunta: "De onde sai em 2027?"
     respuesta: "Do Casino de la Exposición, junto à glorieta de San Diego, segundo o comunicado do Ateneo de outubro de 2026. Até agora saía da universidade (a antiga Fábrica de Tabacos)."
   - pregunta: "Onde é melhor ver?"
@@ -49,7 +49,7 @@ Sevilha tem a cavalgada mais antiga de Espanha: o Ateneo organiza-a desde 1918. 
 
 | Plano | Duração | Preço desde |
 | --- | --- | --- |
-| [Tuk-tuk elétrico privado por Sevilha](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville) | 1 h | 71 € por grupo |
+| [Tuk-tuk elétrico privado por Sevilha](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville) | 1 h | 89 € por grupo |
 | [Flamenco na Casa de la Memoria](/en/cities/sevilla/activities/seville-casa-de-la-memoria-flamenco-show-intimate), 4,80★ (13.526) | 1 h | 24 € |
 | [Espetáculo no Teatro Flamenco Sevilla](/en/cities/sevilla/activities/seville-live-flamenco-dancing-show-theater-top-pick), 4,70★ (18.292) | 1 h | 25 € |
 
@@ -60,12 +60,12 @@ Sevilha tem a cavalgada mais antiga de Espanha: o Ateneo organiza-a desde 1918. 
 | | |
 | --- | --- |
 | **Data** | Terça-feira, 5 de janeiro de 2027 |
-| **Partida** | Por confirmar (16h15 em 2026). Casino de la Exposición |
-| **Percurso** | Menéndez y Pelayo, Recaredo, María Auxiliadora, ronda de Capuchinos, Resolana, calle Feria, plaza del Duque, Campana, Reyes Católicos, ponte de Triana, San Jacinto, República Argentina, plaza de Cuba e Asunción (previsto) |
-| **Chegada** | Regresso ao Casino de la Exposición pela ponte de Los Remedios e pelo paseo de las Delicias; em 2026 terminou por volta das 22h00 |
+| **Partida** | 16h00. Casino de la Exposición, avenida de María Luisa |
+| **Percurso** | Menéndez y Pelayo, Recaredo, María Auxiliadora, ronda de Capuchinos, Resolana, calle Feria, plaza del Duque, Campana, Reyes Católicos, ponte de Triana, San Jacinto, República Argentina, plaza de Cuba e Asunción |
+| **Chegada** | Calle Palos de la Frontera, pela ponte de Los Remedios e pelo paseo de las Delicias; entre as 22h00 e as 22h15 |
 | **Preço** | Grátis |
 
-A mudança do local de partida foi anunciada pelo Ateneo em outubro de 2026. O percurso acima é o previsto, publicado pela imprensa local; o Ateneo confirma ruas e horários de passagem em dezembro, e convém verificá-los antes de ir.
+Horas de passagem aproximadas: Resolana às 17h55, Campana às 18h45 e plaza de Cuba entre as 20h00 e as 20h30. O itinerário completo está no site do Ateneo, cabalgatasevilla.es.
 
 ## Onde ficar?
 

@@ -4,7 +4,7 @@ descripcion: "Natal em Sevilha 2026: mapping de San Francisco (18h30-22h15), Fei
 categoria: "sevilla"
 slug: "natal-em-sevilha"
 fecha: "2026-05-14"
-fecha_actualizacion: "2026-12-03"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-12-03"
 autor: Borja
 publicada: true
@@ -37,7 +37,7 @@ faq:
   - pregunta: "O Real Alcázar abre no Natal?"
     respuesta: "Fecha a 25 de dezembro, a 1 de janeiro e a 6 de janeiro, e a 24 e 31 de dezembro tem horário reduzido. No resto do inverno abre das 9h30 às 17h00, com última entrada uma hora antes. À noite, os seus jardins acolhem o espetáculo de luz Naturaleza Encendida, com bilhete à parte."
   - pregunta: "A que horas é a Cavalgada de Reis de Sevilha?"
-    respuesta: "É organizada pelo Ateneo a 5 de janeiro. Em 2026 saiu às 16h15 da antiga Fábrica de Tabacos, passou pelo centro (Campana, San Pablo, Reyes Católicos), atravessou para Triana e regressou por volta das 22h00, com 33 carros alegóricos. Na véspera, a 4 de janeiro, o Arauto Real percorre a cidade."
+    respuesta: "É organizada pelo Ateneo a 5 de janeiro. Em 2027 sai às 16h00 do Casino de la Exposición, passa pelo centro (Campana por volta das 18h45), atravessa para Triana e termina por volta das 22h00, com 33 carros alegóricos. Na véspera, a 4 de janeiro, o Arauto Real percorre a cidade."
   - pregunta: "Onde comprar doces conventuais em Sevilha?"
     respuesta: "Nas rodas dos conventos de clausura, como San Leandro, famoso pelas suas gemas, e na exposição e venda de doces conventuais que se realiza no Real Alcázar por volta do feriado da Imaculada Conceição (em 2023, de 5 a 8 de dezembro, com 20 conventos). As datas de 2026 ainda não foram publicadas."
 actividades:
@@ -118,7 +118,7 @@ A **zambomba** é uma festa de cânticos de Natal flamencos com pandeiretas, gar
 | Catedral e Giralda | Consoante o culto | Consoante o culto | Consoante o culto | Consoante o culto |
 
 - **Real Alcázar:** de outubro a março, das 9h30 às 17h00.
-- **Catedral:** de segunda a sábado das 10h45 às 18h00 e aos domingos das 14h30 às 19h00; 13 € online. De 4 a 7 de dezembro de 2026 a visita tem horário especial devido a um congresso internacional de irmandades e a 8 de dezembro é suspensa: consulte o site da Catedral se for nesses dias. Nas festas litúrgicas a visita cultural pode mudar: consulte a agenda de catedraldesevilla.es antes de ir.
+- **Catedral:** de segunda a sábado das 10h45 às 18h00 e aos domingos das 14h30 às 19h00; 13 € online. Nas festas litúrgicas a visita cultural pode mudar: consulte a agenda de catedraldesevilla.es antes de ir.
 
 Com os bilhetes de dezembro muito procurados, a **visita privada ao Alcázar com guia oficial** garante-lhe o dia e a hora.
 
@@ -128,7 +128,7 @@ Com os bilhetes de dezembro muito procurados, a **visita privada ao Alcázar com
 
 - **Badaladas:** na **Plaza Nueva**, em frente à Câmara Municipal.
 - **Arauto Real:** a 4 de janeiro percorre a cidade a anunciar os Reis Magos.
-- **Cavalgada do Ateneo (5 de janeiro):** em 2026 saiu às **16h15** da antiga Fábrica de Tabacos, percorreu Menéndez Pelayo, Feria, Campana, San Pablo e Reyes Católicos, atravessou para Triana e regressou por volta das 22h00. Desfilaram 33 carros alegóricos. Para ver bem sem aglomerações, melhor um troço fora do centro, como a Ronda de Capuchinos.
+- **Cavalgada do Ateneo (5 de janeiro):** em 2027 sai às **16h00** do Casino de la Exposición, percorre Menéndez Pelayo, Feria, Campana, San Pablo e Reyes Católicos, atravessa para Triana e termina por volta das 22h00. Desfilam 33 carros alegóricos. Para ver bem sem aglomerações, melhor um troço fora do centro, como a Ronda de Capuchinos.
 
 ## Se tiver um dia livre
 

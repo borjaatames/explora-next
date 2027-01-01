@@ -4,7 +4,7 @@ descripcion: "Natale a Siviglia 2026: mapping di Plaza de San Francisco (18:30-2
 categoria: "sevilla"
 slug: "natale-a-siviglia"
 fecha: "2026-05-14"
-fecha_actualizacion: "2026-12-03"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-12-03"
 autor: Borja
 publicada: true
@@ -37,7 +37,7 @@ faq:
   - pregunta: "Il Real Alcázar è aperto a Natale?"
     respuesta: "Chiude il 25 dicembre, il 1° gennaio e il 6 gennaio, e il 24 e il 31 dicembre ha orario ridotto. Nel resto dell'inverno è aperto dalle 9:30 alle 17:00, con ultimo ingresso un'ora prima. La sera, i suoi giardini ospitano lo spettacolo di luci Naturaleza Encendida, con biglietto a parte."
   - pregunta: "A che ora è la Cabalgata dei Re Magi di Siviglia?"
-    respuesta: "La organizza l'Ateneo il 5 gennaio. Nel 2026 è partita alle 16:15 dall'antica Fábrica de Tabacos, è passata per il centro (Campana, San Pablo, Reyes Católicos), ha attraversato il fiume fino a Triana ed è rientrata verso le 22:00, con 33 carri. La vigilia, il 4 gennaio, percorre la città l'Heraldo Real."
+    respuesta: "La organizza l'Ateneo il 5 gennaio. Nel 2027 parte alle 16:00 dal Casino de la Exposición, passa per il centro (Campana verso le 18:45), attraversa il fiume fino a Triana e termina verso le 22:00, con 33 carri. La vigilia, il 4 gennaio, percorre la città l'Heraldo Real."
   - pregunta: "Dove comprare i dolci dei conventi a Siviglia?"
     respuesta: "Alle ruote dei conventi di clausura, come San Leandro, famoso per le sue yemas, e alla mostra-mercato dei dolci dei conventi che si tiene al Real Alcázar intorno al ponte dell'Immacolata (nel 2023, dal 5 all'8 dicembre, con 20 conventi). Le date del 2026 non sono ancora state pubblicate."
 actividades:
@@ -118,7 +118,7 @@ La **zambomba** è una festa di canti natalizi flamenchi con tamburelli, bottigl
 | Cattedrale e Giralda | In base alle funzioni | In base alle funzioni | In base alle funzioni | In base alle funzioni |
 
 - **Real Alcázar:** da ottobre a marzo, dalle 9:30 alle 17:00.
-- **Cattedrale:** dal lunedì al sabato dalle 10:45 alle 18:00 e la domenica dalle 14:30 alle 19:00; 13 € online. Dal 4 al 7 dicembre 2026 la visita ha orari speciali per un congresso internazionale di confraternite e l'8 dicembre è sospesa: controlla il sito della Cattedrale se vai in quei giorni. Nelle feste liturgiche la visita culturale può cambiare: consulta il calendario su catedraldesevilla.es prima di andare.
+- **Cattedrale:** dal lunedì al sabato dalle 10:45 alle 18:00 e la domenica dalle 14:30 alle 19:00; 13 € online. Nelle feste liturgiche la visita culturale può cambiare: consulta il calendario su catedraldesevilla.es prima di andare.
 
 Con i biglietti di dicembre molto richiesti, la **visita privata all'Alcázar con guida ufficiale** ti garantisce giorno e ora.
 
@@ -128,7 +128,7 @@ Con i biglietti di dicembre molto richiesti, la **visita privata all'Alcázar co
 
 - **Rintocchi di mezzanotte:** in **Plaza Nueva**, davanti al Municipio.
 - **Heraldo Real:** il 4 gennaio percorre la città annunciando l'arrivo dei Re Magi.
-- **Cabalgata dell'Ateneo (5 gennaio):** nel 2026 è partita alle **16:15** dall'antica Fábrica de Tabacos, ha percorso Menéndez Pelayo, Feria, Campana, San Pablo e Reyes Católicos, ha attraversato il fiume fino a Triana ed è rientrata verso le 22:00. Hanno sfilato 33 carri. Per vederla bene senza calca, meglio un tratto fuori dal centro, come la Ronda de Capuchinos.
+- **Cabalgata dell'Ateneo (5 gennaio):** nel 2027 parte alle **16:00** dal Casino de la Exposición, percorre Menéndez Pelayo, Feria, Campana, San Pablo e Reyes Católicos, attraversa il fiume fino a Triana e termina verso le 22:00. Sfilano 33 carri. Per vederla bene senza calca, meglio un tratto fuori dal centro, come la Ronda de Capuchinos.
 
 ## Se hai un giorno libero
 

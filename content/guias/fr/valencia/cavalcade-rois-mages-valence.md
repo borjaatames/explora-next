@@ -5,7 +5,7 @@ metaTitle: "Cavalcade des Rois mages Valence 2027 : horaire et parcours"
 categoria: "valencia"
 slug: "cavalcade-rois-mages-valence"
 fecha: "2026-12-06"
-fecha_actualizacion: "2026-12-06"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -49,7 +49,7 @@ Le soir du 5 janvier, les Rois mages traversent le centre de Valence entre chars
 
 | Activité | Durée | Prix à partir de |
 | --- | --- | --- |
-| [Valence en famille : visite privée avec churros et musée des Sciences](/en/cities/valencia/activities/valencia-private-family-tour-churros-science-museum) | 3 h | 82 € par personne |
+| [Valence en famille : visite privée avec churros et musée des Sciences](/en/cities/valencia/activities/valencia-private-family-tour-churros-science-museum) | 3 h | 90 € par personne |
 | [Tuk-tuk privé dans Valence](/en/cities/valencia/activities/valencia-private-tuk-tuk-tour-1-hour), 4,80★ (117) | 1 h | 30 € par personne |
 | [Atelier paella avec tapas et boissons](/en/cities/valencia/activities/valencia-evening-paella-workshop-tapas-drinks), 4,90★ (434) | 3 h | 65 € |
 
@@ -65,7 +65,7 @@ Le soir du 5 janvier, les Rois mages traversent le centre de Valence entre chars
 | **Arrivée** | Plaza del Ayuntamiento et avenida del Marqués de Sotelo |
 | **Prix** | Gratuit |
 
-Les chars se rassemblent auparavant sur le paseo de la Alameda. L'arrivée des Rois par la mer au port, habituelle en début d'après-midi, reste à confirmer pour 2027 : la mairie publie le programme complet fin décembre.
+Les chars se rassemblent auparavant sur le paseo de la Alameda. Avant, à **16 h 30**, les Rois arrivent en bateau à la Marina Norte. Des chaises se louent le long du parcours pour 5 €.
 
 ## Où se placer ?
 

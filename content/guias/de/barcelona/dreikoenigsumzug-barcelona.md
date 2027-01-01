@@ -1,11 +1,11 @@
 ---
 titulo: "Dreikönigsumzug in Barcelona 2027: Uhrzeit, Route und die besten Plätze"
-descripcion: "Dreikönigsumzug in Barcelona 2027: Dienstag, 5. Januar. Die Könige kommen per Schiff am Portal de la Pau an, der Umzug führt von der Ciutadella zum Montjuïc. Zeiten von 2026, die besten Plätze, Metro und Tipps mit Kindern."
+descripcion: "Dreikönigsumzug in Barcelona 2027: Dienstag, 5. Januar. Die Könige kommen per Schiff am Portal de la Pau an, der Umzug führt von der Ciutadella zum Montjuïc. Offizielle Zeiten, die besten Plätze, Metro und Tipps mit Kindern."
 metaTitle: "Dreikönigsumzug Barcelona 2027: Uhrzeit und Route"
 categoria: "barcelona"
 slug: "dreikoenigsumzug-barcelona"
 fecha: "2026-12-06"
-fecha_actualizacion: "2026-12-06"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -27,12 +27,12 @@ slugs:
   it: cavalcata-re-magi-barcellona
   pt: cavalgada-reis-magos-barcelona
 reservasArriba: true
-respuestaCorta: "Der Dreikönigsumzug von Barcelona (Cavalcada de Reis) findet am **Dienstag, 5. Januar 2027**, statt. Die Stadt hat die Zeiten noch nicht veröffentlicht; 2026 **kamen die Könige um 16:30 Uhr per Schiff am Portal de la Pau an**, und der Umzug startete um **18:00 Uhr** an der Avinguda del Marquès de l'Argentera neben der **Ciutadella** und endete gegen 21:10 Uhr am **Magischen Brunnen von Montjuïc**. Er ist **kostenlos**."
+respuestaCorta: "Der Dreikönigsumzug von Barcelona (Cavalcada de Reis) findet am **Dienstag, 5. Januar 2027**, statt. Die Könige **kommen um 16:30 Uhr per Schiff am Portal de la Pau an**, und der Umzug startet um **18:00 Uhr** an der Avinguda del Marquès de l'Argentera neben der **Ciutadella** und endet gegen 21:10 Uhr am **Magischen Brunnen von Montjuïc**. Er ist **kostenlos**."
 faq:
   - pregunta: "Um wie viel Uhr ist der Dreikönigsumzug in Barcelona 2027?"
-    respuesta: "Am Dienstag, 5. Januar 2027. Die offiziellen Zeiten sind noch nicht veröffentlicht; 2026 war die Ankunft per Schiff um 16:30 Uhr, und der Umzug zog von 18:00 bis 21:10 Uhr durch die Stadt."
+    respuesta: "Am Dienstag, 5. Januar 2027. Die Könige kommen um 16:30 Uhr per Schiff an, und der Umzug zieht von 18:00 bis etwa 21:10 Uhr durch die Stadt."
   - pregunta: "Wie verläuft die Route?"
-    respuesta: "2026 führte sie von der Avinguda del Marquès de l'Argentera zum Magischen Brunnen von Montjuïc, über Passeig de Colom, Paral·lel, Sant Antoni, Carrer de Sepúlveda und Plaça d'Espanya. Die Route 2027 ist noch nicht bestätigt."
+    respuesta: "Sie führt von der Avinguda del Marquès de l'Argentera zum Magischen Brunnen von Montjuïc, über Passeig de Colom, Paral·lel, Sant Antoni, Carrer de Sepúlveda und Plaça d'Espanya. Es ist dieselbe Route wie 2026."
   - pregunta: "Wo sieht man ihn am besten?"
     respuesta: "Am Paral·lel und in der Carrer de Sepúlveda ist mehr Platz als am Passeig de Colom. Mit kleinen Kindern sind die Umzüge in den Stadtvierteln kürzer und ruhiger."
   - pregunta: "Muss man bezahlen oder reservieren?"
@@ -60,12 +60,12 @@ In Barcelona kommen die Heiligen Drei Könige übers Meer. Sie gehen im Hafen an
 | | |
 | --- | --- |
 | **Datum** | Dienstag, 5. Januar 2027 |
-| **Start** | Noch nicht bestätigt (2026: 18:00 Uhr). Avinguda del Marquès de l'Argentera, neben dem Ciutadella-Park |
-| **Route** | Noch nicht bestätigt. 2026: Passeig de Colom, Avinguda del Paral·lel, Sant Antoni, Carrer de Sepúlveda und Plaça d'Espanya |
-| **Ziel** | Magischer Brunnen von Montjuïc (Avinguda de la Reina Maria Cristina); 2026 gegen 21:10 Uhr |
+| **Start** | 18:00 Uhr. Avinguda del Marquès de l'Argentera, neben dem Ciutadella-Park |
+| **Route** | Passeig de Colom (18:35 Uhr), Kolumbus-Denkmal (18:55), Avinguda del Paral·lel, Ecke Ronda de Sant Pau (19:30), Markthalle Sant Antoni (19:45) und Carrer de Sepúlveda (20:10-20:30) |
+| **Ziel** | Magischer Brunnen von Montjuïc (Avinguda de la Reina Maria Cristina); gegen 21:10 Uhr |
 | **Preis** | Kostenlos |
 
-Vor dem Umzug kommen die Könige per Schiff am Portal de la Pau an, am unteren Ende der Rambla (2026 um 16:30 Uhr). Die Stadt veröffentlicht Route, Durchgangszeiten und reservierte Bereiche für Menschen mit eingeschränkter Mobilität Ende Dezember auf barcelona.cat/nadal.
+Vor dem Umzug kommen die Könige per Schiff am Portal de la Pau an, am unteren Ende der Rambla (um 16:30 Uhr). Die Durchgangszeiten sind Richtwerte; kurzfristige Änderungen und reservierte Bereiche für Menschen mit eingeschränkter Mobilität stehen auf barcelona.cat/nadal.
 
 ## Wo steht man am besten?
 

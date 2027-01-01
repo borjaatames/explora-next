@@ -1,11 +1,11 @@
 ---
 titulo: "Three Kings Parade in Seville 2027: time, route and where to watch"
-descripcion: "Seville's Three Kings Parade 2027: Tuesday 5 January, with a new start at the Casino de la Exposición. Expected route through La Macarena, La Campana, Triana and Los Remedios, where to stand and tips with children."
+descripcion: "Seville's Three Kings Parade 2027: Tuesday 5 January, with a new start at the Casino de la Exposición. Official route through La Macarena, La Campana, Triana and Los Remedios, where to stand and tips with children."
 metaTitle: "Three Kings Parade Seville 2027: time and route"
 categoria: "sevilla"
 slug: "three-kings-parade-seville"
 fecha: "2026-12-06"
-fecha_actualizacion: "2026-12-06"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -27,10 +27,10 @@ slugs:
   it: cavalcata-re-magi-siviglia
   pt: cavalgada-reis-magos-sevilha
 reservasArriba: true
-respuestaCorta: "Seville's Three Kings Parade (Cabalgata de Reyes), organised by the Ateneo, is on **Tuesday 5 January 2027**. This year it **starts at the Casino de la Exposición**, not the University. The time is **still to be confirmed** (in 2026 it left at 16:15) and it lasts more than six hours, passing through **La Macarena**, **La Campana**, **Triana** and **Los Remedios**. It's **free**. With children, watch it on the early stretches."
+respuestaCorta: "Seville's Three Kings Parade (Cabalgata de Reyes), organised by the Ateneo, is on **Tuesday 5 January 2027**. This year it **starts at the Casino de la Exposición**, not the University. It leaves at **16:00** and lasts more than six hours, passing through **La Macarena**, **La Campana**, **Triana** and **Los Remedios**. It's **free**. With children, watch it on the early stretches."
 faq:
   - pregunta: "What time is the Three Kings Parade in Seville in 2027?"
-    respuesta: "On Tuesday 5 January 2027. The Ateneo has not yet published the start time; in 2026 it was 16:15 and the parade returned around 22:00."
+    respuesta: "On Tuesday 5 January 2027. It leaves at 16:00, passes La Campana at about 18:45 and ends between 22:00 and 22:15."
   - pregunta: "Where does it start in 2027?"
     respuesta: "At the Casino de la Exposición, next to Glorieta de San Diego, according to the Ateneo's statement of October 2026. Until now it started at the University (the old Tobacco Factory)."
   - pregunta: "Where is the best place to watch?"
@@ -49,7 +49,7 @@ Seville has the oldest Three Kings parade in Spain: the Ateneo has organised it 
 
 | Plan | Duration | Price from |
 | --- | --- | --- |
-| [Private electric tuk-tuk tour of Seville](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville) | 1 h | €71 per group |
+| [Private electric tuk-tuk tour of Seville](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville) | 1 h | €89 per group |
 | [Flamenco at Casa de la Memoria](/en/cities/sevilla/activities/seville-casa-de-la-memoria-flamenco-show-intimate), 4.80★ (13,526) | 1 h | €24 |
 | [Show at Teatro Flamenco Sevilla](/en/cities/sevilla/activities/seville-live-flamenco-dancing-show-theater-top-pick), 4.70★ (18,292) | 1 h | €25 |
 
@@ -60,12 +60,12 @@ Seville has the oldest Three Kings parade in Spain: the Ateneo has organised it 
 | | |
 | --- | --- |
 | **Date** | Tuesday 5 January 2027 |
-| **Start** | To be confirmed (16:15 in 2026). Casino de la Exposición |
-| **Route** | Menéndez y Pelayo, Recaredo, María Auxiliadora, Ronda de Capuchinos, Resolana, Calle Feria, Plaza del Duque, Campana, Reyes Católicos, Triana Bridge, San Jacinto, República Argentina, Plaza de Cuba and Asunción (expected) |
-| **Finish** | Back to the Casino de la Exposición via Los Remedios Bridge and Paseo de las Delicias; in 2026 it ended around 22:00 |
+| **Start** | 16:00. Casino de la Exposición, Avenida de María Luisa |
+| **Route** | Menéndez y Pelayo, Recaredo, María Auxiliadora, Ronda de Capuchinos, Resolana, Calle Feria, Plaza del Duque, Campana, Reyes Católicos, Triana Bridge, San Jacinto, República Argentina, Plaza de Cuba and Asunción |
+| **Finish** | Calle Palos de la Frontera, via Los Remedios Bridge and Paseo de las Delicias; between 22:00 and 22:15 |
 | **Price** | Free |
 
-The Ateneo announced the new starting point in October 2026. The route above is the expected one published by the local press; the Ateneo confirms streets and passing times in December, so check them before you go.
+Approximate passing times: Resolana 17:55, La Campana 18:45 and Plaza de Cuba between 20:00 and 20:30. The full itinerary is on the Ateneo's website, cabalgatasevilla.es.
 
 ## Where to stand?
 

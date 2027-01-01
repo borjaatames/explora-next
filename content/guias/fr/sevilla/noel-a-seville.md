@@ -4,7 +4,7 @@ descripcion: "Noël à Séville 2026 : mapping de la Plaza de San Francisco (18 
 categoria: "sevilla"
 slug: "noel-a-seville"
 fecha: "2026-05-14"
-fecha_actualizacion: "2026-12-03"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-12-03"
 autor: Borja
 publicada: true
@@ -37,7 +37,7 @@ faq:
   - pregunta: "Le Real Alcázar est-il ouvert à Noël ?"
     respuesta: "Il est fermé le 25 décembre, le 1er janvier et le 6 janvier, et les 24 et 31 décembre il a des horaires réduits. Le reste de l'hiver, il ouvre de 9 h 30 à 17 h, avec une dernière entrée une heure avant. Le soir, ses jardins accueillent le spectacle de lumière Naturaleza Encendida, avec un billet séparé."
   - pregunta: "À quelle heure a lieu le défilé des Rois mages de Séville ?"
-    respuesta: "Il est organisé par l'Ateneo le 5 janvier. En 2026, il est parti à 16 h 15 de l'ancienne Fábrica de Tabacos, est passé par le centre (Campana, San Pablo, Reyes Católicos), a traversé vers Triana et est revenu vers 22 h, avec 33 chars. La veille, le 4 janvier, le Héraut royal parcourt la ville."
+    respuesta: "Il est organisé par l'Ateneo le 5 janvier. En 2027, il part à 16 h du Casino de la Exposición, passe par le centre (la Campana vers 18 h 45), traverse vers Triana et se termine vers 22 h, avec 33 chars. La veille, le 4 janvier, le Héraut royal parcourt la ville."
   - pregunta: "Où acheter des douceurs de couvent à Séville ?"
     respuesta: "Aux tours (guichets tournants) des couvents cloîtrés, comme San Leandro, célèbre pour ses yemas, et à l'exposition-vente de douceurs des couvents organisée au Real Alcázar autour du pont de l'Immaculée Conception (en 2023, du 5 au 8 décembre, avec 20 couvents). Les dates 2026 ne sont pas encore publiées."
 actividades:
@@ -118,7 +118,7 @@ La **zambomba** est une fête de chants de Noël flamencos avec tambourins, bout
 | Cathédrale et Giralda | Selon les offices | Selon les offices | Selon les offices | Selon les offices |
 
 - **Real Alcázar :** d'octobre à mars, de 9 h 30 à 17 h.
-- **Cathédrale :** du lundi au samedi de 10 h 45 à 18 h et le dimanche de 14 h 30 à 19 h ; 13 € en ligne. Du 4 au 7 décembre 2026, la visite a des horaires spéciaux en raison d'un congrès international de confréries, et elle est suspendue le 8 décembre : consultez le site de la cathédrale si vous y allez ces jours-là. Lors des fêtes liturgiques, la visite culturelle peut changer : consultez l'agenda de catedraldesevilla.es avant d'y aller.
+- **Cathédrale :** du lundi au samedi de 10 h 45 à 18 h et le dimanche de 14 h 30 à 19 h ; 13 € en ligne. Lors des fêtes liturgiques, la visite culturelle peut changer : consultez l'agenda de catedraldesevilla.es avant d'y aller.
 
 Les billets de décembre étant très demandés, la **visite privée de l'Alcázar avec un guide officiel** vous garantit le jour et l'heure.
 
@@ -128,7 +128,7 @@ Les billets de décembre étant très demandés, la **visite privée de l'Alcáz
 
 - **Douze coups de minuit :** sur la **Plaza Nueva**, face à l'hôtel de ville.
 - **Héraut royal :** le 4 janvier, il parcourt la ville pour annoncer l'arrivée des Rois.
-- **Défilé de l'Ateneo (5 janvier) :** en 2026, il est parti à **16 h 15** de l'ancienne Fábrica de Tabacos, a emprunté Menéndez Pelayo, Feria, Campana, San Pablo et Reyes Católicos, a traversé vers Triana et est revenu vers 22 h. 33 chars ont défilé. Pour bien voir sans la foule, mieux vaut un tronçon hors du centre, comme la Ronda de Capuchinos.
+- **Défilé de l'Ateneo (5 janvier) :** en 2027, il part à **16 h** du Casino de la Exposición, emprunte Menéndez Pelayo, Feria, Campana, San Pablo et Reyes Católicos, traverse vers Triana et se termine vers 22 h. 33 chars défilent. Pour bien voir sans la foule, mieux vaut un tronçon hors du centre, comme la Ronda de Capuchinos.
 
 ## Si vous avez une journée libre
 

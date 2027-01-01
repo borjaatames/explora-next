@@ -5,7 +5,7 @@ metaTitle: "Dreikönigsumzug Valencia 2027: Uhrzeit und Route"
 categoria: "valencia"
 slug: "dreikoenigsumzug-valencia"
 fecha: "2026-12-06"
-fecha_actualizacion: "2026-12-06"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -49,7 +49,7 @@ Am Abend des 5. Januar ziehen die Heiligen Drei Könige mit Festwagen, Musik und
 
 | Plan | Dauer | Preis ab |
 | --- | --- | --- |
-| [Valencia mit Kindern: Privattour mit Churros und Wissenschaftsmuseum](/en/cities/valencia/activities/valencia-private-family-tour-churros-science-museum) | 3 h | 82 € pro Person |
+| [Valencia mit Kindern: Privattour mit Churros und Wissenschaftsmuseum](/en/cities/valencia/activities/valencia-private-family-tour-churros-science-museum) | 3 h | 90 € pro Person |
 | [Private Tuk-Tuk-Tour durch Valencia](/en/cities/valencia/activities/valencia-private-tuk-tuk-tour-1-hour), 4,80★ (117) | 1 h | 30 € pro Person |
 | [Paella-Kochkurs mit Tapas und Getränken](/en/cities/valencia/activities/valencia-evening-paella-workshop-tapas-drinks), 4,90★ (434) | 3 h | 65 € |
 
@@ -65,7 +65,7 @@ Am Abend des 5. Januar ziehen die Heiligen Drei Könige mit Festwagen, Musik und
 | **Ziel** | Plaza del Ayuntamiento und Avenida del Marqués de Sotelo |
 | **Preis** | Kostenlos |
 
-Die Festwagen sammeln sich vorher am Paseo de la Alameda. Die Ankunft der Könige per Schiff im Hafen, üblicherweise am frühen Nachmittag, ist für 2027 noch nicht bestätigt: Die Stadt veröffentlicht das vollständige Programm Ende Dezember.
+Die Festwagen sammeln sich vorher am Paseo de la Alameda. Zuvor, um **16:30 Uhr**, kommen die Könige per Schiff an der Marina Norte an. Entlang der Route werden Stühle für 5 € vermietet.
 
 ## Wo steht man am besten?
 

@@ -5,7 +5,7 @@ metaTitle: "Cabalgata de Reyes Valencia 2027: horario y recorrido"
 categoria: "valencia"
 slug: "cabalgata-reyes-valencia"
 fecha: "2026-12-06"
-fecha_actualizacion: "2026-12-06"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -48,7 +48,7 @@ La tarde del 5 de enero los Reyes Magos cruzan el centro de Valencia entre carro
 
 | Plan | Duración | Precio desde |
 | --- | --- | --- |
-| [Valencia en familia: tour privado con churros y Museo de las Ciencias](/ciudades/valencia/actividades/valencia-tour-privado-familias-churros-museo-ciencias) | 3 h | 82 € por persona |
+| [Valencia en familia: tour privado con churros y Museo de las Ciencias](/ciudades/valencia/actividades/valencia-tour-privado-familias-churros-museo-ciencias) | 3 h | 90 € por persona |
 | [Tuk-tuk privado por Valencia](/ciudades/valencia/actividades/tuk-tuk-privado-valencia-1-hora), 4,80★ (117) | 1 h | 30 € por persona |
 
 **Ojo con el 5 de enero:** por la tarde el centro está cortado al tráfico, así que deja el tuk-tuk para la mañana o para otro día.
@@ -63,7 +63,7 @@ La tarde del 5 de enero los Reyes Magos cruzan el centro de Valencia entre carro
 | **Final** | Plaza del Ayuntamiento y avenida del Marqués de Sotelo |
 | **Precio** | Gratis |
 
-Las carrozas se concentran antes en el paseo de la Alameda. La llegada de los Reyes por mar al puerto, habitual a primera hora de la tarde, está por confirmar para 2027: el Ayuntamiento publica el programa completo a finales de diciembre.
+Las carrozas se concentran antes en el paseo de la Alameda. Antes, a las **16:30**, los Reyes llegan en barco a la Marina Norte. A lo largo del recorrido se alquilan sillas por 5 €.
 
 ## ¿Dónde ponerse?
 

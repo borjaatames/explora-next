@@ -5,7 +5,7 @@ metaTitle: "Cabalgata de Reyes Sevilla 2027: horario y recorrido"
 categoria: "sevilla"
 slug: "cabalgata-reyes-sevilla"
 fecha: "2026-12-06"
-fecha_actualizacion: "2026-12-06"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -27,10 +27,10 @@ slugs:
   it: cavalcata-re-magi-siviglia
   pt: cavalgada-reis-magos-sevilha
 reservasArriba: true
-respuestaCorta: "La Cabalgata de Reyes de Sevilla, que organiza el Ateneo, es el **martes 5 de enero de 2027**. Este año **sale del Casino de la Exposición**, y no de la Universidad. La hora está **por confirmar** (en 2026 salió a las 16:15) y dura más de seis horas: pasa por la **Macarena**, la **Campana**, **Triana** y **Los Remedios**. Es **gratis**. Con niños, mejor verla en los primeros tramos."
+respuestaCorta: "La Cabalgata de Reyes de Sevilla, que organiza el Ateneo, es el **martes 5 de enero de 2027**. Este año **sale del Casino de la Exposición**, y no de la Universidad. Sale a las **16:00** y dura más de seis horas: pasa por la **Macarena**, la **Campana**, **Triana** y **Los Remedios**. Es **gratis**. Con niños, mejor verla en los primeros tramos."
 faq:
   - pregunta: "¿A qué hora es la Cabalgata de Reyes de Sevilla 2027?"
-    respuesta: "El martes 5 de enero de 2027. El Ateneo no ha publicado todavía la hora de salida; en 2026 fue a las 16:15 y la cabalgata volvió hacia las 22:00."
+    respuesta: "El martes 5 de enero de 2027. Sale a las 16:00, pasa por la Campana hacia las 18:45 y termina entre las 22:00 y las 22:15."
   - pregunta: "¿De dónde sale en 2027?"
     respuesta: "Del Casino de la Exposición, junto a la glorieta de San Diego, según el comunicado del Ateneo de octubre de 2026. Hasta ahora salía de la Universidad (antigua Fábrica de Tabacos)."
   - pregunta: "¿Dónde es mejor verla?"
@@ -49,7 +49,7 @@ Sevilla tiene la cabalgata más antigua de España: el Ateneo la organiza desde 
 
 | Plan | Duración | Precio desde |
 | --- | --- | --- |
-| [Tuk-tuk eléctrico privado por Sevilla](/ciudades/sevilla/actividades/tuk-tuk-privado-sevilla) | 1 h | 71 € por grupo |
+| [Tuk-tuk eléctrico privado por Sevilla](/ciudades/sevilla/actividades/tuk-tuk-privado-sevilla) | 1 h | 89 € por grupo |
 | [Flamenco en la Casa de la Memoria](/ciudades/sevilla/actividades/casa-de-la-memoria-flamenco-show-intimo-sevilla), 4,80★ (13.526) | 1 h | 24 € |
 | [Espectáculo en el Teatro Flamenco Sevilla](/ciudades/sevilla/actividades/teatro-flamenco-sevilla-show-mas-vendido), 4,70★ (18.292) | 1 h | 25 € |
 
@@ -60,12 +60,12 @@ Sevilla tiene la cabalgata más antigua de España: el Ateneo la organiza desde 
 | | |
 | --- | --- |
 | **Fecha** | Martes 5 de enero de 2027 |
-| **Salida** | Por confirmar (en 2026, 16:15). Casino de la Exposición |
-| **Recorrido** | Menéndez y Pelayo, Recaredo, María Auxiliadora, ronda de Capuchinos, Resolana, calle Feria, plaza del Duque, Campana, Reyes Católicos, puente de Triana, San Jacinto, República Argentina, plaza de Cuba y Asunción (previsto) |
-| **Final** | Vuelta al Casino de la Exposición por el puente de los Remedios y el paseo de las Delicias; en 2026 terminó hacia las 22:00 |
+| **Salida** | 16:00. Casino de la Exposición, avenida de María Luisa |
+| **Recorrido** | Menéndez y Pelayo, Recaredo, María Auxiliadora, ronda de Capuchinos, Resolana, calle Feria, plaza del Duque, Campana, Reyes Católicos, puente de Triana, San Jacinto, República Argentina, plaza de Cuba y Asunción |
+| **Final** | Calle Palos de la Frontera, por el puente de los Remedios y el paseo de las Delicias; entre las 22:00 y las 22:15 |
 | **Precio** | Gratis |
 
-El cambio de salida lo anunció el Ateneo en octubre de 2026. El recorrido de arriba es el previsto que ha publicado la prensa local; el Ateneo confirma calles y horarios de paso en diciembre, y conviene comprobarlos antes de ir.
+Horas de paso aproximadas: Resolana, 17:55; Campana, 18:45, y plaza de Cuba, entre las 20:00 y las 20:30. El itinerario completo está en la web del Ateneo, cabalgatasevilla.es.
 
 ## ¿Dónde ponerse?
 

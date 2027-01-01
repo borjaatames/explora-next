@@ -1,11 +1,11 @@
 ---
 titulo: "Three Kings Parade in Barcelona 2027: time, route and where to watch"
-descripcion: "Barcelona's Three Kings Parade 2027: Tuesday 5 January. The Kings arrive by boat at Portal de la Pau and the parade runs from the Ciutadella to Montjuïc. 2026 times, where to stand, metro and tips with children."
+descripcion: "Barcelona's Three Kings Parade 2027: Tuesday 5 January. The Kings arrive by boat at Portal de la Pau and the parade runs from the Ciutadella to Montjuïc. Official times, where to stand, metro and tips with children."
 metaTitle: "Three Kings Parade Barcelona 2027: time and route"
 categoria: "barcelona"
 slug: "three-kings-parade-barcelona"
 fecha: "2026-12-06"
-fecha_actualizacion: "2026-12-06"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -27,12 +27,12 @@ slugs:
   it: cavalcata-re-magi-barcellona
   pt: cavalgada-reis-magos-barcelona
 reservasArriba: true
-respuestaCorta: "Barcelona's Three Kings Parade (Cavalcada de Reis) is on **Tuesday 5 January 2027**. The city council has not yet published the times; in 2026 the Kings **arrived by boat at Portal de la Pau at 16:30** and the parade left at **18:00** from Avinguda del Marquès de l'Argentera, next to the **Ciutadella**, ending around 21:10 at the **Magic Fountain of Montjuïc**. It's **free**."
+respuestaCorta: "Barcelona's Three Kings Parade (Cavalcada de Reis) is on **Tuesday 5 January 2027**. The Kings **arrive by boat at Portal de la Pau at 16:30** and the parade leaves at **18:00** from Avinguda del Marquès de l'Argentera, next to the **Ciutadella**, ending around 21:10 at the **Magic Fountain of Montjuïc**. It's **free**."
 faq:
   - pregunta: "What time is the Three Kings Parade in Barcelona in 2027?"
-    respuesta: "On Tuesday 5 January 2027. The official times have not been published; in 2026 the arrival by sea was at 16:30 and the parade crossed the city from 18:00 to 21:10."
+    respuesta: "On Tuesday 5 January 2027. The Kings arrive by sea at 16:30 and the parade crosses the city from 18:00 to about 21:10."
   - pregunta: "What is the route?"
-    respuesta: "In 2026 it ran from Avinguda del Marquès de l'Argentera to the Magic Fountain of Montjuïc, via Passeig de Colom, Paral·lel, Sant Antoni, Carrer de Sepúlveda and Plaça d'Espanya. The 2027 route is still to be confirmed."
+    respuesta: "It runs from Avinguda del Marquès de l'Argentera to the Magic Fountain of Montjuïc, via Passeig de Colom, Paral·lel, Sant Antoni, Carrer de Sepúlveda and Plaça d'Espanya. It is the same route as in 2026."
   - pregunta: "Where is the best place to watch?"
     respuesta: "Paral·lel and Carrer de Sepúlveda have more room than Passeig de Colom. With small children, the neighbourhood parades are shorter and calmer."
   - pregunta: "Do you need to pay or book?"
@@ -60,12 +60,12 @@ In Barcelona the Three Kings arrive by sea. They land at the port, the mayor han
 | | |
 | --- | --- |
 | **Date** | Tuesday 5 January 2027 |
-| **Start** | To be confirmed (18:00 in 2026). Avinguda del Marquès de l'Argentera, next to Ciutadella Park |
-| **Route** | To be confirmed. In 2026: Passeig de Colom, Avinguda del Paral·lel, Sant Antoni, Carrer de Sepúlveda and Plaça d'Espanya |
-| **Finish** | Magic Fountain of Montjuïc (Avinguda de la Reina Maria Cristina); around 21:10 in 2026 |
+| **Start** | 18:00. Avinguda del Marquès de l'Argentera, next to Ciutadella Park |
+| **Route** | Passeig de Colom (18:35), Columbus Monument (18:55), Avinguda del Paral·lel at Ronda de Sant Pau (19:30), Sant Antoni Market (19:45) and Carrer de Sepúlveda (20:10-20:30) |
+| **Finish** | Magic Fountain of Montjuïc (Avinguda de la Reina Maria Cristina); around 21:10 |
 | **Price** | Free |
 
-Before the parade, the Kings arrive by boat at Portal de la Pau, at the foot of La Rambla (16:30 in 2026). The city council publishes the route, passing times and reserved areas for people with reduced mobility in late December at barcelona.cat/nadal.
+Before the parade, the Kings arrive by boat at Portal de la Pau, at the foot of La Rambla (16:30). Passing times are approximate; check barcelona.cat/nadal for last-minute changes and the reserved areas for people with reduced mobility.
 
 ## Where to stand?
 

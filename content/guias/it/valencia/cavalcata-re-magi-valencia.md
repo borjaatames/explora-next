@@ -5,7 +5,7 @@ metaTitle: "Cavalcata dei Re Magi Valencia 2027: orario e percorso"
 categoria: "valencia"
 slug: "cavalcata-re-magi-valencia"
 fecha: "2026-12-06"
-fecha_actualizacion: "2026-12-06"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -49,7 +49,7 @@ La sera del 5 gennaio i Re Magi attraversano il centro di Valencia tra carri, mu
 
 | Attività | Durata | Prezzo da |
 | --- | --- | --- |
-| [Valencia in famiglia: tour privato con churros e Museo delle Scienze](/en/cities/valencia/activities/valencia-private-family-tour-churros-science-museum) | 3 h | 82 € a persona |
+| [Valencia in famiglia: tour privato con churros e Museo delle Scienze](/en/cities/valencia/activities/valencia-private-family-tour-churros-science-museum) | 3 h | 90 € a persona |
 | [Tuk-tuk privato per Valencia](/en/cities/valencia/activities/valencia-private-tuk-tuk-tour-1-hour), 4,80★ (117) | 1 h | 30 € a persona |
 | [Laboratorio di paella con tapas e bevande](/en/cities/valencia/activities/valencia-evening-paella-workshop-tapas-drinks), 4,90★ (434) | 3 h | 65 € |
 
@@ -65,7 +65,7 @@ La sera del 5 gennaio i Re Magi attraversano il centro di Valencia tra carri, mu
 | **Arrivo** | Plaza del Ayuntamiento e avenida del Marqués de Sotelo |
 | **Prezzo** | Gratis |
 
-I carri si radunano prima sul paseo de la Alameda. L'arrivo dei Re via mare al porto, di solito nel primo pomeriggio, è da confermare per il 2027: il Comune pubblica il programma completo a fine dicembre.
+I carri si radunano prima sul paseo de la Alameda. Prima, alle **16:30**, i Re arrivano in barca alla Marina Norte. Lungo il percorso si noleggiano sedie a 5 €.
 
 ## Dove mettersi?
 

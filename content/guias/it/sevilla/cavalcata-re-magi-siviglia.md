@@ -1,11 +1,11 @@
 ---
 titulo: "Cavalcata dei Re Magi a Siviglia 2027: orario, percorso e dove vederla"
-descripcion: "Cavalcata dei Re Magi di Siviglia 2027: martedì 5 gennaio, con nuova partenza dal Casino de la Exposición. Percorso previsto per la Macarena, la Campana, Triana e Los Remedios, dove mettersi e consigli con i bambini."
+descripcion: "Cavalcata dei Re Magi di Siviglia 2027: martedì 5 gennaio, con nuova partenza dal Casino de la Exposición. Percorso ufficiale per la Macarena, la Campana, Triana e Los Remedios, dove mettersi e consigli con i bambini."
 metaTitle: "Cavalcata dei Re Magi Siviglia 2027: orario e percorso"
 categoria: "sevilla"
 slug: "cavalcata-re-magi-siviglia"
 fecha: "2026-12-06"
-fecha_actualizacion: "2026-12-06"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -27,10 +27,10 @@ slugs:
   it: cavalcata-re-magi-siviglia
   pt: cavalgada-reis-magos-sevilha
 reservasArriba: true
-respuestaCorta: "La Cavalcata dei Re Magi di Siviglia (Cabalgata de Reyes), organizzata dall'Ateneo, è **martedì 5 gennaio 2027**. Quest'anno **parte dal Casino de la Exposición**, e non dall'università. L'orario è **da confermare** (nel 2026 partì alle 16:15) e dura più di sei ore: passa per la **Macarena**, la **Campana**, **Triana** e **Los Remedios**. È **gratis**. Con i bambini, meglio vederla nei primi tratti."
+respuestaCorta: "La Cavalcata dei Re Magi di Siviglia (Cabalgata de Reyes), organizzata dall'Ateneo, è **martedì 5 gennaio 2027**. Quest'anno **parte dal Casino de la Exposición**, e non dall'università. Parte alle **16:00** e dura più di sei ore: passa per la **Macarena**, la **Campana**, **Triana** e **Los Remedios**. È **gratis**. Con i bambini, meglio vederla nei primi tratti."
 faq:
   - pregunta: "A che ora è la Cavalcata dei Re Magi di Siviglia 2027?"
-    respuesta: "Martedì 5 gennaio 2027. L'Ateneo non ha ancora pubblicato l'ora di partenza; nel 2026 fu alle 16:15 e la cavalcata rientrò verso le 22:00."
+    respuesta: "Martedì 5 gennaio 2027. Parte alle 16:00, passa per la Campana verso le 18:45 e termina tra le 22:00 e le 22:15."
   - pregunta: "Da dove parte nel 2027?"
     respuesta: "Dal Casino de la Exposición, accanto alla glorieta de San Diego, secondo il comunicato dell'Ateneo di ottobre 2026. Finora partiva dall'università (l'antica Fabbrica di Tabacchi)."
   - pregunta: "Dove conviene vederla?"
@@ -49,7 +49,7 @@ Siviglia ha la cavalcata più antica di Spagna: l'Ateneo la organizza dal 1918. 
 
 | Attività | Durata | Prezzo da |
 | --- | --- | --- |
-| [Tuk-tuk elettrico privato per Siviglia](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville) | 1 h | 71 € a gruppo |
+| [Tuk-tuk elettrico privato per Siviglia](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville) | 1 h | 89 € a gruppo |
 | [Flamenco alla Casa de la Memoria](/en/cities/sevilla/activities/seville-casa-de-la-memoria-flamenco-show-intimate), 4,80★ (13.526) | 1 h | 24 € |
 | [Spettacolo al Teatro Flamenco Sevilla](/en/cities/sevilla/activities/seville-live-flamenco-dancing-show-theater-top-pick), 4,70★ (18.292) | 1 h | 25 € |
 
@@ -60,12 +60,12 @@ Siviglia ha la cavalcata più antica di Spagna: l'Ateneo la organizza dal 1918. 
 | | |
 | --- | --- |
 | **Data** | Martedì 5 gennaio 2027 |
-| **Partenza** | Da confermare (16:15 nel 2026). Casino de la Exposición |
-| **Percorso** | Menéndez y Pelayo, Recaredo, María Auxiliadora, ronda de Capuchinos, Resolana, calle Feria, plaza del Duque, Campana, Reyes Católicos, ponte di Triana, San Jacinto, República Argentina, plaza de Cuba e Asunción (previsto) |
-| **Arrivo** | Rientro al Casino de la Exposición dal ponte di Los Remedios e dal paseo de las Delicias; nel 2026 terminò verso le 22:00 |
+| **Partenza** | 16:00. Casino de la Exposición, avenida de María Luisa |
+| **Percorso** | Menéndez y Pelayo, Recaredo, María Auxiliadora, ronda de Capuchinos, Resolana, calle Feria, plaza del Duque, Campana, Reyes Católicos, ponte di Triana, San Jacinto, República Argentina, plaza de Cuba e Asunción |
+| **Arrivo** | Calle Palos de la Frontera, dal ponte di Los Remedios e dal paseo de las Delicias; tra le 22:00 e le 22:15 |
 | **Prezzo** | Gratis |
 
-Il cambio di partenza è stato annunciato dall'Ateneo a ottobre 2026. Il percorso qui sopra è quello previsto pubblicato dalla stampa locale; l'Ateneo conferma vie e orari di passaggio a dicembre: conviene controllarli prima di andare.
+Orari di passaggio indicativi: Resolana 17:55, Campana 18:45 e plaza de Cuba tra le 20:00 e le 20:30. L'itinerario completo è sul sito dell'Ateneo, cabalgatasevilla.es.
 
 ## Dove mettersi?
 

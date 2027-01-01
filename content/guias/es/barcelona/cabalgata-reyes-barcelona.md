@@ -1,11 +1,11 @@
 ---
 titulo: "Cabalgata de Reyes de Barcelona 2027: horario, recorrido y dónde verla"
-descripcion: "Cabalgata de Reyes de Barcelona 2027: martes 5 de enero. Los Reyes llegan en barco al Portal de la Pau y la cabalgata va de la Ciutadella a Montjuïc. Horarios de 2026, dónde ponerse, metro y consejos con niños."
+descripcion: "Cabalgata de Reyes de Barcelona 2027: martes 5 de enero. Los Reyes llegan en barco al Portal de la Pau y la cabalgata va de la Ciutadella a Montjuïc. Horarios oficiales, dónde ponerse, metro y consejos con niños."
 metaTitle: "Cabalgata de Reyes Barcelona 2027: horario y recorrido"
 categoria: "barcelona"
 slug: "cabalgata-reyes-barcelona"
 fecha: "2026-12-06"
-fecha_actualizacion: "2026-12-06"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -27,12 +27,12 @@ slugs:
   it: cavalcata-re-magi-barcellona
   pt: cavalgada-reis-magos-barcelona
 reservasArriba: true
-respuestaCorta: "La Cabalgata de Reyes de Barcelona es el **martes 5 de enero de 2027**. El Ayuntamiento aún no ha publicado el horario; en 2026 los Reyes **llegaron en barco al Portal de la Pau a las 16:30** y la cabalgata salió a las **18:00** de la avenida del Marquès de l'Argentera, junto a la **Ciutadella**, para terminar hacia las 21:10 en la **Font Màgica de Montjuïc**. Es **gratis**."
+respuestaCorta: "La Cabalgata de Reyes de Barcelona es el **martes 5 de enero de 2027**. Los Reyes **llegan en barco al Portal de la Pau a las 16:30** y la cabalgata sale a las **18:00** de la avenida del Marquès de l'Argentera, junto a la **Ciutadella**, para terminar hacia las 21:10 en la **Font Màgica de Montjuïc**. Es **gratis**."
 faq:
   - pregunta: "¿A qué hora es la Cabalgata de Reyes de Barcelona 2027?"
-    respuesta: "El martes 5 de enero de 2027. El horario oficial no está publicado; en 2026 la llegada por mar fue a las 16:30 y la cabalgata recorrió la ciudad de 18:00 a 21:10."
+    respuesta: "El martes 5 de enero de 2027. Los Reyes llegan por mar a las 16:30 y la cabalgata recorre la ciudad de 18:00 a 21:10, aproximadamente."
   - pregunta: "¿Cuál es el recorrido?"
-    respuesta: "En 2026 fue de la avenida del Marquès de l'Argentera a la Font Màgica de Montjuïc, por el paseo de Colom, el Paral·lel, Sant Antoni, la calle de Sepúlveda y la plaza de España. El de 2027 está por confirmar."
+    respuesta: "Va de la avenida del Marquès de l'Argentera a la Font Màgica de Montjuïc, por el paseo de Colom, el Paral·lel, Sant Antoni, la calle de Sepúlveda y la plaza de España. Es el mismo que en 2026."
   - pregunta: "¿Dónde es mejor verla?"
     respuesta: "En el Paral·lel o en la calle de Sepúlveda hay más sitio que en el paseo de Colom. Con niños pequeños, las cabalgatas de barrio son más cortas y tranquilas."
   - pregunta: "¿Hay que pagar o reservar?"
@@ -58,12 +58,12 @@ En Barcelona los Reyes Magos llegan por mar. Desembarcan en el puerto, el alcald
 | | |
 | --- | --- |
 | **Fecha** | Martes 5 de enero de 2027 |
-| **Salida** | Por confirmar (en 2026, 18:00). Avenida del Marquès de l'Argentera, junto al parque de la Ciutadella |
-| **Recorrido** | Por confirmar. En 2026: paseo de Colom, avenida del Paral·lel, Sant Antoni, calle de Sepúlveda y plaza de España |
-| **Final** | Font Màgica de Montjuïc (avenida de la Reina Maria Cristina); en 2026, hacia las 21:10 |
+| **Salida** | 18:00. Avenida del Marquès de l'Argentera, junto al parque de la Ciutadella |
+| **Recorrido** | Paseo de Colom (18:35), monumento a Colón (18:55), avenida del Paral·lel con ronda de Sant Pau (19:30), mercado de Sant Antoni (19:45) y calle de Sepúlveda (20:10-20:30) |
+| **Final** | Font Màgica de Montjuïc (avenida de la Reina Maria Cristina); hacia las 21:10 |
 | **Precio** | Gratis |
 
-Antes de la cabalgata, los Reyes llegan en barco al Portal de la Pau, al final de la Rambla (en 2026, a las 16:30). El Ayuntamiento publica el recorrido, las horas de paso y las zonas reservadas para personas con movilidad reducida a finales de diciembre en barcelona.cat/nadal.
+Antes de la cabalgata, los Reyes llegan en barco al Portal de la Pau, al final de la Rambla (a las 16:30). Las horas de paso son aproximadas; los cambios de última hora y las zonas reservadas para personas con movilidad reducida se consultan en barcelona.cat/nadal.
 
 ## ¿Dónde ponerse?
 

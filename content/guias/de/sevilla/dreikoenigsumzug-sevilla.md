@@ -1,11 +1,11 @@
 ---
 titulo: "Dreikönigsumzug in Sevilla 2027: Uhrzeit, Route und die besten Plätze"
-descripcion: "Dreikönigsumzug in Sevilla 2027: Dienstag, 5. Januar, mit neuem Start am Casino de la Exposición. Voraussichtliche Route über La Macarena, La Campana, Triana und Los Remedios, die besten Plätze und Tipps mit Kindern."
+descripcion: "Dreikönigsumzug in Sevilla 2027: Dienstag, 5. Januar, mit neuem Start am Casino de la Exposición. Offizielle Route über La Macarena, La Campana, Triana und Los Remedios, die besten Plätze und Tipps mit Kindern."
 metaTitle: "Dreikönigsumzug Sevilla 2027: Uhrzeit und Route"
 categoria: "sevilla"
 slug: "dreikoenigsumzug-sevilla"
 fecha: "2026-12-06"
-fecha_actualizacion: "2026-12-06"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -27,10 +27,10 @@ slugs:
   it: cavalcata-re-magi-siviglia
   pt: cavalgada-reis-magos-sevilha
 reservasArriba: true
-respuestaCorta: "Der Dreikönigsumzug von Sevilla (Cabalgata de Reyes), organisiert vom Ateneo, findet am **Dienstag, 5. Januar 2027**, statt. In diesem Jahr **startet er am Casino de la Exposición** und nicht an der Universität. Die Uhrzeit ist **noch nicht bestätigt** (2026: 16:15 Uhr). Der Umzug dauert mehr als sechs Stunden und führt durch **La Macarena**, über **La Campana**, durch **Triana** und **Los Remedios**. Er ist **kostenlos**. Mit Kindern schaut man am besten auf den ersten Abschnitten zu."
+respuestaCorta: "Der Dreikönigsumzug von Sevilla (Cabalgata de Reyes), organisiert vom Ateneo, findet am **Dienstag, 5. Januar 2027**, statt. In diesem Jahr **startet er am Casino de la Exposición** und nicht an der Universität. Los geht es um **16:00 Uhr**. Der Umzug dauert mehr als sechs Stunden und führt durch **La Macarena**, über **La Campana**, durch **Triana** und **Los Remedios**. Er ist **kostenlos**. Mit Kindern schaut man am besten auf den ersten Abschnitten zu."
 faq:
   - pregunta: "Um wie viel Uhr ist der Dreikönigsumzug in Sevilla 2027?"
-    respuesta: "Am Dienstag, 5. Januar 2027. Das Ateneo hat die Startzeit noch nicht veröffentlicht; 2026 war es 16:15 Uhr, und der Umzug kehrte gegen 22:00 Uhr zurück."
+    respuesta: "Am Dienstag, 5. Januar 2027. Er startet um 16:00 Uhr, kommt gegen 18:45 Uhr an der Campana vorbei und endet zwischen 22:00 und 22:15 Uhr."
   - pregunta: "Wo startet er 2027?"
     respuesta: "Am Casino de la Exposición, neben der Glorieta de San Diego, laut Mitteilung des Ateneo vom Oktober 2026. Bisher startete er an der Universität (der alten Tabakfabrik)."
   - pregunta: "Wo sieht man ihn am besten?"
@@ -49,7 +49,7 @@ Sevilla hat den ältesten Dreikönigsumzug Spaniens: Das Ateneo organisiert ihn 
 
 | Plan | Dauer | Preis ab |
 | --- | --- | --- |
-| [Private Elektro-Tuk-Tuk-Tour durch Sevilla](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville) | 1 h | 71 € pro Gruppe |
+| [Private Elektro-Tuk-Tuk-Tour durch Sevilla](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville) | 1 h | 89 € pro Gruppe |
 | [Flamenco in der Casa de la Memoria](/en/cities/sevilla/activities/seville-casa-de-la-memoria-flamenco-show-intimate), 4,80★ (13.526) | 1 h | 24 € |
 | [Show im Teatro Flamenco Sevilla](/en/cities/sevilla/activities/seville-live-flamenco-dancing-show-theater-top-pick), 4,70★ (18.292) | 1 h | 25 € |
 
@@ -60,12 +60,12 @@ Sevilla hat den ältesten Dreikönigsumzug Spaniens: Das Ateneo organisiert ihn 
 | | |
 | --- | --- |
 | **Datum** | Dienstag, 5. Januar 2027 |
-| **Start** | Noch nicht bestätigt (2026: 16:15 Uhr). Casino de la Exposición |
-| **Route** | Menéndez y Pelayo, Recaredo, María Auxiliadora, Ronda de Capuchinos, Resolana, Calle Feria, Plaza del Duque, Campana, Reyes Católicos, Triana-Brücke, San Jacinto, República Argentina, Plaza de Cuba und Asunción (voraussichtlich) |
-| **Ziel** | Rückkehr zum Casino de la Exposición über die Remedios-Brücke und den Paseo de las Delicias; 2026 endete der Umzug gegen 22:00 Uhr |
+| **Start** | 16:00 Uhr. Casino de la Exposición, Avenida de María Luisa |
+| **Route** | Menéndez y Pelayo, Recaredo, María Auxiliadora, Ronda de Capuchinos, Resolana, Calle Feria, Plaza del Duque, Campana, Reyes Católicos, Triana-Brücke, San Jacinto, República Argentina, Plaza de Cuba und Asunción |
+| **Ziel** | Calle Palos de la Frontera, über die Remedios-Brücke und den Paseo de las Delicias; zwischen 22:00 und 22:15 Uhr |
 | **Preis** | Kostenlos |
 
-Den neuen Startpunkt gab das Ateneo im Oktober 2026 bekannt. Die oben genannte Route ist die voraussichtliche, die die Lokalpresse veröffentlicht hat; das Ateneo bestätigt Straßen und Durchgangszeiten im Dezember. Prüfen Sie sie vor dem Besuch.
+Ungefähre Durchgangszeiten: Resolana 17:55 Uhr, Campana 18:45 Uhr und Plaza de Cuba zwischen 20:00 und 20:30 Uhr. Die vollständige Route steht auf der Website des Ateneo, cabalgatasevilla.es.
 
 ## Wo steht man am besten?
 

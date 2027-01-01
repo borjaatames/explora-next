@@ -1,11 +1,11 @@
 ---
 titulo: "Cavalgada dos Reis Magos em Barcelona 2027: horário, percurso e onde ver"
-descripcion: "Cavalgada dos Reis Magos de Barcelona 2027: terça-feira, 5 de janeiro. Os Reis chegam de barco ao Portal de la Pau e a cavalgada vai da Ciutadella a Montjuïc. Horários de 2026, onde ficar, metro e conselhos com crianças."
+descripcion: "Cavalgada dos Reis Magos de Barcelona 2027: terça-feira, 5 de janeiro. Os Reis chegam de barco ao Portal de la Pau e a cavalgada vai da Ciutadella a Montjuïc. Horários oficiais, onde ficar, metro e conselhos com crianças."
 metaTitle: "Cavalgada dos Reis Magos Barcelona 2027: horário e percurso"
 categoria: "barcelona"
 slug: "cavalgada-reis-magos-barcelona"
 fecha: "2026-12-06"
-fecha_actualizacion: "2026-12-06"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -27,12 +27,12 @@ slugs:
   it: cavalcata-re-magi-barcellona
   pt: cavalgada-reis-magos-barcelona
 reservasArriba: true
-respuestaCorta: "A Cavalgada dos Reis Magos de Barcelona (Cavalcada de Reis) é na **terça-feira, 5 de janeiro de 2027**. A câmara municipal ainda não publicou os horários; em 2026 os Reis **chegaram de barco ao Portal de la Pau às 16h30** e a cavalgada saiu às **18h00** da avinguda del Marquès de l'Argentera, junto à **Ciutadella**, para terminar por volta das 21h10 na **Fonte Mágica de Montjuïc**. É **grátis**."
+respuestaCorta: "A Cavalgada dos Reis Magos de Barcelona (Cavalcada de Reis) é na **terça-feira, 5 de janeiro de 2027**. Os Reis **chegam de barco ao Portal de la Pau às 16h30** e a cavalgada sai às **18h00** da avinguda del Marquès de l'Argentera, junto à **Ciutadella**, para terminar por volta das 21h10 na **Fonte Mágica de Montjuïc**. É **grátis**."
 faq:
   - pregunta: "A que horas é a Cavalgada dos Reis Magos de Barcelona em 2027?"
-    respuesta: "Na terça-feira, 5 de janeiro de 2027. Os horários oficiais não estão publicados; em 2026 a chegada por mar foi às 16h30 e a cavalgada atravessou a cidade das 18h00 às 21h10."
+    respuesta: "Na terça-feira, 5 de janeiro de 2027. Os Reis chegam por mar às 16h30 e a cavalgada atravessa a cidade das 18h00 até cerca das 21h10."
   - pregunta: "Qual é o percurso?"
-    respuesta: "Em 2026 foi da avinguda del Marquès de l'Argentera à Fonte Mágica de Montjuïc, pelo passeig de Colom, Paral·lel, Sant Antoni, carrer de Sepúlveda e plaça d'Espanya. O de 2027 está por confirmar."
+    respuesta: "Vai da avinguda del Marquès de l'Argentera à Fonte Mágica de Montjuïc, pelo passeig de Colom, Paral·lel, Sant Antoni, carrer de Sepúlveda e plaça d'Espanya. É o mesmo percurso de 2026."
   - pregunta: "Onde é melhor ver?"
     respuesta: "No Paral·lel ou no carrer de Sepúlveda há mais espaço do que no passeig de Colom. Com crianças pequenas, as cavalgadas de bairro são mais curtas e calmas."
   - pregunta: "É preciso pagar ou reservar?"
@@ -60,12 +60,12 @@ Em Barcelona os Reis Magos chegam por mar. Desembarcam no porto, o presidente da
 | | |
 | --- | --- |
 | **Data** | Terça-feira, 5 de janeiro de 2027 |
-| **Partida** | Por confirmar (18h00 em 2026). Avinguda del Marquès de l'Argentera, junto ao parque da Ciutadella |
-| **Percurso** | Por confirmar. Em 2026: passeig de Colom, avinguda del Paral·lel, Sant Antoni, carrer de Sepúlveda e plaça d'Espanya |
-| **Chegada** | Fonte Mágica de Montjuïc (avinguda de la Reina Maria Cristina); por volta das 21h10 em 2026 |
+| **Partida** | 18h00. Avinguda del Marquès de l'Argentera, junto ao parque da Ciutadella |
+| **Percurso** | Passeig de Colom (18h35), monumento a Colombo (18h55), avinguda del Paral·lel com ronda de Sant Pau (19h30), mercado de Sant Antoni (19h45) e carrer de Sepúlveda (20h10-20h30) |
+| **Chegada** | Fonte Mágica de Montjuïc (avinguda de la Reina Maria Cristina); por volta das 21h10 |
 | **Preço** | Grátis |
 
-Antes da cavalgada, os Reis chegam de barco ao Portal de la Pau, ao fundo da Rambla (às 16h30 em 2026). A câmara municipal publica o percurso, as horas de passagem e as zonas reservadas a pessoas com mobilidade reduzida no final de dezembro em barcelona.cat/nadal.
+Antes da cavalgada, os Reis chegam de barco ao Portal de la Pau, ao fundo da Rambla (às 16h30). As horas de passagem são aproximadas; as alterações de última hora e as zonas reservadas a pessoas com mobilidade reduzida estão em barcelona.cat/nadal.
 
 ## Onde ficar?
 

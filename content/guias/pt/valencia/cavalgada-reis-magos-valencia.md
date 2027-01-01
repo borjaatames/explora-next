@@ -5,7 +5,7 @@ metaTitle: "Cavalgada dos Reis Magos Valência 2027: horário e percurso"
 categoria: "valencia"
 slug: "cavalgada-reis-magos-valencia"
 fecha: "2026-12-06"
-fecha_actualizacion: "2026-12-06"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -49,7 +49,7 @@ Na tarde de 5 de janeiro os Reis Magos atravessam o centro de Valência entre ca
 
 | Plano | Duração | Preço desde |
 | --- | --- | --- |
-| [Valência em família: tour privado com churros e Museu das Ciências](/en/cities/valencia/activities/valencia-private-family-tour-churros-science-museum) | 3 h | 82 € por pessoa |
+| [Valência em família: tour privado com churros e Museu das Ciências](/en/cities/valencia/activities/valencia-private-family-tour-churros-science-museum) | 3 h | 90 € por pessoa |
 | [Tuk-tuk privado por Valência](/en/cities/valencia/activities/valencia-private-tuk-tuk-tour-1-hour), 4,80★ (117) | 1 h | 30 € por pessoa |
 | [Workshop de paella com tapas e bebidas](/en/cities/valencia/activities/valencia-evening-paella-workshop-tapas-drinks), 4,90★ (434) | 3 h | 65 € |
 
@@ -65,7 +65,7 @@ Na tarde de 5 de janeiro os Reis Magos atravessam o centro de Valência entre ca
 | **Chegada** | Plaza del Ayuntamiento e avenida del Marqués de Sotelo |
 | **Preço** | Grátis |
 
-Os carros alegóricos concentram-se antes no paseo de la Alameda. A chegada dos Reis por mar ao porto, habitual ao início da tarde, está por confirmar para 2027: a câmara municipal publica o programa completo no final de dezembro.
+Os carros alegóricos concentram-se antes no paseo de la Alameda. Antes, às **16h30**, os Reis chegam de barco à Marina Norte. Ao longo do percurso alugam-se cadeiras por 5 €.
 
 ## Onde ficar?
 

@@ -1,11 +1,11 @@
 ---
 titulo: "Cavalcade des Rois mages à Barcelone 2027 : horaire, parcours et où la voir"
-descripcion: "Cavalcade des Rois mages de Barcelone 2027 : mardi 5 janvier. Les Rois arrivent en bateau au Portal de la Pau et la cavalcade va de la Ciutadella à Montjuïc. Horaires de 2026, où se placer, métro et conseils avec des enfants."
+descripcion: "Cavalcade des Rois mages de Barcelone 2027 : mardi 5 janvier. Les Rois arrivent en bateau au Portal de la Pau et la cavalcade va de la Ciutadella à Montjuïc. Horaires officiels, où se placer, métro et conseils avec des enfants."
 metaTitle: "Cavalcade des Rois mages Barcelone 2027 : horaire et parcours"
 categoria: "barcelona"
 slug: "cavalcade-rois-mages-barcelone"
 fecha: "2026-12-06"
-fecha_actualizacion: "2026-12-06"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -27,12 +27,12 @@ slugs:
   it: cavalcata-re-magi-barcellona
   pt: cavalgada-reis-magos-barcelona
 reservasArriba: true
-respuestaCorta: "La cavalcade des Rois mages de Barcelone (Cavalcada de Reis) a lieu le **mardi 5 janvier 2027**. La mairie n'a pas encore publié les horaires ; en 2026, les Rois sont **arrivés en bateau au Portal de la Pau à 16 h 30** et la cavalcade est partie à **18 h** de l'avinguda del Marquès de l'Argentera, près de la **Ciutadella**, pour se terminer vers 21 h 10 à la **Fontaine magique de Montjuïc**. C'est **gratuit**."
+respuestaCorta: "La cavalcade des Rois mages de Barcelone (Cavalcada de Reis) a lieu le **mardi 5 janvier 2027**. Les Rois **arrivent en bateau au Portal de la Pau à 16 h 30** et la cavalcade part à **18 h** de l'avinguda del Marquès de l'Argentera, près de la **Ciutadella**, pour se terminer vers 21 h 10 à la **Fontaine magique de Montjuïc**. C'est **gratuit**."
 faq:
   - pregunta: "À quelle heure a lieu la cavalcade des Rois mages de Barcelone en 2027 ?"
-    respuesta: "Le mardi 5 janvier 2027. Les horaires officiels ne sont pas publiés ; en 2026, l'arrivée par la mer a eu lieu à 16 h 30 et la cavalcade a traversé la ville de 18 h à 21 h 10."
+    respuesta: "Le mardi 5 janvier 2027. Les Rois arrivent par la mer à 16 h 30 et la cavalcade traverse la ville de 18 h à 21 h 10 environ."
   - pregunta: "Quel est le parcours ?"
-    respuesta: "En 2026, elle allait de l'avinguda del Marquès de l'Argentera à la Fontaine magique de Montjuïc, par le passeig de Colom, le Paral·lel, Sant Antoni, le carrer de Sepúlveda et la plaça d'Espanya. Celui de 2027 reste à confirmer."
+    respuesta: "Elle va de l'avinguda del Marquès de l'Argentera à la Fontaine magique de Montjuïc, par le passeig de Colom, le Paral·lel, Sant Antoni, le carrer de Sepúlveda et la plaça d'Espanya. C'est le même parcours qu'en 2026."
   - pregunta: "Où se placer pour bien la voir ?"
     respuesta: "Il y a plus de place sur le Paral·lel ou carrer de Sepúlveda que sur le passeig de Colom. Avec de jeunes enfants, les cavalcades de quartier sont plus courtes et plus calmes."
   - pregunta: "Faut-il payer ou réserver ?"
@@ -60,12 +60,12 @@ actividades:
 | | |
 | --- | --- |
 | **Date** | Mardi 5 janvier 2027 |
-| **Départ** | À confirmer (18 h en 2026). Avinguda del Marquès de l'Argentera, près du parc de la Ciutadella |
-| **Parcours** | À confirmer. En 2026 : passeig de Colom, avinguda del Paral·lel, Sant Antoni, carrer de Sepúlveda et plaça d'Espanya |
-| **Arrivée** | Fontaine magique de Montjuïc (avinguda de la Reina Maria Cristina) ; vers 21 h 10 en 2026 |
+| **Départ** | 18 h. Avinguda del Marquès de l'Argentera, près du parc de la Ciutadella |
+| **Parcours** | Passeig de Colom (18 h 35), monument à Colomb (18 h 55), avinguda del Paral·lel à l'angle de la ronda de Sant Pau (19 h 30), marché de Sant Antoni (19 h 45) et carrer de Sepúlveda (20 h 10-20 h 30) |
+| **Arrivée** | Fontaine magique de Montjuïc (avinguda de la Reina Maria Cristina) ; vers 21 h 10 |
 | **Prix** | Gratuit |
 
-Avant la cavalcade, les Rois arrivent en bateau au Portal de la Pau, au bas de la Rambla (à 16 h 30 en 2026). La mairie publie le parcours, les horaires de passage et les zones réservées aux personnes à mobilité réduite fin décembre sur barcelona.cat/nadal.
+Avant la cavalcade, les Rois arrivent en bateau au Portal de la Pau, au bas de la Rambla (à 16 h 30). Les horaires de passage sont indicatifs ; les changements de dernière minute et les zones réservées aux personnes à mobilité réduite sont sur barcelona.cat/nadal.
 
 ## Où se placer ?
 
