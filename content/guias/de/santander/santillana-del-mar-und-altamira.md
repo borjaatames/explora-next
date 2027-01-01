@@ -6,7 +6,7 @@ respuestaCorta: "Santillana del Mar liegt **30 km von Santander** und das **Alta
 categoria: "santander"
 slug: "santillana-del-mar-und-altamira"
 fecha: "2026-12-11"
-fecha_actualizacion: "2026-12-11"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -57,8 +57,8 @@ faq:
 
 | Wenn du … suchst | Option | Ab |
 | --- | --- | --- |
-| Santillana und Altamira mit Guide | [From Santander: Santillana del Mar and Altamira Museum guided tour](/en/cities/santander/activities/santander-santillana-del-mar-altamira-tour), 4,8★ (162) | 68 € |
-| Comillas und San Vicente dazu | [From Santander: Santillana, Altamira, Comillas and San Vicente small-group tour](/en/cities/santander/activities/santander-santillana-altamira-comillas-san-vicente-tour), 4,8★ (95) | 90 € |
+| Santillana und Altamira mit Guide | [From Santander: Santillana del Mar and Altamira Museum guided tour](/en/cities/santander/activities/santander-santillana-del-mar-altamira-tour), 4,8★ (162) | 60 € |
+| Comillas und San Vicente dazu | [From Santander: Santillana, Altamira, Comillas and San Vicente small-group tour](/en/cities/santander/activities/santander-santillana-altamira-comillas-san-vicente-tour), 4,8★ (95) | 72 € |
 | Gaudí und der Mammutbaumwald | [From Santander: Gaudí's El Capricho with ticket, Santillana del Mar and sequoia forest](/en/cities/santander/activities/santander-gaudi-capricho-santillana-sequoia-forest), 4,6★ (114) | 45 € |
 | Originale Malereien | [From Santander: El Castillo and Las Monedas caves, Palaeolithic art](/en/cities/santander/activities/santander-el-castillo-caves-paleolithic-art), 4,9★ (76) | 110 € |
 

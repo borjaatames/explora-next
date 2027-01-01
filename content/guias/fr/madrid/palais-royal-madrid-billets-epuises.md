@@ -1,11 +1,11 @@
 ---
 titulo: 'Billet Palais royal de Madrid : prix, entrée gratuite et si c''est complet'
-descripcion: 'Palais royal de Madrid : billet à 18 € en ligne, visite guidée officielle 26 €, gratuit du lundi au jeudi en fin de journée (UE) et que faire si c''est complet.'
+descripcion: 'Palais royal de Madrid : billet à 21 € en ligne, visite guidée officielle 29 €, gratuit du lundi au jeudi en fin de journée (UE) et que faire si c''est complet.'
 metaTitle: 'Palais royal Madrid billet : prix et gratuité'
 categoria: madrid
 slug: palais-royal-madrid-billets-epuises
 fecha: "2026-05-25"
-fecha_actualizacion: "2026-10-02"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -27,10 +27,10 @@ slugs:
   it: palazzo-reale-madrid-biglietti-esauriti
   pt: palacio-real-madrid-bilhetes-esgotados
 reservasArriba: true
-respuestaCorta: 'L''entrée générale coûte **18 €** sur `tickets.patrimonionacional.es`. Si votre créneau est complet, essayez une autre heure, la **visite guidée officielle (26 €)** ou le **guichet**, qui vend jusqu''à une heure avant la fermeture. Si vous êtes citoyen de l''UE ou d''Amérique latine, l''entrée est **gratuite du lundi au jeudi pendant les deux dernières heures**, uniquement au guichet. Et une **visite avec billet inclus** vous garantit l''accès à partir de 36 €.'
+respuestaCorta: 'L''entrée générale coûte **21 €** sur `tickets.patrimonionacional.es`. Si votre créneau est complet, essayez une autre heure, la **visite guidée officielle (29 €)** ou le **guichet**, qui vend jusqu''à une heure avant la fermeture. Si vous êtes citoyen de l''UE ou d''Amérique latine, l''entrée est **gratuite du lundi au jeudi pendant les deux dernières heures**, uniquement au guichet. Et une **visite avec billet inclus** vous garantit l''accès à partir de 36 €.'
 webOficial:
   url: https://tickets.patrimonionacional.es/
-  precio: "Entrée générale 18 €"
+  precio: "Entrée générale 21 €"
 actividades:
   - palacio-real-visita-guiada-golden-tour
   - palacio-real-tour-premium-skip-line
@@ -64,11 +64,11 @@ Le Palais royal de Madrid vend des billets horodatés sur le site officiel de Pa
 | Groupe avec guide expert | [Madrid impériale : Palais royal et Madrid des Habsbourg en privé](/fr/cities/madrid/activities/madrid-imperial-palais-royal-habsbourg-visite-privee) | 360 € par groupe |
 | Groupe avec guide expert | [Visite premium avec billets coupe-file](/en/cities/madrid/activities/royal-palace-premium-tour-skip-line) (uniquement en espagnol et anglais), 5★ (59) | 45 € |
 | Palais et centre historique | [Palais royal et cathédrale de l'Almudena](/en/cities/madrid/activities/royal-palace-almudena-cathedral-tour), 4,5★ (9) | 54 € |
-| Rien que pour vous | [Visite privée avec guide officiel](/en/cities/madrid/activities/royal-palace-madrid-private-tour) | 141 € |
+| Rien que pour vous | [Visite privée avec guide officiel](/en/cities/madrid/activities/royal-palace-madrid-private-tour) | 148,44 € |
 
 ## 1. Retournez sur le site officiel
 
-Le site officiel de vente est `tickets.patrimonionacional.es`. L'entrée générale coûte **18 €** (9 € de 5 à 16 ans, pour les plus de 65 ans et les étudiants jusqu'à 25 ans), plus **0,77 €** de frais de gestion par billet en ligne. Elle inclut l'Armurerie royale. Les moins de 5 ans entrent gratuitement.
+Le site officiel de vente est `tickets.patrimonionacional.es`. L'entrée générale coûte **21 €** (10 € pour les plus de 65 ans et les étudiants jusqu'à 25 ans), plus **0,77 €** de frais de gestion par billet en ligne. Elle inclut l'Armurerie royale. Les moins de 18 ans entrent gratuitement.
 
 - **Regardez d'autres heures le même jour.** La visite libre dure environ 45 minutes : un créneau plus tardif ne bouleverse pas votre programme.
 - **Regardez à l'avance.** En octobre 2026, le site vendait déjà des dates jusqu'en janvier 2027.
@@ -79,8 +79,8 @@ Le site officiel de vente est `tickets.patrimonionacional.es`. L'entrée génér
 
 Si la visite libre est complète, regardez les autres formules du même site, qui ont leurs propres créneaux :
 
-- **Visite guidée officielle (26 €) :** avec le personnel de Patrimonio Nacional, en espagnol, en anglais ou en italien. En anglais, il y a des départs du lundi au samedi à 10 h 45, 11 h 45, 13 h 45 et 15 h 15.
-- **Palais + Galerie des collections royales (24 €) :** l'entrée à la Galerie est valable sept jours avant ou après votre visite du palais.
+- **Visite guidée officielle (29 €) :** avec le personnel de Patrimonio Nacional, en espagnol, en anglais ou en italien. En anglais, il y a des départs du lundi au samedi à 10 h 45, 11 h 45, 13 h 45 et 15 h 15.
+- **Palais + Galerie des collections royales (27 €) :** l'entrée à la Galerie est valable sept jours avant ou après votre visite du palais.
 - **Palais + Cuisines royales (24 €) :** ajoute les cuisines historiques du palais.
 
 ## 3. Le guichet et l'entrée gratuite

@@ -4,7 +4,7 @@ descripcion: 'Alhambra o Real Alcázar de Sevilla: precio, antelación para rese
 categoria: granada
 slug: alhambra-o-alcazar-de-sevilla
 fecha: "2026-08-13"
-fecha_actualizacion: "2026-10-06"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -45,7 +45,7 @@ faq:
   respuesta: 'El Alcázar. Es más corto, todo está en llano y los jardines, con el laberinto y los pavos reales, entretienen a los niños. La Alhambra exige caminar mucho y respetar una hora fija en los Palacios Nazaríes, algo difícil con niños pequeños.'
 ---
 
-Si vas a estar en Granada y en Sevilla y solo te da para un gran monumento, **ve a la Alhambra**. Si tu viaje es solo Sevilla, o tienes medio día y poca paciencia para reservar, **el Real Alcázar** te dará casi la misma emoción con la mitad de logística. El resto de la guía es el porqué, con precios de 2026, tiempos y lo que hace única a cada visita.
+Si vas a estar en Granada y en Sevilla y solo te da para un gran monumento, **ve a la Alhambra**. Si tu viaje es solo Sevilla, o tienes medio día y poca paciencia para reservar, **el Real Alcázar** te dará casi la misma emoción con la mitad de logística. El resto de la guía es el porqué, con precios de 2027, tiempos y lo que hace única a cada visita.
 
 ## Comparativa rápida
 

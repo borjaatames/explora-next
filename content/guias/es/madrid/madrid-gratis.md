@@ -5,7 +5,7 @@ respuestaCorta: 'El **Prado es gratis de lunes a sábado de 18:00 a 20:00** (dom
 categoria: "madrid"
 slug: "madrid-gratis"
 fecha: "2026-05-02"
-fecha_actualizacion: "2026-10-23"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -100,7 +100,7 @@ Los museos estatales comparten patrón, sábado tarde y domingo mañana: en un f
 ## Lo que sí merece pagar
 
 1. **El Prado a las 10:00 (15 €).** El mejor billete de Madrid: Velázquez sin nadie delante.
-2. **El Escorial y el Valle de Cuelgamuros** (14 € y 9 €): a 50 km y otro mundo. Sin coche, excursiones de día a 50-70 € con todo el transporte.
+2. **El Escorial y el Valle de Cuelgamuros** (15 € y 9 €): a 50 km y otro mundo. Sin coche, excursiones de día a 50-70 € con todo el transporte.
 3. **Un flamenco honesto (30-40 €)**, no los de la Plaza Mayor con cena: [qué tablao elegir](/guias/madrid/flamenco-madrid-que-tablao-elegir).
 4. **La azotea del Círculo de Bellas Artes (5 €):** mejores vistas que cualquier rooftop de moda, a una décima parte del precio.
 

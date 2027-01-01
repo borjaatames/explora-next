@@ -6,7 +6,7 @@ respuestaCorta: "**Comillas** is **50 km from Santander** (45 minutes) and takes
 categoria: "santander"
 slug: "what-to-see-in-comillas"
 fecha: "2026-12-11"
-fecha_actualizacion: "2026-12-11"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -56,8 +56,8 @@ faq:
 
 | If you want… | Option | From |
 | --- | --- | --- |
-| Comillas and El Capricho from Santander | [From Santander: Comillas, modernism and Gaudí's El Capricho](/en/cities/santander/activities/santander-comillas-modernism-gaudi-capricho), 4.7★ (30) | €69 |
-| With Santillana, Altamira and San Vicente | [From Santander: Santillana, Altamira, Comillas and San Vicente small-group tour](/en/cities/santander/activities/santander-santillana-altamira-comillas-san-vicente-tour), 4.8★ (95) | €90 |
+| Comillas and El Capricho from Santander | [From Santander: Comillas, modernism and Gaudí's El Capricho](/en/cities/santander/activities/santander-comillas-modernism-gaudi-capricho), 4.7★ (30) | €67 |
+| With Santillana, Altamira and San Vicente | [From Santander: Santillana, Altamira, Comillas and San Vicente small-group tour](/en/cities/santander/activities/santander-santillana-altamira-comillas-san-vicente-tour), 4.8★ (95) | €72 |
 | El Capricho, Santillana and the sequoias | [From Santander: Gaudí's El Capricho with ticket, Santillana del Mar and sequoia forest](/en/cities/santander/activities/santander-gaudi-capricho-santillana-sequoia-forest), 4.6★ (114) | €45 |
 | Privately, at your own pace | [From Santander: private day tour to Santillana and Comillas](/en/cities/santander/activities/from-santander-private-day-tour-santillana-comillas), 4.5★ (5) | €479 |
 

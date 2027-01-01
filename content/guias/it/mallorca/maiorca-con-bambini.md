@@ -4,7 +4,7 @@ descripcion: 'Guida a Maiorca con bambini: le migliori spiagge per famiglie, Pal
 categoria: mallorca
 slug: maiorca-con-bambini
 fecha: "2026-09-01"
-fecha_actualizacion: "2026-09-26"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-10-27"
 autor: Borja
 publicada: true
@@ -26,7 +26,7 @@ slugs:
   it: maiorca-con-bambini
   pt: maiorca-com-criancas
 reservasArriba: true
-respuestaCorta: 'Dormi al **nord (Alcúdia)**, con spiagge dall''acqua bassa, e non cercare di vedere tutta l''isola. Gli imperdibili: il **treno di Sóller** (mezza giornata dal nord, da 56 €), le **Cuevas del Drach** con concerto in barca (54 €) e il **Palma Aquarium** per una giornata nuvolosa (30,50 €).'
+respuestaCorta: 'Dormi al **nord (Alcúdia)**, con spiagge dall''acqua bassa, e non cercare di vedere tutta l''isola. Gli imperdibili: il **treno di Sóller** (mezza giornata dal nord, da 56 €), le **Cuevas del Drach** con concerto in barca (57 €) e il **Palma Aquarium** per una giornata nuvolosa (30,50 €).'
 opciones:
   - ficha: tren-soller-tranvia-medio-dia-desde-el-norte
     etiqueta: Treno di Sóller
@@ -65,7 +65,7 @@ faq:
 | Giornata nuvolosa | [Palma Aquarium](/it/cities/mallorca/activities/biglietto-palma-aquarium), 4,5★ (3.744) | 30,5 € |
 | Treno di Sóller dal nord | [Treno e tram di Sóller, mezza giornata](/en/cities/mallorca/activities/soller-train-tram-half-day-from-the-north), 4,4★ (381) | 56 € |
 | Treno, tram e barca | [Giro dell'isola con il treno di Sóller](/it/cities/mallorca/activities/giro-maiorca-treno-soller-tram-barca), 4,4★ (4.540) | 103 € |
-| Grotte con concerto in barca | [Cuevas del Drach da Alcúdia](/en/cities/mallorca/activities/drach-caves-from-alcudia), 4,3★ (641) | 54 € |
+| Grotte con concerto in barca | [Cuevas del Drach da Alcúdia](/en/cities/mallorca/activities/drach-caves-from-alcudia), 4,3★ (641) | 57 € |
 | Grotte da Palma | [Cuevas del Drach con concerto e barca](/en/cities/mallorca/activities/drach-caves-concert-boat-from-palma), 4,4★ (1.489) | 54 € |
 | Delfini in libertà | [Avvistamento delfini da Alcúdia](/it/cities/mallorca/activities/alcudia-avvistamento-delfini-garantito-coll-baix), 4,8★ (3.435) | 90 € |
 | Avventura tra gli alberi | [Forestal Park](/it/cities/mallorca/activities/forestal-park-maiorca-parco-avventura), 4,8★ (277) | 26 € |

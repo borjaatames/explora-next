@@ -1,15 +1,15 @@
 ---
 titulo: 'El Escorial tickets: price, free Wednesdays and Sundays, and what to do if sold out'
-descripcion: 'El Escorial Monastery tickets: €14 general, €22 with a guided visit. Free on Wednesday and Sunday afternoons for EU citizens, and what to do if sold out.'
+descripcion: 'El Escorial Monastery tickets: €15 general, €23 with a guided visit. Free on Wednesday and Sunday afternoons for EU citizens, and what to do if sold out.'
 metaTitle: 'El Escorial tickets: price and free entry'
 categoria: madrid
 slug: el-escorial-tickets-sold-out
 fecha: "2026-07-14"
-fecha_actualizacion: "2026-10-04"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
-datosComprobados: '2026-11-06'
+datosComprobados: '2027-01-01'
 imagen_portada: /images/guias/el-escorial-entradas-agotadas.jpg
 imagen_alt: Main facade of the Royal Monastery of San Lorenzo de El Escorial
 tiempo_lectura: 4
@@ -28,17 +28,17 @@ slugs:
   it: escorial-biglietti-esauriti
   pt: escorial-bilhetes-esgotados
 reservasArriba: true
-respuestaCorta: 'General admission to the Monastery costs **€14** (plus a €0.77 online booking fee) on `tickets.patrimonionacional.es`, and the **official guided visit €22**. **It is closed on Mondays.** If your slot is sold out, try another time or the **ticket office**. EU and Latin American citizens get in **free on Wednesday and Sunday afternoons**, at the ticket office only. And a **day trip from Madrid with entry included** sorts it from €62.'
+respuestaCorta: 'General admission to the Monastery costs **€15** (plus a €0.77 online booking fee) on `tickets.patrimonionacional.es`, and the **official guided visit €23**. **It is closed on Mondays.** If your slot is sold out, try another time or the **ticket office**. EU and Latin American citizens get in **free on Wednesday and Sunday afternoons**, at the ticket office only. And a **day trip from Madrid with entry included** sorts it from €62.'
 webOficial:
   url: https://tickets.patrimonionacional.es/
-  precio: "General admission €14"
+  precio: "General admission €15"
 actividades:
   - escorial-valle-cuelgamuros-excursion-grupo
   - el-escorial-monasterio-entrada
   - tour-privado-escorial-monasterio-real
 faq:
 - pregunta: How much does El Escorial cost?
-  respuesta: 'General admission is €14 and reduced €7 (ages 5 to 16, over-65s and students up to 25). Online there is a €0.77 booking fee per ticket. The official guided visit costs €22 (€15 reduced). Children under 5 go free.'
+  respuesta: 'General admission is €15 and reduced €8 (over-65s and students up to 25). Online there is a €0.77 booking fee per ticket. The official guided visit costs €23 (€16 reduced). Under-18s go free.'
 - pregunta: When is El Escorial free?
   respuesta: 'For citizens and residents of the EU and Latin America, on Wednesdays and Sundays from 15:00 to 18:00 (October to March) and from 15:00 to 19:00 (April to September), without a guide, at the ticket office only and with ID. On 18 May and 12 October it is free for everyone.'
 - pregunta: What day is El Escorial closed?
@@ -68,10 +68,10 @@ The Monastery of El Escorial sells its tickets on Patrimonio Nacional's official
 
 The official ticket site is `tickets.patrimonionacional.es`. Prices in force since 16 October 2025:
 
-- **General:** €14 (plus a €0.77 online booking fee).
-- **Reduced:** €7, for ages 5 to 16, over-65s and students up to 25 with a student card.
-- **Free:** children under 5, large families, people with a disability of 33% or more (and their companion), unemployed people, teachers and official guides. These free tickets are only issued at the ticket office.
-- **Official guided visit:** €22 (€15 reduced), about 2 hours. In Spanish, Tuesday to Sunday at 10:30, 11:00, 11:30, 12:00, 12:30 and 13:30. In English, Tuesday to Sunday at 10:45.
+- **General:** €15 (plus a €0.77 online booking fee).
+- **Reduced:** €8, for over-65s and students up to 25 with a student card.
+- **Free:** under-18s, large families, people with a disability of 33% or more (and their companion), unemployed people, teachers and official guides. These free tickets are only issued at the ticket office.
+- **Official guided visit:** €23 (€16 reduced), about 2 hours. In Spanish, Tuesday to Sunday at 10:30, 11:00, 11:30, 12:00, 12:30 and 13:30. In English, Tuesday to Sunday at 10:45.
 
 **Opening hours:** Tuesday to Sunday, 10:00 to 18:00 from October to March and 10:00 to 19:00 from April to September. **Closed on Mondays.** The ticket office and entrance close 1 hour 15 minutes earlier (at 16:45 in winter, at 17:45 in summer).
 
@@ -102,7 +102,7 @@ If you'd rather not depend on the ticket office, a day trip from Madrid includes
 ## Mistakes to avoid
 
 1. **Going on a Monday.** It's closed every Monday of the year.
-2. **Trusting old prices.** Some websites still say €12; since October 2025 it has been €14.
+2. **Trusting old prices.** Some websites still say €12 or €14; since 1 January 2027 it has been €15.
 3. **Buying from sites other than the official one.** Free tickets are never sold online: if a website "sells" you a free ticket, it isn't the official one.
 4. **Turning up for free entry at the last minute.** Entry closes 1 hour 15 minutes before closing time.
 

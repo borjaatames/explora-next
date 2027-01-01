@@ -1,11 +1,11 @@
 ---
 titulo: "Game of Thrones in Girona: alle Drehorte und eine Route zu Fuß"
-descripcion: "Game of Thrones Drehorte in Girona: Kathedralentreppe, El Call als Braavos, Sant Pere de Galligants. Route zu Fuß in 2 Stunden; Kleingruppentour ab 35 €."
+descripcion: "Game of Thrones Drehorte in Girona: Kathedralentreppe, El Call als Braavos, Sant Pere de Galligants. Route zu Fuß in 2 Stunden; Kleingruppentour ab 32 €."
 metaTitle: "Game of Thrones Girona: Drehorte & Tour"
 categoria: "girona"
 slug: "girona-game-of-thrones"
 fecha: "2026-04-26"
-fecha_actualizacion: "2026-10-02"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-10-27"
 autor: Borja
 publicada: true
@@ -26,7 +26,7 @@ faq:
   - pregunta: "Wie lange dauert die Game-of-Thrones-Route zu Fuß?"
     respuesta: "Etwa 2 Stunden in Ruhe: Alle Drehorte liegen in einem Radius von 500 Metern, fünf Minuten voneinander entfernt. Wenn du um 9:00 Uhr startest, bist du vor den Gruppen an der Kathedralentreppe und am späten Vormittag auf der Stadtmauer. Die Treppen der Pujada de Sant Domènec und der Aufstieg zur Mauer sind steil: Mit Kinderwagen oder eingeschränkter Mobilität lässt du sie besser aus."
   - pregunta: "Lohnt sich eine geführte Game-of-Thrones-Tour in Girona?"
-    respuesta: "Wenn du Fan bist, ja: Viele Ecken wurden digital bearbeitet und sind allein schwer wiederzuerkennen. Die Kleingruppentour (4,9★, ab 35 €) dauert 2 Stunden mit höchstens 10 Personen, und der Guide zeigt dir jede Szene auf einem iPad. Für Familien oder Gruppen ab vier Personen kostet die Privattour 260 € pro Gruppe (bis 8 Personen) und dauert 2 Std. 30 Min.; Eintritte in Baudenkmäler sind bei keiner inklusive."
+    respuesta: "Wenn du Fan bist, ja: Viele Ecken wurden digital bearbeitet und sind allein schwer wiederzuerkennen. Die Kleingruppentour (4,9★, ab 32 €) dauert 2 Stunden mit höchstens 10 Personen, und der Guide zeigt dir jede Szene auf einem iPad. Für Familien oder Gruppen ab vier Personen kostet die Privattour 260 € pro Gruppe (bis 8 Personen) und dauert 2 Std. 30 Min.; Eintritte in Baudenkmäler sind bei keiner inklusive."
   - pregunta: "Zu welcher Uhrzeit bekomme ich Fotos an der Kathedralentreppe ohne Menschenmassen?"
     respuesta: "Vor 9:30 Uhr oder nach 19:00 Uhr. Die 90 Stufen, die die Große Septe von Baelor spielten, füllen sich ab 11:00 Uhr mit Gruppen, und mittags hast du hundert Leute mit im Bild."
 slugs:
@@ -37,7 +37,7 @@ slugs:
   it: girona-trono-di-spade
   pt: girona-guerra-dos-tronos
 reservasArriba: true
-respuestaCorta: 'Girona war in der sechsten Staffel **Braavos und Königsmund**. Die Drehorte (die Kathedralentreppe, El Call, Sant Pere de Galligants, die Häuser am Onyar) liegen fünf Minuten voneinander entfernt: Du siehst sie zu Fuß an einem Vormittag und ohne etwas zu bezahlen. Mit Guide vergleicht die **Kleingruppentour** (4,9★, ab 35 €) jede Szene auf einem iPad mit dem echten Ort.'
+respuestaCorta: 'Girona war in der sechsten Staffel **Braavos und Königsmund**. Die Drehorte (die Kathedralentreppe, El Call, Sant Pere de Galligants, die Häuser am Onyar) liegen fünf Minuten voneinander entfernt: Du siehst sie zu Fuß an einem Vormittag und ohne etwas zu bezahlen. Mit Guide vergleicht die **Kleingruppentour** (4,9★, ab 32 €) jede Szene auf einem iPad mit dem echten Ort.'
 actividades:
   - girona-juego-de-tronos-tour-grupo-reducido
   - girona-juego-de-tronos-tour-privado
@@ -54,7 +54,7 @@ imagen_alt: "Die Treppe der Kathedrale von Girona"
 
 | Plan | Aktivität | Ab |
 | --- | --- | --- |
-| Am besten bewertet | [Game-of-Thrones-Tour in kleiner Gruppe](/en/cities/girona/activities/girona-game-of-thrones-small-group-tour), 4,9★ (951) | 35 € |
+| Am besten bewertet | [Game-of-Thrones-Tour in kleiner Gruppe](/en/cities/girona/activities/girona-game-of-thrones-small-group-tour), 4,9★ (951) | 32 € |
 | Nur für deine Gruppe | [Private Game-of-Thrones-Tour](/en/cities/girona/activities/girona-game-of-thrones-private-tour), Preis pro Gruppe | 260 € |
 | Geschichte Gironas und Drehorte | [Rundgang durch das Barri Vell](/en/cities/girona/activities/girona-walking-tour-small-group), 4,8★ (826) | 35 € |
 | Die Kathedrale von innen | [Kathedrale, Museu d'Art und Sant Feliu](/en/cities/girona/activities/girona-cathedral-art-museum-sant-feliu-ticket), 4,5★ (195) | 12 € |

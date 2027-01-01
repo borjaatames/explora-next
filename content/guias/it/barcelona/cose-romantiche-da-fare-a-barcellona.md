@@ -5,7 +5,7 @@ metaTitle: "Cosa fare in coppia a Barcellona: idee romantiche e prezzi"
 categoria: "barcelona"
 slug: "cose-romantiche-da-fare-a-barcellona"
 fecha: "2026-08-25"
-fecha_actualizacion: "2026-12-03"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -57,7 +57,7 @@ Barcellona ha tutto ciò che serve a un viaggio di coppia: mare, tramonti, edifi
 | [Tapas, vino e flamenco, tour privato](/it/cities/barcelona/activities/barcellona-tour-privato-tapas-vino-flamenco) | 3 h | 228 € (114 € a persona) | Una serata completa senza organizzare nulla |
 | [Flamenco al Palau Dalmases](/en/cities/barcelona/activities/palau-dalmases-flamenco-show-17th-century-palace) | 50-55 min | Da 60 € | Flamenco in un palazzo barocco |
 | [La Pedrera di sera con cava](/en/cities/barcelona/activities/casa-mila-night-experience-cava) | 1 h 30 min | 79 € | Spettacolo di luci in terrazza |
-| [Degustazione di vini in terrazza](/it/cities/barcelona/activities/barcellona-degustazione-vini-in-terrazza) | 2 h | 96 € | Sei vini con vista, di giorno |
+| [Degustazione di vini in terrazza](/it/cities/barcelona/activities/barcellona-degustazione-vini-in-terrazza) | 2 h | 120 € | Sei vini con vista, di giorno |
 | [Servizio fotografico privato VIP](/en/cities/barcelona/activities/vip-private-photoshoot-barcelona) | 1 h | 125 € a sessione | Anniversari, lune di miele, proposte di matrimonio |
 | [Tablao de Carmen con cena](/en/cities/barcelona/activities/tablao-de-carmen-flamenco-dinner-show-poble-espanyol) | Circa 3 h con cena | Da 176 € | Cena durante lo spettacolo |
 
@@ -94,7 +94,7 @@ Se preferite cenare durante lo spettacolo, il **Tablao de Carmen**, all'interno 
 
 ## Di giorno: vino con vista e foto
 
-- **Degustazione di vini su una terrazza:** sei vini spagnoli (spumante, bianchi, rosato e rossi) con stuzzichini, su una terrazza con vista su plaça de Catalunya e sul Passeig de Gràcia. Turni tra le 12:00 e le 18:00, 48 € a persona.
+- **Degustazione di vini su una terrazza:** sei vini spagnoli (spumante, bianchi, rosato e rossi) con stuzzichini, su una terrazza con vista su plaça de Catalunya e sul Passeig de Gràcia. Turni tra le 12:00 e le 18:00, 60 € a persona.
 - **Servizio fotografico privato VIP:** un'ora con un fotografo professionista negli angoli più famosi della città, compreso l'esterno della Sagrada Família, e 45-50 foto ritoccate per 125 € a sessione, non a persona.
 
 [actividad: barcelona-cata-de-vinos-azotea]

@@ -4,7 +4,7 @@ descripcion: "Majorque avec des enfants : les meilleures plages pour les famille
 categoria: mallorca
 slug: majorque-avec-des-enfants
 fecha: "2026-09-01"
-fecha_actualizacion: "2026-09-26"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-10-27"
 autor: Borja
 publicada: true
@@ -26,7 +26,7 @@ slugs:
   it: maiorca-con-bambini
   pt: maiorca-com-criancas
 reservasArriba: true
-respuestaCorta: "Logez dans le **nord (Alcúdia)**, avec ses plages aux eaux peu profondes, et ne cherchez pas à voir toute l'île. Les incontournables : le [**train de Sóller**](/en/cities/mallorca/activities/soller-train-tram-half-day-from-the-north) (demi-journée depuis le nord, à partir de 56 €), les [**grottes du Drach**](/en/cities/mallorca/activities/drach-caves-from-alcudia) avec concert en barque (54 €) et le [**Palma Aquarium**](/en/cities/mallorca/activities/palma-aquarium-entry-ticket) pour un jour nuageux (30,50 €)."
+respuestaCorta: "Logez dans le **nord (Alcúdia)**, avec ses plages aux eaux peu profondes, et ne cherchez pas à voir toute l'île. Les incontournables : le [**train de Sóller**](/en/cities/mallorca/activities/soller-train-tram-half-day-from-the-north) (demi-journée depuis le nord, à partir de 56 €), les [**grottes du Drach**](/en/cities/mallorca/activities/drach-caves-from-alcudia) avec concert en barque (57 €) et le [**Palma Aquarium**](/en/cities/mallorca/activities/palma-aquarium-entry-ticket) pour un jour nuageux (30,50 €)."
 opciones:
   - ficha: tren-soller-tranvia-medio-dia-desde-el-norte
     etiqueta: Train de Sóller
@@ -65,7 +65,7 @@ faq:
 | Jour nuageux | [Palma Aquarium](/en/cities/mallorca/activities/palma-aquarium-entry-ticket), 4,5★ (3 744) | 30,50 € |
 | Train de Sóller depuis le nord | [Train et tramway de Sóller, demi-journée](/en/cities/mallorca/activities/soller-train-tram-half-day-from-the-north), 4,4★ (381) | 56 € |
 | Train, tramway et bateau | [Tour de l'île avec le train de Sóller](/fr/cities/mallorca/activities/majorque-tour-ile-train-soller-tramway-bateau), 4,4★ (4 540) | 103 € |
-| Grottes avec concert en barque | [Grottes du Drach depuis Alcúdia](/en/cities/mallorca/activities/drach-caves-from-alcudia), 4,3★ (641) | 54 € |
+| Grottes avec concert en barque | [Grottes du Drach depuis Alcúdia](/en/cities/mallorca/activities/drach-caves-from-alcudia), 4,3★ (641) | 57 € |
 | Grottes depuis Palma | [Grottes du Drach avec concert et traversée en barque](/fr/cities/mallorca/activities/grottes-du-drach-concert-barque-depuis-palma), 4,4★ (1 489) | 54 € |
 | Dauphins sauvages | [Observation des dauphins depuis Alcúdia](/en/cities/mallorca/activities/alcudia-dolphin-watching), 4,8★ (3 435) | 90 € |
 | Aventure dans les arbres | [Forestal Park](/fr/cities/mallorca/activities/forestal-park-majorque-parcours-accrobranche), 4,8★ (277) | 26 € |

@@ -1,11 +1,11 @@
 ---
 titulo: "Barcellona in 1 giorno da Madrid: la gita fatta con criterio"
 descripcion: "Come sfruttare al massimo un giorno a Barcellona partendo da Madrid in AVE: Sagrada Família, Gotico, pranzo al Born, Park Güell e Bunker del Carmel."
-respuestaCorta: 'Barcellona in un giorno da Madrid è fattibile con disciplina: l''**AVE impiega circa 3 h** (Adif mantiene la limitazione di velocità fino a fine 2026), quindi partendo verso le 6:15 hai circa 10 ore in città. Prenota online con qualche giorno di anticipo la **Sagrada Família** (26 € sul sito ufficiale) e il **Park Güell** (18 €), gira il Gotico, pranza al Born e sali nel pomeriggio ai **Bunker del Carmel** (chiudono alle 17:30 d''inverno) per poi scendere a piedi al Park Güell e prendere il treno delle 19:30.'
+respuestaCorta: 'Barcellona in un giorno da Madrid è fattibile con disciplina: l''**AVE impiega circa 3 h**, quindi partendo verso le 6:15 hai circa 10 ore in città. Prenota online con qualche giorno di anticipo la **Sagrada Família** (26 € sul sito ufficiale) e il **Park Güell** (18 €), gira il Gotico, pranza al Born e sali nel pomeriggio ai **Bunker del Carmel** (chiudono alle 17:30 d''inverno) per poi scendere a piedi al Park Güell e prendere il treno delle 19:30.'
 categoria: "barcelona"
 slug: "barcellona-in-1-giorno"
 fecha: "2026-07-07"
-fecha_actualizacion: "2026-11-08"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-10-28"
 autor: Borja
 publicada: true
@@ -44,13 +44,13 @@ actividades:
   - catedral-de-barcelona-entrada
 ---
 
-Barcellona in un giorno da Madrid è **fattibile con disciplina**: l'AVE impiega circa 3 ore nel 2026, quindi partendo verso le 6:15 hai circa 10 ore in città. Ma non è Siviglia: i monumenti sono sparsi (Sagrada Família nell'Eixample, Park Güell al Carmel, il Gotico a Ciutat Vella), serve la metro per spostarsi tra uno e l'altro e quasi tutto richiede un **biglietto online prenotato con qualche giorno di anticipo**. La regola è rinunciare: quattro tappe buone valgono più di otto mediocri. Nel **2026, Anno Gaudí**, con la Torre di Gesù appena inaugurata (10 giugno), prenota con ancora più anticipo.
+Barcellona in un giorno da Madrid è **fattibile con disciplina**: l'AVE impiega circa 3 ore nel 2026, quindi partendo verso le 6:15 hai circa 10 ore in città. Ma non è Siviglia: i monumenti sono sparsi (Sagrada Família nell'Eixample, Park Güell al Carmel, il Gotico a Ciutat Vella), serve la metro per spostarsi tra uno e l'altro e quasi tutto richiede un **biglietto online prenotato con qualche giorno di anticipo**. La regola è rinunciare: quattro tappe buone valgono più di otto mediocri. Con la Torre di Gesù inaugurata a giugno 2026, prenota con ancora più anticipo.
 
 ## Il treno
 
 - **Andata:** AVE, Iryo o Ouigo da Atocha tra le 6:15 e le 7:00, arrivo a Sants tra le 9:25 e le 10:00. **Ritorno:** quello delle 19:30 con margine, o l'ultimo, verso le 20:00-20:30, al limite.
 - **Prezzo:** 70-100 € andata e ritorno con due o tre settimane di anticipo; 150-200 € all'ultimo momento. Il biglietto flessibile permette di anticipare il ritorno.
-- **Sants** è a 3 km dal centro: metro L3 o L5 (2,90 € la corsa singola; la T-casual da 10 viaggi, 13 € nel 2026, ti basta per tutto il giorno) o taxi (10-12 €). Lascia la valigia al deposito bagagli della stazione (da circa 5 € al giorno).
+- **Sants** è a 3 km dal centro: metro L3 o L5 (3 € la corsa singola; la T-casual da 10 viaggi, 13,60 € nel 2027, ti basta per tutto il giorno) o taxi (10-12 €). Lascia la valigia al deposito bagagli della stazione (da circa 5 € al giorno).
 
 ## Il piano
 

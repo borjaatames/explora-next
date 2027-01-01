@@ -4,7 +4,7 @@ descripcion: "Madrid in 3 Tagen mit Anspruch: Prado, El Escorial, Valle de Cuelg
 categoria: "madrid"
 slug: "madrid-in-3-tagen"
 fecha: "2026-05-17"
-fecha_actualizacion: "2026-11-01"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -110,10 +110,10 @@ Für kulturell interessierte europäische Gäste ist das der Tag, für den man a
 
 Es ist UNESCO-Weltkulturerbe, und um das spanische 16. Jahrhundert zu verstehen, gibt es keinen besseren Ort. Die Bibliothek mit ihren alten Bänden und Renaissance-Fresken beeindruckt auch 2026 noch.
 
-**Preise und Öffnungszeiten (2026):**
+**Preise und Öffnungszeiten (2027):**
 
-- Normaltarif: 14 €
-- Ermäßigt (5-16 Jahre, über 65, Studierende bis 25): 7 €
+- Normaltarif: 15 €
+- Ermäßigt (über 65, Studierende bis 25): 8 €; unter 18 frei
 - Montags geschlossen
 - Winter (Okt-März): 10:00-18:00 Uhr — Sommer (Apr-Sep): 10:00-19:00 Uhr
 - Kostenlos für Bürger:innen der EU und Iberoamerikas mittwochs und sonntags ab 15:00 Uhr (mit Schlange)

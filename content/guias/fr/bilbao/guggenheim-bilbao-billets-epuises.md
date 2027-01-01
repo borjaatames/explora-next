@@ -4,11 +4,11 @@ descripcion: 'Si votre horaire au Guggenheim est complet ou si la file au guiche
 categoria: bilbao
 slug: guggenheim-bilbao-billets-epuises
 fecha: "2026-07-08"
-fecha_actualizacion: "2026-10-23"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
-datosComprobados: "2026-10-27"
+datosComprobados: "2027-01-01"
 imagen_portada: /images/guias/guggenheim-bilbao-entradas-agotadas.jpg
 imagen_alt: Le bâtiment du musée Guggenheim Bilbao au bord de la ría du Nervión, avec ses courbes en titane
 tiempo_lectura: 4
@@ -26,10 +26,10 @@ slugs:
   it: guggenheim-bilbao-biglietti-esauriti
   pt: guggenheim-bilbao-bilhetes-esgotados
 reservasArriba: true
-respuestaCorta: 'Le Guggenheim est rarement complet toute la journée : le plus souvent, c''est **l''horaire que vous vouliez** qui est plein, ou il y a la queue au guichet les week-ends et les jours de pluie. Essayez un autre horaire sur le site officiel `guggenheim-bilbao.eus` (**12 €**, audioguide inclus) ou allez-y à l''ouverture. Si vous ne voulez prendre aucun risque, une **visite guidée avec billet** (à partir de 49 €) vous garantit l''accès.'
+respuestaCorta: 'Le Guggenheim est rarement complet toute la journée : le plus souvent, c''est **l''horaire que vous vouliez** qui est plein, ou il y a la queue au guichet les week-ends et les jours de pluie. Essayez un autre horaire sur le site officiel `guggenheim-bilbao.eus` (**15 €**, audioguide inclus) ou allez-y à l''ouverture. Si vous ne voulez prendre aucun risque, une **visite guidée avec billet** (à partir de 49 €) vous garantit l''accès.'
 webOficial:
   url: https://www.guggenheim-bilbao.eus/
-  precio: "Entrée générale 12 €"
+  precio: "Entrée générale 15 €"
 actividades:
   - guggenheim-bilbao-visita-guiada-entrada
   - guggenheim-bilbao-vip-grupo-reducido
@@ -38,7 +38,7 @@ faq:
 - pregunta: Peut-on acheter des billets pour le Guggenheim au guichet le jour même ?
   respuesta: 'Oui, tant qu''il reste de la place. Les guichets ferment une demi-heure avant la fermeture du musée, soit à 18 h 30 en horaires normaux. Les week-ends, à la Semaine sainte, en été et les jours de pluie, mieux vaut arriver avec un billet acheté sur le site officiel.'
 - pregunta: Quel jour le Guggenheim Bilbao est-il fermé ?
-  respuesta: 'Il est fermé le lundi, sauf certains lundis signalés : en 2026, il a ouvert les lundis de la Semaine sainte, ceux de l''été entre le 15 juin et le 7 septembre et le 12 octobre, et il ouvrira encore les 7 et 28 décembre. Il est fermé toute la journée le 25 décembre et le 1er janvier.'
+  respuesta: 'Il est fermé le lundi, sauf certains lundis signalés : en 2027, il ouvre le 4 janvier, les 22 et 29 mars, les lundis d''été du 21 juin au 13 septembre, le 11 octobre, le 1er novembre et les 6 et 27 décembre. Il est fermé toute la journée le 25 décembre et le 1er janvier.'
 - pregunta: Peut-on échanger ou se faire rembourser un billet du Guggenheim ?
   respuesta: 'Le musée indique qu''il ne rembourse pas les billets déjà émis. Si votre date n''est pas fixée, attendez qu''elle le soit avant d''acheter, ou choisissez une visite guidée d''un opérateur dont la fiche permet l''annulation.'
 - pregunta: Peut-on voir des œuvres du Guggenheim sans billet ?
@@ -62,12 +62,12 @@ Le Guggenheim Bilbao n'est presque jamais à court de places pour toute la journ
 
 ## 1. Retournez sur le site officiel
 
-La vente officielle se fait sur `guggenheim-bilbao.eus`. Le musée recommande de n'acheter que là pour éviter les fraudes aux billets. Le jour où nous avons vérifié, le billet général coûtait **12 €** et le tarif réduit **6 €** (étudiants de 18 à 26 ans, plus de 65 ans et retraités, sur justificatif au guichet). Les **moins de 18 ans entrent gratuitement**, et **tous les billets incluent l'audioguide**. Le tarif peut varier selon les expositions, alors vérifiez le prix du jour choisi.
+La vente officielle se fait sur `guggenheim-bilbao.eus`. Le musée recommande de n'acheter que là pour éviter les fraudes aux billets. Le jour où nous avons vérifié, le billet général coûtait **15 €** et le tarif réduit **7,50 €** (étudiants de 18 à 26 ans, plus de 65 ans et retraités, sur justificatif au guichet). Les **moins de 18 ans entrent gratuitement**, et **tous les billets incluent l'audioguide**. Le tarif peut varier selon les expositions, alors vérifiez le prix du jour choisi.
 
 - **Essayez d'autres horaires le même jour.** Si le vôtre est complet, il y a généralement plus de place à l'ouverture ou en fin d'après-midi qu'entre 11 h et 14 h.
-- **Tenez compte des horaires :** du mardi au dimanche, de **10 h à 19 h**. À la Semaine sainte et en été (du 15 juin au 13 septembre en 2026), fermeture à **20 h**, et les 24 et 31 décembre, à **17 h**.
-- **Vérifiez qu'il est ouvert ce jour-là.** Il est fermé le **lundi**, sauf les lundis signalés : pour la fin de 2026, les **7 et 28 décembre**. Il est aussi fermé le **25 décembre et le 1er janvier**.
-- **Si vous voulez le combiner avec le musée des Beaux-Arts,** il existe un billet commun à **16 €** pour les adultes.
+- **Tenez compte des horaires :** du mardi au dimanche, de **10 h à 19 h**. À la Semaine sainte et en été (du 15 juin au 13 septembre en 2027), fermeture à **20 h**, et les 24 et 31 décembre, à **17 h**.
+- **Vérifiez qu'il est ouvert ce jour-là.** Il est fermé le **lundi**, sauf les lundis signalés : en 2027, **le 4 janvier, les 22 et 29 mars, du 21 juin au 13 septembre, le 11 octobre, le 1er novembre et les 6 et 27 décembre**. Il est aussi fermé le **25 décembre et le 1er janvier**.
+- **Si vous voulez le combiner avec le musée des Beaux-Arts,** il existe un billet commun à **20 €** pour les adultes.
 
 Achetez une fois la date arrêtée : le musée indique qu'il **ne rembourse pas les billets déjà émis**.
 

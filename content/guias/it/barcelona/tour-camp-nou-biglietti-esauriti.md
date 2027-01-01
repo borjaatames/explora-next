@@ -1,11 +1,11 @@
 ---
-titulo: 'Tour dello Spotify Camp Nou: biglietti, prezzo e cosa include nel 2026'
-descripcion: 'Museo del Barça e Spotify Camp Nou nel 2026: 28 € il museo, 69 € con visita alla tribuna e 149 € il giorno della partita. Cosa include e cosa fare se esaurito.'
-metaTitle: 'Tour Camp Nou 2026: biglietti e prezzo'
+titulo: 'Tour dello Spotify Camp Nou: biglietti, prezzo e cosa include nel 2027'
+descripcion: 'Museo del Barça e Spotify Camp Nou nel 2027: 28 € il museo, 69 € con visita alla tribuna e 249 € il giorno della partita. Cosa include e cosa fare se esaurito.'
+metaTitle: 'Tour Camp Nou 2027: biglietti e prezzo'
 categoria: barcelona
 slug: tour-camp-nou-biglietti-esauriti
 fecha: "2026-08-21"
-fecha_actualizacion: "2026-11-06"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -28,7 +28,7 @@ slugs:
   it: tour-camp-nou-biglietti-esauriti
   pt: tour-camp-nou-bilhetes-esgotados
 reservasArriba: true
-respuestaCorta: 'Il **Barça Immersive Tour** (museo, belvedere sui lavori e sala 360°) costa **da 28 €** su `fcbarcelona.com`. A causa dei lavori, **non include il prato, gli spogliatoi né la sala stampa**. Per vedere lo stadio dall''interno c''è lo **Spotify Camp Nou Experience** (da 69 €), con guida e accesso al primo anello, e il **Match Day Tour** (da 149 €), solo nei giorni di partita e con passeggiata sul prato. Se il tuo orario è esaurito, il museo ha un **biglietto flessibile** senza orario fisso.'
+respuestaCorta: 'Il **Barça Immersive Tour** (museo, belvedere sui lavori e sala 360°) costa **da 28 €** su `fcbarcelona.com`. A causa dei lavori, **non include il prato, gli spogliatoi né la sala stampa**. Per vedere lo stadio dall''interno c''è lo **Spotify Camp Nou Experience** (da 69 €), con guida e accesso al primo anello, e il **Match Day Tour** (da 249 €), solo nei giorni di partita e con passeggiata sul prato. Se il tuo orario è esaurito, il museo ha un **biglietto flessibile** senza orario fisso.'
 webOficial:
   url: https://www.fcbarcelona.com/
   precio: "Barça Immersive Tour da 28 €"
@@ -41,7 +41,7 @@ faq:
 - pregunta: 'Quanto dura la visita al Museo del Barça?'
   respuesta: 'Circa un''ora. L''ultimo ingresso è 45 minuti prima della chiusura.'
 - pregunta: 'Il museo è aperto nei giorni di partita?'
-  respuesta: 'Sì, ma con orario ridotto. Per esempio, l''8 dicembre 2026, giorno di partita di Champions, chiude alle 15:00. Prima di prenotare, guarda il calendario di acquisto, che mostra già quegli orari.'
+  respuesta: 'Sì, ma con orario ridotto. Per esempio, l''8 dicembre 2026, giorno di partita di Champions, ha chiuso alle 15:00. Prima di prenotare, guarda il calendario di acquisto, che mostra già quegli orari.'
 - pregunta: 'I bambini pagano il biglietto?'
   respuesta: 'Da 0 a 3 anni entrano gratis (il biglietto si ritira in biglietteria). Da 4 a 10 anni pagano la tariffa bambini, da 21 €.'
 opciones:
@@ -60,13 +60,13 @@ Lo stadio del Barça è ancora in cantiere, e questo cambia ciò che vedi nel to
 | Il museo e il belvedere, niente di più | [Barça Immersive Tour (biglietto ufficiale)](/it/cities/barcelona/activities/camp-nou-museo-fc-barcellona-tour-immersivo), 4,3★ (12.092) | 30 € |
 | Museo con realtà virtuale e Robokeeper | [Total Experience](/it/cities/barcelona/activities/camp-nou-museo-fc-barcellona-total-experience), 4,2★ (979) | 54 € |
 | Entrare in tribuna con la guida | Spotify Camp Nou Experience, sul sito del club | 69 € |
-| Camminare sul prato | Match Day Tour, solo nei giorni di partita, sul sito del club | 149 € |
+| Camminare sul prato | Match Day Tour, solo nei giorni di partita, sul sito del club | 249 € |
 
 ## 1. Cosa include ogni biglietto
 
 - **Barça Immersive Tour (da 28 €):** il museo interattivo, con audioguida in 14 lingue; il **belvedere sui lavori**; la sala immersiva 360° «Spotify Camp Nou Live»; e la mostra sul progetto Espai Barça. Non include prato, spogliatoi, sala stampa né tunnel.
 - **Spotify Camp Nou Experience (da 69 €):** visita guidata con vista panoramica dello stadio e accesso al primo anello, di solito chiuso per i lavori. Include il museo. Ci sono turni in catalano, spagnolo e inglese alle 10:00, 12:00 e 14:00, e gli altri sono in inglese. Bisogna presentarsi all'Accesso 15 con 15 minuti di anticipo; se arrivi tardi, perdi la visita guidata ma puoi entrare al museo.
-- **Match Day Tour (da 149 €):** solo nei giorni di partita, qualche ora prima. Passi per il prato, le zone di gara e la tribuna d'onore. **Non include il biglietto per la partita** e non è adatto alle sedie a rotelle.
+- **Match Day Tour (da 249 €):** solo nei giorni di partita, qualche ora prima. Passi per il prato, le zone di gara e la tribuna d'onore. **Non include il biglietto per la partita** e non è adatto alle sedie a rotelle.
 
 **Tariffe del museo:** intero (dagli 11 ai 64 anni) da 28 €; over 65, studenti e bambini dai 4 ai 10 anni, da 21 €; da 0 a 3 anni, gratis.
 
@@ -74,7 +74,7 @@ Lo stadio del Barça è ancora in cantiere, e questo cambia ciò che vedi nel to
 
 - **Compra il biglietto flessibile del museo** (38 €): non ha orario fisso ed è valido fino al 28 febbraio 2027.
 - **Guarda un'altra fascia.** La più tranquilla di solito è il sabato dalle 15:00 alle 17:00, a meno che non ci sia partita.
-- **Evita i giorni di partita.** Il museo apre con orario ridotto: l'8 dicembre, per esempio, chiude alle 15:00.
+- **Evita i giorni di partita.** Il museo apre con orario ridotto: l'8 dicembre, per esempio, ha chiuso alle 15:00.
 - **Guarda da un rivenditore autorizzato**, come la scheda qui sotto: vende lo stesso biglietto ufficiale, a un prezzo un po' più alto, con cancellazione secondo le sue condizioni.
 
 [actividad: camp-nou-museo-fc-barcelona-tour-inmersivo]

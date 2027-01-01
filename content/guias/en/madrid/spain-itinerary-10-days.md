@@ -5,7 +5,7 @@ metaTitle: 'Spain Itinerary 10 Days: the Route by Train'
 categoria: "madrid"
 slug: "spain-itinerary-10-days"
 fecha: "2026-08-19"
-fecha_actualizacion: "2026-09-16"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-11-03"
 autor: Borja
 publicada: true
@@ -100,7 +100,7 @@ If the Alhambra is already sold out, don't change the route: see the options in 
 
 ## Days 1-3: Madrid and Toledo
 
-**Day 1.** **Royal Palace at 10:00** (€18), Plaza Mayor, lunch in La Latina, Gran Vía and sunset at the **Temple of Debod**. **Day 2:** **the Prado at 10:00** (€15), Retiro Park and the Barrio de las Letras; at night, a tablao (we help you pick one in [flamenco in Madrid](/en/guides/madrid/flamenco-madrid-which-tablao-to-choose)). The hour-by-hour plan is in [Madrid in 2 days](/en/guides/madrid/madrid-in-2-days).
+**Day 1.** **Royal Palace at 10:00** (€21), Plaza Mayor, lunch in La Latina, Gran Vía and sunset at the **Temple of Debod**. **Day 2:** **the Prado at 10:00** (€15), Retiro Park and the Barrio de las Letras; at night, a tablao (we help you pick one in [flamenco in Madrid](/en/guides/madrid/flamenco-madrid-which-tablao-to-choose)). The hour-by-hour plan is in [Madrid in 2 days](/en/guides/madrid/madrid-in-2-days).
 
 [actividad: museo-prado-entrada]
 

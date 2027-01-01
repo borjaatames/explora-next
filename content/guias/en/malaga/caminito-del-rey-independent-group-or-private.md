@@ -4,7 +4,7 @@ descripcion: "Caminito del Rey independently from €12.50 (ticket and shuttle),
 categoria: "malaga"
 slug: "caminito-del-rey-independent-group-or-private"
 fecha: "2026-06-29"
-fecha_actualizacion: "2026-10-22"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-11-01"
 autor: Borja
 publicada: true
@@ -96,7 +96,7 @@ If you're paying for private as 4 or more, take the private-guide version: it's 
 | From | Group | Private, 2 | Private, 4 | Private, 6 |
 | --- | --- | --- | --- | --- |
 | Seville | — | [€310](/en/cities/sevilla/activities/caminito-del-rey-private-transport-day-trip-from-seville) | €220 | €200 |
-| Granada | [€135](/en/cities/granada/activities/caminito-del-rey-day-trip-from-granada) with lunch | [€340](/en/cities/granada/activities/caminito-del-rey-from-granada-private-transport) | €210 | €150 |
+| Granada | [€135](/en/cities/granada/activities/caminito-del-rey-day-trip-from-granada) with lunch | [€340](/en/cities/granada/activities/caminito-del-rey-from-granada-private-transport) | €210 | €135 |
 
 In both cases transport is private and the trail guide is shared. From Granada, for 6 people, private is just €15 more than the group tour.
 

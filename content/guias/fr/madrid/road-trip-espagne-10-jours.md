@@ -5,7 +5,7 @@ metaTitle: 'Road trip Espagne 10 jours en train'
 categoria: madrid
 slug: road-trip-espagne-10-jours
 fecha: "2026-08-19"
-fecha_actualizacion: "2026-09-16"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: '2026-11-03'
 autor: Borja
 publicada: true
@@ -100,7 +100,7 @@ Si l'Alhambra est déjà complète, ne changez pas l'itinéraire : les solutions
 
 ## Jours 1 à 3 : Madrid et Tolède
 
-**Jour 1.** **Palais royal à 10 h** (18 €), Plaza Mayor, déjeuner à La Latina, Gran Vía et coucher de soleil au **temple de Debod**. **Jour 2 :** **Prado à 10 h** (15 €), le Retiro et le Barrio de las Letras ; le soir, un tablao (nous vous aidons à choisir dans [flamenco à Madrid](/fr/guides/madrid/flamenco-madrid-quel-tablao-choisir)). Le détail heure par heure est dans [Madrid en 2 jours](/fr/guides/madrid/madrid-en-2-jours).
+**Jour 1.** **Palais royal à 10 h** (21 €), Plaza Mayor, déjeuner à La Latina, Gran Vía et coucher de soleil au **temple de Debod**. **Jour 2 :** **Prado à 10 h** (15 €), le Retiro et le Barrio de las Letras ; le soir, un tablao (nous vous aidons à choisir dans [flamenco à Madrid](/fr/guides/madrid/flamenco-madrid-quel-tablao-choisir)). Le détail heure par heure est dans [Madrid en 2 jours](/fr/guides/madrid/madrid-en-2-jours).
 
 [actividad: museo-prado-entrada]
 

@@ -1,12 +1,12 @@
 ---
 titulo: "Sagrada Família: come visitarla bene (biglietti ed errori)"
-descripcion: "Come visitare la Sagrada Família: prezzi ufficiali 2026, su quale torre salire, Ora del Silenzio, Anno Gaudí, dress code ed errori tipici."
+descripcion: "Come visitare la Sagrada Família: prezzi ufficiali 2027, su quale torre salire, Ora del Silenzio, Anno Gaudí, dress code ed errori tipici."
 metaTitle: 'Visitare la Sagrada Família: consigli'
 respuestaCorta: 'Compra solo su **sagradafamilia.org** e con **4-6 settimane di anticipo** (a luglio e agosto, appena escono, circa due mesi prima): non c''è biglietteria. Il **biglietto base con audioguida costa 26 €** e basta per una prima visita; con torre, 36 €. Prenota la **fascia delle 9:00**, l''Ora del Silenzio, e calcola tra 1 h 30 e 2 ore all''interno.'
 categoria: "barcelona"
 slug: "sagrada-familia-come-visitarla"
 fecha: "2026-06-16"
-fecha_actualizacion: "2026-09-16"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -34,8 +34,8 @@ actividades:
   - sagrada-familia-tour-con-torre
   - park-guell-entrada-zona-monumental
 faq:
-  - pregunta: "Quanto costa il biglietto per la Sagrada Família nel 2026?"
-    respuesta: "Il biglietto base costa 26 € e include l'accesso alla basilica più un'audioguida scaricabile in 19 lingue. Salire su una torre porta il prezzo a 36 €, e la visita guidata di gruppo costa 30 € (40 € con le torri). I residenti a Barcellona hanno uno sconto del 50% per tutto il 2026, l'Anno Gaudí, scrivendo a residents@ext.sagradafamilia.org con il certificato di residenza."
+  - pregunta: "Quanto costa il biglietto per la Sagrada Família nel 2027?"
+    respuesta: "Il biglietto base costa 26 € e include l'accesso alla basilica più un'audioguida scaricabile in 19 lingue. Salire su una torre porta il prezzo a 36 €, e la visita guidata di gruppo costa 30 € (40 € con le torri)."
   - pregunta: "Con quanto anticipo bisogna prenotare la Sagrada Família?"
     respuesta: "Prenota tra 4 e 6 settimane prima per avere un buon orario, e appena escono in vendita, circa due mesi prima, se visiti a luglio o agosto, a Pasqua o durante i ponti spagnoli, quando la domanda praticamente raddoppia. I biglietti si vendono solo online su sagradafamilia.org o con i codici QR di acquisto che si trovano intorno al tempio, se c'è ancora posto; non c'è biglietteria."
   - pregunta: "Vale la pena pagare di più per salire sulle torri della Sagrada Família?"
@@ -55,7 +55,7 @@ opciones:
 
 La Sagrada Família riceve 4,5 milioni di visitatori l'anno e la maggior parte esce con la sensazione di aver visto qualcosa di importante senza capirlo. Pochi edifici ripagano così tanto chi arriva preparato: le vetrate orientate di proposito, le colonne copiate dagli alberi e le scelte che Gaudí lasciò scritte. Qui trovi quale biglietto comprare, se salire sulle torri, come funziona l'Ora del Silenzio e gli errori che si vedono ogni settimana.
 
-**Il 2026 è l'Anno Gaudí:** il 10 giugno ricorrono cento anni dalla sua morte e lo stesso giorno è stata inaugurata la **Torre di Gesù**, di 172,5 metri, che fa della Sagrada Família la chiesa più alta del mondo; la croce è stata collocata a febbraio. L'affluenza è più alta che mai: prenota con più anticipo e aspettati code fitte d'estate. Le finiture definitive (la facciata della Gloria) andranno avanti fino al 2035.
+**Il 2026 è stato l'Anno Gaudí:** il 10 giugno sono ricorsi cento anni dalla sua morte e lo stesso giorno è stata inaugurata la **Torre di Gesù**, di 172,5 metri, che fa della Sagrada Família la chiesa più alta del mondo; la croce è stata collocata a febbraio. L'affluenza resta molto alta: prenota con più anticipo e aspettati code fitte d'estate. Le finiture definitive (la facciata della Gloria) andranno avanti fino al 2035.
 
 ## Quale biglietto scegliere?
 
@@ -66,7 +66,7 @@ La Sagrada Família riceve 4,5 milioni di visitatori l'anno e la maggior parte e
 | Con torri | 36 € | Base e salita su una torre |
 | Guidata con torri | 40 € | Tutto |
 
-Per una prima visita, il base con audioguida basta. Pensionati 21 €, studenti e under 30 con Carnet Joven 24 €; **gratis sotto gli 11 anni** (due per adulto) ma con biglietto nominativo. Nel 2026 i residenti a Barcellona hanno uno sconto del 50 % presentando il certificato di residenza.
+Per una prima visita, il base con audioguida basta. Pensionati 21 €, studenti e under 30 con Carnet Joven 24 €; **gratis sotto gli 11 anni** (due per adulto) ma con biglietto nominativo.
 
 **Si vende solo online** su `sagradafamilia.org`; non c'è biglietteria. Con 4-6 settimane scegli la fascia; con una settimana, in alta stagione, è già difficile; il giorno stesso, quasi impossibile. A Pasqua, nei ponti e d'estate, compra appena escono i biglietti, circa due mesi prima. Se è esaurita, i tour guidati hanno contingenti propri: [quale biglietto o tour scegliere](/it/guides/barcelona/sagrada-familia-quale-biglietto-scegliere). E tutte le opzioni quando non resta nulla, in [cosa fare se i biglietti sono esauriti](/it/guides/barcelona/sagrada-familia-biglietti-esauriti).
 

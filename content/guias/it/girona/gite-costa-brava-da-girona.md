@@ -4,7 +4,7 @@ descripcion: 'Le migliori gite da Girona: Figueres e il Teatro-Museo Dalí, Cada
 categoria: girona
 slug: gite-costa-brava-da-girona
 fecha: "2026-05-15"
-fecha_actualizacion: "2026-10-22"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-10-27"
 autor: Borja
 publicada: true
@@ -56,7 +56,7 @@ imagen_alt: "La Vila Vella di Tossa de Mar sopra la spiaggia"
 | Calette e grotte in kayak | [Kayak e snorkeling a S'Agaró](/it/cities/girona/activities/costa-brava-kayak-snorkeling-grotte-sagaro), 4,7★ (1.393) | 34 € |
 | Isole Medes | [Barca per le isole Medes da L'Estartit](/it/cities/girona/activities/isole-medes-giro-in-barca-grotte-estartit), 4,6★ (634) | 24 € |
 | Museo Dalí con guida | [Visita guidata al Teatro-Museo Dalí](/en/cities/girona/activities/dali-theatre-museum-figueres-guided-tour), 4,7★ (105) | 31 € |
-| Se dormi a Barcellona | [Girona, Figueres, Dalí e Cadaqués in un giorno](/en/cities/girona/activities/girona-figueres-dali-cadaques-from-barcelona), 4,7★ (2.352) | 40 € |
+| Se dormi a Barcellona | [Girona, Figueres, Dalí e Cadaqués in un giorno](/en/cities/girona/activities/girona-figueres-dali-cadaques-from-barcelona), 4,7★ (2.352) | 39 € |
 | Da Barcellona, gruppo ridotto | [Girona, Pals e Calella de Palafrugell in gruppo ridotto](/en/cities/girona/activities/girona-costa-brava-small-group-hotel-pickup), 4,8★ (2.096) | 98,5 € |
 | Tossa de Mar da Barcellona | [Tossa de Mar e la Costa Brava in giornata](/en/cities/girona/activities/tossa-de-mar-costa-brava-day-trip-from-barcelona), 4,9★ (596) | 39 € |
 
@@ -79,7 +79,7 @@ Le ultime due partono da Barcellona, non da Girona. Se dormi a Girona, quelle ch
 
 ## Cosa devi sapere prima di partire
 
-- **Il Teatro-Museo Dalí di Figueres** costa da 18,50 € (2026; gratis fino a 8 anni), con ingresso a fascia oraria che **si esaurisce in alta stagione**: prenotalo sul sito ufficiale la settimana prima. Sono 2 ore; il quadro di Lincoln e la Sala Mae West sono ciò che cercano tutti. È a 15 minuti a piedi dalla stazione.
+- **Il Teatro-Museo Dalí di Figueres** costa da 19 € (2026; gratis fino a 8 anni), con ingresso a fascia oraria che **si esaurisce in alta stagione**: prenotalo sul sito ufficiale la settimana prima. Sono 2 ore; il quadro di Lincoln e la Sala Mae West sono ciò che cercano tutti. È a 15 minuti a piedi dalla stazione.
 - **La casa di Dalí a Portlligat** (Cadaqués) si visita solo su prenotazione, in piccoli gruppi ogni 10 minuti. Senza prenotazione non entri nemmeno in bassa stagione.
 - **Cadaqués d'estate:** l'unico accesso è una strada piena di curve e il paese chiude il centro al traffico. Arriva prima delle 10:00 o lascia l'auto nel parcheggio all'ingresso e prosegui a piedi.
 - **Le calette di Begur e Palafrugell** hanno parcheggi piccoli che si riempiono alle 10:30 a luglio e agosto. O arrivi alle 9:00, o usi i bus navetta che Begur mette a disposizione d'estate, o vai nel tardo pomeriggio, che è quando c'è la luce migliore.

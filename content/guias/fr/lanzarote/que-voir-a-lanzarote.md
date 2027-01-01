@@ -1,11 +1,11 @@
 ---
 titulo: 'Que voir à Lanzarote : Timanfaya, Manrique, La Geria et Papagayo'
-descripcion: 'Guide de Lanzarote avec les prix 2026 : Timanfaya, Jameos del Agua, Cueva de los Verdes, La Geria, El Golfo, Papagayo et La Graciosa. Combien de jours, itinéraires par zone, où dormir et comment se déplacer.'
+descripcion: 'Guide de Lanzarote avec les prix 2027 : Timanfaya, Jameos del Agua, Cueva de los Verdes, La Geria, El Golfo, Papagayo et La Graciosa. Combien de jours, itinéraires par zone, où dormir et comment se déplacer.'
 respuestaCorta: 'Prévoyez **quatre ou cinq jours** : un pour **Timanfaya**, La Geria et El Golfo ; un pour le nord de **César Manrique** (Jameos del Agua, Cueva de los Verdes, Mirador del Río) ; un pour Teguise et la Fondation ; et un pour **La Graciosa** ou les criques de **Papagayo**. Louez une voiture et achetez en ligne, pour une date et un horaire précis, les billets des **Montañas del Fuego (30 €)** et de la **Cueva de los Verdes (17 €)** : ils ne sont pas vendus sur place.'
 categoria: lanzarote
 slug: que-voir-a-lanzarote
 fecha: "2026-07-20"
-fecha_actualizacion: "2026-09-26"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -104,7 +104,7 @@ Sur Lanzarote même, les meilleures plages pour se baigner sont les **criques de
 
 - **Voiture :** l'option la plus simple. Arrecife–Órzola, environ 35 minutes ; Playa Blanca–Timanfaya, environ 25. Gardez toujours de l'eau et de la crème solaire dans la voiture.
 - **Bus :** les lignes d'Arrecife Bus relient l'aéroport, Arrecife et les stations balnéaires, mais **ne vont pas à Timanfaya** et ne desservent Órzola que quelques fois par jour. Consultez les horaires sur leur site avant de planifier.
-- **Billets des centres du Cabildo (2026) :** Montañas del Fuego 30 €, Cueva de los Verdes 17 €, Jameos del Agua à partir de 17 €, Mirador del Río 9 €, Jardín de Cactus 9 €, Castillo de San José 5,40 € ; la Casa Museo del Campesino est gratuite. Gratuit pour les moins de 7 ans. **Les forfaits multi-centres n'existent plus**.
+- **Billets des centres du Cabildo (2027) :** Montañas del Fuego 30 €, Cueva de los Verdes 17 €, Jameos del Agua à partir de 17 €, Mirador del Río 9 €, Jardín de Cactus 9 €, Castillo de San José 5,40 € ; la Casa Museo del Campesino est gratuite. Gratuit pour les moins de 7 ans. **Les forfaits multi-centres n'existent plus**.
 - **Réservation :** pour les Montañas del Fuego et la Cueva de los Verdes, les billets sont **vendus uniquement en ligne**, pour une date et un horaire précis, sans modification ni remboursement. En été et à Pâques, achetez-les plusieurs jours à l'avance.
 - **Soleil et vent :** le vent est trompeur ; le soleil brûle même quand vous n'avez pas chaud. Casquette, crème solaire à indice élevé et veste légère pour le nord.
 

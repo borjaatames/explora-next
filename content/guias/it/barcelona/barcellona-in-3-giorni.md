@@ -5,7 +5,7 @@ respuestaCorta: 'Tre giorni sono la misura giusta per la prima volta: **giorno 1
 categoria: "barcelona"
 slug: "barcellona-in-3-giorni"
 fecha: "2026-06-29"
-fecha_actualizacion: "2026-11-13"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -46,7 +46,7 @@ actividades:
 
 Un cattivo programma trasforma Barcellona in un parco a tema: Ramblas alle undici, Sagrada Família senza prenotazione, paella alla Barceloneta. Tre giorni sono la misura giusta per la prima volta: Gaudí fatto sul serio, due quartieri con carattere, Montjuïc e il mare. Con due bisogna scegliere tra Gaudí e i quartieri; con quattro, aggiungi Montserrat. Se ne hai solo uno, [Barcellona in 1 giorno](/it/guides/barcelona/barcellona-in-1-giorno).
 
-**Il 2026 è l'Anno Gaudí** (centenario della sua morte) e il 10 giugno è stata inaugurata la Torre di Gesù, che fa della Sagrada Família la chiesa più alta del mondo: i biglietti si esauriscono prima che mai.
+Il 10 giugno 2026, **centenario della morte di Gaudí**, è stata inaugurata la Torre di Gesù, che fa della Sagrada Família la chiesa più alta del mondo: i biglietti si esauriscono prima che mai.
 
 ## Quando andare, come arrivare e dove dormire
 
@@ -59,7 +59,7 @@ Un cattivo programma trasforma Barcellona in un parco a tema: Ramblas alle undic
 | Mobile World Congress (fine febbraio o marzo) | Da evitare: gli hotel triplicano i prezzi |
 
 - **Aeroporto:** Cercanías R2 Nord per Sants o Passeig de Gràcia (5 €, 25 minuti), Aerobús (7,25 €) o taxi (30-35 €). **AVE:** a Sants, da Madrid in 2 h 30 (50-90 € con anticipo). **Auto:** non venirci; parcheggio a 25-35 € a notte e zona a basse emissioni.
-- **Trasporti:** T-casual da 10 viaggi, 13 € nel 2026 (corsa singola, 2,90 €), condivisibile; gratis sotto i 4 anni. La metro chiude alle 24:00 nei giorni feriali, alle 2:00 il venerdì e non chiude il sabato.
+- **Trasporti:** T-casual da 10 viaggi, 13,60 € nel 2027 (corsa singola, 3 €), una a persona; gratis sotto i 4 anni. La metro chiude alle 24:00 nei giorni feriali, alle 2:00 il venerdì e non chiude il sabato.
 - **Dormire:** Eixample (ben collegato, vicino a tutto), Born (storico e pedonale), Sant Antoni (mercato e prezzi ragionevoli) o Gràcia (vita di quartiere). **Evita** Ramblas e Plaça de Catalunya (caro, rumore, borseggiatori), la Barceloneta (tensioni con i residenti) e il Raval nord di notte.
 
 ## Giorno 1: Sagrada Família, Eixample e Casa Batlló

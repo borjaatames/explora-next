@@ -5,7 +5,7 @@ respuestaCorta: 'Deux jours suffisent si vous **réservez l''Alhambra au moins t
 categoria: "granada"
 slug: "grenade-en-2-jours"
 fecha: "2026-06-14"
-fecha_actualizacion: "2026-10-31"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-10-27"
 autor: Borja
 publicada: true
@@ -105,7 +105,7 @@ Achetez-le sur `tickets.alhambra-patronato.es` : **22,27 €**, avec une heure f
 | 16 h 30-18 h | Monastère de la Cartuja |
 | 18 h 30-23 h | Balade et dîner |
 
-**Chapelle royale :** les tombeaux des Rois catholiques, de Jeanne la Folle et de Philippe le Beau, la couronne et le sceptre d'Isabelle, et des panneaux de Memling et de Botticelli. 7 €, 60 minutes. À côté, la **cathédrale** Renaissance, blanche et lumineuse : 7 € (10 € jusqu'au 28 novembre 2026, en raison de l'exposition Kerygma), avec billet combiné. Le mardi, il y a plus de monde (l'entrée est gratuite pour les Grenadins).
+**Chapelle royale :** les tombeaux des Rois catholiques, de Jeanne la Folle et de Philippe le Beau, la couronne et le sceptre d'Isabelle, et des panneaux de Memling et de Botticelli. 7 €, 60 minutes. À côté, la **cathédrale** Renaissance, blanche et lumineuse : 7 €, avec billet combiné. Le mardi, il y a plus de monde (l'entrée est gratuite pour les Grenadins).
 
 **Alcaicería, Bib-Rambla, Madraza et Corral del Carbón.** L'Alcaicería, c'est du souvenir pur ; à Bib-Rambla, une bière oui, un repas non. La **Madraza** (oratoire nasride) et le **Corral del Carbón** (seul entrepôt nasride d'Espagne) sont gratuits, 15 minutes chacun.
 

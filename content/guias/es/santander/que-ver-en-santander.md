@@ -6,7 +6,7 @@ respuestaCorta: 'En **un día** ves lo esencial de Santander: el **paseo de Pere
 categoria: "santander"
 slug: "que-ver-en-santander"
 fecha: "2026-12-11"
-fecha_actualizacion: "2026-12-11"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -61,7 +61,7 @@ faq:
 | La ciudad con un guía | [Tour a pie en grupo reducido](/ciudades/santander/actividades/santander-tour-a-pie-grupo-reducido), 4,7★ (40) | 37,50 € |
 | La bahía desde el agua | [Crucero de 1 hora por la bahía](/ciudades/santander/actividades/santander-crucero-bahia-1-hora), 4,5★ (736) | 15 € |
 | Ver más sin cansarte | [Tour guiado en bici eléctrica](/ciudades/santander/actividades/santander-tour-guiado-bici-electrica), 4,8★ (34) | 65 € |
-| Santillana y Altamira | [Excursión a Santillana del Mar y Altamira](/ciudades/santander/actividades/santander-excursion-santillana-del-mar-altamira), 4,8★ (162) | 68 € |
+| Santillana y Altamira | [Excursión a Santillana del Mar y Altamira](/ciudades/santander/actividades/santander-excursion-santillana-del-mar-altamira), 4,8★ (162) | 60 € |
 | Con niños | [Entrada al Parque de la Naturaleza de Cabárceno](/ciudades/santander/actividades/entrada-parque-naturaleza-cabarceno), 4,7★ (184) | 25 € |
 
 ## Ruta de un día

@@ -6,7 +6,7 @@ respuestaCorta: 'Santillana del Mar is **30 km from Santander** and the **Altami
 categoria: "santander"
 slug: "santillana-del-mar-and-altamira"
 fecha: "2026-12-11"
-fecha_actualizacion: "2026-12-11"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -57,8 +57,8 @@ faq:
 
 | If you want… | Option | From |
 | --- | --- | --- |
-| Santillana and Altamira with a guide | [Santillana del Mar and Altamira tour](/en/cities/santander/activities/santander-santillana-del-mar-altamira-tour), 4.8★ (162) | €68 |
-| Add Comillas and San Vicente | [Santillana, Altamira, Comillas and San Vicente](/en/cities/santander/activities/santander-santillana-altamira-comillas-san-vicente-tour), 4.8★ (95) | €90 |
+| Santillana and Altamira with a guide | [Santillana del Mar and Altamira tour](/en/cities/santander/activities/santander-santillana-del-mar-altamira-tour), 4.8★ (162) | €60 |
+| Add Comillas and San Vicente | [Santillana, Altamira, Comillas and San Vicente](/en/cities/santander/activities/santander-santillana-altamira-comillas-san-vicente-tour), 4.8★ (95) | €72 |
 | Gaudí and the sequoia forest | [Gaudí's El Capricho, Santillana and sequoias](/en/cities/santander/activities/santander-gaudi-capricho-santillana-sequoia-forest), 4.6★ (114) | €45 |
 | Original paintings | [El Castillo caves: Palaeolithic art](/en/cities/santander/activities/santander-el-castillo-caves-paleolithic-art), 4.9★ (76) | €110 |
 

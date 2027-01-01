@@ -5,7 +5,7 @@ respuestaCorta: 'Bilbao se visite en une journée à pied en suivant la ría : l
 categoria: "bilbao"
 slug: "bilbao-en-une-journee"
 fecha: "2026-05-22"
-fecha_actualizacion: "2026-10-14"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -77,7 +77,7 @@ L'**aéroport de Loiu** est à 12 minutes en bus. En train, prévoyez plus de te
 
 | Lieu | Prix | Horaires |
 | --- | --- | --- |
-| Guggenheim | 18 € avec audioguide, gratuit pour les moins de 18 ans ; en ligne avec créneau (file au guichet) | Mar-dim 10 h-19 h (20 h en été) ; **fermé le lundi** sauf juillet et août |
+| Guggenheim | 15 € avec audioguide, gratuit pour les moins de 18 ans ; en ligne avec créneau (file au guichet) | Mar-dim 10 h-19 h (20 h en été) ; **fermé le lundi** sauf juillet et août |
 | Funiculaire d'Artxanda | Moins cher avec Barik ; toutes les 15 min | 7 h 15-22 h (23 h en été) |
 | Marché de la Ribera | Gratuit ; espace gastronomique jeu-sam jusqu'à 23 h et le dimanche | Lun-sam 8 h-14 h 30 |
 | Azkuna Zentroa | Gratuit | |

@@ -5,7 +5,7 @@ respuestaCorta: 'Para **1 o 2 personas**, la excursión **en grupo** es mucho m�
 categoria: "malaga"
 slug: "excursion-privada-o-en-grupo-desde-malaga"
 fecha: "2026-06-13"
-fecha_actualizacion: "2026-10-18"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -47,7 +47,7 @@ Desde Málaga salen cada día autocares a Ronda, Nerja, Gibraltar o Córdoba, y 
 
 | Excursión desde Málaga | En grupo, por persona | Privada, 2 personas | Privada, 4 personas |
 | --- | --- | --- | --- |
-| [Ronda](/ciudades/malaga/actividades/ronda-excursion-privada-desde-malaga) | 34 € ([con Setenil](/ciudades/malaga/actividades/ronda-setenil-desde-malaga)) | 290 € por persona | 180 € por persona |
+| [Ronda](/ciudades/malaga/actividades/ronda-excursion-privada-desde-malaga) | 35 € ([con Setenil](/ciudades/malaga/actividades/ronda-setenil-desde-malaga)) | 290 € por persona | 180 € por persona |
 | [Nerja y Frigiliana](/ciudades/malaga/actividades/nerja-frigiliana-excursion-privada-desde-malaga) | 69 € ([en grupo](/ciudades/malaga/actividades/cuevas-nerja-frigiliana-desde-malaga)) | 350 € por persona | 220 € por persona |
 | [Gibraltar](/ciudades/malaga/actividades/gibraltar-excursion-privada-desde-malaga) | 35 € ([en grupo](/ciudades/malaga/actividades/gibraltar-desde-malaga)) | 380 € por persona | 240 € por persona |
 | [Córdoba](/ciudades/malaga/actividades/cordoba-excursion-privada-desde-malaga) | 76 € ([en grupo](/ciudades/malaga/actividades/cordoba-mezquita-desde-malaga)) | 375 € por persona | 230 € por persona |

@@ -1,11 +1,11 @@
 ---
 titulo: 'Royal Palace Madrid tickets: price, free entry and what to do if sold out'
-descripcion: 'Royal Palace Madrid tickets: €18, or €26 with a guided visit. Free last two hours Mon-Thu for EU and Latin American citizens, and what to do if sold out.'
+descripcion: 'Royal Palace Madrid tickets: €21, or €29 with a guided visit. Free last two hours Mon-Thu for EU and Latin American citizens, and what to do if sold out.'
 metaTitle: 'Royal Palace Madrid tickets and free entry'
 categoria: madrid
 slug: royal-palace-madrid-tickets-sold-out
 fecha: "2026-05-25"
-fecha_actualizacion: "2026-10-02"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -27,10 +27,10 @@ slugs:
   it: palazzo-reale-madrid-biglietti-esauriti
   pt: palacio-real-madrid-bilhetes-esgotados
 reservasArriba: true
-respuestaCorta: 'General admission costs **€18** on `tickets.patrimonionacional.es`. If your slot is sold out, try another time, the **official guided visit (€26)** or the **ticket office**, which sells until an hour before closing. EU and Latin American citizens get in **free Monday to Thursday in the last two hours**, at the ticket office only. A **tour with entry included** secures your visit from €36.'
+respuestaCorta: 'General admission costs **€21** on `tickets.patrimonionacional.es`. If your slot is sold out, try another time, the **official guided visit (€29)** or the **ticket office**, which sells until an hour before closing. EU and Latin American citizens get in **free Monday to Thursday in the last two hours**, at the ticket office only. A **tour with entry included** secures your visit from €36.'
 webOficial:
   url: https://tickets.patrimonionacional.es/
-  precio: "General admission €18"
+  precio: "General admission €21"
 actividades:
   - palacio-real-visita-guiada-golden-tour
   - palacio-real-tour-premium-skip-line
@@ -63,11 +63,11 @@ The Royal Palace of Madrid sells timed tickets on Patrimonio Nacional's official
 | The most popular | [Skip-the-line guided tour with the Royal Armoury](/en/cities/madrid/activities/royal-palace-skip-line-guided-tour-golden), 4.8★ (4,060) | €36 |
 | A specialist guide | [Premium tour with skip-the-line entry](/en/cities/madrid/activities/royal-palace-premium-tour-skip-line), 5★ (59) | €45 |
 | Palace and old town | [Royal Palace and Almudena Cathedral](/en/cities/madrid/activities/royal-palace-almudena-cathedral-tour), 4.5★ (9) | €54 |
-| Just your group | [Private tour with an official guide](/en/cities/madrid/activities/royal-palace-madrid-private-tour) | €141 |
+| Just your group | [Private tour with an official guide](/en/cities/madrid/activities/royal-palace-madrid-private-tour) | €148.44 |
 
 ## 1. Check the official website again
 
-The official ticket site is `tickets.patrimonionacional.es`. General admission costs **€18** (€9 for ages 5 to 16, over-65s and students up to 25), plus a **€0.77** booking fee per ticket online. It includes the Royal Armoury. Children under 5 go free.
+The official ticket site is `tickets.patrimonionacional.es`. General admission costs **€21** (€10 for over-65s and students up to 25), plus a **€0.77** booking fee per ticket online. It includes the Royal Armoury. Under-18s go free.
 
 - **Look at other times on the same day.** The self-guided visit takes about 45 minutes, so a later slot rarely wrecks your plans.
 - **Book ahead.** In October 2026 the website was already selling dates into January 2027.
@@ -78,8 +78,8 @@ The official ticket site is `tickets.patrimonionacional.es`. General admission c
 
 If the self-guided visit is sold out, look at the other options on the same website, which have their own time slots:
 
-- **Official guided visit (€26):** led by Patrimonio Nacional staff, in Spanish, English or Italian. English tours run Monday to Saturday at 10:45, 11:45, 13:45 and 15:15.
-- **Palace + Gallery of the Royal Collections (€24):** the Gallery ticket is valid for seven days before or after your palace visit.
+- **Official guided visit (€29):** led by Patrimonio Nacional staff, in Spanish, English or Italian. English tours run Monday to Saturday at 10:45, 11:45, 13:45 and 15:15.
+- **Palace + Gallery of the Royal Collections (€27):** the Gallery ticket is valid for seven days before or after your palace visit.
 - **Palace + Royal Kitchen (€24):** adds the palace's historic kitchens.
 
 ## 3. The ticket office and free entry

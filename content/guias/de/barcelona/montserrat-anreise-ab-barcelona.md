@@ -5,7 +5,7 @@ metaTitle: 'Montserrat Anreise: Zug, Zahnradbahn, Auto'
 categoria: barcelona
 slug: montserrat-anreise-ab-barcelona
 fecha: "2026-04-30"
-fecha_actualizacion: "2026-10-08"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: '2026-11-03'
 autor: Borja
 publicada: true
@@ -44,7 +44,7 @@ faq:
   - pregunta: Was ist besser für Montserrat, Seilbahn oder Zahnradbahn?
     respuesta: 'Die Seilbahn Aeri ist schneller (5 Minuten), fährt alle 15 Minuten und hat die bessere Aussicht, hängt aber frei in der Luft und kann bei starkem Wind stillstehen. Die Zahnradbahn braucht 15 Minuten, ist ruhiger, besser mit Kindern und Kinderwagen und hat in Monistrol Vila einen großen Gratisparkplatz. Beide kosten hin und zurück 15 €.'
   - pregunta: Was kostet der Zug nach Montserrat?
-    respuesta: 'Das Kombiticket FGC-Zug plus Zahnradbahn kostet hin und zurück 20,80 bis 32,60 €, je nachdem, aus wie vielen Tarifzonen du startest (Preise 2026, gültig bis 31. Dezember). Das Trans Montserrat mit Metro, Standseilbahn Sant Joan und audiovisueller Ausstellung kostet 50 €, ohne Ermäßigung für Kinder oder Studierende.'
+    respuesta: 'Das Kombiticket FGC-Zug plus Zahnradbahn kostet hin und zurück 20,80 bis 32,60 €, je nachdem, aus wie vielen Tarifzonen du startest (Preise 2026; die für 2027 stehen auf der FGC-Website). Das Trans Montserrat mit Metro, Standseilbahn Sant Joan und audiovisueller Ausstellung kostet 50 €, ohne Ermäßigung für Kinder oder Studierende.'
   - pregunta: Kann man Montserrat ohne Tour besuchen?
     respuesta: 'Problemlos. Zug R5, Seilbahn und Zahnradbahn sind einfach zu nutzen, oben ist alles auch auf Englisch ausgeschildert. Eine Tour spart dir nur die Planung und bringt eine Reiseleitung mit. Wenn du allein fährst, prüf den Fahrplan der R5 auf fgc.cat, die Züge fahren nur stündlich.'
   - pregunta: Lohnt sich das Trans-Montserrat-Ticket?
@@ -86,6 +86,7 @@ Tickets gibt es an den FGC-Automaten an der Plaça Espanya, mit englischer Menü
 Die **Aeri de Montserrat** überwindet 1.350 m Seil in **5 Minuten**, mit Abfahrten **alle 15 Minuten**. Der spektakulärste Weg nach oben.
 
 - **Preise 2026 für Erwachsene:** 10 € einfach, 15 € hin und zurück. Kinder von 4 bis 13 Jahren 5,25 € / 7,50 €; ab 65 Jahren 8,75 € / 12,50 €. Rückfahrtickets gelten drei Tage ab der ersten Fahrt.
+- **Jährliche Schließung:** Vom 11. Januar bis Anfang Februar 2027 fährt sie nicht. Nimm in diesen Wochen die Zahnradbahn.
 - **Parken:** kostenlos an der Talstation an der C-55 (km 11,5).
 - **Wind:** Wie jede Seilbahn kann sie bei starkem Wind stillstehen. An sehr windigen Tagen nimm die Zahnradbahn.
 
@@ -93,7 +94,7 @@ Die **Aeri de Montserrat** überwindet 1.350 m Seil in **5 Minuten**, mit Abfahr
 
 Die **Cremallera de Montserrat** startet in Monistrol de Montserrat mit Anschluss an die R5, hält in Monistrol Vila und fährt dann hinauf zum Kloster. Die Fahrt dauert **15 Minuten**.
 
-- **Preise 2026 für Erwachsene:** 9 € einfach, 15 € hin und zurück. Kinder von 4 bis 13 Jahren 4,50 € / 7,50 €; ab 65 Jahren 8,10 € / 13,50 €. Gültig bis 31. Dezember 2026.
+- **Preise 2026 für Erwachsene:** 9 € einfach, 15 € hin und zurück. Kinder von 4 bis 13 Jahren 4,50 € / 7,50 €; ab 65 Jahren 8,10 € / 13,50 €. Die Preise für 2027 stehen auf der FGC-Website.
 - **Kombiticket FGC-Zug + Zahnradbahn:** 20,80 bis 32,60 € hin und zurück pro Erwachsenem, je nach Starttarifzone.
 - **Fahrplan:** erste Abfahrt 8:35 Uhr, je nach Saison 2 oder 3 Züge pro Stunde. Der letzte fährt zwischen 18:15 Uhr (Nebensaison) und 20:15 Uhr (Hauptsaison). Prüf den Kalender am Vortag auf cremallerademontserrat.cat.
 

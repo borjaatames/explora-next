@@ -1,11 +1,11 @@
 ---
-titulo: "Puerto de Bilbao para cruceros: de Getxo al Guggenheim en tu escala (2026)"
+titulo: "Puerto de Bilbao para cruceros: de Getxo al Guggenheim en tu escala (2027)"
 descripcion: "Escala de crucero en Bilbao: la terminal está en Getxo, a 12-15 km. Metro línea 1 (unos 2 €), taxi (unos 35 €), qué ver en 4, 6 y 8 horas y el error del lunes."
 metaTitle: "Puerto de Bilbao en crucero: Getxo, metro y Guggenheim"
 categoria: "bilbao"
 slug: "puerto-bilbao-cruceros-que-hacer"
 fecha: "2026-08-30"
-fecha_actualizacion: "2026-09-28"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -35,7 +35,7 @@ faq:
   - pregunta: "¿Cómo se va de la terminal de cruceros de Getxo a Bilbao?"
     respuesta: "Con la lanzadera de tu naviera, en metro o en taxi. Las estaciones de metro más cercanas son Gobela y Neguri, de la línea 1, a 1-1,5 km andando. Desde ahí, unos 20-25 minutos hasta Moyua, a 10 minutos a pie del Guggenheim. El taxi cuesta unos 35 €."
   - pregunta: "¿Abre el Guggenheim los lunes?"
-    respuesta: "Normalmente no. Abre de martes a domingo de 10:00 a 19:00. Los lunes solo abre en fechas concretas: del 15 de junio al 7 de septiembre, en Semana Santa y algunos festivos como el 12 de octubre y el 7 y el 28 de diciembre de 2026."
+    respuesta: "Normalmente no. Abre de martes a domingo de 10:00 a 19:00. Los lunes solo abre en fechas concretas: en 2027, el 4 de enero, el 22 y el 29 de marzo, del 21 de junio al 13 de septiembre, el 11 de octubre, el 1 de noviembre y el 6 y el 27 de diciembre."
   - pregunta: "¿Da tiempo a ir a San Sebastián desde el puerto de Bilbao?"
     respuesta: "Solo con una escala muy larga. San Sebastián está a algo más de una hora por carretera desde Bilbao, así que necesitas unas 9-10 horas en tierra para estar allí 3-4 horas con margen. Con menos tiempo, quédate en Bilbao y Getxo."
   - pregunta: "¿Qué se puede hacer cerca de la terminal sin ir a Bilbao?"
@@ -78,8 +78,8 @@ En la **terminal de cruceros de Getxo**, en el Abra, junto al puerto deportivo y
 
 ### El Guggenheim
 
-- **Horario:** de martes a domingo, de 10:00 a 19:00. **Cierra los lunes**, salvo del 15 de junio al 7 de septiembre, en Semana Santa y algunos festivos (en 2026, el 12 de octubre y el 7 y el 28 de diciembre).
-- **Entrada:** 12 € en la web oficial, con audioguía. Por dentro calcula 2 horas; por fuera, Puppy, Mamá y el edificio de Gehry son gratis.
+- **Horario:** de martes a domingo, de 10:00 a 19:00. **Cierra los lunes**, salvo en 2027 el 4 de enero, el 22 y el 29 de marzo, del 21 de junio al 13 de septiembre, el 11 de octubre, el 1 de noviembre y el 6 y el 27 de diciembre.
+- **Entrada:** 15 € en la web oficial, con audioguía. Por dentro calcula 2 horas; por fuera, Puppy, Mamá y el edificio de Gehry son gratis.
 - **Con poco tiempo:** una visita guiada privada te lleva a lo esencial en hora y media, con la entrada incluida. Hay una opción de 4 horas que añade la ciudad, ideal para una escala.
 
 [actividad: guggenheim-bilbao-visita-privada-guia-entrada]
@@ -124,7 +124,7 @@ La excursión privada a Gaztelugatxe recoge en tu hotel de Bilbao: si llegas en 
 
 | | Excursión del barco | Por libre o en privado |
 | --- | --- | --- |
-| **Precio** | El más alto | Metro unos 2 €, museo 12 €, tours desde 36 € |
+| **Precio** | El más alto | Metro unos 2 €, museo 15 €, tours desde 36 € |
 | **Si hay retraso** | El barco te espera | Eres responsable de volver a tiempo |
 | **Ventaja** | Sin preocuparte del transporte | Eliges qué ver y a qué ritmo |
 | **Cuándo compensa** | San Sebastián o la costa con escala justa | Bilbao, Getxo y el Guggenheim |

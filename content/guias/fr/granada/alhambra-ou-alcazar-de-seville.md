@@ -4,7 +4,7 @@ descripcion: 'Alhambra ou Real Alcázar de Séville : prix, délai de réservati
 categoria: granada
 slug: alhambra-ou-alcazar-de-seville
 fecha: "2026-08-13"
-fecha_actualizacion: "2026-10-06"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -45,7 +45,7 @@ faq:
   respuesta: 'L''Alcazar. La visite est plus courte, tout est de plain-pied et les jardins, avec le labyrinthe et les paons, occupent les enfants. L''Alhambra demande beaucoup de marche et le respect d''une heure fixe aux palais nasrides, ce qui est difficile avec de jeunes enfants.'
 ---
 
-Si vous passez par Grenade et par Séville et que vous n'avez le temps que pour un grand monument, **allez à l'Alhambra**. Si votre voyage se limite à Séville, ou si vous avez une demi-journée et peu de patience pour réserver, **le Real Alcázar** vous offrira presque la même émotion avec deux fois moins de logistique. La suite du guide explique pourquoi, avec les prix 2026, les durées et ce qui rend chaque visite unique.
+Si vous passez par Grenade et par Séville et que vous n'avez le temps que pour un grand monument, **allez à l'Alhambra**. Si votre voyage se limite à Séville, ou si vous avez une demi-journée et peu de patience pour réserver, **le Real Alcázar** vous offrira presque la même émotion avec deux fois moins de logistique. La suite du guide explique pourquoi, avec les prix 2027, les durées et ce qui rend chaque visite unique.
 
 ## Comparatif rapide
 

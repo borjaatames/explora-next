@@ -1,10 +1,10 @@
 ---
 titulo: 'Timanfaya besuchen: Tickets mit Uhrzeit, Anfahrt und was du siehst'
-descripcion: 'So besuchst du 2026 den Nationalpark Timanfaya: das 30-€-Ticket nur online und mit Zeitfenster, ob man mit dem Auto hineinfahren darf, die Vulkanroute, El Diablo, die kostenlosen Rangerwanderungen und die beste Uhrzeit.'
+descripcion: 'So besuchst du 2027 den Nationalpark Timanfaya: das 30-€-Ticket nur online und mit Zeitfenster, ob man mit dem Auto hineinfahren darf, die Vulkanroute, El Diablo, die kostenlosen Rangerwanderungen und die beste Uhrzeit.'
 categoria: lanzarote
 slug: timanfaya-besuchen
 fecha: "2026-05-27"
-fecha_actualizacion: "2026-09-26"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -33,7 +33,7 @@ faq:
 - pregunta: Darf man mit dem eigenen Auto nach Timanfaya fahren?
   respuesta: 'Ja, bis zum Parkplatz am Islote de Hilario, wo das Restaurant El Diablo liegt und die Vulkanroute startet. Ab dem Kontrollpunkt El Taro bis zum Parkplatz musst du im Auto bleiben, und frei durch den Park fahren oder laufen darfst du nicht.'
 - pregunta: Was kostet der Eintritt in Timanfaya?
-  respuesta: '30 € pro Erwachsenem (Stand 2026), Kinder von 0 bis 6 Jahren sind frei. Tickets gibt es nur auf der Website der Kunst-, Kultur- und Tourismuszentren der Inselregierung, für einen bestimmten Tag und eine bestimmte Uhrzeit, ohne Umbuchung oder Erstattung.'
+  respuesta: '30 € pro Erwachsenem (Stand 2027), Kinder von 0 bis 6 Jahren sind frei. Tickets gibt es nur auf der Website der Kunst-, Kultur- und Tourismuszentren der Inselregierung, für einen bestimmten Tag und eine bestimmte Uhrzeit, ohne Umbuchung oder Erstattung.'
 - pregunta: Wie lange dauert der Besuch der Feuerberge?
   respuesta: 'Die Inselregierung rechnet mit rund 90 Minuten insgesamt. Die Vulkanroute im Bus dauert etwa 35-40 Minuten, die Busse fahren ungefähr alle 20 Minuten; dazu kommen Wartezeit, Geothermie-Vorführungen und Aussichtspunkt.'
 - pregunta: Kann man in Timanfaya wandern?
@@ -51,7 +51,7 @@ opciones:
     etiqueta: Zu Fuß über die Lava
 ---
 
-**Timanfaya ist der Grund, warum Lanzarote aussieht wie nirgendwo sonst.** Zwischen dem 1. September 1730 und April 1736 brach eine Kette von Vulkanen immer wieder aus und begrub Dörfer und Felder im Südwesten der Insel; 1824 folgte ein weiterer, kürzerer Ausbruch. Heute sind rund 51 km² **Nationalpark**, und die einzige Möglichkeit, ins Innere zu kommen, ist die **Vulkanroute** an den **Feuerbergen** (Montañas del Fuego), die von der Inselregierung betrieben werden. Dieser Guide erklärt, wie es im Oktober 2026 funktioniert.
+**Timanfaya ist der Grund, warum Lanzarote aussieht wie nirgendwo sonst.** Zwischen dem 1. September 1730 und April 1736 brach eine Kette von Vulkanen immer wieder aus und begrub Dörfer und Felder im Südwesten der Insel; 1824 folgte ein weiterer, kürzerer Ausbruch. Heute sind rund 51 km² **Nationalpark**, und die einzige Möglichkeit, ins Innere zu kommen, ist die **Vulkanroute** an den **Feuerbergen** (Montañas del Fuego), die von der Inselregierung betrieben werden. Dieser Guide erklärt, wie es im Januar 2027 funktioniert.
 
 ## Welche Option passt zu dir?
 

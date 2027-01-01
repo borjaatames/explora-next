@@ -4,7 +4,7 @@ descripcion: 'Guia de Maiorca com crianças: melhores praias para famílias, Pal
 categoria: mallorca
 slug: maiorca-com-criancas
 fecha: "2026-09-01"
-fecha_actualizacion: "2026-09-26"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-10-27"
 autor: Borja
 publicada: true
@@ -26,7 +26,7 @@ slugs:
   it: maiorca-con-bambini
   pt: maiorca-com-criancas
 reservasArriba: true
-respuestaCorta: 'Fique alojado no **norte (Alcúdia)**, com praias de água pouco profunda, e não tente ver a ilha inteira. Os imprescindíveis: o **comboio de Sóller** (meio dia a partir do norte, desde 56 €), as **Cuevas del Drach** com concerto de barco (54 €) e o **Palma Aquarium** para um dia nublado (30,50 €).'
+respuestaCorta: 'Fique alojado no **norte (Alcúdia)**, com praias de água pouco profunda, e não tente ver a ilha inteira. Os imprescindíveis: o **comboio de Sóller** (meio dia a partir do norte, desde 56 €), as **Cuevas del Drach** com concerto de barco (57 €) e o **Palma Aquarium** para um dia nublado (30,50 €).'
 opciones:
   - ficha: tren-soller-tranvia-medio-dia-desde-el-norte
     etiqueta: Comboio de Sóller
@@ -65,7 +65,7 @@ faq:
 | Dia nublado | [Palma Aquarium](/pt/cities/mallorca/activities/palma-aquarium-bilhete-entrada), 4,5★ (3.744) | 30,5 € |
 | Comboio de Sóller a partir do norte | [Comboio e elétrico de Sóller, meio dia](/en/cities/mallorca/activities/soller-train-tram-half-day-from-the-north), 4,4★ (381) | 56 € |
 | Comboio, elétrico e barco | [Volta à ilha com o comboio de Sóller](/en/cities/mallorca/activities/mallorca-island-tour-soller-train-tram-boat), 4,4★ (4.540) | 103 € |
-| Grutas com concerto de barco | [Cuevas del Drach a partir de Alcúdia](/en/cities/mallorca/activities/drach-caves-from-alcudia), 4,3★ (641) | 54 € |
+| Grutas com concerto de barco | [Cuevas del Drach a partir de Alcúdia](/en/cities/mallorca/activities/drach-caves-from-alcudia), 4,3★ (641) | 57 € |
 | Grutas a partir de Palma | [Cuevas del Drach com concerto e barco](/en/cities/mallorca/activities/drach-caves-concert-boat-from-palma), 4,4★ (1.489) | 54 € |
 | Golfinhos em liberdade | [Observação de golfinhos a partir de Alcúdia](/pt/cities/mallorca/activities/alcudia-observacao-golfinhos-garantida-coll-baix), 4,8★ (3.435) | 90 € |
 | Aventura nas árvores | [Forestal Park](/en/cities/mallorca/activities/forestal-park-mallorca-adventure), 4,8★ (277) | 26 € |

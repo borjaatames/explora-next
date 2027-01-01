@@ -1,12 +1,12 @@
 ---
 titulo: "Guggenheim Bilbao: Tickets, Öffnungszeiten und Tipps für den Besuch"
-descripcion: "Guggenheim Bilbao besuchen: Tickets 12–18 € (unter 18 gratis), Öffnungszeiten, Puppy und Maman draußen gratis, Serra innen. Plane 2–2,5 Stunden ein."
+descripcion: "Guggenheim Bilbao besuchen: Tickets 15 € (unter 18 gratis), Öffnungszeiten, Puppy und Maman draußen gratis, Serra innen. Plane 2–2,5 Stunden ein."
 metaTitle: "Guggenheim Bilbao: Tickets und Tipps"
-respuestaCorta: 'Draußen ist alles gratis: **Puppy, Maman und Gehrys Titanfassade** wirken am schönsten bei Sonnenuntergang. Drinnen solltest du **2–2,5 Stunden** einplanen und gezielt zu Richard Serras *Die Materie der Zeit* gehen. Das reguläre Ticket kostet **je nach Ausstellung 12 bis 18 €** (unter 18 Jahren gratis, Audioguide inklusive) und wird online mit Zeitfenster gekauft. Montags geschlossen, außer im Juli, August und an Brückentagen.'
+respuestaCorta: 'Draußen ist alles gratis: **Puppy, Maman und Gehrys Titanfassade** wirken am schönsten bei Sonnenuntergang. Drinnen solltest du **2–2,5 Stunden** einplanen und gezielt zu Richard Serras *Die Materie der Zeit* gehen. Das reguläre Ticket kostet **15 €** (unter 18 Jahren gratis, Audioguide inklusive) und wird online mit Zeitfenster gekauft. Montags geschlossen, außer im Juli, August und an Brückentagen.'
 categoria: "bilbao"
 slug: "guggenheim-museum-besichtigen"
 fecha: "2026-05-07"
-fecha_actualizacion: "2026-10-01"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -69,7 +69,7 @@ Plane drinnen **2–2,5 Stunden** ein. Der Audioguide ist inklusive und lohnt si
 
 ## Tickets und Öffnungszeiten
 
-- **Reguläres Ticket:** je nach laufenden Ausstellungen zwischen 12 und 18 € (12 € im Oktober 2026; Audioguide inklusive); ermäßigt für Studierende und Menschen über 65; **unter 18 Jahren gratis**. Du kaufst es online mit Zeitfenster und gehst ohne Warteschlange hinein; die Kasse funktioniert auch, hat in der Saison aber Wartezeiten.
+- **Reguläres Ticket:** 15 € (Januar 2027; Audioguide inklusive); ermäßigt für Studierende und Menschen über 65; **unter 18 Jahren gratis**. Du kaufst es online mit Zeitfenster und gehst ohne Warteschlange hinein; die Kasse funktioniert auch, hat in der Saison aber Wartezeiten.
 - **Öffnungszeiten:** Dienstag bis Sonntag von 10:00 bis 19:00 Uhr, im Sommer bis 20:00 Uhr. **Montags geschlossen**, außer im Juli, August und an Brückentagen; am 25. Dezember und 1. Januar immer geschlossen.
 - **Beste Zeit:** früh am Morgen unter der Woche oder ab 17:00 Uhr; samstags zur Mittagszeit ist am meisten los.
 - **Garderobe:** kostenlos und Pflicht für Rucksäcke und Regenschirme. Mit Kinderwagen darfst du hinein.

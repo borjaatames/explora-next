@@ -1,11 +1,11 @@
 ---
 titulo: "Cose da fare in coppia a Siviglia: le più romantiche, con prezzi (2026)"
-descripcion: "Cose da fare in coppia a Siviglia: terrazze al tramonto in privato (384 € in due), carrozza a cavalli (298 €), flamenco da 24 € e corso di cucina andalusa."
+descripcion: "Cose da fare in coppia a Siviglia: terrazze al tramonto in privato (344 € in due), carrozza a cavalli (298 €), flamenco da 24 € e corso di cucina andalusa."
 metaTitle: "Cose da fare in coppia a Siviglia: romantiche e con prezzi"
 categoria: "sevilla"
 slug: "cose-romantiche-da-fare-a-siviglia"
 fecha: "2026-06-12"
-fecha_actualizacion: "2026-10-27"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -26,10 +26,10 @@ slugs:
   it: cose-romantiche-da-fare-a-siviglia
   pt: o-que-fazer-em-sevilha-a-dois
 reservasArriba: true
-respuestaCorta: 'Le tre esperienze di coppia più speciali di Siviglia sono il **tour privato delle terrazze al tramonto**, che si conclude alle Setas con un cocktail (192 € a persona, 384 € in due), il **giro privato in carrozza a cavalli con guida** (298 € a carrozza, 1 h 30 min) e uno **spettacolo di flamenco intimo** come quello della Casa de la Memoria (24 € a persona). Se il budget è ridotto, il belvedere delle Setas per conto vostro (16 €) e una crociera sul Guadalquivir con bevanda (25 €) regalano un tramonto altrettanto bello per molto meno.'
+respuestaCorta: 'Le tre esperienze di coppia più speciali di Siviglia sono il **tour privato delle terrazze al tramonto**, che si conclude alle Setas con un cocktail (172 € a persona, 344 € in due), il **giro privato in carrozza a cavalli con guida** (298 € a carrozza, 1 h 30 min) e uno **spettacolo di flamenco intimo** come quello della Casa de la Memoria (24 € a persona). Se il budget è ridotto, il belvedere delle Setas per conto vostro (16 €) e una crociera sul Guadalquivir con bevanda (25 €) regalano un tramonto altrettanto bello per molto meno.'
 faq:
   - pregunta: "Qual è l'esperienza più romantica di Siviglia?"
-    respuesta: "Per la maggior parte delle coppie, guardare il tramonto dall'alto: il tour privato di due terrazze si conclude al belvedere delle Setas con un cocktail incluso (192 € a persona). L'alternativa classica è la carrozza a cavalli privata, 298 € a carrozza con bibita e un vino locale alla fine."
+    respuesta: "Per la maggior parte delle coppie, guardare il tramonto dall'alto: il tour privato di due terrazze si conclude al belvedere delle Setas con un cocktail incluso (172 € a persona). L'alternativa classica è la carrozza a cavalli privata, 298 € a carrozza con bibita e un vino locale alla fine."
   - pregunta: "Quanto costa una carrozza a cavalli a Siviglia?"
     respuesta: "Il nostro giro privato con una guida esperta di storia dell'Andalusia costa 298 € a carrozza (fino a 4 persone) e dura 1 h 30 min, con una bibita e un vino tradizionale alla fine. Parte da calle Adriano, all'Arenal, vicino alla Maestranza. Le carrozze che aspettano per strada hanno tariffe e percorsi propri."
   - pregunta: "A che ora è il tramonto per il tour delle terrazze?"
@@ -54,7 +54,7 @@ Siviglia è una delle città più facili per un viaggio in coppia: il centro si 
 
 | Attività | Durata | Prezzo per due | Per quale coppia |
 | --- | --- | --- | --- |
-| [Terrazze al tramonto, tour privato](/en/cities/sevilla/activities/seville-rooftops-sunset-private-tour-setas) | 2 h 30 min | 384 € (192 € a persona) | Occasione speciale; con cocktail alle Setas |
+| [Terrazze al tramonto, tour privato](/en/cities/sevilla/activities/seville-rooftops-sunset-private-tour-setas) | 2 h 30 min | 344 € (172 € a persona) | Occasione speciale; con cocktail alle Setas |
 | [Carrozza a cavalli privata con guida](/en/cities/sevilla/activities/seville-private-horse-carriage-ride-guide) | 1 h 30 min | 298 € a carrozza | Il classico, con spiegazioni vere |
 | [Flamenco alla Casa de la Memoria](/it/cities/sevilla/activities/siviglia-casa-de-la-memoria-spettacolo-flamenco-intimo) | 1 h | 48 € | Flamenco da vicino, in una sala piccola |
 | [Tablao El Arenal](/it/cities/sevilla/activities/siviglia-tablao-flamenco-el-arenal-maestranza) | 1 h | Da 90 € | Tablao classico vicino alla Maestranza |
@@ -69,7 +69,7 @@ Prezzi di ogni scheda al 1° novembre 2026; possono variare in base alla data.
 
 È la proposta che consigliamo per un'occasione speciale. Una guida solo per voi vi porta su **due terrazze** del centro, la seconda è il **belvedere delle Setas** (Metropol Parasol), proprio quando si illuminano la Giralda e le cupole, e vi racconta leggende che si capiscono solo dai tetti. Include l'ingresso alle Setas e **una bevanda alla fine**.
 
-- **Prezzo:** 192 € a persona, minimo 2 (gruppi da 2 a 6).
+- **Prezzo:** 172 € a persona, minimo 2 (gruppi da 2 a 6).
 - **Orario di inizio:** 17:00 in inverno, 17:30 in autunno, 18:30 in primavera e 20:00 in estate.
 - Il punto d'incontro è in calle Adriano 33, all'Arenal. Cancellazione gratuita fino a 24 ore prima.
 

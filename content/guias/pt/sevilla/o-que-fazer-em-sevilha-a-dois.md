@@ -1,11 +1,11 @@
 ---
 titulo: "Programas a dois em Sevilha: os mais românticos, com preços (2026)"
-descripcion: "Programas a dois em Sevilha: terraços ao pôr do sol em privado (384 € os dois), charrete (298 €), flamenco desde 24 € e aula de cozinha andaluza."
+descripcion: "Programas a dois em Sevilha: terraços ao pôr do sol em privado (344 € os dois), charrete (298 €), flamenco desde 24 € e aula de cozinha andaluza."
 metaTitle: "Programas a dois em Sevilha: românticos e com preços"
 categoria: "sevilla"
 slug: "o-que-fazer-em-sevilha-a-dois"
 fecha: "2026-06-12"
-fecha_actualizacion: "2026-10-27"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -26,10 +26,10 @@ slugs:
   it: cose-romantiche-da-fare-a-siviglia
   pt: o-que-fazer-em-sevilha-a-dois
 reservasArriba: true
-respuestaCorta: 'Os três programas a dois mais especiais de Sevilha são o **tour privado pelos terraços ao pôr do sol**, que termina nas Setas com um cocktail (192 € por pessoa, 384 € os dois), o **passeio privado de charrete com guia** (298 € por charrete, 1h30) e um **espetáculo de flamenco intimista** como o da Casa de la Memoria (24 € por pessoa). Se o orçamento for apertado, o miradouro das Setas por conta própria (16 €) e um cruzeiro pelo Guadalquivir com bebida (25 €) dão um pôr do sol igualmente bonito por muito menos.'
+respuestaCorta: 'Os três programas a dois mais especiais de Sevilha são o **tour privado pelos terraços ao pôr do sol**, que termina nas Setas com um cocktail (172 € por pessoa, 344 € os dois), o **passeio privado de charrete com guia** (298 € por charrete, 1h30) e um **espetáculo de flamenco intimista** como o da Casa de la Memoria (24 € por pessoa). Se o orçamento for apertado, o miradouro das Setas por conta própria (16 €) e um cruzeiro pelo Guadalquivir com bebida (25 €) dão um pôr do sol igualmente bonito por muito menos.'
 faq:
   - pregunta: "Qual é o programa mais romântico de Sevilha?"
-    respuesta: "Para a maioria dos casais, ver o pôr do sol lá de cima: o tour privado por dois terraços termina no miradouro das Setas com um cocktail incluído (192 € por pessoa). A alternativa clássica é a charrete privada, 298 € por charrete com refrigerante e um vinho da região no final."
+    respuesta: "Para a maioria dos casais, ver o pôr do sol lá de cima: o tour privado por dois terraços termina no miradouro das Setas com um cocktail incluído (172 € por pessoa). A alternativa clássica é a charrete privada, 298 € por charrete com refrigerante e um vinho da região no final."
   - pregunta: "Quanto custa uma charrete em Sevilha?"
     respuesta: "O nosso passeio privado com guia especialista em história da Andaluzia custa 298 € por charrete (até 4 pessoas) e dura 1h30, com refrigerante e um vinho tradicional no final. Sai da calle Adriano, no Arenal, junto à Maestranza. As charretes que esperam na rua têm as suas próprias tarifas e percursos."
   - pregunta: "A que horas é o pôr do sol para o tour dos terraços?"
@@ -54,7 +54,7 @@ Sevilha é uma das cidades mais fáceis para uma viagem a dois: o centro percorr
 
 | Atividade | Duração | Preço para dois | Para que casal |
 | --- | --- | --- | --- |
-| [Terraços ao pôr do sol, tour privado](/en/cities/sevilla/activities/seville-rooftops-sunset-private-tour-setas) | 2h30 | 384 € (192 € por pessoa) | Ocasião especial; com cocktail nas Setas |
+| [Terraços ao pôr do sol, tour privado](/en/cities/sevilla/activities/seville-rooftops-sunset-private-tour-setas) | 2h30 | 344 € (172 € por pessoa) | Ocasião especial; com cocktail nas Setas |
 | [Charrete privada com guia](/en/cities/sevilla/activities/seville-private-horse-carriage-ride-guide) | 1h30 | 298 € por charrete | O clássico, com explicações a sério |
 | [Flamenco na Casa de la Memoria](/pt/cities/sevilla/activities/casa-de-la-memoria-espetaculo-flamenco-intimo-sevilha) | 1 h | 48 € | Flamenco de perto, em sala pequena |
 | [Tablao El Arenal](/pt/cities/sevilla/activities/tablao-flamenco-el-arenal-sevilha-50-anos) | 1 h | Desde 90 € | Tablao clássico junto à Maestranza |
@@ -69,7 +69,7 @@ Preços de cada ficha a 1 de novembro de 2026; podem variar consoante a data.
 
 É o programa que recomendamos para uma ocasião especial. Um guia só para vocês leva-os a **dois terraços** do centro, o segundo o **miradouro das Setas** (Metropol Parasol), precisamente quando se acendem a Giralda e as cúpulas, e conta-lhes lendas que só se percebem lá dos telhados. Inclui a entrada nas Setas e **uma bebida no final**.
 
-- **Preço:** 192 € por pessoa, mínimo 2 (grupos de 2 a 6).
+- **Preço:** 172 € por pessoa, mínimo 2 (grupos de 2 a 6).
 - **Hora de início:** 17h00 no inverno, 17h30 no outono, 18h30 na primavera e 20h00 no verão.
 - O ponto de encontro é na calle Adriano 33, no Arenal. Cancelamento gratuito até 24 horas antes.
 

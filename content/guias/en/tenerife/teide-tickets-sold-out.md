@@ -4,7 +4,7 @@ descripcion: 'If the Teide cable car or the summit permit is sold out: when plac
 categoria: tenerife
 slug: teide-tickets-sold-out
 fecha: "2026-05-12"
-fecha_actualizacion: "2026-10-19"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -25,10 +25,10 @@ slugs:
   it: teide-biglietti-esauriti
   pt: teide-bilhetes-esgotados
 reservasArriba: true
-respuestaCorta: 'These are two separate bookings. The **cable car** (about €42 return) is sold at `volcanoteide.com`; if it is sold out, a **tour with the cable car included** solves it from €92. The **summit permit** (€15) is booked on **Tenerife ON**, which releases places **every Monday at 7:00 for the next 56 days**. If you can''t get one, a night at the **Altavista refuge** includes summit access from 6:00 to 9:00.'
+respuestaCorta: 'These are two separate bookings. The **cable car** (about €43 return) is sold at `volcanoteide.com`; if it is sold out, a **tour with the cable car included** solves it from €92. The **summit permit** (€15) is booked on **Tenerife ON**, which releases places **every Monday at 7:00 for the next 56 days**. If you can''t get one, a night at the **Altavista refuge** includes summit access from 6:00 to 9:00.'
 webOficial:
   url: https://www.volcanoteide.com/
-  precio: "Cable car return, about €42"
+  precio: "Cable car return, about €43"
   nota: "The summit permit is a separate booking"
 actividades:
   - teide-teleferico-traslado
@@ -67,7 +67,7 @@ Going up Teide takes **two separate bookings**: the cable car ticket, sold by th
 
 ## 1. The cable car: check again and change your time
 
-Tickets are sold at `volcanoteide.com` and cost **about €42** return per adult. The ride takes under 8 minutes from the base station (2,356 m) to **La Rambleta (3,555 m)**.
+Tickets are sold at `volcanoteide.com` and cost **about €43** return per adult. The ride takes under 8 minutes from the base station (2,356 m) to **La Rambleta (3,555 m)**.
 
 - **Try other days.** If your date is full, go up on another day of your stay: Teide doesn't need a fixed date.
 - **Try the afternoon.** Morning slots sell out first; from late October to March the last ascent is at 16:00.

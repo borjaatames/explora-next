@@ -1,11 +1,11 @@
 ---
 titulo: "Musée Guggenheim de Bilbao : comment le visiter (billets et conseils)"
 descripcion: "Guide pour visiter le Guggenheim de Bilbao : billets et horaires, que voir à l'intérieur et à l'extérieur (Puppy, Maman, Serra), combien de temps prévoir et les meilleures astuces."
-respuestaCorta: 'L''extérieur est gratuit : **Puppy, Maman et le titane de Gehry** sont à leur avantage au coucher du soleil. À l''intérieur, comptez **2-2 h 30** et allez droit à *La Matière du temps* de Richard Serra. Le billet général coûte **entre 12 et 18 € selon les expositions** (gratuit pour les moins de 18 ans, audioguide inclus) et s''achète en ligne avec un créneau. Fermé le lundi, sauf en juillet, en août et pendant les ponts.'
+respuestaCorta: 'L''extérieur est gratuit : **Puppy, Maman et le titane de Gehry** sont à leur avantage au coucher du soleil. À l''intérieur, comptez **2-2 h 30** et allez droit à *La Matière du temps* de Richard Serra. Le billet général coûte **15 €** (gratuit pour les moins de 18 ans, audioguide inclus) et s''achète en ligne avec un créneau. Fermé le lundi, sauf en juillet, en août et pendant les ponts.'
 categoria: "bilbao"
 slug: "musee-guggenheim-bilbao-comment-le-visiter"
 fecha: "2026-05-07"
-fecha_actualizacion: "2026-10-01"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -67,7 +67,7 @@ Comptez **2-2 h 30** à l'intérieur. L'audioguide est inclus et vaut la peine.
 
 ## Billets et horaires
 
-- **Billet général :** entre 12 et 18 € selon les expositions en cours (12 € en octobre 2026 ; audioguide inclus) ; tarif réduit pour les étudiants et les plus de 65 ans ; **gratuit pour les moins de 18 ans**. Il s'achète en ligne avec un créneau horaire et vous entrez sans faire la queue ; le guichet fonctionne, mais en saison il y a de l'attente.
+- **Billet général :** 15 € (janvier 2027 ; audioguide inclus) ; tarif réduit pour les étudiants et les plus de 65 ans ; **gratuit pour les moins de 18 ans**. Il s'achète en ligne avec un créneau horaire et vous entrez sans faire la queue ; le guichet fonctionne, mais en saison il y a de l'attente.
 - **Horaires :** du mardi au dimanche de 10 h à 19 h, jusqu'à 20 h en été. **Fermé le lundi**, sauf en juillet, en août et pendant les ponts ; toujours fermé le 25 décembre et le 1er janvier.
 - **Meilleur moment :** tôt le matin en semaine, ou à partir de 17 h ; c'est le samedi à midi qu'il y a le plus de monde.
 - **Consigne :** gratuite et obligatoire pour les sacs à dos et les parapluies. On peut entrer avec une poussette.

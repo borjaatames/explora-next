@@ -1,11 +1,11 @@
 ---
 titulo: 'Palazzo Reale di Madrid biglietti: prezzo, ingresso gratuito e cosa fare se esauriti'
-descripcion: 'Palazzo Reale di Madrid biglietti: 18 € sul sito ufficiale, 26 € con visita guidata, gratis per cittadini UE nelle ultime due ore. E cosa fare se sono esauriti.'
+descripcion: 'Palazzo Reale di Madrid biglietti: 21 € sul sito ufficiale, 29 € con visita guidata, gratis per cittadini UE nelle ultime due ore. E cosa fare se sono esauriti.'
 metaTitle: 'Palazzo Reale Madrid biglietti: prezzo 2026'
 categoria: madrid
 slug: palazzo-reale-madrid-biglietti-esauriti
 fecha: "2026-05-25"
-fecha_actualizacion: "2026-10-02"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -27,10 +27,10 @@ slugs:
   it: palazzo-reale-madrid-biglietti-esauriti
   pt: palacio-real-madrid-bilhetes-esgotados
 reservasArriba: true
-respuestaCorta: 'Il biglietto intero costa **18 €** su `tickets.patrimonionacional.es`. Se la tua fascia risulta esaurita, prova un altro orario, la **visita guidata ufficiale (26 €)** o la **biglietteria**, che vende fino a un''ora prima della chiusura. Se sei cittadino UE o iberoamericano, l''ingresso è **gratuito dal lunedì al giovedì nelle ultime due ore**, solo in biglietteria. E un **tour con ingresso incluso** ti garantisce la visita da 36 €.'
+respuestaCorta: 'Il biglietto intero costa **21 €** su `tickets.patrimonionacional.es`. Se la tua fascia risulta esaurita, prova un altro orario, la **visita guidata ufficiale (29 €)** o la **biglietteria**, che vende fino a un''ora prima della chiusura. Se sei cittadino UE o iberoamericano, l''ingresso è **gratuito dal lunedì al giovedì nelle ultime due ore**, solo in biglietteria. E un **tour con ingresso incluso** ti garantisce la visita da 36 €.'
 webOficial:
   url: https://tickets.patrimonionacional.es/
-  precio: "Ingresso generale 18 €"
+  precio: "Ingresso generale 21 €"
 actividades:
   - palacio-real-visita-guiada-golden-tour
   - palacio-real-tour-premium-skip-line
@@ -63,11 +63,11 @@ Il Palazzo Reale di Madrid vende biglietti con orario sul sito ufficiale di Patr
 | Con guida in italiano | [Madrid: Palazzo Reale con guida esperta e ingresso salta fila](/it/cities/madrid/activities/palazzo-reale-madrid-tour-guidato-salta-fila), 4,7★ (9.610) | 37 € |
 | Gruppo con guida esperta | [Tour premium con biglietti salta coda](/en/cities/madrid/activities/royal-palace-premium-tour-skip-line), 5★ (59) | 45 € |
 | Palazzo e centro storico | [Palazzo Reale e Cattedrale dell'Almudena](/en/cities/madrid/activities/royal-palace-almudena-cathedral-tour), 4,5★ (9) | 54 € |
-| Solo per voi | [Visita privata con guida ufficiale](/it/cities/madrid/activities/palazzo-reale-madrid-tour-privato-guida-ufficiale) | 141 € |
+| Solo per voi | [Visita privata con guida ufficiale](/it/cities/madrid/activities/palazzo-reale-madrid-tour-privato-guida-ufficiale) | 148,44 € |
 
 ## 1. Ricontrolla il sito ufficiale
 
-Il sito ufficiale di vendita è `tickets.patrimonionacional.es`. Il biglietto intero costa **18 €** (9 € dai 5 ai 16 anni, over 65 e studenti fino a 25 anni), più **0,77 €** di commissioni per biglietto online. Include la Real Armería. I bambini sotto i 5 anni entrano gratis.
+Il sito ufficiale di vendita è `tickets.patrimonionacional.es`. Il biglietto intero costa **21 €** (10 € over 65 e studenti fino a 25 anni), più **0,77 €** di commissioni per biglietto online. Include la Real Armería. Sotto i 18 anni si entra gratis.
 
 - **Guarda altri orari dello stesso giorno.** La visita libera dura circa 45 minuti, quindi una fascia più tardi non ti stravolge il programma.
 - **Guarda con anticipo.** A ottobre 2026 il sito vendeva già date fino a gennaio 2027.
@@ -78,8 +78,8 @@ Il sito ufficiale di vendita è `tickets.patrimonionacional.es`. Il biglietto in
 
 Se la visita libera risulta esaurita, guarda le altre modalità sullo stesso sito, che hanno orari propri:
 
-- **Visita guidata ufficiale (26 €):** con personale di Patrimonio Nacional, in spagnolo, inglese o italiano. In inglese ci sono turni dal lunedì al sabato alle 10:45, 11:45, 13:45 e 15:15.
-- **Palazzo + Galleria delle Collezioni Reali (24 €):** il biglietto per la Galleria vale nei sette giorni prima o dopo la visita al palazzo.
+- **Visita guidata ufficiale (29 €):** con personale di Patrimonio Nacional, in spagnolo, inglese o italiano. In inglese ci sono turni dal lunedì al sabato alle 10:45, 11:45, 13:45 e 15:15.
+- **Palazzo + Galleria delle Collezioni Reali (27 €):** il biglietto per la Galleria vale nei sette giorni prima o dopo la visita al palazzo.
 - **Palazzo + Real Cocina (24 €):** aggiunge le cucine storiche del palazzo.
 
 ## 3. La biglietteria e l'ingresso gratuito

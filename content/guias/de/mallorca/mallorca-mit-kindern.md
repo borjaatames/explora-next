@@ -4,7 +4,7 @@ descripcion: "Ratgeber Mallorca mit Kindern: beste Familienstrände, Palma Aquar
 categoria: "mallorca"
 slug: "mallorca-mit-kindern"
 fecha: "2026-09-01"
-fecha_actualizacion: "2026-09-26"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-10-27"
 autor: Borja
 publicada: true
@@ -26,7 +26,7 @@ slugs:
   it: maiorca-con-bambini
   pt: maiorca-com-criancas
 reservasArriba: true
-respuestaCorta: 'Wohnt im **Norden (Alcúdia)** mit seinen flachen Stränden und versucht nicht, die ganze Insel zu sehen. Das Muss: der **Zug nach Sóller** (halber Tag ab dem Norden, ab 56 €), die **Drachenhöhlen** mit Konzert im Boot (54 €) und das **Palma Aquarium** für einen bewölkten Tag (30,50 €).'
+respuestaCorta: 'Wohnt im **Norden (Alcúdia)** mit seinen flachen Stränden und versucht nicht, die ganze Insel zu sehen. Das Muss: der **Zug nach Sóller** (halber Tag ab dem Norden, ab 56 €), die **Drachenhöhlen** mit Konzert im Boot (57 €) und das **Palma Aquarium** für einen bewölkten Tag (30,50 €).'
 opciones:
   - ficha: tren-soller-tranvia-medio-dia-desde-el-norte
     etiqueta: Sóller-Zug

@@ -1,10 +1,10 @@
 ---
 titulo: "Madrid an einem Tag: Spaziergang vom Prado zum Debod-Tempel, Stunde für Stunde"
-descripcion: "Madrid an einem Tag zu Fuß: Prado um 10:00 (15 €), Barrio de las Letras, Sol, Plaza Mayor, Königspalast (18 €) und Sonnenuntergang am Debod. Zeiten, Wege und Budget."
+descripcion: "Madrid an einem Tag zu Fuß: Prado um 10:00 (15 €), Barrio de las Letras, Sol, Plaza Mayor, Königspalast (21 €) und Sonnenuntergang am Debod. Zeiten, Wege und Budget."
 categoria: "madrid"
 slug: "madrid-an-einem-tag"
 fecha: "2026-05-26"
-fecha_actualizacion: "2026-10-18"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-11-13"
 autor: Borja
 publicada: true
@@ -27,7 +27,7 @@ slugs:
   it: madrid-in-1-giorno
   pt: madrid-num-dia
 reservasArriba: true
-respuestaCorta: 'An einem Tag erkundet man Madrid **zu Fuß und von Ost nach West**: **Prado um 10:00** (15 €, 2,5 Std.), Barrio de las Letras und Mittagessen in Huertas, **Sol und Plaza Mayor**, **Königspalast** am Nachmittag (18 €; für EU-Bürger Mo-Do in den letzten zwei Stunden gratis) und **Sonnenuntergang am Debod-Tempel**. Rund 5 km Spaziergang, und nur für den Prado musst du reservieren.'
+respuestaCorta: 'An einem Tag erkundet man Madrid **zu Fuß und von Ost nach West**: **Prado um 10:00** (15 €, 2,5 Std.), Barrio de las Letras und Mittagessen in Huertas, **Sol und Plaza Mayor**, **Königspalast** am Nachmittag (21 €; für EU-Bürger Mo-Do in den letzten zwei Stunden gratis) und **Sonnenuntergang am Debod-Tempel**. Rund 5 km Spaziergang, und nur für den Prado musst du reservieren.'
 faq:
   - pregunta: "Kann man Madrid an einem Tag sehen?"
     respuesta: "Das Wesentliche im Zentrum ja: den Prado, das Barrio de las Letras, die Puerta del Sol, die Plaza Mayor, den Königspalast und den Debod-Tempel, alles zu Fuß auf etwa 5 km. Nicht drin sind der Retiro in Ruhe, das Reina Sofía und Viertel wie Malasaña oder Chamberí."
@@ -73,7 +73,7 @@ Die Nachmittagszeiten sind für November gedacht, mit Sonnenuntergang gegen 18:0
 | Was | Offizieller Preis | Vorlauf |
 | --- | --- | --- |
 | Prado-Museum | 15 € (ermäßigt 7,50 €; gratis unter 18 und Studierende bis 25) | 1-3 Tage; online sparst du die Schlange |
-| Königspalast | 18 € (plus 0,77 € Online-Gebühr) | am selben Tag oder am Vortag |
+| Königspalast | 21 € (plus 0,77 € Online-Gebühr) | am selben Tag oder am Vortag |
 | Flamenco (optional) | ab 45 € mit Getränk | 1-2 Tage |
 
 ## Vormittag: der Prado
@@ -98,7 +98,7 @@ Wenn dich jemand direkt zu den Schlüsselwerken führen und sie erklären soll, 
 
 **16:15 — Mercado de San Miguel** (eine halbe Stunde zum Schauen; hier zu essen ist teuer) und die **Plaza de la Villa**, die älteste im Zentrum.
 
-**16:45 — Königspalast.** Von Oktober bis März geöffnet Mo-Sa von 10:00 bis 18:00 und sonntags bis 16:00, die Kasse schließt eine Stunde früher: komm vor 17:00. Eintritt 18 €; EU- und iberoamerikanische Bürger kommen **Mo-Do von 16:00 bis 18:00 gratis** hinein (April bis September 17:00 bis 19:00), mit Schlange an der Kasse. 45-60 Minuten innen, und die **Almudena-Kathedrale** und die Sabatini-Gärten liegen gegenüber und nebenan. Für den ganzen Nachmittag mit einem lokalen Guide, der die Ecken zeigt, die nicht in den Reiseführern stehen:
+**16:45 — Königspalast.** Von Oktober bis März geöffnet Mo-Sa von 10:00 bis 18:00 und sonntags bis 16:00, die Kasse schließt eine Stunde früher: komm vor 17:00. Eintritt 21 €; EU- und iberoamerikanische Bürger kommen **Mo-Do von 16:00 bis 18:00 gratis** hinein (April bis September 17:00 bis 19:00), mit Schlange an der Kasse. 45-60 Minuten innen, und die **Almudena-Kathedrale** und die Sabatini-Gärten liegen gegenüber und nebenan. Für den ganzen Nachmittag mit einem lokalen Guide, der die Ecken zeigt, die nicht in den Reiseführern stehen:
 
 [actividad: paseo-privado-madrid-secretos-imprescindibles]
 
@@ -117,10 +117,10 @@ Wenn dich jemand direkt zu den Schlüsselwerken führen und sie erklären soll, 
 | Posten | Auf eigene Faust | Mit etwas Geführtem |
 | --- | --- | --- |
 | Prado | 15 € | ab 49 € mit Führung |
-| Königspalast | 0-18 € | 18 € |
+| Königspalast | 0-21 € | 21 € |
 | Mittag- und Abendessen | 40-60 € | 40-60 € |
 | U-Bahn (falls genutzt) | 0-3 € | 0-3 € |
-| **Gesamt ohne Unterkunft** | **etwa 55-95 €** | **etwa 105-130 €** |
+| **Gesamt ohne Unterkunft** | **etwa 55-100 €** | **etwa 110-135 €** |
 
 ## Varianten
 

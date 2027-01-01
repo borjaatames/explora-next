@@ -5,7 +5,7 @@ respuestaCorta: 'Trois jours, c''est la bonne durée pour une première fois : *
 categoria: "barcelona"
 slug: "barcelone-en-3-jours"
 fecha: "2026-06-29"
-fecha_actualizacion: "2026-11-13"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -46,7 +46,7 @@ actividades:
 
 Un mauvais programme transforme Barcelone en parc à thème : les Ramblas à onze heures, la Sagrada Família sans réservation, une paella à la Barceloneta. Trois jours, c'est la bonne durée pour une première fois : Gaudí sérieusement, deux quartiers qui ont du caractère, Montjuïc et la mer. Avec deux, il faut choisir entre Gaudí et les quartiers ; avec quatre, ajoutez Montserrat. Si vous n'en avez qu'un, [Barcelone en 1 jour](/fr/guides/barcelona/barcelone-en-1-jour-depuis-madrid).
 
-**2026 est l'année Gaudí** (centenaire de sa mort) et la tour de Jésus a été inaugurée le 10 juin, faisant de la Sagrada Família l'église la plus haute du monde : les billets partent plus vite que jamais.
+La tour de Jésus a été inaugurée le 10 juin 2026, **centenaire de la mort de Gaudí**, faisant de la Sagrada Família l'église la plus haute du monde : les billets partent plus vite que jamais.
 
 ## Quand y aller, comment arriver et où dormir
 
@@ -59,7 +59,7 @@ Un mauvais programme transforme Barcelone en parc à thème : les Ramblas à onz
 | Mobile World Congress (fin février ou mars) | À éviter : les hôtels triplent leurs prix |
 
 - **Aéroport :** train de banlieue R2 Nord jusqu'à Sants ou Passeig de Gràcia (5 €, 25 minutes), Aerobús (7,25 €) ou taxi (30-35 €). **AVE :** jusqu'à Sants, depuis Madrid en 2 h 30 (50-90 € en réservant à l'avance). **Voiture :** ne venez pas en voiture ; parking à 25-35 € la nuit et zone à faibles émissions.
-- **Transports :** T-casual de 10 trajets, 13 € en 2026 (ticket simple, 2,90 €), partageable ; gratuit pour les moins de 4 ans. Le métro ferme à minuit en semaine, à 2 h le vendredi et ne ferme pas le samedi.
+- **Transports :** T-casual de 10 trajets, 13,60 € en 2027 (ticket simple, 3 €), une par personne ; gratuit pour les moins de 4 ans. Le métro ferme à minuit en semaine, à 2 h le vendredi et ne ferme pas le samedi.
 - **Dormir :** l'Eixample (bien desservi, près de tout), le Born (historique et piéton), Sant Antoni (marché et prix raisonnables) ou Gràcia (vie de quartier). **Évitez** les Ramblas et la Plaça de Catalunya (cher, bruyant, pickpockets), la Barceloneta (tensions avec les habitants) et le nord du Raval la nuit.
 
 ## Jour 1: Sagrada Família, Eixample et Casa Batlló

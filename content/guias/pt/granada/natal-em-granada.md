@@ -4,7 +4,7 @@ descripcion: "Natal em Granada 2026: luzes da Plaza del Carmen, mercados, Alhamb
 categoria: "granada"
 slug: "natal-em-granada"
 fecha: "2026-10-03"
-fecha_actualizacion: "2026-12-03"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-12-03"
 autor: Borja
 publicada: true
@@ -28,7 +28,7 @@ slugs:
   it: natale-a-granada
   pt: natal-em-granada
 reservasArriba: true
-respuestaCorta: 'As luzes acenderam-se a **2 de dezembro de 2026** em Puerta Real e ficam até 6 de janeiro, das 18h30 à 1h00 no centro; em 2025 a **Plaza del Carmen** teve também um espetáculo de luz e canções de Natal às 19h00, 20h00 e 21h00. A **Alhambra** abre no inverno das 8h30 às 18h00 e **fecha apenas a 25 de dezembro e a 1 de janeiro**; os seus bilhetes de Natal voam. Além disso: a **Serra Nevada** a cerca de 30 km (abriu a 29 de novembro em 2025), a **Cavalgada** de 5 de janeiro às 17h00 e o **2 de janeiro**, Dia da Toma, com a **Alcazaba grátis** para tocar o sino da Torre de la Vela (fechada desde os sismos de agosto de 2026: confirme se abre).'
+respuestaCorta: 'As luzes acenderam-se a **2 de dezembro de 2026** em Puerta Real e ficam até 6 de janeiro, das 18h30 à 1h00 no centro; em 2025 a **Plaza del Carmen** teve também um espetáculo de luz e canções de Natal às 19h00, 20h00 e 21h00. A **Alhambra** abre no inverno das 8h30 às 18h00 e **fecha apenas a 25 de dezembro e a 1 de janeiro**; os seus bilhetes de Natal voam. Além disso: a **Serra Nevada** a cerca de 30 km (abriu a 29 de novembro em 2025), a **Cavalgada** de 5 de janeiro às 17h00 e o **2 de janeiro**, Dia da Toma, com a **Alcazaba grátis** para tocar o sino da Torre de la Vela (não em 2027: está em restauro).'
 faq:
   - pregunta: "Quando se acendem as luzes de Natal em Granada em 2026?"
     respuesta: "Acenderam-se na quarta-feira, 2 de dezembro de 2026, às 19h30 em Puerta Real, depois de um desfile desde a Plaza del Carmen. São mais de 2,7 milhões de pontos LED, acesos todos os dias das 18h30 à 1h00 no centro (meia-noite nos bairros), com horário alargado às sextas, sábados e vésperas de feriado, até 6 de janeiro."

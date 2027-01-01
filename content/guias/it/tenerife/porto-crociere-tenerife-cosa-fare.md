@@ -5,7 +5,7 @@ metaTitle: "Crociera a Tenerife: cosa fare a Santa Cruz"
 categoria: "tenerife"
 slug: "porto-crociere-tenerife-cosa-fare"
 fecha: "2026-06-06"
-fecha_actualizacion: "2026-10-16"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -33,7 +33,7 @@ faq:
   - pregunta: "Il porto di Santa Cruz de Tenerife è lontano dal centro?"
     respuesta: "No. Le navi da crociera attraccano al Muelle Sur o al Muelle de Enlace, a 10-20 minuti a piedi da Plaza de España e calle del Castillo, a seconda dell'ormeggio. Si va a piedi lungo un percorso pianeggiante e segnalato all'interno del porto."
   - pregunta: "C'è tempo per salire sul Teide durante uno scalo in crociera?"
-    respuesta: "Con 8 ore o più sì, ma è tirato. Sono circa 65 km e 1 h 15 min di strada di montagna fino alla funivia (42 € andata e ritorno, con orario prenotato). Calcola almeno 5 ore tra andata, funivia e ritorno, e tieni presente che la funivia chiude con vento forte o ghiaccio, a volte senza preavviso."
+    respuesta: "Con 8 ore o più sì, ma è tirato. Sono circa 65 km e 1 h 15 min di strada di montagna fino alla funivia (43 € andata e ritorno, con orario prenotato). Calcola almeno 5 ore tra andata, funivia e ritorno, e tieni presente che la funivia chiude con vento forte o ghiaccio, a volte senza preavviso."
   - pregunta: "Come si va dal porto di Santa Cruz a La Laguna?"
     respuesta: "Con la linea 1 del tram, dalla fermata Intercambiador o Fundación fino a Trinidad, il capolinea, a pochi minuti a piedi dal centro storico. Il biglietto singolo costa 1,35 € e il tragitto dura circa 40 minuti. In taxi sono circa 10 km."
   - pregunta: "Cosa fare a Tenerife in crociera se non voglio andare lontano?"
@@ -94,7 +94,7 @@ Attenzione: molti hotel ed escursioni di Tenerife sono al **sud** (Costa Adeje, 
 | Ritorno al porto (più il traffico della TF-5 nel pomeriggio) | 1 h 15 min - 1 h 30 min |
 | **Totale minimo** | **4 h 30 min - 5 h** |
 
-- **Funivia:** circa **42 € andata e ritorno** (21 € bambini), con **prenotazione online per fascia oraria**; in biglietteria non ci sono quasi mai posti. Da fine ottobre a marzo funziona dalle 9:00 alle 17:00, con ultima salita alle 16:00.
+- **Funivia:** circa **43 € andata e ritorno** (21,50 € bambini), con **prenotazione online per fascia oraria**; in biglietteria non ci sono quasi mai posti. Da fine ottobre a marzo funziona dalle 9:00 alle 17:00, con ultima salita alle 16:00.
 - **Vetta (3.715 m):** l'ultimo tratto richiede un permesso a parte su Tenerife ON (15 € per chi non risiede alle Canarie). In uno scalo non c'è tempo: fermati ai belvedere de La Rambleta.
 - **Rischi:** la funivia **chiude con vento forte o ghiaccio**, a volte senza preavviso e soprattutto in inverno. Porta qualcosa di caldo: lassù fa freddo anche se al porto ci sono 25 gradi.
 

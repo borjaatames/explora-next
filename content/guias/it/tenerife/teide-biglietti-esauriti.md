@@ -4,7 +4,7 @@ descripcion: 'Se la funivia del Teide o il permesso per la vetta sono esauriti: 
 categoria: tenerife
 slug: teide-biglietti-esauriti
 fecha: "2026-05-12"
-fecha_actualizacion: "2026-10-19"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -25,10 +25,10 @@ slugs:
   it: teide-biglietti-esauriti
   pt: teide-bilhetes-esgotados
 reservasArriba: true
-respuestaCorta: 'Sono due prenotazioni separate. La **funivia** (circa 42 € andata e ritorno) si vende su `volcanoteide.com`; se è esaurita, un **tour con funivia inclusa** risolve il problema da 92 €. Il **permesso per la vetta** (15 €) si prenota su **Tenerife ON**, che libera i posti **ogni lunedì alle 7:00 per i 56 giorni successivi**. Se non riesci a ottenerlo, una notte al **rifugio di Altavista** include l''accesso alla vetta dalle 6:00 alle 9:00.'
+respuestaCorta: 'Sono due prenotazioni separate. La **funivia** (circa 43 € andata e ritorno) si vende su `volcanoteide.com`; se è esaurita, un **tour con funivia inclusa** risolve il problema da 92 €. Il **permesso per la vetta** (15 €) si prenota su **Tenerife ON**, che libera i posti **ogni lunedì alle 7:00 per i 56 giorni successivi**. Se non riesci a ottenerlo, una notte al **rifugio di Altavista** include l''accesso alla vetta dalle 6:00 alle 9:00.'
 webOficial:
   url: https://www.volcanoteide.com/
-  precio: "Funivia andata e ritorno, circa 42 €"
+  precio: "Funivia andata e ritorno, circa 43 €"
   nota: "Il permesso per la cima è una prenotazione separata"
 actividades:
   - teide-teleferico-traslado
@@ -67,7 +67,7 @@ Per salire sul Teide servono **due prenotazioni separate**: il biglietto della f
 
 ## 1. La funivia: ricontrolla e cambia orario
 
-I biglietti si vendono su `volcanoteide.com` e costano **circa 42 €** andata e ritorno per adulto. La salita dura meno di 8 minuti dalla stazione a valle (2.356 m) a **La Rambleta (3.555 m)**.
+I biglietti si vendono su `volcanoteide.com` e costano **circa 43 €** andata e ritorno per adulto. La salita dura meno di 8 minuti dalla stazione a valle (2.356 m) a **La Rambleta (3.555 m)**.
 
 - **Prova altri giorni.** Se la tua data è piena, sali un altro giorno del soggiorno: il Teide non richiede una data fissa.
 - **Prova il pomeriggio.** Le fasce del mattino si esauriscono prima; da fine ottobre a marzo l'ultima salita è alle 16:00.

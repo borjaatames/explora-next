@@ -1,11 +1,11 @@
 ---
-titulo: "Bilbao Cruise Port Guide: From Getxo to the Guggenheim (2026)"
+titulo: "Bilbao Cruise Port Guide: From Getxo to the Guggenheim (2027)"
 descripcion: "Bilbao cruise port is in Getxo, 12-15 km from the city. Metro line 1 (about €2), taxi (about €35), what to see in 4, 6 or 8 hours and the Monday mistake."
 metaTitle: "Bilbao Cruise Port (Getxo): Metro, Taxi and Guggenheim"
 categoria: "bilbao"
 slug: "bilbao-cruise-port-guide"
 fecha: "2026-08-30"
-fecha_actualizacion: "2026-09-28"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -35,7 +35,7 @@ faq:
   - pregunta: "How do I get from Getxo cruise terminal to Bilbao?"
     respuesta: "By cruise line shuttle, metro or taxi. The nearest metro stations are Gobela and Neguri on line 1, a 1-1.5 km walk away. From there it's about 20-25 minutes to Moyua, a 10-minute walk from the Guggenheim. A taxi costs about €35."
   - pregunta: "Is the Guggenheim open on Mondays?"
-    respuesta: "Usually not. It opens Tuesday to Sunday, 10:00-19:00. It only opens on certain Mondays: from 15 June to 7 September, some Easter Mondays and a few holidays such as 12 October and 7 and 28 December 2026."
+    respuesta: "Usually not. It opens Tuesday to Sunday, 10:00-19:00. It only opens on certain Mondays: in 2027, 4 January, 22 and 29 March, 21 June to 13 September, 11 October, 1 November and 6 and 27 December."
   - pregunta: "Can I visit San Sebastián from Bilbao cruise port?"
     respuesta: "Only on a very long call. San Sebastián is just over an hour by road from Bilbao, so you need around 9-10 hours ashore to spend 3-4 hours there with a safe margin. With less time, stick to Bilbao and Getxo."
   - pregunta: "What can I do near the terminal without going into Bilbao?"
@@ -79,8 +79,8 @@ At the **Getxo cruise terminal** on the Abra bay, beside the marina and **Ereaga
 
 ### The Guggenheim
 
-- **Opening hours:** Tuesday to Sunday, 10:00-19:00. **Closed on Mondays**, except from 15 June to 7 September, some Easter Mondays and a few holidays (in 2026, 12 October and 7 and 28 December).
-- **Tickets:** €12 on the official website, audio guide included. Allow 2 hours inside; outside, Puppy, Maman and Gehry's building are free.
+- **Opening hours:** Tuesday to Sunday, 10:00-19:00. **Closed on Mondays**, except, in 2027, 4 January, 22 and 29 March, 21 June to 13 September, 11 October, 1 November and 6 and 27 December.
+- **Tickets:** €15 on the official website, audio guide included. Allow 2 hours inside; outside, Puppy, Maman and Gehry's building are free.
 - **Short on time?** A private guided visit covers the highlights in 90 minutes with your ticket included. There's also a 4-hour option that adds the city, which suits a port day well.
 
 [actividad: guggenheim-bilbao-visita-privada-guia-entrada]
@@ -129,7 +129,7 @@ The private Gaztelugatxe trip picks up from your Bilbao hotel: if you're arrivin
 
 | | Ship's excursion | Independent or private |
 | --- | --- | --- |
-| **Price** | Highest | Metro about €2, museum €12, tours from €36 |
+| **Price** | Highest | Metro about €2, museum €15, tours from €36 |
 | **If you run late** | The ship waits | Getting back on time is on you |
 | **Upside** | No transport worries | You choose what to see and how fast |
 | **Worth it for** | San Sebastián or the coast on a tight call | Bilbao, Getxo and the Guggenheim |

@@ -5,7 +5,7 @@ metaTitle: 'Park Güell tickets sold out: what to do'
 categoria: barcelona
 slug: park-guell-tickets-sold-out
 fecha: "2026-08-25"
-fecha_actualizacion: "2026-09-21"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -64,7 +64,7 @@ Park Güell sells timed tickets with a fixed capacity of **700 people every half
 | Just the ticket | [Skip-the-line ticket to the monumental zone](/en/cities/barcelona/activities/park-guell-admission-ticket), 4.4★ (81,572) | €21.5 |
 | Ticket and Gaudí's house | [Park Güell + Gaudí House Museum](/en/cities/barcelona/activities/park-guell-and-gaudi-house-museum-ticket), 4.5★ (7,565) | €28 |
 | A guide inside | [Sagrada Familia and Park Güell tour](/en/cities/barcelona/activities/sagrada-familia-and-park-guell-guided-tour), 4.8★ (6,776) | €104 |
-| Barcelona in a day | [Sagrada Familia, Park Güell and the centre](/en/cities/barcelona/activities/barcelona-in-one-day-sagrada-familia-park-guell), 4.9★ (15,762) | €129 |
+| Barcelona in a day | [Sagrada Familia, Park Güell and the centre](/en/cities/barcelona/activities/barcelona-in-one-day-sagrada-familia-park-guell), 4.9★ (15,762) | €109 |
 
 ## 1. Check the official website again (and how)
 

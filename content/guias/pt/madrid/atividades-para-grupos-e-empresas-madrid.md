@@ -5,7 +5,7 @@ metaTitle: "Atividades para grupos e empresas em Madrid, com preços"
 categoria: "madrid"
 slug: "atividades-para-grupos-e-empresas-madrid"
 fecha: "2026-09-07"
-fecha_actualizacion: "2026-10-07"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -33,7 +33,7 @@ faq:
   - pregunta: "E se formos 8 ou 10?"
     respuesta: "Os tuk-tuks levam até 4 pessoas: reservem dois para 8 (158 € na rota do centro histórico) e três para 10 (237 €). As tabelas de preços dos passeios a pé privados vão até 6 pessoas; para mais, consultem o total no calendário de reservas da página da atividade indicando o vosso número, ou façam duas reservas à mesma hora."
   - pregunta: "Que atividade de team building existe em Madrid?"
-    respuesta: "O workshop de paella e sangria (64 € por pessoa, 3 horas, junto a Sol) é a mais prática: o grupo todo cozinha e a paella é o almoço ou o jantar. Atenção que é um grupo partilhado, não privado. Para algo só vosso, o tour privado pelas tabernas centenárias ou uma prova numa adega em grupos de oito no máximo."
+    respuesta: "O workshop de paella e sangria (59 € por pessoa, 3 horas, junto a Sol) é a mais prática: o grupo todo cozinha e a paella é o almoço ou o jantar. Atenção que é um grupo partilhado, não privado. Para algo só vosso, o tour privado pelas tabernas centenárias ou uma prova numa adega em grupos de oito no máximo."
   - pregunta: "As atividades privadas incluem recolha no hotel?"
     respuesta: "Algumas sim: a excursão privada ao Escorial (recolha e regresso), as visitas privadas ao Palácio Real e ao Prado e o tour das tabernas centenárias oferecem recolha. Os passeios a pé da Gran Vía e do Madrid judaico começam num ponto de encontro."
   - pregunta: "Podemos cancelar se o número de pessoas mudar?"
@@ -59,8 +59,8 @@ Organizar algo para um grupo de amigos, uma família grande ou uma equipa de tra
 | [El Escorial e Cuelgamuros, em privado](/en/cities/madrid/activities/el-escorial-royal-monastery-private-day-tour) | 5h30 | 1920 € para 6 | Excursão de um dia com recolha e bilhetes |
 | [Tabernas centenárias, tour privado](/en/cities/madrid/activities/madrid-oldest-taverns-private-tour) | 2h10 | 127 € por pessoa | Copos depois do trabalho ou jantar de equipa |
 | [Madrid judaico, tour privado](/en/cities/madrid/activities/madrid-jewish-history-private-walking-tour) | 2 h | 450 € para 6 | Grupos interessados em história |
-| [Palácio Real, visita privada](/en/cities/madrid/activities/royal-palace-madrid-private-tour) | 2h30 | 141 € por pessoa | Uma visita cultural à hora que escolherem |
-| [Workshop de paella e sangria](/en/cities/madrid/activities/madrid-paella-sangria-workshop-city-center) | 3 h | 64 € por pessoa | Team building informal (grupo partilhado) |
+| [Palácio Real, visita privada](/en/cities/madrid/activities/royal-palace-madrid-private-tour) | 2h30 | 148,44 € por pessoa | Uma visita cultural à hora que escolherem |
+| [Workshop de paella e sangria](/en/cities/madrid/activities/madrid-paella-sangria-workshop-city-center) | 3 h | 59 € por pessoa | Team building informal (grupo partilhado) |
 | [Adega familiar com sommelier](/en/cities/madrid/activities/madrid-family-winery-half-day-sommelier-tasting) | 4h30 | 110 € por pessoa | Grupos de até 8 |
 
 Preços «desde» na página de cada atividade a 1 de novembro de 2026; podem variar consoante a data.
@@ -115,7 +115,7 @@ Um motorista e um **guia oficial** vão buscar-vos ao hotel às 9h00 ou às 10h0
 
 ## Visitas culturais privadas
 
-A **visita privada ao Palácio Real** (141 € por pessoa, mínimo 2) inclui guia oficial, entrada sem fila e recolha no hotel, e são vocês que escolhem a hora de início. A visita privada ao **Museu do Prado** (146 € por pessoa) dura três horas. Ambas são indicadas para clientes ou colegas em Madrid em viagem de negócios com uma manhã livre.
+A **visita privada ao Palácio Real** (148,44 € por pessoa, mínimo 2) inclui guia oficial, entrada sem fila e recolha no hotel, e são vocês que escolhem a hora de início. A visita privada ao **Museu do Prado** (146 € por pessoa) dura três horas. Ambas são indicadas para clientes ou colegas em Madrid em viagem de negócios com uma manhã livre.
 
 [actividad: palacio-real-visita-privada-guia-oficial]
 

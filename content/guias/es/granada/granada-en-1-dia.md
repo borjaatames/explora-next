@@ -4,7 +4,7 @@ descripcion: "Granada en un día: Alhambra a las 8:30 (22,27 €, reserva semana
 categoria: "granada"
 slug: "granada-en-1-dia"
 fecha: "2026-08-09"
-fecha_actualizacion: "2026-09-19"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-11-01"
 autor: Borja
 publicada: true
@@ -101,7 +101,7 @@ Detalle de entradas en [cómo visitar la Alhambra](/guias/granada/alhambra-como-
 
 ## Tarde: centro histórico y Carrera del Darro
 
-**15:30 — Capilla Real** (7 €, 1 hora): los sepulcros de los Reyes Católicos, Juana la Loca y Felipe el Hermoso, y la corona y el cetro de Isabel. Al lado, la **Catedral** renacentista (7 €; 10 € hasta el 28 de noviembre de 2026 por una exposición temporal). Con poco tiempo, elige la Capilla Real.
+**15:30 — Capilla Real** (7 €, 1 hora): los sepulcros de los Reyes Católicos, Juana la Loca y Felipe el Hermoso, y la corona y el cetro de Isabel. Al lado, la **Catedral** renacentista (7 €). Con poco tiempo, elige la Capilla Real.
 
 **16:45 — Alcaicería y Carrera del Darro.** Cruza la Alcaicería (souvenir puro, cinco minutos) y sube a Plaza Nueva para tomar la **Carrera del Darro**, la calle más bonita de Granada, con el río a un lado y la Alhambra encima. Para en el **Bañuelo**, baños árabes del siglo XI (5 €, 15 minutos).
 

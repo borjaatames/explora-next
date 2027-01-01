@@ -4,7 +4,7 @@ descripcion: "Barcelona in 2 Tagen: Tag 1 Gaudí (Sagrada Família 26 €, Passe
 categoria: "barcelona"
 slug: "barcelona-in-2-tagen"
 fecha: "2026-04-12"
-fecha_actualizacion: "2026-10-02"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-11-13"
 autor: Borja
 publicada: true
@@ -36,7 +36,7 @@ faq:
   - pregunta: "Casa Batlló oder La Pedrera, wenn nur Zeit für eine ist?"
     respuesta: "Casa Batlló, wenn dich das Innere und Gaudís Fantasie interessieren; La Pedrera, wenn du die Dachterrasse mit den Kaminen und Aussicht willst. Beide ab 29 € und 500 Meter auseinander. Beide an zwei Tagen sind zu viel."
   - pregunta: "Wie bewegt man sich in 2 Tagen durch Barcelona?"
-    respuesta: "Zu Fuß im Zentrum und mit der U-Bahn für lange Sprünge. Die T-casual für 10 Fahrten kostet 2026 13 € und ist personengebunden, jeder Reisende braucht also seine eigene; der Einzelfahrschein 2,90 €. Ab 5 oder 6 Fahrten pro Tag lohnt sie sich."
+    respuesta: "Zu Fuß im Zentrum und mit der U-Bahn für lange Sprünge. Die T-casual für 10 Fahrten kostet 2027 13,60 € und ist personengebunden, jeder Reisende braucht also seine eigene; der Einzelfahrschein 3 €. Ab 5 oder 6 Fahrten pro Tag lohnt sie sich."
   - pregunta: "Was tun in Barcelona bei Regen?"
     respuesta: "Sagrada Família, Casa Batlló, La Pedrera, das Picasso-Museum und das MNAC sind überdacht. Den Park Güell und die Búnkers del Carmel lieber an einem anderen Tag."
 actividades:
@@ -120,7 +120,7 @@ Seid ihr drei oder vier, ist die private Führung mit offiziellem Guide und inkl
 | --- | --- |
 | Sagrada Família und Park Güell | 44 € |
 | Casa Batlló oder La Pedrera | ab 29 € |
-| Transport (T-casual für 10 Fahrten) | 13 € |
+| Transport (T-casual für 10 Fahrten) | 13,60 € |
 | Seilbahn oder Flamenco | 19-30 € |
 | Mittag- und Abendessen | 80-120 € |
 | **Gesamt ohne Unterkunft** | **etwa 185-235 €** |
@@ -135,7 +135,7 @@ Barcelona ist die teuerste Stadt bei solchen Routen: 2026 lag der Hotelschnitt i
 
 ## Wo übernachten
 
-Der **Eixample** (nahe Passeig de Gràcia) ist für diesen Plan am praktischsten; der **Born** und das **Gotikviertel**, mehr Atmosphäre aber lauter; **Gràcia**, lokaler und ruhiger. Von Sants Metro L3 oder L5 (2,90 € der Einzelfahrschein).
+Der **Eixample** (nahe Passeig de Gràcia) ist für diesen Plan am praktischsten; der **Born** und das **Gotikviertel**, mehr Atmosphäre aber lauter; **Gràcia**, lokaler und ruhiger. Von Sants Metro L3 oder L5 (3 € der Einzelfahrschein).
 
 ## Typische Fehler
 

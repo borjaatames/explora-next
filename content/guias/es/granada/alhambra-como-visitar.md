@@ -1,11 +1,11 @@
 ---
 titulo: 'Entradas Alhambra: precio, tipos y cómo comprarlas'
 descripcion: 'Entradas Alhambra: la general cuesta 22,27 € e incluye los Palacios Nazaríes. Tipos, cuándo salen, cómo comprarlas y cómo no perder tu hora en los Nazaríes.'
-metaTitle: 'Entradas Alhambra 2026: precio y cómo comprar'
+metaTitle: 'Entradas Alhambra 2027: precio y cómo comprar'
 categoria: granada
 slug: alhambra-como-visitar
 fecha: "2026-08-24"
-fecha_actualizacion: "2026-10-14"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-11-18"
 autor: Borja
 publicada: true
@@ -81,7 +81,7 @@ La Alhambra es el monumento más visitado de España, y sus entradas se agotan c
 
 ## Precios oficiales y cuándo reservar
 
-Los precios del Patronato (vigentes en 2026, con la comisión web incluida):
+Los precios del Patronato (vigentes en 2027, con la comisión web incluida):
 
 | Entrada | Precio | Qué incluye |
 | --- | --- | --- |

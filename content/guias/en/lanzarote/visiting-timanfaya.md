@@ -1,10 +1,10 @@
 ---
 titulo: 'Visiting Timanfaya: timed tickets, getting there and what to see'
-descripcion: 'How to visit Timanfaya National Park in 2026: the €30 ticket sold online only with a time slot, whether you can drive in, the Volcano Route, El Diablo, the free ranger-led walks and the best time to go.'
+descripcion: 'How to visit Timanfaya National Park in 2027: the €30 ticket sold online only with a time slot, whether you can drive in, the Volcano Route, El Diablo, the free ranger-led walks and the best time to go.'
 categoria: lanzarote
 slug: visiting-timanfaya
 fecha: "2026-05-27"
-fecha_actualizacion: "2026-09-26"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -33,7 +33,7 @@ faq:
 - pregunta: Can you drive into Timanfaya in your own car?
   respuesta: 'Yes, as far as the Islote de Hilario car park, where the El Diablo restaurant and the Volcano Route departures are. From the El Taro checkpoint to the car park you must stay in your vehicle, and you can''t drive or walk freely around the park.'
 - pregunta: How much is the Timanfaya ticket?
-  respuesta: '€30 per adult in 2026, with children aged 0 to 6 free. It''s sold only on the website of the island council''s Art, Culture and Tourism Centres, for a specific day and time, with no changes or refunds.'
+  respuesta: '€30 per adult in 2027, with children aged 0 to 6 free. It''s sold only on the website of the island council''s Art, Culture and Tourism Centres, for a specific day and time, with no changes or refunds.'
 - pregunta: How long does the Fire Mountains visit take?
   respuesta: 'The island council estimates about 90 minutes in total. The Volcano Route coach takes about 35-40 minutes and coaches leave roughly every 20 minutes; the rest is waiting, the geothermal demonstrations and the viewpoint.'
 - pregunta: Can you hike in Timanfaya?
@@ -51,7 +51,7 @@ opciones:
     etiqueta: On foot across the lava
 ---
 
-**Timanfaya is the reason Lanzarote looks like nowhere else.** Between 1 September 1730 and April 1736 a chain of volcanoes kept erupting, burying villages and farmland in the south-west of the island; there was another, shorter eruption in 1824. Today about 51 km² are a **National Park**, and the only way to tour its interior is the **Volcano Route** at the **Fire Mountains** (Montañas del Fuego), run by the island council. This guide explains how it works as of October 2026.
+**Timanfaya is the reason Lanzarote looks like nowhere else.** Between 1 September 1730 and April 1736 a chain of volcanoes kept erupting, burying villages and farmland in the south-west of the island; there was another, shorter eruption in 1824. Today about 51 km² are a **National Park**, and the only way to tour its interior is the **Volcano Route** at the **Fire Mountains** (Montañas del Fuego), run by the island council. This guide explains how it works as of January 2027.
 
 ## Which option should you choose?
 

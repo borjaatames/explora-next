@@ -4,7 +4,7 @@ descripcion: "4 jours avec Madrid pour base : 2 jours en ville (Palais royal, Pr
 categoria: "madrid"
 slug: "madrid-tolede-segovie-en-4-jours"
 fecha: "2026-06-28"
-fecha_actualizacion: "2026-10-28"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-11-01"
 autor: Borja
 publicada: true
@@ -26,7 +26,7 @@ slugs:
   it: madrid-toledo-segovia-in-4-giorni
   pt: madrid-toledo-segovia-em-4-dias
 reservasArriba: true
-respuestaCorta: 'Dormez les quatre nuits à Madrid et répartissez ainsi : **jour 1, Madrid historique** (Palais royal, 18 €) ; **jour 2, le Prado** (15 €) et le Retiro ; **jour 3, Tolède** (Avant depuis Atocha en 33 minutes, 22-26 € aller-retour ; cathédrale 12 €), et **jour 4, Ségovie** (Avant depuis Chamartín en une trentaine de minutes plus un bus urbain ; Alcazar 7 € ou 10 € avec la tour). Achetez les trains quelques jours avant : les premiers du matin sont vite complets.'
+respuestaCorta: 'Dormez les quatre nuits à Madrid et répartissez ainsi : **jour 1, Madrid historique** (Palais royal, 21 €) ; **jour 2, le Prado** (15 €) et le Retiro ; **jour 3, Tolède** (Avant depuis Atocha en 33 minutes, 22-26 € aller-retour ; cathédrale 12 €), et **jour 4, Ségovie** (Avant depuis Chamartín en une trentaine de minutes plus un bus urbain ; Alcazar 7 € ou 10 € avec la tour). Achetez les trains quelques jours avant : les premiers du matin sont vite complets.'
 faq:
   - pregunta: "Vaut-il mieux dormir à Madrid ou à Tolède et Ségovie ?"
     respuesta: "À Madrid les quatre nuits : les trains mettent environ 30 minutes et vous ne changez pas d'hôtel. Dormir une nuit à Tolède ne vaut la peine que si vous voulez la voir vide à la tombée de la nuit, quand les excursionnistes sont partis."
@@ -37,7 +37,7 @@ faq:
   - pregunta: "Quel jour vaut-il mieux aller à Tolède ?"
     respuesta: "N'importe quel jour du mardi au samedi. Le lundi, le Musée séfarade (synagogue du Tránsito) est fermé et le dimanche, la cathédrale n'ouvre pas à la visite avant 14 h, à cause des messes. Évitez juillet et août si vous le pouvez : des rues en pente sans ombre et plus de 35 °C."
   - pregunta: "Combien coûte un voyage de 4 jours à Madrid, Tolède et Ségovie ?"
-    respuesta: "Hors hébergement, environ 345-540 € par personne : 60-75 € de trains, 80-95 € de billets d'entrée, 160-240 € de repas et 45-130 € pour un flamenco ou une visite guidée. L'hébergement à Madrid est en plus."
+    respuesta: "Hors hébergement, environ 350-545 € par personne : 60-75 € de trains, 85-100 € de billets d'entrée, 160-240 € de repas et 45-130 € pour un flamenco ou une visite guidée. L'hébergement à Madrid est en plus."
 actividades:
   - excursion-toledo-dia-completo
   - excursion-avila-segovia-con-entradas
@@ -68,7 +68,7 @@ Quatre jours avec Madrid pour base fixe, c'est la façon la plus confortable de 
 | --- | --- | --- |
 | Avant Madrid-Tolède | 22-26 € aller-retour | 3-7 jours ; les premiers trains sont vite pleins |
 | Avant Madrid-Ségovie | à partir d'environ 14 € le trajet | 3-7 jours |
-| Palais royal | 18 € | 1-2 jours |
+| Palais royal | 21 € | 1-2 jours |
 | Musée du Prado | 15 € | 1-3 jours |
 | Cathédrale de Tolède | 12 € en ligne | 1-2 jours ; vous évitez 30-45 min de file |
 | Alcazar de Ségovie | 7 € (10 € avec la tour de Jean II) | le jour même |
@@ -133,10 +133,10 @@ Pour ceux qui ne veulent rien organiser, l'excursion Ávila et Ségovie avec bil
 | Poste | 4 jours |
 | --- | --- |
 | Trains pour Tolède et Ségovie, plus bus urbains | 60-75 € |
-| Entrées (Palais royal, Prado, cathédrale de Tolède, bracelet, Tránsito, cathédrale et Alcazar de Ségovie) | 80-95 € |
+| Entrées (Palais royal, Prado, cathédrale de Tolède, bracelet, Tránsito, cathédrale et Alcazar de Ségovie) | 85-100 € |
 | Déjeuners et dîners | 160-240 € |
 | Flamenco ou visite guidée (un) | 45-130 € |
-| **Total hors hébergement** | **environ 345-540 €** |
+| **Total hors hébergement** | **environ 350-545 €** |
 
 L'hébergement à Madrid, en chambre double de milieu de gamme, est généralement la plus grosse dépense ; dormir dans le centre vous économise du transport.
 

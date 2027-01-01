@@ -1,11 +1,11 @@
 ---
 titulo: "Despedida de soltera o soltero en Madrid: planes, precios y normas (2026)"
-descripcion: "Despedida en Madrid: tuk-tuk fiesta privado por 150 €, taller de paella con sangría por 64 €, pub crawl por 19 € y flamenco desde 31 €. Precios y normas."
+descripcion: "Despedida en Madrid: tuk-tuk fiesta privado por 150 €, taller de paella con sangría por 59 €, pub crawl por 17 € y flamenco desde 31 €. Precios y normas."
 metaTitle: "Despedida de soltera o soltero en Madrid: planes y precios"
 categoria: "madrid"
 slug: "despedida-de-soltera-madrid"
 fecha: "2026-10-08"
-fecha_actualizacion: "2026-11-09"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -26,10 +26,10 @@ slugs:
   it: addio-al-nubilato-madrid
   pt: despedida-de-solteira-madrid
 reservasArriba: true
-respuestaCorta: 'Los tres planes que mejor funcionan en una despedida en Madrid son el **tuk-tuk fiesta privado con vuestra música** (150 € por tuk-tuk, 1 h 30 min), el **taller de paella y sangría** junto a Sol (64 € por persona, 3 horas) y, para la noche, un **pub crawl** por tres bares y una discoteca con chupito en cada parada (19 € por persona, 5 horas). Si sois más de 8, reserva con dos o tres semanas y revisa el código de vestimenta: en la ruta nocturna no se entra con ropa deportiva.'
+respuestaCorta: 'Los tres planes que mejor funcionan en una despedida en Madrid son el **tuk-tuk fiesta privado con vuestra música** (150 € por tuk-tuk, 1 h 30 min), el **taller de paella y sangría** junto a Sol (59 € por persona, 3 horas) y, para la noche, un **pub crawl** por tres bares y una discoteca con chupito en cada parada (17 € por persona, 5 horas). Si sois más de 8, reserva con dos o tres semanas y revisa el código de vestimenta: en la ruta nocturna no se entra con ropa deportiva.'
 faq:
   - pregunta: "¿Cuánto cuesta una despedida en Madrid?"
-    respuesta: "Con nuestras fichas, un día completo sale por unos 83 € por persona: taller de paella y sangría (64 €, con la comida o la cena incluida) y pub crawl por la noche (19 €, con cuatro chupitos y las entradas). Si añadís el tuk-tuk fiesta, son 150 € por vehículo a repartir entre quienes vayan en él."
+    respuesta: "Con nuestras fichas, un día completo sale por unos 76 € por persona: taller de paella y sangría (59 €, con la comida o la cena incluida) y pub crawl por la noche (17 €, con cuatro chupitos y las entradas). Si añadís el tuk-tuk fiesta, son 150 € por vehículo a repartir entre quienes vayan en él."
   - pregunta: "¿Qué se puede hacer en una despedida en Madrid sin alcohol?"
     respuesta: "El tuk-tuk fiesta (a bordo no se bebe), un espectáculo de flamenco, el taller de paella con refrescos en lugar de sangría y el picnic privado, que se marida con espumosos 0,0 %. Son planes que funcionan también en grupos mixtos o con familia."
   - pregunta: "¿Se puede ir disfrazado a las actividades?"
@@ -54,8 +54,8 @@ Una despedida en Madrid se resuelve bien con tres piezas: algo divertido por la 
 | Actividad | Duración | Precio | Para qué grupo |
 | --- | --- | --- | --- |
 | [Tuk-tuk fiesta privado con música](/ciudades/madrid/actividades/tuk-tuk-fiesta-privada-musica-madrid) | 1 h 30 min | 150 € por tuk-tuk | Arranque de la tarde, grupos que quieren algo solo para ellos |
-| [Taller de paella y sangría](/ciudades/madrid/actividades/taller-paella-sangria-madrid-centro) | 3 h | 64 € por persona | Cualquier grupo, también mixto o con familia |
-| [Pub crawl: 3 bares y discoteca](/ciudades/madrid/actividades/pub-crawl-madrid-bares-chupitos) | 5 h | 19 € por persona | Mayores de 18 que quieren noche |
+| [Taller de paella y sangría](/ciudades/madrid/actividades/taller-paella-sangria-madrid-centro) | 3 h | 59 € por persona | Cualquier grupo, también mixto o con familia |
+| [Pub crawl: 3 bares y discoteca](/ciudades/madrid/actividades/pub-crawl-madrid-bares-chupitos) | 5 h | 17 € por persona | Mayores de 18 que quieren noche |
 | [Flamenco en Torres Bermejas](/ciudades/madrid/actividades/flamenco-torres-bermejas-cena) | 1 h | Desde 31 € por persona | Cena con espectáculo junto a la Gran Vía |
 | [Flamenco en Las Carboneras](/ciudades/madrid/actividades/flamenco-tablao-las-carboneras) | 1 h | 45 € por persona, con bebida | Grupos que prefieren un tablao pequeño |
 | [Tour de vinos y tapas por Madrid: bares escondidos con maridaje](/ciudades/madrid/actividades/tour-vinos-y-tapas-madrid-bares-escondidos) | 3 h | 90 € por persona | Cuatro paradas en bares, tabernas tradicionales y puestos de mercado independientes |

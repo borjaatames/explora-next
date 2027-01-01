@@ -5,7 +5,7 @@ metaTitle: "Porto de Barcelona em cruzeiro: o que fazer na escala"
 categoria: "barcelona"
 slug: "porto-de-barcelona-cruzeiros"
 fecha: "2026-08-26"
-fecha_actualizacion: "2026-10-04"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-11-01"
 autor: Borja
 publicada: true
@@ -35,7 +35,7 @@ faq:
   - pregunta: "É possível ir a pé do porto de cruzeiros até à Rambla?"
     respuesta: "A partir do World Trade Center, sim: cerca de 15 minutos. A partir do Moll Adossat são entre 25 e 45 minutos consoante o terminal, por um cais sem sombra. Com calor ou pouco tempo, compensa o Cruise Bus."
   - pregunta: "Como vou do navio até à Sagrada Família?"
-    respuesta: "A forma mais rápida é o táxi, cerca de 20-25 € com o suplemento do Moll Adossat. A mais barata: Cruise Bus até Colón e metro a partir de Drassanes (L3 até Diagonal e L5 até Sagrada Família), com bilhete simples de 2,90 €. Reserve antes o bilhete com hora marcada, porque não há bilheteira."
+    respuesta: "A forma mais rápida é o táxi, cerca de 20-25 € com o suplemento do Moll Adossat. A mais barata: Cruise Bus até Colón e metro a partir de Drassanes (L3 até Diagonal e L5 até Sagrada Família), com bilhete simples de 3 €. Reserve antes o bilhete com hora marcada, porque não há bilheteira."
   - pregunta: "Dá tempo de ir a Montserrat numa escala de cruzeiro?"
     respuesta: "Só com 8-9 horas no porto. Montserrat fica a 1 hora de estrada e a excursão com recolha no porto que vendemos dura 8 horas. Com menos tempo, fique em Barcelona."
   - pregunta: "O que fecha em Barcelona ao domingo?"
@@ -72,7 +72,7 @@ O porto está a reduzir terminais: o Nord do World Trade Center fechou em 2023, 
 
 - **O Cruise Bus** (antes Portbus ou T3) liga os terminais do Moll Adossat à zona do monumento a Colombo. O bilhete diário permite ir e voltar várias vezes, por isso é o que convém se for deixar compras no navio.
 - **O táxi** tem tarifa da Área Metropolitana: bandeirada de 2,80 €, 1,35 € por quilómetro em dias úteis das 8h00 às 20h00 e 1,66 € à noite, ao sábado e em feriados, mais o **suplemento de 4,60 €** do Moll Adossat.
-- **O metro** parte de Drassanes (L3), no início da Rambla. O bilhete simples custa 2,90 € e o T-casual, 13 € por 10 viagens, que pode ser partilhado por um grupo.
+- **O metro** parte de Drassanes (L3), no início da Rambla. O bilhete simples custa 3 € e o T-casual, 13,60 € por 10 viagens, mas é pessoal: cada viajante precisa do seu.
 
 **Até à Sagrada Família:** fica a cerca de 3 km de Colón em linha reta. De metro, L3 de Drassanes até Diagonal e L5 até Sagrada Família, cerca de 20-25 minutos. A partir do navio, o táxi direto poupa-lhe o transbordo.
 

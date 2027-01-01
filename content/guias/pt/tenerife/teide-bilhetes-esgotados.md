@@ -4,7 +4,7 @@ descripcion: 'Se não houver bilhetes para o teleférico do Teide nem autorizaç
 categoria: tenerife
 slug: teide-bilhetes-esgotados
 fecha: "2026-05-12"
-fecha_actualizacion: "2026-10-19"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -25,10 +25,10 @@ slugs:
   it: teide-biglietti-esauriti
   pt: teide-bilhetes-esgotados
 reservasArriba: true
-respuestaCorta: 'São duas reservas diferentes. O **teleférico** (cerca de 42 € ida e volta) compra-se em `volcanoteide.com`; se estiver esgotado, uma **excursão com o teleférico incluído** resolve-lhe o problema desde 92 €. A **autorização para o cume** (15 €) pede-se no **Tenerife ON**, que abre vagas **todas as segundas-feiras às 7h00 para os 56 dias seguintes**. Se não a conseguir, uma noite no **refúgio de Altavista** inclui o acesso ao pico das 6h00 às 9h00.'
+respuestaCorta: 'São duas reservas diferentes. O **teleférico** (cerca de 43 € ida e volta) compra-se em `volcanoteide.com`; se estiver esgotado, uma **excursão com o teleférico incluído** resolve-lhe o problema desde 92 €. A **autorização para o cume** (15 €) pede-se no **Tenerife ON**, que abre vagas **todas as segundas-feiras às 7h00 para os 56 dias seguintes**. Se não a conseguir, uma noite no **refúgio de Altavista** inclui o acesso ao pico das 6h00 às 9h00.'
 webOficial:
   url: https://www.volcanoteide.com/
-  precio: "Teleférico ida e volta, cerca de 42 €"
+  precio: "Teleférico ida e volta, cerca de 43 €"
   nota: "A autorização para o cume é uma reserva à parte"
 actividades:
   - teide-teleferico-traslado
@@ -67,7 +67,7 @@ Subir ao Teide exige **duas reservas diferentes**: o bilhete do teleférico, ven
 
 ## 1. O teleférico: volte a ver e mude de hora
 
-O bilhete compra-se em `volcanoteide.com` e custa **cerca de 42 €** ida e volta por adulto. Sobe em menos de 8 minutos da estação base (2.356 m) até **La Rambleta (3.555 m)**.
+O bilhete compra-se em `volcanoteide.com` e custa **cerca de 43 €** ida e volta por adulto. Sobe em menos de 8 minutos da estação base (2.356 m) até **La Rambleta (3.555 m)**.
 
 - **Veja outros dias.** Se a sua data estiver fechada, suba noutro dia da sua estadia: o Teide não precisa de um dia concreto.
 - **Experimente à tarde.** Os períodos da manhã são os primeiros a esgotar; do final de outubro a março a última subida é às 16h00.

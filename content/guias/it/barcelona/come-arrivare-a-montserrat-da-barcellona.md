@@ -5,7 +5,7 @@ metaTitle: 'Come arrivare a Montserrat da Barcellona'
 categoria: barcelona
 slug: come-arrivare-a-montserrat-da-barcellona
 fecha: "2026-04-30"
-fecha_actualizacion: "2026-10-08"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: '2026-11-03'
 autor: Borja
 publicada: true
@@ -44,7 +44,7 @@ faq:
   - pregunta: Meglio la cremagliera o la funivia per salire a Montserrat?
     respuesta: 'L''Aeri (funivia) è più veloce (5 minuti), parte ogni 15 minuti e ha più panorama, ma è sospesa nel vuoto e può fermarsi con il vento forte. Il Cremallera impiega 15 minuti, è più tranquillo e ha un grande parcheggio gratuito a Monistrol Vila. Andata e ritorno, costano entrambi 15 €.'
   - pregunta: Quanto costa andare a Montserrat in treno?
-    respuesta: 'Il biglietto combinato treno FGC + Cremallera costa da 20,80 € a 32,60 € andata e ritorno a seconda delle zone da cui parti, con tariffe valide fino al 31 dicembre 2026. Il Trans Montserrat, con metro, treno, salita, funicolare di Sant Joan e audiovisivo, costa 50 € e non ha riduzioni.'
+    respuesta: 'Il biglietto combinato treno FGC + Cremallera costa da 20,80 € a 32,60 € andata e ritorno a seconda delle zone da cui parti, con le tariffe 2026; verifica quelle del 2027 sul sito di FGC. Il Trans Montserrat, con metro, treno, salita, funicolare di Sant Joan e audiovisivo, costa 50 € e non ha riduzioni.'
   - pregunta: Si può andare a Montserrat in auto e dove si parcheggia?
     respuesta: 'Sì. La soluzione più comoda è parcheggiare gratis alla stazione del Cremallera di Monistrol Vila (circa 1.000 posti) e salire in treno, oppure al parcheggio gratuito dell''Aeri, sulla C-55. Puoi anche salire in auto fino al monastero, dove il parcheggio è a pagamento (circa 6,50 € al giorno) e nei fine settimana può riempirsi.'
   - pregunta: Conviene il biglietto Trans Montserrat?
@@ -86,7 +86,7 @@ Compra il biglietto alle macchinette FGC di Plaça Espanya. Se hai già la salit
 
 Il **Cremallera de Montserrat** parte da Monistrol de Montserrat (coincidenza con l'R5) e ferma a Monistrol Vila prima di salire al monastero. Impiega **15 minuti**.
 
-- **Prezzo 2026 (adulti):** 9 € solo andata, 15 € andata e ritorno. Bambini da 4 a 13 anni, 4,50 € / 7,50 €; over 65, 8,10 € / 13,50 €. Tariffe valide fino al 31 dicembre 2026.
+- **Prezzo 2026 (adulti):** 9 € solo andata, 15 € andata e ritorno. Bambini da 4 a 13 anni, 4,50 € / 7,50 €; over 65, 8,10 € / 13,50 €. Verifica quelle del 2027 sul sito di FGC.
 - **Combinato treno FGC + Cremallera:** da 20,80 € a 32,60 € andata e ritorno per un adulto, a seconda delle zone da cui parti.
 - **Orari:** dalle 8:35, con 2 o 3 treni all'ora secondo la stagione. L'ultimo parte tra le 18:15 (bassa stagione) e le 20:15 (alta stagione). Controlla il calendario su cremallerademontserrat.cat il giorno prima.
 
@@ -97,6 +97,7 @@ Il **Cremallera de Montserrat** parte da Monistrol de Montserrat (coincidenza co
 L'**Aeri de Montserrat** percorre 1.350 metri di cavo in **5 minuti**, con partenze **ogni 15 minuti**. Dalla cabina hai la vista migliore di tutta la salita.
 
 - **Prezzo 2026 (adulti):** 10 € solo andata, 15 € andata e ritorno. Bambini da 4 a 13 anni, 5,25 € / 7,50 €; over 65, 8,75 € / 12,50 €. L'andata e ritorno vale tre giorni dal primo utilizzo.
+- **Chiusura annuale:** non funziona dall'11 gennaio fino a inizio febbraio 2027. In quelle settimane sali con il Cremallera.
 - **Parcheggio:** gratuito, accanto alla stazione a valle (strada C-55, km 11,5).
 - **Attenzione al vento:** essendo una funivia, può fermarsi con il vento forte. Se la giornata è molto ventosa, il Cremallera è più sicuro.
 

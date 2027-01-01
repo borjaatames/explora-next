@@ -4,7 +4,7 @@ descripcion: 'Alhambra ou Real Alcázar de Sevilha: preço, antecedência para r
 categoria: granada
 slug: alhambra-ou-alcazar-de-sevilha
 fecha: "2026-08-13"
-fecha_actualizacion: "2026-10-06"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -45,7 +45,7 @@ faq:
   respuesta: 'O Alcázar. É mais curto, é tudo plano e os jardins, com o labirinto e os pavões, entretêm as crianças. A Alhambra exige caminhar muito e respeitar uma hora fixa nos Palácios Nasridas, algo difícil com crianças pequenas.'
 ---
 
-Se vai estar em Granada e em Sevilha e só tem tempo para um grande monumento, **vá à Alhambra**. Se a sua viagem é só Sevilha, ou tem meio dia e pouca paciência para reservar, **o Real Alcázar** dar-lhe-á quase a mesma emoção com metade da logística. O resto do guia é o porquê, com preços de 2026, tempos e o que torna única cada visita.
+Se vai estar em Granada e em Sevilha e só tem tempo para um grande monumento, **vá à Alhambra**. Se a sua viagem é só Sevilha, ou tem meio dia e pouca paciência para reservar, **o Real Alcázar** dar-lhe-á quase a mesma emoção com metade da logística. O resto do guia é o porquê, com preços de 2027, tempos e o que torna única cada visita.
 
 ## Comparação rápida
 

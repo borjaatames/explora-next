@@ -1,11 +1,11 @@
 ---
 titulo: "Guggenheim Museum Bilbao: how to visit it (tickets and tips)"
-descripcion: 'Guggenheim Bilbao tickets cost €12-18 (under-18s free). Opening hours, Monday closures, Serra''s The Matter of Time, Puppy and Maman, and how long to allow.'
+descripcion: 'Guggenheim Bilbao tickets cost €15 (under-18s free). Opening hours, Monday closures, Serra''s The Matter of Time, Puppy and Maman, and how long to allow.'
 metaTitle: 'Guggenheim Bilbao: tickets, hours and what to see'
 categoria: "bilbao"
 slug: "guggenheim-museum-how-to-visit"
 fecha: "2026-05-07"
-fecha_actualizacion: "2026-10-01"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -25,7 +25,7 @@ slugs:
   fr: musee-guggenheim-bilbao-comment-le-visiter
   it: museo-guggenheim-come-visitarlo
   pt: museu-guggenheim-como-visitar
-respuestaCorta: 'The outside is free: **Puppy, Maman and Gehry''s titanium** are best seen at sunset. Inside, allow **2-2.5 hours** and head for Richard Serra''s *The Matter of Time*. Adult tickets cost **€12-18 depending on the exhibitions on view** (under-18s free, audio guide included); book a timed slot online. Closed most Mondays.'
+respuestaCorta: 'The outside is free: **Puppy, Maman and Gehry''s titanium** are best seen at sunset. Inside, allow **2-2.5 hours** and head for Richard Serra''s *The Matter of Time*. Adult tickets cost **€15** (under-18s free, audio guide included); book a timed slot online. Closed most Mondays.'
 reservasArriba: true
 actividades:
   - guggenheim-bilbao-visita-guiada-entrada
@@ -78,10 +78,10 @@ Allow **2-2.5 hours** inside. The audio guide is included and worth it.
 
 | Detail | Info |
 | --- | --- |
-| Adult ticket | **€12-18**, depending on the exhibitions on view (€12 as of October 2026) |
+| Adult ticket | **€15** (as of January 2027) |
 | Reduced | Half price for students aged 18-25 and over-65s |
 | Under-18s | **Free**, but they still need a ticket |
-| Combo with the Fine Arts Museum | €16 adults, €8 reduced (as of autumn 2026) |
+| Combo with the Fine Arts Museum | €20 adults, €10 reduced (as of January 2027) |
 | Audio guide | Included with every ticket |
 | Hours | Tuesday to Sunday, 10:00-19:00; until 20:00 at Easter and in summer |
 | Mondays | Closed, except in summer and on some holiday Mondays |

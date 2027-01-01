@@ -4,7 +4,7 @@ descripcion: "Barcelona with kids without stress: CosmoCaixa, Tibidabo, Sagrada 
 categoria: "barcelona"
 slug: "barcelona-with-kids"
 fecha: "2026-04-20"
-fecha_actualizacion: "2026-09-28"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -110,6 +110,6 @@ Avoid Las Ramblas, Plaça Catalunya (night noise, pickpockets) and Barceloneta (
 3. **Stacking Gaudí sites in one day.** **Two big things a day, maximum.**
 4. **Not booking ahead.** Sagrada Familia, Park Güell and CosmoCaixa sell out; book 2–4 weeks ahead.
 5. **Mixing up CosmoCaixa and Tibidabo.** One is a museum, the other an amusement park; they're separate visits.
-6. **Walking everything.** Sagrada Familia to Park Güell is 45 minutes uphill. The **T-Casual** (10 trips, €13 in 2026) pays off from day one.
+6. **Walking everything.** Sagrada Familia to Park Güell is 45 minutes uphill. The **T-Casual** (10 trips, €13.60 in 2027) pays off from day one.
 
 For general itineraries, see [Barcelona in 1 day](/en/guides/barcelona/barcelona-in-1-day) or [Barcelona in 3 days](/en/guides/barcelona/barcelona-in-3-days).

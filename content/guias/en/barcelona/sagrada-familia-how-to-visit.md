@@ -1,11 +1,11 @@
 ---
 titulo: "Sagrada Familia: how to visit it well (tickets and mistakes)"
-descripcion: "How to visit Sagrada Familia: 2026 official prices, which tower to climb, Hour of Silence, Gaudí Year, dress code, and common mistakes."
+descripcion: "How to visit Sagrada Familia: 2027 official prices, which tower to climb, Hour of Silence, Gaudí Year, dress code, and common mistakes."
 metaTitle: 'Visiting Sagrada Familia: tips and mistakes'
 categoria: "barcelona"
 slug: "sagrada-familia-how-to-visit"
 fecha: "2026-06-16"
-fecha_actualizacion: "2026-09-16"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -33,8 +33,8 @@ actividades:
   - sagrada-familia-tour-con-torre
   - park-guell-entrada-zona-monumental
 faq:
-  - pregunta: "How much does a Sagrada Familia ticket cost in 2026?"
-    respuesta: "The basic ticket costs €26 and includes basilica access plus a downloadable audio guide in 19 languages. Adding a tower climb brings it to €36, and a group guided visit costs €30 (€40 with towers). Barcelona residents get a 50% discount throughout 2026, the Gaudí Year, by emailing residents@ext.sagradafamilia.org with proof of residency."
+  - pregunta: "How much does a Sagrada Familia ticket cost in 2027?"
+    respuesta: "The basic ticket costs €26 and includes basilica access plus a downloadable audio guide in 19 languages. Adding a tower climb brings it to €36, and a group guided visit costs €30 (€40 with towers)."
   - pregunta: "How far ahead should I book Sagrada Familia tickets?"
     respuesta: "Book 4 to 6 weeks ahead for a good time slot, and as soon as tickets go on sale, about two months ahead, if visiting in July, August, Holy Week or Spanish bank holidays, when demand roughly doubles. Tickets are sold only online at sagradafamilia.org or through the purchase QR codes around the basilica, if there is capacity; there is no ticket office."
   - pregunta: "Is it worth paying extra to climb the Sagrada Familia towers?"
@@ -65,7 +65,6 @@ Sagrada Familia gets about 4.5 million visitors a year, sells tickets only onlin
 
 - For a first visit, the **basic ticket with audio guide (€26)** is enough; the official audio guide is good and comes in 19 languages. The guided visit (€30) suits you if you want the symbolism explained, but it fixes your pace.
 - **Discounts:** retirees €21, under-30s with Youth Card and students €24. **Children under 11 enter free** (max two per adult) but need a named ticket at the same checkout. Visitors with a disability of 65% or more enter free with one companion.
-- **Barcelona residents get 50% off throughout 2026** (Gaudí Year): email `residents@ext.sagradafamilia.org` with your DNI or census certificate.
 
 ## When to book: it sells out
 
@@ -79,7 +78,7 @@ Tickets are sold **only online** at `sagradafamilia.org`. There is no sale at th
 | Day before | Lottery. Unlikely in high season |
 | Same day | Almost impossible. Cancellations only |
 
-> **Warning:** in **July and August, Holy Week and Spanish bank holidays**, book **as soon as tickets go on sale, about two months ahead**. 2026 is the centenary of Gaudí's death, and the Tower of Jesus (172.5 m, the tallest church in the world) was inaugurated on 10 June, so demand is higher than usual.
+> **Warning:** in **July and August, Holy Week and Spanish bank holidays**, book **as soon as tickets go on sale, about two months ahead**. The Tower of Jesus (172.5 m, the tallest church in the world) was inaugurated on 10 June 2026, the centenary of Gaudí's death, and demand remains high.
 
 If everything is gone, see [what to do when Sagrada Familia tickets are sold out](/en/guides/barcelona/sagrada-familia-tickets-sold-out).
 

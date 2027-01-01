@@ -5,7 +5,7 @@ metaTitle: "Barcelona cruise port guide: what to do ashore"
 categoria: "barcelona"
 slug: "barcelona-cruise-port-guide"
 fecha: "2026-08-26"
-fecha_actualizacion: "2026-10-04"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-11-01"
 autor: Borja
 publicada: true
@@ -35,7 +35,7 @@ faq:
   - pregunta: "Can you walk from Barcelona cruise port to La Rambla?"
     respuesta: "From the World Trade Center, yes: about 15 minutes. From the Moll Adossat it's 25 to 45 minutes depending on the terminal, along a quay with no shade. In the heat or when time is short, the Cruise Bus is worth it."
   - pregunta: "How do I get from the ship to the Sagrada Família?"
-    respuesta: "The quickest way is a taxi, about €20-25 including the Moll Adossat supplement. The cheapest is the Cruise Bus to Columbus and the metro from Drassanes (L3 to Diagonal, then L5 to Sagrada Família) on a €2.90 single ticket. Book your timed entry first: there's no ticket office."
+    respuesta: "The quickest way is a taxi, about €20-25 including the Moll Adossat supplement. The cheapest is the Cruise Bus to Columbus and the metro from Drassanes (L3 to Diagonal, then L5 to Sagrada Família) on a €3 single ticket. Book your timed entry first: there's no ticket office."
   - pregunta: "Is there time to visit Montserrat on a port day?"
     respuesta: "Only with 8-9 hours in port. Montserrat is an hour away by road and the port-pickup tour we sell lasts 8 hours. With less time, stay in Barcelona."
   - pregunta: "What's closed in Barcelona on a Sunday?"
@@ -72,7 +72,7 @@ The port is cutting back on terminals: WTC Nord closed in 2023, WTC Sud stops ta
 
 - **The Cruise Bus** (formerly the Portbus or T3) links the Moll Adossat terminals with the area around the Columbus Monument. The day ticket lets you go back and forth, so it's the one to buy if you want to drop shopping off on board.
 - **Taxis** use the metropolitan tariff: €2.80 flag fall, €1.35 per km on weekdays from 8am to 8pm and €1.66 at night, on Saturdays and holidays, plus the **€4.60 Moll Adossat supplement**.
-- **The metro** leaves from Drassanes (L3) at the bottom of La Rambla. A single costs €2.90 and a T-casual €13 for 10 journeys, which a group can share.
+- **The metro** leaves from Drassanes (L3) at the bottom of La Rambla. A single costs €3 and a T-casual €13.60 for 10 journeys, but it's personal: each traveller needs their own.
 
 **To the Sagrada Família:** it's about 3 km from Columbus as the crow flies. By metro, take L3 from Drassanes to Diagonal and L5 to Sagrada Família, about 20-25 minutes. From the ship, a direct taxi saves you the change.
 

@@ -4,7 +4,7 @@ descripcion: "Barcelone en 2 jours : jour 1 consacré à Gaudí (Sagrada Famíli
 categoria: "barcelona"
 slug: "barcelone-en-2-jours"
 fecha: "2026-04-12"
-fecha_actualizacion: "2026-10-02"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-11-01"
 autor: Borja
 publicada: true
@@ -36,7 +36,7 @@ faq:
   - pregunta: "Casa Batlló ou La Pedrera, s'il n'y a le temps que pour une ?"
     respuesta: "La Casa Batlló si l'intérieur et l'imaginaire de Gaudí vous intéressent ; La Pedrera si vous voulez le toit-terrasse avec les cheminées et la vue. Les deux coûtent à partir de 29 € et sont à 500 mètres l'une de l'autre. Les deux en deux jours, c'est trop."
   - pregunta: "Comment se déplacer à Barcelone en 2 jours ?"
-    respuesta: "À pied dans le centre et en métro pour les longs trajets. La T-casual de 10 trajets coûte 13 € en 2026 et elle est personnelle, donc chaque voyageur a besoin de la sienne ; le ticket simple, 2,90 €. Avec 5 ou 6 trajets par jour, elle est rentable."
+    respuesta: "À pied dans le centre et en métro pour les longs trajets. La T-casual de 10 trajets coûte 13,60 € en 2027 et elle est personnelle, donc chaque voyageur a besoin de la sienne ; le ticket simple, 3 €. Avec 5 ou 6 trajets par jour, elle est rentable."
   - pregunta: "Que faire à Barcelone quand il pleut ?"
     respuesta: "La Sagrada Família, la Casa Batlló, La Pedrera, le musée Picasso et le MNAC sont couverts. Le Park Güell et les Bunkers del Carmel, plutôt un autre jour."
 actividades:
@@ -118,7 +118,7 @@ Si vous êtes trois ou quatre, la visite privée avec guide officiel et billets 
 | --- | --- |
 | Sagrada Família et Park Güell | 44 € |
 | Casa Batlló ou La Pedrera | à partir de 29 € |
-| Transports (T-casual de 10 trajets) | 13 € |
+| Transports (T-casual de 10 trajets) | 13,60 € |
 | Téléphérique ou flamenco | 19-30 € |
 | Déjeuners et dîners | 80-120 € |
 | **Total hors hébergement** | **environ 185-235 €** |
@@ -133,7 +133,7 @@ Barcelone est la ville la plus chère pour ce type d'itinéraire : en 2026, le p
 
 ## Où dormir
 
-L'**Eixample** (près du Passeig de Gràcia) est le plus pratique pour ce programme ; le **Born** et le **quartier gothique**, plus d'ambiance mais plus de bruit ; **Gràcia**, plus local et plus calme. Depuis Sants, métro L3 ou L5 (2,90 € le ticket simple).
+L'**Eixample** (près du Passeig de Gràcia) est le plus pratique pour ce programme ; le **Born** et le **quartier gothique**, plus d'ambiance mais plus de bruit ; **Gràcia**, plus local et plus calme. Depuis Sants, métro L3 ou L5 (3 € le ticket simple).
 
 ## Erreurs fréquentes
 

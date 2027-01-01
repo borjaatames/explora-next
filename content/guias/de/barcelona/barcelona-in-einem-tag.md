@@ -4,7 +4,7 @@ descripcion: "So holst du das Meiste aus einem Tag in Barcelona ab Madrid mit de
 categoria: "barcelona"
 slug: "barcelona-in-einem-tag"
 fecha: "2026-07-07"
-fecha_actualizacion: "2026-11-08"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-10-28"
 autor: Borja
 publicada: true
@@ -26,7 +26,7 @@ slugs:
   it: barcellona-in-1-giorno
   pt: barcelona-num-dia
 reservasArriba: true
-respuestaCorta: "Ja, mit Disziplin: Der **AVE braucht etwa 3 Stunden** (Adif behält die Tempolimits bis Ende 2026), mit dem Zug gegen 6:15 Uhr hast du rund 10 Stunden in der Stadt. **Sagrada Família** (ab 26 €) und **Park Güell** (18 €) Tage vorher online buchen, das Gotische Viertel sehen, in El Born essen, nachmittags zu den **Bunkers del Carmel** (im Winter bis 17:30 Uhr) und hinunter zum Park Güell vor dem Zug um 19:30 Uhr."
+respuestaCorta: "Ja, mit Disziplin: Der **AVE braucht etwa 3 Stunden**, mit dem Zug gegen 6:15 Uhr hast du rund 10 Stunden in der Stadt. **Sagrada Família** (ab 26 €) und **Park Güell** (18 €) Tage vorher online buchen, das Gotische Viertel sehen, in El Born essen, nachmittags zu den **Bunkers del Carmel** (im Winter bis 17:30 Uhr) und hinunter zum Park Güell vor dem Zug um 19:30 Uhr."
 opciones:
   - ficha: entrada-sagrada-familia-audioguia
     etiqueta: Pflicht
@@ -50,11 +50,11 @@ Dieser Guide ist direkt: was man an einem Tag tun SOLLTE (mit konkreten Uhrzeite
 
 ## Warum Barcelona an einem Tag funktioniert (mit Disziplin)
 
-Der AVE Madrid-Barcelona braucht 2026 **rund 3 Stunden** (Adif behält die Geschwindigkeitsbegrenzung bis Jahresende bei). Wenn du gegen 6:15 Uhr abfährst, bist du gegen 9:25 Uhr in Barcelona Sants. Die letzten Züge zurück fahren gegen 20:00-20:30 Uhr. Das sind **rund 10 Stunden echte Stadtzeit**.
+Der AVE Madrid-Barcelona braucht 2026 **rund 3 Stunden**. Wenn du gegen 6:15 Uhr abfährst, bist du gegen 9:25 Uhr in Barcelona Sants. Die letzten Züge zurück fahren gegen 20:00-20:30 Uhr. Das sind **rund 10 Stunden echte Stadtzeit**.
 
 Aber drei ehrliche Hinweise vorab. **Barcelona ist NICHT Sevilla**: Die Altstadt beherbergt nicht die großen Sehenswürdigkeiten. Die Sagrada Familia liegt im Eixample, der Park Güell in Gràcia/Carmel, Casa Batlló am Passeig de Gràcia, das Gotische Viertel in Ciutat Vella. **Du brauchst Metro oder Taxi zwischen den Punkten.** **Online-Reservierungen sind unerlässlich**: Sagrada Familia, Park Güell, Casa Batlló (falls du hineingehst). Ohne Reservierung bleibst du draußen oder verlierst 2 Stunden in der Schlange. Und **Verzicht ist die Regel**: An einem Tag passen Sagrada Familia, Casa Batlló, Casa Milà, Park Güell, Gotisches Viertel, Boquería, Born und Barceloneta nicht zusammen. **Vier gute Stopps sind mehr wert als acht mittelmäßige.**
 
-> **Hinweis:** **2026 ist das Gaudí-Jahr**, das Zentenarium seines Todes. Der Turm Jesu (172,5 m) wurde am 10. Juni 2026 eingeweiht und macht die Sagrada Familia zur höchsten Kirche der Welt. Es herrscht mehr Andrang als sonst. Reserviere mit sehr viel Vorlauf.
+> **Hinweis:** **2026 war das Gaudí-Jahr**, das Zentenarium seines Todes. Der Turm Jesu (172,5 m) wurde am 10. Juni 2026 eingeweiht und macht die Sagrada Familia zur höchsten Kirche der Welt. Es herrscht mehr Andrang als sonst. Reserviere mit sehr viel Vorlauf.
 
 ## Wie man den Tag mit dem AVE organisiert
 
@@ -66,7 +66,7 @@ Aber drei ehrliche Hinweise vorab. **Barcelona ist NICHT Sevilla**: Die Altstadt
 | Preis mit Vorlauf | 70-100 € Hin- und Rückfahrt bei 2-3 Wochen Vorlauf |
 | Preis kurzfristig | leicht 150-200 € |
 
-> **Hinweis:** Der Bahnhof Sants liegt 3 km vom Zentrum und der Altstadt entfernt. Nimm die Metro (L3 grün oder L5 blau, Einzelticket 2,90 €) oder ein Taxi (10-12 €). Geh nicht mit großem Gepäck auf Sightseeing-Tour: Am Bahnhof selbst gibt es Gepäckaufbewahrung.
+> **Hinweis:** Der Bahnhof Sants liegt 3 km vom Zentrum und der Altstadt entfernt. Nimm die Metro (L3 grün oder L5 blau, Einzelticket 3 €) oder ein Taxi (10-12 €). Geh nicht mit großem Gepäck auf Sightseeing-Tour: Am Bahnhof selbst gibt es Gepäckaufbewahrung.
 
 ### Der Tagesplan
 
@@ -187,13 +187,13 @@ Von El Born nimmst du ein Taxi (15-20 Minuten) oder Metro und Bus (etwa 40 Minut
 
 Die acht Fehler, die wir jede Woche beobachten. Vermeide sie, und die Reise verändert sich.
 
-**1. Sagrada Familia nicht online reservieren.** Du bleibst buchstäblich draußen. Reserviere mindestens 1 Woche im Voraus (im Gaudí-Jahr mehr).
+**1. Sagrada Familia nicht online reservieren.** Du bleibst buchstäblich draußen. Reserviere mindestens 1 Woche im Voraus (in der Hochsaison mehr).
 
 **2. Sagrada Familia + Casa Batlló + La Pedrera + Park Güell sehen wollen.** An einem Tag mit Qualität unmöglich. Wähle aus.
 
 **3. In der Boquería oder auf Las Ramblas essen.** Touristenfalle. Lauf 10 Minuten nach El Born oder Poble Sec und iss 5-mal besser.
 
-**4. Annehmen, dass Barcelona wie Sevilla zu Fuß erkundbar ist.** Von der Sagrada Familia bis zum Gotischen Viertel sind es 30 Minuten zu Fuß. Nutze die Metro (T-casual mit 10 Fahrten für 13 € im Jahr 2026, reicht für den ganzen Tag und wird kaum aufgebraucht).
+**4. Annehmen, dass Barcelona wie Sevilla zu Fuß erkundbar ist.** Von der Sagrada Familia bis zum Gotischen Viertel sind es 30 Minuten zu Fuß. Nutze die Metro (T-casual mit 10 Fahrten für 13,60 € im Jahr 2027, reicht für den ganzen Tag und wird kaum aufgebraucht).
 
 **5. Die Búnkers del Carmel nicht besteigen.** Du nimmst nur die touristische Version Barcelonas mit. Es ist der Abschluss, der Wissende von Durchreisenden unterscheidet.
 

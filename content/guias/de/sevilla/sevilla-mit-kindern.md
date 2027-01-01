@@ -4,7 +4,7 @@ descripcion: "Was man in Sevilla mit Kindern verschiedener Altersgruppen unterni
 categoria: "sevilla"
 slug: "sevilla-mit-kindern"
 fecha: "2026-06-23"
-fecha_actualizacion: "2026-10-23"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-10-27"
 autor: Borja
 publicada: true
@@ -81,7 +81,7 @@ Nicht jeder Plan bringt je nach Alter dasselbe. Das ist die Reihenfolge, der ich
 ⭐ Der rentabelste Plan in Sevilla mit Kindern. **Kostenlos, im Freien und dauert so lange, wie du willst**: eine halbe Stunde oder drei Stunden. Funktioniert mit einem 3-Jährigen genauso wie mit einem 14-jährigen Teenager.
 
 - **Adresse**: Av. de Isabel la Católica, s/n. Stadtteil Porvenir.
-- **Preis**: kostenlos (der Platz und der Park). Boote auf dem Kanal: ~6 € / 35 Minuten für 4 Personen [PRÜFEN: aktueller Bootpreis Plaza de España].
+- **Preis**: kostenlos (der Platz und der Park). Boote auf dem Kanal: ~6 € / 35 Minuten für 4 Personen.
 - **Zeit**: 1,5-2 Stunden inklusive Bootfahrt.
 - **Wie man hinkommt**: 10 Minuten zu Fuß von der Kathedrale. Bushaltestellen C1, C2.
 
@@ -170,8 +170,7 @@ Der Plan mit Kindern:
 Der erhöhte Steg über der Plaza de la Encarnación. **Holzkonstruktion mit 30 m Höhe**, 360°-Blick über Sevilla.
 
 - **Adresse**: Plaza de la Encarnación, s/n.
-- **Preis**: ~15 € Erwachsene / ~12 € Kinder 6-11 Jahre / kostenlos unter 6 Jahren [PRÜFEN: aktueller Preis Aussichtspunkt Setas].
-- **Öffnungszeiten**: etwa 9:30 Uhr bis Mitternacht [PRÜFEN: aktualisierte Öffnungszeiten].
+- **Preis**: ab 16 € für Erwachsene.
 - **Zeit**: 30-45 Minuten.
 
 Warum nur an sechster Stelle:
@@ -204,8 +203,8 @@ Ungeschöntes Urteil:
 
 Ein anderer Plan, leicht zu organisieren und mit garantiertem Foto.
 
-- **Wo**: mehrere Anbieter am Kai von Triana oder ab dem Centro Náutico Sevilla [PRÜFEN: genauer Name und Adresse des empfohlenen Anbieters].
-- **Preis**: 20-25 € pro Person / etwa 1,5 Stunden [PRÜFEN: aktueller Kajak-Preis Guadalquivir].
+- **Wo**: mehrere Anbieter am Kai von Triana oder ab dem Centro Náutico Sevilla.
+- **Preis**: ab 17 € pro Person.
 - **Mindestalter**: normalerweise ab 8 Jahren mit Erwachsenem.
 - **Wann**: die Hitzezeit meiden. Bei Sonnenaufgang oder Sonnenuntergang.
 - **Zeit**: 1,5-2 Stunden.
@@ -254,7 +253,7 @@ Sevilla hat **Tapas-Bars, die Kinder problemlos akzeptieren**, und Restaurants, 
 
 - **Bodeguita Romero** (Calle Harinas, 10, Arenal). Klassiker des Viertels. Pringá, Kroketten, Montaditos. Tapas zu 3-4 €. **Keine Reservierung**, geh vor 13:30 Uhr.
 - **Casa Morales** (Calle García de Vinuesa, 11, Arenal). Eine der ältesten Tavernen (1850). Kinder am Tisch willkommen, aber die Theke ist mit Kinderwagen stressig. Spinat mit Kichererbsen brillant, ~5 €.
-- **Las Golondrinas** (Calle Antillano Campos, 26, Triana). Legendär. **Tapa vom Solomillo-Spitzenstück al Whisky für etwa 2,50 €** [PRÜFEN: aktueller Preis Solomillo-Spitzenstück Las Golondrinas]. Klein, voll, laut. Funktioniert mit Kindern über 5 Jahren, die eine Stunde im Stehen aushalten.
+- **Las Golondrinas** (Calle Antillano Campos, 26, Triana). Legendär. **Bestell die Tapa Punta de Solomillo al Whisky**. Klein, voll, laut. Funktioniert mit Kindern über 5 Jahren, die eine Stunde im Stehen aushalten.
 
 ### Restaurants mit Tisch (Reservierung empfehlenswert)
 

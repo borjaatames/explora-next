@@ -5,7 +5,7 @@ metaTitle: "Romantic things to do in Barcelona, with prices"
 categoria: "barcelona"
 slug: "romantic-things-to-do-in-barcelona"
 fecha: "2026-08-25"
-fecha_actualizacion: "2026-12-03"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -57,7 +57,7 @@ Barcelona has everything a couple's trip needs: the sea, sunsets, Gaudí buildin
 | [Tapas, wine and flamenco, private tour](/en/cities/barcelona/activities/barcelona-private-tapas-wine-flamenco-tour) | 3 h | €228 (€114 each) | A full evening with nothing to organise |
 | [Flamenco at Palau Dalmases](/en/cities/barcelona/activities/palau-dalmases-flamenco-show-17th-century-palace) | 50-55 min | From €60 | Flamenco in a baroque palace |
 | [La Pedrera by night with cava](/en/cities/barcelona/activities/casa-mila-night-experience-cava) | 1 h 30 min | €79 | A light show on the rooftop |
-| [Rooftop wine tasting](/en/cities/barcelona/activities/barcelona-rooftop-wine-tasting) | 2 h | €96 | Six wines with a view, by day |
+| [Rooftop wine tasting](/en/cities/barcelona/activities/barcelona-rooftop-wine-tasting) | 2 h | €120 | Six wines with a view, by day |
 | [VIP private photo shoot](/en/cities/barcelona/activities/vip-private-photoshoot-barcelona) | 1 h | €125 per session | Anniversaries, honeymoons, proposals |
 | [Tablao de Carmen with dinner](/en/cities/barcelona/activities/tablao-de-carmen-flamenco-dinner-show-poble-espanyol) | About 3 h with dinner | From €176 | Dinner during the show |
 
@@ -94,7 +94,7 @@ If you would rather eat during the show, **Tablao de Carmen**, inside Poble Espa
 
 ## By day: wine with a view and photos
 
-- **Rooftop wine tasting:** six Spanish wines (sparkling, whites, rosé and reds) with snacks, on a rooftop overlooking Plaça de Catalunya and Passeig de Gràcia. Sessions between noon and 6 pm, €48 per person.
+- **Rooftop wine tasting:** six Spanish wines (sparkling, whites, rosé and reds) with snacks, on a rooftop overlooking Plaça de Catalunya and Passeig de Gràcia. Sessions between noon and 6 pm, €60 per person.
 - **VIP private photo shoot:** an hour with a professional photographer around the city's best-known spots, including the outside of the Sagrada Familia, and 45 to 50 edited photos for €125 per session, not per person.
 
 [actividad: barcelona-cata-de-vinos-azotea]

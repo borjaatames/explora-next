@@ -1,11 +1,11 @@
 ---
 titulo: 'Königspalast Madrid Tickets: Preis, freier Eintritt und was tun, wenn ausverkauft'
-descripcion: 'Königspalast Madrid Tickets: 18 € online, offizielle Führung 26 €, Kasse bis eine Stunde vor Schluss und für EU-Bürger Mo-Do in den letzten zwei Stunden gratis.'
+descripcion: 'Königspalast Madrid Tickets: 21 € online, offizielle Führung 29 €, Kasse bis eine Stunde vor Schluss und für EU-Bürger Mo-Do in den letzten zwei Stunden gratis.'
 metaTitle: 'Königspalast Madrid Tickets: Preis & Tipps'
 categoria: madrid
 slug: koenigspalast-madrid-tickets-ausverkauft
 fecha: "2026-05-25"
-fecha_actualizacion: "2026-10-02"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -28,10 +28,10 @@ slugs:
   it: palazzo-reale-madrid-biglietti-esauriti
   pt: palacio-real-madrid-bilhetes-esgotados
 reservasArriba: true
-respuestaCorta: "Das reguläre Ticket kostet **18 €** auf `tickets.patrimonionacional.es`. Wenn dein Zeitfenster ausverkauft ist, probier eine andere Uhrzeit, die **offizielle Führung (26 €)** oder die **Kasse**, die bis eine Stunde vor Schließung verkauft. Wenn du Bürger der EU oder Iberoamerikas bist, ist der Eintritt **montags bis donnerstags in den letzten zwei Stunden kostenlos**, nur an der Kasse. Und eine **Tour mit inbegriffenem Ticket** sichert dir den Besuch ab 36 €."
+respuestaCorta: "Das reguläre Ticket kostet **21 €** auf `tickets.patrimonionacional.es`. Wenn dein Zeitfenster ausverkauft ist, probier eine andere Uhrzeit, die **offizielle Führung (29 €)** oder die **Kasse**, die bis eine Stunde vor Schließung verkauft. Wenn du Bürger der EU oder Iberoamerikas bist, ist der Eintritt **montags bis donnerstags in den letzten zwei Stunden kostenlos**, nur an der Kasse. Und eine **Tour mit inbegriffenem Ticket** sichert dir den Besuch ab 36 €."
 webOficial:
   url: https://tickets.patrimonionacional.es/
-  precio: "Normaler Eintritt 18 €"
+  precio: "Normaler Eintritt 21 €"
 actividades:
   - palacio-real-visita-guiada-golden-tour
   - palacio-real-tour-premium-skip-line
@@ -64,11 +64,11 @@ Der Königspalast in Madrid verkauft Tickets mit fester Uhrzeit auf der offiziel
 | Die beliebteste Option | [Führung ohne Anstehen mit Königlicher Waffenkammer](/en/cities/madrid/activities/royal-palace-skip-line-guided-tour-golden), 4,8★ (4.060) | 36 € |
 | Gruppe mit erfahrenem Guide | [Premium-Tour mit Tickets ohne Anstehen](/en/cities/madrid/activities/royal-palace-premium-tour-skip-line), 5★ (59) | 45 € |
 | Palast und Altstadt | [Königspalast und Almudena-Kathedrale](/en/cities/madrid/activities/royal-palace-almudena-cathedral-tour), 4,5★ (9) | 54 € |
-| Nur für euch | [Private Führung mit offiziellem Guide](/en/cities/madrid/activities/royal-palace-madrid-private-tour) | 141 € |
+| Nur für euch | [Private Führung mit offiziellem Guide](/en/cities/madrid/activities/royal-palace-madrid-private-tour) | 148,44 € |
 
 ## 1. Schau noch einmal auf die offizielle Website
 
-Die offizielle Verkaufsseite ist `tickets.patrimonionacional.es`. Das reguläre Ticket kostet **18 €** (9 € für Kinder von 5 bis 16 Jahren, ab 65 Jahren und für Studierende bis 25), dazu kommen **0,77 €** Bearbeitungsgebühr pro Online-Ticket. Die Königliche Waffenkammer (Real Armería) ist inbegriffen. Kinder unter 5 Jahren haben freien Eintritt.
+Die offizielle Verkaufsseite ist `tickets.patrimonionacional.es`. Das reguläre Ticket kostet **21 €** (10 € ab 65 Jahren und für Studierende bis 25), dazu kommen **0,77 €** Bearbeitungsgebühr pro Online-Ticket. Die Königliche Waffenkammer (Real Armería) ist inbegriffen. Unter 18 Jahren ist der Eintritt frei.
 
 - **Schau dir andere Uhrzeiten am selben Tag an.** Der Besuch auf eigene Faust dauert etwa 45 Minuten, ein späteres Zeitfenster wirft deinen Plan also nicht um.
 - **Schau rechtzeitig nach.** Im Oktober 2026 verkaufte die Website bereits Termine bis Januar 2027.
@@ -79,8 +79,8 @@ Die offizielle Verkaufsseite ist `tickets.patrimonionacional.es`. Das reguläre 
 
 Wenn der Besuch auf eigene Faust ausverkauft ist, schau dir die anderen Varianten auf derselben Website an, die eigene Uhrzeiten haben:
 
-- **Offizielle Führung (26 €):** mit Personal von Patrimonio Nacional, auf Spanisch, Englisch oder Italienisch. Auf Englisch gibt es montags bis samstags Termine um 10:45, 11:45, 13:45 und 15:15 Uhr.
-- **Palast + Galería de las Colecciones Reales (24 €):** Das Ticket für die Galerie gilt sieben Tage vor oder nach deinem Palastbesuch.
+- **Offizielle Führung (29 €):** mit Personal von Patrimonio Nacional, auf Spanisch, Englisch oder Italienisch. Auf Englisch gibt es montags bis samstags Termine um 10:45, 11:45, 13:45 und 15:15 Uhr.
+- **Palast + Galería de las Colecciones Reales (27 €):** Das Ticket für die Galerie gilt sieben Tage vor oder nach deinem Palastbesuch.
 - **Palast + Real Cocina (24 €):** Dazu kommen die historischen Küchen des Palasts.
 
 ## 3. Die Kasse und der freie Eintritt

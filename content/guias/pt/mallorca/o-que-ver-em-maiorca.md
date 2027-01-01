@@ -4,7 +4,7 @@ descripcion: "Guia de Maiorca: Catedral de Palma, Serra de Tramuntana, Valldemos
 categoria: "mallorca"
 slug: "o-que-ver-em-maiorca"
 fecha: "2026-09-18"
-fecha_actualizacion: "2026-10-20"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -83,7 +83,7 @@ A cidade amuralhada de **Alcúdia** com a romana Pollentia, as praias familiares
 | Local | Preço | Horário |
 | --- | --- | --- |
 | Catedral de Palma | 10 €, grátis para menores de 10; terraços mais 20 € com guia e reserva | Seg-Sáb 10h00-17h15 (18h15 no verão); domingos fechada a turistas. A 2 de fevereiro e a 11 de novembro, o «oito» da rosácea ao amanhecer (abrem às 8h00) |
-| Almudaina | 7 €, grátis para cidadãos da UE às quartas e quintas à tarde | Fecha à segunda-feira |
+| Almudaina | 10 €, grátis para cidadãos da UE às quartas e domingos à tarde | Fecha à segunda-feira |
 | Castell de Bellver | 4 €, grátis aos domingos; autocarro 4 ou 20 min a pé | Fecha à segunda-feira |
 | Comboio de Sóller | 30 € ida e volta; elétrico até ao porto à parte, 9 € o trajeto | Partidas 10h10, 10h50, 12h15, 13h30, 15h10 |
 | Cuevas del Drach | 18,50 € online (11,50 € dos 3 aos 12 anos); **reserve online, esgota** | Sessões às 10, 11, 12, 14, 15, 16 e 17 h de abril a outubro; quatro no inverno |

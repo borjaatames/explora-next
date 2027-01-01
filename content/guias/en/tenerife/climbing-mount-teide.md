@@ -1,10 +1,10 @@
 ---
 titulo: 'Climbing Mount Teide: cable car, summit permit and stargazing'
-descripcion: 'How to go up Mount Teide in 2026: the €42 cable car to 3,555 m, the €15 summit permit on Tenerife ON, the reopened Altavista refuge, trails and stargazing.'
+descripcion: 'How to go up Mount Teide in 2027: the €43 cable car to 3,555 m, the €15 summit permit on Tenerife ON, the reopened Altavista refuge, trails and stargazing.'
 categoria: tenerife
 slug: climbing-mount-teide
 fecha: "2026-08-01"
-fecha_actualizacion: "2026-09-21"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -23,7 +23,7 @@ slugs:
   it: salire-sul-teide
   pt: subir-ao-teide
 reservasArriba: true
-respuestaCorta: 'The **cable car** (€42 return as of 2026) climbs in under 8 minutes to **La Rambleta (3,555 m)**, where two viewpoint trails need no permit. The last 160 m to the **3,715 m summit** need a **time-slot permit on Tenerife ON** (€15 for visitors from outside the Canaries). A tour with cable car ticket and transfer starts at €92.'
+respuestaCorta: 'The **cable car** (€43 return as of 2027) climbs in under 8 minutes to **La Rambleta (3,555 m)**, where two viewpoint trails need no permit. The last 160 m to the **3,715 m summit** need a **time-slot permit on Tenerife ON** (€15 for visitors from outside the Canaries). A tour with cable car ticket and transfer starts at €92.'
 actividades:
   - teide-teleferico-traslado
   - atardecer-estrellas-teide-telescopio
@@ -65,8 +65,8 @@ opciones:
 
 | Option | Highest point | Booking | Cost (non-resident adult, 2026) |
 | --- | --- | --- | --- |
-| Cable car only | 3,555 m | Cable car time slot | €42 return |
-| Cable car + summit trail | 3,715 m | Cable car + Tenerife ON permit | €42 + €15 |
+| Cable car only | 3,555 m | Cable car time slot | €43 return |
+| Cable car + summit trail | 3,715 m | Cable car + Tenerife ON permit | €43 + €15 |
 | Hike from Montaña Blanca | 3,555 m (summit with permit) | Tenerife ON | €6 weekdays, €10 weekends |
 | Night at Altavista refuge | 3,715 m at dawn | Refuge booking (permit included) | €71 per night |
 | Tour with transfer | 3,555 m | Tour includes cable car | From €92 |
@@ -75,7 +75,7 @@ opciones:
 
 It leaves from the **base station (2,356 m)** on the TF-21 road and climbs in **under 8 minutes** to **La Rambleta (3,555 m)**.
 
-- **Prices (as of 2026):** €42 return for non-resident adults, €21 for children aged 3-13; one way €23.50.
+- **Prices (as of 2027):** €43 return for non-resident adults, €21.50 for children aged 3-13; one way €23.50 in 2026.
 - **Hours:** 9:00 to 17:00 from late October to March (last ascent 16:00), until 18:40 in summer and at Easter.
 - **Book online** for a set time: morning slots go first in high season, and the car park has only about 220 spaces.
 

@@ -4,7 +4,7 @@ descripcion: 'Guía de los escenarios de Juego de Tronos en Girona: la escalinat
 categoria: girona
 slug: girona-juego-de-tronos
 fecha: "2026-04-26"
-fecha_actualizacion: "2026-10-02"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-10-27"
 autor: Borja
 publicada: true
@@ -24,7 +24,7 @@ faq:
   - pregunta: "¿Cuánto se tarda en hacer la ruta de Juego de Tronos a pie?"
     respuesta: "Unas 2 horas con calma: todos los escenarios están en un radio de 500 metros, a cinco minutos unos de otros. Si empiezas a las 9:00 llegas a la escalinata antes que los grupos y terminas en la muralla a media mañana. Las escaleras de la Pujada de Sant Domènec y la subida a la muralla son empinadas: con carrito o movilidad reducida, sáltatelas."
   - pregunta: "¿Merece la pena hacer un tour guiado de Juego de Tronos en Girona?"
-    respuesta: "Si eres fan, sí: muchos rincones se retocaron digitalmente y cuesta reconocerlos solo. El tour en grupo reducido (4,9★, desde 35 €) dura 2 horas, con un máximo de 10 personas, y el guía te enseña cada escena en un iPad. Para familias o grupos de cuatro o más, el tour privado cuesta 260 € por grupo (hasta 8 personas) y dura 2 h 30; ninguno incluye entradas a monumentos."
+    respuesta: "Si eres fan, sí: muchos rincones se retocaron digitalmente y cuesta reconocerlos solo. El tour en grupo reducido (4,9★, desde 32 €) dura 2 horas, con un máximo de 10 personas, y el guía te enseña cada escena en un iPad. Para familias o grupos de cuatro o más, el tour privado cuesta 260 € por grupo (hasta 8 personas) y dura 2 h 30; ninguno incluye entradas a monumentos."
   - pregunta: "¿A qué hora conviene ir a la escalinata de la Catedral para hacer fotos sin gente?"
     respuesta: "Antes de las 9:30 o después de las 19:00. La escalinata, de 90 peldaños y que hizo de Gran Septo de Baelor, se llena de grupos a partir de las 11:00 y a mediodía las fotos salen con cien personas."
 slugs:
@@ -35,7 +35,7 @@ slugs:
   it: girona-trono-di-spade
   pt: girona-guerra-dos-tronos
 reservasArriba: true
-respuestaCorta: 'Girona fue **Braavos y Desembarco del Rey** en la sexta temporada. Los escenarios (la escalinata de la Catedral, El Call, Sant Pere de Galligants, las casas del Onyar) están a cinco minutos entre sí: se ven a pie en una mañana y sin pagar nada. Con guía, el **tour en grupo reducido** (4,9★, desde 35 €) compara cada escena con el lugar real en un iPad.'
+respuestaCorta: 'Girona fue **Braavos y Desembarco del Rey** en la sexta temporada. Los escenarios (la escalinata de la Catedral, El Call, Sant Pere de Galligants, las casas del Onyar) están a cinco minutos entre sí: se ven a pie en una mañana y sin pagar nada. Con guía, el **tour en grupo reducido** (4,9★, desde 32 €) compara cada escena con el lugar real en un iPad.'
 actividades:
   - girona-juego-de-tronos-tour-grupo-reducido
   - girona-juego-de-tronos-tour-privado
@@ -52,7 +52,7 @@ imagen_alt: "Escalinata de la catedral de Girona"
 
 | Plan | Actividad | Desde |
 | --- | --- | --- |
-| El más valorado | [Tour de Juego de Tronos en grupo reducido](/ciudades/girona/actividades/girona-juego-de-tronos-tour-grupo-reducido), 4,9★ (951) | 35 € |
+| El más valorado | [Tour de Juego de Tronos en grupo reducido](/ciudades/girona/actividades/girona-juego-de-tronos-tour-grupo-reducido), 4,9★ (951) | 32 € |
 | Solo para tu grupo | [Tour privado de Juego de Tronos](/ciudades/girona/actividades/girona-juego-de-tronos-tour-privado), precio por grupo | 260 € |
 | Historia de Girona y escenarios | [Tour a pie por el Barri Vell](/ciudades/girona/actividades/girona-tour-a-pie-grupo-reducido), 4,8★ (826) | 35 € |
 | La catedral por dentro | [Catedral, Museu d'Art y Sant Feliu](/ciudades/girona/actividades/girona-catedral-museu-art-sant-feliu-entrada), 4,5★ (195) | 12 € |

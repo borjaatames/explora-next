@@ -4,7 +4,7 @@ descripcion: 'Guía de Mallorca con niños: mejores playas familiares, Palma Aqu
 categoria: mallorca
 slug: mallorca-con-ninos
 fecha: "2026-09-01"
-fecha_actualizacion: "2026-09-26"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-10-27"
 autor: Borja
 publicada: true
@@ -26,7 +26,7 @@ slugs:
   it: maiorca-con-bambini
   pt: maiorca-com-criancas
 reservasArriba: true
-respuestaCorta: 'Alójate en el **norte (Alcúdia)**, con playas de agua poco profunda, y no intentes ver la isla entera. Los imprescindibles: el **tren de Sóller** (medio día desde el norte, desde 56 €), las **Cuevas del Drach** con concierto en barca (54 €) y el **Palma Aquarium** para un día de nubes (30,50 €).'
+respuestaCorta: 'Alójate en el **norte (Alcúdia)**, con playas de agua poco profunda, y no intentes ver la isla entera. Los imprescindibles: el **tren de Sóller** (medio día desde el norte, desde 56 €), las **Cuevas del Drach** con concierto en barca (57 €) y el **Palma Aquarium** para un día de nubes (30,50 €).'
 opciones:
   - ficha: tren-soller-tranvia-medio-dia-desde-el-norte
     etiqueta: Tren de Sóller
@@ -65,7 +65,7 @@ faq:
 | Día de nubes | [Palma Aquarium](/ciudades/mallorca/actividades/palma-aquarium-entrada), 4,5★ (3.744) | 30,5 € |
 | Tren de Sóller desde el norte | [Tren y tranvía de Sóller, medio día](/ciudades/mallorca/actividades/tren-soller-tranvia-medio-dia-desde-el-norte), 4,4★ (381) | 56 € |
 | Tren, tranvía y barco | [Vuelta a la isla con el tren de Sóller](/ciudades/mallorca/actividades/mallorca-vuelta-isla-tren-soller-tranvia-barco), 4,4★ (4.540) | 103 € |
-| Cuevas con concierto en barca | [Cuevas del Drach desde Alcúdia](/ciudades/mallorca/actividades/cuevas-del-drach-desde-alcudia), 4,3★ (641) | 54 € |
+| Cuevas con concierto en barca | [Cuevas del Drach desde Alcúdia](/ciudades/mallorca/actividades/cuevas-del-drach-desde-alcudia), 4,3★ (641) | 57 € |
 | Cuevas desde Palma | [Cuevas del Drach con concierto y barca](/ciudades/mallorca/actividades/cuevas-del-drach-concierto-barca-desde-palma), 4,4★ (1.489) | 54 € |
 | Delfines en libertad | [Avistamiento de delfines desde Alcúdia](/ciudades/mallorca/actividades/avistamiento-delfines-alcudia), 4,8★ (3.435) | 90 € |
 | Aventura en los árboles | [Forestal Park](/ciudades/mallorca/actividades/forestal-park-mallorca-aventura), 4,8★ (277) | 26 € |

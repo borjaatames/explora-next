@@ -4,7 +4,7 @@ descripcion: 'Si no quedan billetes del teleférico del Teide o permisos para la
 categoria: tenerife
 slug: teide-entradas-agotadas
 fecha: "2026-05-12"
-fecha_actualizacion: "2026-10-19"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -25,10 +25,10 @@ slugs:
   it: teide-biglietti-esauriti
   pt: teide-bilhetes-esgotados
 reservasArriba: true
-respuestaCorta: 'Son dos reservas distintas. El **teleférico** (unos 42 € ida y vuelta) se compra en `volcanoteide.com`; si está agotado, una **excursión con el teleférico incluido** te lo resuelve desde 92 €. El **permiso para la cima** (15 €) se pide en **Tenerife ON**, que abre plazas **cada lunes a las 7:00 para los 56 días siguientes**. Si no lo consigues, una noche en el **refugio de Altavista** incluye el acceso al pico de 6:00 a 9:00.'
+respuestaCorta: 'Son dos reservas distintas. El **teleférico** (unos 43 € ida y vuelta) se compra en `volcanoteide.com`; si está agotado, una **excursión con el teleférico incluido** te lo resuelve desde 92 €. El **permiso para la cima** (15 €) se pide en **Tenerife ON**, que abre plazas **cada lunes a las 7:00 para los 56 días siguientes**. Si no lo consigues, una noche en el **refugio de Altavista** incluye el acceso al pico de 6:00 a 9:00.'
 webOficial:
   url: https://www.volcanoteide.com/
-  precio: "Teleférico ida y vuelta, unos 42 €"
+  precio: "Teleférico ida y vuelta, unos 43 €"
   nota: "El permiso para la cima es otra reserva distinta"
 actividades:
   - teide-teleferico-traslado
@@ -67,7 +67,7 @@ Subir al Teide exige **dos reservas distintas**: el billete del teleférico, que
 
 ## 1. El teleférico: vuelve a mirar y cambia de hora
 
-El billete se compra en `volcanoteide.com` y cuesta **unos 42 €** ida y vuelta por adulto. Sube en menos de 8 minutos de la estación base (2.356 m) a **La Rambleta (3.555 m)**.
+El billete se compra en `volcanoteide.com` y cuesta **unos 43 €** ida y vuelta por adulto. Sube en menos de 8 minutos de la estación base (2.356 m) a **La Rambleta (3.555 m)**.
 
 - **Mira otros días.** Si tu fecha está cerrada, sube otro día de tu estancia: el Teide no necesita un día concreto.
 - **Prueba por la tarde.** Las franjas de la mañana son las primeras en agotarse; de finales de octubre a marzo la última subida es a las 16:00.

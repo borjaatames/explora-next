@@ -5,7 +5,7 @@ metaTitle: 'Billets Sagrada Família épuisés : que faire'
 categoria: barcelona
 slug: sagrada-familia-billets-epuises
 fecha: "2026-06-01"
-fecha_actualizacion: "2026-09-20"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -64,7 +64,7 @@ La Sagrada Família vend ses billets **uniquement en ligne et avec horaire**, en
 | Si vous cherchez… | Option | À partir de |
 | --- | --- | --- |
 | Un billet seul de revente | [Billet avec audioguide](/en/cities/barcelona/activities/sagrada-familia-ticket-audio-guide), 4,6★ (113 748) | 34 € |
-| Avec guide et petit groupe | [Visite guidée en petit groupe](/en/cities/barcelona/activities/sagrada-familia-small-group-tour), 4,7★ (3 690) | 99 € |
+| Avec guide et petit groupe | [Visite guidée en petit groupe](/en/cities/barcelona/activities/sagrada-familia-small-group-tour), 4,7★ (3 690) | 59 € |
 | Sagrada Família et Park Güell | [Visite coupe-file des deux](/en/cities/barcelona/activities/sagrada-familia-and-park-guell-guided-tour), 4,8★ (6 776) | 104 € |
 | Avec montée à une tour | [Visite guidée avec tour](/en/cities/barcelona/activities/sagrada-familia-tour-with-tower-access), 4,4★ (5 518) | 75 € |
 

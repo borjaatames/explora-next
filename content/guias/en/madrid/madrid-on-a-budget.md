@@ -4,7 +4,7 @@ descripcion: "Madrid on a budget: free museum hours, free viewpoints and parks, 
 categoria: "madrid"
 slug: "madrid-on-a-budget"
 fecha: "2026-05-02"
-fecha_actualizacion: "2026-10-23"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -108,7 +108,7 @@ At the Prado, the free slot saves you €15 but means queues and packed rooms. I
 ## What is worth paying for
 
 1. **The Prado at 10 AM (€15).** The best ticket in Madrid: Velázquez with nobody in front of you.
-2. **El Escorial and the Valley of Cuelgamuros** (€14 and €9 entry). Fifty kilometers away and a different world. Without a car, day tours with all transport run €50–70.
+2. **El Escorial and the Valley of Cuelgamuros** (€15 and €9 entry). Fifty kilometers away and a different world. Without a car, day tours with all transport run €50–70.
 3. **An honest flamenco show (€30–40),** not the Plaza Mayor dinner shows: see [which tablao to choose](/en/guides/madrid/flamenco-madrid-which-tablao-to-choose).
 4. **The Círculo de Bellas Artes rooftop (€5):** better views than any trendy rooftop bar, for a fraction of the price.
 

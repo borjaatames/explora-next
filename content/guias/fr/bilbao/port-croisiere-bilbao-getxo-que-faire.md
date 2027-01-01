@@ -1,11 +1,11 @@
 ---
-titulo: "Port de Bilbao pour les croisières : de Getxo au Guggenheim pendant l'escale (2026)"
+titulo: "Port de Bilbao pour les croisières : de Getxo au Guggenheim pendant l'escale (2027)"
 descripcion: "Escale de croisière à Bilbao : le terminal se trouve à Getxo, à 12-15 km. Métro ligne 1 (environ 2 €), taxi (environ 35 €), que voir en 4, 6 et 8 heures et l'erreur du lundi."
 metaTitle: "Port de Bilbao en croisière : Getxo, métro et Guggenheim"
 categoria: "bilbao"
 slug: "port-croisiere-bilbao-getxo-que-faire"
 fecha: "2026-08-30"
-fecha_actualizacion: "2026-09-28"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -35,7 +35,7 @@ faq:
   - pregunta: "Comment aller du terminal de croisière de Getxo à Bilbao ?"
     respuesta: "Avec la navette de votre compagnie, en métro ou en taxi. Les stations de métro les plus proches sont Gobela et Neguri, sur la ligne 1, à 1-1,5 km à pied. De là, environ 20-25 minutes jusqu'à Moyua, à 10 minutes à pied du Guggenheim. Le taxi coûte environ 35 €."
   - pregunta: "Le Guggenheim est-il ouvert le lundi ?"
-    respuesta: "En principe, non. Il ouvre du mardi au dimanche de 10 h à 19 h. Le lundi, il n'ouvre qu'à certaines dates : du 15 juin au 7 septembre, à la Semaine sainte et certains jours fériés comme le 12 octobre et les 7 et 28 décembre 2026."
+    respuesta: "En principe, non. Il ouvre du mardi au dimanche de 10 h à 19 h. Le lundi, il n'ouvre qu'à certaines dates : en 2027, le 4 janvier, les 22 et 29 mars, du 21 juin au 13 septembre, le 11 octobre, le 1er novembre et les 6 et 27 décembre."
   - pregunta: "A-t-on le temps d'aller à Saint-Sébastien depuis le port de Bilbao ?"
     respuesta: "Seulement avec une très longue escale. Saint-Sébastien est à un peu plus d'une heure de route de Bilbao, il vous faut donc environ 9-10 heures à terre pour y passer 3-4 heures avec de la marge. Avec moins de temps, restez à Bilbao et à Getxo."
   - pregunta: "Que faire près du terminal sans aller à Bilbao ?"
@@ -79,8 +79,8 @@ Au **terminal de croisière de Getxo**, dans l'Abra, près du port de plaisance 
 
 ### Le Guggenheim
 
-- **Horaires :** du mardi au dimanche, de 10 h à 19 h. **Fermé le lundi**, sauf du 15 juin au 7 septembre, à la Semaine sainte et certains jours fériés (en 2026, le 12 octobre et les 7 et 28 décembre).
-- **Billet :** 12 € sur le site officiel, avec audioguide. Comptez 2 heures à l'intérieur ; à l'extérieur, Puppy, Maman et le bâtiment de Gehry sont gratuits.
+- **Horaires :** du mardi au dimanche, de 10 h à 19 h. **Fermé le lundi**, sauf en 2027, le 4 janvier, les 22 et 29 mars, du 21 juin au 13 septembre, le 11 octobre, le 1er novembre et les 6 et 27 décembre.
+- **Billet :** 15 € sur le site officiel, avec audioguide. Comptez 2 heures à l'intérieur ; à l'extérieur, Puppy, Maman et le bâtiment de Gehry sont gratuits.
 - **Avec peu de temps :** une visite guidée privée vous mène à l'essentiel en une heure et demie, entrée incluse. Il existe une option de 4 heures qui ajoute la ville, idéale pour une escale.
 
 [actividad: guggenheim-bilbao-visita-privada-guia-entrada]
@@ -129,7 +129,7 @@ L'excursion privée à Gaztelugatxe vient vous chercher à votre hôtel de Bilba
 
 | | Excursion du navire | Par vos propres moyens ou en privé |
 | --- | --- | --- |
-| **Prix** | Le plus élevé | Métro environ 2 €, musée 12 €, visites à partir de 36 € |
+| **Prix** | Le plus élevé | Métro environ 2 €, musée 15 €, visites à partir de 36 € |
 | **En cas de retard** | Le navire vous attend | C'est à vous de rentrer à temps |
 | **Avantage** | Aucun souci de transport | Vous choisissez quoi voir et à quel rythme |
 | **Quand c'est intéressant** | Saint-Sébastien ou la côte avec une escale serrée | Bilbao, Getxo et le Guggenheim |

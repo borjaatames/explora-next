@@ -1,11 +1,11 @@
 ---
 titulo: "Ronda desde Málaga: cómo ir en coche, autobús, tour o en privado"
 descripcion: "Cómo ir de Málaga a Ronda en un día: coche, autobús, tren, excursión en grupo o privada. Tiempos, precios, qué ver en Ronda y cómo combinarla con Setenil."
-respuestaCorta: 'Ronda está a **unos 100 km de Málaga, 1 h 45 en coche**. En **autobús** son unas 2 horas y no hay tren directo. La forma más sencilla sin coche es una **excursión en grupo** (desde 34 €, con Setenil de las Bodegas); en **privado**, desde 580 € para 2 personas o 720 € para 4. Con un día basta para el Tajo, el Puente Nuevo y el casco antiguo.'
+respuestaCorta: 'Ronda está a **unos 100 km de Málaga, 1 h 45 en coche**. En **autobús** son unas 2 horas y no hay tren directo. La forma más sencilla sin coche es una **excursión en grupo** (desde 35 €, con Setenil de las Bodegas); en **privado**, desde 580 € para 2 personas o 720 € para 4. Con un día basta para el Tajo, el Puente Nuevo y el casco antiguo.'
 categoria: "malaga"
 slug: "ronda-desde-malaga"
 fecha: "2026-09-14"
-fecha_actualizacion: "2026-09-29"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -35,7 +35,7 @@ faq:
   - pregunta: "¿Merece la pena ir a Ronda en un día desde Málaga?"
     respuesta: "Sí. El Tajo y el Puente Nuevo se ven en medio día, y con el resto puedes recorrer el casco antiguo o sumar Setenil de las Bodegas."
   - pregunta: "¿Qué excursión elegir, en grupo o privada?"
-    respuesta: "Para 1 o 2 personas, la de grupo (desde 34 €). Para 4 o más, la privada sale a unos 180 € por persona con recogida en el alojamiento y horario libre."
+    respuesta: "Para 1 o 2 personas, la de grupo (desde 35 €). Para 4 o más, la privada sale a unos 180 € por persona con recogida en el alojamiento y horario libre."
   - pregunta: "¿Se puede ir a Ronda con niños?"
     respuesta: "Sí, aunque los miradores del Tajo tienen mucha altura y las calles del casco antiguo son empinadas: mejor con mochila portabebés que con carrito."
 ---
@@ -48,7 +48,7 @@ faq:
 | --- | --- | --- | --- |
 | Coche propio o de alquiler | 1 h 45 | Gasolina y aparcamiento | Quien quiere libertad y conducir por la sierra |
 | Autobús | unas 2 h | Billete de línea regular | Viajeros sin coche y sin prisa |
-| [Excursión en grupo](/ciudades/malaga/actividades/ronda-setenil-desde-malaga) | 9 h en total | desde 34 € por persona | Solos y parejas; incluye Setenil |
+| [Excursión en grupo](/ciudades/malaga/actividades/ronda-setenil-desde-malaga) | 9 h en total | desde 35 € por persona | Solos y parejas; incluye Setenil |
 | [Excursión privada](/ciudades/malaga/actividades/ronda-excursion-privada-desde-malaga) | 8 h en total | 580 € (2) · 720 € (4) | Familias y grupos que quieren su ritmo |
 
 En tren no hay conexión directa: hay que hacer transbordo y tarda más que el autobús.

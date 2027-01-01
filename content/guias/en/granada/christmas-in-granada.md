@@ -4,7 +4,7 @@ descripcion: "Christmas in Granada 2026: Plaza del Carmen light show, markets, A
 categoria: "granada"
 slug: "christmas-in-granada"
 fecha: "2026-10-03"
-fecha_actualizacion: "2026-12-03"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-12-03"
 autor: Borja
 publicada: true
@@ -28,14 +28,14 @@ slugs:
   it: natale-a-granada
   pt: natal-em-granada
 reservasArriba: true
-respuestaCorta: "The lights went on on **2 December 2026** at Puerta Real and stay up until 6 January, from 18:30 to 1:00 in the centre; in 2025 **Plaza del Carmen** also had a light and carol show at 19:00, 20:00 and 21:00. The **Alhambra** opens 8:30 to 18:00 in winter and **closes only on 25 December and 1 January**; its Christmas tickets go fast. Plus: **Sierra Nevada** about 30 km away (it opened on 29 November in 2025), the **Three Kings Parade** on 5 January at 17:00 and **2 January**, the Día de la Toma, when the **Alcazaba is free** so you can ring the Torre de la Vela bell (the tower has been closed since the August 2026 earthquakes, so check whether it opens)."
+respuestaCorta: "The lights went on on **2 December 2026** at Puerta Real and stay up until 6 January, from 18:30 to 1:00 in the centre; in 2025 **Plaza del Carmen** also had a light and carol show at 19:00, 20:00 and 21:00. The **Alhambra** opens 8:30 to 18:00 in winter and **closes only on 25 December and 1 January**; its Christmas tickets go fast. Plus: **Sierra Nevada** about 30 km away (it opened on 29 November in 2025), the **Three Kings Parade** on 5 January at 17:00 and **2 January**, the Día de la Toma, when the **Alcazaba is free** so you can ring the Torre de la Vela bell (not in 2027: the tower is being restored)."
 faq:
   - pregunta: "When do the Granada Christmas lights go on in 2026?"
     respuesta: "They went on on Wednesday 2 December 2026 at 19:30 at Puerta Real, after a street parade from Plaza del Carmen. There are more than 2.7 million LED points, lit every day from 18:30 to 1:00 in the centre (midnight in the outer neighbourhoods), with longer hours on Fridays, Saturdays and the eve of holidays, until 6 January."
   - pregunta: "Is the Alhambra open at Christmas?"
     respuesta: "Yes, every day except 25 December and 1 January. In winter it's open 8:30 to 18:00, and the night visit to the Nasrid Palaces runs on Fridays and Saturdays from 20:00 to 21:30. Tickets go on sale up to a year ahead and those for the December bank holidays and Christmas sell out early: if there are none left, a guided tour with entry included often still has places."
   - pregunta: "What happens in Granada on 2 January?"
-    respuesta: "It's the Día de la Toma, a local holiday marking the Catholic Monarchs' entry into the city in 1492. There's a civic ceremony at City Hall and the Royal Chapel, with the waving of the royal banner. That day the Alhambra trust opens the Alcazaba for free from 8:30 to 18:00 so people can ring the Torre de la Vela bell (check whether it opens: it has been closed since the August 2026 earthquakes); the rest of the monument needs a ticket."
+    respuesta: "It's the Día de la Toma, a local holiday marking the Catholic Monarchs' entry into the city in 1492. There's a civic ceremony at City Hall and the Royal Chapel, with the waving of the royal banner. That day the Alhambra trust opens the Alcazaba for free from 8:30 to 18:00 so people can ring the Torre de la Vela bell (not in 2027: the tower is being restored and the ringing is symbolic); the rest of the monument needs a ticket."
   - pregunta: "Can you ski in Sierra Nevada at Christmas?"
     respuesta: "Usually, yes, though it depends on the snow. In 2025-26 the resort opened on Saturday 29 November with runs in the Borreguiles area, helped by snow cannons. The 2026-27 opening date hasn't been announced; check the piste report on sierranevada.es before you go up."
   - pregunta: "What time is the Three Kings Parade in Granada?"
@@ -133,7 +133,7 @@ If you don't ski, the **Alpujarra** in winter, with wood fires lit and snow on t
 ## New Year's Eve, the Toma and Three Kings
 
 - **Midnight chimes:** on **Plaza del Carmen**, in front of City Hall.
-- **2 January, Día de la Toma:** a local holiday. A civic ceremony with the waving of the royal banner at City Hall and a service at the Royal Chapel, where the Catholic Monarchs are buried. That day the **Alhambra's Alcazaba is free** from 8:30 to 18:00 so you can ring the bell of the **Torre de la Vela** (check whether it opens; it has been closed since the August 2026 earthquakes): tradition says single women who ring it will marry within the year.
+- **2 January, Día de la Toma:** a local holiday. A civic ceremony with the waving of the royal banner at City Hall and a service at the Royal Chapel, where the Catholic Monarchs are buried. That day the **Alhambra's Alcazaba is free** from 8:30 to 18:00 so you can ring the bell of the **Torre de la Vela** (not in 2027: the tower is being restored and the ringing is symbolic): tradition says single women who ring it will marry within the year.
 - **Three Kings Parade (5 January):** at 17:00 from Avenida de la Constitución along Gran Vía, Reyes Católicos and Acera del Darro; around 19:30 there's a drone show at Puente Blanco, and it ends with the Kings on the City Hall balcony. With kids, find a spot on Gran Vía near the start.
 
 ## Flamenco in the Sacromonte

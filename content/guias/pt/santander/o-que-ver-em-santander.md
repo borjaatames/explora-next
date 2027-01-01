@@ -6,7 +6,7 @@ respuestaCorta: "Num **dia** vê o essencial de Santander: o **Paseo de Pereda**
 categoria: "santander"
 slug: "o-que-ver-em-santander"
 fecha: "2026-12-11"
-fecha_actualizacion: "2026-12-11"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -60,7 +60,7 @@ faq:
 | --- | --- | --- |
 | A cidade com guia | [Santander: small-group walking tour](/en/cities/santander/activities/santander-small-group-walking-tour), 4,7★ (40) | 37.5 € |
 | Ver mais sem se cansar | [Santander: guided e-bike tour](/en/cities/santander/activities/santander-guided-e-bike-tour), 4,8★ (34) | 65 € |
-| Santillana e Altamira | [From Santander: Santillana del Mar and Altamira Museum guided tour](/en/cities/santander/activities/santander-santillana-del-mar-altamira-tour), 4,8★ (162) | 68 € |
+| Santillana e Altamira | [From Santander: Santillana del Mar and Altamira Museum guided tour](/en/cities/santander/activities/santander-santillana-del-mar-altamira-tour), 4,8★ (162) | 60 € |
 | Com crianças | [Bilhete de entrada no Parque Natural de Cabárceno](/pt/cities/santander/activities/bilhete-parque-natural-cabarceno), 4,7★ (184) | 25 € |
 
 ## Roteiro de um dia

@@ -1,11 +1,11 @@
 ---
 titulo: "Costa Brava Ausflüge ab Girona: Cadaqués, Figueres (Dalí) und Buchten"
-descripcion: "Costa Brava Ausflüge ab Girona: Dalí-Museum in Figueres (15 Min. Zug), Cadaqués, Besalú, Tossa de Mar und die Buchten von Begur. Anreise, Preise ab 18,50 €."
+descripcion: "Costa Brava Ausflüge ab Girona: Dalí-Museum in Figueres (15 Min. Zug), Cadaqués, Besalú, Tossa de Mar und die Buchten von Begur. Anreise, Preise ab 19 €."
 metaTitle: "Costa Brava Ausflüge ab Girona"
 categoria: "girona"
 slug: "costa-brava-ausfluege-ab-girona"
 fecha: "2026-05-15"
-fecha_actualizacion: "2026-10-22"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-10-27"
 autor: Borja
 publicada: true
@@ -59,7 +59,7 @@ imagen_alt: "Die Vila Vella von Tossa de Mar über dem Strand"
 | Buchten und Höhlen im Kajak | [Kajak und Schnorcheln in S'Agaró](/en/cities/girona/activities/costa-brava-kayak-snorkel-sea-caves-sagaro), 4,7★ (1.393) | 34 € |
 | Medes-Inseln | [Boot zu den Medes-Inseln ab L'Estartit](/en/cities/girona/activities/medes-islands-boat-trip-caves-estartit), 4,6★ (634) | 24 € |
 | Dalí-Museum mit Guide | [Führung durch das Dalí-Theatermuseum](/en/cities/girona/activities/dali-theatre-museum-figueres-guided-tour), 4,7★ (105) | 31 € |
-| Wenn du in Barcelona übernachtest | [Girona, Figueres, Dalí und Cadaqués an einem Tag](/en/cities/girona/activities/girona-figueres-dali-cadaques-from-barcelona), 4,7★ (2.352) | 40 € |
+| Wenn du in Barcelona übernachtest | [Girona, Figueres, Dalí und Cadaqués an einem Tag](/en/cities/girona/activities/girona-figueres-dali-cadaques-from-barcelona), 4,7★ (2.352) | 39 € |
 | Ab Barcelona, kleine Gruppe | [Girona, Pals und Calella de Palafrugell in kleiner Gruppe](/en/cities/girona/activities/girona-costa-brava-small-group-hotel-pickup), 4,8★ (2.096) | 98,5 € |
 | Tossa de Mar ab Barcelona | [Tossa de Mar und die Costa Brava an einem Tag](/en/cities/girona/activities/tossa-de-mar-costa-brava-day-trip-from-barcelona), 4,9★ (596) | 39 € |
 
@@ -82,7 +82,7 @@ Die letzten beiden starten in Barcelona, nicht in Girona. Wenn du in Girona übe
 
 ## Was du vor der Abfahrt wissen solltest
 
-- **Das Dalí-Theatermuseum in Figueres** kostet ab 18,50 € (2026; gratis bis 8 Jahre), mit Tickets für Zeitfenster, die **in der Saison ausverkauft sind**: Reservier sie in der Woche davor auf der offiziellen Website. Plane 2 Stunden ein; das Lincoln-Bild und der Mae-West-Saal sind das, was alle sehen wollen. Das Museum liegt 15 Minuten zu Fuß vom Bahnhof.
+- **Das Dalí-Theatermuseum in Figueres** kostet ab 19 € (2026; gratis bis 8 Jahre), mit Tickets für Zeitfenster, die **in der Saison ausverkauft sind**: Reservier sie in der Woche davor auf der offiziellen Website. Plane 2 Stunden ein; das Lincoln-Bild und der Mae-West-Saal sind das, was alle sehen wollen. Das Museum liegt 15 Minuten zu Fuß vom Bahnhof.
 - **Dalís Haus in Portlligat** (Cadaqués) kannst du nur mit Reservierung besuchen, in kleinen Gruppen alle 10 Minuten. Ohne Reservierung kommst du nicht einmal in der Nebensaison hinein.
 - **Cadaqués im Sommer:** Die einzige Zufahrt ist eine kurvige Straße, und das Zentrum ist für den Verkehr gesperrt. Komm vor 10:00 Uhr oder lass das Auto auf dem Parkplatz am Ortseingang und geh zu Fuß.
 - **Die Buchten von Begur und Palafrugell** haben kleine Parkplätze, die im Juli und August um 10:30 Uhr voll sind. Entweder kommst du um 9:00 Uhr, nimmst die Shuttlebusse, die Begur im Sommer einsetzt, oder fährst am späten Nachmittag hin, wenn das Licht am schönsten ist.

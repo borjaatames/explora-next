@@ -5,7 +5,7 @@ metaTitle: 'Alhambra guided tour: which one to book'
 categoria: "granada"
 slug: "alhambra-which-tour-to-choose"
 fecha: "2026-06-14"
-fecha_actualizacion: "2026-11-07"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -82,7 +82,7 @@ What each one means in practice:
 - **Night tour.** You see only the illuminated Nasrid Palaces and pass through the Palace of Charles V; the Alcazaba and the Generalife are closed at night. It's a complement to a daytime visit, not a replacement. It's also the fallback when daytime slots are gone, and a cooler option in August.
 - **Private tour.** The €280 is per person, so it makes most sense for families or groups of four or more. The operator states it is not suitable for wheelchair users.
 - **Gardens ticket.** Generalife, Alcazaba, Palace of Charles V and the Mosque Baths, without the Palaces. On a first visit, don't settle for it unless the Palaces are sold out for your date.
-- **General admission.** The same areas as the guided tours, without the guide. The official ticket costs about €22 online when you can find it (as of 2026); resellers charge more but often still have slots when the official site has none.
+- **General admission.** The same areas as the guided tours, without the guide. The official ticket costs about €22 online when you can find it (as of 2027); resellers charge more but often still have slots when the official site has none.
 
 ## What actually matters: booking ahead
 

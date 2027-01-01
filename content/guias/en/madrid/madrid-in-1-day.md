@@ -1,10 +1,10 @@
 ---
 titulo: "Madrid in 1 day: a walking route from the Prado to the Temple of Debod, hour by hour"
-descripcion: "Madrid in one day on foot: the Prado at 10:00 (€15), Barrio de las Letras, Sol, Plaza Mayor, the Royal Palace (€18) and sunset at Debod. Times, distances and budget."
+descripcion: "Madrid in one day on foot: the Prado at 10:00 (€15), Barrio de las Letras, Sol, Plaza Mayor, the Royal Palace (€21) and sunset at Debod. Times, distances and budget."
 categoria: "madrid"
 slug: "madrid-in-1-day"
 fecha: "2026-05-26"
-fecha_actualizacion: "2026-10-18"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-11-01"
 autor: Borja
 publicada: true
@@ -27,7 +27,7 @@ slugs:
   it: madrid-in-1-giorno
   pt: madrid-num-dia
 reservasArriba: true
-respuestaCorta: 'In one day, do Madrid **on foot, east to west**: **the Prado at 10:00** (€15, 2 h 30), the Barrio de las Letras and lunch near Huertas, **Sol and Plaza Mayor**, the **Royal Palace** in the afternoon (€18; free for EU citizens Monday to Thursday in the last two hours) and **sunset at the Temple of Debod**. It''s about 5 km of walking and only the Prado needs booking.'
+respuestaCorta: 'In one day, do Madrid **on foot, east to west**: **the Prado at 10:00** (€15, 2 h 30), the Barrio de las Letras and lunch near Huertas, **Sol and Plaza Mayor**, the **Royal Palace** in the afternoon (€21; free for EU citizens Monday to Thursday in the last two hours) and **sunset at the Temple of Debod**. It''s about 5 km of walking and only the Prado needs booking.'
 faq:
   - pregunta: "Can you see Madrid in one day?"
     respuesta: "The essentials of the centre, yes: the Prado, the Barrio de las Letras, Puerta del Sol, Plaza Mayor, the Royal Palace and the Temple of Debod, all on foot in about 5 km. A proper look at the Retiro, the Reina Sofía and neighbourhoods like Malasaña or Chamberí will have to wait."
@@ -73,7 +73,7 @@ The afternoon timings are set for November, when the sun goes down around 18:00.
 | What | Official price | Book |
 | --- | --- | --- |
 | Prado Museum | €15 (reduced €7.50; free under 18 and students up to 25) | 1-3 days; online skips the queue |
-| Royal Palace | €18 (plus €0.77 online booking fee) | same day or the day before |
+| Royal Palace | €21 (plus €0.77 online booking fee) | same day or the day before |
 | Flamenco (optional) | from €45 with a drink | 1-2 days |
 
 ## Morning: the Prado
@@ -98,7 +98,7 @@ If you'd like someone to take you straight to the key works and explain them, a 
 
 **16:15 — San Miguel market** (half an hour to browse; eating here is expensive) and **Plaza de la Villa**, the oldest square in the centre.
 
-**16:45 — Royal Palace.** October to March it opens Monday to Saturday 10:00-18:00 and Sundays until 16:00, and the ticket office shuts an hour before closing: get there before 17:00. Tickets €18; EU and Ibero-American citizens go in **free Monday to Thursday 16:00-18:00** (17:00-19:00 April to September), queuing at the ticket office. Allow 45-60 minutes inside, then **Almudena Cathedral** opposite and the Sabatini Gardens next door. For the whole afternoon with a local guide who shows you the corners guidebooks miss:
+**16:45 — Royal Palace.** October to March it opens Monday to Saturday 10:00-18:00 and Sundays until 16:00, and the ticket office shuts an hour before closing: get there before 17:00. Tickets €21; EU and Ibero-American citizens go in **free Monday to Thursday 16:00-18:00** (17:00-19:00 April to September), queuing at the ticket office. Allow 45-60 minutes inside, then **Almudena Cathedral** opposite and the Sabatini Gardens next door. For the whole afternoon with a local guide who shows you the corners guidebooks miss:
 
 [actividad: paseo-privado-madrid-secretos-imprescindibles]
 
@@ -119,10 +119,10 @@ If you'd like someone to take you straight to the key works and explain them, a 
 | Item | Independent | With a guided visit |
 | --- | --- | --- |
 | Prado | €15 | from €49 with guided visit |
-| Royal Palace | €0-18 | €18 |
+| Royal Palace | €0-21 | €21 |
 | Lunch and dinner | €40-60 | €40-60 |
 | Metro (if used) | €0-3 | €0-3 |
-| **Total excluding accommodation** | **about €55-95** | **about €105-130** |
+| **Total excluding accommodation** | **about €55-100** | **about €110-135** |
 
 ## Variations
 

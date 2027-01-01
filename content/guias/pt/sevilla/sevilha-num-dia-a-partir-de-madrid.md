@@ -5,7 +5,7 @@ respuestaCorta: 'Um dia em Sevilha a partir de Madrid funciona se apanhar o **pr
 categoria: "sevilla"
 slug: "sevilha-num-dia-a-partir-de-madrid"
 fecha: "2026-04-26"
-fecha_actualizacion: "2026-09-28"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -71,7 +71,7 @@ Um dia em Sevilha a partir de Madrid de AVE é **perfeitamente exequível**: 2h3
 ## O que fica de fora hoje
 
 - **Santa Cruz:** bonito mas turistificado; passa por lá entre o Alcázar e a Catedral, e chega.
-- **Torre del Oro** (3 €) e **Las Setas** (15 €): miradouros que não compensam; a Giralda já lhe dá a vista.
+- **Torre del Oro** (3 €) e **Las Setas** (16 €): miradouros que não compensam; a Giralda já lhe dá a vista.
 - **Casa de Pilatos** (12 €, 1 hora) e **Museu de Belas Artes**: para a segunda visita.
 - **Flamenco:** os bons espetáculos são noturnos e às 21h00 está no comboio.
 

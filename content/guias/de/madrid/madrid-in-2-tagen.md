@@ -1,10 +1,10 @@
 ---
 titulo: "Madrid in 2 Tagen: Reiseplan mit Königspalast, Prado, Retiro und Gran Vía"
-descripcion: "Madrid in 2 Tagen: Tag 1 Habsburger-Madrid, Königspalast (18 €), Gran Vía und Debod; Tag 2 Prado (15 €), Retiro, Reina Sofía und Flamenco. Zeiten, Reservierungen und Budget."
+descripcion: "Madrid in 2 Tagen: Tag 1 Habsburger-Madrid, Königspalast (21 €), Gran Vía und Debod; Tag 2 Prado (15 €), Retiro, Reina Sofía und Flamenco. Zeiten, Reservierungen und Budget."
 categoria: "madrid"
 slug: "madrid-in-2-tagen"
 fecha: "2026-05-08"
-fecha_actualizacion: "2026-10-02"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-11-13"
 autor: Borja
 publicada: true
@@ -27,7 +27,7 @@ slugs:
   it: madrid-in-2-giorni
   pt: madrid-em-2-dias
 reservasArriba: true
-respuestaCorta: 'An **Tag 1** das historische Madrid: **Königspalast um 10:00** (18 €), Plaza Mayor, Mittagessen in La Latina, **Gran Vía** und Sonnenuntergang am **Debod-Tempel**, der Abend in Malasaña. An **Tag 2** die Kunst: **Prado um 10:00** (15 €), der **Retiro**, das **Reina Sofía** (12 €, dienstags geschlossen; gratis von 19:00 bis 21:00) und abends Flamenco oder hundertjährige Tavernen. Reserviere Prado und Palast ein paar Tage im Voraus.'
+respuestaCorta: 'An **Tag 1** das historische Madrid: **Königspalast um 10:00** (21 €), Plaza Mayor, Mittagessen in La Latina, **Gran Vía** und Sonnenuntergang am **Debod-Tempel**, der Abend in Malasaña. An **Tag 2** die Kunst: **Prado um 10:00** (15 €), der **Retiro**, das **Reina Sofía** (12 €, dienstags geschlossen; gratis von 19:00 bis 21:00) und abends Flamenco oder hundertjährige Tavernen. Reserviere Prado und Palast ein paar Tage im Voraus.'
 faq:
   - pregunta: "Reichen 2 Tage, um Madrid zu sehen?"
     respuesta: "Für das Zentrum ja: Königspalast, Habsburger-Viertel, Gran Vía, Prado, Retiro und Reina Sofía, mit zwei Abenden Tapas oder Flamenco. Für Toledo, Segovia oder El Escorial brauchst du einen dritten Tag."
@@ -65,7 +65,7 @@ Zwei Tage in Madrid reichen, um die zwei Städte zu trennen, die im Zentrum nebe
 
 | Was | Offizieller Preis | Vorlauf |
 | --- | --- | --- |
-| Königspalast | 18 € (plus 0,77 € online) | 1-2 Tage; erste Zeitfenster |
+| Königspalast | 21 € (plus 0,77 € online) | 1-2 Tage; erste Zeitfenster |
 | Prado-Museum | 15 € (gratis unter 18 und Studierende bis 25) | 1-3 Tage |
 | Reina Sofía | 12 € (gratis montags und Mi-Sa von 19:00 bis 21:00) | am selben Tag |
 | Flamenco | ab 45 € | 1-2 Tage |
@@ -114,7 +114,7 @@ Zwei Tage in Madrid reichen, um die zwei Städte zu trennen, die im Zentrum nebe
 
 | Posten | 2 Tage |
 | --- | --- |
-| Königspalast und Prado | 33 € |
+| Königspalast und Prado | 36 € |
 | Reina Sofía | 0-12 € |
 | Mittag- und Abendessen | 80-120 € |
 | Flamenco oder Tavernen-Tour | 45-127 € |

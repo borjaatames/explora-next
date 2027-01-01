@@ -1,11 +1,11 @@
 ---
 titulo: "Séville en amoureux : les activités les plus romantiques, avec les prix (2026)"
-descripcion: "Que faire à Séville en couple : toits au coucher du soleil en privé (384 € pour deux), calèche (298 €), flamenco dès 24 € et cours de cuisine andalouse."
+descripcion: "Que faire à Séville en couple : toits au coucher du soleil en privé (344 € pour deux), calèche (298 €), flamenco dès 24 € et cours de cuisine andalouse."
 metaTitle: "Séville en amoureux : activités romantiques et prix"
 categoria: "sevilla"
 slug: "seville-en-amoureux"
 fecha: "2026-06-12"
-fecha_actualizacion: "2026-10-27"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -26,10 +26,10 @@ slugs:
   it: cose-romantiche-da-fare-a-siviglia
   pt: o-que-fazer-em-sevilha-a-dois
 reservasArriba: true
-respuestaCorta: 'Les trois activités en couple les plus spéciales de Séville sont le **tour privé des toits au coucher du soleil**, qui se termine aux Setas avec un cocktail (192 € par personne, 384 € pour deux), la **balade privée en calèche avec guide** (298 € par calèche, 1 h 30) et un **spectacle de flamenco intimiste** comme celui de la Casa de la Memoria (24 € par personne). Avec un budget serré, le belvédère des Setas en autonomie (16 €) et une croisière sur le Guadalquivir avec boisson (25 €) offrent un coucher de soleil tout aussi beau pour bien moins cher.'
+respuestaCorta: 'Les trois activités en couple les plus spéciales de Séville sont le **tour privé des toits au coucher du soleil**, qui se termine aux Setas avec un cocktail (172 € par personne, 344 € pour deux), la **balade privée en calèche avec guide** (298 € par calèche, 1 h 30) et un **spectacle de flamenco intimiste** comme celui de la Casa de la Memoria (24 € par personne). Avec un budget serré, le belvédère des Setas en autonomie (16 €) et une croisière sur le Guadalquivir avec boisson (25 €) offrent un coucher de soleil tout aussi beau pour bien moins cher.'
 faq:
   - pregunta: "Quelle est l'activité la plus romantique de Séville ?"
-    respuesta: "Pour la plupart des couples, admirer le coucher du soleil d'en haut : le tour privé de deux toits-terrasses se termine au belvédère des Setas avec un cocktail inclus (192 € par personne). L'alternative classique est la calèche privée, 298 € par calèche avec un rafraîchissement et un vin local à la fin."
+    respuesta: "Pour la plupart des couples, admirer le coucher du soleil d'en haut : le tour privé de deux toits-terrasses se termine au belvédère des Setas avec un cocktail inclus (172 € par personne). L'alternative classique est la calèche privée, 298 € par calèche avec un rafraîchissement et un vin local à la fin."
   - pregunta: "Combien coûte une calèche à Séville ?"
     respuesta: "Notre balade privée avec un guide spécialiste de l'histoire de l'Andalousie coûte 298 € par calèche (jusqu'à 4 personnes) et dure 1 h 30, avec un rafraîchissement et un vin traditionnel à la fin. Le départ se fait calle Adriano, dans l'Arenal, à côté de la Maestranza. Les calèches qui attendent dans la rue ont leurs propres tarifs et parcours."
   - pregunta: "À quelle heure commence le tour des toits au coucher du soleil ?"
@@ -54,7 +54,7 @@ Séville est l'une des villes les plus faciles pour un voyage en amoureux : le c
 
 | Activité | Durée | Prix pour deux | Pour quel couple |
 | --- | --- | --- | --- |
-| [Toits au coucher du soleil, tour privé](/en/cities/sevilla/activities/seville-rooftops-sunset-private-tour-setas) | 2 h 30 | 384 € (192 € par personne) | Occasion spéciale ; avec cocktail aux Setas |
+| [Toits au coucher du soleil, tour privé](/en/cities/sevilla/activities/seville-rooftops-sunset-private-tour-setas) | 2 h 30 | 344 € (172 € par personne) | Occasion spéciale ; avec cocktail aux Setas |
 | [Calèche privée avec guide](/en/cities/sevilla/activities/seville-private-horse-carriage-ride-guide) | 1 h 30 | 298 € par calèche | Le classique, avec de vraies explications |
 | [Flamenco à la Casa de la Memoria](/fr/cities/sevilla/activities/seville-casa-de-la-memoria-spectacle-flamenco-intimiste) | 1 h | 48 € | Flamenco de près, dans une petite salle |
 | [Tablao El Arenal](/fr/cities/sevilla/activities/seville-tablao-flamenco-el-arenal-50-ans-maestranza) | 1 h | À partir de 90 € | Tablao classique à côté de la Maestranza |
@@ -69,7 +69,7 @@ Prix de chaque fiche au 1er novembre 2026 ; ils peuvent varier selon la date.
 
 C'est l'activité que nous recommandons pour une occasion spéciale. Un guide rien que pour vous vous fait monter sur **deux toits-terrasses** du centre, le second étant le **belvédère des Setas** (Metropol Parasol), juste au moment où s'illuminent la Giralda et les coupoles, et vous raconte des légendes qui ne se comprennent que depuis les toits. L'entrée aux Setas et **une boisson à la fin** sont incluses.
 
-- **Prix :** 192 € par personne, minimum 2 (groupes de 2 à 6).
+- **Prix :** 172 € par personne, minimum 2 (groupes de 2 à 6).
 - **Heure de début :** 17 h en hiver, 17 h 30 en automne, 18 h 30 au printemps et 20 h en été.
 - Rendez-vous calle Adriano 33, dans l'Arenal. Annulation gratuite jusqu'à 24 heures avant.
 

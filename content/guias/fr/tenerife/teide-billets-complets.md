@@ -4,7 +4,7 @@ descripcion: 'Si le téléphérique du Teide ou le permis du sommet est complet 
 categoria: tenerife
 slug: teide-billets-complets
 fecha: "2026-05-12"
-fecha_actualizacion: "2026-10-19"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -25,10 +25,10 @@ slugs:
   it: teide-biglietti-esauriti
   pt: teide-bilhetes-esgotados
 reservasArriba: true
-respuestaCorta: 'Ce sont deux réservations distinctes. Le **téléphérique** (environ 42 € aller-retour) est vendu sur `volcanoteide.com` ; s''il est complet, une **excursion avec téléphérique inclus** règle le problème à partir de 92 €. Le **permis du sommet** (15 €) se réserve sur **Tenerife ON**, qui libère des places **chaque lundi à 7 h pour les 56 jours suivants**. Si vous n''en obtenez pas, une nuit au **refuge d''Altavista** inclut l''accès au sommet de 6 h à 9 h.'
+respuestaCorta: 'Ce sont deux réservations distinctes. Le **téléphérique** (environ 43 € aller-retour) est vendu sur `volcanoteide.com` ; s''il est complet, une **excursion avec téléphérique inclus** règle le problème à partir de 92 €. Le **permis du sommet** (15 €) se réserve sur **Tenerife ON**, qui libère des places **chaque lundi à 7 h pour les 56 jours suivants**. Si vous n''en obtenez pas, une nuit au **refuge d''Altavista** inclut l''accès au sommet de 6 h à 9 h.'
 webOficial:
   url: https://www.volcanoteide.com/
-  precio: "Téléphérique aller-retour, environ 42 €"
+  precio: "Téléphérique aller-retour, environ 43 €"
   nota: "Le permis pour le sommet est une réservation à part"
 actividades:
   - teide-teleferico-traslado
@@ -67,7 +67,7 @@ Monter au Teide exige **deux réservations distinctes** : le billet de téléph�
 
 ## 1. Le téléphérique : revérifiez et changez d'horaire
 
-Les billets sont vendus sur `volcanoteide.com` et coûtent **environ 42 €** aller-retour par adulte. Le trajet dure moins de 8 minutes, de la station de base (2 356 m) jusqu'à **La Rambleta (3 555 m)**.
+Les billets sont vendus sur `volcanoteide.com` et coûtent **environ 43 €** aller-retour par adulte. Le trajet dure moins de 8 minutes, de la station de base (2 356 m) jusqu'à **La Rambleta (3 555 m)**.
 
 - **Essayez d'autres jours.** Si votre date est complète, montez un autre jour de votre séjour : le Teide n'exige pas de date fixe.
 - **Essayez l'après-midi.** Les créneaux du matin partent en premier ; de fin octobre à mars, la dernière montée est à 16 h.

@@ -1,11 +1,11 @@
 ---
 titulo: "Barcelone en 1 jour depuis Madrid : l'escapade bien pensée"
 descripcion: "Comment profiter au maximum d'une journée à Barcelone depuis Madrid en AVE : Sagrada Família, quartier gothique, déjeuner dans le Born, Park Güell et Bunkers del Carmel."
-respuestaCorta: 'Barcelone en une journée depuis Madrid, c''est faisable avec de la discipline : l''**AVE met environ 3 h** (Adif maintient la limitation de vitesse jusqu''à fin 2026), donc en partant vers 6 h 15 vous avez une dizaine d''heures sur place. Réservez en ligne quelques jours à l''avance la **Sagrada Família** (26 € sur le site officiel) et le **Park Güell** (18 €), parcourez le quartier gothique, déjeunez dans le Born et montez l''après-midi aux **Bunkers del Carmel** (fermeture à 17 h 30 en hiver), puis descendez à pied au Park Güell avant de prendre le train de 19 h 30.'
+respuestaCorta: 'Barcelone en une journée depuis Madrid, c''est faisable avec de la discipline : l''**AVE met environ 3 h**, donc en partant vers 6 h 15 vous avez une dizaine d''heures sur place. Réservez en ligne quelques jours à l''avance la **Sagrada Família** (26 € sur le site officiel) et le **Park Güell** (18 €), parcourez le quartier gothique, déjeunez dans le Born et montez l''après-midi aux **Bunkers del Carmel** (fermeture à 17 h 30 en hiver), puis descendez à pied au Park Güell avant de prendre le train de 19 h 30.'
 categoria: "barcelona"
 slug: "barcelone-en-1-jour-depuis-madrid"
 fecha: "2026-07-07"
-fecha_actualizacion: "2026-11-08"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-10-28"
 autor: Borja
 publicada: true
@@ -44,13 +44,13 @@ actividades:
   - catedral-de-barcelona-entrada
 ---
 
-Barcelone en une journée depuis Madrid, c'est **faisable avec de la discipline** : l'AVE met environ 3 heures en 2026, donc en partant vers 6 h 15 vous avez une dizaine d'heures en ville. Mais ce n'est pas Séville : les monuments sont dispersés (Sagrada Família dans l'Eixample, Park Güell dans le Carmel, le quartier gothique dans Ciutat Vella), il faut prendre le métro entre eux et presque tout exige un **billet réservé en ligne plusieurs jours à l'avance**. La règle, c'est de renoncer : quatre bonnes étapes valent mieux que huit médiocres. En **2026, année Gaudí**, avec la tour de Jésus tout juste inaugurée (10 juin), réservez encore plus tôt.
+Barcelone en une journée depuis Madrid, c'est **faisable avec de la discipline** : l'AVE met environ 3 heures en 2026, donc en partant vers 6 h 15 vous avez une dizaine d'heures en ville. Mais ce n'est pas Séville : les monuments sont dispersés (Sagrada Família dans l'Eixample, Park Güell dans le Carmel, le quartier gothique dans Ciutat Vella), il faut prendre le métro entre eux et presque tout exige un **billet réservé en ligne plusieurs jours à l'avance**. La règle, c'est de renoncer : quatre bonnes étapes valent mieux que huit médiocres. Avec la tour de Jésus inaugurée en juin 2026, réservez encore plus tôt.
 
 ## Le train
 
 - **Aller :** AVE, Iryo ou Ouigo depuis Atocha entre 6 h 15 et 7 h, arrivée à Sants entre 9 h 25 et 10 h. **Retour :** celui de 19 h 30 avec de la marge, ou le dernier, vers 20 h-20 h 30, de justesse.
 - **Prix :** 70-100 € l'aller-retour en réservant deux ou trois semaines avant ; 150-200 € à la dernière minute. Un billet flexible permet d'avancer le retour.
-- **Sants** est à 3 km du centre : métro L3 ou L5 (2,90 € le ticket simple ; la T-casual de 10 trajets, 13 € en 2026, vous sert toute la journée) ou taxi (10-12 €). Laissez votre valise à la consigne de la gare (à partir d'environ 5 € la journée).
+- **Sants** est à 3 km du centre : métro L3 ou L5 (3 € le ticket simple ; la T-casual de 10 trajets, 13,60 € en 2027, vous sert toute la journée) ou taxi (10-12 €). Laissez votre valise à la consigne de la gare (à partir d'environ 5 € la journée).
 
 ## Le plan
 

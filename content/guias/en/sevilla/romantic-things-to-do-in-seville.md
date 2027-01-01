@@ -1,11 +1,11 @@
 ---
 titulo: "Romantic things to do in Seville for couples, with prices (2026)"
-descripcion: "Romantic things to do in Seville: private sunset rooftop tour (€384 for two), horse-drawn carriage ride (€298), flamenco from €24 and a cooking class."
+descripcion: "Romantic things to do in Seville: private sunset rooftop tour (€344 for two), horse-drawn carriage ride (€298), flamenco from €24 and a cooking class."
 metaTitle: "Romantic things to do in Seville, with prices"
 categoria: "sevilla"
 slug: "romantic-things-to-do-in-seville"
 fecha: "2026-06-12"
-fecha_actualizacion: "2026-10-27"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -26,10 +26,10 @@ slugs:
   it: cose-romantiche-da-fare-a-siviglia
   pt: o-que-fazer-em-sevilha-a-dois
 reservasArriba: true
-respuestaCorta: "The three most special things to do as a couple in Seville are the **private sunset rooftop tour**, ending at the Setas with a cocktail (€192 per person, €384 for two), the **private horse-drawn carriage ride with a guide** (€298 per carriage, 1 h 30 min) and an **intimate flamenco show** such as Casa de la Memoria (€24 per person). On a tighter budget, the Setas viewpoint on your own (€16) and a Guadalquivir cruise with a drink (€25) give you an equally lovely sunset for far less."
+respuestaCorta: "The three most special things to do as a couple in Seville are the **private sunset rooftop tour**, ending at the Setas with a cocktail (€172 per person, €344 for two), the **private horse-drawn carriage ride with a guide** (€298 per carriage, 1 h 30 min) and an **intimate flamenco show** such as Casa de la Memoria (€24 per person). On a tighter budget, the Setas viewpoint on your own (€16) and a Guadalquivir cruise with a drink (€25) give you an equally lovely sunset for far less."
 faq:
   - pregunta: "What is the most romantic thing to do in Seville?"
-    respuesta: "For most couples, watching the sunset from above: the private tour of two rooftops ends at the Setas viewpoint with a cocktail included (€192 per person). The classic alternative is the private horse-drawn carriage, €298 per carriage with a soft drink and a local wine at the end."
+    respuesta: "For most couples, watching the sunset from above: the private tour of two rooftops ends at the Setas viewpoint with a cocktail included (€172 per person). The classic alternative is the private horse-drawn carriage, €298 per carriage with a soft drink and a local wine at the end."
   - pregunta: "How much is a horse-drawn carriage ride in Seville?"
     respuesta: "Our private ride with a guide specialising in Andalusian history costs €298 per carriage (up to 4 people) and lasts 1 h 30 min, with a soft drink and a traditional wine at the end. It leaves from Calle Adriano in El Arenal, by the bullring. Carriages waiting in the street set their own prices and routes."
   - pregunta: "What time does the sunset rooftop tour start?"
@@ -54,7 +54,7 @@ Seville is one of the easiest cities in Spain for a couple's trip: the centre is
 
 | Activity | Duration | Price for two | Best for |
 | --- | --- | --- | --- |
-| [Sunset rooftops, private tour](/en/cities/sevilla/activities/seville-rooftops-sunset-private-tour-setas) | 2 h 30 min | €384 (€192 each) | A special occasion; cocktail at the Setas |
+| [Sunset rooftops, private tour](/en/cities/sevilla/activities/seville-rooftops-sunset-private-tour-setas) | 2 h 30 min | €344 (€172 each) | A special occasion; cocktail at the Setas |
 | [Private carriage ride with a guide](/en/cities/sevilla/activities/seville-private-horse-carriage-ride-guide) | 1 h 30 min | €298 per carriage | The classic, with proper commentary |
 | [Flamenco at Casa de la Memoria](/en/cities/sevilla/activities/seville-casa-de-la-memoria-flamenco-show-intimate) | 1 h | €48 | Close-up flamenco in a small room |
 | [Tablao El Arenal](/en/cities/sevilla/activities/seville-flamenco-show-tablao-el-arenal-historic) | 1 h | From €90 | A classic venue by the bullring |
@@ -69,7 +69,7 @@ Prices on each activity page as of 1 November 2026; they can change by date.
 
 This is the one we recommend for a special occasion. A guide just for you takes you up to **two rooftops** in the centre, the second being the **Setas viewpoint** (Metropol Parasol), just as the Giralda and the domes light up, and tells you legends that only make sense from up there. Setas entry and **a drink at the end** are included.
 
-- **Price:** €192 per person, minimum 2 (groups of 2 to 6).
+- **Price:** €172 per person, minimum 2 (groups of 2 to 6).
 - **Start time:** 5 pm in winter, 5.30 pm in autumn, 6.30 pm in spring and 8 pm in summer.
 - Meet at Calle Adriano 33, El Arenal. Free cancellation up to 24 hours before.
 

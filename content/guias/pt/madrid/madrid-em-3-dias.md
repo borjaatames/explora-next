@@ -5,7 +5,7 @@ respuestaCorta: 'Dedique o **dia 1 ao Prado** (15 €, às 10h00), ao Barrio de 
 categoria: "madrid"
 slug: "madrid-em-3-dias"
 fecha: "2026-05-17"
-fecha_actualizacion: "2026-11-01"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -66,7 +66,7 @@ Depois de anos a receber amigos que vêm a Madrid pela primeira vez, este é o r
 
 O dia que torna diferente este roteiro: a menos de uma hora, dois monumentos que explicam Espanha melhor do que qualquer livro.
 
-**O Escorial.** Palácio, mosteiro, basílica, biblioteca e panteão de Filipe II num só edifício, Património da Humanidade. Bilhete 14 € (7 € reduzido), das 10h00 às 18h00 no inverno e até às 19h00 de abril a setembro; **fecha às segundas**; grátis para cidadãos da UE e ibero-americanos às quartas e domingos a partir das 15h00, com fila. Cercanías C-3 a partir de Atocha ou Chamartín (1 hora; 8,50 € ida e volta) e 15-20 minutos a pé a subir a partir da estação, ou autocarro 661/664 a partir de Moncloa (50 minutos), que para junto ao mosteiro. 2-3 horas, e leve um agasalho: lá dentro faz frio mesmo no verão.
+**O Escorial.** Palácio, mosteiro, basílica, biblioteca e panteão de Filipe II num só edifício, Património da Humanidade. Bilhete 15 € (8 € reduzido), das 10h00 às 18h00 no inverno e até às 19h00 de abril a setembro; **fecha às segundas**; grátis para cidadãos da UE e ibero-americanos às quartas e domingos a partir das 15h00, com fila. Cercanías C-3 a partir de Atocha ou Chamartín (1 hora; 8,50 € ida e volta) e 15-20 minutos a pé a subir a partir da estação, ou autocarro 661/664 a partir de Moncloa (50 minutos), que para junto ao mosteiro. 2-3 horas, e leve um agasalho: lá dentro faz frio mesmo no verão.
 
 **Valle de Cuelgamuros**, a 9 km. Até 2022, Valle de los Caídos: construído entre 1940 e 1958 por ordem de Franco com trabalho forçado de presos republicanos, hoje lugar de memória democrática com os restos de mais de 33.000 pessoas de ambos os lados; Franco foi exumado em 2019. A basílica escavada na rocha mede 262 metros e a cruz, 150. Impressionante como obra e incómodo como história, e por isso necessário. Bilhete 9 € (4 € reduzido), fecha às segundas, grátis para a UE às quartas e domingos à tarde. De carro, 15 minutos a partir do mosteiro; sem carro, autocarro local a partir de San Lorenzo ou uma excursão que combina os dois. Quem preferir saltá-lo regressa a Madrid com a tarde livre.
 

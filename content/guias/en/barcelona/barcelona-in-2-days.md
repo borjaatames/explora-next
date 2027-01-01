@@ -4,7 +4,7 @@ descripcion: "Barcelona in 2 days: Gaudí on day 1 (Sagrada Família €26, Pass
 categoria: "barcelona"
 slug: "barcelona-in-2-days"
 fecha: "2026-04-12"
-fecha_actualizacion: "2026-10-02"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-11-01"
 autor: Borja
 publicada: true
@@ -36,7 +36,7 @@ faq:
   - pregunta: "Casa Batlló or La Pedrera if I only have time for one?"
     respuesta: "Casa Batlló for the interior and Gaudí's fantasy; La Pedrera for the rooftop chimneys and views. Both start at €29 and are 500 metres apart. Doing both in two days is too much."
   - pregunta: "How do I get around Barcelona in 2 days?"
-    respuesta: "On foot in the centre and by metro for the longer hops. The 10-journey T-casual costs €13 in 2026 and is personal, so each traveller needs their own; a single ticket is €2.90. With 5 or 6 journeys a day it pays off."
+    respuesta: "On foot in the centre and by metro for the longer hops. The 10-journey T-casual costs €13.60 in 2027 and is personal, so each traveller needs their own; a single ticket is €3. With 5 or 6 journeys a day it pays off."
   - pregunta: "What to do in Barcelona if it rains?"
     respuesta: "The Sagrada Família, Casa Batlló, La Pedrera, the Picasso Museum and the MNAC are all indoors. Save Park Güell and the Bunkers del Carmel for a dry day."
 actividades:
@@ -120,7 +120,7 @@ For three or four people, the private visit with an official guide and tickets i
 | --- | --- |
 | Sagrada Família and Park Güell | €44 |
 | Casa Batlló or La Pedrera | from €29 |
-| Transport (10-journey T-casual) | €13 |
+| Transport (10-journey T-casual) | €13.60 |
 | Cable car or flamenco | €19-30 |
 | Meals | €80-120 |
 | **Total excluding accommodation** | **about €185-235** |
@@ -135,7 +135,7 @@ Barcelona is the priciest city on routes like this: in the first half of 2026 th
 
 ## Where to stay
 
-The **Eixample** (near Passeig de Gràcia) is the most practical base for this plan; the **Born** and the **Gothic Quarter** have more atmosphere but more noise; **Gràcia** is more local and quieter. From Sants station, metro L3 or L5 (€2.90 single).
+The **Eixample** (near Passeig de Gràcia) is the most practical base for this plan; the **Born** and the **Gothic Quarter** have more atmosphere but more noise; **Gràcia** is more local and quieter. From Sants station, metro L3 or L5 (€3 single).
 
 ## Common mistakes
 

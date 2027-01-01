@@ -4,7 +4,7 @@ descripcion: "3 Tage in Barcelona, ohne sich in den Menschenmassen zu verlieren:
 categoria: "barcelona"
 slug: "barcelona-in-3-tagen"
 fecha: "2026-06-29"
-fecha_actualizacion: "2026-11-13"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -54,7 +54,7 @@ Zwei Tage in Barcelona sind machbar, aber die Entscheidung ist brutal: Entweder 
 
 Drei Tage sind das erste Format, in dem alles Wichtige Platz hat, mit Spielraum, um zum Essen anzuhalten, eine halbe Stunde die Orientierung zu verlieren und wieder loszulaufen. Und vor allem: mit Platz für das, was fast niemand einplant — **einen Sonnenuntergang auf dem Montjuïc** oder am Bunker del Carmel, einer der Momente, die die Reise rechtfertigen. Wer nur einen einzigen Tag hat, sollte den eigenen Guide für [Barcelona in einem Tag](/de/guides/barcelona/barcelona-in-einem-tag) lesen.
 
-> **Hinweis:** **2026 ist das Gaudí-Jahr**, das Zentenarium seines Todes. Der Turm Jesu der Sagrada Familia (172,5 m) wurde am 10. Juni 2026 eingeweiht und macht sie zur höchsten Kirche der Welt. Es herrscht mehr Andrang als sonst, und die Tickets sind früher ausverkauft als in den Vorjahren.
+> **Hinweis:** **2026 war das Gaudí-Jahr**, das Zentenarium seines Todes. Der Turm Jesu der Sagrada Familia (172,5 m) wurde am 10. Juni 2026 eingeweiht und macht sie zur höchsten Kirche der Welt. Es herrscht mehr Andrang als sonst, und die Tickets sind früher ausverkauft als in den Vorjahren.
 
 ## Wann man reisen sollte
 

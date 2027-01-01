@@ -4,7 +4,7 @@ descripcion: "Guía de Mallorca: Catedral de Palma, Serra de Tramuntana, Valldem
 categoria: "mallorca"
 slug: "que-ver-en-mallorca"
 fecha: "2026-09-18"
-fecha_actualizacion: "2026-10-20"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -83,7 +83,7 @@ La ciudad amurallada de **Alcúdia** con la romana Pollentia, las playas familia
 | Lugar | Precio | Horario |
 | --- | --- | --- |
 | Catedral de Palma | 10 €, gratis menores de 10; terrazas 20 € más con guía y reserva | L-S 10:00-17:15 (18:15 verano); domingos cerrada a turistas. El 2 de febrero y el 11 de noviembre, «el ocho» del rosetón al amanecer (abren a las 8:00) |
-| Almudaina | 7 €, gratis UE miércoles y jueves tarde | Cierra lunes |
+| Almudaina | 10 €, gratis UE miércoles y domingo por la tarde | Cierra lunes |
 | Castell de Bellver | 4 €, gratis domingos; bus 4 o 20 min a pie | Cierra lunes |
 | Tren de Sóller | 30 € ida y vuelta; tranvía al puerto aparte, 9 € trayecto | Salidas 10:10, 10:50, 12:15, 13:30, 15:10 |
 | Cuevas del Drach | 18,50 € online (11,50 € de 3 a 12 años); **reserva online, se agota** | Pases a las 10, 11, 12, 14, 15, 16 y 17 h de abril a octubre; cuatro en invierno |

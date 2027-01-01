@@ -4,7 +4,7 @@ descripcion: 'Toledo o Segovia desde Madrid: tren y autobús con tiempos y preci
 categoria: madrid
 slug: toledo-o-segovia-desde-madrid
 fecha: "2026-09-06"
-fecha_actualizacion: "2026-10-01"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -122,11 +122,11 @@ Se puede con una excursión organizada como [Segovia y Toledo en un día con el 
 | Toledo | Avant desde Atocha (33 min) o autobús Alsa desde Plaza Elíptica (50 min el directo) | Un día entero | Tren 22-26 € ida y vuelta; Catedral 12 € | Historia, Greco y las tres culturas |
 | Segovia | Avant o AVE desde Chamartín (unos 25-30 min) y bus urbano; o autobús Avanza desde Moncloa (1 h 15) | Medio día largo | Tren desde unos 7-14 € por trayecto según la antelación; bus unos 5 €; Alcázar 7 € | Acueducto, Alcázar y cochinillo, sin cuestas duras |
 | Ávila | Media Distancia desde Príncipe Pío o Chamartín (1 h 20-1 h 40) o autobús Jiménez Dorado (1 h 30) | Un día | 10-13 € por trayecto; muralla 8 € | La muralla medieval entera |
-| El Escorial | Cercanías C-3 desde Atocha o Chamartín (1 h) o autobús 661/664 desde Moncloa (50 min) | Medio día | Tren 8,50 € ida y vuelta; Monasterio 14 € | Felipe II y el monasterio; cierra los lunes |
+| El Escorial | Cercanías C-3 desde Atocha o Chamartín (1 h) o autobús 661/664 desde Moncloa (50 min) | Medio día | Tren 8,50 € ida y vuelta; Monasterio 15 € | Felipe II y el monasterio; cierra los lunes |
 | Aranjuez | Cercanías C-3 desde Atocha o Chamartín (unos 35-45 min) | Medio día | Tren desde 5 €; Palacio Real 9 € | Palacio y jardines, mejor en primavera |
 | Cuenca | AVE, Avant o Avlo desde Atocha (unos 55-65 min) | Un día entero | Desde unos 7 € en Avlo; lo normal, 30-40 € por trayecto | Las Casas Colgadas y la hoz del Huécar |
 
-*Datos comprobados en noviembre de 2026: entradas de El Escorial y Aranjuez según las tarifas de Patrimonio Nacional (BOE del 15 de octubre de 2025); tren y autobús según Renfe, los operadores y Omio, con precios que cambian con la antelación.*
+*Datos comprobados en noviembre de 2026: entradas de El Escorial y Aranjuez según las tarifas de Patrimonio Nacional (BOE del 24 de diciembre de 2026, comprobadas en enero de 2027); tren y autobús según Renfe, los operadores y Omio, con precios que cambian con la antelación.*
 
 ## En una frase
 

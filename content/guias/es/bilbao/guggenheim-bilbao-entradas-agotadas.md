@@ -4,11 +4,11 @@ descripcion: 'Si tu hora del Guggenheim sale llena o la cola de la taquilla no a
 categoria: bilbao
 slug: guggenheim-bilbao-entradas-agotadas
 fecha: "2026-07-08"
-fecha_actualizacion: "2026-10-23"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
-datosComprobados: "2026-10-27"
+datosComprobados: "2027-01-01"
 imagen_portada: /images/guias/guggenheim-bilbao-entradas-agotadas.jpg
 imagen_alt: Edificio del Museo Guggenheim Bilbao junto a la ría del Nervión, con sus curvas de titanio
 tiempo_lectura: 4
@@ -26,10 +26,10 @@ slugs:
   it: guggenheim-bilbao-biglietti-esauriti
   pt: guggenheim-bilbao-bilhetes-esgotados
 reservasArriba: true
-respuestaCorta: 'El Guggenheim rara vez se agota del todo: lo normal es que se llene **la hora que querías** o que haya cola en taquilla los fines de semana y los días de lluvia. Prueba otra hora en la web oficial `guggenheim-bilbao.eus` (**12 €**, audioguía incluida) o ve a primera hora. Si no quieres arriesgarte, una **visita guiada con entrada** (desde 49 €) te asegura el acceso.'
+respuestaCorta: 'El Guggenheim rara vez se agota del todo: lo normal es que se llene **la hora que querías** o que haya cola en taquilla los fines de semana y los días de lluvia. Prueba otra hora en la web oficial `guggenheim-bilbao.eus` (**15 €**, audioguía incluida) o ve a primera hora. Si no quieres arriesgarte, una **visita guiada con entrada** (desde 49 €) te asegura el acceso.'
 webOficial:
   url: https://www.guggenheim-bilbao.eus/
-  precio: "Entrada general, 12 €"
+  precio: "Entrada general, 15 €"
 actividades:
   - guggenheim-bilbao-visita-guiada-entrada
   - guggenheim-bilbao-vip-grupo-reducido
@@ -38,7 +38,7 @@ faq:
 - pregunta: ¿Se pueden comprar entradas del Guggenheim en la taquilla el mismo día?
   respuesta: 'Sí, mientras quede aforo. Las taquillas cierran media hora antes del cierre del museo, es decir, a las 18:30 en horario normal. En fines de semana, Semana Santa, verano y días de lluvia es mejor llevar la entrada comprada en la web oficial.'
 - pregunta: ¿Qué día cierra el Guggenheim Bilbao?
-  respuesta: 'Cierra los lunes, salvo algunos lunes señalados: en 2026 abrió los lunes de Semana Santa, los de verano entre el 15 de junio y el 7 de septiembre y el 12 de octubre, y aún abrirá el 7 y el 28 de diciembre. Cierra todo el día el 25 de diciembre y el 1 de enero.'
+  respuesta: 'Cierra los lunes, salvo algunos lunes señalados: en 2027 abre el 4 de enero, el 22 y el 29 de marzo, los de verano (del 21 de junio al 13 de septiembre), el 11 de octubre, el 1 de noviembre y el 6 y el 27 de diciembre. Cierra todo el día el 25 de diciembre y el 1 de enero.'
 - pregunta: ¿Se puede cambiar o devolver la entrada del Guggenheim?
   respuesta: 'El museo indica que no devuelve el importe de las entradas ya emitidas. Si no tienes clara la fecha, espera a tenerla cerrada antes de comprar, o elige una visita guiada de un operador cuya ficha permita cancelar.'
 - pregunta: ¿Se pueden ver obras del Guggenheim sin entrada?
@@ -61,12 +61,12 @@ El Guggenheim Bilbao casi nunca se queda sin plazas para todo el día. Lo que s�
 
 ## 1. Vuelve a mirar la web oficial
 
-La venta oficial está en `guggenheim-bilbao.eus`. El museo recomienda comprar solo ahí para evitar el fraude con las entradas. El día que lo comprobamos, la entrada general costaba **12 €** y la reducida, **6 €** (estudiantes de 18 a 26 años, mayores de 65 y pensionistas, con documento en taquilla). Los **menores de 18 años entran gratis**, y **todas las entradas incluyen audioguía**. La tarifa puede variar según las exposiciones, así que mira el precio del día que elijas.
+La venta oficial está en `guggenheim-bilbao.eus`. El museo recomienda comprar solo ahí para evitar el fraude con las entradas. El día que lo comprobamos, la entrada general costaba **15 €** y la reducida, **7,50 €** (estudiantes de 18 a 26 años, mayores de 65 y pensionistas, con documento en taquilla). Los **menores de 18 años entran gratis**, y **todas las entradas incluyen audioguía**. La tarifa puede variar según las exposiciones, así que mira el precio del día que elijas.
 
 - **Prueba otras horas del mismo día.** Si la tuya está llena, a primera hora o a última de la tarde suele haber más hueco que entre las 11:00 y las 14:00.
-- **Ten en cuenta el horario:** de martes a domingo, de **10:00 a 19:00**. En Semana Santa y en verano (del 15 de junio al 13 de septiembre en 2026) cierra a las **20:00**, y el 24 y el 31 de diciembre, a las **17:00**.
-- **Comprueba que abre ese día.** Cierra los **lunes**, salvo los señalados: en lo que queda de 2026, el **7 y el 28 de diciembre**. También cierra el **25 de diciembre y el 1 de enero**.
-- **Si quieres combinarlo con el Bellas Artes,** hay una entrada conjunta de **16 €** para adultos.
+- **Ten en cuenta el horario:** de martes a domingo, de **10:00 a 19:00**. En Semana Santa y en verano (del 15 de junio al 13 de septiembre en 2027) cierra a las **20:00**, y el 24 y el 31 de diciembre, a las **17:00**.
+- **Comprueba que abre ese día.** Cierra los **lunes**, salvo los señalados: en 2027, **el 4 de enero, el 22 y el 29 de marzo, del 21 de junio al 13 de septiembre, el 11 de octubre, el 1 de noviembre y el 6 y el 27 de diciembre**. También cierra el **25 de diciembre y el 1 de enero**.
+- **Si quieres combinarlo con el Bellas Artes,** hay una entrada conjunta de **20 €** para adultos.
 
 Compra cuando tengas la fecha cerrada: el museo indica que **no devuelve las entradas ya emitidas**.
 

@@ -1,11 +1,11 @@
 ---
 titulo: 'Alhambra Tickets: Preise, Tickettypen und so besichtigst du sie richtig'
-descripcion: 'Alhambra Tickets 2026: offizieller Preis 22,27 €, Verkauf bis zu einem Jahr im Voraus, Uhrzeit für die Nasridenpaläste und was tun, wenn alles ausgebucht ist.'
-metaTitle: 'Alhambra Tickets 2026: Preise und Tickettypen'
+descripcion: 'Alhambra Tickets 2027: offizieller Preis 22,27 €, Verkauf bis zu einem Jahr im Voraus, Uhrzeit für die Nasridenpaläste und was tun, wenn alles ausgebucht ist.'
+metaTitle: 'Alhambra Tickets 2027: Preise und Tickettypen'
 categoria: "granada"
 slug: "alhambra-besichtigen"
 fecha: "2026-08-24"
-fecha_actualizacion: "2026-10-14"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-11-18"
 autor: Borja
 publicada: true
@@ -68,7 +68,7 @@ Zum besseren Verständnis: **die Nasridenpaläste sind der Schmuck**, die Alcaza
 
 ## Welches Ticket solltest du wählen?
 
-Das sind die Preise des Patronato de la Alhambra gemäß der Verordnung vom 17. Juli 2025, die das ganze Jahr 2026 gilt. Sie beinhalten die Online-Servicegebühr (1,27 € auf den Grundpreis von 21 €). Es gibt sechs unterschiedliche Tickettypen — mehr, als die meisten denken —, und das ist Teil des Problems: Kaufst du das falsche, kommst du an der Alhambra an und kannst nicht in die Nasridenpaläste.
+Das sind die Preise des Patronato de la Alhambra gemäß der Verordnung vom 17. Juli 2025, die auch 2027 gilt. Sie beinhalten die Online-Servicegebühr (1,27 € auf den Grundpreis von 21 €). Es gibt sechs unterschiedliche Tickettypen — mehr, als die meisten denken —, und das ist Teil des Problems: Kaufst du das falsche, kommst du an der Alhambra an und kannst nicht in die Nasridenpaläste.
 
 | Ticket | Preis | Was enthalten ist |
 | --- | --- | --- |

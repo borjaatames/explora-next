@@ -1,15 +1,15 @@
 ---
 titulo: 'Bilhetes El Escorial: preço, grátis às quartas e domingos, e o que fazer se esgotarem'
-descripcion: 'Bilhetes para o Mosteiro do Escorial: 14 € o geral e 22 € com visita guiada. Grátis às quartas e domingos à tarde para a UE, e o que fazer se esgotarem.'
+descripcion: 'Bilhetes para o Mosteiro do Escorial: 15 € o geral e 23 € com visita guiada. Grátis às quartas e domingos à tarde para a UE, e o que fazer se esgotarem.'
 metaTitle: 'Bilhetes El Escorial: preço e grátis'
 categoria: madrid
 slug: escorial-bilhetes-esgotados
 fecha: "2026-07-14"
-fecha_actualizacion: "2026-10-04"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
-datosComprobados: '2026-11-06'
+datosComprobados: '2027-01-01'
 imagen_portada: /images/guias/el-escorial-entradas-agotadas.jpg
 imagen_alt: Fachada principal do Real Mosteiro de San Lorenzo de El Escorial
 tiempo_lectura: 4
@@ -28,17 +28,17 @@ slugs:
   it: escorial-biglietti-esauriti
   pt: escorial-bilhetes-esgotados
 reservasArriba: true
-respuestaCorta: 'O bilhete geral para o Mosteiro custa **14 €** (mais 0,77 € de taxa de gestão online) em `tickets.patrimonionacional.es`, e a **visita guiada oficial 22 €**. **Fecha às segundas.** Se o seu horário aparecer esgotado, experimente outra hora ou a **bilheteira**. Os cidadãos da UE e da Ibero-América entram **grátis às quartas e domingos à tarde**, só na bilheteira. E uma **excursão desde Madrid com o bilhete incluído** resolve-lhe tudo desde 62 €.'
+respuestaCorta: 'O bilhete geral para o Mosteiro custa **15 €** (mais 0,77 € de taxa de gestão online) em `tickets.patrimonionacional.es`, e a **visita guiada oficial 23 €**. **Fecha às segundas.** Se o seu horário aparecer esgotado, experimente outra hora ou a **bilheteira**. Os cidadãos da UE e da Ibero-América entram **grátis às quartas e domingos à tarde**, só na bilheteira. E uma **excursão desde Madrid com o bilhete incluído** resolve-lhe tudo desde 62 €.'
 webOficial:
   url: https://tickets.patrimonionacional.es/
-  precio: "Entrada geral 14 €"
+  precio: "Entrada geral 15 €"
 actividades:
   - escorial-valle-cuelgamuros-excursion-grupo
   - el-escorial-monasterio-entrada
   - tour-privado-escorial-monasterio-real
 faq:
 - pregunta: Quanto custa o bilhete para El Escorial?
-  respuesta: 'O geral custa 14 € e o reduzido 7 € (dos 5 aos 16 anos, maiores de 65 e estudantes até aos 25). Online acrescem 0,77 € de taxa de gestão por bilhete. A visita guiada oficial custa 22 € (15 € reduzido). Os menores de 5 anos entram grátis.'
+  respuesta: 'O geral custa 15 € e o reduzido 8 € (maiores de 65 e estudantes até aos 25). Online acrescem 0,77 € de taxa de gestão por bilhete. A visita guiada oficial custa 23 € (16 € reduzido). Os menores de 18 anos entram grátis.'
 - pregunta: Quando é que El Escorial é grátis?
   respuesta: 'Para cidadãos e residentes da UE e da Ibero-América, às quartas e domingos das 15h00 às 18h00 (outubro a março) e das 15h00 às 19h00 (abril a setembro), sem guia e só na bilheteira, com documento. A 18 de maio e a 12 de outubro é grátis para todos.'
 - pregunta: Em que dia fecha El Escorial?
@@ -68,10 +68,10 @@ O Mosteiro do Escorial vende os bilhetes no site oficial do Patrimonio Nacional,
 
 O site oficial é `tickets.patrimonionacional.es`. Preços em vigor desde 16 de outubro de 2025:
 
-- **Geral:** 14 € (mais 0,77 € de taxa de gestão online).
-- **Reduzido:** 7 €, dos 5 aos 16 anos, maiores de 65 e estudantes até aos 25 anos com cartão.
-- **Grátis:** menores de 5 anos, famílias numerosas, pessoas com deficiência a partir de 33 % (e o seu acompanhante), desempregados, professores e guias oficiais. Estes bilhetes gratuitos só se tiram na bilheteira.
-- **Visita guiada oficial:** 22 € (15 € reduzido), cerca de 2 horas. Em espanhol, de terça a domingo às 10h30, 11h00, 11h30, 12h00, 12h30 e 13h30. Em inglês, de terça a domingo às 10h45.
+- **Geral:** 15 € (mais 0,77 € de taxa de gestão online).
+- **Reduzido:** 8 €, maiores de 65 e estudantes até aos 25 anos com cartão.
+- **Grátis:** menores de 18 anos, famílias numerosas, pessoas com deficiência a partir de 33 % (e o seu acompanhante), desempregados, professores e guias oficiais. Estes bilhetes gratuitos só se tiram na bilheteira.
+- **Visita guiada oficial:** 23 € (16 € reduzido), cerca de 2 horas. Em espanhol, de terça a domingo às 10h30, 11h00, 11h30, 12h00, 12h30 e 13h30. Em inglês, de terça a domingo às 10h45.
 
 **Horário:** de terça a domingo, das 10h00 às 18h00 de outubro a março e das 10h00 às 19h00 de abril a setembro. **Às segundas está fechado.** A bilheteira e o acesso fecham 1 hora e 15 minutos antes (às 16h45 no inverno, às 17h45 no verão).
 
@@ -102,7 +102,7 @@ Se não quiser depender da bilheteira, uma excursão desde Madrid inclui transpo
 ## Erros a evitar
 
 1. **Ir a uma segunda-feira.** Fecha todas as segundas do ano.
-2. **Confiar em preços antigos.** Alguns sites ainda indicam 12 €; desde outubro de 2025 são 14 €.
+2. **Confiar em preços antigos.** Alguns sites ainda indicam 12 ou 14 €; desde 1 de janeiro de 2027 são 15 €.
 3. **Comprar em sites que não são o oficial.** As gratuidades nunca se vendem online: se um site lhe «vende» um bilhete grátis, não é o oficial.
 4. **Chegar à entrada gratuita à última hora.** O acesso fecha 1 h 15 min antes do encerramento.
 

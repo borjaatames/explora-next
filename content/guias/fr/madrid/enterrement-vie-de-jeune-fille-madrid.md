@@ -1,11 +1,11 @@
 ---
 titulo: "Enterrement de vie de jeune fille ou de garçon à Madrid : activités, prix et règles (2026)"
-descripcion: "EVJF ou EVG à Madrid : tuk-tuk fête privé à 150 €, atelier paella avec sangria à 64 €, pub crawl à 19 € et flamenco à partir de 31 €. Prix et règles."
+descripcion: "EVJF ou EVG à Madrid : tuk-tuk fête privé à 150 €, atelier paella avec sangria à 59 €, pub crawl à 17 € et flamenco à partir de 31 €. Prix et règles."
 metaTitle: "EVJF ou EVG à Madrid : activités et prix"
 categoria: "madrid"
 slug: "enterrement-vie-de-jeune-fille-madrid"
 fecha: "2026-10-08"
-fecha_actualizacion: "2026-11-09"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -26,10 +26,10 @@ slugs:
   it: addio-al-nubilato-madrid
   pt: despedida-de-solteira-madrid
 reservasArriba: true
-respuestaCorta: 'Les trois activités qui marchent le mieux pour un EVJF ou un EVG à Madrid sont le **tuk-tuk fête privé avec votre musique** (150 € par tuk-tuk, 1 h 30 min), l''**atelier paella et sangria** près de Sol (64 € par personne, 3 heures) et, pour la nuit, un **pub crawl** dans trois bars et une discothèque avec un shot à chaque arrêt (19 € par personne, 5 heures). Si vous êtes plus de 8, réservez deux ou trois semaines à l''avance et vérifiez le code vestimentaire : on n''entre pas en tenue de sport dans la tournée nocturne.'
+respuestaCorta: 'Les trois activités qui marchent le mieux pour un EVJF ou un EVG à Madrid sont le **tuk-tuk fête privé avec votre musique** (150 € par tuk-tuk, 1 h 30 min), l''**atelier paella et sangria** près de Sol (59 € par personne, 3 heures) et, pour la nuit, un **pub crawl** dans trois bars et une discothèque avec un shot à chaque arrêt (17 € par personne, 5 heures). Si vous êtes plus de 8, réservez deux ou trois semaines à l''avance et vérifiez le code vestimentaire : on n''entre pas en tenue de sport dans la tournée nocturne.'
 faq:
   - pregunta: "Combien coûte un EVJF ou un EVG à Madrid ?"
-    respuesta: "Avec nos fiches, une journée complète revient à environ 83 € par personne : atelier paella et sangria (64 €, déjeuner ou dîner inclus) et pub crawl le soir (19 €, avec quatre shots et les entrées). Si vous ajoutez le tuk-tuk fête, comptez 150 € par véhicule à partager entre ceux qui y montent."
+    respuesta: "Avec nos fiches, une journée complète revient à environ 76 € par personne : atelier paella et sangria (59 €, déjeuner ou dîner inclus) et pub crawl le soir (17 €, avec quatre shots et les entrées). Si vous ajoutez le tuk-tuk fête, comptez 150 € par véhicule à partager entre ceux qui y montent."
   - pregunta: "Que faire pour un EVJF ou un EVG à Madrid sans alcool ?"
     respuesta: "Le tuk-tuk fête (on ne boit pas à bord), un spectacle de flamenco, l'atelier paella avec des sodas au lieu de la sangria et le pique-nique privé, accompagné de vins effervescents à 0,0 %. Ces formules fonctionnent aussi pour les groupes mixtes ou en famille."
   - pregunta: "Peut-on venir déguisé aux activités ?"
@@ -55,8 +55,8 @@ Un enterrement de vie de jeune fille ou de garçon à Madrid se règle bien en t
 | Activité | Durée | Prix | Pour quel groupe |
 | --- | --- | --- | --- |
 | [Tuk-tuk fête privé en musique](/en/cities/madrid/activities/madrid-private-party-tuk-tuk-tour-music) | 1 h 30 min | 150 € par tuk-tuk | Pour lancer l'après-midi, groupes qui veulent quelque chose rien qu'à eux |
-| [Atelier paella et sangria](/en/cities/madrid/activities/madrid-paella-sangria-workshop-city-center) | 3 h | 64 € par personne | Tous les groupes, y compris mixtes ou en famille |
-| [Pub crawl : 3 bars et une discothèque](/fr/cities/madrid/activities/madrid-tournee-des-bars-boite-de-nuit-shots) | 5 h | 19 € par personne | Majeurs qui veulent sortir |
+| [Atelier paella et sangria](/en/cities/madrid/activities/madrid-paella-sangria-workshop-city-center) | 3 h | 59 € par personne | Tous les groupes, y compris mixtes ou en famille |
+| [Pub crawl : 3 bars et une discothèque](/fr/cities/madrid/activities/madrid-tournee-des-bars-boite-de-nuit-shots) | 5 h | 17 € par personne | Majeurs qui veulent sortir |
 | [Flamenco à Torres Bermejas](/en/cities/madrid/activities/flamenco-torres-bermejas-dining-options) | 1 h | À partir de 31 € par personne | Dîner-spectacle près de la Gran Vía |
 | [Flamenco à Las Carboneras](/en/cities/madrid/activities/flamenco-tablao-las-carboneras) | 1 h | 45 € par personne, boisson incluse | Groupes qui préfèrent un petit tablao |
 | [Bière artisanale et tapas à Malasaña](/en/cities/madrid/activities/craft-beer-tapas-tour-malasana-madrid) | 3 h | 85,50 € par personne | Amateurs de bière ; en anglais, jusqu'à 15 par réservation |

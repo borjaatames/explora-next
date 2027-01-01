@@ -1,11 +1,11 @@
 ---
 titulo: "Ronda ab Málaga: wie du mit Auto, Bus, Tour oder privat hinkommst"
 descripcion: "Wie du von Málaga nach Ronda an einem Tag kommst: Auto, Bus, Zug, Gruppenausflug oder privat. Zeiten, Preise, was in Ronda sehen und wie mit Setenil kombinieren."
-respuestaCorta: 'Ronda liegt **etwa 100 km von Málaga, 1 Std. 45 mit dem Auto**. Mit dem **Bus** sind es rund 2 Stunden, einen Direktzug gibt es nicht. Am einfachsten ohne Auto ist ein **Gruppenausflug** (ab 34 €, mit Setenil de las Bodegas); **privat** ab 580 € für 2 Personen oder 720 € für 4. Ein Tag reicht für die Schlucht (El Tajo), die Puente Nuevo und die Altstadt.'
+respuestaCorta: 'Ronda liegt **etwa 100 km von Málaga, 1 Std. 45 mit dem Auto**. Mit dem **Bus** sind es rund 2 Stunden, einen Direktzug gibt es nicht. Am einfachsten ohne Auto ist ein **Gruppenausflug** (ab 35 €, mit Setenil de las Bodegas); **privat** ab 580 € für 2 Personen oder 720 € für 4. Ein Tag reicht für die Schlucht (El Tajo), die Puente Nuevo und die Altstadt.'
 categoria: "malaga"
 slug: "ronda-ab-malaga"
 fecha: "2026-09-14"
-fecha_actualizacion: "2026-09-29"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -35,7 +35,7 @@ faq:
   - pregunta: "Lohnt sich Ronda als Tagesausflug ab Málaga?"
     respuesta: "Ja. Die Schlucht El Tajo und die Puente Nuevo sieht man in einem halben Tag, und mit dem Rest kannst du die Altstadt erkunden oder Setenil de las Bodegas dazunehmen."
   - pregunta: "Welchen Ausflug wählen, Gruppe oder privat?"
-    respuesta: "Für 1 oder 2 Personen den Gruppenausflug (ab 34 €). Für 4 oder mehr kommt der private auf etwa 180 € pro Person mit Abholung an der Unterkunft und freiem Zeitplan."
+    respuesta: "Für 1 oder 2 Personen den Gruppenausflug (ab 35 €). Für 4 oder mehr kommt der private auf etwa 180 € pro Person mit Abholung an der Unterkunft und freiem Zeitplan."
   - pregunta: "Kann man mit Kindern nach Ronda?"
     respuesta: "Ja, aber die Aussichtspunkte über der Schlucht sind sehr hoch und die Gassen der Altstadt steil: besser mit Tragerucksack als mit Kinderwagen."
 ---
@@ -48,7 +48,7 @@ faq:
 | --- | --- | --- | --- |
 | Eigenes oder Mietauto | 1 Std. 45 | Benzin und Parken | Wer Freiheit will und durch die Sierra fahren mag |
 | Bus | rund 2 Std. | Linienfahrschein | Reisende ohne Auto und ohne Eile |
-| [Gruppenausflug](/en/cities/malaga/activities/ronda-setenil-day-trip-from-malaga) (nur auf Spanisch und Englisch) | 9 Std. gesamt | ab 34 € pro Person | Alleinreisende und Paare; inklusive Setenil |
+| [Gruppenausflug](/en/cities/malaga/activities/ronda-setenil-day-trip-from-malaga) (nur auf Spanisch und Englisch) | 9 Std. gesamt | ab 35 € pro Person | Alleinreisende und Paare; inklusive Setenil |
 | [Private Tour](/en/cities/malaga/activities/ronda-private-day-trip-from-malaga) (nur auf Spanisch und Englisch) | 8 Std. gesamt | 580 € (2) · 720 € (4) | Familien und Gruppen, die ihr Tempo wollen |
 
 Mit dem Zug gibt es keine Direktverbindung: man muss umsteigen und es dauert länger als der Bus.

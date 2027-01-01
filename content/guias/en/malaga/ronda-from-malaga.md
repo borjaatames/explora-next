@@ -1,11 +1,11 @@
 ---
 titulo: "Ronda from Málaga: by car, bus, group tour or private trip"
 descripcion: "How to get from Málaga to Ronda for a day: car, bus, train, group or private tour. Times, prices, what to see in Ronda and how to combine it with Setenil."
-respuestaCorta: 'Ronda is **about 100 km from Málaga, 1 h 45 by car**. By **bus** it takes about 2 hours and there''s no direct train. The simplest way without a car is a **group tour** (from €34, with Setenil de las Bodegas); **privately**, from €580 for 2 people or €720 for 4. One day is enough for the gorge, the Puente Nuevo and the old town.'
+respuestaCorta: 'Ronda is **about 100 km from Málaga, 1 h 45 by car**. By **bus** it takes about 2 hours and there''s no direct train. The simplest way without a car is a **group tour** (from €35, with Setenil de las Bodegas); **privately**, from €580 for 2 people or €720 for 4. One day is enough for the gorge, the Puente Nuevo and the old town.'
 categoria: "malaga"
 slug: "ronda-from-malaga"
 fecha: "2026-09-14"
-fecha_actualizacion: "2026-09-29"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -35,7 +35,7 @@ faq:
   - pregunta: "Is Ronda worth a day trip from Málaga?"
     respuesta: "Yes. The gorge and the Puente Nuevo take half a day, and with the rest you can explore the old town or add Setenil de las Bodegas."
   - pregunta: "Group or private tour?"
-    respuesta: "For 1 or 2 people, the group tour (from €34). For 4 or more, the private trip works out at about €180 per person with pickup from your accommodation and your own timing."
+    respuesta: "For 1 or 2 people, the group tour (from €35). For 4 or more, the private trip works out at about €180 per person with pickup from your accommodation and your own timing."
   - pregunta: "Can I visit Ronda with children?"
     respuesta: "Yes, although the gorge viewpoints are very high and the old-town streets are steep: a baby carrier works better than a pushchair."
 ---
@@ -48,7 +48,7 @@ faq:
 | --- | --- | --- | --- |
 | Own or hire car | 1 h 45 | Fuel and parking | Anyone who wants freedom and a mountain drive |
 | Bus | about 2 h | Regular route ticket | Travellers without a car and in no hurry |
-| [Group tour](/en/cities/malaga/activities/ronda-setenil-day-trip-from-malaga) | 9 h in total | from €34 per person | Solo travellers and couples; includes Setenil |
+| [Group tour](/en/cities/malaga/activities/ronda-setenil-day-trip-from-malaga) | 9 h in total | from €35 per person | Solo travellers and couples; includes Setenil |
 | [Private trip](/en/cities/malaga/activities/ronda-private-day-trip-from-malaga) | 8 h in total | €580 (2) · €720 (4) | Families and groups who want their own pace |
 
 There's no direct train: you have to change, and it takes longer than the bus.

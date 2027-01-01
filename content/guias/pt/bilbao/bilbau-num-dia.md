@@ -5,7 +5,7 @@ respuestaCorta: 'Bilbau vê-se num dia a pé seguindo a ria: o **Guggenheim** lo
 categoria: "bilbao"
 slug: "bilbau-num-dia"
 fecha: "2026-05-22"
-fecha_actualizacion: "2026-10-14"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -77,7 +77,7 @@ O **aeroporto de Loiu** fica a 12 minutos de autocarro. De comboio, conte com ma
 
 | Local | Preço | Horário |
 | --- | --- | --- |
-| Guggenheim | 18 € com audioguia, grátis para menores de 18; online com horário (fila na bilheteira) | Ter-Dom 10h00-19h00 (20h00 no verão); **fecha à segunda**, exceto julho e agosto |
+| Guggenheim | 15 € com audioguia, grátis para menores de 18; online com horário (fila na bilheteira) | Ter-Dom 10h00-19h00 (20h00 no verão); **fecha à segunda**, exceto julho e agosto |
 | Funicular de Artxanda | Mais barato com Barik; a cada 15 min | 7h15-22h00 (23h00 no verão) |
 | Mercado de la Ribera | Grátis; gastroteca Qui-Sáb até às 23h00 e domingos | Seg-Sáb 8h00-14h30 |
 | Azkuna Zentroa | Grátis | |

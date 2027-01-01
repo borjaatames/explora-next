@@ -5,7 +5,7 @@ respuestaCorta: 'Dois dias chegam se **reservar a Alhambra com pelo menos três 
 categoria: "granada"
 slug: "granada-em-2-dias"
 fecha: "2026-06-14"
-fecha_actualizacion: "2026-10-31"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-10-27"
 autor: Borja
 publicada: true
@@ -105,7 +105,7 @@ Compre-o em `tickets.alhambra-patronato.es`: **22,27 €**, com hora fixa para o
 | 16h30-18h00 | Mosteiro da Cartuja |
 | 18h30-23h00 | Passeio e jantar |
 
-**Capilla Real:** os sepulcros dos Reis Católicos, de Joana a Louca e de Filipe o Belo, a coroa e o cetro de Isabel e tábuas de Memling e Botticelli. 7 €, 60 minutos. Ao lado, a **Catedral** renascentista, branca e luminosa: 7 € (10 € até 28 de novembro de 2026, pela exposição Kerygma), com bilhete combinado. Às terças há mais gente (os granadinos entram grátis).
+**Capilla Real:** os sepulcros dos Reis Católicos, de Joana a Louca e de Filipe o Belo, a coroa e o cetro de Isabel e tábuas de Memling e Botticelli. 7 €, 60 minutos. Ao lado, a **Catedral** renascentista, branca e luminosa: 7 €, com bilhete combinado. Às terças há mais gente (os granadinos entram grátis).
 
 **Alcaicería, Bib-Rambla, Madraza e Corral del Carbón.** A Alcaicería é souvenir puro; em Bib-Rambla, uma imperial sim, comer não. A **Madraza** (oratório nasrida) e o **Corral del Carbón** (único armazém nasrida de Espanha) são grátis, 15 minutos cada um.
 

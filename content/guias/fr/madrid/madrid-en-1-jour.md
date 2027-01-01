@@ -1,10 +1,10 @@
 ---
 titulo: "Madrid en 1 jour : itinéraire à pied du Prado au temple de Debod, heure par heure"
-descripcion: "Madrid en une journée à pied : le Prado à 10 h (15 €), le Barrio de las Letras, Sol, la Plaza Mayor, le Palais royal (18 €) et le coucher de soleil à Debod. Horaires, durées et budget."
+descripcion: "Madrid en une journée à pied : le Prado à 10 h (15 €), le Barrio de las Letras, Sol, la Plaza Mayor, le Palais royal (21 €) et le coucher de soleil à Debod. Horaires, durées et budget."
 categoria: "madrid"
 slug: "madrid-en-1-jour"
 fecha: "2026-05-26"
-fecha_actualizacion: "2026-10-18"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-11-01"
 autor: Borja
 publicada: true
@@ -27,7 +27,7 @@ slugs:
   it: madrid-in-1-giorno
   pt: madrid-num-dia
 reservasArriba: true
-respuestaCorta: 'En une journée, Madrid se fait **à pied et d''est en ouest** : le **Prado à 10 h** (15 €, 2 h 30), le Barrio de las Letras et un déjeuner à Huertas, **Sol et la Plaza Mayor**, le **Palais royal** l''après-midi (18 € ; gratuit pour les citoyens de l''UE du lundi au jeudi pendant les deux dernières heures) et le **coucher de soleil au temple de Debod**. Cela fait environ 5 km de marche et seul le Prado est à réserver.'
+respuestaCorta: 'En une journée, Madrid se fait **à pied et d''est en ouest** : le **Prado à 10 h** (15 €, 2 h 30), le Barrio de las Letras et un déjeuner à Huertas, **Sol et la Plaza Mayor**, le **Palais royal** l''après-midi (21 € ; gratuit pour les citoyens de l''UE du lundi au jeudi pendant les deux dernières heures) et le **coucher de soleil au temple de Debod**. Cela fait environ 5 km de marche et seul le Prado est à réserver.'
 faq:
   - pregunta: "Peut-on voir Madrid en une journée ?"
     respuesta: "L'essentiel du centre, oui : le Prado, le Barrio de las Letras, la Puerta del Sol, la Plaza Mayor, le Palais royal et le temple de Debod, le tout à pied sur environ 5 km. Restent de côté le Retiro sans se presser, le Reina Sofía et des quartiers comme Malasaña ou Chamberí."
@@ -73,7 +73,7 @@ Les horaires de l'après-midi sont pensés pour novembre, avec un coucher de sol
 | Quoi | Prix officiel | À l'avance |
 | --- | --- | --- |
 | Musée du Prado | 15 € (tarif réduit 7,50 € ; gratuit pour les moins de 18 ans et les étudiants jusqu'à 25 ans) | 1-3 jours ; en ligne, vous évitez la file |
-| Palais royal | 18 € (plus 0,77 € de frais en ligne) | le jour même ou la veille |
+| Palais royal | 21 € (plus 0,77 € de frais en ligne) | le jour même ou la veille |
 | Flamenco (facultatif) | à partir de 45 € avec boisson | 1-2 jours |
 
 ## Le matin : le Prado
@@ -96,7 +96,7 @@ Si vous voulez qu'on vous emmène directement aux œuvres clés et qu'on vous le
 
 **16 h 15 — Mercado de San Miguel** (une demi-heure pour flâner ; y manger coûte cher) et la **Plaza de la Villa**, la plus ancienne du centre.
 
-**16 h 45 — Palais royal.** D'octobre à mars, il ouvre du lundi au samedi de 10 h à 18 h et le dimanche jusqu'à 16 h, et le guichet ferme une heure avant : arrivez avant 17 h. Entrée 18 € ; les citoyens de l'UE et d'Amérique latine entrent **gratuitement du lundi au jeudi de 16 h à 18 h** (de 17 h à 19 h d'avril à septembre), avec la queue au guichet. 45-60 minutes à l'intérieur, et la **cathédrale de l'Almudena** et les jardins de Sabatini, en face et à côté. Pour tout l'après-midi avec un guide local qui raconte les recoins absents des guides :
+**16 h 45 — Palais royal.** D'octobre à mars, il ouvre du lundi au samedi de 10 h à 18 h et le dimanche jusqu'à 16 h, et le guichet ferme une heure avant : arrivez avant 17 h. Entrée 21 € ; les citoyens de l'UE et d'Amérique latine entrent **gratuitement du lundi au jeudi de 16 h à 18 h** (de 17 h à 19 h d'avril à septembre), avec la queue au guichet. 45-60 minutes à l'intérieur, et la **cathédrale de l'Almudena** et les jardins de Sabatini, en face et à côté. Pour tout l'après-midi avec un guide local qui raconte les recoins absents des guides :
 
 [actividad: paseo-privado-madrid-secretos-imprescindibles]
 
@@ -115,10 +115,10 @@ Si vous voulez qu'on vous emmène directement aux œuvres clés et qu'on vous le
 | Poste | En autonomie | Avec une visite guidée |
 | --- | --- | --- |
 | Prado | 15 € | à partir de 49 € avec visite guidée |
-| Palais royal | 0-18 € | 18 € |
+| Palais royal | 0-21 € | 21 € |
 | Déjeuner et dîner | 40-60 € | 40-60 € |
 | Métro (si vous le prenez) | 0-3 € | 0-3 € |
-| **Total hors hébergement** | **environ 55-95 €** | **environ 105-130 €** |
+| **Total hors hébergement** | **environ 55-100 €** | **environ 110-135 €** |
 
 ## Variantes
 

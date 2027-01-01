@@ -5,7 +5,7 @@ metaTitle: "Barcelona Landgang: Kreuzfahrthafen und Tipps"
 categoria: "barcelona"
 slug: "barcelona-kreuzfahrt-landgang"
 fecha: "2026-08-26"
-fecha_actualizacion: "2026-10-04"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-11-01"
 autor: Borja
 publicada: true
@@ -35,7 +35,7 @@ faq:
   - pregunta: "Kann man vom Kreuzfahrthafen zu Fuß zur Rambla gehen?"
     respuesta: "Vom World Trade Center ja, in etwa 15 Minuten. Vom Moll Adossat sind es je nach Terminal 25 bis 45 Minuten über einen Kai ohne Schatten. Bei Hitze oder knapper Zeit lohnt sich der Cruise Bus."
   - pregunta: "Wie komme ich vom Schiff zur Sagrada Família?"
-    respuesta: "Am schnellsten mit dem Taxi, etwa 20-25 € inklusive Zuschlag für den Moll Adossat. Am günstigsten mit dem Cruise Bus zur Kolumbus-Säule und der Metro ab Drassanes (L3 bis Diagonal, dann L5 bis Sagrada Família) mit einem Einzelticket für 2,90 €. Buch vorher dein Ticket mit Uhrzeit, denn es gibt keine Kasse."
+    respuesta: "Am schnellsten mit dem Taxi, etwa 20-25 € inklusive Zuschlag für den Moll Adossat. Am günstigsten mit dem Cruise Bus zur Kolumbus-Säule und der Metro ab Drassanes (L3 bis Diagonal, dann L5 bis Sagrada Família) mit einem Einzelticket für 3 €. Buch vorher dein Ticket mit Uhrzeit, denn es gibt keine Kasse."
   - pregunta: "Schafft man Montserrat bei einem Landgang?"
     respuesta: "Nur mit 8-9 Stunden Liegezeit. Montserrat liegt eine Autostunde entfernt, und unser Ausflug mit Abholung am Hafen dauert 8 Stunden. Mit weniger Zeit bleib in Barcelona."
   - pregunta: "Was ist in Barcelona am Sonntag geschlossen?"
@@ -72,7 +72,7 @@ Der Hafen reduziert die Zahl der Terminals: WTC Nord ist seit 2023 geschlossen, 
 
 - **Der Cruise Bus** (früher Portbus oder T3) verbindet die Terminals am Moll Adossat mit der Gegend um die Kolumbus-Säule. Mit dem Tagesticket kannst du mehrmals hin- und herfahren, praktisch, wenn du Einkäufe an Bord bringen willst.
 - **Taxis** fahren nach dem Tarif des Großraums Barcelona: 2,80 € Grundgebühr, 1,35 € pro Kilometer werktags von 8 bis 20 Uhr und 1,66 € nachts, samstags und an Feiertagen, plus **4,60 € Zuschlag** für den Moll Adossat.
-- **Die Metro** fährt ab Drassanes (L3) am unteren Ende der Rambla. Ein Einzelticket kostet 2,90 €, die T-casual 13 € für 10 Fahrten, die sich eine Gruppe teilen kann.
+- **Die Metro** fährt ab Drassanes (L3) am unteren Ende der Rambla. Ein Einzelticket kostet 3 €, die T-casual 13,60 € für 10 Fahrten, sie ist aber personengebunden: Jeder Reisende braucht seine eigene.
 
 **Zur Sagrada Família:** Sie liegt Luftlinie etwa 3 km von der Kolumbus-Säule entfernt. Mit der Metro nimmst du die L3 von Drassanes bis Diagonal und die L5 bis Sagrada Família, etwa 20-25 Minuten. Vom Schiff aus spart dir ein Taxi das Umsteigen.
 

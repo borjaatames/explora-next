@@ -5,7 +5,7 @@ metaTitle: "Madrid en 4 días con Toledo y Segovia: itinerario"
 categoria: "madrid"
 slug: "madrid-toledo-segovia-en-4-dias"
 fecha: "2026-06-28"
-fecha_actualizacion: "2026-10-28"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-11-01"
 autor: Borja
 publicada: true
@@ -27,7 +27,7 @@ slugs:
   it: madrid-toledo-segovia-in-4-giorni
   pt: madrid-toledo-segovia-em-4-dias
 reservasArriba: true
-respuestaCorta: 'Duerme las cuatro noches en Madrid y reparte así: **día 1, Madrid histórico** (Palacio Real, 18 €); **día 2, Prado** (15 €) y Retiro; **día 3, Toledo** (Avant desde Atocha en 33 minutos, 22-26 € ida y vuelta; Catedral 12 €), y **día 4, Segovia** (Avant desde Chamartín en unos 30 minutos más bus urbano; Alcázar 7 € o 10 € con torre). Compra los trenes con días: los primeros de la mañana se llenan.'
+respuestaCorta: 'Duerme las cuatro noches en Madrid y reparte así: **día 1, Madrid histórico** (Palacio Real, 21 €); **día 2, Prado** (15 €) y Retiro; **día 3, Toledo** (Avant desde Atocha en 33 minutos, 22-26 € ida y vuelta; Catedral 12 €), y **día 4, Segovia** (Avant desde Chamartín en unos 30 minutos más bus urbano; Alcázar 7 € o 10 € con torre). Compra los trenes con días: los primeros de la mañana se llenan.'
 faq:
   - pregunta: "¿Es mejor dormir en Madrid o en Toledo y Segovia?"
     respuesta: "En Madrid las cuatro noches: los trenes tardan unos 30 minutos y no cambias de hotel. Dormir una noche en Toledo solo compensa si quieres verla vacía al anochecer, cuando se van los excursionistas."
@@ -38,7 +38,7 @@ faq:
   - pregunta: "¿Qué día conviene ir a Toledo?"
     respuesta: "Cualquier día de martes a sábado. El lunes cierra el Museo Sefardí (Sinagoga del Tránsito) y el domingo la Catedral no abre a la visita hasta las 14:00, por las misas. Evita julio y agosto si puedes: cuestas sin sombra y más de 35 °C."
   - pregunta: "¿Cuánto cuesta un viaje de 4 días a Madrid, Toledo y Segovia?"
-    respuesta: "Sin alojamiento, unos 345-540 € por persona: 60-75 € de trenes, 80-95 € de entradas, 160-240 € de comidas y 45-130 € de un flamenco o un tour guiado. El alojamiento en Madrid va aparte."
+    respuesta: "Sin alojamiento, unos 350-545 € por persona: 60-75 € de trenes, 85-100 € de entradas, 160-240 € de comidas y 45-130 € de un flamenco o un tour guiado. El alojamiento en Madrid va aparte."
 actividades:
   - excursion-toledo-dia-completo
   - excursion-avila-segovia-con-entradas
@@ -69,7 +69,7 @@ Cuatro días con base fija en Madrid es la forma más cómoda de ver tres ciudad
 | --- | --- | --- |
 | Avant Madrid-Toledo | 22-26 € ida y vuelta | 3-7 días; los primeros trenes se llenan |
 | Avant Madrid-Segovia | desde unos 14 € por trayecto | 3-7 días |
-| Palacio Real | 18 € | 1-2 días |
+| Palacio Real | 21 € | 1-2 días |
 | Museo del Prado | 15 € | 1-3 días |
 | Catedral de Toledo | 12 € online | 1-2 días; te ahorras 30-45 min de cola |
 | Alcázar de Segovia | 7 € (10 € con la torre de Juan II) | el mismo día |
@@ -134,10 +134,10 @@ Para quien no quiere organizar nada, la excursión de Ávila y Segovia con entra
 | Concepto | 4 días |
 | --- | --- |
 | Trenes a Toledo y Segovia, más autobuses urbanos | 60-75 € |
-| Entradas (Palacio Real, Prado, Catedral de Toledo, pulsera, Tránsito, Catedral y Alcázar de Segovia) | 80-95 € |
+| Entradas (Palacio Real, Prado, Catedral de Toledo, pulsera, Tránsito, Catedral y Alcázar de Segovia) | 85-100 € |
 | Comidas y cenas | 160-240 € |
 | Flamenco o tour guiado (uno) | 45-130 € |
-| **Total sin alojamiento** | **unos 345-540 €** |
+| **Total sin alojamiento** | **unos 350-545 €** |
 
 El alojamiento en Madrid, en doble de gama media, suele ser el mayor gasto; dormir en el centro te ahorra transporte.
 

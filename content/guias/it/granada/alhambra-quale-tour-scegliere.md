@@ -5,7 +5,7 @@ metaTitle: 'Visita guidata Alhambra: quale tour scegliere'
 categoria: "granada"
 slug: "alhambra-quale-tour-scegliere"
 fecha: "2026-06-14"
-fecha_actualizacion: "2026-11-07"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -83,7 +83,7 @@ Cosa significa ciascuna in pratica:
 - **Visita notturna.** Vedi solo i Palazzi Nasridi illuminati e attraversi il Palazzo di Carlo V; l'Alcazaba e il Generalife di notte sono chiusi. È un complemento alla visita diurna, non un sostituto. È anche il piano B quando le fasce diurne sono esaurite, e un'opzione più fresca ad agosto.
 - **Tour privato.** I 280 € sono a persona, quindi conviene soprattutto a famiglie o gruppi di quattro o più persone. L'operatore indica che non è adatto a chi usa la sedia a rotelle.
 - **Biglietto giardini.** Generalife, Alcazaba, Palazzo di Carlo V e Bagni della Moschea, senza i Palazzi. Alla prima visita, non accontentarti di questo a meno che i Palazzi non siano esauriti nella tua data.
-- **Ingresso generale.** Le stesse aree dei tour guidati, senza guida. Il biglietto ufficiale costa circa 22 € online quando lo trovi (dati 2026); i rivenditori chiedono di più, ma spesso hanno ancora posti quando il sito ufficiale non ne ha.
+- **Ingresso generale.** Le stesse aree dei tour guidati, senza guida. Il biglietto ufficiale costa circa 22 € online quando lo trovi (dati 2027); i rivenditori chiedono di più, ma spesso hanno ancora posti quando il sito ufficiale non ne ha.
 
 ## Quello che conta davvero: prenotare in anticipo
 

@@ -1,15 +1,15 @@
 ---
-titulo: 'Spotify Camp Nou Tour: Tickets, Preis und was 2026 inbegriffen ist'
-descripcion: 'Barça-Museum und Spotify Camp Nou 2026: 28 € das Museum, 69 € mit Tribünenbesuch, 149 € am Spieltag. Was jedes Ticket umfasst und was tun, wenn ausverkauft.'
-metaTitle: 'Camp Nou Tour 2026: Tickets & Preis'
+titulo: 'Spotify Camp Nou Tour: Tickets, Preis und was 2027 inbegriffen ist'
+descripcion: 'Barça-Museum und Spotify Camp Nou 2027: 28 € das Museum, 69 € mit Tribünenbesuch, 249 € am Spieltag. Was jedes Ticket umfasst und was tun, wenn ausverkauft.'
+metaTitle: 'Camp Nou Tour 2027: Tickets & Preis'
 categoria: barcelona
 slug: camp-nou-tour-tickets-ausverkauft
 fecha: "2026-08-21"
-fecha_actualizacion: "2026-11-06"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
-datosComprobados: '2026-11-06'
+datosComprobados: '2027-01-01'
 imagen_portada: /images/guias/camp-nou-tour-entradas-agotadas.jpg
 imagen_alt: 'Vitrine mit den Europapokalen im Museum des FC Barcelona'
 tiempo_lectura: 4
@@ -28,7 +28,7 @@ slugs:
   it: tour-camp-nou-biglietti-esauriti
   pt: tour-camp-nou-bilhetes-esgotados
 reservasArriba: true
-respuestaCorta: 'Die **Barça Immersive Tour** (Museum, Aussichtspunkt auf die Baustelle und 360°-Raum) kostet **ab 28 €** auf `fcbarcelona.com`. Wegen der Bauarbeiten sind **Rasen, Umkleiden und Presseraum nicht inbegriffen**. Um das Stadion von innen zu sehen, gibt es die **Spotify Camp Nou Experience** (ab 69 €) mit Guide und Zugang zum ersten Rang sowie die **Match Day Tour** (ab 149 €), nur an Spieltagen und mit Gang über den Rasen. Wenn deine Uhrzeit ausverkauft ist, hat das Museum ein **flexibles Ticket** ohne feste Uhrzeit.'
+respuestaCorta: 'Die **Barça Immersive Tour** (Museum, Aussichtspunkt auf die Baustelle und 360°-Raum) kostet **ab 28 €** auf `fcbarcelona.com`. Wegen der Bauarbeiten sind **Rasen, Umkleiden und Presseraum nicht inbegriffen**. Um das Stadion von innen zu sehen, gibt es die **Spotify Camp Nou Experience** (ab 69 €) mit Guide und Zugang zum ersten Rang sowie die **Match Day Tour** (ab 249 €), nur an Spieltagen und mit Gang über den Rasen. Wenn deine Uhrzeit ausverkauft ist, hat das Museum ein **flexibles Ticket** ohne feste Uhrzeit.'
 webOficial:
   url: https://www.fcbarcelona.com/
   precio: "Barça Immersive Tour ab 28 €"
@@ -41,7 +41,7 @@ faq:
 - pregunta: 'Wie lange dauert der Besuch im Barça-Museum?'
   respuesta: 'Etwa eine Stunde. Letzter Einlass ist 45 Minuten vor Schließung.'
 - pregunta: 'Ist das Museum an Spieltagen geöffnet?'
-  respuesta: 'Ja, aber mit verkürzten Öffnungszeiten. Am 8. Dezember 2026, einem Champions-League-Spieltag, schließt es zum Beispiel um 15:00 Uhr. Schau vor der Buchung in den Buchungskalender, der diese Zeiten bereits anzeigt.'
+  respuesta: 'Ja, aber mit verkürzten Öffnungszeiten. Am 8. Dezember 2026, einem Champions-League-Spieltag, schloss es zum Beispiel um 15:00 Uhr. Schau vor der Buchung in den Buchungskalender, der diese Zeiten bereits anzeigt.'
 - pregunta: 'Zahlen Kinder Eintritt?'
   respuesta: 'Von 0 bis 3 Jahren ist der Eintritt frei (das Ticket wird an der Kasse abgeholt). Von 4 bis 10 Jahren gilt der Kindertarif, ab 21 €.'
 opciones:
@@ -60,13 +60,13 @@ Das Stadion des Barça ist weiterhin eine Baustelle, und das verändert, was du 
 | Museum und Aussichtspunkt, sonst nichts | [Barça Immersive Tour (offizielles Ticket)](/de/cities/barcelona/activities/barcelona-camp-nou-museum-barca-immersive-tour), 4,3★ (12.092) | 30 € |
 | Museum mit Virtual Reality und Robokeeper | [Total Experience](/de/cities/barcelona/activities/barcelona-camp-nou-museum-total-experience), 4,2★ (979) | 54 € |
 | Mit Guide auf die Tribüne | Spotify Camp Nou Experience, auf der Website des Vereins | 69 € |
-| Den Rasen betreten | Match Day Tour, nur an Spieltagen, auf der Website des Vereins | 149 € |
+| Den Rasen betreten | Match Day Tour, nur an Spieltagen, auf der Website des Vereins | 249 € |
 
 ## 1. Was jedes Ticket umfasst
 
 - **Barça Immersive Tour (ab 28 €):** das interaktive Museum mit Audioguide in 14 Sprachen, der **Aussichtspunkt auf die Baustelle**, der immersive 360°-Raum „Spotify Camp Nou Live“ und die Ausstellung zum Projekt Espai Barça. Nicht inbegriffen sind Rasen, Umkleiden, Presseraum und Spielertunnel.
 - **Spotify Camp Nou Experience (ab 69 €):** Führung mit Panoramablick über das Stadion und Zugang zum ersten Rang, der wegen der Bauarbeiten normalerweise gesperrt ist. Das Museum ist inbegriffen. Es gibt Termine auf Katalanisch, Spanisch und Englisch um 10:00, 12:00 und 14:00 Uhr, die übrigen sind auf Englisch. Du musst 15 Minuten vorher an Zugang 15 (Acceso 15) sein; wenn du zu spät kommst, verpasst du die Führung, kannst aber ins Museum.
-- **Match Day Tour (ab 149 €):** nur an Spieltagen, einige Stunden vor dem Anpfiff. Du gehst über den Rasen, durch die Wettkampfbereiche und die Ehrenloge. **Das Ticket für das Spiel ist nicht inbegriffen**, und die Tour ist nicht für Rollstühle geeignet.
+- **Match Day Tour (ab 249 €):** nur an Spieltagen, einige Stunden vor dem Anpfiff. Du gehst über den Rasen, durch die Wettkampfbereiche und die Ehrenloge. **Das Ticket für das Spiel ist nicht inbegriffen**, und die Tour ist nicht für Rollstühle geeignet.
 
 **Museumstarife:** regulär (11 bis 64 Jahre) ab 28 €; ab 65 Jahren, Studierende und Kinder von 4 bis 10 Jahren ab 21 €; von 0 bis 3 Jahren kostenlos.
 
@@ -74,7 +74,7 @@ Das Stadion des Barça ist weiterhin eine Baustelle, und das verändert, was du 
 
 - **Kauf das flexible Museumsticket** (38 €): Es hat keine feste Uhrzeit und gilt bis zum 28. Februar 2027.
 - **Schau dir ein anderes Zeitfenster an.** Am ruhigsten ist meist samstags von 15:00 bis 17:00 Uhr, außer es ist Spieltag.
-- **Meide Spieltage.** Das Museum hat dann verkürzte Öffnungszeiten: Am 8. Dezember schließt es zum Beispiel um 15:00 Uhr.
+- **Meide Spieltage.** Das Museum hat dann verkürzte Öffnungszeiten: Am 8. Dezember schloss es zum Beispiel um 15:00 Uhr.
 - **Schau bei einem autorisierten Wiederverkäufer**, wie in der Beschreibung unten: Er verkauft dasselbe offizielle Ticket zu einem etwas höheren Preis, mit Stornierung nach seinen Bedingungen.
 
 [actividad: camp-nou-museo-fc-barcelona-tour-inmersivo]

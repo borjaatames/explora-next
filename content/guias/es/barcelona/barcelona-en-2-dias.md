@@ -4,7 +4,7 @@ descripcion: "Barcelona en 2 días: día 1 de Gaudí (Sagrada Família 26 €, P
 categoria: "barcelona"
 slug: "barcelona-en-2-dias"
 fecha: "2026-04-12"
-fecha_actualizacion: "2026-10-02"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-11-01"
 autor: Borja
 publicada: true
@@ -36,7 +36,7 @@ faq:
   - pregunta: "¿Casa Batlló o La Pedrera si solo hay tiempo para una?"
     respuesta: "Casa Batlló si te interesa el interior y la fantasía de Gaudí; La Pedrera si quieres la azotea con las chimeneas y vistas. Las dos cuestan desde 29 € y están a 500 metros. Las dos, en dos días, son demasiado."
   - pregunta: "¿Cómo moverse por Barcelona en 2 días?"
-    respuesta: "A pie por el centro y en metro para los saltos largos. La T-casual de 10 viajes cuesta 13 € en 2026 y es personal, así que cada viajero necesita la suya; el billete sencillo, 2,90 €. Con 5 o 6 trayectos al día compensa."
+    respuesta: "A pie por el centro y en metro para los saltos largos. La T-casual de 10 viajes cuesta 13,60 € en 2027 y es personal, así que cada viajero necesita la suya; el billete sencillo, 3 €. Con 5 o 6 trayectos al día compensa."
   - pregunta: "¿Qué hacer en Barcelona si llueve?"
     respuesta: "Sagrada Família, Casa Batlló, La Pedrera, el Museo Picasso y el MNAC son cubiertos. El Park Güell y los Búnkers del Carmel, mejor otro día."
 actividades:
@@ -120,7 +120,7 @@ Si sois tres o cuatro, la visita privada con guía oficial y entradas incluidas 
 | --- | --- |
 | Sagrada Família y Park Güell | 44 € |
 | Casa Batlló o La Pedrera | desde 29 € |
-| Transporte (T-casual de 10 viajes) | 13 € |
+| Transporte (T-casual de 10 viajes) | 13,60 € |
 | Teleférico o flamenco | 19-30 € |
 | Comidas y cenas | 80-120 € |
 | **Total sin alojamiento** | **unos 185-235 €** |
@@ -135,7 +135,7 @@ Barcelona es la ciudad más cara de este tipo de rutas: en 2026 la media hoteler
 
 ## Dónde dormir
 
-El **Eixample** (cerca de Passeig de Gràcia) es lo más práctico para este plan; el **Born** y el **Gótico**, con más ambiente pero más ruido; **Gràcia**, más local y tranquila. Desde Sants, metro L3 o L5 (2,90 € el sencillo).
+El **Eixample** (cerca de Passeig de Gràcia) es lo más práctico para este plan; el **Born** y el **Gótico**, con más ambiente pero más ruido; **Gràcia**, más local y tranquila. Desde Sants, metro L3 o L5 (3 € el sencillo).
 
 ## Errores típicos
 

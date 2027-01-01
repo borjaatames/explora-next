@@ -1,10 +1,10 @@
 ---
 titulo: 'Teide besteigen: Seilbahn, Gipfelgenehmigung und Sterne'
-descripcion: 'So kommst du 2026 auf den Teide: die Seilbahn für 42 € bis 3.555 m, die Gipfelgenehmigung für 15 € über Tenerife ON, die wiedereröffnete Hütte Altavista, Wanderwege und Sterne.'
+descripcion: 'So kommst du 2027 auf den Teide: die Seilbahn für 43 € bis 3.555 m, die Gipfelgenehmigung für 15 € über Tenerife ON, die wiedereröffnete Hütte Altavista, Wanderwege und Sterne.'
 categoria: tenerife
 slug: teide-besteigen
 fecha: "2026-08-01"
-fecha_actualizacion: "2026-09-21"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -23,7 +23,7 @@ slugs:
   it: salire-sul-teide
   pt: subir-ao-teide
 reservasArriba: true
-respuestaCorta: 'Die **Seilbahn** (42 € hin und zurück, Stand 2026) fährt in unter 8 Minuten nach **La Rambleta (3.555 m)**, wo zwei Wege zu Aussichtspunkten ohne Genehmigung offen sind. Für die letzten 160 m zum **Gipfel (3.715 m)** brauchst du eine **Genehmigung mit Zeitfenster über Tenerife ON** (15 € für Besucher von außerhalb der Kanaren). Der Ausflug mit Seilbahnticket und Transfer kostet ab 92 €.'
+respuestaCorta: 'Die **Seilbahn** (43 € hin und zurück, Stand 2027) fährt in unter 8 Minuten nach **La Rambleta (3.555 m)**, wo zwei Wege zu Aussichtspunkten ohne Genehmigung offen sind. Für die letzten 160 m zum **Gipfel (3.715 m)** brauchst du eine **Genehmigung mit Zeitfenster über Tenerife ON** (15 € für Besucher von außerhalb der Kanaren). Der Ausflug mit Seilbahnticket und Transfer kostet ab 92 €.'
 actividades:
   - teide-teleferico-traslado
   - atardecer-estrellas-teide-telescopio

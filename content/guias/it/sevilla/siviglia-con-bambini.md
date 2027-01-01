@@ -4,7 +4,7 @@ descripcion: 'Cosa fare a Siviglia con bambini di varie età senza cadere nell''
 categoria: sevilla
 slug: siviglia-con-bambini
 fecha: "2026-06-23"
-fecha_actualizacion: "2026-10-23"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-10-27"
 autor: Borja
 publicada: true
@@ -61,8 +61,8 @@ faq:
 | Idea | Attività | Da |
 | --- | --- | --- |
 | Al coperto quando fa caldo | [Acquario di Siviglia](/it/cities/sevilla/activities/biglietto-acquario-di-siviglia), 4,6★ (2.295) | 17 € |
-| Vedere Siviglia senza camminare | [Tour privato in tuk tuk elettrico](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville), 1 h, fino a 4 persone | 71 € a gruppo |
-| Vedere tutta Siviglia, con Cartuja e Macarena | [Grande tour privato in tuk tuk di 2 ore](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville-2-hours), fino a 4 persone | 124 € a gruppo |
+| Vedere Siviglia senza camminare | [Tour privato in tuk tuk elettrico](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville), 1 h, fino a 4 persone | 89 € a gruppo |
+| Vedere tutta Siviglia, con Cartuja e Macarena | [Grande tour privato in tuk tuk di 2 ore](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville-2-hours), fino a 4 persone | 155 € a gruppo |
 | Giro in barca sul fiume | [Crociera guidata sul Guadalquivir](/it/cities/sevilla/activities/siviglia-crociera-guidata-guadalquivir-con-bevanda), 4,7★ (1.746) | 25 € |
 | Ragazzi (dagli 8 anni) | [Kayak sul Guadalquivir](/it/cities/sevilla/activities/siviglia-kayak-sul-guadalquivir), 4,5★ (777) | 17 € |
 | In bici (bambini che pedalano bene) | [Tour in bici di Siviglia (in inglese)](/en/cities/sevilla/activities/seville-bike-tour-group), 4,9★ (1.636) | 28 € |

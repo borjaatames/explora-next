@@ -5,7 +5,7 @@ respuestaCorta: 'Avec des enfants, prévoyez **deux grosses visites par jour au 
 categoria: "barcelona"
 slug: "barcelone-avec-des-enfants"
 fecha: "2026-04-20"
-fecha_actualizacion: "2026-09-28"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -76,7 +76,7 @@ L'Eixample (bien desservi et sûr), le Born (piéton et près de la Ciutadella, 
 
 ## Transports
 
-Gratuits pour les moins de 4 ans ; la T-casual de 10 trajets (13 € en 2026) sert à tout le monde dès le premier jour. De la Sagrada Família au Park Güell, c'est 45 minutes de montée : métro ou taxi. Le métro a un ascenseur dans presque toutes les stations, mais pas à Liceu ni à Jaume I : avec une poussette, consultez le plan d'accessibilité.
+Gratuits pour les moins de 4 ans ; la T-casual de 10 trajets (13,60 € en 2027) est personnelle, une par voyageur, et rentable dès le premier jour. De la Sagrada Família au Park Güell, c'est 45 minutes de montée : métro ou taxi. Le métro a un ascenseur dans presque toutes les stations, mais pas à Liceu ni à Jaume I : avec une poussette, consultez le plan d'accessibilité.
 
 ## Erreurs fréquentes des parents
 

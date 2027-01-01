@@ -1,11 +1,11 @@
 ---
 titulo: "Museo Guggenheim di Bilbao: come visitarlo (biglietti e consigli)"
 descripcion: "Guida per visitare il Guggenheim di Bilbao: biglietti e orari, cosa vedere dentro e fuori (Puppy, Maman, Serra), quanto tempo dedicargli e i trucchi migliori."
-respuestaCorta: 'L''esterno è gratis: **Puppy, Maman e il titanio di Gehry** rendono al meglio al tramonto. Dentro, calcola **2-2,5 ore** e punta su *La materia del tempo* di Richard Serra. Il biglietto intero costa **tra 12 e 18 € a seconda delle mostre** (gratis sotto i 18 anni, audioguida inclusa) e si compra online con fascia oraria. Chiude il lunedì tranne a luglio, agosto e nei ponti.'
+respuestaCorta: 'L''esterno è gratis: **Puppy, Maman e il titanio di Gehry** rendono al meglio al tramonto. Dentro, calcola **2-2,5 ore** e punta su *La materia del tempo* di Richard Serra. Il biglietto intero costa **15 €** (gratis sotto i 18 anni, audioguida inclusa) e si compra online con fascia oraria. Chiude il lunedì tranne a luglio, agosto e nei ponti.'
 categoria: "bilbao"
 slug: "museo-guggenheim-come-visitarlo"
 fecha: "2026-05-07"
-fecha_actualizacion: "2026-10-01"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -67,7 +67,7 @@ Calcola **2-2,5 ore** all'interno. L'audioguida è inclusa e vale la pena.
 
 ## Biglietti e orari
 
-- **Biglietto intero:** tra 12 e 18 € a seconda delle mostre in corso (12 € a ottobre 2026; include l'audioguida); ridotto per studenti e over 65; **gratis sotto i 18 anni**. Si compra online con fascia oraria ed entri senza coda; la biglietteria funziona, ma in alta stagione c'è attesa.
+- **Biglietto intero:** 15 € (gennaio 2027; include l'audioguida); ridotto per studenti e over 65; **gratis sotto i 18 anni**. Si compra online con fascia oraria ed entri senza coda; la biglietteria funziona, ma in alta stagione c'è attesa.
 - **Orario:** da martedì a domenica dalle 10:00 alle 19:00, fino alle 20:00 d'estate. **Chiude il lunedì** tranne a luglio, agosto e nei ponti; il 25 dicembre e il 1° gennaio sempre.
 - **Momento migliore:** a prima ora del mattino nei giorni feriali, o dalle 17:00 in poi; il sabato a mezzogiorno è quando c'è più gente.
 - **Guardaroba:** gratuito e obbligatorio per zaini e ombrelli. Si può entrare con il passeggino.

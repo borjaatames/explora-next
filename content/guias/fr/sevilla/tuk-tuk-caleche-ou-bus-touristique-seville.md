@@ -4,7 +4,7 @@ descripcion: "Séville : bus touristique à 28 € par personne, tuk-tuk privé 
 categoria: "sevilla"
 slug: "tuk-tuk-caleche-ou-bus-touristique-seville"
 fecha: "2026-07-04"
-fecha_actualizacion: "2026-10-21"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -28,7 +28,7 @@ reservasArriba: false
 respuestaCorta: 'À **4**, le **tuk-tuk privé** est le moins cher et le plus confortable : **99 €** l''heure pour les quatre, soit **24,75 € par personne**, avec un chauffeur-guide. En **couple au budget serré**, le **bus touristique** (**28 €** par personne, 24 heures, avec deux visites à pied incluses) ou une visite à pied. La **calèche** est la plus chère (**298 €** la balade privée de 1 h 30 avec guide, jusqu''à 4 personnes) et on la choisit pour l''expérience, pas pour le prix.'
 faq:
   - pregunta: "Combien coûte un tuk-tuk à Séville ?"
-    respuesta: "Notre tuk-tuk électrique privé d'une heure coûte à partir de 71 € ; selon les tranches de la fiche, 89 € pour 2 personnes et 99 € pour 4. Celui de 2 heures, 155 € pour 2 et 165 € pour 4. Le prix est par véhicule, jusqu'à 4 personnes, avec un chauffeur-guide local."
+    respuesta: "Notre tuk-tuk électrique privé d'une heure coûte 89 € pour 2 personnes et 99 € pour 4. Celui de 2 heures, 155 € pour 2 et 165 € pour 4. Le prix est par véhicule, jusqu'à 4 personnes, avec un chauffeur-guide local."
   - pregunta: "Combien coûte une balade en calèche à Séville ?"
     respuesta: "La balade privée que nous vendons, d'1 h 30 avec cocher et guide, rafraîchissement et vin, coûte 298 € par calèche jusqu'à 4 personnes. Les calèches qui attendent dans la rue près de la cathédrale ou sur la Plaza de España appliquent un tarif réglementé par la mairie : demandez le prix et la durée avant de monter."
   - pregunta: "Le bus touristique de Séville vaut-il le coup ?"

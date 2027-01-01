@@ -1,15 +1,15 @@
 ---
 titulo: 'Entradas El Escorial: precio, gratis miércoles y domingos, y qué hacer si se agotan'
-descripcion: 'Entradas al Monasterio de El Escorial: 14 € la general y 22 € con visita guiada. Gratis miércoles y domingos por la tarde para la UE, y qué hacer si se agotan.'
+descripcion: 'Entradas al Monasterio de El Escorial: 15 € la general y 23 € con visita guiada. Gratis miércoles y domingos por la tarde para la UE, y qué hacer si se agotan.'
 metaTitle: 'Entradas El Escorial: precio y gratis'
 categoria: madrid
 slug: el-escorial-entradas-agotadas
 fecha: "2026-07-14"
-fecha_actualizacion: "2026-10-04"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
-datosComprobados: '2026-11-06'
+datosComprobados: '2027-01-01'
 imagen_portada: /images/guias/el-escorial-entradas-agotadas.jpg
 imagen_alt: Fachada principal del Real Monasterio de San Lorenzo de El Escorial
 tiempo_lectura: 4
@@ -28,17 +28,17 @@ slugs:
   it: escorial-biglietti-esauriti
   pt: escorial-bilhetes-esgotados
 reservasArriba: true
-respuestaCorta: 'La entrada general al Monasterio cuesta **14 €** (más 0,77 € de gestión online) en `tickets.patrimonionacional.es`, y la **visita guiada oficial 22 €**. **Cierra los lunes.** Si tu franja sale agotada, prueba otra hora o la **taquilla**. Los ciudadanos de la UE e Iberoamérica entran **gratis los miércoles y domingos por la tarde**, solo en taquilla. Y una **excursión desde Madrid con la entrada incluida** te lo resuelve desde 62 €.'
+respuestaCorta: 'La entrada general al Monasterio cuesta **15 €** (más 0,77 € de gestión online) en `tickets.patrimonionacional.es`, y la **visita guiada oficial 23 €**. **Cierra los lunes.** Si tu franja sale agotada, prueba otra hora o la **taquilla**. Los ciudadanos de la UE e Iberoamérica entran **gratis los miércoles y domingos por la tarde**, solo en taquilla. Y una **excursión desde Madrid con la entrada incluida** te lo resuelve desde 62 €.'
 webOficial:
   url: https://tickets.patrimonionacional.es/
-  precio: "Entrada general, 14 €"
+  precio: "Entrada general, 15 €"
 actividades:
   - escorial-valle-cuelgamuros-excursion-grupo
   - el-escorial-monasterio-entrada
   - tour-privado-escorial-monasterio-real
 faq:
 - pregunta: ¿Cuánto cuesta la entrada a El Escorial?
-  respuesta: 'La general cuesta 14 € y la reducida 7 € (de 5 a 16 años, mayores de 65 y estudiantes hasta 25 años). Online se suman 0,77 € de gestión por entrada. La visita guiada oficial cuesta 22 € (15 € reducida). Los menores de 5 años entran gratis.'
+  respuesta: 'La general cuesta 15 € y la reducida 8 € (mayores de 65 y estudiantes hasta 25 años). Online se suman 0,77 € de gestión por entrada. La visita guiada oficial cuesta 23 € (16 € reducida). Los menores de 18 años entran gratis.'
 - pregunta: ¿Cuándo es gratis El Escorial?
   respuesta: 'Para ciudadanos y residentes de la UE e Iberoamérica, los miércoles y domingos de 15:00 a 18:00 (octubre a marzo) y de 15:00 a 19:00 (abril a septiembre), sin guía y solo en taquilla, con documento. El 18 de mayo y el 12 de octubre es gratis para todos.'
 - pregunta: ¿Qué día cierra El Escorial?
@@ -68,10 +68,10 @@ El Monasterio de El Escorial vende sus entradas en la web oficial de Patrimonio 
 
 La web oficial es `tickets.patrimonionacional.es`. Precios vigentes desde el 16 de octubre de 2025:
 
-- **General:** 14 € (más 0,77 € de gestión online).
-- **Reducida:** 7 €, de 5 a 16 años, mayores de 65 y estudiantes hasta 25 años con carné.
-- **Gratis:** menores de 5 años, familias numerosas, personas con discapacidad desde el 33 % (y su acompañante), desempleados, profesores y guías oficiales. Estas entradas gratuitas solo se sacan en taquilla.
-- **Visita guiada oficial:** 22 € (15 € reducida), unas 2 horas. En español, de martes a domingo a las 10:30, 11:00, 11:30, 12:00, 12:30 y 13:30. En inglés, de martes a domingo a las 10:45.
+- **General:** 15 € (más 0,77 € de gestión online).
+- **Reducida:** 8 €, mayores de 65 y estudiantes hasta 25 años con carné.
+- **Gratis:** menores de 18 años, familias numerosas, personas con discapacidad desde el 33 % (y su acompañante), desempleados, profesores y guías oficiales. Estas entradas gratuitas solo se sacan en taquilla.
+- **Visita guiada oficial:** 23 € (16 € reducida), unas 2 horas. En español, de martes a domingo a las 10:30, 11:00, 11:30, 12:00, 12:30 y 13:30. En inglés, de martes a domingo a las 10:45.
 
 **Horario:** de martes a domingo, de 10:00 a 18:00 de octubre a marzo y de 10:00 a 19:00 de abril a septiembre. **Los lunes cierra.** La taquilla y el acceso cierran 1 hora y 15 minutos antes (a las 16:45 en invierno, a las 17:45 en verano).
 
@@ -102,7 +102,7 @@ Si no quieres depender de la taquilla, una excursión desde Madrid incluye trans
 ## Errores que hay que evitar
 
 1. **Ir un lunes.** Cierra todos los lunes del año.
-2. **Fiarse de precios antiguos.** Algunas webs siguen poniendo 12 €; desde octubre de 2025 son 14 €.
+2. **Fiarse de precios antiguos.** Algunas webs siguen poniendo 12 o 14 €; desde el 1 de enero de 2027 son 15 €.
 3. **Comprar en webs que no son la oficial.** Las gratuidades nunca se venden online: si una web te «vende» una entrada gratis, no es la oficial.
 4. **Llegar a la entrada gratuita a última hora.** El acceso cierra 1 h 15 min antes del cierre.
 

@@ -1,11 +1,11 @@
 ---
-titulo: 'Sagrada Familia Tickets und Besichtigung: offizielle Preise 2026, welcher Turm und typische Fehler'
-descripcion: 'Sagrada Familia Tickets: offizielle Preise 2026 (26 €, mit Turm 36 €), wann buchen, welcher Turm, Stunde der Stille, Kleiderordnung und typische Fehler.'
+titulo: 'Sagrada Familia Tickets und Besichtigung: offizielle Preise 2027, welcher Turm und typische Fehler'
+descripcion: 'Sagrada Familia Tickets: offizielle Preise 2027 (26 €, mit Turm 36 €), wann buchen, welcher Turm, Stunde der Stille, Kleiderordnung und typische Fehler.'
 metaTitle: 'Sagrada Familia Tickets: Preise und Tipps'
 categoria: "barcelona"
 slug: "sagrada-familia-besichtigen"
 fecha: "2026-06-16"
-fecha_actualizacion: "2026-09-16"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -44,11 +44,11 @@ opciones:
 
 Die Sagrada Familia ist **das meistbesuchte Monument Barcelonas** — rund 4,5 Millionen Menschen im Jahr —, und wie bei allen Sehenswürdigkeiten dieser Größenordnung verlassen die meisten Besucher sie mit dem Gefühl, etwas Wichtiges gesehen zu haben, ohne es wirklich verstanden zu haben. Das ist schade, denn nur wenige Gebäude der Welt belohnen eine gute Vorbereitung so sehr: die absichtlich ausgerichteten Glasfenster, die Symbole an jeder Säule, die Mathematik hinter der Geometrie, die Entscheidungen, die Gaudí vor seinem Tod schriftlich hinterließ, und jene, die seine Nachfolgerarchitekten gerade jetzt treffen.
 
-Dieser Guide hilft dir, sie mit Anspruch zu besichtigen. Ticketarten und welche zu dir passt, **2026 als Gaudí-Jahr** (Zentenarium seines Todes und Einweihung des Turms Jesu am 10. Juni), welchen Turm man besteigen sollte, falls man sich dafür entscheidet, wie die neue Stunde der Stille funktioniert, Kleiderordnung und die Fehler, die wir jede Woche beobachten. Daten, abgeglichen mit der offiziellen Website.
+Dieser Guide hilft dir, sie mit Anspruch zu besichtigen. Ticketarten und welche zu dir passt, **2026 war das Gaudí-Jahr** (Zentenarium seines Todes und Einweihung des Turms Jesu am 10. Juni), welchen Turm man besteigen sollte, falls man sich dafür entscheidet, wie die neue Stunde der Stille funktioniert, Kleiderordnung und die Fehler, die wir jede Woche beobachten. Daten, abgeglichen mit der offiziellen Website.
 
-## Warum 2026 ein besonderes Jahr ist
+## Warum 2026 ein besonderes Jahr war
 
-Gaudí starb am 10. Juni 1926, überfahren von einer Straßenbahn in der Nähe der Sagrada Familia auf dem Weg zur Messe. **2026 ist das Zentenarium**, und die Basilika feiert es mit dem ehrgeizigsten Projekt seit seinem Tod: **dem Turm Jesu**, **172,5 Meter hoch**, der die Sagrada Familia zur **höchsten Kirche der Welt** macht. Das sechsarmige Kreuz, das ihn krönt, wurde im **Februar 2026** angebracht, und am **10. Juni 2026**, genau zum Zentenarium, wurde der Turm eingeweiht.
+Gaudí starb am 10. Juni 1926, überfahren von einer Straßenbahn in der Nähe der Sagrada Familia auf dem Weg zur Messe. **2026 war das Zentenarium**, und die Basilika feierte es mit dem ehrgeizigsten Projekt seit seinem Tod: **dem Turm Jesu**, **172,5 Meter hoch**, der die Sagrada Familia zur **höchsten Kirche der Welt** macht. Das sechsarmige Kreuz, das ihn krönt, wurde im **Februar 2026** angebracht, und am **10. Juni 2026**, genau zum Zentenarium, wurde der Turm eingeweiht.
 
 > **Hinweis:** die Sagrada Familia hat dieses Jahr **deutlich mehr Andrang** wegen des Jubiläums und der Einweihung. Reserviere mit mehr Vorlauf als sonst und stell dich besonders in den Monaten Juni, Juli und August auf dichtere Schlangen ein.
 
@@ -111,7 +111,7 @@ Die Sagrada Familia empfängt 4,5 Millionen Besucher im Jahr und arbeitet mit **
 | Vortag | Glückssache. Unwahrscheinlich in der Hochsaison |
 | Selber Tag | Fast unmöglich. Nur Stornierungen |
 
-> **Hinweis:** während **2026 (Gaudí-Jahr), der Karwoche, Brückentagen und der sommerlichen Hochsaison** reservierst du am besten, sobald die Tickets in den Verkauf gehen, etwa zwei Monate im Voraus.
+> **Hinweis:** während **der Karwoche, Brückentagen und der sommerlichen Hochsaison** reservierst du am besten, sobald die Tickets in den Verkauf gehen, etwa zwei Monate im Voraus.
 
 **Nur auf der offiziellen Website kaufen**: `sagradafamilia.org`. Jede andere Website berechnet eine Provision und verkauft im schlimmsten Fall gefälschte Tickets. Ist die offizielle Website ausverkauft, haben geführte Touren (Civitatis, GetYourGuide, lokale Agenturen) reservierte Kontingente.
 
@@ -169,7 +169,7 @@ Die Sagrada Familia ist eine **aktive katholische Kirche** und hält an einer Kl
 
 ## 8 typische Fehler von Besuchern
 
-**1. Nicht rechtzeitig online reservieren.** Reserviere 2026 (Gaudí-Jahr) mindestens 4-8 Wochen im Voraus.
+**1. Nicht rechtzeitig online reservieren.** Reserviere mindestens 4-8 Wochen im Voraus.
 
 **2. Auf nicht offiziellen Websites kaufen.** Provisionen von 5-15 €. Offizielle Website: `sagradafamilia.org`. Punkt.
 

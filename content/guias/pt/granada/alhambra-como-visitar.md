@@ -5,7 +5,7 @@ metaTitle: 'Bilhetes Alhambra: preço e como comprar'
 categoria: granada
 slug: alhambra-como-visitar
 fecha: "2026-08-24"
-fecha_actualizacion: "2026-10-14"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-11-18"
 autor: Borja
 publicada: true
@@ -89,7 +89,7 @@ Como escolher:
 
 ## Preços oficiais e quando reservar
 
-Preços fixados pelo Patronato (2026, taxa de reserva incluída):
+Preços fixados pelo Patronato (2027, taxa de reserva incluída):
 
 | Bilhete | Preço | O que inclui |
 | --- | --- | --- |

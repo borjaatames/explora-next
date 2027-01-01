@@ -4,7 +4,7 @@ descripcion: "Sevilla: bus turístico 28 € por persona, tuk tuk privado 89-99 
 categoria: "sevilla"
 slug: "tuk-tuk-coche-caballos-o-bus-turistico-sevilla"
 fecha: "2026-07-04"
-fecha_actualizacion: "2026-10-21"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -28,7 +28,7 @@ reservasArriba: false
 respuestaCorta: 'Si sois **4**, el **tuk tuk privado** es lo más barato y cómodo: **99 €** por una hora para los cuatro, **24,75 € por persona**, con conductor-guía. En **pareja con poco presupuesto**, el **bus turístico** (**28 €** por persona, 24 horas, con dos tours a pie incluidos) o un tour a pie. El **coche de caballos** es el más caro (**298 €** el privado de 1 h 30 min con guía, hasta 4 personas) y lo eliges por la experiencia, no por el precio.'
 faq:
   - pregunta: "¿Cuánto cuesta un tuk tuk en Sevilla?"
-    respuesta: "Nuestro tuk tuk eléctrico privado de 1 hora cuesta desde 71 €; según los tramos de la ficha, 89 € para 2 personas y 99 € para 4. El de 2 horas, 155 € para 2 y 165 € para 4. El precio es por vehículo, de hasta 4 personas, y lleva conductor-guía local."
+    respuesta: "Nuestro tuk tuk eléctrico privado de 1 hora cuesta 89 € para 2 personas y 99 € para 4. El de 2 horas, 155 € para 2 y 165 € para 4. El precio es por vehículo, de hasta 4 personas, y lleva conductor-guía local."
   - pregunta: "¿Cuánto cuesta un paseo en coche de caballos en Sevilla?"
     respuesta: "El paseo privado que vendemos, de 1 h 30 min con cochero y guía, refresco y vino, cuesta 298 € por coche de hasta 4 personas. Los coches que esperan en la calle junto a la Catedral o en la Plaza de España tienen tarifa regulada por el Ayuntamiento: pregunta el precio y la duración antes de subir."
   - pregunta: "¿Merece la pena el bus turístico de Sevilla?"

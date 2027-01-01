@@ -5,7 +5,7 @@ respuestaCorta: 'Per **1 o 2 persone**, l''escursione **di gruppo** costa molto 
 categoria: "malaga"
 slug: "escursione-privata-o-di-gruppo-da-malaga"
 fecha: "2026-06-13"
-fecha_actualizacion: "2026-10-18"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -47,7 +47,7 @@ Da Malaga partono ogni giorno pullman per Ronda, Nerja, Gibilterra o Cordova, e 
 
 | Escursione da Malaga | Di gruppo, a persona | Privata, 2 persone | Privata, 4 persone |
 | --- | --- | --- | --- |
-| [Ronda](/en/cities/malaga/activities/ronda-private-day-trip-from-malaga) | 34 € ([con Setenil](/en/cities/malaga/activities/ronda-setenil-day-trip-from-malaga)) | 290 € a persona | 180 € a persona |
+| [Ronda](/en/cities/malaga/activities/ronda-private-day-trip-from-malaga) | 35 € ([con Setenil](/en/cities/malaga/activities/ronda-setenil-day-trip-from-malaga)) | 290 € a persona | 180 € a persona |
 | [Nerja e Frigiliana](/en/cities/malaga/activities/nerja-frigiliana-private-day-trip-from-malaga) | 69 € ([di gruppo](/en/cities/malaga/activities/nerja-caves-frigiliana-from-malaga)) | 350 € a persona | 220 € a persona |
 | [Gibilterra](/en/cities/malaga/activities/gibraltar-private-day-trip-from-malaga) | 35 € ([di gruppo](/en/cities/malaga/activities/gibraltar-day-trip-from-malaga)) | 380 € a persona | 240 € a persona |
 | [Cordova](/en/cities/malaga/activities/cordoba-private-day-trip-from-malaga) | 76 € ([di gruppo](/en/cities/malaga/activities/cordoba-mosque-day-trip-from-malaga)) | 375 € a persona | 230 € a persona |

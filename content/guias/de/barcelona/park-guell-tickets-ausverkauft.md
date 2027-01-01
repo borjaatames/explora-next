@@ -5,7 +5,7 @@ metaTitle: 'Park Güell Tickets ausverkauft: was tun?'
 categoria: barcelona
 slug: park-guell-tickets-ausverkauft
 fecha: "2026-08-25"
-fecha_actualizacion: "2026-09-21"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -64,7 +64,7 @@ Der Park Güell verkauft seine Tickets mit fester Uhrzeit und einer festen Kapaz
 | Nur den Eintritt | [Ticket ohne Anstehen für den Monumentalbereich](/en/cities/barcelona/activities/park-guell-admission-ticket), 4,4★ (81.572) | 21,5 € |
 | Eintritt und Gaudís Wohnhaus | [Park Güell + Casa Museu Gaudí](/en/cities/barcelona/activities/park-guell-and-gaudi-house-museum-ticket), 4,5★ (7.565) | 28 € |
 | Mit Guide im Park | [Tour durch Sagrada Familia und Park Güell](/en/cities/barcelona/activities/sagrada-familia-and-park-guell-guided-tour), 4,8★ (6.776) | 104 € |
-| Barcelona an einem Tag | [Sagrada Familia, Park Güell und Zentrum](/en/cities/barcelona/activities/barcelona-in-one-day-sagrada-familia-park-guell), 4,9★ (15.762) | 129 € |
+| Barcelona an einem Tag | [Sagrada Familia, Park Güell und Zentrum](/en/cities/barcelona/activities/barcelona-in-one-day-sagrada-familia-park-guell), 4,9★ (15.762) | 109 € |
 
 ## 1. Schau erneut auf der offiziellen Website nach (und zwar so)
 

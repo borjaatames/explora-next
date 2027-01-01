@@ -1,11 +1,11 @@
 ---
 titulo: 'Entradas Palacio Real de Madrid: precio, horario gratis y si se agotan'
-descripcion: 'Entradas Palacio Real de Madrid: 18 € la general y gratis de lunes a jueves las dos últimas horas para UE e Iberoamérica. Qué hacer si tu franja se agota.'
+descripcion: 'Entradas Palacio Real de Madrid: 21 € la general y gratis de lunes a jueves las dos últimas horas para UE e Iberoamérica. Qué hacer si tu franja se agota.'
 metaTitle: 'Entradas Palacio Real Madrid: precio y gratis'
 categoria: madrid
 slug: palacio-real-madrid-entradas-agotadas
 fecha: "2026-05-25"
-fecha_actualizacion: "2026-10-02"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -27,10 +27,10 @@ slugs:
   it: palazzo-reale-madrid-biglietti-esauriti
   pt: palacio-real-madrid-bilhetes-esgotados
 reservasArriba: true
-respuestaCorta: 'La entrada general cuesta **18 €** en `tickets.patrimonionacional.es`. Si tu franja sale agotada, prueba otra hora, la **visita guiada oficial (26 €)** o la **taquilla**, que vende hasta una hora antes del cierre. Si eres ciudadano de la UE o iberoamericano, la entrada es **gratis de lunes a jueves en las dos últimas horas**, solo en taquilla. Y un **tour con la entrada incluida** te asegura la visita desde 36 €.'
+respuestaCorta: 'La entrada general cuesta **21 €** en `tickets.patrimonionacional.es`. Si tu franja sale agotada, prueba otra hora, la **visita guiada oficial (29 €)** o la **taquilla**, que vende hasta una hora antes del cierre. Si eres ciudadano de la UE o iberoamericano, la entrada es **gratis de lunes a jueves en las dos últimas horas**, solo en taquilla. Y un **tour con la entrada incluida** te asegura la visita desde 36 €.'
 webOficial:
   url: https://tickets.patrimonionacional.es/
-  precio: "Entrada general, 18 €"
+  precio: "Entrada general, 21 €"
 actividades:
   - palacio-real-visita-guiada-golden-tour
   - palacio-real-tour-premium-skip-line
@@ -63,11 +63,11 @@ El Palacio Real de Madrid vende entradas con hora en la web oficial de Patrimoni
 | La más elegida | [Visita guiada sin colas con Armería Real](/ciudades/madrid/actividades/palacio-real-visita-guiada-golden-tour), 4,8★ (4.060) | 36 € |
 | Grupo con guía experto | [Tour premium con entradas sin colas](/ciudades/madrid/actividades/palacio-real-tour-premium-skip-line), 5★ (59) | 45 € |
 | Palacio y centro histórico | [Palacio Real y Catedral de la Almudena](/ciudades/madrid/actividades/palacio-real-catedral-almudena-tour), 4,5★ (9) | 54 € |
-| Solo para vosotros | [Visita privada con guía oficial](/ciudades/madrid/actividades/palacio-real-visita-privada-guia-oficial) | 141 € |
+| Solo para vosotros | [Visita privada con guía oficial](/ciudades/madrid/actividades/palacio-real-visita-privada-guia-oficial) | 148,44 € |
 
 ## 1. Vuelve a mirar la web oficial
 
-La web oficial de venta es `tickets.patrimonionacional.es`. La entrada general cuesta **18 €** (9 € de 5 a 16 años, mayores de 65 y estudiantes hasta 25), más **0,77 €** de gastos de gestión por entrada online. Incluye la Real Armería. Los menores de 5 años entran gratis.
+La web oficial de venta es `tickets.patrimonionacional.es`. La entrada general cuesta **21 €** (10 € mayores de 65 y estudiantes hasta 25 años), más **0,77 €** de gastos de gestión por entrada online. Incluye la Real Armería. Los menores de 18 años entran gratis.
 
 - **Mira otras horas del mismo día.** La visita libre dura unos 45 minutos, así que una franja más tarde no te desmonta el plan.
 - **Mira con antelación.** En octubre de 2026 la web ya vendía fechas hasta enero de 2027.
@@ -78,8 +78,8 @@ La web oficial de venta es `tickets.patrimonionacional.es`. La entrada general c
 
 Si la visita libre sale agotada, mira las otras modalidades de la misma web, que tienen sus propias horas:
 
-- **Visita guiada oficial (26 €):** con personal de Patrimonio Nacional, en español, inglés o italiano. En inglés hay pases de lunes a sábado a las 10:45, 11:45, 13:45 y 15:15.
-- **Palacio + Galería de las Colecciones Reales (24 €):** la entrada a la Galería vale siete días antes o después de tu visita al palacio.
+- **Visita guiada oficial (29 €):** con personal de Patrimonio Nacional, en español, inglés o italiano. En inglés hay pases de lunes a sábado a las 10:45, 11:45, 13:45 y 15:15.
+- **Palacio + Galería de las Colecciones Reales (27 €):** la entrada a la Galería vale siete días antes o después de tu visita al palacio.
 - **Palacio + Real Cocina (24 €):** suma las cocinas históricas del palacio.
 
 ## 3. La taquilla y la entrada gratuita

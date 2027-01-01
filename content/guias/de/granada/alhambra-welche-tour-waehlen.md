@@ -5,7 +5,7 @@ metaTitle: 'Alhambra Führung: welche Tour buchen?'
 categoria: "granada"
 slug: "alhambra-welche-tour-waehlen"
 fecha: "2026-06-14"
-fecha_actualizacion: "2026-11-07"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -93,7 +93,7 @@ Was das in der Praxis heißt:
 - **Nachtbesuch.** Du siehst nur die beleuchteten Nasridenpaläste und gehst durch den Palast Karls V.; Alcazaba und Generalife sind nachts geschlossen. Er ergänzt einen Tagesbesuch, ersetzt ihn aber nicht. Er ist auch die Ausweichlösung, wenn tagsüber nichts mehr frei ist, und im August die kühlere Wahl. Mehr dazu in [Alhambra bei Nacht](/de/guides/granada/alhambra-nachtbesuch-tickets-ausverkauft).
 - **Privatführung.** Die 280 € gelten pro Person, deshalb lohnt sie sich vor allem für Familien oder Gruppen ab vier Personen. Laut Anbieter ist sie nicht für Rollstuhlfahrer geeignet.
 - **Gartenticket.** Generalife, Alcazaba, Palast Karls V. und die Bäder der Moschee, ohne die Paläste. Beim ersten Besuch solltest du dich nur damit begnügen, wenn die Paläste an deinem Tag ausverkauft sind.
-- **Allgemeines Ticket.** Dieselben Bereiche wie bei den Führungen, aber ohne Guide. Das offizielle Ticket kostet online rund 22 €, wenn du eins findest (Stand 2026); Wiederverkäufer verlangen mehr, haben aber oft noch Zeitfenster, wenn die offizielle Website nichts mehr hat.
+- **Allgemeines Ticket.** Dieselben Bereiche wie bei den Führungen, aber ohne Guide. Das offizielle Ticket kostet online rund 22 €, wenn du eins findest (Stand 2027); Wiederverkäufer verlangen mehr, haben aber oft noch Zeitfenster, wenn die offizielle Website nichts mehr hat.
 
 [actividad: alhambra-visita-nocturna]
 

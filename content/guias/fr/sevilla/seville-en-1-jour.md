@@ -5,7 +5,7 @@ respuestaCorta: 'Une journée à Séville depuis Madrid, ça fonctionne si vous 
 categoria: "sevilla"
 slug: "seville-en-1-jour"
 fecha: "2026-04-26"
-fecha_actualizacion: "2026-09-28"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -71,7 +71,7 @@ Une journée à Séville depuis Madrid en AVE est **tout à fait faisable** : 2 
 ## Ce qu'on zappe aujourd'hui
 
 - **Santa Cruz :** joli mais très touristique ; vous le traversez entre l'Alcázar et la cathédrale, et ça suffit.
-- **Torre del Oro** (3 €) et **Las Setas** (15 €) : des belvédères qui ne valent pas le coup ; la Giralda vous offre déjà la vue.
+- **Torre del Oro** (3 €) et **Las Setas** (16 €) : des belvédères qui ne valent pas le coup ; la Giralda vous offre déjà la vue.
 - **Casa de Pilatos** (12 €, 1 heure) et **musée des Beaux-Arts** : pour la prochaine visite.
 - **Flamenco :** les bons spectacles sont le soir et à 21 h vous êtes dans le train.
 

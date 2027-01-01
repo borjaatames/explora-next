@@ -5,7 +5,7 @@ metaTitle: 'Tour Spagna 10 giorni in treno: itinerario'
 categoria: madrid
 slug: tour-spagna-10-giorni
 fecha: "2026-08-19"
-fecha_actualizacion: "2026-09-16"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: '2026-11-03'
 autor: Borja
 publicada: true
@@ -100,7 +100,7 @@ Se l'Alhambra non ha più biglietti, non cambiare percorso: guarda le alternativ
 
 ## Giorni 1-3: Madrid e Toledo
 
-**Giorno 1.** **Palazzo Reale alle 10:00** (18 €), Plaza Mayor, pranzo a La Latina, Gran Vía e tramonto al **Tempio di Debod**. **Giorno 2:** **Prado alle 10:00** (15 €), il Retiro e il Barrio de las Letras; la sera, un tablao (ti aiutiamo a sceglierlo in [flamenco a Madrid](/it/guides/madrid/flamenco-madrid-quale-tablao-scegliere)). La divisione ora per ora è in [Madrid in 2 giorni](/it/guides/madrid/madrid-in-2-giorni).
+**Giorno 1.** **Palazzo Reale alle 10:00** (21 €), Plaza Mayor, pranzo a La Latina, Gran Vía e tramonto al **Tempio di Debod**. **Giorno 2:** **Prado alle 10:00** (15 €), il Retiro e il Barrio de las Letras; la sera, un tablao (ti aiutiamo a sceglierlo in [flamenco a Madrid](/it/guides/madrid/flamenco-madrid-quale-tablao-scegliere)). La divisione ora per ora è in [Madrid in 2 giorni](/it/guides/madrid/madrid-in-2-giorni).
 
 [actividad: museo-prado-entrada]
 

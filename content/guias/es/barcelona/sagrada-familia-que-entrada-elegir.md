@@ -1,12 +1,12 @@
 ---
-titulo: 'Entradas Sagrada Familia 2026: precio y cuál elegir'
+titulo: 'Entradas Sagrada Familia 2027: precio y cuál elegir'
 descripcion: 'Entradas Sagrada Familia: la oficial con audioguía, 26 €; con torre, 36 €. Comparamos las 7 opciones reservables, del tour guiado al combinado con Park Güell.'
-metaTitle: 'Entradas Sagrada Familia 2026: precio y tipos'
+metaTitle: 'Entradas Sagrada Familia 2027: precio y tipos'
 respuestaCorta: 'Para la basílica sola, la **entrada con audioguía desde 34 €** es la opción reservable más barata, y el **tour guiado con torre (desde 75 €)** es el único que sube a una torre. Para sumar el Park Güell sin perder el día, el **combinado guiado de 4 horas (desde 104 €)** cubre ambos. Reserva con semanas: la entrada va por franja y **no se vende en taquilla**.'
 categoria: "barcelona"
 slug: "sagrada-familia-que-entrada-elegir"
 fecha: "2026-05-01"
-fecha_actualizacion: "2026-10-14"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -58,15 +58,15 @@ La Sagrada Família se puede reservar de siete formas distintas. Si solo quieres
 
 - **Solo la basílica, presupuesto ajustado:** entrada con audioguía (34 €).
 - **Quieres subir a una torre:** es la única opción que lo permite, el tour guiado con torre (75 €).
-- **Quieres grupo reducido sin subir a la torre:** visita guiada en grupo reducido (99 €).
+- **Quieres grupo reducido sin subir a la torre:** visita guiada en grupo reducido (59 €).
 - **Quieres Park Güell también, sin gastar el día:** tour guiado combinado (104 €), 4 horas.
-- **Quieres ver Barcelona entera en un día:** la excursión de día completo (129 €).
+- **Quieres ver Barcelona entera en un día:** la excursión de día completo (109 €).
 - **Quieres todo en privado:** el tour privado de día completo (desde 658 €) incluye la Sagrada Família, pero no Park Güell.
 
 ## Lo que debes saber antes de ir
 
 - **Entradas oficiales:** la básica con audioguía cuesta 26 € en la web de la Sagrada Família; con torre, 36 €. Los tours de la tabla salen más caros porque añaden guía, grupo reducido o acceso prioritario; compara qué incluye cada uno antes de pagar la diferencia.
-- **Reserva con antelación:** en 2026 las franjas de mañana se agotan con semanas de antelación, y las torres antes. En taquilla no se venden entradas.
+- **Reserva con antelación:** las franjas de mañana se agotan con semanas de antelación, y las torres antes. En taquilla no se venden entradas.
 - **Entrada por franja:** 15 minutos de margen a partir de la hora reservada. Lleva el DNI o pasaporte: las entradas son nominativas y lo piden.
 - **La torre:** solo se sube a una y no la eliges: el monumento la asigna según el día y las obras. Se sube en ascensor y se baja por una escalera de caracol estrecha. No suben menores de 6 años ni personas con movilidad reducida, y cierra con lluvia o viento.
 - **Vestimenta:** es una basílica en uso. No dejan entrar con hombros descubiertos, tirantes finos, escotes, pantalones o faldas por encima de medio muslo, ni con gorra. En verano, lleva un pañuelo en la mochila.

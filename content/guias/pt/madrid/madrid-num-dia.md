@@ -1,10 +1,10 @@
 ---
 titulo: "Madrid num dia: percurso a pé do Prado ao Templo de Debod, hora a hora"
-descripcion: "Madrid num dia a pé: o Prado às 10h00 (15 €), Barrio de las Letras, Sol, Plaza Mayor, o Palácio Real (18 €) e o pôr do sol em Debod. Horários, distâncias e orçamento."
+descripcion: "Madrid num dia a pé: o Prado às 10h00 (15 €), Barrio de las Letras, Sol, Plaza Mayor, o Palácio Real (21 €) e o pôr do sol em Debod. Horários, distâncias e orçamento."
 categoria: "madrid"
 slug: "madrid-num-dia"
 fecha: "2026-05-26"
-fecha_actualizacion: "2026-10-18"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-11-01"
 autor: Borja
 publicada: true
@@ -27,7 +27,7 @@ slugs:
   it: madrid-in-1-giorno
   pt: madrid-num-dia
 reservasArriba: true
-respuestaCorta: "Num dia, faça Madrid **a pé, de leste para oeste**: **o Prado às 10h00** (15 €, 2h30), o Barrio de las Letras e almoço perto de Huertas, **Sol e a Plaza Mayor**, o **Palácio Real** à tarde (18 €; gratuito para cidadãos da UE de segunda a quinta-feira nas duas últimas horas) e **o pôr do sol no Templo de Debod**. São cerca de 5 km a pé e só o Prado precisa de reserva."
+respuestaCorta: "Num dia, faça Madrid **a pé, de leste para oeste**: **o Prado às 10h00** (15 €, 2h30), o Barrio de las Letras e almoço perto de Huertas, **Sol e a Plaza Mayor**, o **Palácio Real** à tarde (21 €; gratuito para cidadãos da UE de segunda a quinta-feira nas duas últimas horas) e **o pôr do sol no Templo de Debod**. São cerca de 5 km a pé e só o Prado precisa de reserva."
 faq:
   - pregunta: "É possível ver Madrid num dia?"
     respuesta: "O essencial do centro, sim: o Prado, o Barrio de las Letras, a Puerta del Sol, a Plaza Mayor, o Palácio Real e o Templo de Debod, tudo a pé em cerca de 5 km. Uma visita a sério ao Retiro, ao Reina Sofía e a bairros como Malasaña ou Chamberí terá de ficar para outra vez."
@@ -73,7 +73,7 @@ Os horários da tarde estão pensados para novembro, quando o sol se põe por vo
 | O quê | Preço oficial | Reservar |
 | --- | --- | --- |
 | Museu do Prado | 15 € (reduzido 7,50 €; gratuito para menores de 18 e estudantes até aos 25) | 1-3 dias; online evita a fila |
-| Palácio Real | 18 € (mais 0,77 € de taxa de reserva online) | no próprio dia ou na véspera |
+| Palácio Real | 21 € (mais 0,77 € de taxa de reserva online) | no próprio dia ou na véspera |
 | Flamenco (opcional) | desde 45 € com uma bebida | 1-2 dias |
 
 ## Manhã: o Prado
@@ -96,7 +96,7 @@ Se preferir que alguém o leve diretamente às obras-chave e as explique, uma vi
 
 **16h15 — Mercado de San Miguel** (meia hora para dar uma volta; comer aqui é caro) e **Plaza de la Villa**, a praça mais antiga do centro.
 
-**16h45 — Palácio Real.** De outubro a março abre de segunda-feira a sábado das 10h00 às 18h00 e aos domingos até às 16h00, e a bilheteira fecha uma hora antes do encerramento: chegue antes das 17h00. Bilhetes a 18 €; os cidadãos da UE e ibero-americanos entram **gratuitamente de segunda a quinta-feira das 16h00 às 18h00** (das 17h00 às 19h00 de abril a setembro), fazendo fila na bilheteira. Conte com 45-60 minutos lá dentro e depois a **Catedral da Almudena**, em frente, e os Jardins de Sabatini, ao lado. Para a tarde inteira com um guia local que lhe mostra os recantos que os guias não referem:
+**16h45 — Palácio Real.** De outubro a março abre de segunda-feira a sábado das 10h00 às 18h00 e aos domingos até às 16h00, e a bilheteira fecha uma hora antes do encerramento: chegue antes das 17h00. Bilhetes a 21 €; os cidadãos da UE e ibero-americanos entram **gratuitamente de segunda a quinta-feira das 16h00 às 18h00** (das 17h00 às 19h00 de abril a setembro), fazendo fila na bilheteira. Conte com 45-60 minutos lá dentro e depois a **Catedral da Almudena**, em frente, e os Jardins de Sabatini, ao lado. Para a tarde inteira com um guia local que lhe mostra os recantos que os guias não referem:
 
 [actividad: paseo-privado-madrid-secretos-imprescindibles]
 
@@ -117,10 +117,10 @@ Se preferir que alguém o leve diretamente às obras-chave e as explique, uma vi
 | Item | Por conta própria | Com visita guiada |
 | --- | --- | --- |
 | Prado | 15 € | desde 49 € com visita guiada |
-| Palácio Real | 0-18 € | 18 € |
+| Palácio Real | 0-21 € | 21 € |
 | Almoço e jantar | 40-60 € | 40-60 € |
 | Metro (se usar) | 0-3 € | 0-3 € |
-| **Total sem alojamento** | **cerca de 55-95 €** | **cerca de 105-130 €** |
+| **Total sem alojamento** | **cerca de 55-100 €** | **cerca de 110-135 €** |
 
 ## Variantes
 

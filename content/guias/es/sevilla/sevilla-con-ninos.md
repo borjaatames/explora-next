@@ -4,7 +4,7 @@ descripcion: 'Qué hacer en Sevilla con niños de varias edades sin caer en lo o
 categoria: sevilla
 slug: sevilla-con-ninos
 fecha: "2026-06-23"
-fecha_actualizacion: "2026-10-23"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-10-27"
 autor: Borja
 publicada: true
@@ -60,8 +60,8 @@ faq:
 | Plan | Actividad | Desde |
 | --- | --- | --- |
 | Plan a cubierto con calor | [Acuario de Sevilla](/ciudades/sevilla/actividades/acuario-sevilla-entrada), 4,6★ (2.295) | 17 € |
-| Ver Sevilla sin andar | [Tour privado en tuk tuk eléctrico](/ciudades/sevilla/actividades/tuk-tuk-privado-sevilla), 1 h, hasta 4 personas | 71 € por grupo |
-| Ver toda Sevilla, con Cartuja y Macarena | [Gran tour privado en tuk tuk de 2 horas](/ciudades/sevilla/actividades/tuk-tuk-privado-sevilla-2-horas), hasta 4 personas | 124 € por grupo |
+| Ver Sevilla sin andar | [Tour privado en tuk tuk eléctrico](/ciudades/sevilla/actividades/tuk-tuk-privado-sevilla), 1 h, hasta 4 personas | 89 € por grupo |
+| Ver toda Sevilla, con Cartuja y Macarena | [Gran tour privado en tuk tuk de 2 horas](/ciudades/sevilla/actividades/tuk-tuk-privado-sevilla-2-horas), hasta 4 personas | 155 € por grupo |
 | Paseo en barco por el río | [Crucero guiado por el Guadalquivir](/ciudades/sevilla/actividades/sevilla-guadalquivir-river-boat-tour), 4,7★ (1.746) | 25 € |
 | Adolescentes (desde 8 años) | [Kayak por el Guadalquivir](/ciudades/sevilla/actividades/kayak-guadalquivir-sevilla-alquiler), 4,5★ (777) | 17 € |
 | Mirador al atardecer | [Setas de Sevilla con mirador 360°](/ciudades/sevilla/actividades/setas-sevilla-metropol-parasol-entrada-mirador), 4,6★ (12.014) | 16 € |

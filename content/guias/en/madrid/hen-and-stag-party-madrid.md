@@ -1,11 +1,11 @@
 ---
 titulo: "Hen and stag party in Madrid: ideas, prices and local rules (2026)"
-descripcion: "Hen or stag do in Madrid: private party tuk-tuk for €150, paella and sangria workshop for €64, pub crawl for €19 and flamenco from €31. Prices and rules."
+descripcion: "Hen or stag do in Madrid: private party tuk-tuk for €150, paella and sangria workshop for €59, pub crawl for €17 and flamenco from €31. Prices and rules."
 metaTitle: "Hen and stag party in Madrid: ideas and prices"
 categoria: "madrid"
 slug: "hen-and-stag-party-madrid"
 fecha: "2026-10-08"
-fecha_actualizacion: "2026-11-09"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -26,10 +26,10 @@ slugs:
   it: addio-al-nubilato-madrid
   pt: despedida-de-solteira-madrid
 reservasArriba: true
-respuestaCorta: "The three plans that work best for a hen or stag do in Madrid are the **private party tuk-tuk playing your own music** (€150 per tuk-tuk, 1 h 30 min), the **paella and sangria workshop** a few steps from Sol (€64 per person, 3 hours) and, for the night, a **pub crawl** through three bars and a club with a free shot at each stop (€19 per person, 5 hours). If there are more than eight of you, book two or three weeks ahead and check the dress code: sportswear will not get you into the night-time venues."
+respuestaCorta: "The three plans that work best for a hen or stag do in Madrid are the **private party tuk-tuk playing your own music** (€150 per tuk-tuk, 1 h 30 min), the **paella and sangria workshop** a few steps from Sol (€59 per person, 3 hours) and, for the night, a **pub crawl** through three bars and a club with a free shot at each stop (€17 per person, 5 hours). If there are more than eight of you, book two or three weeks ahead and check the dress code: sportswear will not get you into the night-time venues."
 faq:
   - pregunta: "How much does a hen or stag do in Madrid cost?"
-    respuesta: "Using our activities, a full day comes to about €83 per person: the paella and sangria workshop (€64, lunch or dinner included) and the pub crawl at night (€19, with four shots and entry). Add the party tuk-tuk and it is €150 per vehicle, split between whoever rides in it."
+    respuesta: "Using our activities, a full day comes to about €76 per person: the paella and sangria workshop (€59, lunch or dinner included) and the pub crawl at night (€17, with four shots and entry). Add the party tuk-tuk and it is €150 per vehicle, split between whoever rides in it."
   - pregunta: "What can we do in Madrid without alcohol?"
     respuesta: "The party tuk-tuk (no drinking on board), a flamenco show, the paella workshop with soft drinks instead of sangria, and the private picnic, which is paired with alcohol-free sparkling wine. They all work for mixed groups or when family comes along."
   - pregunta: "Can we wear fancy dress?"
@@ -55,8 +55,8 @@ A good hen or stag do in Madrid has three parts: something fun in the afternoon,
 | Activity | Duration | Price | Best for |
 | --- | --- | --- | --- |
 | [Private party tuk-tuk with music](/en/cities/madrid/activities/madrid-private-party-tuk-tuk-tour-music) | 1 h 30 min | €150 per tuk-tuk | Kicking off the afternoon with just your group |
-| [Paella and sangria workshop](/en/cities/madrid/activities/madrid-paella-sangria-workshop-city-center) | 3 h | €64 per person | Any group, including mixed groups or family |
-| [Pub crawl: 3 bars and a club](/en/cities/madrid/activities/madrid-pub-crawl-bars-club-shots) | 5 h | €19 per person | Over-18s who want a big night |
+| [Paella and sangria workshop](/en/cities/madrid/activities/madrid-paella-sangria-workshop-city-center) | 3 h | €59 per person | Any group, including mixed groups or family |
+| [Pub crawl: 3 bars and a club](/en/cities/madrid/activities/madrid-pub-crawl-bars-club-shots) | 5 h | €17 per person | Over-18s who want a big night |
 | [Flamenco at Torres Bermejas](/en/cities/madrid/activities/flamenco-torres-bermejas-dining-options) | 1 h | From €31 per person | Dinner and a show by Gran Vía |
 | [Flamenco at Las Carboneras](/en/cities/madrid/activities/flamenco-tablao-las-carboneras) | 1 h | €45 per person, drink included | Groups who prefer a small, intimate venue |
 | [Craft beer and tapas in Malasaña](/en/cities/madrid/activities/craft-beer-tapas-tour-malasana-madrid) | 3 h | €85.50 per person | Beer lovers; in English, up to 15 per booking |

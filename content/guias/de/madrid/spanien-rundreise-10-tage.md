@@ -5,7 +5,7 @@ metaTitle: 'Spanien Rundreise 10 Tage mit dem Zug'
 categoria: madrid
 slug: spanien-rundreise-10-tage
 fecha: "2026-08-19"
-fecha_actualizacion: "2026-09-16"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: '2026-11-03'
 autor: Borja
 publicada: true
@@ -100,7 +100,7 @@ Ist die Alhambra schon ausverkauft, änder nicht die Route: Die Alternativen ste
 
 ## Tag 1–3: Madrid und Toledo
 
-**Tag 1.** **Königspalast um 10:00 Uhr** (18 €), Plaza Mayor, Mittagessen in La Latina, Gran Vía und Sonnenuntergang am **Templo de Debod**. **Tag 2:** **der Prado um 10:00 Uhr** (15 €), Retiro-Park und Barrio de las Letras; abends ein Tablao (bei der Wahl hilft [Flamenco in Madrid](/de/guides/madrid/flamenco-madrid-welches-tablao-waehlen)). Den Plan Stunde für Stunde findest du in [Madrid in 3 Tagen](/de/guides/madrid/madrid-in-3-tagen).
+**Tag 1.** **Königspalast um 10:00 Uhr** (21 €), Plaza Mayor, Mittagessen in La Latina, Gran Vía und Sonnenuntergang am **Templo de Debod**. **Tag 2:** **der Prado um 10:00 Uhr** (15 €), Retiro-Park und Barrio de las Letras; abends ein Tablao (bei der Wahl hilft [Flamenco in Madrid](/de/guides/madrid/flamenco-madrid-welches-tablao-waehlen)). Den Plan Stunde für Stunde findest du in [Madrid in 3 Tagen](/de/guides/madrid/madrid-in-3-tagen).
 
 [actividad: prado-museum-entry-ticket]
 

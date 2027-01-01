@@ -4,7 +4,7 @@ descripcion: "Caminito del Rey da soli da 12,50 € (biglietto e navetta), in gr
 categoria: "malaga"
 slug: "caminito-del-rey-da-soli-in-gruppo-o-privato"
 fecha: "2026-06-29"
-fecha_actualizacion: "2026-10-22"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-11-01"
 autor: Borja
 publicada: true
@@ -96,7 +96,7 @@ Se pagherete un privato in 4 o più, prendete quello con guida privata: costa me
 | Da | In gruppo | Privato, 2 | Privato, 4 | Privato, 6 |
 | --- | --- | --- | --- | --- |
 | Siviglia | — | [310 €](/en/cities/sevilla/activities/caminito-del-rey-private-transport-day-trip-from-seville) | 220 € | 200 € |
-| Granada | [135 €](/en/cities/granada/activities/caminito-del-rey-day-trip-from-granada) con pranzo | [340 €](/en/cities/granada/activities/caminito-del-rey-from-granada-private-transport) | 210 € | 150 € |
+| Granada | [135 €](/en/cities/granada/activities/caminito-del-rey-day-trip-from-granada) con pranzo | [340 €](/en/cities/granada/activities/caminito-del-rey-from-granada-private-transport) | 210 € | 135 € |
 
 In entrambi i casi il trasporto è privato e la guida del sentiero è di gruppo. Da Granada, in 6 persone, il privato resta a 15 € dal gruppo.
 

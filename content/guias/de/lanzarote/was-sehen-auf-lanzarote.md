@@ -1,11 +1,11 @@
 ---
 titulo: 'Was man auf Lanzarote sehen sollte: Timanfaya, Manrique, La Geria und Papagayo'
-descripcion: 'Lanzarote-Reiseführer mit Preisen von 2026: Timanfaya, Jameos del Agua, Cueva de los Verdes, La Geria, El Golfo, Papagayo und La Graciosa. Wie viele Tage, Routen nach Regionen, wo man wohnt und wie man sich fortbewegt.'
+descripcion: 'Lanzarote-Reiseführer mit Preisen von 2027: Timanfaya, Jameos del Agua, Cueva de los Verdes, La Geria, El Golfo, Papagayo und La Graciosa. Wie viele Tage, Routen nach Regionen, wo man wohnt und wie man sich fortbewegt.'
 respuestaCorta: 'Plane **vier bis fünf Tage** ein: einen für **Timanfaya**, La Geria und El Golfo, einen für den Norden von **César Manrique** (Jameos del Agua, Cueva de los Verdes, Mirador del Río), einen für Teguise und die Stiftung und einen für **La Graciosa** oder die Buchten von **Papagayo**. Miete ein Auto und kauf die Tickets für die **Feuerberge (30 €)** und die **Cueva de los Verdes (17 €)** online mit Datum und Uhrzeit: Vor Ort gibt es keine Kasse.'
 categoria: lanzarote
 slug: was-sehen-auf-lanzarote
 fecha: "2026-07-20"
-fecha_actualizacion: "2026-09-26"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -92,7 +92,7 @@ Auf Lanzarote selbst sind die **Buchten von Papagayo** im Süden die besten Bade
 
 - **Auto:** am bequemsten. Von Arrecife nach Órzola sind es rund 35 Minuten, von Playa Blanca nach Timanfaya rund 25. Hab immer Wasser und Sonnencreme im Auto.
 - **Busse:** Die Linien von Arrecife Bus verbinden Flughafen, Arrecife und die Urlaubsorte, fahren aber **nicht nach Timanfaya** und nur wenige Male am Tag nach Órzola. Prüf die Fahrpläne vorher auf ihrer Website.
-- **Tickets der Zentren der Inselregierung (2026):** Feuerberge 30 €, Cueva de los Verdes 17 €, Jameos del Agua ab 17 €, Mirador del Río 9 €, Kakteengarten 9 €, Castillo de San José 5,40 €; die Casa Museo del Campesino ist gratis. Kinder unter 7 zahlen nichts. **Kombitickets gibt es nicht mehr**.
+- **Tickets der Zentren der Inselregierung (2027):** Feuerberge 30 €, Cueva de los Verdes 17 €, Jameos del Agua ab 17 €, Mirador del Río 9 €, Kakteengarten 9 €, Castillo de San José 5,40 €; die Casa Museo del Campesino ist gratis. Kinder unter 7 zahlen nichts. **Kombitickets gibt es nicht mehr**.
 - **Reservierung:** Für die Feuerberge und die Cueva de los Verdes gibt es Tickets **nur online**, mit Datum und Uhrzeit, ohne Umbuchung oder Erstattung. Im Sommer und zu Ostern ein paar Tage vorher kaufen.
 - **Sonne und Wind:** Der Wind täuscht, die Sonne brennt auch, wenn es sich nicht heiß anfühlt. Kappe, Sonnencreme mit hohem Faktor und eine leichte Jacke für den Norden.
 

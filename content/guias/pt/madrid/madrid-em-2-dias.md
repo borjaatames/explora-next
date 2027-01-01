@@ -1,10 +1,10 @@
 ---
 titulo: "Madrid em 2 dias: itinerário com Palácio Real, Prado, Retiro e Gran Vía"
-descripcion: "Madrid em 2 dias: dia 1 dos Áustrias, Palácio Real (18 €), Gran Vía e Debod; dia 2 do Prado (15 €), Retiro, Reina Sofía e flamenco. Horários, reservas e orçamento."
+descripcion: "Madrid em 2 dias: dia 1 dos Áustrias, Palácio Real (21 €), Gran Vía e Debod; dia 2 do Prado (15 €), Retiro, Reina Sofía e flamenco. Horários, reservas e orçamento."
 categoria: "madrid"
 slug: "madrid-em-2-dias"
 fecha: "2026-05-08"
-fecha_actualizacion: "2026-10-02"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-11-01"
 autor: Borja
 publicada: true
@@ -27,7 +27,7 @@ slugs:
   it: madrid-in-2-giorni
   pt: madrid-em-2-dias
 reservasArriba: true
-respuestaCorta: 'No **dia 1**, a Madrid histórica: **Palácio Real às 10h00** (18 €), Plaza Mayor, almoço em La Latina, **Gran Vía** e pôr do sol no **Templo de Debod**, com a noite em Malasaña. No **dia 2**, a arte: **Prado às 10h00** (15 €), o **Retiro**, o **Reina Sofía** (12 €, fecha às terças; grátis das 19h00 às 21h00) e flamenco ou tabernas centenárias à noite. Reserve o Prado e o Palácio com um par de dias.'
+respuestaCorta: 'No **dia 1**, a Madrid histórica: **Palácio Real às 10h00** (21 €), Plaza Mayor, almoço em La Latina, **Gran Vía** e pôr do sol no **Templo de Debod**, com a noite em Malasaña. No **dia 2**, a arte: **Prado às 10h00** (15 €), o **Retiro**, o **Reina Sofía** (12 €, fecha às terças; grátis das 19h00 às 21h00) e flamenco ou tabernas centenárias à noite. Reserve o Prado e o Palácio com um par de dias.'
 faq:
   - pregunta: "Dois dias são suficientes para ver Madrid?"
     respuesta: "Para o centro, sim: Palácio Real, Áustrias, Gran Vía, Prado, Retiro e Reina Sofía, com duas noites de tapas ou flamenco. Para Toledo, Segóvia ou o Escorial precisa de um terceiro dia."
@@ -65,7 +65,7 @@ Dois dias em Madrid dão para separar as duas cidades que convivem no centro: **
 
 | O quê | Preço oficial | Antecedência |
 | --- | --- | --- |
-| Palácio Real | 18 € (mais 0,77 € online) | 1-2 dias; primeiro horário |
+| Palácio Real | 21 € (mais 0,77 € online) | 1-2 dias; primeiro horário |
 | Museu do Prado | 15 € (grátis para menores de 18 e estudantes até aos 25) | 1-3 dias |
 | Reina Sofía | 12 € (grátis à segunda e de quarta a sábado das 19h00 às 21h00) | no próprio dia |
 | Flamenco | desde 45 € | 1-2 dias |
@@ -112,7 +112,7 @@ Dois dias em Madrid dão para separar as duas cidades que convivem no centro: **
 
 | Conceito | 2 dias |
 | --- | --- |
-| Palácio Real e Prado | 33 € |
+| Palácio Real e Prado | 36 € |
 | Reina Sofía | 0-12 € |
 | Almoços e jantares | 80-120 € |
 | Flamenco ou tour de tabernas | 45-127 € |

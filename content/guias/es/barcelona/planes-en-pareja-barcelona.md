@@ -5,7 +5,7 @@ metaTitle: "Planes en pareja en Barcelona: románticos y con precios"
 categoria: "barcelona"
 slug: "planes-en-pareja-barcelona"
 fecha: "2026-08-25"
-fecha_actualizacion: "2026-12-03"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -57,7 +57,7 @@ Barcelona tiene lo que pide un viaje en pareja: mar, atardeceres, edificios de G
 | [Tapas, vino y flamenco, tour privado](/ciudades/barcelona/actividades/tapas-vino-y-flamenco-tour-privado-barcelona) | 3 h | 228 € (114 € por persona) | Una noche completa sin organizar nada |
 | [Flamenco en el Palau Dalmases](/ciudades/barcelona/actividades/palau-dalmases-flamenco-show-palacio-siglo-xvii) | 50-55 min | Desde 60 € | Flamenco en un palacio barroco |
 | [La Pedrera de noche con cava](/ciudades/barcelona/actividades/casa-mila-experiencia-nocturna-con-cava) | 1 h 30 min | 79 € | Espectáculo de luz en la azotea |
-| [Cata de vinos en azotea](/ciudades/barcelona/actividades/barcelona-cata-de-vinos-azotea) | 2 h | 96 € | Seis vinos con vistas, de día |
+| [Cata de vinos en azotea](/ciudades/barcelona/actividades/barcelona-cata-de-vinos-azotea) | 2 h | 120 € | Seis vinos con vistas, de día |
 | [Sesión de fotos privada VIP](/ciudades/barcelona/actividades/fotografia-privada-vip-barcelona) | 1 h | 125 € por sesión | Aniversarios, lunas de miel, pedidas |
 | [Tablao de Carmen con cena](/ciudades/barcelona/actividades/tablao-de-carmen-flamenco-cena-poble-espanyol) | Unas 3 h con cena | Desde 176 € | Cena durante el espectáculo |
 
@@ -94,7 +94,7 @@ Si preferís cenar durante el espectáculo, el **Tablao de Carmen**, dentro del 
 
 ## De día: vino con vistas y fotos
 
-- **Cata de vinos en una azotea:** seis vinos españoles (espumoso, blancos, rosado y tintos) con aperitivos, en una azotea con vistas a la plaça de Catalunya y el Passeig de Gràcia. Pases entre las 12:00 y las 18:00, 48 € por persona.
+- **Cata de vinos en una azotea:** seis vinos españoles (espumoso, blancos, rosado y tintos) con aperitivos, en una azotea con vistas a la plaça de Catalunya y el Passeig de Gràcia. Pases entre las 12:00 y las 18:00, 60 € por persona.
 - **Sesión de fotos privada VIP:** una hora con fotógrafo profesional por los rincones más conocidos de la ciudad, con el exterior de la Sagrada Familia, y 45-50 fotos editadas por 125 € la sesión, no por persona.
 
 [actividad: barcelona-cata-de-vinos-azotea]

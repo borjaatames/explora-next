@@ -5,7 +5,7 @@ metaTitle: "Crucero en Tenerife: qué hacer en Santa Cruz"
 categoria: "tenerife"
 slug: "puerto-tenerife-cruceros-que-hacer"
 fecha: "2026-06-06"
-fecha_actualizacion: "2026-10-16"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -33,7 +33,7 @@ faq:
   - pregunta: "¿Está lejos el puerto de Santa Cruz de Tenerife del centro?"
     respuesta: "No. Los cruceros atracan en el Muelle Sur o el de Enlace, a 10-20 minutos a pie de la Plaza de España y la calle del Castillo, según el atraque. Se va andando por un camino llano señalizado dentro del puerto."
   - pregunta: "¿Da tiempo a subir al Teide en una escala de crucero?"
-    respuesta: "Con 8 horas o más, sí, pero justo. Son unos 65 km y 1 h 15 min por carretera de montaña hasta el teleférico (42 € ida y vuelta, con hora reservada). Cuenta al menos 5 horas entre ida, teleférico y vuelta, y ten en cuenta que el teleférico cierra con viento fuerte o hielo, a veces sin aviso."
+    respuesta: "Con 8 horas o más, sí, pero justo. Son unos 65 km y 1 h 15 min por carretera de montaña hasta el teleférico (43 € ida y vuelta, con hora reservada). Cuenta al menos 5 horas entre ida, teleférico y vuelta, y ten en cuenta que el teleférico cierra con viento fuerte o hielo, a veces sin aviso."
   - pregunta: "¿Cómo se va del puerto de Santa Cruz a La Laguna?"
     respuesta: "En la línea 1 del tranvía, desde la parada Intercambiador o Fundación hasta Trinidad, la última, a pocos minutos a pie del casco histórico. El billete sencillo cuesta 1,35 € y el trayecto dura unos 40 minutos. En taxi son unos 10 km."
   - pregunta: "¿Qué hacer en Tenerife en crucero si no quiero ir lejos?"
@@ -94,7 +94,7 @@ Ojo: muchos hoteles y excursiones de Tenerife están en el **sur** (Costa Adeje,
 | Vuelta al puerto (más el atasco de la TF-5 por la tarde) | 1 h 15 min - 1 h 30 min |
 | **Total mínimo** | **4 h 30 min - 5 h** |
 
-- **Teleférico:** unos **42 € ida y vuelta** (21 € niños), con **reserva online por franja horaria**; en taquilla casi nunca hay plazas. De finales de octubre a marzo funciona de 9:00 a 17:00, con última subida a las 16:00.
+- **Teleférico:** unos **43 € ida y vuelta** (21,50 € niños), con **reserva online por franja horaria**; en taquilla casi nunca hay plazas. De finales de octubre a marzo funciona de 9:00 a 17:00, con última subida a las 16:00.
 - **Cima (3.715 m):** el último tramo exige un permiso aparte en Tenerife ON (15 € para quien no reside en Canarias). En una escala no da tiempo: quédate en los miradores de La Rambleta.
 - **Riesgos:** el teleférico **cierra con viento fuerte o hielo**, a veces sin aviso y sobre todo en invierno. Lleva abrigo: arriba hace frío aunque en el puerto haga 25 grados.
 

@@ -4,7 +4,7 @@ descripcion: 'Se o site oficial do Caminito del Rey não tiver bilhetes: as duas
 categoria: malaga
 slug: caminito-del-rey-bilhetes-esgotados
 fecha: "2026-07-18"
-fecha_actualizacion: "2026-09-20"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -55,7 +55,7 @@ O Caminito del Rey tem **lotação diária limitada** e entre 2016 e 2025 vendeu
 | Bilhete com guia, se for por conta própria | [Caminito del Rey: bilhete com guia oficial](/pt/cities/malaga/activities/caminito-del-rey-bilhete-guia-oficial-sem-transporte), 4,6★ (16.892) | 30 € |
 | Com transporte a partir de Málaga | [Tour guiado com transporte e bilhete](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga), 4,9★ (19.083) | 54 € |
 | Plano B de natureza | [Dólmenes de Antequera e El Torcal](/en/cities/malaga/activities/antequera-dolmens-el-torcal-day-trip-from-malaga), 4,7★ (102) | 65 € |
-| Plano B de aldeias | [Ronda e Setenil de las Bodegas](/en/cities/malaga/activities/ronda-setenil-day-trip-from-malaga), 4,7★ (8.742) | 34 € |
+| Plano B de aldeias | [Ronda e Setenil de las Bodegas](/en/cities/malaga/activities/ronda-setenil-day-trip-from-malaga), 4,7★ (8.742) | 35 € |
 
 ## 1. Volte a ver o site oficial
 

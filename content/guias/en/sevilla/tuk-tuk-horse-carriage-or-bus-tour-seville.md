@@ -4,7 +4,7 @@ descripcion: "Seville: hop-on hop-off bus €28 per person, private tuk tuk €8
 categoria: "sevilla"
 slug: "tuk-tuk-horse-carriage-or-bus-tour-seville"
 fecha: "2026-07-04"
-fecha_actualizacion: "2026-10-21"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -28,7 +28,7 @@ reservasArriba: false
 respuestaCorta: 'If there are **4** of you, a **private tuk tuk** is the cheapest and most comfortable option: **€99** for an hour for all four, **€24.75 each**, with a local driver-guide. For a **couple on a budget**, the **hop-on hop-off bus** (**€28** per person, 24 hours, two walking tours included) or a walking tour. The **horse carriage** is the priciest (**€298** for the private 90-minute ride with a guide, up to 4 people): you choose it for the experience, not the price.'
 faq:
   - pregunta: "How much is a tuk tuk tour in Seville?"
-    respuesta: "Our private 1-hour electric tuk tuk starts at €71; according to the price bands on the tour page, €89 for 2 people and €99 for 4. The 2-hour version is €155 for 2 and €165 for 4. The price is per vehicle, for up to 4 people, with a local driver-guide."
+    respuesta: "Our private 1-hour electric tuk tuk costs €89 for 2 people and €99 for 4. The 2-hour version is €155 for 2 and €165 for 4. The price is per vehicle, for up to 4 people, with a local driver-guide."
   - pregunta: "How much is a horse carriage ride in Seville?"
     respuesta: "The private ride we sell, 90 minutes with coachman and guide, a soft drink and a glass of wine, costs €298 per carriage for up to 4 people. The carriages waiting on the street by the Cathedral or at Plaza de España have fares regulated by the city council: ask the price and length before you get in."
   - pregunta: "Is the Seville hop-on hop-off bus worth it?"

@@ -1,11 +1,11 @@
 ---
-titulo: "Bilbao Kreuzfahrt-Landgang: von Getxo zum Guggenheim (2026)"
+titulo: "Bilbao Kreuzfahrt-Landgang: von Getxo zum Guggenheim (2027)"
 descripcion: "Der Kreuzfahrthafen Bilbao liegt in Getxo, 12-15 km vor der Stadt: Metro (ca. 2 €), Taxi (ca. 35 €), Pläne für 4, 6, 8 Stunden und der Montagsfehler."
 metaTitle: "Bilbao Kreuzfahrt-Landgang: Getxo, Metro, Guggenheim"
 categoria: "bilbao"
 slug: "bilbao-kreuzfahrt-landgang"
 fecha: "2026-08-30"
-fecha_actualizacion: "2026-09-28"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -35,7 +35,7 @@ faq:
   - pregunta: "Wie komme ich vom Terminal in Getxo nach Bilbao?"
     respuesta: "Mit dem Shuttle der Reederei, der Metro oder dem Taxi. Die nächsten Metrostationen sind Gobela und Neguri an der Linie 1, 1-1,5 km zu Fuß. Von dort sind es etwa 20-25 Minuten bis Moyua, 10 Gehminuten vom Guggenheim. Ein Taxi kostet etwa 35 €."
   - pregunta: "Hat das Guggenheim montags geöffnet?"
-    respuesta: "In der Regel nicht. Geöffnet ist dienstags bis sonntags von 10:00 bis 19:00 Uhr. Montags nur an bestimmten Tagen: vom 15. Juni bis 7. September, an einzelnen Ostermontagen und an wenigen Feiertagen wie dem 12. Oktober sowie dem 7. und 28. Dezember 2026."
+    respuesta: "In der Regel nicht. Geöffnet ist dienstags bis sonntags von 10:00 bis 19:00 Uhr. Montags nur an bestimmten Tagen: 2027 am 4. Januar, 22. und 29. März, vom 21. Juni bis 13. September, am 11. Oktober, 1. November sowie am 6. und 27. Dezember."
   - pregunta: "Schafft man San Sebastián bei einem Landgang in Bilbao?"
     respuesta: "Nur bei sehr langer Liegezeit. San Sebastián liegt gut eine Autostunde von Bilbao entfernt. Für 3-4 Stunden vor Ort mit Puffer brauchst du etwa 9-10 Stunden an Land. Mit weniger Zeit bleib in Bilbao und Getxo."
   - pregunta: "Was kann man in der Nähe des Terminals machen, ohne nach Bilbao zu fahren?"
@@ -79,8 +79,8 @@ Am **Kreuzfahrtterminal Getxo** in der Bucht El Abra, neben dem Jachthafen und d
 
 ### Das Guggenheim
 
-- **Öffnungszeiten:** dienstags bis sonntags von 10:00 bis 19:00 Uhr. **Montags geschlossen**, außer vom 15. Juni bis 7. September, an einzelnen Ostermontagen und an wenigen Feiertagen (2026 am 12. Oktober sowie am 7. und 28. Dezember).
-- **Eintritt:** 12 € auf der offiziellen Website, Audioguide inklusive. Plane 2 Stunden drinnen ein; draußen sind Puppy, Maman und Gehrys Gebäude kostenlos.
+- **Öffnungszeiten:** dienstags bis sonntags von 10:00 bis 19:00 Uhr. **Montags geschlossen**, außer 2027 am 4. Januar, 22. und 29. März, vom 21. Juni bis 13. September, am 11. Oktober, 1. November sowie am 6. und 27. Dezember.
+- **Eintritt:** 15 € auf der offiziellen Website, Audioguide inklusive. Plane 2 Stunden drinnen ein; draußen sind Puppy, Maman und Gehrys Gebäude kostenlos.
 - **Wenig Zeit?** Eine private Führung zeigt dir in 90 Minuten das Wichtigste, Ticket inklusive. Es gibt auch eine 4-Stunden-Variante mit Stadtrundgang, die gut zu einem Landgang passt.
 
 [actividad: guggenheim-bilbao-visita-privada-guia-entrada]
@@ -129,7 +129,7 @@ Der private Ausflug nach Gaztelugatxe holt dich im Hotel in Bilbao ab: Wenn du m
 
 | | Ausflug der Reederei | Auf eigene Faust oder privat |
 | --- | --- | --- |
-| **Preis** | Am höchsten | Metro etwa 2 €, Museum 12 €, Touren ab 36 € |
+| **Preis** | Am höchsten | Metro etwa 2 €, Museum 15 €, Touren ab 36 € |
 | **Bei Verspätung** | Das Schiff wartet | Du bist selbst verantwortlich |
 | **Vorteil** | Keine Sorgen um den Transport | Du bestimmst, was du siehst und wie schnell |
 | **Lohnt sich für** | San Sebastián oder die Küste bei knapper Zeit | Bilbao, Getxo und das Guggenheim |

@@ -1,15 +1,15 @@
 ---
 titulo: 'Biglietti El Escorial: prezzo, gratis mercoledì e domenica, e cosa fare se esauriti'
-descripcion: 'Biglietti per il Monastero dell''Escorial: 14 € l''intero e 22 € con visita guidata. Gratis mercoledì e domenica pomeriggio per la UE, e cosa fare se esauriti.'
+descripcion: 'Biglietti per il Monastero dell''Escorial: 15 € l''intero e 23 € con visita guidata. Gratis mercoledì e domenica pomeriggio per la UE, e cosa fare se esauriti.'
 metaTitle: 'Biglietti El Escorial: prezzo e ingresso gratis'
 categoria: madrid
 slug: escorial-biglietti-esauriti
 fecha: "2026-07-14"
-fecha_actualizacion: "2026-10-04"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
-datosComprobados: '2026-11-06'
+datosComprobados: '2027-01-01'
 imagen_portada: /images/guias/el-escorial-entradas-agotadas.jpg
 imagen_alt: Facciata principale del Real Monastero di San Lorenzo de El Escorial
 tiempo_lectura: 4
@@ -28,17 +28,17 @@ slugs:
   it: escorial-biglietti-esauriti
   pt: escorial-bilhetes-esgotados
 reservasArriba: true
-respuestaCorta: 'Il biglietto intero per il Monastero costa **14 €** (più 0,77 € di commissioni online) su `tickets.patrimonionacional.es`, e la **visita guidata ufficiale 22 €**. **Chiude il lunedì.** Se la tua fascia risulta esaurita, prova un altro orario o la **biglietteria**. I cittadini UE e dell''America Latina entrano **gratis il mercoledì e la domenica pomeriggio**, solo in biglietteria. E un''**escursione da Madrid con ingresso incluso** ti risolve tutto da 62 €.'
+respuestaCorta: 'Il biglietto intero per il Monastero costa **15 €** (più 0,77 € di commissioni online) su `tickets.patrimonionacional.es`, e la **visita guidata ufficiale 23 €**. **Chiude il lunedì.** Se la tua fascia risulta esaurita, prova un altro orario o la **biglietteria**. I cittadini UE e dell''America Latina entrano **gratis il mercoledì e la domenica pomeriggio**, solo in biglietteria. E un''**escursione da Madrid con ingresso incluso** ti risolve tutto da 62 €.'
 webOficial:
   url: https://tickets.patrimonionacional.es/
-  precio: "Ingresso generale 14 €"
+  precio: "Ingresso generale 15 €"
 actividades:
   - escorial-valle-cuelgamuros-excursion-grupo
   - el-escorial-monasterio-entrada
   - tour-privado-escorial-monasterio-real
 faq:
 - pregunta: 'Quanto costa il biglietto per El Escorial?'
-  respuesta: 'L''intero costa 14 € e il ridotto 7 € (dai 5 ai 16 anni, over 65 e studenti fino a 25 anni). Online si aggiungono 0,77 € di commissioni per biglietto. La visita guidata ufficiale costa 22 € (15 € ridotto). I bambini sotto i 5 anni entrano gratis.'
+  respuesta: 'L''intero costa 15 € e il ridotto 8 € (over 65 e studenti fino a 25 anni). Online si aggiungono 0,77 € di commissioni per biglietto. La visita guidata ufficiale costa 23 € (16 € ridotto). Sotto i 18 anni si entra gratis.'
 - pregunta: 'Quando è gratis El Escorial?'
   respuesta: 'Per cittadini e residenti UE e dell''America Latina, il mercoledì e la domenica dalle 15:00 alle 18:00 (da ottobre a marzo) e dalle 15:00 alle 19:00 (da aprile a settembre), senza guida e solo in biglietteria, con un documento. Il 18 maggio e il 12 ottobre è gratis per tutti.'
 - pregunta: 'Che giorno chiude El Escorial?'
@@ -68,10 +68,10 @@ Il Monastero dell'Escorial vende i biglietti sul sito ufficiale di Patrimonio Na
 
 Il sito ufficiale è `tickets.patrimonionacional.es`. Prezzi in vigore dal 16 ottobre 2025:
 
-- **Intero:** 14 € (più 0,77 € di commissioni online).
-- **Ridotto:** 7 €, dai 5 ai 16 anni, over 65 e studenti fino a 25 anni con tessera.
-- **Gratis:** bambini sotto i 5 anni, famiglie numerose, persone con disabilità dal 33 % (e il loro accompagnatore), disoccupati, insegnanti e guide ufficiali. Questi biglietti gratuiti si ritirano solo in biglietteria.
-- **Visita guidata ufficiale:** 22 € (15 € ridotto), circa 2 ore. In spagnolo, dal martedì alla domenica alle 10:30, 11:00, 11:30, 12:00, 12:30 e 13:30. In inglese, dal martedì alla domenica alle 10:45.
+- **Intero:** 15 € (più 0,77 € di commissioni online).
+- **Ridotto:** 8 €, over 65 e studenti fino a 25 anni con tessera.
+- **Gratis:** minori di 18 anni, famiglie numerose, persone con disabilità dal 33 % (e il loro accompagnatore), disoccupati, insegnanti e guide ufficiali. Questi biglietti gratuiti si ritirano solo in biglietteria.
+- **Visita guidata ufficiale:** 23 € (16 € ridotto), circa 2 ore. In spagnolo, dal martedì alla domenica alle 10:30, 11:00, 11:30, 12:00, 12:30 e 13:30. In inglese, dal martedì alla domenica alle 10:45.
 
 **Orari:** dal martedì alla domenica, dalle 10:00 alle 18:00 da ottobre a marzo e dalle 10:00 alle 19:00 da aprile a settembre. **Il lunedì è chiuso.** La biglietteria e l'ingresso chiudono 1 ora e 15 minuti prima (alle 16:45 in inverno, alle 17:45 in estate).
 
@@ -102,7 +102,7 @@ Se non vuoi dipendere dalla biglietteria, un'escursione da Madrid include traspo
 ## Errori da evitare
 
 1. **Andarci di lunedì.** Chiude tutti i lunedì dell'anno.
-2. **Fidarsi di prezzi vecchi.** Alcuni siti indicano ancora 12 €; da ottobre 2025 sono 14 €.
+2. **Fidarsi di prezzi vecchi.** Alcuni siti indicano ancora 12 o 14 €; dal 1° gennaio 2027 sono 15 €.
 3. **Comprare su siti che non sono quello ufficiale.** Gli ingressi gratuiti non si vendono mai online: se un sito ti «vende» un biglietto gratuito, non è quello ufficiale.
 4. **Arrivare all'ultimo momento per l'ingresso gratuito.** L'ingresso chiude 1 h 15 min prima della chiusura.
 

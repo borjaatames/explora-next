@@ -5,7 +5,7 @@ respuestaCorta: 'Consacrez le **jour 1 au Prado** (15 €, à 10 h), au Barrio d
 categoria: "madrid"
 slug: "madrid-en-3-jours"
 fecha: "2026-05-17"
-fecha_actualizacion: "2026-11-01"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -66,7 +66,7 @@ Après des années à accueillir des amis qui viennent à Madrid pour la premiè
 
 La journée qui fait la différence de cet itinéraire : à moins d'une heure, deux monuments qui expliquent l'Espagne mieux que n'importe quel livre.
 
-**L'Escurial.** Palais, monastère, basilique, bibliothèque et panthéon de Philippe II dans un seul édifice, classé au patrimoine mondial. Entrée 14 € (7 € tarif réduit), de 10 h à 18 h en hiver et jusqu'à 19 h d'avril à septembre ; **fermé le lundi** ; gratuit pour les citoyens de l'UE et d'Amérique latine le mercredi et le dimanche à partir de 15 h, avec la queue. Cercanías C-3 depuis Atocha ou Chamartín (1 heure ; 8,50 € aller-retour) puis 15-20 minutes à pied en montée depuis la gare, ou bus 661/664 depuis Moncloa (50 minutes), qui s'arrête près du monastère. 2-3 heures, et prenez une veste : à l'intérieur, il fait froid même en été.
+**L'Escurial.** Palais, monastère, basilique, bibliothèque et panthéon de Philippe II dans un seul édifice, classé au patrimoine mondial. Entrée 15 € (8 € tarif réduit), de 10 h à 18 h en hiver et jusqu'à 19 h d'avril à septembre ; **fermé le lundi** ; gratuit pour les citoyens de l'UE et d'Amérique latine le mercredi et le dimanche à partir de 15 h, avec la queue. Cercanías C-3 depuis Atocha ou Chamartín (1 heure ; 8,50 € aller-retour) puis 15-20 minutes à pied en montée depuis la gare, ou bus 661/664 depuis Moncloa (50 minutes), qui s'arrête près du monastère. 2-3 heures, et prenez une veste : à l'intérieur, il fait froid même en été.
 
 **Vallée de Cuelgamuros**, à 9 km. Jusqu'en 2022, la Vallée de los Caídos : construite entre 1940 et 1958 sur ordre de Franco grâce au travail forcé de prisonniers républicains, c'est aujourd'hui un lieu de mémoire démocratique qui abrite les restes de plus de 33 000 personnes des deux camps ; Franco a été exhumé en 2019. La basilique creusée dans la roche mesure 262 mètres et la croix, 150. Impressionnante comme ouvrage et dérangeante comme histoire, et c'est pour cela qu'elle est nécessaire. Entrée 9 € (4 € tarif réduit), fermée le lundi, gratuite pour l'UE le mercredi et le dimanche après-midi. En voiture, 15 minutes depuis le monastère ; sans voiture, bus local depuis San Lorenzo ou une excursion qui combine les deux. Ceux qui préfèrent la sauter rentrent à Madrid avec l'après-midi libre.
 

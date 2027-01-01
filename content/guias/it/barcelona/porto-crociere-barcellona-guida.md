@@ -5,7 +5,7 @@ metaTitle: "Porto crociere di Barcellona: cosa fare a terra"
 categoria: "barcelona"
 slug: "porto-crociere-barcellona-guida"
 fecha: "2026-08-26"
-fecha_actualizacion: "2026-10-04"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-11-01"
 autor: Borja
 publicada: true
@@ -35,7 +35,7 @@ faq:
   - pregunta: "Si può andare a piedi dal porto crociere di Barcellona alla Rambla?"
     respuesta: "Dal World Trade Center sì: circa 15 minuti. Dal Moll Adossat servono da 25 a 45 minuti a seconda del terminal, lungo un molo senza ombra. Con il caldo o con poco tempo, il Cruise Bus conviene."
   - pregunta: "Come si va dalla nave alla Sagrada Família?"
-    respuesta: "Il modo più rapido è il taxi, circa 20-25 € compreso il supplemento del Moll Adossat. Il più economico è il Cruise Bus fino a Colombo e poi la metro da Drassanes (L3 fino a Diagonal, poi L5 fino a Sagrada Família) con un biglietto singolo da 2,90 €. Prenota prima l'ingresso con orario: non c'è biglietteria."
+    respuesta: "Il modo più rapido è il taxi, circa 20-25 € compreso il supplemento del Moll Adossat. Il più economico è il Cruise Bus fino a Colombo e poi la metro da Drassanes (L3 fino a Diagonal, poi L5 fino a Sagrada Família) con un biglietto singolo da 3 €. Prenota prima l'ingresso con orario: non c'è biglietteria."
   - pregunta: "C'è tempo per visitare Montserrat durante uno scalo?"
     respuesta: "Solo con 8-9 ore in porto. Montserrat è a un'ora di strada e il tour con prelievo al porto che vendiamo dura 8 ore. Con meno tempo, resta a Barcellona."
   - pregunta: "Cosa è chiuso a Barcellona la domenica?"
@@ -72,7 +72,7 @@ Il porto sta riducendo i terminal: il WTC Nord ha chiuso nel 2023, il WTC Sud sm
 
 - **Il Cruise Bus** (ex Portbus o T3) collega i terminal del Moll Adossat con la zona del Monumento a Colombo. Il biglietto giornaliero ti permette di andare e tornare, quindi è quello da comprare se vuoi lasciare gli acquisti a bordo.
 - **I taxi** applicano la tariffa metropolitana: 2,80 € di scatto iniziale, 1,35 € al km nei giorni feriali dalle 8:00 alle 20:00 e 1,66 € di notte, il sabato e nei festivi, più il **supplemento di 4,60 € del Moll Adossat**.
-- **La metro** parte da Drassanes (L3), in fondo alla Rambla. Un biglietto singolo costa 2,90 € e una T-casual 13 € per 10 viaggi, che un gruppo può condividere.
+- **La metro** parte da Drassanes (L3), in fondo alla Rambla. Un biglietto singolo costa 3 € e una T-casual 13,60 € per 10 viaggi, ma è personale: ogni viaggiatore ha bisogno della sua.
 
 **Per la Sagrada Família:** è a circa 3 km in linea d'aria da Colombo. In metro, prendi la L3 da Drassanes a Diagonal e la L5 fino a Sagrada Família, circa 20-25 minuti. Dalla nave, un taxi diretto ti evita il cambio.
 

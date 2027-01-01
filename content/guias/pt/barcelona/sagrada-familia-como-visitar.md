@@ -1,11 +1,11 @@
 ---
 titulo: "Sagrada Família: como visitá-la bem (bilhetes e erros a evitar)"
-descripcion: "Como visitar a Sagrada Família: preços oficiais de 2026, que torre subir, a Hora do Silêncio, o Ano Gaudí, código de vestuário e erros comuns."
+descripcion: "Como visitar a Sagrada Família: preços oficiais de 2027, que torre subir, a Hora do Silêncio, o Ano Gaudí, código de vestuário e erros comuns."
 metaTitle: 'Visitar a Sagrada Família: dicas e erros'
 categoria: "barcelona"
 slug: "sagrada-familia-como-visitar"
 fecha: "2026-06-16"
-fecha_actualizacion: "2026-09-16"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -33,8 +33,8 @@ actividades:
   - sagrada-familia-tour-con-torre
   - park-guell-entrada-zona-monumental
 faq:
-  - pregunta: "Quanto custa o bilhete da Sagrada Família em 2026?"
-    respuesta: "O bilhete básico custa 26 € e inclui o acesso à basílica e um audioguia descarregável em 19 línguas. Acrescentar a subida a uma torre eleva-o para 36 €, e a visita guiada em grupo custa 30 € (40 € com torres). Os residentes em Barcelona têm 50% de desconto durante todo o ano de 2026, o Ano Gaudí, enviando um e-mail para residents@ext.sagradafamilia.org com comprovativo de residência."
+  - pregunta: "Quanto custa o bilhete da Sagrada Família em 2027?"
+    respuesta: "O bilhete básico custa 26 € e inclui o acesso à basílica e um audioguia descarregável em 19 línguas. Acrescentar a subida a uma torre eleva-o para 36 €, e a visita guiada em grupo custa 30 € (40 € com torres)."
   - pregunta: "Com quanta antecedência devo reservar os bilhetes da Sagrada Família?"
     respuesta: "Reserve com 4 a 6 semanas de antecedência para ter um bom horário, e assim que os bilhetes forem postos à venda, cerca de dois meses antes, se visitar em julho, agosto, Semana Santa ou feriados nacionais espanhóis, quando a procura praticamente duplica. Os bilhetes vendem-se apenas online em sagradafamilia.org ou através dos códigos QR de compra à volta da basílica, se houver lotação; não há bilheteira."
   - pregunta: "Vale a pena pagar mais para subir às torres da Sagrada Família?"
@@ -65,7 +65,6 @@ A Sagrada Família recebe cerca de 4,5 milhões de visitantes por ano, vende bil
 
 - Para uma primeira visita, o **bilhete básico com audioguia (26 €)** chega; o audioguia oficial é bom e está disponível em 19 línguas. A visita guiada (30 €) convém-lhe se quiser que lhe expliquem o simbolismo, mas impõe o ritmo.
 - **Descontos:** reformados 21 €, menores de 30 anos com Cartão Jovem e estudantes 24 €. **As crianças com menos de 11 anos entram grátis** (máximo duas por adulto), mas precisam de um bilhete nominativo na mesma compra. Visitantes com deficiência igual ou superior a 65% entram grátis com um acompanhante.
-- **Os residentes em Barcelona têm 50% de desconto durante todo o ano de 2026** (Ano Gaudí): envie um e-mail para `residents@ext.sagradafamilia.org` com o DNI ou o certificado de recenseamento.
 
 ## Quando reservar: esgota
 
@@ -79,7 +78,7 @@ Os bilhetes vendem-se **apenas online** em `sagradafamilia.org`. Não há venda 
 | Na véspera | Lotaria. Improvável na época alta |
 | No próprio dia | Quase impossível. Só cancelamentos |
 
-> **Atenção:** em **julho e agosto, na Semana Santa e nos feriados nacionais espanhóis**, reserve **assim que os bilhetes forem postos à venda, cerca de dois meses antes**. 2026 é o centenário da morte de Gaudí, e a Torre de Jesus (172,5 m, a igreja mais alta do mundo) foi inaugurada a 10 de junho, por isso a procura é maior do que o habitual.
+> **Atenção:** em **julho e agosto, na Semana Santa e nos feriados nacionais espanhóis**, reserve **assim que os bilhetes forem postos à venda, cerca de dois meses antes**. A Torre de Jesus (172,5 m, a igreja mais alta do mundo) foi inaugurada a 10 de junho de 2026, no centenário da morte de Gaudí, e a procura continua elevada.
 
 Se estiver tudo esgotado, veja [o que fazer quando os bilhetes da Sagrada Família estão esgotados](/en/guides/barcelona/sagrada-familia-tickets-sold-out).
 

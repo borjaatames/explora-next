@@ -4,7 +4,7 @@ descripcion: "Grenade en une journée : l'Alhambra à 8 h 30 (22,27 €, à rés
 categoria: "granada"
 slug: "grenade-en-1-jour"
 fecha: "2026-08-09"
-fecha_actualizacion: "2026-09-19"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-11-01"
 autor: Borja
 publicada: true
@@ -98,7 +98,7 @@ Tous les détails sur les billets dans [comment visiter l'Alhambra](/fr/guides/g
 
 ## Après-midi : le centre ancien et la Carrera del Darro
 
-**15 h 30 — Chapelle royale** (7 €, 1 heure) : les tombeaux des Rois catholiques Ferdinand et Isabelle, de Jeanne la Folle et de Philippe le Beau, ainsi que la couronne et le sceptre d'Isabelle. Juste à côté, la **cathédrale** Renaissance (7 € ; 10 € jusqu'au 28 novembre 2026 en raison d'une exposition temporaire). Peu de temps ? Choisissez la Chapelle royale.
+**15 h 30 — Chapelle royale** (7 €, 1 heure) : les tombeaux des Rois catholiques Ferdinand et Isabelle, de Jeanne la Folle et de Philippe le Beau, ainsi que la couronne et le sceptre d'Isabelle. Juste à côté, la **cathédrale** Renaissance (7 € ). Peu de temps ? Choisissez la Chapelle royale.
 
 **16 h 45 — Alcaicería et Carrera del Darro.** Traversez l'Alcaicería (que des souvenirs, cinq minutes) et rejoignez la Plaza Nueva pour la **Carrera del Darro**, la plus belle rue de Grenade, avec la rivière d'un côté et l'Alhambra au-dessus. Arrêtez-vous à **El Bañuelo**, des bains arabes du XIe siècle (5 €, 15 minutes).
 

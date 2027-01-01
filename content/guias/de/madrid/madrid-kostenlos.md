@@ -4,7 +4,7 @@ descripcion: "Madrid kostenlos mit Anspruch: Museen ohne Eintritt, freie Aussich
 categoria: "madrid"
 slug: "madrid-kostenlos"
 fecha: "2026-05-02"
-fecha_actualizacion: "2026-10-23"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -197,7 +197,7 @@ Das ist der ehrlichste Abschnitt dieses Ratgebers. Wenn du nur einmal im Leben n
 
 **1. Museo del Prado (15 €).** Wenn du nur eine kostenpflichtige Sache machst, dann diese. Die kostenlose Stunde ist übersättigt, und du genießt es nicht. 15 € zu zahlen, um 10:00 Uhr bei leerem Museum einzutreten und Velázquez ohne Menschenmenge davor zu sehen, sind die besten 15 €, die du in Madrid ausgeben kannst.
 
-**2. Ausflug nach El Escorial und ins Valle de Cuelgamuros.** 50 km von Madrid entfernt, aber ein anderes Universum. El Escorial kostet 14 € Eintritt, Cuelgamuros weitere 9 €. Es nimmt einen ganzen Tag in Anspruch. Es ist das, woran sich Besucher am meisten erinnern — mehr als an eure kostenlose Stadttour. Wenn du es ohne Auto organisieren willst, gibt es Tagesausflüge, die beide Orte kombinieren — teurer (50–70 €), aber sie regeln den gesamten Transport für dich.
+**2. Ausflug nach El Escorial und ins Valle de Cuelgamuros.** 50 km von Madrid entfernt, aber ein anderes Universum. El Escorial kostet 15 € Eintritt, Cuelgamuros weitere 9 €. Es nimmt einen ganzen Tag in Anspruch. Es ist das, woran sich Besucher am meisten erinnern — mehr als an eure kostenlose Stadttour. Wenn du es ohne Auto organisieren willst, gibt es Tagesausflüge, die beide Orte kombinieren — teurer (50–70 €), aber sie regeln den gesamten Transport für dich.
 
 **3. Ehrliche Flamenco-Show (30–40 €).** Nicht die im touristischen Zentrum (die an der Plaza Mayor mit Abendessen inklusive sind schwach). Ein seriöses Tablao in Lavapiés oder eine Reservierung bei Casa Patas ist das Geld wert, wenn du noch nie echten Flamenco gesehen hast. Einmal im Leben zahlst du.
 

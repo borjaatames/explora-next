@@ -4,7 +4,7 @@ descripcion: "Navidad en Granada 2026: luces de la Plaza del Carmen, mercadillos
 categoria: "granada"
 slug: "navidad-granada"
 fecha: "2026-10-03"
-fecha_actualizacion: "2026-12-03"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-12-03"
 autor: Borja
 publicada: true
@@ -28,14 +28,14 @@ slugs:
   it: natale-a-granada
   pt: natal-em-granada
 reservasArriba: true
-respuestaCorta: 'Las luces se encendieron el **2 de diciembre de 2026** en Puerta Real y siguen hasta el 6 de enero, de 18:30 a 1:00 en el centro; en 2025 la **Plaza del Carmen** tuvo además un espectáculo de luz y villancicos a las 19:00, 20:00 y 21:00. La **Alhambra** abre en invierno de 8:30 a 18:00 y **cierra solo el 25 de diciembre y el 1 de enero**; sus entradas de Navidad vuelan. Además: **Sierra Nevada** a unos 30 km (abrió el 29 de noviembre en 2025), la **Cabalgata** del 5 de enero a las 17:00 y el **2 de enero**, Día de la Toma, con la **Alcazaba gratis** y la tradición de tocar la campana de la Torre de la Vela (cerrada temporalmente desde los terremotos de agosto de 2026: comprueba si abre).'
+respuestaCorta: 'Las luces se encendieron el **2 de diciembre de 2026** en Puerta Real y siguen hasta el 6 de enero, de 18:30 a 1:00 en el centro; en 2025 la **Plaza del Carmen** tuvo además un espectáculo de luz y villancicos a las 19:00, 20:00 y 21:00. La **Alhambra** abre en invierno de 8:30 a 18:00 y **cierra solo el 25 de diciembre y el 1 de enero**; sus entradas de Navidad vuelan. Además: **Sierra Nevada** a unos 30 km (abrió el 29 de noviembre en 2025), la **Cabalgata** del 5 de enero a las 17:00 y el **2 de enero**, Día de la Toma, con la **Alcazaba gratis** y la tradición de tocar la campana de la Torre de la Vela (en 2027 no se puede subir: está en restauración).'
 faq:
   - pregunta: "¿Cuándo se encienden las luces de Navidad en Granada en 2026?"
     respuesta: "Se encendieron el miércoles 2 de diciembre de 2026 a las 19:30 en Puerta Real, tras un pasacalles desde la Plaza del Carmen. Son más de 2,7 millones de puntos de luz LED, encendidos cada día desde las 18:30 hasta la 1:00 en el centro (medianoche en los barrios), con horario ampliado los viernes, sábados y vísperas de festivo, hasta el 6 de enero."
   - pregunta: "¿Abre la Alhambra en Navidad?"
     respuesta: "Sí, todos los días menos el 25 de diciembre y el 1 de enero. En invierno abre de 8:30 a 18:00, y la visita nocturna a los Palacios Nazaríes es los viernes y sábados de 20:00 a 21:30. Las entradas salen hasta un año antes y las de los puentes de diciembre y Navidad se agotan pronto: si no hay, una visita guiada con la entrada incluida es la alternativa."
   - pregunta: "¿Qué se celebra en Granada el 2 de enero?"
-    respuesta: "El Día de la Toma, festivo local, que recuerda la entrada de los Reyes Católicos en 1492. Hay acto cívico en el Ayuntamiento y la Capilla Real, con la tremolación del pendón. Ese día el Patronato abre gratis la Alcazaba de la Alhambra, de 8:30 a 18:00, para tocar la campana de la Torre de la Vela (cerrada temporalmente desde los terremotos de agosto de 2026: comprueba si abre ese día); el resto del monumento requiere entrada."
+    respuesta: "El Día de la Toma, festivo local, que recuerda la entrada de los Reyes Católicos en 1492. Hay acto cívico en el Ayuntamiento y la Capilla Real, con la tremolación del pendón. Ese día el Patronato abre gratis la Alcazaba de la Alhambra, de 8:30 a 18:00, para tocar la campana de la Torre de la Vela (en 2027 no se puede subir: la torre está en restauración y el toque es simbólico); el resto del monumento requiere entrada."
   - pregunta: "¿Se puede esquiar en Sierra Nevada en Navidad?"
     respuesta: "Normalmente sí, aunque depende de la nieve. En la temporada 2025-26 la estación abrió el sábado 29 de noviembre con pistas en la zona de Borreguiles, apoyada por cañones de nieve artificial. La fecha de apertura de 2026-27 no se ha anunciado; consulta el estado de pistas en sierranevada.es antes de subir."
   - pregunta: "¿A qué hora es la Cabalgata de Reyes de Granada?"
@@ -132,7 +132,7 @@ Si no esquiáis, la **Alpujarra** en invierno, con chimeneas encendidas y nieve 
 ## Nochevieja, Toma de Granada y Reyes
 
 - **Campanadas:** en la **Plaza del Carmen**, frente al Ayuntamiento.
-- **2 de enero, Día de la Toma:** festivo local. Acto cívico con la tremolación del pendón en el Ayuntamiento y función en la Capilla Real, donde están enterrados los Reyes Católicos. Ese día la **Alcazaba de la Alhambra es gratis** de 8:30 a 18:00 para tocar la campana de la **Torre de la Vela** (cerrada temporalmente desde los terremotos de agosto de 2026: comprueba si abre ese día). Según la tradición, las solteras que la tocan se casan ese año.
+- **2 de enero, Día de la Toma:** festivo local. Acto cívico con la tremolación del pendón en el Ayuntamiento y función en la Capilla Real, donde están enterrados los Reyes Católicos. Ese día la **Alcazaba de la Alhambra es gratis** de 8:30 a 18:00 para tocar la campana de la **Torre de la Vela** (en 2027 no se puede subir: la torre está en restauración y el toque es simbólico). Según la tradición, las solteras que la tocan se casan ese año.
 - **Cabalgata (5 de enero):** a las 17:00 desde la avenida de la Constitución por Gran Vía, Reyes Católicos y la Acera del Darro; hacia las 19:30, espectáculo de drones en el Puente Blanco, y final con los Reyes en el balcón del Ayuntamiento. Para ver bien con niños, busca sitio en Gran Vía, al principio del recorrido.
 
 ## Flamenco en el Sacromonte

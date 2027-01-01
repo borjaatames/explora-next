@@ -5,7 +5,7 @@ respuestaCorta: 'Dos días bastan si **reservas la Alhambra con al menos tres se
 categoria: "granada"
 slug: "granada-en-2-dias"
 fecha: "2026-06-14"
-fecha_actualizacion: "2026-10-31"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-10-27"
 autor: Borja
 publicada: true
@@ -107,7 +107,7 @@ Sácala en `tickets.alhambra-patronato.es`: **22,27 €**, con hora fija para lo
 | 16:30-18:00 | Monasterio de la Cartuja |
 | 18:30-23:00 | Paseo y cena |
 
-**Capilla Real:** los sepulcros de los Reyes Católicos, Juana la Loca y Felipe el Hermoso, la corona y el cetro de Isabel y tablas de Memling y Botticelli. 7 €, 60 minutos. Al lado, la **Catedral** renacentista, blanca y luminosa: 7 € (10 € hasta el 28 de noviembre de 2026, por la exposición Kerygma), con combinada. Los martes hay más gente (los granadinos entran gratis).
+**Capilla Real:** los sepulcros de los Reyes Católicos, Juana la Loca y Felipe el Hermoso, la corona y el cetro de Isabel y tablas de Memling y Botticelli. 7 €, 60 minutos. Al lado, la **Catedral** renacentista, blanca y luminosa: 7 €, con combinada. Los martes hay más gente (los granadinos entran gratis).
 
 **Alcaicería, Bib-Rambla, Madraza y Corral del Carbón.** La Alcaicería es souvenir puro; en Bib-Rambla, una caña sí, comer no. La **Madraza** (oratorio nazarí) y el **Corral del Carbón** (único almacén nazarí de España) son gratis, 15 minutos cada uno.
 

@@ -1,10 +1,10 @@
 ---
 titulo: 'Subir ao Teide: teleférico, autorização para o cume e estrelas'
-descripcion: 'Como subir ao Teide em 2026: o teleférico de 42 € até aos 3.555 m, a autorização de 15 € para o cume no Tenerife ON, o refúgio de Altavista reaberto, os trilhos e as estrelas.'
+descripcion: 'Como subir ao Teide em 2027: o teleférico de 43 € até aos 3.555 m, a autorização de 15 € para o cume no Tenerife ON, o refúgio de Altavista reaberto, os trilhos e as estrelas.'
 categoria: tenerife
 slug: subir-ao-teide
 fecha: "2026-08-01"
-fecha_actualizacion: "2026-09-21"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -23,7 +23,7 @@ slugs:
   it: salire-sul-teide
   pt: subir-ao-teide
 reservasArriba: true
-respuestaCorta: 'O **teleférico** (42 € ida e volta em 2026) sobe em menos de 8 minutos até **La Rambleta (3.555 m)**, onde há dois trilhos para miradouros sem autorização. Os últimos 160 m até ao **cume (3.715 m)** exigem uma **autorização com período horário no Tenerife ON** (15 € para quem não reside nas Canárias). A excursão com teleférico e transfer custa desde 92 €.'
+respuestaCorta: 'O **teleférico** (43 € ida e volta em 2027) sobe em menos de 8 minutos até **La Rambleta (3.555 m)**, onde há dois trilhos para miradouros sem autorização. Os últimos 160 m até ao **cume (3.715 m)** exigem uma **autorização com período horário no Tenerife ON** (15 € para quem não reside nas Canárias). A excursão com teleférico e transfer custa desde 92 €.'
 actividades:
   - teide-teleferico-traslado
   - atardecer-estrellas-teide-telescopio
@@ -100,7 +100,7 @@ Graças à altitude e à **Lei do Céu** que protege a ilha da poluição lumino
 
 ## O prático: preços, autorizações e tempos
 
-- **Teleférico:** cerca de 42 € ida e volta por adulto (21 € crianças), com reserva online obrigatória por período horário; na bilheteira quase nunca há lugares. Do final de outubro a março funciona das 9h00 às 17h00 (última subida às 16h00), e no verão e na Semana Santa até às 18h40. Os períodos da manhã esgotam com uma ou duas semanas na época alta.
+- **Teleférico:** cerca de 43 € ida e volta por adulto (21,50 € crianças), com reserva online obrigatória por período horário; na bilheteira quase nunca há lugares. Do final de outubro a março funciona das 9h00 às 17h00 (última subida às 16h00), e no verão e na Semana Santa até às 18h40. Os períodos da manhã esgotam com uma ou duas semanas na época alta.
 - **Autorização para o cume:** no Tenerife ON, 15 € para visitantes de fora das Canárias, com períodos de 90 minutos. Os novos dias abrem às segundas-feiras às 7h00 e no verão e na Semana Santa esgotam num instante; se não a conseguir, La Rambleta e os seus dois miradouros já ficam a 3.555 m.
 - **Distâncias:** 1 hora a partir de Puerto de la Cruz por La Orotava (TF-21) e 1h45 a partir de Costa Adeje por Vilaflor (TF-51). Dentro do parque não há bombas de gasolina: abasteça antes.
 - **Estacionamento:** escasso no teleférico e nos Roques de García. Chegue antes das 9h00 ou depois das 16h00, ou vá em excursão organizada.

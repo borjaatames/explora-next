@@ -4,7 +4,7 @@ descripcion: "Sevilha: autocarro turístico 28 € por pessoa, tuk-tuk privado 8
 categoria: "sevilla"
 slug: "tuk-tuk-charrete-ou-autocarro-turistico-sevilha"
 fecha: "2026-07-04"
-fecha_actualizacion: "2026-10-21"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -28,7 +28,7 @@ reservasArriba: false
 respuestaCorta: 'Se forem **4**, o **tuk-tuk privado** é o mais barato e confortável: **99 €** por uma hora para os quatro, **24,75 € por pessoa**, com motorista-guia. Em **casal com pouco orçamento**, o **autocarro turístico** (**28 €** por pessoa, 24 horas, com dois tours a pé incluídos) ou um tour a pé. A **charrete** é a mais cara (**298 €** a privada de 1h30 com guia, até 4 pessoas) e escolhe-se pela experiência, não pelo preço.'
 faq:
   - pregunta: "Quanto custa um tuk-tuk em Sevilha?"
-    respuesta: "O nosso tuk-tuk elétrico privado de 1 hora custa desde 71 €; segundo os escalões da ficha, 89 € para 2 pessoas e 99 € para 4. O de 2 horas, 155 € para 2 e 165 € para 4. O preço é por veículo, de até 4 pessoas, e inclui motorista-guia local."
+    respuesta: "O nosso tuk-tuk elétrico privado de 1 hora custa 89 € para 2 pessoas e 99 € para 4. O de 2 horas, 155 € para 2 e 165 € para 4. O preço é por veículo, de até 4 pessoas, e inclui motorista-guia local."
   - pregunta: "Quanto custa um passeio de charrete em Sevilha?"
     respuesta: "O passeio privado que vendemos, de 1h30 com cocheiro e guia, refrigerante e vinho, custa 298 € por charrete de até 4 pessoas. As charretes que esperam na rua junto à Catedral ou na Plaza de España têm tarifa regulada pela Câmara Municipal: pergunte o preço e a duração antes de subir."
   - pregunta: "Vale a pena o autocarro turístico de Sevilha?"

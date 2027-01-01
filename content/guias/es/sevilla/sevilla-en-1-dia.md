@@ -5,7 +5,7 @@ respuestaCorta: 'Un día en Sevilla desde Madrid funciona si coges el **primer A
 categoria: "sevilla"
 slug: "sevilla-en-1-dia"
 fecha: "2026-04-26"
-fecha_actualizacion: "2026-09-28"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -71,7 +71,7 @@ Un día en Sevilla desde Madrid en AVE es **perfectamente factible**: 2 h 30 de 
 ## Lo que se salta hoy
 
 - **Santa Cruz:** bonito pero turistizado; lo pisas de paso entre Alcázar y Catedral, y basta.
-- **Torre del Oro** (3 €) y **Las Setas** (15 €): miradores que no compensan; la Giralda ya te da la vista.
+- **Torre del Oro** (3 €) y **Las Setas** (16 €): miradores que no compensan; la Giralda ya te da la vista.
 - **Casa de Pilatos** (12 €, 1 hora) y **Museo de Bellas Artes**: para la segunda visita.
 - **Flamenco:** los buenos espectáculos son nocturnos y a las 21:00 estás en el tren.
 

@@ -1,10 +1,10 @@
 ---
 titulo: 'Salire sul Teide: funivia, permesso per la vetta e stelle'
-descripcion: 'Come salire sul Teide nel 2026: la funivia da 42 € fino a 3.555 m, il permesso per la vetta da 15 € su Tenerife ON, il rifugio di Altavista riaperto, sentieri e osservazione delle stelle.'
+descripcion: 'Come salire sul Teide nel 2027: la funivia da 43 € fino a 3.555 m, il permesso per la vetta da 15 € su Tenerife ON, il rifugio di Altavista riaperto, sentieri e osservazione delle stelle.'
 categoria: tenerife
 slug: salire-sul-teide
 fecha: "2026-08-01"
-fecha_actualizacion: "2026-09-21"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -23,7 +23,7 @@ slugs:
   it: salire-sul-teide
   pt: subir-ao-teide
 reservasArriba: true
-respuestaCorta: 'La **funivia** (42 € andata e ritorno, dati 2026) sale in meno di 8 minuti fino a **La Rambleta (3.555 m)**, dove due sentieri panoramici non richiedono permesso. Gli ultimi 160 m fino alla **vetta a 3.715 m** richiedono un **permesso a fasce orarie su Tenerife ON** (15 € per i visitatori non residenti alle Canarie). Un tour con biglietto della funivia e transfer parte da 92 €.'
+respuestaCorta: 'La **funivia** (43 € andata e ritorno, dati 2027) sale in meno di 8 minuti fino a **La Rambleta (3.555 m)**, dove due sentieri panoramici non richiedono permesso. Gli ultimi 160 m fino alla **vetta a 3.715 m** richiedono un **permesso a fasce orarie su Tenerife ON** (15 € per i visitatori non residenti alle Canarie). Un tour con biglietto della funivia e transfer parte da 92 €.'
 actividades:
   - teide-teleferico-traslado
   - atardecer-estrellas-teide-telescopio
@@ -65,8 +65,8 @@ opciones:
 
 | Opzione | Punto più alto | Prenotazione | Costo (adulto non residente, 2026) |
 | --- | --- | --- | --- |
-| Solo funivia | 3.555 m | Fascia oraria della funivia | 42 € andata e ritorno |
-| Funivia + sentiero della vetta | 3.715 m | Funivia + permesso Tenerife ON | 42 € + 15 € |
+| Solo funivia | 3.555 m | Fascia oraria della funivia | 43 € andata e ritorno |
+| Funivia + sentiero della vetta | 3.715 m | Funivia + permesso Tenerife ON | 43 € + 15 € |
 | A piedi da Montaña Blanca | 3.555 m (vetta con permesso) | Tenerife ON | 6 € nei giorni feriali, 10 € nel fine settimana |
 | Notte al rifugio di Altavista | 3.715 m all'alba | Prenotazione del rifugio (permesso incluso) | 71 € a notte |
 | Tour con transfer | 3.555 m | Il tour include la funivia | Da 92 € |
@@ -75,7 +75,7 @@ opciones:
 
 Parte dalla **stazione a valle (2.356 m)** sulla strada TF-21 e sale in **meno di 8 minuti** fino a **La Rambleta (3.555 m)**.
 
-- **Prezzi (dati 2026):** 42 € andata e ritorno per adulti non residenti, 21 € per bambini dai 3 ai 13 anni; solo andata 23,50 €.
+- **Prezzi (dati 2027):** 43 € andata e ritorno per adulti non residenti, 21,50 € per bambini dai 3 ai 13 anni; solo andata 23,50 € nel 2026.
 - **Orari:** dalle 9:00 alle 17:00 da fine ottobre a marzo (ultima salita alle 16:00), fino alle 18:40 d'estate e a Pasqua.
 - **Prenota online** per un orario fisso: in alta stagione le fasce del mattino finiscono per prime e il parcheggio ha solo circa 220 posti.
 

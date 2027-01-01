@@ -4,7 +4,7 @@ descripcion: "Guida di Maiorca: Cattedrale di Palma, Serra de Tramuntana, Vallde
 categoria: "mallorca"
 slug: "cosa-vedere-a-maiorca"
 fecha: "2026-09-18"
-fecha_actualizacion: "2026-10-20"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -83,7 +83,7 @@ La città murata di **Alcúdia** con la romana Pollentia, le spiagge per famigli
 | Luogo | Prezzo | Orario |
 | --- | --- | --- |
 | Cattedrale di Palma | 10 €, gratis sotto i 10 anni; terrazze 20 € in più con guida e prenotazione | Lun-sab 10:00-17:15 (18:15 d'estate); domenica chiusa ai turisti. Il 2 febbraio e l'11 novembre, «l'otto» del rosone all'alba (apertura alle 8:00) |
-| Almudaina | 7 €, gratis per i cittadini UE mercoledì e giovedì pomeriggio | Chiuso il lunedì |
+| Almudaina | 10 €, gratis per i cittadini UE mercoledì e domenica pomeriggio | Chiuso il lunedì |
 | Castell de Bellver | 4 €, gratis la domenica; bus 4 o 20 min a piedi | Chiuso il lunedì |
 | Treno di Sóller | 30 € andata e ritorno; tram per il porto a parte, 9 € a tratta | Partenze 10:10, 10:50, 12:15, 13:30, 15:10 |
 | Cuevas del Drach | 18,50 € online (11,50 € dai 3 ai 12 anni); **prenota online, va esaurito** | Turni alle 10, 11, 12, 14, 15, 16 e 17 da aprile a ottobre; quattro in inverno |

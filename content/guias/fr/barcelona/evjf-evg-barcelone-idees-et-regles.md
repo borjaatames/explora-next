@@ -5,7 +5,7 @@ metaTitle: "EVJF ou EVG à Barcelone : activités et règles"
 categoria: "barcelona"
 slug: "evjf-evg-barcelone-idees-et-regles"
 fecha: "2026-07-31"
-fecha_actualizacion: "2026-09-20"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -54,7 +54,7 @@ Barcelone reste une destination d'enterrements de vie de jeune fille et de garç
 
 | Activité | Durée | Prix | Pour quel groupe |
 | --- | --- | --- | --- |
-| [Dégustation de vins sur un rooftop à Barcelone : 6 vins espagnols](/fr/cities/barcelona/activities/barcelona-degustation-vins-rooftop) | 2 h | 48 € par personne | Six vins espagnols : effervescent, blancs, rosé et rouges |
+| [Dégustation de vins sur un rooftop à Barcelone : 6 vins espagnols](/fr/cities/barcelona/activities/barcelona-degustation-vins-rooftop) | 2 h | 60 € par personne | Six vins espagnols : effervescent, blancs, rosé et rouges |
 | [Sip & paint avec sangria](/en/cities/barcelona/activities/barcelona-sip-and-paint-with-sangria) | 2 h 30 | 19 € par personne | Groupes qui veulent rire sans sortir la nuit |
 | [Boat party en catamaran avec DJ](/en/cities/barcelona/activities/barcelona-boat-party-catamaran-dj) | 2 h | 53,10 € par personne | Groupes qui ont envie de faire la fête ; pas de sortie en hiver |
 | [Cours de salsa avec sangria sur toit-terrasse](/en/cities/barcelona/activities/barcelona-salsa-class-and-sangria-rooftop) | 2 h | 48,60 € par personne | Groupes qui veulent danser ; sans expérience |

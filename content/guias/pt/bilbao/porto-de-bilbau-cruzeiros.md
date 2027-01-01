@@ -1,11 +1,11 @@
 ---
-titulo: "Porto de Bilbau para cruzeiros: de Getxo ao Guggenheim na sua escala (2026)"
+titulo: "Porto de Bilbau para cruzeiros: de Getxo ao Guggenheim na sua escala (2027)"
 descripcion: "Escala de cruzeiro em Bilbau: o terminal fica em Getxo, a 12-15 km. Metro linha 1 (cerca de 2 €), táxi (cerca de 35 €), o que ver em 4, 6 e 8 horas e o erro da segunda-feira."
 metaTitle: "Porto de Bilbau em cruzeiro: Getxo, metro e Guggenheim"
 categoria: "bilbao"
 slug: "porto-de-bilbau-cruzeiros"
 fecha: "2026-08-30"
-fecha_actualizacion: "2026-09-28"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -35,7 +35,7 @@ faq:
   - pregunta: "Como se vai do terminal de cruzeiros de Getxo até Bilbau?"
     respuesta: "Com o vaivém da sua companhia, de metro ou de táxi. As estações de metro mais próximas são Gobela e Neguri, da linha 1, a 1-1,5 km a pé. A partir daí, cerca de 20-25 minutos até Moyua, a 10 minutos a pé do Guggenheim. O táxi custa cerca de 35 €."
   - pregunta: "O Guggenheim abre à segunda-feira?"
-    respuesta: "Normalmente não. Abre de terça a domingo, das 10h00 às 19h00. À segunda-feira só abre em datas concretas: de 15 de junho a 7 de setembro, na Semana Santa e em alguns feriados, como 12 de outubro e 7 e 28 de dezembro de 2026."
+    respuesta: "Normalmente não. Abre de terça a domingo, das 10h00 às 19h00. À segunda-feira só abre em datas concretas: em 2027, 4 de janeiro, 22 e 29 de março, de 21 de junho a 13 de setembro, 11 de outubro, 1 de novembro e 6 e 27 de dezembro."
   - pregunta: "Dá tempo de ir a San Sebastián a partir do porto de Bilbau?"
     respuesta: "Só com uma escala muito longa. San Sebastián fica a pouco mais de uma hora de estrada de Bilbau, por isso precisa de cerca de 9-10 horas em terra para lá estar 3-4 horas com margem. Com menos tempo, fique por Bilbau e Getxo."
   - pregunta: "O que se pode fazer perto do terminal sem ir a Bilbau?"
@@ -79,8 +79,8 @@ No **terminal de cruzeiros de Getxo**, no Abra, junto à marina e à **praia de 
 
 ### O Guggenheim
 
-- **Horário:** de terça a domingo, das 10h00 às 19h00. **Fecha à segunda-feira**, exceto de 15 de junho a 7 de setembro, na Semana Santa e em alguns feriados (em 2026, 12 de outubro e 7 e 28 de dezembro).
-- **Bilhete:** 12 € no site oficial, com audioguia. Lá dentro conte com 2 horas; por fora, o Puppy, a Maman e o edifício de Gehry são gratuitos.
+- **Horário:** de terça a domingo, das 10h00 às 19h00. **Fecha à segunda-feira**, exceto, em 2027, 4 de janeiro, 22 e 29 de março, de 21 de junho a 13 de setembro, 11 de outubro, 1 de novembro e 6 e 27 de dezembro.
+- **Bilhete:** 15 € no site oficial, com audioguia. Lá dentro conte com 2 horas; por fora, o Puppy, a Maman e o edifício de Gehry são gratuitos.
 - **Com pouco tempo:** uma visita guiada privada leva-o ao essencial em hora e meia, com bilhete incluído. Há uma opção de 4 horas que junta a cidade, ideal para uma escala.
 
 [actividad: guggenheim-bilbao-visita-privada-guia-entrada]
@@ -128,7 +128,7 @@ A excursão privada a Gaztelugatxe faz a recolha no seu hotel de Bilbau: se cheg
 
 | | Excursão do navio | Por conta própria ou em privado |
 | --- | --- | --- |
-| **Preço** | O mais alto | Metro cerca de 2 €, museu 12 €, tours desde 36 € |
+| **Preço** | O mais alto | Metro cerca de 2 €, museu 15 €, tours desde 36 € |
 | **Se houver atraso** | O navio espera por si | É responsável por voltar a tempo |
 | **Vantagem** | Sem se preocupar com o transporte | Escolhe o que ver e a que ritmo |
 | **Quando compensa** | San Sebastián ou a costa com escala apertada | Bilbau, Getxo e o Guggenheim |

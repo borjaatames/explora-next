@@ -4,7 +4,7 @@ descripcion: "Montserrat on a group tour from €47, or private from €419 each
 categoria: "barcelona"
 slug: "private-or-group-day-trip-from-barcelona"
 fecha: "2026-09-11"
-fecha_actualizacion: "2026-09-26"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -77,7 +77,7 @@ opciones:
 | Montserrat and Gaudí crypt (Colònia Güell) | — | [about €286](/en/cities/barcelona/activities/montserrat-gaudi-crypt-colonia-guell-private-tour) | about €186 | — |
 | Montserrat and Sagrada Família | — | [about €270](/en/cities/barcelona/activities/montserrat-and-sagrada-familia-day-trip) | about €196 | — |
 | Girona, Besalú and Rupit with lunch | — | [about €340](/en/cities/barcelona/activities/girona-besalu-rupit-private-day-trip-from-barcelona) | about €207 | — |
-| Full day in Barcelona with Sagrada Família | [€129](/en/cities/barcelona/activities/barcelona-in-one-day-sagrada-familia-park-guell) small group | [€329](/en/cities/barcelona/activities/best-of-barcelona-private-tour-sagrada-familia) (€658) | €209 (€836) | €169 (€1,014) |
+| Full day in Barcelona with Sagrada Família | [€109](/en/cities/barcelona/activities/barcelona-in-one-day-sagrada-familia-park-guell) small group | [€329](/en/cities/barcelona/activities/best-of-barcelona-private-tour-sagrada-familia) (€658) | €209 (€836) | €169 (€1,014) |
 
 "From" prices on our tour pages as of 1 November 2026; the final amount depends on the date and option. "—" means we don't offer that version or the page gives no price for that group size.
 

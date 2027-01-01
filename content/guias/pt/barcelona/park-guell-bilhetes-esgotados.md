@@ -5,7 +5,7 @@ metaTitle: 'Bilhetes Park Güell esgotados: o que fazer'
 categoria: barcelona
 slug: park-guell-bilhetes-esgotados
 fecha: "2026-08-25"
-fecha_actualizacion: "2026-09-21"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -64,7 +64,7 @@ O Park Güell vende os bilhetes com hora marcada e com uma lotação fixa de **7
 | Só o bilhete | [Bilhete sem filas para a zona monumental](/en/cities/barcelona/activities/park-guell-admission-ticket), 4,4★ (81.572) | 21,5 € |
 | Bilhete e casa de Gaudí | [Park Güell + Casa Museu Gaudí](/en/cities/barcelona/activities/park-guell-and-gaudi-house-museum-ticket), 4,5★ (7.565) | 28 € |
 | Com guia lá dentro | [Tour da Sagrada Família e do Park Güell](/en/cities/barcelona/activities/sagrada-familia-and-park-guell-guided-tour), 4,8★ (6.776) | 104 € |
-| Barcelona num dia | [Sagrada Família, Park Güell e centro](/en/cities/barcelona/activities/barcelona-in-one-day-sagrada-familia-park-guell), 4,9★ (15.762) | 129 € |
+| Barcelona num dia | [Sagrada Família, Park Güell e centro](/en/cities/barcelona/activities/barcelona-in-one-day-sagrada-familia-park-guell), 4,9★ (15.762) | 109 € |
 
 ## 1. Volte a consultar o site oficial (e como)
 

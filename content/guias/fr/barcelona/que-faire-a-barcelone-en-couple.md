@@ -5,7 +5,7 @@ metaTitle: "Que faire à Barcelone en couple : idées romantiques et prix"
 categoria: "barcelona"
 slug: "que-faire-a-barcelone-en-couple"
 fecha: "2026-08-25"
-fecha_actualizacion: "2026-12-03"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -57,7 +57,7 @@ Barcelone a tout ce que demande un voyage en couple : la mer, des couchers de so
 | [Tapas, vin et flamenco, visite privée](/fr/cities/barcelona/activities/barcelona-visite-privee-tapas-vin-flamenco) | 3 h | 228 € (114 € par personne) | Une soirée complète sans rien organiser |
 | [Flamenco au Palau Dalmases](/en/cities/barcelona/activities/palau-dalmases-flamenco-show-17th-century-palace) | 50-55 min | À partir de 60 € | Du flamenco dans un palais baroque |
 | [La Pedrera de nuit avec cava](/en/cities/barcelona/activities/casa-mila-night-experience-cava) | 1 h 30 | 79 € | Spectacle de lumière sur le toit-terrasse |
-| [Dégustation de vins sur toit-terrasse](/fr/cities/barcelona/activities/barcelona-degustation-vins-rooftop) | 2 h | 96 € | Six vins avec vue, en journée |
+| [Dégustation de vins sur toit-terrasse](/fr/cities/barcelona/activities/barcelona-degustation-vins-rooftop) | 2 h | 120 € | Six vins avec vue, en journée |
 | [Séance photo privée VIP](/en/cities/barcelona/activities/vip-private-photoshoot-barcelona) | 1 h | 125 € la séance | Anniversaires, lunes de miel, demandes en mariage |
 | [Tablao de Carmen avec dîner](/en/cities/barcelona/activities/tablao-de-carmen-flamenco-dinner-show-poble-espanyol) | Environ 3 h avec dîner | À partir de 176 € | Dîner pendant le spectacle |
 
@@ -94,7 +94,7 @@ Si vous préférez dîner pendant le spectacle, le **Tablao de Carmen**, dans le
 
 ## En journée : du vin avec vue et des photos
 
-- **Dégustation de vins sur un toit-terrasse :** six vins espagnols (effervescent, blancs, rosé et rouges) avec des amuse-bouches, sur un toit-terrasse donnant sur la plaça de Catalunya et le Passeig de Gràcia. Séances entre 12 h et 18 h, 48 € par personne.
+- **Dégustation de vins sur un toit-terrasse :** six vins espagnols (effervescent, blancs, rosé et rouges) avec des amuse-bouches, sur un toit-terrasse donnant sur la plaça de Catalunya et le Passeig de Gràcia. Séances entre 12 h et 18 h, 60 € par personne.
 - **Séance photo privée VIP :** une heure avec un photographe professionnel dans les lieux les plus connus de la ville, dont l'extérieur de la Sagrada Família, et 45-50 photos retouchées pour 125 € la séance, pas par personne.
 
 [actividad: barcelona-cata-de-vinos-azotea]

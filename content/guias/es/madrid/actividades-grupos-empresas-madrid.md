@@ -5,7 +5,7 @@ metaTitle: "Actividades para grupos y empresas en Madrid, con precios"
 categoria: "madrid"
 slug: "actividades-grupos-empresas-madrid"
 fecha: "2026-09-07"
-fecha_actualizacion: "2026-10-07"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -33,7 +33,7 @@ faq:
   - pregunta: "¿Y si somos 8 o 10 personas?"
     respuesta: "Los tuk-tuks llevan hasta 4 personas: para 8 reservad dos (158 € en la ruta del centro) y para 10, tres (237 €). Las tablas de precios de los tours privados a pie llegan a 6 personas; para más, comprobad el total en el calendario de reserva de la ficha al indicar vuestro número, o haced dos reservas a la misma hora."
   - pregunta: "¿Qué actividad de team building hay en Madrid?"
-    respuesta: "El taller de paella y sangría (64 € por persona, 3 horas, junto a Sol) es el más participativo: cocina todo el grupo y la paella es la comida o la cena. Ojo, es un grupo compartido, no privado. Para algo solo vuestro, el paseo privado por las tabernas centenarias o una cata en bodega con grupos de 8 como máximo."
+    respuesta: "El taller de paella y sangría (59 € por persona, 3 horas, junto a Sol) es el más participativo: cocina todo el grupo y la paella es la comida o la cena. Ojo, es un grupo compartido, no privado. Para algo solo vuestro, el paseo privado por las tabernas centenarias o una cata en bodega con grupos de 8 como máximo."
   - pregunta: "¿Las actividades privadas incluyen recogida en el hotel?"
     respuesta: "Algunas sí: la excursión privada a El Escorial (recogida y regreso al hotel), la visita privada al Palacio Real, la del Prado y el paseo por las tabernas centenarias ofrecen recogida. Los tours a pie de la Gran Vía y del Madrid judío empiezan en un punto de encuentro."
   - pregunta: "¿Se pueden cancelar si cambia el número de asistentes?"
@@ -59,8 +59,8 @@ Organizar algo para un grupo de amigos, una familia grande o un equipo de trabaj
 | [El Escorial y Cuelgamuros, privado](/ciudades/madrid/actividades/tour-privado-escorial-monasterio-real) | 5 h 30 min | 1.920 € para 6 | Excursión de día con recogida y entradas |
 | [Tabernas centenarias, paseo privado](/ciudades/madrid/actividades/tour-privado-tabernas-centenarias-madrid) | 2 h 10 min | 127 € por persona | Afterwork o cena de equipo |
 | [Madrid judío, tour privado](/ciudades/madrid/actividades/tour-privado-historia-judia-madrid) | 2 h | 450 € para 6 | Grupos con interés por la historia |
-| [Palacio Real, visita privada](/ciudades/madrid/actividades/palacio-real-visita-privada-guia-oficial) | 2 h 30 min | 141 € por persona | Visita cultural a la hora que elijáis |
-| [Taller de paella y sangría](/ciudades/madrid/actividades/taller-paella-sangria-madrid-centro) | 3 h | 64 € por persona | Team building informal (grupo compartido) |
+| [Palacio Real, visita privada](/ciudades/madrid/actividades/palacio-real-visita-privada-guia-oficial) | 2 h 30 min | 148,44 € por persona | Visita cultural a la hora que elijáis |
+| [Taller de paella y sangría](/ciudades/madrid/actividades/taller-paella-sangria-madrid-centro) | 3 h | 59 € por persona | Team building informal (grupo compartido) |
 | [Bodega familiar con sumiller](/ciudades/madrid/actividades/bodega-familiar-madrid-cata-sumiller-medio-dia) | 4 h 30 min | 110 € por persona | Grupos de hasta 8 |
 
 Precios «desde» de cada ficha a 1 de noviembre de 2026; pueden variar según la fecha.
@@ -115,7 +115,7 @@ El conductor y un **guía oficial** os recogen en el hotel a las 9:00 o a las 10
 
 ## Visitas culturales privadas
 
-La **visita privada al Palacio Real** (141 € por persona, mínimo 2) incluye guía oficial, entrada sin colas y recogida en el hotel, y elegís la hora de inicio. La del **Museo del Prado** (146 € por persona) dura tres horas. Son buena opción para clientes o visitantes que vienen por trabajo y tienen una mañana libre.
+La **visita privada al Palacio Real** (148,44 € por persona, mínimo 2) incluye guía oficial, entrada sin colas y recogida en el hotel, y elegís la hora de inicio. La del **Museo del Prado** (146 € por persona) dura tres horas. Son buena opción para clientes o visitantes que vienen por trabajo y tienen una mañana libre.
 
 [actividad: palacio-real-visita-privada-guia-oficial]
 

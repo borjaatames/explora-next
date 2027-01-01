@@ -1,10 +1,10 @@
 ---
 titulo: 'Timanfaya: come visitarlo, biglietti con orario e cosa vedere'
-descripcion: 'Come visitare il Parco Nazionale di Timanfaya nel 2026: il biglietto da 30 € solo online e con orario, se si può entrare in auto, la Ruta de los Volcanes, El Diablo, i percorsi guidati gratuiti e l''ora migliore per andare.'
+descripcion: 'Come visitare il Parco Nazionale di Timanfaya nel 2027: il biglietto da 30 € solo online e con orario, se si può entrare in auto, la Ruta de los Volcanes, El Diablo, i percorsi guidati gratuiti e l''ora migliore per andare.'
 categoria: lanzarote
 slug: timanfaya-come-visitarlo
 fecha: "2026-05-27"
-fecha_actualizacion: "2026-09-26"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -33,7 +33,7 @@ faq:
 - pregunta: Si può entrare a Timanfaya con la propria auto?
   respuesta: 'Sì, fino al parcheggio dell''Islote de Hilario, dove si trovano il ristorante El Diablo e la partenza della Ruta de los Volcanes. Dal controllo di El Taro fino al parcheggio bisogna restare dentro il veicolo, e non si può circolare liberamente nel parco né in auto né a piedi.'
 - pregunta: Quanto costa il biglietto per Timanfaya?
-  respuesta: '30 € per adulto nel 2026, con i bambini da 0 a 6 anni gratis. Si compra solo sul sito dei Centros de Arte, Cultura y Turismo del Cabildo, per un giorno e un orario precisi, senza cambi né rimborsi.'
+  respuesta: '30 € per adulto nel 2027, con i bambini da 0 a 6 anni gratis. Si compra solo sul sito dei Centros de Arte, Cultura y Turismo del Cabildo, per un giorno e un orario precisi, senza cambi né rimborsi.'
 - pregunta: Quanto dura la visita alle Montañas del Fuego?
   respuesta: 'Il Cabildo calcola circa 90 minuti in totale. La Ruta de los Volcanes in autobus dura circa 35-40 minuti e gli autobus partono più o meno ogni 20 minuti; il resto è l''attesa, le dimostrazioni geotermiche e il belvedere.'
 - pregunta: Si può camminare a Timanfaya?
@@ -51,7 +51,7 @@ opciones:
     etiqueta: A piedi sulla lava
 ---
 
-**Timanfaya è il motivo per cui Lanzarote non somiglia a nient'altro.** Tra il 1° settembre 1730 e aprile 1736 una catena di vulcani non smise di eruttare e seppellì paesi e terreni coltivati del sud-ovest dell'isola; nel 1824 ci fu un'altra eruzione, più breve. Oggi circa 51 km² sono **Parco Nazionale** e l'unico modo per percorrerne l'interno è la **Ruta de los Volcanes** delle **Montañas del Fuego**, gestite dal Cabildo. Questa guida riassume come funziona a ottobre 2026.
+**Timanfaya è il motivo per cui Lanzarote non somiglia a nient'altro.** Tra il 1° settembre 1730 e aprile 1736 una catena di vulcani non smise di eruttare e seppellì paesi e terreni coltivati del sud-ovest dell'isola; nel 1824 ci fu un'altra eruzione, più breve. Oggi circa 51 km² sono **Parco Nazionale** e l'unico modo per percorrerne l'interno è la **Ruta de los Volcanes** delle **Montañas del Fuego**, gestite dal Cabildo. Questa guida riassume come funziona a gennaio 2027.
 
 ## Quale opzione scegliere?
 

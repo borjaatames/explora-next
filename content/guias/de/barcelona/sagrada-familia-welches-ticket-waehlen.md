@@ -5,7 +5,7 @@ metaTitle: 'Sagrada Familia Tickets: Vergleich, mit Turm'
 categoria: "barcelona"
 slug: "sagrada-familia-welches-ticket-waehlen"
 fecha: "2026-05-01"
-fecha_actualizacion: "2026-10-14"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -44,7 +44,7 @@ opciones:
     etiqueta: Kleine Gruppe
 faq:
   - pregunta: "Welches Sagrada Familia Ticket ist das günstigste?"
-    respuesta: "Auf der offiziellen Website kostet das Basisticket mit Audioguide-App 26 €, mit Turm 36 € (Stand 2026). Unter den buchbaren Optionen ist das Ticket mit Audioguide ab 34 € das günstigste. Es lohnt sich vor allem, wenn die offizielle Website für deinen Tag ausverkauft ist."
+    respuesta: "Auf der offiziellen Website kostet das Basisticket mit Audioguide-App 26 €, mit Turm 36 € (Stand 2027). Unter den buchbaren Optionen ist das Ticket mit Audioguide ab 34 € das günstigste. Es lohnt sich vor allem, wenn die offizielle Website für deinen Tag ausverkauft ist."
   - pregunta: "Kann ich mir aussuchen, auf welchen Turm ich gehe?"
     respuesta: "Nein. Bei der Führung mit Turm ist nur ein Turm geöffnet, und die Basilika teilt ihn je nach Tag und Bauarbeiten zu (Geburts- oder Passionsfassade). Hoch geht es mit dem Aufzug, runter über eine enge Wendeltreppe."
   - pregunta: "Dürfen Kinder auf die Türme?"
@@ -61,23 +61,23 @@ Die Sagrada Família lässt sich auf sieben verschiedene Arten buchen. Drei Opti
 |---|---|---|---|---|
 | [Ticket mit Audioguide](/en/cities/barcelona/activities/sagrada-familia-ticket-audio-guide) | 34 € | 1-2 Std. | Auf eigene Faust, Audioguide in 16 Sprachen | Die günstigste Option, im eigenen Tempo |
 | [Führung mit Turmaufstieg](/en/cities/barcelona/activities/sagrada-familia-tour-with-tower-access) | 75 € | 1,5-2 Std. | Führung + optionaler Turmaufstieg | Die einzige Option mit Zugang zu einem Turm |
-| [Führung in kleiner Gruppe](/en/cities/barcelona/activities/sagrada-familia-small-group-tour) | 99 € | 1 Std. 45 Min. | Führung, kleine Gruppe, barrierefreier Zugang | Wer eine kleine Gruppe wichtiger findet als den Preis |
+| [Führung in kleiner Gruppe](/en/cities/barcelona/activities/sagrada-familia-small-group-tour) | 59 € | 1 Std. 45 Min. | Führung, kleine Gruppe, barrierefreier Zugang | Wer eine kleine Gruppe wichtiger findet als den Preis |
 
 ## Kombi-Tickets mit Park Güell und anderen Sehenswürdigkeiten
 
 | Option | Ab | Dauer | Enthalten | Ideal für |
 |---|---|---|---|---|
 | [Führung Sagrada Família + Park Güell](/en/cities/barcelona/activities/sagrada-familia-and-park-guell-guided-tour) | 104 € | 4 Std. | Nur diese beiden Monumente, mit Guide | Wer beide mit Führung sehen will, ohne den ganzen Tag zu opfern |
-| [Barcelona an einem Tag: Sagrada Família und Park Güell](/en/cities/barcelona/activities/barcelona-in-one-day-sagrada-familia-park-guell) | 129 € | 7 Std. | Montjuïc, Altstadt, Passeig de Gràcia + beide Monumente | Wer das Wichtigste von Barcelona an einem einzigen Tag sehen will |
+| [Barcelona an einem Tag: Sagrada Família und Park Güell](/en/cities/barcelona/activities/barcelona-in-one-day-sagrada-familia-park-guell) | 109 € | 7 Std. | Montjuïc, Altstadt, Passeig de Gràcia + beide Monumente | Wer das Wichtigste von Barcelona an einem einzigen Tag sehen will |
 | [Das Beste von Barcelona privat, mit Sagrada Família](/en/cities/barcelona/activities/best-of-barcelona-private-tour-sagrada-familia) | ab 658 €/Gruppe (1-2 Personen) | 7 Std. | Montjuïc, Gotisches Viertel, Passeig de Gràcia + Sagrada Família, **ohne Park Güell** | Wer eine private Tagestour mit Fokus auf den Rest der Stadt sucht |
 
 ## In 30 Sekunden entscheiden
 
 - **Nur die Basilika, knappes Budget:** Ticket mit Audioguide (34 €).
 - **Du willst auf einen Turm:** Das geht nur mit der Führung mit Turm (75 €).
-- **Kleine Gruppe ohne Turm:** Führung in kleiner Gruppe (99 €).
+- **Kleine Gruppe ohne Turm:** Führung in kleiner Gruppe (59 €).
 - **Park Güell auch, aber nicht den ganzen Tag:** Kombi-Führung (104 €), 4 Stunden.
-- **Ganz Barcelona an einem Tag:** die Tagestour (129 €).
+- **Ganz Barcelona an einem Tag:** die Tagestour (109 €).
 - **Alles privat:** Die private Tagestour (ab 658 €) enthält die Sagrada Família, aber nicht den Park Güell.
 
 ## Was die Kombi-Touren wirklich enthalten
@@ -85,14 +85,14 @@ Die Sagrada Família lässt sich auf sieben verschiedene Arten buchen. Drei Opti
 Die vier Kombi-Angebote sehen ähnlich aus, laufen in der Basilika aber unterschiedlich ab:
 
 - **Führung Sagrada Família + Park Güell (104 €):** Der Guide geht mit dir in beide Monumente. Start ist um 10:00 Uhr am Park Güell (Carrer d'Olot, 24), mit Transfer zur Basilika. Maximal 16 Personen; nicht für Rollstühle geeignet.
-- **Barcelona an einem Tag (129 €):** Beide Eintritte sind inklusive, aber der Guide erklärt die Sagrada Família nur von außen. Den Innenraum besuchst du allein mit der Audioguide-App. Treffpunkt um 9:00 Uhr an der Rambla 97, keine Hotelabholung. Bewertung 4,9/5 aus über 15.000 Bewertungen.
+- **Barcelona an einem Tag (109 €):** Beide Eintritte sind inklusive, aber der Guide erklärt die Sagrada Família nur von außen. Den Innenraum besuchst du allein mit der Audioguide-App. Treffpunkt um 9:00 Uhr an der Rambla 97, keine Hotelabholung. Bewertung 4,9/5 aus über 15.000 Bewertungen.
 - **Die Privattour** umfasst Hotelabholung, privaten Transport und einen privaten Guide, aber nicht den Park Güell.
 
 [actividad: sagrada-familia-park-guell-tour-guiado]
 
 ## Lohnt sich ein Ticket über einen Wiederverkäufer?
 
-Die offizielle Website verkauft das Basisticket mit Audioguide-App für 26 € und das Ticket mit Turm für 36 € (Stand 2026); mit offizieller Führung sind es 30 €, mit Turm 40 €. Kinder unter 11 Jahren sind frei. Die buchbaren Optionen kosten mehr, weil sie einen Guide, eine kleine Gruppe oder ein zweites Monument dazupacken. Der Hauptvorteil des Tickets für 34 € ist die Verfügbarkeit, wenn die offizielle Website ausverkauft ist. Wenn dein Tag offiziell noch frei ist und du keinen Guide brauchst, kauf dort. Wenn nicht, findest du alle Alternativen in [Sagrada Familia Tickets ausverkauft](/de/guides/barcelona/sagrada-familia-tickets-ausverkauft).
+Die offizielle Website verkauft das Basisticket mit Audioguide-App für 26 € und das Ticket mit Turm für 36 € (Stand 2027); mit offizieller Führung sind es 30 €, mit Turm 40 €. Kinder unter 11 Jahren sind frei. Die buchbaren Optionen kosten mehr, weil sie einen Guide, eine kleine Gruppe oder ein zweites Monument dazupacken. Der Hauptvorteil des Tickets für 34 € ist die Verfügbarkeit, wenn die offizielle Website ausverkauft ist. Wenn dein Tag offiziell noch frei ist und du keinen Guide brauchst, kauf dort. Wenn nicht, findest du alle Alternativen in [Sagrada Familia Tickets ausverkauft](/de/guides/barcelona/sagrada-familia-tickets-ausverkauft).
 
 ## Die Türme
 
@@ -105,7 +105,7 @@ Die offizielle Website verkauft das Basisticket mit Audioguide-App für 26 € u
 
 ## Bevor du hingehst
 
-- **Früh buchen.** Tickets gibt es nur online und mit Zeitfenster. 2026, im Gaudí-Jahr, sind die Vormittage Wochen im Voraus ausverkauft, die Türme noch früher.
+- **Früh buchen.** Tickets gibt es nur online und mit Zeitfenster. Die Vormittage sind Wochen im Voraus ausverkauft, die Türme noch früher.
 - **Pünktlich sein.** Du kannst bis zu 15 Minuten nach Beginn deines Zeitfensters hinein.
 - **Ausweis mitnehmen.** Die Tickets sind personalisiert; am Eingang wird Personalausweis oder Reisepass verlangt.
 - **Kleiderordnung:** Die Sagrada Família ist eine aktive Kirche. Kein Einlass mit freien Schultern, dünnen Trägern, tiefem Ausschnitt, Hosen oder Röcken über Mitte Oberschenkel oder mit Kappe. Im Sommer gehört ein Tuch in den Rucksack.

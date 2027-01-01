@@ -4,7 +4,7 @@ descripcion: "Siviglia: bus turistico 28 € a persona, tuk tuk privato 89-99 �
 categoria: "sevilla"
 slug: "tuk-tuk-carrozza-o-bus-turistico-siviglia"
 fecha: "2026-07-04"
-fecha_actualizacion: "2026-10-21"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -28,7 +28,7 @@ reservasArriba: false
 respuestaCorta: 'Se siete in **4**, il **tuk tuk privato** è la soluzione più economica e comoda: **99 €** per un''ora per tutti e quattro, **24,75 € a persona**, con autista-guida. In **coppia con poco budget**, il **bus turistico** (**28 €** a persona, 24 ore, con due tour a piedi inclusi) o un tour a piedi. La **carrozza a cavalli** è la più cara (**298 €** quella privata di 1 h 30 min con guida, fino a 4 persone) e la scegli per l''esperienza, non per il prezzo.'
 faq:
   - pregunta: "Quanto costa un tuk tuk a Siviglia?"
-    respuesta: "Il nostro tuk tuk elettrico privato di 1 ora costa da 71 €; secondo le fasce della scheda, 89 € per 2 persone e 99 € per 4. Quello di 2 ore, 155 € per 2 e 165 € per 4. Il prezzo è a veicolo, fino a 4 persone, e include un autista-guida locale."
+    respuesta: "Il nostro tuk tuk elettrico privato di 1 ora costa 89 € per 2 persone e 99 € per 4. Quello di 2 ore, 155 € per 2 e 165 € per 4. Il prezzo è a veicolo, fino a 4 persone, e include un autista-guida locale."
   - pregunta: "Quanto costa un giro in carrozza a cavalli a Siviglia?"
     respuesta: "Il giro privato che vendiamo, di 1 h 30 min con cocchiere e guida, bibita e vino, costa 298 € a carrozza fino a 4 persone. Le carrozze che aspettano per strada vicino alla Cattedrale o in Plaza de España hanno una tariffa regolata dal Comune: chiedi prezzo e durata prima di salire."
   - pregunta: "Vale la pena il bus turistico di Siviglia?"

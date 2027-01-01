@@ -6,7 +6,7 @@ respuestaCorta: "**Comillas** está a **50 km de Santander** (45 minutos) y se v
 categoria: "santander"
 slug: "que-ver-en-comillas"
 fecha: "2026-12-11"
-fecha_actualizacion: "2026-12-11"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -56,8 +56,8 @@ faq:
 
 | Si buscas… | Opción | Desde |
 | --- | --- | --- |
-| Comillas y El Capricho desde Santander | [Desde Santander: Comillas, modernismo y el Capricho de Gaudí](/ciudades/santander/actividades/santander-comillas-modernismo-capricho-gaudi), 4,7★ (30) | 69 € |
-| Con Santillana, Altamira y San Vicente | [Desde Santander: Santillana, Altamira, Comillas y San Vicente en grupo reducido](/ciudades/santander/actividades/santander-santillana-altamira-comillas-san-vicente), 4,8★ (95) | 90 € |
+| Comillas y El Capricho desde Santander | [Desde Santander: Comillas, modernismo y el Capricho de Gaudí](/ciudades/santander/actividades/santander-comillas-modernismo-capricho-gaudi), 4,7★ (30) | 67 € |
+| Con Santillana, Altamira y San Vicente | [Desde Santander: Santillana, Altamira, Comillas y San Vicente en grupo reducido](/ciudades/santander/actividades/santander-santillana-altamira-comillas-san-vicente), 4,8★ (95) | 72 € |
 | El Capricho, Santillana y las secuoyas | [Desde Santander: Capricho de Gaudí con entrada, Santillana del Mar y bosque de secuoyas](/ciudades/santander/actividades/santander-capricho-gaudi-santillana-secuoyas), 4,6★ (114) | 45 € |
 | En privado, a tu ritmo | [Desde Santander: tour privado de un día a Santillana y Comillas](/ciudades/santander/actividades/desde-santander-tour-privado-santillana-comillas), 4,5★ (5) | 479 € |
 

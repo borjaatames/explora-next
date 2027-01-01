@@ -4,7 +4,7 @@ descripcion: "Como visitar o Guggenheim de Bilbau: bilhetes e horários, o que v
 categoria: "bilbao"
 slug: "museu-guggenheim-como-visitar"
 fecha: "2026-05-07"
-fecha_actualizacion: "2026-10-01"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -24,7 +24,7 @@ slugs:
   fr: musee-guggenheim-bilbao-comment-le-visiter
   it: museo-guggenheim-come-visitarlo
   pt: museu-guggenheim-como-visitar
-respuestaCorta: 'O exterior é gratuito: **o Puppy, a Maman e o titânio de Gehry** veem-se melhor ao pôr do sol. No interior, conte com **2-2,5 horas** e vá direto a *The Matter of Time*, de Richard Serra. O bilhete de adulto custa **12-18 € consoante as exposições patentes** (menores de 18 grátis, audioguia incluído); reserve online um horário marcado. Fecha na maioria das segundas-feiras.'
+respuestaCorta: 'O exterior é gratuito: **o Puppy, a Maman e o titânio de Gehry** veem-se melhor ao pôr do sol. No interior, conte com **2-2,5 horas** e vá direto a *The Matter of Time*, de Richard Serra. O bilhete de adulto custa **15 €** (menores de 18 grátis, audioguia incluído); reserve online um horário marcado. Fecha na maioria das segundas-feiras.'
 reservasArriba: true
 actividades:
   - guggenheim-bilbao-visita-guiada-entrada
@@ -76,10 +76,10 @@ Conte com **2-2,5 horas** no interior. O audioguia está incluído e vale a pena
 
 | Dado | Informação |
 | --- | --- |
-| Bilhete de adulto | **12-18 €**, consoante as exposições patentes (12 € em outubro de 2026) |
+| Bilhete de adulto | **15 €** (janeiro de 2027) |
 | Reduzido | Metade do preço para estudantes dos 18 aos 25 anos e maiores de 65 |
 | Menores de 18 | **Grátis**, mas precisam de bilhete na mesma |
-| Combinado com o Museu de Belas Artes | 16 € adultos, 8 € reduzido (no outono de 2026) |
+| Combinado com o Museu de Belas Artes | 20 € adultos, 10 € reduzido (janeiro de 2027) |
 | Audioguia | Incluído em todos os bilhetes |
 | Horário | De terça a domingo, 10h00-19h00; até às 20h00 na Páscoa e no verão |
 | Segundas-feiras | Fechado, exceto no verão e em algumas segundas-feiras de feriado |

@@ -4,7 +4,7 @@ descripcion: 'Alhambra o Real Alcázar di Siviglia: prezzo, anticipo per prenota
 categoria: granada
 slug: alhambra-o-alcazar-di-siviglia
 fecha: "2026-08-13"
-fecha_actualizacion: "2026-10-06"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -45,7 +45,7 @@ faq:
   respuesta: 'L''Alcázar. È più breve, tutto in piano e i giardini, con il labirinto e i pavoni, intrattengono i bambini. L''Alhambra richiede di camminare molto e di rispettare un orario fisso nei Palazzi Nasridi, cosa difficile con bambini piccoli.'
 ---
 
-Se passerai da Granada e da Siviglia e hai tempo solo per un grande monumento, **vai all'Alhambra**. Se il tuo viaggio è solo Siviglia, o hai mezza giornata e poca pazienza per prenotare, **il Real Alcázar** ti darà quasi la stessa emozione con metà della logistica. Il resto della guida spiega il perché, con prezzi del 2026, tempi e ciò che rende unica ciascuna visita.
+Se passerai da Granada e da Siviglia e hai tempo solo per un grande monumento, **vai all'Alhambra**. Se il tuo viaggio è solo Siviglia, o hai mezza giornata e poca pazienza per prenotare, **il Real Alcázar** ti darà quasi la stessa emozione con metà della logistica. Il resto della guida spiega il perché, con prezzi del 2027, tempi e ciò che rende unica ciascuna visita.
 
 ## Confronto rapido
 

@@ -5,7 +5,7 @@ respuestaCorta: 'Dedica il **giorno 1 al Prado** (15 €, alle 10:00), al Barrio
 categoria: "madrid"
 slug: "madrid-in-3-giorni"
 fecha: "2026-05-17"
-fecha_actualizacion: "2026-11-01"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -66,7 +66,7 @@ Dopo anni passati ad accogliere amici che vengono a Madrid per la prima volta, q
 
 Il giorno che rende diverso l'itinerario: a meno di un'ora, due monumenti che spiegano la Spagna meglio di qualsiasi libro.
 
-**L'Escorial.** Palazzo, monastero, basilica, biblioteca e pantheon di Filippo II in un solo edificio, Patrimonio dell'Umanità. Biglietto 14 € (7 € ridotto), dalle 10:00 alle 18:00 in inverno e fino alle 19:00 da aprile a settembre; **chiude il lunedì**; gratis per i cittadini UE e iberoamericani il mercoledì e la domenica dalle 15:00, con coda. Cercanías C-3 da Atocha o Chamartín (1 ora; 8,50 € andata e ritorno) e 15-20 minuti a piedi in salita dalla stazione, o autobus 661/664 da Moncloa (50 minuti), che si ferma accanto al monastero. 2-3 ore, e porta uno strato in più: dentro fa freddo anche d'estate.
+**L'Escorial.** Palazzo, monastero, basilica, biblioteca e pantheon di Filippo II in un solo edificio, Patrimonio dell'Umanità. Biglietto 15 € (8 € ridotto), dalle 10:00 alle 18:00 in inverno e fino alle 19:00 da aprile a settembre; **chiude il lunedì**; gratis per i cittadini UE e iberoamericani il mercoledì e la domenica dalle 15:00, con coda. Cercanías C-3 da Atocha o Chamartín (1 ora; 8,50 € andata e ritorno) e 15-20 minuti a piedi in salita dalla stazione, o autobus 661/664 da Moncloa (50 minuti), che si ferma accanto al monastero. 2-3 ore, e porta uno strato in più: dentro fa freddo anche d'estate.
 
 **Valle de Cuelgamuros**, a 9 km. Fino al 2022, Valle de los Caídos: costruito tra il 1940 e il 1958 per ordine di Franco con il lavoro forzato di prigionieri repubblicani, oggi luogo di memoria democratica con i resti di oltre 33.000 persone di entrambi gli schieramenti; Franco è stato esumato nel 2019. La basilica scavata nella roccia misura 262 metri e la croce 150. Impressionante come opera e scomoda come storia, e proprio per questo necessaria. Biglietto 9 € (4 € ridotto), chiude il lunedì, gratis per la UE il mercoledì e la domenica pomeriggio. In auto, 15 minuti dal monastero; senza auto, autobus locale da San Lorenzo o un'escursione che combina i due. Chi preferisce saltarlo torna a Madrid con il pomeriggio libero.
 

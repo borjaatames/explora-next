@@ -5,7 +5,7 @@ metaTitle: "Teneriffa Kreuzfahrt-Landgang: Santa Cruz und Teide"
 categoria: "tenerife"
 slug: "teneriffa-kreuzfahrt-landgang"
 fecha: "2026-06-06"
-fecha_actualizacion: "2026-10-16"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -33,7 +33,7 @@ faq:
   - pregunta: "Wie weit ist der Kreuzfahrthafen von Santa Cruz de Tenerife vom Zentrum entfernt?"
     respuesta: "Nicht weit. Die Schiffe legen am Muelle Sur oder am Muelle de Enlace an, je nach Liegeplatz 10-20 Gehminuten von der Plaza de España und der Calle del Castillo. Ein flacher, ausgeschilderter Weg führt durch den Hafen."
   - pregunta: "Schafft man den Teide bei einem Landgang?"
-    respuesta: "Ab 8 Stunden ja, aber knapp. Bis zur Seilbahn sind es etwa 65 km und 1 Std. 15 Min. über Bergstraßen (Seilbahn 42 € hin und zurück, mit Zeitfenster). Rechne mindestens 5 Stunden für Hin- und Rückweg und Seilbahn, und bedenke, dass die Seilbahn bei starkem Wind oder Eis schließt, manchmal ohne Vorwarnung."
+    respuesta: "Ab 8 Stunden ja, aber knapp. Bis zur Seilbahn sind es etwa 65 km und 1 Std. 15 Min. über Bergstraßen (Seilbahn 43 € hin und zurück, mit Zeitfenster). Rechne mindestens 5 Stunden für Hin- und Rückweg und Seilbahn, und bedenke, dass die Seilbahn bei starkem Wind oder Eis schließt, manchmal ohne Vorwarnung."
   - pregunta: "Wie komme ich vom Hafen Santa Cruz nach La Laguna?"
     respuesta: "Mit der Straßenbahnlinie 1 von der Haltestelle Intercambiador oder Fundación bis Trinidad, der Endhaltestelle, wenige Gehminuten von der Altstadt. Das Einzelticket kostet 1,35 €, die Fahrt dauert etwa 40 Minuten. Mit dem Taxi sind es etwa 10 km."
   - pregunta: "Was kann man auf Teneriffa beim Landgang machen, ohne weit zu fahren?"
@@ -94,7 +94,7 @@ Achtung: Viele Hotels und Ausflüge auf Teneriffa liegen im **Süden** (Costa Ad
 | Zurück zum Hafen (plus Nachmittagsstau auf der TF-5) | 1 Std. 15 Min. - 1 Std. 30 Min. |
 | **Mindestens insgesamt** | **4 Std. 30 Min. - 5 Std.** |
 
-- **Seilbahn:** etwa **42 € hin und zurück** (Kinder 21 €), mit **Online-Reservierung und Zeitfenster**; an der Kasse gibt es kaum Plätze. Von Ende Oktober bis März fährt sie von 9:00 bis 17:00 Uhr, letzte Bergfahrt um 16:00 Uhr.
+- **Seilbahn:** etwa **43 € hin und zurück** (Kinder 21,50 €), mit **Online-Reservierung und Zeitfenster**; an der Kasse gibt es kaum Plätze. Von Ende Oktober bis März fährt sie von 9:00 bis 17:00 Uhr, letzte Bergfahrt um 16:00 Uhr.
 - **Gipfel (3.715 m):** Für das letzte Stück brauchst du eine eigene Genehmigung über Tenerife ON (15 € für Besucher, die nicht auf den Kanaren wohnen). Bei einem Landgang reicht die Zeit nicht: Genieß die Aussichtspunkte von La Rambleta.
 - **Risiken:** Die Seilbahn **schließt bei starkem Wind oder Eis**, manchmal ohne Vorwarnung, vor allem im Winter. Nimm eine warme Jacke mit: Oben ist es kalt, auch wenn am Hafen 25 Grad herrschen.
 

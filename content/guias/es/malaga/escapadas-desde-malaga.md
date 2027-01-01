@@ -5,7 +5,7 @@ respuestaCorta: 'Las mejores escapadas de un día desde Málaga son **Nerja y Fr
 categoria: "malaga"
 slug: "escapadas-desde-malaga"
 fecha: "2026-05-20"
-fecha_actualizacion: "2026-11-13"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -45,7 +45,7 @@ imagen_alt: "Frigiliana, pueblo blanco de la Axarquía"
 | Actividad | Valoración | Desde |
 | --- | --- | --- |
 | [Caminito del Rey guiado](/ciudades/malaga/actividades/caminito-del-rey-guiado-desde-malaga) | 4,9★ (19.083) | 54 € |
-| [Ronda y Setenil de las Bodegas](/ciudades/malaga/actividades/ronda-setenil-desde-malaga) | 4,7★ (8.742) | 34 € |
+| [Ronda y Setenil de las Bodegas](/ciudades/malaga/actividades/ronda-setenil-desde-malaga) | 4,7★ (8.742) | 35 € |
 | [Cuevas de Nerja, Nerja y Frigiliana](/ciudades/malaga/actividades/cuevas-nerja-frigiliana-desde-malaga) | 4,6★ (3.192) | 69 € |
 | [Gibraltar](/ciudades/malaga/actividades/gibraltar-desde-malaga) | 4,6★ (5.510) | 35 € |
 | [Córdoba con entrada a la Mezquita](/ciudades/malaga/actividades/cordoba-mezquita-desde-malaga) | 4,5★ (753) | 76 € |

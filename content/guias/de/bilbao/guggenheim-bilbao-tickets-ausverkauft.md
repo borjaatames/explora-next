@@ -4,11 +4,11 @@ descripcion: "Deine Uhrzeit im Guggenheim ist voll oder die Schlange an der Kass
 categoria: bilbao
 slug: guggenheim-bilbao-tickets-ausverkauft
 fecha: "2026-07-08"
-fecha_actualizacion: "2026-10-23"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
-datosComprobados: "2026-10-27"
+datosComprobados: "2027-01-01"
 imagen_portada: /images/guias/guggenheim-bilbao-entradas-agotadas.jpg
 imagen_alt: "Gebäude des Guggenheim-Museums Bilbao am Ufer des Nervión, mit seinen geschwungenen Titanformen"
 tiempo_lectura: 4
@@ -26,10 +26,10 @@ slugs:
   it: guggenheim-bilbao-biglietti-esauriti
   pt: guggenheim-bilbao-bilhetes-esgotados
 reservasArriba: true
-respuestaCorta: "Das Guggenheim ist selten komplett ausverkauft: Meist ist nur **deine Wunschuhrzeit** voll, oder an Wochenenden und Regentagen gibt es eine Schlange an der Kasse. Probier eine andere Uhrzeit auf der offiziellen Website `guggenheim-bilbao.eus` (**12 €**, Audioguide inklusive) oder geh gleich zur Öffnung. Wenn du kein Risiko eingehen willst, sichert dir eine **Führung mit Ticket** (ab 49 €) den Eintritt."
+respuestaCorta: "Das Guggenheim ist selten komplett ausverkauft: Meist ist nur **deine Wunschuhrzeit** voll, oder an Wochenenden und Regentagen gibt es eine Schlange an der Kasse. Probier eine andere Uhrzeit auf der offiziellen Website `guggenheim-bilbao.eus` (**15 €**, Audioguide inklusive) oder geh gleich zur Öffnung. Wenn du kein Risiko eingehen willst, sichert dir eine **Führung mit Ticket** (ab 49 €) den Eintritt."
 webOficial:
   url: https://www.guggenheim-bilbao.eus/
-  precio: "Normaler Eintritt 12 €"
+  precio: "Normaler Eintritt 15 €"
 actividades:
   - guggenheim-bilbao-visita-guiada-entrada
   - guggenheim-bilbao-vip-grupo-reducido
@@ -37,7 +37,7 @@ faq:
   - pregunta: "Kann man Tickets für das Guggenheim am selben Tag an der Kasse kaufen?"
     respuesta: "Ja, solange Kapazität frei ist. Die Kassen schließen eine halbe Stunde vor Museumsschluss, also bei normalen Öffnungszeiten um 18:30 Uhr. An Wochenenden, in der Karwoche, im Sommer und an Regentagen solltest du das Ticket besser schon auf der offiziellen Website gekauft haben."
   - pregunta: "An welchem Tag ist das Guggenheim Bilbao geschlossen?"
-    respuesta: "Montags, mit Ausnahme einiger festgelegter Montage: 2026 war es an den Montagen der Karwoche, an den Sommermontagen zwischen dem 15. Juni und dem 7. September sowie am 12. Oktober geöffnet und öffnet noch am 7. und 28. Dezember. Am 25. Dezember und am 1. Januar ist es ganztägig geschlossen."
+    respuesta: "Montags, mit Ausnahme einiger festgelegter Montage: 2027 öffnet es am 4. Januar, am 22. und 29. März, an den Sommermontagen vom 21. Juni bis 13. September, am 11. Oktober, am 1. November sowie am 6. und 27. Dezember. Am 25. Dezember und am 1. Januar ist es ganztägig geschlossen."
   - pregunta: "Kann man das Ticket für das Guggenheim umbuchen oder zurückgeben?"
     respuesta: "Das Museum gibt an, dass der Preis bereits ausgestellter Tickets nicht erstattet wird. Wenn dein Datum noch nicht feststeht, warte mit dem Kauf, bis es sicher ist, oder wähle eine Führung bei einem Anbieter, dessen Beschreibung eine Stornierung erlaubt."
   - pregunta: "Kann man Werke des Guggenheim ohne Ticket sehen?"
@@ -62,12 +62,12 @@ Dem Guggenheim Bilbao gehen fast nie für den ganzen Tag die Plätze aus. Was ab
 
 ## 1. Schau noch einmal auf die offizielle Website
 
-Der offizielle Verkauf läuft über `guggenheim-bilbao.eus`. Das Museum empfiehlt, nur dort zu kaufen, um Ticketbetrug zu vermeiden. An dem Tag, an dem wir es geprüft haben, kostete das reguläre Ticket **12 €** und das ermäßigte **6 €** (Studierende von 18 bis 26 Jahren, über 65-Jährige und Rentner, mit Nachweis an der Kasse). **Unter 18-Jährige haben freien Eintritt**, und **alle Tickets enthalten einen Audioguide**. Der Preis kann je nach Ausstellung schwanken, schau also nach dem Preis für deinen Tag.
+Der offizielle Verkauf läuft über `guggenheim-bilbao.eus`. Das Museum empfiehlt, nur dort zu kaufen, um Ticketbetrug zu vermeiden. An dem Tag, an dem wir es geprüft haben, kostete das reguläre Ticket **15 €** und das ermäßigte **7,50 €** (Studierende von 18 bis 26 Jahren, über 65-Jährige und Rentner, mit Nachweis an der Kasse). **Unter 18-Jährige haben freien Eintritt**, und **alle Tickets enthalten einen Audioguide**. Der Preis kann je nach Ausstellung schwanken, schau also nach dem Preis für deinen Tag.
 
 - **Probier andere Uhrzeiten am selben Tag.** Wenn deine voll ist, ist früh am Morgen oder am späten Nachmittag meist mehr frei als zwischen 11:00 und 14:00 Uhr.
-- **Denk an die Öffnungszeiten:** Dienstag bis Sonntag von **10:00 bis 19:00 Uhr**. In der Karwoche und im Sommer (2026 vom 15. Juni bis 13. September) schließt das Museum um **20:00 Uhr**, am 24. und 31. Dezember um **17:00 Uhr**.
-- **Prüf, ob an dem Tag geöffnet ist.** Das Museum ist **montags** geschlossen, außer an festgelegten Montagen: im restlichen Jahr 2026 am **7. und 28. Dezember**. Geschlossen ist es außerdem am **25. Dezember und 1. Januar**.
-- **Wenn du es mit dem Museum der Schönen Künste kombinieren willst,** gibt es ein Kombiticket für **16 €** für Erwachsene.
+- **Denk an die Öffnungszeiten:** Dienstag bis Sonntag von **10:00 bis 19:00 Uhr**. In der Karwoche und im Sommer (2027 vom 15. Juni bis 13. September) schließt das Museum um **20:00 Uhr**, am 24. und 31. Dezember um **17:00 Uhr**.
+- **Prüf, ob an dem Tag geöffnet ist.** Das Museum ist **montags** geschlossen, außer an festgelegten Montagen: 2027 **am 4. Januar, 22. und 29. März, vom 21. Juni bis 13. September, am 11. Oktober, 1. November sowie am 6. und 27. Dezember**. Geschlossen ist es außerdem am **25. Dezember und 1. Januar**.
+- **Wenn du es mit dem Museum der Schönen Künste kombinieren willst,** gibt es ein Kombiticket für **20 €** für Erwachsene.
 
 Kauf erst, wenn dein Datum feststeht: Das Museum gibt an, dass es **bereits ausgestellte Tickets nicht erstattet**.
 

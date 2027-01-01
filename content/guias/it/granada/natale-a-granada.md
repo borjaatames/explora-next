@@ -4,7 +4,7 @@ descripcion: "Natale a Granada 2026: luminarie di Plaza del Carmen, mercatini, A
 categoria: "granada"
 slug: "natale-a-granada"
 fecha: "2026-10-03"
-fecha_actualizacion: "2026-12-03"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-12-03"
 autor: Borja
 publicada: true
@@ -28,14 +28,14 @@ slugs:
   it: natale-a-granada
   pt: natal-em-granada
 reservasArriba: true
-respuestaCorta: 'Le luminarie si sono accese il **2 dicembre 2026** a Puerta Real e restano fino al 6 gennaio, dalle 18:30 all''1:00 in centro; nel 2025 **Plaza del Carmen** ha avuto anche uno spettacolo di luci e canti natalizi alle 19:00, 20:00 e 21:00. L''**Alhambra** in inverno apre dalle 8:30 alle 18:00 e **chiude solo il 25 dicembre e il 1° gennaio**; i suoi biglietti di Natale volano. Inoltre: la **Sierra Nevada** a circa 30 km (aperta il 29 novembre nel 2025), la **Cabalgata** del 5 gennaio alle 17:00 e il **2 gennaio**, Día de la Toma, con l''**Alcazaba gratis** per suonare la campana della Torre de la Vela (chiusa dai terremoti di agosto 2026: verifica se apre).'
+respuestaCorta: 'Le luminarie si sono accese il **2 dicembre 2026** a Puerta Real e restano fino al 6 gennaio, dalle 18:30 all''1:00 in centro; nel 2025 **Plaza del Carmen** ha avuto anche uno spettacolo di luci e canti natalizi alle 19:00, 20:00 e 21:00. L''**Alhambra** in inverno apre dalle 8:30 alle 18:00 e **chiude solo il 25 dicembre e il 1° gennaio**; i suoi biglietti di Natale volano. Inoltre: la **Sierra Nevada** a circa 30 km (aperta il 29 novembre nel 2025), la **Cabalgata** del 5 gennaio alle 17:00 e il **2 gennaio**, Día de la Toma, con l''**Alcazaba gratis** per suonare la campana della Torre de la Vela (non nel 2027: è in restauro).'
 faq:
   - pregunta: "Quando si accendono le luminarie di Natale a Granada nel 2026?"
     respuesta: "Si sono accese mercoledì 2 dicembre 2026 alle 19:30 a Puerta Real, dopo una sfilata partita da Plaza del Carmen. Sono oltre 2,7 milioni di punti LED, accesi ogni giorno dalle 18:30 all'1:00 in centro (mezzanotte nei quartieri), con orario prolungato il venerdì, il sabato e i prefestivi, fino al 6 gennaio."
   - pregunta: "L'Alhambra è aperta a Natale?"
     respuesta: "Sì, tutti i giorni tranne il 25 dicembre e il 1° gennaio. In inverno apre dalle 8:30 alle 18:00, e la visita notturna ai Palazzi Nasridi è il venerdì e il sabato dalle 20:00 alle 21:30. I biglietti escono fino a un anno prima e quelli dei ponti di dicembre e di Natale si esauriscono presto: se non ce ne sono, una visita guidata con ingresso, che spesso ha ancora posti, è l'alternativa."
   - pregunta: "Cosa si celebra a Granada il 2 gennaio?"
-    respuesta: "Il Día de la Toma, festa locale, che ricorda l'ingresso dei Re Cattolici nel 1492. C'è un atto civico al Comune e nella Cappella Reale, con lo sventolio dello stendardo. Quel giorno il Patronato apre gratis l'Alcazaba dell'Alhambra, dalle 8:30 alle 18:00, per suonare la campana della Torre de la Vela (verifica se apre: chiusa dai terremoti di agosto 2026); il resto del monumento richiede il biglietto."
+    respuesta: "Il Día de la Toma, festa locale, che ricorda l'ingresso dei Re Cattolici nel 1492. C'è un atto civico al Comune e nella Cappella Reale, con lo sventolio dello stendardo. Quel giorno il Patronato apre gratis l'Alcazaba dell'Alhambra, dalle 8:30 alle 18:00, per suonare la campana della Torre de la Vela (non nel 2027: la torre è in restauro e il rintocco è simbolico); il resto del monumento richiede il biglietto."
   - pregunta: "Si può sciare in Sierra Nevada a Natale?"
     respuesta: "Normalmente sì, anche se dipende dalla neve. Nella stagione 2025-26 la stazione ha aperto sabato 29 novembre con piste nella zona di Borreguiles, grazie ai cannoni per la neve artificiale. La data di apertura del 2026-27 non è stata annunciata; controlla lo stato delle piste su sierranevada.es prima di salire."
   - pregunta: "A che ora è la Cabalgata dei Re Magi di Granada?"
@@ -133,7 +133,7 @@ Se non sciate, l'**Alpujarra** in inverno, con i camini accesi e la neve sulle c
 ## Capodanno, Toma de Granada e Re Magi
 
 - **Rintocchi di mezzanotte:** in **Plaza del Carmen**, davanti al Comune.
-- **2 gennaio, Día de la Toma:** festa locale. Atto civico con lo sventolio dello stendardo al Comune e funzione nella Cappella Reale, dove sono sepolti i Re Cattolici. Quel giorno l'**Alcazaba dell'Alhambra è gratuita** dalle 8:30 alle 18:00 per suonare la campana della **Torre de la Vela** (verifica se apre; chiusa dai terremoti di agosto 2026): secondo la tradizione, le nubili che la suonano si sposano entro l'anno.
+- **2 gennaio, Día de la Toma:** festa locale. Atto civico con lo sventolio dello stendardo al Comune e funzione nella Cappella Reale, dove sono sepolti i Re Cattolici. Quel giorno l'**Alcazaba dell'Alhambra è gratuita** dalle 8:30 alle 18:00 per suonare la campana della **Torre de la Vela** (non nel 2027: la torre è in restauro e il rintocco è simbolico): secondo la tradizione, le nubili che la suonano si sposano entro l'anno.
 - **Cabalgata (5 gennaio):** alle 17:00 dall'avenida de la Constitución per Gran Vía, Reyes Católicos e l'Acera del Darro; verso le 19:30, spettacolo di droni al Puente Blanco, e finale con i Re Magi sul balcone del Comune. Per vedere bene con i bambini, cerca posto in Gran Vía, all'inizio del percorso.
 
 ## Flamenco al Sacromonte

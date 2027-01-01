@@ -1,10 +1,10 @@
 ---
 titulo: 'Timanfaya: cómo visitarlo, entradas con hora y qué ver'
-descripcion: 'Cómo visitar el Parque Nacional de Timanfaya en 2026: la entrada de 30 € solo online y con hora, si se puede entrar en coche, la Ruta de los Volcanes, El Diablo, las rutas guiadas gratuitas y la mejor hora para ir.'
+descripcion: 'Cómo visitar el Parque Nacional de Timanfaya en 2027: la entrada de 30 € solo online y con hora, si se puede entrar en coche, la Ruta de los Volcanes, El Diablo, las rutas guiadas gratuitas y la mejor hora para ir.'
 categoria: lanzarote
 slug: timanfaya-como-visitarlo
 fecha: "2026-05-27"
-fecha_actualizacion: "2026-09-26"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -33,7 +33,7 @@ faq:
 - pregunta: ¿Se puede entrar a Timanfaya con coche propio?
   respuesta: 'Sí, hasta el aparcamiento del Islote de Hilario, donde están el restaurante El Diablo y la salida de la Ruta de los Volcanes. Desde el control de El Taro hasta el aparcamiento hay que seguir dentro del vehículo, y no se puede circular libremente por el parque ni en coche ni a pie.'
 - pregunta: ¿Cuánto cuesta la entrada a Timanfaya?
-  respuesta: '30 € por adulto en 2026, con los niños de 0 a 6 años gratis. Se compra solo en la web de los Centros de Arte, Cultura y Turismo del Cabildo, para un día y una hora concretos, sin cambios ni devoluciones.'
+  respuesta: '30 € por adulto en 2027, con los niños de 0 a 6 años gratis. Se compra solo en la web de los Centros de Arte, Cultura y Turismo del Cabildo, para un día y una hora concretos, sin cambios ni devoluciones.'
 - pregunta: ¿Cuánto dura la visita a las Montañas del Fuego?
   respuesta: 'El Cabildo calcula unos 90 minutos en total. La Ruta de los Volcanes en guagua dura unos 35-40 minutos y las guaguas salen cada 20 minutos aproximadamente; el resto es la espera, las demostraciones geotérmicas y el mirador.'
 - pregunta: ¿Se puede caminar por Timanfaya?
@@ -51,7 +51,7 @@ opciones:
     etiqueta: A pie sobre la lava
 ---
 
-**Timanfaya es la razón por la que Lanzarote no se parece a nada.** Entre el 1 de septiembre de 1730 y abril de 1736 una cadena de volcanes no dejó de entrar en erupción y sepultó pueblos y tierras de cultivo del suroeste de la isla; en 1824 hubo otra erupción, más corta. Hoy unos 51 km² son **Parque Nacional** y la única forma de recorrer su interior es la **Ruta de los Volcanes** de las **Montañas del Fuego**, gestionadas por el Cabildo. Esta guía resume cómo funciona en octubre de 2026.
+**Timanfaya es la razón por la que Lanzarote no se parece a nada.** Entre el 1 de septiembre de 1730 y abril de 1736 una cadena de volcanes no dejó de entrar en erupción y sepultó pueblos y tierras de cultivo del suroeste de la isla; en 1824 hubo otra erupción, más corta. Hoy unos 51 km² son **Parque Nacional** y la única forma de recorrer su interior es la **Ruta de los Volcanes** de las **Montañas del Fuego**, gestionadas por el Cabildo. Esta guía resume cómo funciona en enero de 2027.
 
 ## ¿Qué opción elegir?
 

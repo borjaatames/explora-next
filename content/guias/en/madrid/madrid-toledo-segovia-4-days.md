@@ -5,7 +5,7 @@ metaTitle: "4 days in Madrid with Toledo and Segovia: itinerary"
 categoria: "madrid"
 slug: "madrid-toledo-segovia-4-days"
 fecha: "2026-06-28"
-fecha_actualizacion: "2026-10-28"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-11-01"
 autor: Borja
 publicada: true
@@ -27,7 +27,7 @@ slugs:
   it: madrid-toledo-segovia-in-4-giorni
   pt: madrid-toledo-segovia-em-4-dias
 reservasArriba: true
-respuestaCorta: 'Stay all four nights in Madrid and split it like this: **day 1, historic Madrid** (Royal Palace, €18); **day 2, the Prado** (€15) and the Retiro; **day 3, Toledo** (Avant from Atocha in 33 minutes, €22-26 return; Cathedral €12); and **day 4, Segovia** (Avant from Chamartín in about 30 minutes plus a city bus; Alcázar €7, or €10 with the tower). Book trains a few days ahead: the early ones fill up.'
+respuestaCorta: 'Stay all four nights in Madrid and split it like this: **day 1, historic Madrid** (Royal Palace, €21); **day 2, the Prado** (€15) and the Retiro; **day 3, Toledo** (Avant from Atocha in 33 minutes, €22-26 return; Cathedral €12); and **day 4, Segovia** (Avant from Chamartín in about 30 minutes plus a city bus; Alcázar €7, or €10 with the tower). Book trains a few days ahead: the early ones fill up.'
 faq:
   - pregunta: "Should I stay in Madrid or overnight in Toledo and Segovia?"
     respuesta: "In Madrid all four nights: the trains take about 30 minutes and you don't change hotels. A night in Toledo only pays off if you want to see it empty at dusk, once the day-trippers have gone."
@@ -38,7 +38,7 @@ faq:
   - pregunta: "Which day is best for Toledo?"
     respuesta: "Any day from Tuesday to Saturday. On Mondays the Sephardic Museum (Synagogue of El Tránsito) is closed, and on Sundays the Cathedral doesn't open to visitors until 14:00 because of Mass. Avoid July and August if you can: shadeless hills and 35 °C plus."
   - pregunta: "How much does a 4-day trip to Madrid, Toledo and Segovia cost?"
-    respuesta: "Excluding accommodation, about €345-540 per person: €60-75 for trains, €80-95 for tickets, €160-240 for food and €45-130 for a flamenco show or a guided tour. Your Madrid hotel comes on top."
+    respuesta: "Excluding accommodation, about €350-545 per person: €60-75 for trains, €85-100 for tickets, €160-240 for food and €45-130 for a flamenco show or a guided tour. Your Madrid hotel comes on top."
 actividades:
   - excursion-toledo-dia-completo
   - excursion-avila-segovia-con-entradas
@@ -69,7 +69,7 @@ Four days from a single base in Madrid is the easiest way to see three World Her
 | --- | --- | --- |
 | Avant Madrid-Toledo | €22-26 return | 3-7 days; early trains fill up |
 | Avant Madrid-Segovia | from about €14 each way | 3-7 days |
-| Royal Palace | €18 | 1-2 days |
+| Royal Palace | €21 | 1-2 days |
 | Prado Museum | €15 | 1-3 days |
 | Toledo Cathedral | €12 online | 1-2 days; saves a 30-45 min queue |
 | Segovia Alcázar | €7 (€10 with the Tower of John II) | same day |
@@ -134,10 +134,10 @@ For no planning at all, the Ávila and Segovia tour with tickets covers both wal
 | Item | 4 days |
 | --- | --- |
 | Trains to Toledo and Segovia, plus city buses | €60-75 |
-| Tickets (Royal Palace, Prado, Toledo Cathedral, wristband, Tránsito, Segovia Cathedral and Alcázar) | €80-95 |
+| Tickets (Royal Palace, Prado, Toledo Cathedral, wristband, Tránsito, Segovia Cathedral and Alcázar) | €85-100 |
 | Meals | €160-240 |
 | One flamenco show or guided tour | €45-130 |
-| **Total excluding accommodation** | **about €345-540** |
+| **Total excluding accommodation** | **about €350-545** |
 
 A mid-range double in Madrid is usually the biggest cost; staying central saves on transport.
 

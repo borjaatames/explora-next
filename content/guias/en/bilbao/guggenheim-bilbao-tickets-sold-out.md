@@ -4,11 +4,11 @@ descripcion: 'If your Guggenheim time is full or the box office queue isn''t mov
 categoria: bilbao
 slug: guggenheim-bilbao-tickets-sold-out
 fecha: "2026-07-08"
-fecha_actualizacion: "2026-10-23"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
-datosComprobados: "2026-10-27"
+datosComprobados: "2027-01-01"
 imagen_portada: /images/guias/guggenheim-bilbao-entradas-agotadas.jpg
 imagen_alt: The Guggenheim Museum Bilbao building beside the Nervión estuary, with its titanium curves
 tiempo_lectura: 4
@@ -26,10 +26,10 @@ slugs:
   it: guggenheim-bilbao-biglietti-esauriti
   pt: guggenheim-bilbao-bilhetes-esgotados
 reservasArriba: true
-respuestaCorta: 'The Guggenheim rarely sells out completely: what usually happens is that **the time you wanted** fills up or there''s a box office queue at weekends and on rainy days. Try another time on the official site `guggenheim-bilbao.eus` (**€12**, audio guide included) or go at opening time. If you don''t want to risk it, a **guided tour with entry** (from €49, in Spanish) or a **VIP small-group tour** (from €95) guarantees your visit.'
+respuestaCorta: 'The Guggenheim rarely sells out completely: what usually happens is that **the time you wanted** fills up or there''s a box office queue at weekends and on rainy days. Try another time on the official site `guggenheim-bilbao.eus` (**€15**, audio guide included) or go at opening time. If you don''t want to risk it, a **guided tour with entry** (from €49, in Spanish) or a **VIP small-group tour** (from €95) guarantees your visit.'
 webOficial:
   url: https://www.guggenheim-bilbao.eus/
-  precio: "General admission €12"
+  precio: "General admission €15"
 actividades:
   - guggenheim-bilbao-visita-guiada-entrada
   - guggenheim-bilbao-vip-grupo-reducido
@@ -38,7 +38,7 @@ faq:
 - pregunta: Can I buy Guggenheim tickets at the box office on the day?
   respuesta: 'Yes, while there''s capacity left. The ticket desks close half an hour before the museum, so at 18:30 on normal days. At weekends, at Easter, in summer and on rainy days it''s better to have your ticket from the official website.'
 - pregunta: When is the Guggenheim Bilbao closed?
-  respuesta: 'It''s closed on Mondays, except on certain listed ones: in 2026 it opened on the Easter Mondays, on summer Mondays from 15 June to 7 September and on 12 October, and it will still open on 7 and 28 December. It''s closed all day on 25 December and 1 January.'
+  respuesta: 'It''s closed on Mondays, except on certain listed ones: in 2027 it opens on 4 January, 22 and 29 March, summer Mondays from 21 June to 13 September, 11 October, 1 November and 6 and 27 December. It''s closed all day on 25 December and 1 January.'
 - pregunta: Can I change or refund a Guggenheim ticket?
   respuesta: 'The museum states that tickets already issued are not refunded. If your date isn''t fixed yet, wait until it is before buying, or choose a guided tour from an operator whose listing allows cancellation.'
 - pregunta: Can I see any Guggenheim artworks without a ticket?
@@ -62,12 +62,12 @@ The Guggenheim Bilbao hardly ever runs out of places for a whole day. What does 
 
 ## 1. Check the official website again
 
-Official sales are on `guggenheim-bilbao.eus`, and the museum recommends buying only there to avoid ticket fraud. On the day we checked, general admission was **€12** and reduced **€6** (students aged 18 to 26, over-65s and pensioners, with ID at the desk). **Under-18s get in free**, and **every ticket includes an audio guide**. The price can change with the exhibitions on view, so check the rate for the day you pick.
+Official sales are on `guggenheim-bilbao.eus`, and the museum recommends buying only there to avoid ticket fraud. On the day we checked, general admission was **€15** and reduced **€7.50** (students aged 18 to 26, over-65s and pensioners, with ID at the desk). **Under-18s get in free**, and **every ticket includes an audio guide**. The price can change with the exhibitions on view, so check the rate for the day you pick.
 
 - **Try other times on the same day.** If yours is full, there's usually more room first thing or late in the afternoon than between 11:00 and 14:00.
-- **Mind the opening hours:** Tuesday to Sunday, **10:00 to 19:00**. At Easter and in summer (15 June to 13 September in 2026) it closes at **20:00**, and on 24 and 31 December at **17:00**.
-- **Check it's open that day.** It's closed on **Mondays**, except listed ones: for the rest of 2026, **7 and 28 December**. It's also closed on **25 December and 1 January**.
-- **If you want to add the Fine Arts Museum,** there's a combined adult ticket for **€16**.
+- **Mind the opening hours:** Tuesday to Sunday, **10:00 to 19:00**. At Easter and in summer (15 June to 13 September in 2027) it closes at **20:00**, and on 24 and 31 December at **17:00**.
+- **Check it's open that day.** It's closed on **Mondays**, except listed ones: in 2027, **4 January, 22 and 29 March, 21 June to 13 September, 11 October, 1 November and 6 and 27 December**. It's also closed on **25 December and 1 January**.
+- **If you want to add the Fine Arts Museum,** there's a combined adult ticket for **€20**.
 
 Buy once your date is fixed: the museum states that **tickets already issued are not refunded**.
 

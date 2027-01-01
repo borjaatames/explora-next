@@ -4,7 +4,7 @@ descripcion: "Seville in 3 days: Alcázar, Cathedral, Triana and Itálica, hour 
 categoria: "sevilla"
 slug: "seville-in-3-days"
 fecha: "2026-10-03"
-fecha_actualizacion: "2026-11-10"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -92,7 +92,7 @@ Three days is the right length for Seville if you know what to prioritise. With 
 **7:30 PM — Sunset on the Guadalquivir.** Three options:
 
 1. **Torre del Oro** (€3, free on Mondays) and the riverside walk through the Arenal.
-2. **Las Setas** (Metropol Parasol, €15): a 360° rooftop walkway with the Giralda in view.
+2. **Las Setas** (Metropol Parasol, €16): a 360° rooftop walkway with the Giralda in view.
 3. A one-hour **river cruise** from the Torre del Oro (€15–20).
 
 ## Day 3: slow Seville or Itálica

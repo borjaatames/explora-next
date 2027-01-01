@@ -4,7 +4,7 @@ descripcion: 'Alhambra vs Royal Alcázar of Seville: ticket prices, how far ahea
 categoria: granada
 slug: alhambra-or-alcazar-of-seville
 fecha: "2026-08-13"
-fecha_actualizacion: "2026-10-06"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -45,7 +45,7 @@ faq:
   respuesta: 'The Alcázar. It is shorter, flat, and the gardens, with their maze and peacocks, keep children busy. The Alhambra involves a lot of walking and a strict entry time for the Nasrid Palaces, which is hard to hit with small kids.'
 ---
 
-If you're visiting both Granada and Seville and only have room for one big monument, **go to the Alhambra**. If your trip is Seville only, or you have half a day and little appetite for ticket hunting, **the Royal Alcázar** gives you most of the wow with half the logistics. Below is the reasoning, with 2026 prices, timings and what makes each visit special.
+If you're visiting both Granada and Seville and only have room for one big monument, **go to the Alhambra**. If your trip is Seville only, or you have half a day and little appetite for ticket hunting, **the Royal Alcázar** gives you most of the wow with half the logistics. Below is the reasoning, with 2027 prices, timings and what makes each visit special.
 
 ## At a glance
 

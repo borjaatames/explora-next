@@ -5,7 +5,7 @@ metaTitle: 'Alhambra tickets: prices, types, how to buy'
 categoria: granada
 slug: alhambra-how-to-visit
 fecha: "2026-08-24"
-fecha_actualizacion: "2026-10-14"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-11-18"
 autor: Borja
 publicada: true
@@ -89,7 +89,7 @@ How to pick:
 
 ## Official prices and when to book
 
-Prices set by the Patronato (2026, booking fee included):
+Prices set by the Patronato (2027, booking fee included):
 
 | Ticket | Price | What it includes |
 | --- | --- | --- |

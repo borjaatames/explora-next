@@ -5,7 +5,7 @@ metaTitle: 'Visite guidée Alhambra : laquelle choisir'
 categoria: "granada"
 slug: "alhambra-quelle-visite-choisir"
 fecha: "2026-06-14"
-fecha_actualizacion: "2026-11-07"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -82,7 +82,7 @@ Ce que chacune signifie en pratique :
 - **Visite de nuit.** Vous ne voyez que les palais nasrides illuminés et traversez le palais de Charles Quint ; l'Alcazaba et le Generalife sont fermés la nuit. C'est un complément à une visite de jour, pas un substitut. C'est aussi la solution de repli quand il n'y a plus de créneaux de jour, et une option plus fraîche en août.
 - **Visite privée.** Les 280 € s'entendent par personne : elle est donc surtout intéressante pour les familles ou les groupes de quatre personnes ou plus. L'opérateur indique qu'elle n'est pas adaptée aux personnes en fauteuil roulant.
 - **Billet jardins.** Generalife, Alcazaba, palais de Charles Quint et Bain de la Mosquée, sans les palais. Pour une première visite, ne vous en contentez pas, sauf si les palais sont complets à votre date.
-- **Entrée générale.** Les mêmes zones que les visites guidées, sans le guide. Le billet officiel coûte environ 22 € en ligne quand on en trouve (en 2026) ; les revendeurs sont plus chers mais ont souvent encore des créneaux quand le site officiel n'en a plus.
+- **Entrée générale.** Les mêmes zones que les visites guidées, sans le guide. Le billet officiel coûte environ 22 € en ligne quand on en trouve (en 2027) ; les revendeurs sont plus chers mais ont souvent encore des créneaux quand le site officiel n'en a plus.
 
 ## Ce qui compte vraiment : réserver à l'avance
 

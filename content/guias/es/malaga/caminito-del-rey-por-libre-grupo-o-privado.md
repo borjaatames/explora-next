@@ -4,7 +4,7 @@ descripcion: "Caminito del Rey por libre desde 12,50 € (entrada y lanzadera), 
 categoria: "malaga"
 slug: "caminito-del-rey-por-libre-grupo-o-privado"
 fecha: "2026-06-29"
-fecha_actualizacion: "2026-10-22"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-11-01"
 autor: Borja
 publicada: true
@@ -96,7 +96,7 @@ Si vais a pagar un privado siendo 4 o más, coged el de guía privado: es más b
 | Desde | En grupo | Privado, 2 | Privado, 4 | Privado, 6 |
 | --- | --- | --- | --- | --- |
 | Sevilla | — | [310 €](/ciudades/sevilla/actividades/caminito-del-rey-excursion-transporte-privado-desde-sevilla) | 220 € | 200 € |
-| Granada | [135 €](/ciudades/granada/actividades/caminito-del-rey-desde-granada) con almuerzo | [340 €](/ciudades/granada/actividades/caminito-del-rey-desde-granada-transporte-privado) | 210 € | 150 € |
+| Granada | [135 €](/ciudades/granada/actividades/caminito-del-rey-desde-granada) con almuerzo | [340 €](/ciudades/granada/actividades/caminito-del-rey-desde-granada-transporte-privado) | 210 € | 135 € |
 
 En ambos casos el transporte es privado y el guía del sendero, en grupo. Desde Granada, con 6 personas, el privado se queda a 15 € del grupo.
 

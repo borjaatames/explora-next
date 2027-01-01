@@ -1,11 +1,11 @@
 ---
 titulo: "Museo Guggenheim de Bilbao: cómo visitarlo (entradas y consejos)"
 descripcion: "Guía para visitar el Guggenheim de Bilbao: entradas y horarios, qué ver dentro y fuera (Puppy, Maman, Serra), cuánto tiempo dedicar y mejores trucos."
-respuestaCorta: 'El exterior es gratis: **Puppy, Maman y el titanio de Gehry** lucen mejor al atardecer. Dentro, calcula **2-2,5 horas** y ve a por *La materia del tiempo* de Richard Serra. La entrada general cuesta **entre 12 y 18 € según las exposiciones** (gratis menores de 18, audioguía incluida) y se compra online con franja. Cierra los lunes salvo en julio, agosto y puentes.'
+respuestaCorta: 'El exterior es gratis: **Puppy, Maman y el titanio de Gehry** lucen mejor al atardecer. Dentro, calcula **2-2,5 horas** y ve a por *La materia del tiempo* de Richard Serra. La entrada general cuesta **15 €** (gratis menores de 18, audioguía incluida) y se compra online con franja. Cierra los lunes salvo en julio, agosto y puentes.'
 categoria: "bilbao"
 slug: "museo-guggenheim-como-visitar"
 fecha: "2026-05-07"
-fecha_actualizacion: "2026-10-01"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -66,7 +66,7 @@ Calcula **2-2,5 horas** dentro. La audioguía va incluida y merece la pena.
 
 ## Entradas y horarios
 
-- **Entrada general:** entre 12 y 18 € según las exposiciones que haya (12 € en octubre de 2026; incluye audioguía); reducida para estudiantes y mayores de 65; **menores de 18, gratis**. Se compra online con franja horaria y entras sin cola; la taquilla funciona, pero en temporada tiene espera.
+- **Entrada general:** 15 € (enero de 2027; incluye audioguía); reducida para estudiantes y mayores de 65; **menores de 18, gratis**. Se compra online con franja horaria y entras sin cola; la taquilla funciona, pero en temporada tiene espera.
 - **Horario:** de martes a domingo de 10:00 a 19:00, hasta las 20:00 en verano. **Cierra los lunes** salvo en julio, agosto y puentes; el 25 de diciembre y el 1 de enero siempre.
 - **Mejor momento:** a primera hora de la mañana entre semana, o a partir de las 17:00; los sábados a mediodía es cuando más gente hay.
 - **Consigna:** gratuita y obligatoria para mochilas y paraguas. Se puede entrar con carrito de bebé.

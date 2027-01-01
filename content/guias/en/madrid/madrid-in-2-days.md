@@ -1,10 +1,10 @@
 ---
 titulo: "Madrid in 2 days: an itinerary with the Royal Palace, Prado, Retiro and Gran Vía"
-descripcion: "Madrid in 2 days: Habsburg Madrid, the Royal Palace (€18), Gran Vía and Debod on day 1; the Prado (€15), Retiro, Reina Sofía and flamenco on day 2. Times, budget."
+descripcion: "Madrid in 2 days: Habsburg Madrid, the Royal Palace (€21), Gran Vía and Debod on day 1; the Prado (€15), Retiro, Reina Sofía and flamenco on day 2. Times, budget."
 categoria: "madrid"
 slug: "madrid-in-2-days"
 fecha: "2026-05-08"
-fecha_actualizacion: "2026-10-02"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-11-01"
 autor: Borja
 publicada: true
@@ -27,7 +27,7 @@ slugs:
   it: madrid-in-2-giorni
   pt: madrid-em-2-dias
 reservasArriba: true
-respuestaCorta: '**Day 1** is historic Madrid: the **Royal Palace at 10:00** (€18), Plaza Mayor, lunch in La Latina, the **Gran Vía** and sunset at the **Temple of Debod**, with the evening in Malasaña. **Day 2** is art: the **Prado at 10:00** (€15), the **Retiro**, the **Reina Sofía** (€12, closed Tuesdays; free 19:00-21:00) and flamenco or century-old taverns at night. Book the Prado and the palace a couple of days ahead.'
+respuestaCorta: '**Day 1** is historic Madrid: the **Royal Palace at 10:00** (€21), Plaza Mayor, lunch in La Latina, the **Gran Vía** and sunset at the **Temple of Debod**, with the evening in Malasaña. **Day 2** is art: the **Prado at 10:00** (€15), the **Retiro**, the **Reina Sofía** (€12, closed Tuesdays; free 19:00-21:00) and flamenco or century-old taverns at night. Book the Prado and the palace a couple of days ahead.'
 faq:
   - pregunta: "Are 2 days enough for Madrid?"
     respuesta: "For the centre, yes: the Royal Palace, Habsburg Madrid, the Gran Vía, the Prado, the Retiro and the Reina Sofía, with two evenings of tapas or flamenco. Toledo, Segovia or El Escorial need a third day."
@@ -65,7 +65,7 @@ Two days in Madrid lets you separate the two cities that share the centre: **his
 
 | What | Official price | Book |
 | --- | --- | --- |
-| Royal Palace | €18 (plus €0.77 online) | 1-2 days; first slot |
+| Royal Palace | €21 (plus €0.77 online) | 1-2 days; first slot |
 | Prado Museum | €15 (free under 18 and students up to 25) | 1-3 days |
 | Reina Sofía | €12 (free Monday and Wednesday to Saturday 19:00-21:00) | same day |
 | Flamenco | from €45 | 1-2 days |
@@ -114,7 +114,7 @@ Two days in Madrid lets you separate the two cities that share the centre: **his
 
 | Item | 2 days |
 | --- | --- |
-| Royal Palace and Prado | €33 |
+| Royal Palace and Prado | €36 |
 | Reina Sofía | €0-12 |
 | Meals | €80-120 |
 | Flamenco or tavern tour | €45-127 |

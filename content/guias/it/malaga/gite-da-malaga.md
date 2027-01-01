@@ -5,7 +5,7 @@ respuestaCorta: 'Le migliori gite di un giorno da Malaga sono **Nerja e Frigilia
 categoria: "malaga"
 slug: "gite-da-malaga"
 fecha: "2026-05-20"
-fecha_actualizacion: "2026-11-13"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -45,7 +45,7 @@ imagen_alt: "Frigiliana, paese bianco dell'Axarquía"
 | Attività | Valutazione | Da |
 | --- | --- | --- |
 | [Caminito del Rey guidato](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga) | 4,9★ (19.083) | 54 € |
-| [Ronda e Setenil de las Bodegas](/en/cities/malaga/activities/ronda-setenil-day-trip-from-malaga) | 4,7★ (8.742) | 34 € |
+| [Ronda e Setenil de las Bodegas](/en/cities/malaga/activities/ronda-setenil-day-trip-from-malaga) | 4,7★ (8.742) | 35 € |
 | [Grotte di Nerja, Nerja e Frigiliana](/en/cities/malaga/activities/nerja-caves-frigiliana-from-malaga) | 4,6★ (3.192) | 69 € |
 | [Gibilterra](/en/cities/malaga/activities/gibraltar-day-trip-from-malaga) | 4,6★ (5.510) | 35 € |
 | [Cordova con ingresso alla Mezquita](/en/cities/malaga/activities/cordoba-mosque-day-trip-from-malaga) | 4,5★ (753) | 76 € |

@@ -4,7 +4,7 @@ descripcion: "Granada in un giorno: l'Alhambra alle 8:30 (22,27 €, da prenotar
 categoria: "granada"
 slug: "granada-in-1-giorno"
 fecha: "2026-08-09"
-fecha_actualizacion: "2026-09-19"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-11-01"
 autor: Borja
 publicada: true
@@ -99,7 +99,7 @@ Dettagli sui biglietti in [come visitare l'Alhambra](/it/guides/granada/alhambra
 
 ## Pomeriggio: il centro storico e la Carrera del Darro
 
-**15:30 — Cappella Reale** (7 €, 1 ora): le tombe dei Re Cattolici, di Giovanna la Pazza e Filippo il Bello, più la corona e lo scettro di Isabella. Accanto, la **Cattedrale** rinascimentale (7 €; 10 € fino al 28 novembre 2026 per una mostra temporanea). Poco tempo? Scegli la Cappella Reale.
+**15:30 — Cappella Reale** (7 €, 1 ora): le tombe dei Re Cattolici, di Giovanna la Pazza e Filippo il Bello, più la corona e lo scettro di Isabella. Accanto, la **Cattedrale** rinascimentale (7 €). Poco tempo? Scegli la Cappella Reale.
 
 **16:45 — Alcaicería e Carrera del Darro.** Attraversa l'Alcaicería (solo souvenir, cinque minuti) e dirigiti verso Plaza Nueva per la **Carrera del Darro**, la via più bella di Granada, con il fiume da un lato e l'Alhambra sopra. Fermati a **El Bañuelo**, bagni arabi dell'XI secolo (5 €, 15 minuti).
 

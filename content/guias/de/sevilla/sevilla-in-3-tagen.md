@@ -4,7 +4,7 @@ descripcion: "Ehrlicher 3-Tage-Guide für Sevilla: Alcázar, Kathedrale, Triana 
 categoria: "sevilla"
 slug: "sevilla-in-3-tagen"
 fecha: "2026-10-03"
-fecha_actualizacion: "2026-11-10"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -172,7 +172,7 @@ Wenn dich Museen interessieren:
 Sevilla bei Sonnenuntergang am Fluss ist **eines der besten Erlebnisse Spaniens**. Drei Optionen:
 
 1. **Torre del Oro und Spaziergang am Arenal**: Monument aus dem 13. Jahrhundert (3 €, montags kostenlos), Spaziergang am Fluss mit Blick auf Triana am anderen Ufer.
-2. **Auf Las Setas steigen (Setas de Sevilla / Metropol Parasol)**: moderner Aussichtspunkt im Zentrum. 15 €. 360°-Blick auf ganz Sevilla, inklusive Giralda. **Besonders schön bei Sonnenuntergang.**
+2. **Auf Las Setas steigen (Setas de Sevilla / Metropol Parasol)**: moderner Aussichtspunkt im Zentrum. 16 €. 360°-Blick auf ganz Sevilla, inklusive Giralda. **Besonders schön bei Sonnenuntergang.**
 3. **Kreuzfahrt auf dem Guadalquivir** (15-20 €, 1 Stunde): mehrere Anbieter neben der Torre del Oro. Blick auf die Stadt vom Fluss aus.
 
 ### Tag 3: Museum oder Ausflug nach Itálica

@@ -4,7 +4,7 @@ descripcion: 'Guia dos cenários de A Guerra dos Tronos em Girona: a escadaria d
 categoria: girona
 slug: girona-guerra-dos-tronos
 fecha: "2026-04-26"
-fecha_actualizacion: "2026-10-02"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-10-27"
 autor: Borja
 publicada: true
@@ -24,7 +24,7 @@ faq:
   - pregunta: "Quanto tempo demora o percurso de A Guerra dos Tronos a pé?"
     respuesta: "Cerca de 2 horas com calma: todos os cenários estão num raio de 500 metros, a cinco minutos uns dos outros. Se começar às 9h00 chega à escadaria antes dos grupos e termina na muralha a meio da manhã. As escadas da Pujada de Sant Domènec e a subida à muralha são íngremes: com carrinho de bebé ou mobilidade reduzida, salte-as."
   - pregunta: "Vale a pena fazer um tour guiado de A Guerra dos Tronos em Girona?"
-    respuesta: "Se for fã, sim: muitos recantos foram retocados digitalmente e custa reconhecê-los sozinho. O tour em grupo reduzido (4,9★, desde 35 €) dura 2 horas, com um máximo de 10 pessoas, e o guia mostra-lhe cada cena num iPad. Para famílias ou grupos de quatro ou mais, o tour privado custa 260 € por grupo (até 8 pessoas) e dura 2h30; nenhum inclui bilhetes para monumentos."
+    respuesta: "Se for fã, sim: muitos recantos foram retocados digitalmente e custa reconhecê-los sozinho. O tour em grupo reduzido (4,9★, desde 32 €) dura 2 horas, com um máximo de 10 pessoas, e o guia mostra-lhe cada cena num iPad. Para famílias ou grupos de quatro ou mais, o tour privado custa 260 € por grupo (até 8 pessoas) e dura 2h30; nenhum inclui bilhetes para monumentos."
   - pregunta: "A que horas convém ir à escadaria da Catedral para tirar fotografias sem gente?"
     respuesta: "Antes das 9h30 ou depois das 19h00. A escadaria, de 90 degraus e que fez de Grande Septo de Baelor, enche-se de grupos a partir das 11h00 e ao meio-dia as fotografias saem com cem pessoas."
 slugs:
@@ -35,7 +35,7 @@ slugs:
   it: girona-trono-di-spade
   pt: girona-guerra-dos-tronos
 reservasArriba: true
-respuestaCorta: 'Girona foi **Braavos e Porto Real** na sexta temporada. Os cenários (a escadaria da Catedral, El Call, Sant Pere de Galligants, as casas do Onyar) ficam a cinco minutos uns dos outros: veem-se a pé numa manhã e sem pagar nada. Com guia, o **tour em grupo reduzido** (4,9★, desde 35 €) compara cada cena com o local real num iPad.'
+respuestaCorta: 'Girona foi **Braavos e Porto Real** na sexta temporada. Os cenários (a escadaria da Catedral, El Call, Sant Pere de Galligants, as casas do Onyar) ficam a cinco minutos uns dos outros: veem-se a pé numa manhã e sem pagar nada. Com guia, o **tour em grupo reduzido** (4,9★, desde 32 €) compara cada cena com o local real num iPad.'
 actividades:
   - girona-juego-de-tronos-tour-grupo-reducido
   - girona-juego-de-tronos-tour-privado
@@ -52,7 +52,7 @@ imagen_alt: "Escadaria da catedral de Girona"
 
 | Plano | Atividade | Desde |
 | --- | --- | --- |
-| O mais bem avaliado | [Tour de A Guerra dos Tronos em grupo reduzido](/en/cities/girona/activities/girona-game-of-thrones-small-group-tour), 4,9★ (951) | 35 € |
+| O mais bem avaliado | [Tour de A Guerra dos Tronos em grupo reduzido](/en/cities/girona/activities/girona-game-of-thrones-small-group-tour), 4,9★ (951) | 32 € |
 | Só para o seu grupo | [Tour privado de A Guerra dos Tronos](/en/cities/girona/activities/girona-game-of-thrones-private-tour), preço por grupo | 260 € |
 | História de Girona e cenários | [Tour a pé pelo Barri Vell](/en/cities/girona/activities/girona-walking-tour-small-group), 4,8★ (826) | 35 € |
 | A catedral por dentro | [Catedral, Museu d'Art e Sant Feliu](/pt/cities/girona/activities/girona-catedral-museu-art-sant-feliu-bilhete), 4,5★ (195) | 12 € |

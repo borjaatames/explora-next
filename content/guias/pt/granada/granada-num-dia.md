@@ -4,7 +4,7 @@ descripcion: "Granada num dia: a Alhambra às 8h30 (22,27 €, reserve com seman
 categoria: "granada"
 slug: "granada-num-dia"
 fecha: "2026-08-09"
-fecha_actualizacion: "2026-09-19"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-11-01"
 autor: Borja
 publicada: true
@@ -99,7 +99,7 @@ Detalhes dos bilhetes em [como visitar a Alhambra](/pt/guides/granada/alhambra-c
 
 ## Tarde: o centro antigo e a Carrera del Darro
 
-**15h30 — Capela Real** (7 €, 1 hora): os túmulos dos Reis Católicos, Fernando e Isabel, de Joana, a Louca, e de Filipe, o Belo, além da coroa e do cetro de Isabel. Ao lado, a **Catedral** renascentista (7 €; 10 € até 28 de novembro de 2026 por causa de uma exposição temporária). Pouco tempo? Escolha a Capela Real.
+**15h30 — Capela Real** (7 €, 1 hora): os túmulos dos Reis Católicos, Fernando e Isabel, de Joana, a Louca, e de Filipe, o Belo, além da coroa e do cetro de Isabel. Ao lado, a **Catedral** renascentista (7 €). Pouco tempo? Escolha a Capela Real.
 
 **16h45 — Alcaicería e Carrera del Darro.** Atravesse a Alcaicería (só lembranças, cinco minutos) e siga até à Plaza Nueva para a **Carrera del Darro**, a rua mais bonita de Granada, com o rio de um lado e a Alhambra lá em cima. Pare no **El Bañuelo**, banhos árabes do século XI (5 €, 15 minutos).
 

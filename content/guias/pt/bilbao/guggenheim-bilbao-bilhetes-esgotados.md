@@ -4,11 +4,11 @@ descripcion: 'Se o seu horário no Guggenheim está cheio ou a fila da bilheteir
 categoria: bilbao
 slug: guggenheim-bilbao-bilhetes-esgotados
 fecha: "2026-07-08"
-fecha_actualizacion: "2026-10-23"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
-datosComprobados: "2026-10-27"
+datosComprobados: "2027-01-01"
 imagen_portada: /images/guias/guggenheim-bilbao-entradas-agotadas.jpg
 imagen_alt: O edifício do Museu Guggenheim Bilbau junto à ria do Nervión, com as suas curvas de titânio
 tiempo_lectura: 4
@@ -26,10 +26,10 @@ slugs:
   it: guggenheim-bilbao-biglietti-esauriti
   pt: guggenheim-bilbao-bilhetes-esgotados
 reservasArriba: true
-respuestaCorta: 'O Guggenheim raramente esgota por completo: o que costuma acontecer é **o horário que queria** encher ou haver fila na bilheteira aos fins de semana e em dias de chuva. Experimente outro horário no site oficial `guggenheim-bilbao.eus` (**12 €**, audioguia incluído) ou vá à hora de abertura. Se não quiser arriscar, uma **visita guiada com entrada** (desde 49 €, em espanhol) ou uma **visita VIP em grupo reduzido** (desde 95 €) garante a sua visita.'
+respuestaCorta: 'O Guggenheim raramente esgota por completo: o que costuma acontecer é **o horário que queria** encher ou haver fila na bilheteira aos fins de semana e em dias de chuva. Experimente outro horário no site oficial `guggenheim-bilbao.eus` (**15 €**, audioguia incluído) ou vá à hora de abertura. Se não quiser arriscar, uma **visita guiada com entrada** (desde 49 €, em espanhol) ou uma **visita VIP em grupo reduzido** (desde 95 €) garante a sua visita.'
 webOficial:
   url: https://www.guggenheim-bilbao.eus/
-  precio: "Entrada geral 12 €"
+  precio: "Entrada geral 15 €"
 actividades:
   - guggenheim-bilbao-visita-guiada-entrada
   - guggenheim-bilbao-vip-grupo-reducido
@@ -38,7 +38,7 @@ faq:
 - pregunta: Posso comprar bilhetes para o Guggenheim na bilheteira no próprio dia?
   respuesta: 'Sim, enquanto houver lotação disponível. As bilheteiras fecham meia hora antes do museu, ou seja, às 18h30 nos dias normais. Aos fins de semana, na Páscoa, no verão e em dias de chuva é melhor ter o bilhete comprado no site oficial.'
 - pregunta: Quando está fechado o Guggenheim Bilbau?
-  respuesta: 'Fecha às segundas-feiras, exceto em algumas assinaladas: em 2026 abriu nas segundas-feiras de Páscoa, nas segundas-feiras de verão de 15 de junho a 7 de setembro e a 12 de outubro, e ainda abrirá a 7 e 28 de dezembro. Está fechado todo o dia a 25 de dezembro e a 1 de janeiro.'
+  respuesta: 'Fecha às segundas-feiras, exceto em algumas assinaladas: em 2027 abre a 4 de janeiro, 22 e 29 de março, nas segundas-feiras de verão de 21 de junho a 13 de setembro, a 11 de outubro, 1 de novembro e 6 e 27 de dezembro. Está fechado todo o dia a 25 de dezembro e a 1 de janeiro.'
 - pregunta: Posso trocar ou ser reembolsado de um bilhete do Guggenheim?
   respuesta: 'O museu indica que os bilhetes já emitidos não são reembolsados. Se a sua data ainda não estiver fechada, espere até estar antes de comprar, ou escolha uma visita guiada de um operador cuja ficha permita cancelamento.'
 - pregunta: Posso ver alguma obra do Guggenheim sem bilhete?
@@ -61,12 +61,12 @@ O Guggenheim Bilbau quase nunca fica sem lugares para um dia inteiro. O que acon
 
 ## 1. Volte a consultar o site oficial
 
-A venda oficial é em `guggenheim-bilbao.eus`, e o próprio museu recomenda comprar só aí para evitar fraudes com bilhetes. No dia em que verificámos, a entrada geral custava **12 €** e a reduzida **6 €** (estudantes dos 18 aos 26 anos, maiores de 65 e pensionistas, com documento na bilheteira). **Os menores de 18 anos entram grátis**, e **todos os bilhetes incluem audioguia**. O preço pode variar consoante as exposições patentes, por isso confirme a tarifa do dia que escolher.
+A venda oficial é em `guggenheim-bilbao.eus`, e o próprio museu recomenda comprar só aí para evitar fraudes com bilhetes. No dia em que verificámos, a entrada geral custava **15 €** e a reduzida **7,50 €** (estudantes dos 18 aos 26 anos, maiores de 65 e pensionistas, com documento na bilheteira). **Os menores de 18 anos entram grátis**, e **todos os bilhetes incluem audioguia**. O preço pode variar consoante as exposições patentes, por isso confirme a tarifa do dia que escolher.
 
 - **Experimente outros horários no mesmo dia.** Se o seu estiver cheio, costuma haver mais lugar logo à abertura ou ao fim da tarde do que entre as 11h00 e as 14h00.
-- **Atenção ao horário:** de terça a domingo, **das 10h00 às 19h00**. Na Páscoa e no verão (de 15 de junho a 13 de setembro em 2026) fecha às **20h00**, e a 24 e 31 de dezembro às **17h00**.
-- **Confirme que abre nesse dia.** Fecha às **segundas-feiras**, exceto nas assinaladas: no que resta de 2026, **7 e 28 de dezembro**. Também fecha a **25 de dezembro e 1 de janeiro**.
-- **Se quiser juntar o Museu de Belas Artes,** há um bilhete combinado de adulto por **16 €**.
+- **Atenção ao horário:** de terça a domingo, **das 10h00 às 19h00**. Na Páscoa e no verão (de 15 de junho a 13 de setembro em 2027) fecha às **20h00**, e a 24 e 31 de dezembro às **17h00**.
+- **Confirme que abre nesse dia.** Fecha às **segundas-feiras**, exceto nas assinaladas: em 2027, **4 de janeiro, 22 e 29 de março, de 21 de junho a 13 de setembro, 11 de outubro, 1 de novembro e 6 e 27 de dezembro**. Também fecha a **25 de dezembro e 1 de janeiro**.
+- **Se quiser juntar o Museu de Belas Artes,** há um bilhete combinado de adulto por **20 €**.
 
 Compre quando a data estiver fechada: o museu indica que **os bilhetes já emitidos não são reembolsados**.
 

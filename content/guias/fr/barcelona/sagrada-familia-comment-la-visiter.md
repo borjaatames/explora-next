@@ -1,12 +1,12 @@
 ---
 titulo: "Sagrada Família : comment bien la visiter (billets et erreurs)"
-descripcion: "Comment visiter la Sagrada Família : prix officiels 2026, quelle tour monter, Heure du silence, année Gaudí, code vestimentaire et erreurs fréquentes."
+descripcion: "Comment visiter la Sagrada Família : prix officiels 2027, quelle tour monter, Heure du silence, année Gaudí, code vestimentaire et erreurs fréquentes."
 metaTitle: 'Visiter la Sagrada Família : conseils'
 respuestaCorta: 'N''achetez que sur **sagradafamilia.org** et **4-6 semaines à l''avance** (en juillet et août, dès la mise en vente, environ deux mois avant) : il n''y a pas de guichet. Le **billet de base avec audioguide coûte 26 €** et suffit pour une première visite ; avec tour, 36 €. Réservez le **créneau de 9 h**, l''Heure du silence, et comptez entre 1 h 30 et 2 heures à l''intérieur.'
 categoria: "barcelona"
 slug: "sagrada-familia-comment-la-visiter"
 fecha: "2026-06-16"
-fecha_actualizacion: "2026-09-16"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -34,8 +34,8 @@ actividades:
   - sagrada-familia-tour-con-torre
   - park-guell-entrada-zona-monumental
 faq:
-  - pregunta: "Combien coûte l'entrée à la Sagrada Família en 2026 ?"
-    respuesta: "Le billet de base coûte 26 € et inclut l'accès à la basilique ainsi qu'un audioguide téléchargeable en 19 langues. Monter à une tour fait passer le prix à 36 €, et la visite guidée en groupe coûte 30 € (40 € avec tours). Les habitants de Barcelone bénéficient de 50 % de réduction pendant toute l'année 2026, année Gaudí, en écrivant à residents@ext.sagradafamilia.org avec un justificatif d'inscription au registre municipal."
+  - pregunta: "Combien coûte l'entrée à la Sagrada Família en 2027 ?"
+    respuesta: "Le billet de base coûte 26 € et inclut l'accès à la basilique ainsi qu'un audioguide téléchargeable en 19 langues. Monter à une tour fait passer le prix à 36 €, et la visite guidée en groupe coûte 30 € (40 € avec tours)."
   - pregunta: "Combien de temps à l'avance faut-il réserver la Sagrada Família ?"
     respuesta: "Réservez 4 à 6 semaines avant pour obtenir un bon horaire, et dès la mise en vente, environ deux mois avant, si vous venez en juillet ou en août, pendant la Semaine sainte ou les ponts espagnols, quand la demande double pratiquement. Les billets ne sont vendus qu'en ligne sur sagradafamilia.org ou via les QR codes d'achat placés autour de la basilique, s'il reste de la place ; il n'y a pas de guichet."
   - pregunta: "Vaut-il la peine de payer plus pour monter aux tours de la Sagrada Família ?"
@@ -55,7 +55,7 @@ opciones:
 
 La Sagrada Família reçoit 4,5 millions de visiteurs par an et la plupart en ressortent avec l'impression d'avoir vu quelque chose d'important sans le comprendre. Peu d'édifices récompensent autant une visite préparée : les vitraux orientés à dessein, les colonnes copiées sur les arbres et les choix que Gaudí a laissés par écrit. Voici quel billet acheter, s'il faut monter aux tours, comment fonctionne l'Heure du silence et les erreurs de chaque semaine.
 
-**2026 est l'année Gaudí :** le 10 juin marque le centenaire de sa mort et, ce même jour, a été inaugurée la **tour de Jésus**, haute de 172,5 mètres, qui fait de la Sagrada Família l'église la plus haute du monde ; la croix a été posée en février. L'affluence est plus forte que jamais : réservez plus tôt et attendez-vous à des files denses en été. Les finitions (la façade de la Gloire) se poursuivront jusqu'en 2035.
+**2026 a été l'année Gaudí :** le 10 juin a marqué le centenaire de sa mort et, ce même jour, a été inaugurée la **tour de Jésus**, haute de 172,5 mètres, qui fait de la Sagrada Família l'église la plus haute du monde ; la croix a été posée en février. L'affluence reste très forte : réservez plus tôt et attendez-vous à des files denses en été. Les finitions (la façade de la Gloire) se poursuivront jusqu'en 2035.
 
 ## Quel billet choisir ?
 
@@ -66,7 +66,7 @@ La Sagrada Família reçoit 4,5 millions de visiteurs par an et la plupart en re
 | Avec tours | 36 € | Billet de base et montée à une tour |
 | Guidée avec tours | 40 € | Tout |
 
-Pour une première visite, le billet de base avec audioguide suffit. Retraités 21 €, étudiants et moins de 30 ans avec le Carnet Jove 24 € ; **gratuit pour les moins de 11 ans** (deux par adulte), mais avec un billet nominatif. En 2026, les habitants de Barcelone ont 50 % de réduction sur justificatif du registre municipal.
+Pour une première visite, le billet de base avec audioguide suffit. Retraités 21 €, étudiants et moins de 30 ans avec le Carnet Jove 24 € ; **gratuit pour les moins de 11 ans** (deux par adulte), mais avec un billet nominatif.
 
 **Vente uniquement en ligne** sur `sagradafamilia.org` ; il n'y a pas de guichet. Avec 4-6 semaines d'avance, vous choisissez votre créneau ; à une semaine, en saison, c'est déjà difficile ; le jour même, presque impossible. Pendant la Semaine sainte, les ponts et l'été, achetez dès la mise en vente, environ deux mois avant. Si c'est complet, les visites guidées ont leurs propres quotas : [quel billet ou quelle visite choisir](/fr/guides/barcelona/sagrada-familia-quel-billet-choisir). Et toutes les options quand il ne reste rien, dans [que faire si les billets sont épuisés](/fr/guides/barcelona/sagrada-familia-billets-epuises).
 

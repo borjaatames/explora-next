@@ -1,11 +1,11 @@
 ---
 titulo: 'What to see in Lanzarote: Timanfaya, Manrique, La Geria and Papagayo'
-descripcion: 'Lanzarote guide with 2026 prices: Timanfaya, Jameos del Agua, Cueva de los Verdes, La Geria, El Golfo, Papagayo and La Graciosa. How many days, routes by area, where to stay and how to get around.'
+descripcion: 'Lanzarote guide with 2027 prices: Timanfaya, Jameos del Agua, Cueva de los Verdes, La Geria, El Golfo, Papagayo and La Graciosa. How many days, routes by area, where to stay and how to get around.'
 respuestaCorta: 'Plan **four or five days**: one for **Timanfaya**, La Geria and El Golfo; one for **César Manrique''s** north (Jameos del Agua, Cueva de los Verdes, Mirador del Río); one for Teguise and the Foundation; and one for **La Graciosa** or the **Papagayo** coves. Hire a car and buy the **Fire Mountains (€30)** and **Cueva de los Verdes (€17)** tickets online for a set date and time: they are not sold at the gate.'
 categoria: lanzarote
 slug: what-to-see-in-lanzarote
 fecha: "2026-07-20"
-fecha_actualizacion: "2026-09-26"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -103,7 +103,7 @@ On Lanzarote itself, the best swimming beaches are the **Papagayo coves** in the
 
 - **Car:** the easiest option. Arrecife to Órzola is about 35 minutes; Playa Blanca to Timanfaya about 25. Always keep water and sun cream in the car.
 - **Buses:** Arrecife Bus lines link the airport, Arrecife and the resorts, but **don't reach Timanfaya** and run to Órzola only a few times a day. Check timetables on their website before planning.
-- **Island council centre tickets (2026):** Fire Mountains €30, Cueva de los Verdes €17, Jameos del Agua from €17, Mirador del Río €9, Cactus Garden €9, Castillo de San José €5.40; the Casa Museo del Campesino is free. Under-7s go free. **Multi-centre passes no longer exist**.
+- **Island council centre tickets (2027):** Fire Mountains €30, Cueva de los Verdes €17, Jameos del Agua from €17, Mirador del Río €9, Cactus Garden €9, Castillo de San José €5.40; the Casa Museo del Campesino is free. Under-7s go free. **Multi-centre passes no longer exist**.
 - **Booking:** for the Fire Mountains and Cueva de los Verdes tickets are **sold online only**, for a set date and time, with no changes or refunds. In summer and at Easter, buy several days ahead.
 - **Sun and wind:** the wind is deceptive; the sun burns even when you don't feel hot. A cap, high-factor sun cream and a light jacket for the north.
 

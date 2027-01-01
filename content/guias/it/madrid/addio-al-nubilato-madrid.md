@@ -1,11 +1,11 @@
 ---
 titulo: "Addio al nubilato o al celibato a Madrid: idee, prezzi e regole (2026)"
-descripcion: "Addio al nubilato a Madrid: tuk-tuk festa privato a 150 €, laboratorio di paella con sangria a 64 €, pub crawl a 19 € e flamenco da 31 €. Prezzi e regole."
+descripcion: "Addio al nubilato a Madrid: tuk-tuk festa privato a 150 €, laboratorio di paella con sangria a 59 €, pub crawl a 17 € e flamenco da 31 €. Prezzi e regole."
 metaTitle: "Addio al nubilato o al celibato a Madrid: idee e prezzi"
 categoria: "madrid"
 slug: "addio-al-nubilato-madrid"
 fecha: "2026-10-08"
-fecha_actualizacion: "2026-11-09"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -26,10 +26,10 @@ slugs:
   it: addio-al-nubilato-madrid
   pt: despedida-de-solteira-madrid
 reservasArriba: true
-respuestaCorta: 'Le tre idee che funzionano meglio per un addio al nubilato o al celibato a Madrid sono il **tuk-tuk festa privato con la vostra musica** (150 € a tuk-tuk, 1 h 30 min), il **laboratorio di paella e sangria** vicino a Sol (64 € a persona, 3 ore) e, per la notte, un **pub crawl** in tre bar e una discoteca con uno shottino a ogni tappa (19 € a persona, 5 ore). Se siete più di 8, prenota con due o tre settimane di anticipo e controlla il dress code: nel giro notturno non si entra in abbigliamento sportivo.'
+respuestaCorta: 'Le tre idee che funzionano meglio per un addio al nubilato o al celibato a Madrid sono il **tuk-tuk festa privato con la vostra musica** (150 € a tuk-tuk, 1 h 30 min), il **laboratorio di paella e sangria** vicino a Sol (59 € a persona, 3 ore) e, per la notte, un **pub crawl** in tre bar e una discoteca con uno shottino a ogni tappa (17 € a persona, 5 ore). Se siete più di 8, prenota con due o tre settimane di anticipo e controlla il dress code: nel giro notturno non si entra in abbigliamento sportivo.'
 faq:
   - pregunta: "Quanto costa un addio al nubilato a Madrid?"
-    respuesta: "Con le nostre schede, una giornata completa costa circa 83 € a persona: laboratorio di paella e sangria (64 €, con pranzo o cena inclusi) e pub crawl la sera (19 €, con quattro shottini e gli ingressi). Se aggiungete il tuk-tuk festa, sono 150 € a veicolo da dividere tra chi ci sale."
+    respuesta: "Con le nostre schede, una giornata completa costa circa 76 € a persona: laboratorio di paella e sangria (59 €, con pranzo o cena inclusi) e pub crawl la sera (17 €, con quattro shottini e gli ingressi). Se aggiungete il tuk-tuk festa, sono 150 € a veicolo da dividere tra chi ci sale."
   - pregunta: "Cosa si può fare per un addio al nubilato a Madrid senza alcol?"
     respuesta: "Il tuk-tuk festa (a bordo non si beve), uno spettacolo di flamenco, il laboratorio di paella con bibite al posto della sangria e il picnic privato, abbinato a spumanti 0,0 %. Sono idee che funzionano anche con gruppi misti o con la famiglia."
   - pregunta: "Si può andare travestiti alle attività?"
@@ -56,8 +56,8 @@ Un addio al nubilato o al celibato a Madrid si risolve bene con tre elementi: qu
 | --- | --- | --- | --- |
 | [Tuk-tuk festa privato con musica](/en/cities/madrid/activities/madrid-private-party-tuk-tuk-tour-music) | 1 h 30 min | 150 € a tuk-tuk | Inizio del pomeriggio, gruppi che vogliono qualcosa tutto per sé |
 | [Tour enogastronomico a Madrid: bar nascosti, tapas e vino spagnolo](/it/cities/madrid/activities/madrid-tour-vini-tapas-bar-nascosti) | 3 h | 90 € a persona | Quattro soste in bar indipendenti, taverne tradizionali e banchi del mercato |
-| [Laboratorio di paella e sangria](/en/cities/madrid/activities/madrid-paella-sangria-workshop-city-center) (solo in spagnolo e inglese) | 3 h | 64 € a persona | Qualsiasi gruppo, anche misto o con la famiglia |
-| [Pub crawl: 3 bar e discoteca](/it/cities/madrid/activities/madrid-pub-crawl-bar-discoteca-shot) | 5 h | 19 € a persona | Maggiorenni che vogliono fare notte |
+| [Laboratorio di paella e sangria](/en/cities/madrid/activities/madrid-paella-sangria-workshop-city-center) (solo in spagnolo e inglese) | 3 h | 59 € a persona | Qualsiasi gruppo, anche misto o con la famiglia |
+| [Pub crawl: 3 bar e discoteca](/it/cities/madrid/activities/madrid-pub-crawl-bar-discoteca-shot) | 5 h | 17 € a persona | Maggiorenni che vogliono fare notte |
 | [Flamenco a Torres Bermejas](/en/cities/madrid/activities/flamenco-torres-bermejas-dining-options) | 1 h | Da 31 € a persona | Cena con spettacolo vicino alla Gran Vía |
 | [Flamenco a Las Carboneras](/en/cities/madrid/activities/flamenco-tablao-las-carboneras) | 1 h | 45 € a persona, con bevanda | Gruppi che preferiscono un tablao piccolo |
 | [Tour privato delle taverne più antiche di Madrid](/it/cities/madrid/activities/madrid-tour-privato-taverne-storiche) | 2 h 10 min | 127 € a persona | Passeggiata privata di 2 h 10 min tra taverne con oltre 100 e 200 anni di storia |

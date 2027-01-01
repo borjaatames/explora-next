@@ -5,7 +5,7 @@ respuestaCorta: 'Un giorno a Siviglia da Madrid funziona se prendi il **primo AV
 categoria: "sevilla"
 slug: "siviglia-in-1-giorno"
 fecha: "2026-04-26"
-fecha_actualizacion: "2026-09-28"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -71,7 +71,7 @@ Un giorno a Siviglia da Madrid in AVE è **perfettamente fattibile**: 2 h 30 di 
 ## Cosa saltare oggi
 
 - **Santa Cruz:** bello ma turistico; lo attraversi di passaggio tra Alcázar e Cattedrale, e basta.
-- **Torre del Oro** (3 €) e **Las Setas** (15 €): belvedere che non valgono la pena; la Giralda ti dà già la vista.
+- **Torre del Oro** (3 €) e **Las Setas** (16 €): belvedere che non valgono la pena; la Giralda ti dà già la vista.
 - **Casa de Pilatos** (12 €, 1 ora) e **Museo de Bellas Artes**: per la seconda visita.
 - **Flamenco:** gli spettacoli buoni sono serali e alle 21:00 sei sul treno.
 

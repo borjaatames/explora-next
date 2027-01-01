@@ -4,7 +4,7 @@ descripcion: "How to make the most of one day in Barcelona from Madrid by AVE: S
 categoria: "barcelona"
 slug: "barcelona-in-1-day"
 fecha: "2026-07-07"
-fecha_actualizacion: "2026-11-08"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-10-28"
 autor: Borja
 publicada: true
@@ -25,7 +25,7 @@ slugs:
   it: barcellona-in-1-giorno
   pt: barcelona-num-dia
 reservasArriba: true
-respuestaCorta: 'Yes, with discipline: the **AVE takes about 3 hours** (Adif keeps its speed limits until the end of 2026), so a train around 6:15 AM gives you about 10 hours in the city. Book the **Sagrada Familia** (from €26) and **Park Güell** (€18) online days ahead, see the Gothic Quarter, eat in El Born, then go up to the **Bunkers del Carmel** in the afternoon (they close at 5:30 PM in winter) and walk down to Park Güell before the 7:30 PM train.'
+respuestaCorta: 'Yes, with discipline: the **AVE takes about 3 hours**, so a train around 6:15 AM gives you about 10 hours in the city. Book the **Sagrada Familia** (from €26) and **Park Güell** (€18) online days ahead, see the Gothic Quarter, eat in El Born, then go up to the **Bunkers del Carmel** in the afternoon (they close at 5:30 PM in winter) and walk down to Park Güell before the 7:30 PM train.'
 opciones:
   - ficha: entrada-sagrada-familia-audioguia
     etiqueta: Must-see
@@ -44,14 +44,14 @@ actividades:
   - barcelona-un-dia-sagrada-familia-park-guell
 ---
 
-Barcelona in a day from Madrid is **doable with discipline**: the AVE takes about 3 hours in 2026, so leaving around 6:15 AM gives you about 10 hours in the city. The big sights are spread out, you need the metro between them, and almost everything needs an **online ticket booked days ahead**. Four good stops beat eight mediocre ones. **2026 is Gaudí Year** (the centenary of his death), so book even further ahead.
+Barcelona in a day from Madrid is **doable with discipline**: the AVE takes about 3 hours in 2026, so leaving around 6:15 AM gives you about 10 hours in the city. The big sights are spread out, you need the metro between them, and almost everything needs an **online ticket booked days ahead**. Four good stops beat eight mediocre ones. The Tower of Jesus opened in June 2026, so book even further ahead.
 
 ## The train
 
 - **Out:** AVE (Renfe), Iryo or Ouigo from Madrid Atocha between 6:15 and 7 AM, arriving at Barcelona Sants 9:25–10 AM.
 - **Back:** the 7:30 PM train with margin, or the last one, around 8–8:30 PM, tight.
 - **Price:** €70–100 return booked 2–3 weeks ahead; €150–200 last minute.
-- **Sants is 3 km from the centre:** metro L3 or L5 (€2.90 single; the T-casual 10-trip card, €13 as of 2026, covers the whole day) or a taxi (€10–12). Leave your bag at the station's left luggage.
+- **Sants is 3 km from the centre:** metro L3 or L5 (€3 single; the T-casual 10-trip card, €13.60 as of 2027, covers the whole day) or a taxi (€10–12). Leave your bag at the station's left luggage.
 
 ## The plan
 
@@ -137,7 +137,7 @@ From El Born, a 15–20 minute taxi ride or metro and bus (about 40 minutes). Th
 
 ## Common mistakes
 
-1. **Not booking the Sagrada Familia:** you'll be locked out. Book at least a week ahead, more in Gaudí Year.
+1. **Not booking the Sagrada Familia:** you'll be locked out. Book at least a week ahead, more in high season.
 2. **Trying to fit Sagrada Familia, Batlló, La Pedrera and Park Güell:** pick.
 3. **Walking everywhere:** Sagrada Familia to the Gothic Quarter is 30 minutes on foot. Take the metro.
 4. **Buying the AVE the day before:** €200 per person instead of €80.

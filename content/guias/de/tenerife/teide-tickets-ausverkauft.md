@@ -4,7 +4,7 @@ descripcion: "Wenn es keine Tickets mehr für die Teide-Seilbahn oder keine Gene
 categoria: tenerife
 slug: teide-tickets-ausverkauft
 fecha: "2026-05-12"
-fecha_actualizacion: "2026-10-19"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -25,10 +25,10 @@ slugs:
   it: teide-biglietti-esauriti
   pt: teide-bilhetes-esgotados
 reservasArriba: true
-respuestaCorta: "Das sind zwei getrennte Reservierungen. Die **Seilbahn** (etwa 42 € hin und zurück) kaufst du auf `volcanoteide.com`; wenn sie ausverkauft ist, löst ein **Ausflug mit inbegriffener Seilbahn** das Problem ab 92 €. Die **Gipfelgenehmigung** (15 €) beantragst du bei **Tenerife ON**, das **jeden Montag um 7:00 Uhr Plätze für die folgenden 56 Tage** freigibt. Wenn du keine bekommst, schließt eine Nacht in der **Altavista-Hütte** den Zugang zum Gipfel von 6:00 bis 9:00 Uhr ein."
+respuestaCorta: "Das sind zwei getrennte Reservierungen. Die **Seilbahn** (etwa 43 € hin und zurück) kaufst du auf `volcanoteide.com`; wenn sie ausverkauft ist, löst ein **Ausflug mit inbegriffener Seilbahn** das Problem ab 92 €. Die **Gipfelgenehmigung** (15 €) beantragst du bei **Tenerife ON**, das **jeden Montag um 7:00 Uhr Plätze für die folgenden 56 Tage** freigibt. Wenn du keine bekommst, schließt eine Nacht in der **Altavista-Hütte** den Zugang zum Gipfel von 6:00 bis 9:00 Uhr ein."
 webOficial:
   url: https://www.volcanoteide.com/
-  precio: "Seilbahn hin und zurück, etwa 42 €"
+  precio: "Seilbahn hin und zurück, etwa 43 €"
   nota: "Die Genehmigung für den Gipfel ist eine eigene Buchung"
 actividades:
   - teide-teleferico-traslado
@@ -67,7 +67,7 @@ Für den Teide brauchst du **zwei getrennte Reservierungen**: das Seilbahnticket
 
 ## 1. Die Seilbahn: noch einmal nachsehen und die Uhrzeit wechseln
 
-Das Ticket kaufst du auf `volcanoteide.com`, es kostet **etwa 42 €** hin und zurück pro Erwachsenem. Die Seilbahn fährt in weniger als 8 Minuten von der Talstation (2.356 m) nach **La Rambleta (3.555 m)**.
+Das Ticket kaufst du auf `volcanoteide.com`, es kostet **etwa 43 €** hin und zurück pro Erwachsenem. Die Seilbahn fährt in weniger als 8 Minuten von der Talstation (2.356 m) nach **La Rambleta (3.555 m)**.
 
 - **Schau dir andere Tage an.** Wenn dein Datum voll ist, fahr an einem anderen Tag deines Aufenthalts hinauf: Der Teide braucht keinen bestimmten Tag.
 - **Versuch es am Nachmittag.** Die Zeitfenster am Vormittag sind als Erstes ausverkauft; von Ende Oktober bis März ist die letzte Auffahrt um 16:00 Uhr.

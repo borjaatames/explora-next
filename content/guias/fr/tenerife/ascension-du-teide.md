@@ -1,10 +1,10 @@
 ---
 titulo: 'Ascension du Teide : téléphérique, permis du sommet et observation des étoiles'
-descripcion: 'Comment monter au Teide en 2026 : le téléphérique à 42 € jusqu''à 3 555 m, le permis du sommet à 15 € sur Tenerife ON, le refuge d''Altavista rouvert, les sentiers et l''observation des étoiles.'
+descripcion: 'Comment monter au Teide en 2027 : le téléphérique à 43 € jusqu''à 3 555 m, le permis du sommet à 15 € sur Tenerife ON, le refuge d''Altavista rouvert, les sentiers et l''observation des étoiles.'
 categoria: tenerife
 slug: ascension-du-teide
 fecha: "2026-08-01"
-fecha_actualizacion: "2026-09-21"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -23,7 +23,7 @@ slugs:
   it: salire-sul-teide
   pt: subir-ao-teide
 reservasArriba: true
-respuestaCorta: 'Le **téléphérique** (42 € aller-retour en 2026) monte en moins de 8 minutes jusqu''à **La Rambleta (3 555 m)**, où deux sentiers vers des belvédères ne nécessitent pas de permis. Les 160 derniers mètres jusqu''au **sommet à 3 715 m** exigent un **permis avec créneau horaire sur Tenerife ON** (15 € pour les visiteurs non résidents des Canaries). Une excursion avec billet de téléphérique et transfert est à partir de 92 €.'
+respuestaCorta: 'Le **téléphérique** (43 € aller-retour en 2027) monte en moins de 8 minutes jusqu''à **La Rambleta (3 555 m)**, où deux sentiers vers des belvédères ne nécessitent pas de permis. Les 160 derniers mètres jusqu''au **sommet à 3 715 m** exigent un **permis avec créneau horaire sur Tenerife ON** (15 € pour les visiteurs non résidents des Canaries). Une excursion avec billet de téléphérique et transfert est à partir de 92 €.'
 actividades:
   - teide-teleferico-traslado
   - atardecer-estrellas-teide-telescopio
@@ -65,8 +65,8 @@ opciones:
 
 | Option | Point le plus haut | Réservation | Coût (adulte non résident, 2026) |
 | --- | --- | --- | --- |
-| Téléphérique seul | 3 555 m | Créneau de téléphérique | 42 € aller-retour |
-| Téléphérique + sentier du sommet | 3 715 m | Téléphérique + permis Tenerife ON | 42 € + 15 € |
+| Téléphérique seul | 3 555 m | Créneau de téléphérique | 43 € aller-retour |
+| Téléphérique + sentier du sommet | 3 715 m | Téléphérique + permis Tenerife ON | 43 € + 15 € |
 | Randonnée depuis Montaña Blanca | 3 555 m (sommet avec permis) | Tenerife ON | 6 € en semaine, 10 € le week-end |
 | Nuit au refuge d'Altavista | 3 715 m à l'aube | Réservation du refuge (permis inclus) | 71 € la nuit |
 | Excursion avec transfert | 3 555 m | L'excursion inclut le téléphérique | À partir de 92 € |
@@ -75,7 +75,7 @@ opciones:
 
 Il part de la **station de base (2 356 m)**, sur la route TF-21, et monte en **moins de 8 minutes** jusqu'à **La Rambleta (3 555 m)**.
 
-- **Prix (en 2026) :** 42 € aller-retour pour les adultes non résidents, 21 € pour les enfants de 3 à 13 ans ; aller simple 23,50 €.
+- **Prix (en 2027) :** 43 € aller-retour pour les adultes non résidents, 21,50 € pour les enfants de 3 à 13 ans ; aller simple 23,50 € en 2026.
 - **Horaires :** de 9 h à 17 h de fin octobre à mars (dernière montée à 16 h), jusqu'à 18 h 40 en été et à Pâques.
 - **Réservez en ligne** pour une heure précise : les créneaux du matin partent en premier en haute saison, et le parking ne compte qu'environ 220 places.
 

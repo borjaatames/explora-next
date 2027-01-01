@@ -5,7 +5,7 @@ respuestaCorta: 'Dedica el **día 1 al Prado** (15 €, a las 10:00), el Barrio 
 categoria: "madrid"
 slug: "madrid-en-3-dias"
 fecha: "2026-05-17"
-fecha_actualizacion: "2026-11-01"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -66,7 +66,7 @@ Después de años recibiendo a amigos que vienen a Madrid por primera vez, esta 
 
 El día que hace distinta la ruta: a menos de una hora, dos monumentos que explican España mejor que cualquier libro.
 
-**El Escorial.** Palacio, monasterio, basílica, biblioteca y panteón de Felipe II en un solo edificio, Patrimonio de la Humanidad. Entrada 14 € (7 € reducida), de 10:00 a 18:00 en invierno y hasta las 19:00 de abril a septiembre; **cierra los lunes**; gratis para ciudadanos de la UE e iberoamericanos los miércoles y domingos desde las 15:00, con cola. Cercanías C-3 desde Atocha o Chamartín (1 hora; 8,50 € ida y vuelta) y 15-20 minutos a pie cuesta arriba desde la estación, o autobús 661/664 desde Moncloa (50 minutos), que para junto al monasterio. 2-3 horas, y lleva una capa: dentro hace frío incluso en verano.
+**El Escorial.** Palacio, monasterio, basílica, biblioteca y panteón de Felipe II en un solo edificio, Patrimonio de la Humanidad. Entrada 15 € (8 € reducida), de 10:00 a 18:00 en invierno y hasta las 19:00 de abril a septiembre; **cierra los lunes**; gratis para ciudadanos de la UE e iberoamericanos los miércoles y domingos desde las 15:00, con cola. Cercanías C-3 desde Atocha o Chamartín (1 hora; 8,50 € ida y vuelta) y 15-20 minutos a pie cuesta arriba desde la estación, o autobús 661/664 desde Moncloa (50 minutos), que para junto al monasterio. 2-3 horas, y lleva una capa: dentro hace frío incluso en verano.
 
 **Valle de Cuelgamuros**, a 9 km. Hasta 2022, Valle de los Caídos: construido entre 1940 y 1958 por orden de Franco con trabajo forzado de presos republicanos, hoy lugar de memoria democrática con los restos de más de 33.000 personas de ambos bandos; Franco fue exhumado en 2019. La basílica excavada en la roca mide 262 metros y la cruz, 150. Impresionante como obra e incómoda como historia, y por eso necesaria. Entrada 9 € (4 € reducida), cierra los lunes, gratis para la UE los miércoles y domingos por la tarde. En coche, 15 minutos desde el monasterio; sin coche, autobús local desde San Lorenzo o una excursión que combina los dos. Quien prefiera saltárselo vuelve a Madrid con la tarde libre.
 

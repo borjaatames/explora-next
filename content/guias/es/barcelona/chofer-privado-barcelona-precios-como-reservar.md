@@ -1,11 +1,11 @@
 ---
 titulo: 'Chófer privado en Barcelona: precios y cómo reservar'
-descripcion: 'Coche con chófer privado en Barcelona: 236 € por 2 horas, 416 € medio día y 700 € el día completo, por vehículo. Qué incluye, excursiones y cómo reservar.'
+descripcion: 'Coche con chófer privado en Barcelona: 236 € por 2 horas, 415 € medio día y 700 € el día completo, por vehículo. Qué incluye, excursiones y cómo reservar.'
 metaTitle: 'Chófer privado en Barcelona: precios'
 categoria: barcelona
 slug: chofer-privado-barcelona-precios-como-reservar
 fecha: "2026-12-30"
-fecha_actualizacion: "2026-12-30"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -22,7 +22,7 @@ slugs:
   es: chofer-privado-barcelona-precios-como-reservar
   en: private-driver-barcelona-prices-how-to-book
 reservasArriba: true
-respuestaCorta: 'Un coche con chófer privado en Barcelona cuesta **236 € por 2 horas**, **416 € por medio día (4 horas)** y **700 € por el día completo (8 horas)**. El precio es **por vehículo**, igual para 2 que para 4 personas, e incluye recogida en el alojamiento, combustible y peajes. No incluye entradas, y el conductor no es guía.'
+respuestaCorta: 'Un coche con chófer privado en Barcelona cuesta **236 € por 2 horas**, **415 € por medio día (4 horas)** y **700 € por el día completo (8 horas)**. El precio es **por vehículo**, igual para 2 que para 4 personas, e incluye recogida en el alojamiento, combustible y peajes. No incluye entradas, y el conductor no es guía.'
 actividades:
   - barcelona-tour-privado-coche-2-horas
   - barcelona-tour-privado-coche-medio-dia
@@ -32,7 +32,7 @@ actividades:
   - girona-excursion-privada-coche-conductor-desde-barcelona
 faq:
 - pregunta: ¿Cuánto cuesta un chófer privado en Barcelona?
-  respuesta: '236 € por 2 horas, 416 € por 4 horas y 700 € por 8 horas, por vehículo y no por persona. El tour de noche de 3 horas cuesta 336 €. Las excursiones de un día a Montserrat, Girona o la Costa Brava van de 816 € a 884 €.'
+  respuesta: '236 € por 2 horas, 415 € por 4 horas y 700 € por 8 horas, por vehículo y no por persona. El tour de noche de 3 horas cuesta 336 €. Las excursiones de un día a Montserrat, Girona o la Costa Brava van de 815 € a 884 €.'
 - pregunta: ¿El chófer hace de guía?
   respuesta: 'No. Según la ficha del operador, el conductor habla inglés y no es guía oficial: os lleva, os espera y os recoge, pero no entra con vosotros en los monumentos. Si queréis explicaciones, hay que reservar aparte una visita con guía.'
 - pregunta: ¿Qué incluye el precio?
@@ -55,11 +55,11 @@ Contratar un chófer privado en Barcelona sirve para dos cosas: ver mucha ciudad
 | Si buscas… | Opción | Por vehículo |
 | --- | --- | --- |
 | Lo esencial en poco tiempo | [Barcelona en 2 horas en coche con conductor](/ciudades/barcelona/actividades/barcelona-tour-privado-coche-2-horas) | 236 € |
-| Ver la ciudad con paradas | [Medio día en coche con conductor (4 h)](/ciudades/barcelona/actividades/barcelona-tour-privado-coche-medio-dia) | 416 € |
+| Ver la ciudad con paradas | [Medio día en coche con conductor (4 h)](/ciudades/barcelona/actividades/barcelona-tour-privado-coche-medio-dia) | 415 € |
 | El coche a vuestra disposición | [Día completo en coche con conductor (8 h)](/ciudades/barcelona/actividades/barcelona-tour-privado-coche-dia-completo) | 700 € |
 | La ciudad iluminada | [Barcelona de noche en coche con conductor (3 h)](/ciudades/barcelona/actividades/barcelona-de-noche-tour-privado-coche) | 336 € |
-| Montserrat sin horarios de tren | [Excursión privada a Montserrat (8 h)](/ciudades/barcelona/actividades/montserrat-excursion-privada-coche-conductor-desde-barcelona) | desde 844 € |
-| Girona a vuestro aire | [Excursión privada a Girona (7 h)](/ciudades/barcelona/actividades/girona-excursion-privada-coche-conductor-desde-barcelona) | 816 € |
+| Montserrat sin horarios de tren | [Excursión privada a Montserrat (8 h)](/ciudades/barcelona/actividades/montserrat-excursion-privada-coche-conductor-desde-barcelona) | desde 843 € |
+| Girona a vuestro aire | [Excursión privada a Girona (7 h)](/ciudades/barcelona/actividades/girona-excursion-privada-coche-conductor-desde-barcelona) | 815 € |
 | Calas y pueblos de la costa | [Excursión privada a la Costa Brava (7 h)](/ciudades/barcelona/actividades/costa-brava-excursion-privada-desde-barcelona) | 858 € |
 
 ## 1. Qué incluye (y qué no)
@@ -73,7 +73,7 @@ No incluye **entradas a monumentos**, comidas ni propinas. Y un detalle importan
 ## 2. Dos horas, medio día o día completo
 
 - **2 horas (236 €):** un recorrido por lo esencial, con la Sagrada Familia, el paseo de Gràcia y las vistas desde Montjuïc. Sirve como primera toma de contacto o si tenéis poco tiempo.
-- **Medio día, 4 horas (416 €):** da para añadir paradas y bajar del coche con calma.
+- **Medio día, 4 horas (415 €):** da para añadir paradas y bajar del coche con calma.
 - **Día completo, 8 horas (700 €):** el coche queda a vuestra disposición toda la jornada. Es la opción si queréis combinar varios barrios o encajar visitas con entrada reservada por vuestra cuenta.
 
 Por hora, el día completo es el más barato: 87,50 € frente a 118 € del servicio de 2 horas.
@@ -84,8 +84,8 @@ Por hora, el día completo es el más barato: 87,50 € frente a 118 € del ser
 
 Fuera de la ciudad es donde más se nota el coche privado: salís a la hora que os va bien, sin trasbordos, y volvéis cuando queréis dentro de la duración contratada.
 
-- **Montserrat (8 horas):** desde 844 €.
-- **Girona (7 horas):** 816 €.
+- **Montserrat (8 horas):** desde 843 €.
+- **Girona (7 horas):** 815 €.
 - **Costa Brava (7 horas):** 858 €.
 
 Repartido entre cuatro, son entre 204 € y 215 € por persona. Para decidir si os compensa frente a una excursión en grupo, tenéis las cuentas en [excursión privada o en grupo desde Barcelona](/guias/barcelona/excursion-privada-o-en-grupo-desde-barcelona).
@@ -113,4 +113,4 @@ Se reserva en la ficha de cada servicio: elegís fecha, hora y número de person
 
 ## En una frase
 
-Un chófer privado en Barcelona cuesta 236 € por 2 horas, 416 € por medio día y 700 € por el día completo, por vehículo y con recogida en el alojamiento; es transporte, no visita guiada, así que si queréis explicaciones reservad además un guía.
+Un chófer privado en Barcelona cuesta 236 € por 2 horas, 415 € por medio día y 700 € por el día completo, por vehículo y con recogida en el alojamiento; es transporte, no visita guiada, así que si queréis explicaciones reservad además un guía.

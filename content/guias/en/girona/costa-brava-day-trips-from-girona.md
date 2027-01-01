@@ -4,7 +4,7 @@ descripcion: 'The best day trips from Girona: Figueres and the Dalí Theatre-Mus
 categoria: girona
 slug: costa-brava-day-trips-from-girona
 fecha: "2026-05-15"
-fecha_actualizacion: "2026-10-22"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-10-27"
 autor: Borja
 publicada: true
@@ -55,7 +55,7 @@ imagen_alt: "Tossa de Mar's Vila Vella above the beach"
 | Coves and caves by kayak | [Kayak and snorkel in S'Agaró](/en/cities/girona/activities/costa-brava-kayak-snorkel-sea-caves-sagaro), 4.7★ (1,393) | €34 |
 | Medes Islands | [Boat to the Medes Islands from L'Estartit](/en/cities/girona/activities/medes-islands-boat-trip-caves-estartit), 4.6★ (634) | €24 |
 | Dalí Museum with a guide | [Guided tour of the Dalí Theatre-Museum](/en/cities/girona/activities/dali-theatre-museum-figueres-guided-tour), 4.7★ (105) | €31 |
-| If you're staying in Barcelona | [Girona, Figueres, Dalí and Cadaqués in one day](/en/cities/girona/activities/girona-figueres-dali-cadaques-from-barcelona), 4.7★ (2,352) | €40 |
+| If you're staying in Barcelona | [Girona, Figueres, Dalí and Cadaqués in one day](/en/cities/girona/activities/girona-figueres-dali-cadaques-from-barcelona), 4.7★ (2,352) | €39 |
 | Barcelona, small group | [Girona, Pals and Calella de Palafrugell by minivan](/en/cities/girona/activities/girona-costa-brava-small-group-hotel-pickup), 4.8★ (2,096) | €98.5 |
 | Tossa de Mar from Barcelona | [Tossa de Mar and the Costa Brava day trip](/en/cities/girona/activities/tossa-de-mar-costa-brava-day-trip-from-barcelona), 4.9★ (596) | €39 |
 
@@ -87,7 +87,7 @@ The last two leave from Barcelona, not Girona. If you're sleeping in Girona, the
 
 ## What to know before you go
 
-- **The Dalí Theatre-Museum** costs from €18.50 (as of 2026; free under 9) with timed entry that **sells out in high season**: book on the official website the week before. Allow 2 hours. It **closes on Mondays** except in July and August, when it opens daily from 9:00 to 20:00; the rest of the year it opens at 9:30 or 10:30 and closes at 18:00.
+- **The Dalí Theatre-Museum** costs from €19 (as of 2026; free under 9) with timed entry that **sells out in high season**: book on the official website the week before. Allow 2 hours. It **closes on Mondays** except in July and August, when it opens daily from 9:00 to 20:00; the rest of the year it opens at 9:30 or 10:30 and closes at 18:00.
 - **Dalí's house in Portlligat** (Cadaqués) can only be visited with advance booking, in small groups entering every 10 minutes. Collect your ticket 30 minutes before your slot or you can lose it. It closes from early January to mid-February, and backpacks and strollers aren't allowed inside.
 - **Cadaqués in summer:** the only road in is a winding one and the village closes its centre to traffic. Arrive before 10:00 or leave the car in the car park at the entrance and walk.
 - **The coves of Begur and Palafrugell** have small car parks that fill by 10:30 in July and August. Arrive by 9:00, use the shuttle buses Begur runs in summer, or go late in the afternoon, when the light is best.

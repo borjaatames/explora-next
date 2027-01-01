@@ -4,7 +4,7 @@ descripcion: "Granada in one day: the Alhambra at 8:30 (€22.27, book weeks ahe
 categoria: "granada"
 slug: "granada-in-1-day"
 fecha: "2026-08-09"
-fecha_actualizacion: "2026-09-19"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-11-01"
 autor: Borja
 publicada: true
@@ -101,7 +101,7 @@ Ticket details in [how to visit the Alhambra](/en/guides/granada/alhambra-how-to
 
 ## Afternoon: the old centre and the Carrera del Darro
 
-**15:30 — Royal Chapel** (€7, 1 hour): the tombs of Ferdinand and Isabella, Joanna the Mad and Philip the Handsome, plus Isabella's crown and sceptre. Next door, the Renaissance **Cathedral** (€7; €10 until 28 November 2026 because of a temporary exhibition). Short on time? Pick the Royal Chapel.
+**15:30 — Royal Chapel** (€7, 1 hour): the tombs of Ferdinand and Isabella, Joanna the Mad and Philip the Handsome, plus Isabella's crown and sceptre. Next door, the Renaissance **Cathedral** (€7). Short on time? Pick the Royal Chapel.
 
 **16:45 — Alcaicería and Carrera del Darro.** Cut through the Alcaicería (pure souvenirs, five minutes) and head to Plaza Nueva for the **Carrera del Darro**, Granada's loveliest street, with the river on one side and the Alhambra above. Stop at **El Bañuelo**, 11th-century Arab baths (€5, 15 minutes).
 

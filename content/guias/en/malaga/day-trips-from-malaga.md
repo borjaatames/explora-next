@@ -4,7 +4,7 @@ descripcion: "The best day trips from Málaga: Ronda, Nerja and Frigiliana, Ante
 categoria: "malaga"
 slug: "day-trips-from-malaga"
 fecha: "2026-05-20"
-fecha_actualizacion: "2026-11-13"
+fecha_actualizacion: "2027-01-01"
 respuestaCorta: 'The best day trips from Málaga are **Nerja and Frigiliana** (an hour by bus, caves from €15.50), **Antequera and El Torcal** (45 minutes), **Ronda** (about 2 hours by bus) and **Gibraltar** (bring a passport or EU ID). Do one per day: Ronda and Gibraltar each need a full day, and organised trips start at €35.'
 autor: Borja
 publicada: true
@@ -45,7 +45,7 @@ imagen_alt: "Frigiliana, a white village in the Axarquía"
 | Activity | Rating | From |
 | --- | --- | --- |
 | [Caminito del Rey guided tour](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga) | 4.9★ (19,083) | €54 |
-| [Ronda and Setenil de las Bodegas](/en/cities/malaga/activities/ronda-setenil-day-trip-from-malaga) | 4.7★ (8,742) | €34 |
+| [Ronda and Setenil de las Bodegas](/en/cities/malaga/activities/ronda-setenil-day-trip-from-malaga) | 4.7★ (8,742) | €35 |
 | [Nerja Caves, Nerja and Frigiliana](/en/cities/malaga/activities/nerja-caves-frigiliana-from-malaga) | 4.6★ (3,192) | €69 |
 | [Gibraltar](/en/cities/malaga/activities/gibraltar-day-trip-from-malaga) | 4.6★ (5,510) | €35 |
 | [Córdoba with Mosque ticket](/en/cities/malaga/activities/cordoba-mosque-day-trip-from-malaga) | 4.5★ (753) | €76 |

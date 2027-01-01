@@ -1,11 +1,11 @@
 ---
 titulo: "Barcelona num dia a partir de Madrid: a escapadinha com critério"
 descripcion: "Como aproveitar ao máximo um dia em Barcelona a partir de Madrid de AVE: Sagrada Família, Gótico, almoço no Born, Park Güell e Bunkers del Carmel."
-respuestaCorta: 'Barcelona num dia a partir de Madrid é viável com disciplina: o **AVE demora cerca de 3 h** (a Adif mantém a limitação de velocidade até ao final de 2026), por isso, partindo por volta das 6h15, tem cerca de 10 horas na cidade. Reserve online com dias de antecedência a **Sagrada Família** (26 € no site oficial) e o **Park Güell** (18 €), percorra o Gótico, almoce no Born e suba à tarde aos **Bunkers del Carmel** (fecham às 17h30 no inverno) para descer a pé até ao Park Güell e apanhar o comboio das 19h30.'
+respuestaCorta: 'Barcelona num dia a partir de Madrid é viável com disciplina: o **AVE demora cerca de 3 h**, por isso, partindo por volta das 6h15, tem cerca de 10 horas na cidade. Reserve online com dias de antecedência a **Sagrada Família** (26 € no site oficial) e o **Park Güell** (18 €), percorra o Gótico, almoce no Born e suba à tarde aos **Bunkers del Carmel** (fecham às 17h30 no inverno) para descer a pé até ao Park Güell e apanhar o comboio das 19h30.'
 categoria: "barcelona"
 slug: "barcelona-num-dia"
 fecha: "2026-07-07"
-fecha_actualizacion: "2026-11-08"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-10-28"
 autor: Borja
 publicada: true
@@ -44,13 +44,13 @@ actividades:
   - catedral-de-barcelona-entrada
 ---
 
-Barcelona num dia a partir de Madrid é **viável com disciplina**: o AVE demora cerca de 3 horas em 2026, por isso, partindo por volta das 6h15, tem cerca de 10 horas na cidade. Mas não é Sevilha: os monumentos estão espalhados (a Sagrada Família no Eixample, o Park Güell no Carmel, o Gótico na Ciutat Vella), é preciso metro entre eles e quase tudo exige **bilhete online reservado com dias de antecedência**. A regra é abdicar: quatro paragens boas valem mais do que oito medíocres. Em **2026, Ano Gaudí**, com a Torre de Jesus acabada de inaugurar (10 de junho), reserve com ainda mais antecedência.
+Barcelona num dia a partir de Madrid é **viável com disciplina**: o AVE demora cerca de 3 horas em 2026, por isso, partindo por volta das 6h15, tem cerca de 10 horas na cidade. Mas não é Sevilha: os monumentos estão espalhados (a Sagrada Família no Eixample, o Park Güell no Carmel, o Gótico na Ciutat Vella), é preciso metro entre eles e quase tudo exige **bilhete online reservado com dias de antecedência**. A regra é abdicar: quatro paragens boas valem mais do que oito medíocres. Com a Torre de Jesus inaugurada em junho de 2026, reserve com ainda mais antecedência.
 
 ## O comboio
 
 - **Ida:** AVE, Iryo ou Ouigo de Atocha entre as 6h15 e as 7h00, chegada a Sants entre as 9h25 e as 10h00. **Regresso:** o das 19h30, com margem, ou o último, por volta das 20h00-20h30, à justa.
 - **Preço:** 70-100 € ida e volta com duas ou três semanas de antecedência; 150-200 € à última hora. Um bilhete flexível permite antecipar o regresso.
-- **Sants** fica a 3 km do centro: metro L3 ou L5 (2,90 € o bilhete simples; o T-casual de 10 viagens, 13 € em 2026, serve para o dia todo) ou táxi (10-12 €). Deixe a mala no depósito de bagagens da estação (desde cerca de 5 € por dia).
+- **Sants** fica a 3 km do centro: metro L3 ou L5 (3 € o bilhete simples; o T-casual de 10 viagens, 13,60 € em 2027, serve para o dia todo) ou táxi (10-12 €). Deixe a mala no depósito de bagagens da estação (desde cerca de 5 € por dia).
 
 ## O plano
 

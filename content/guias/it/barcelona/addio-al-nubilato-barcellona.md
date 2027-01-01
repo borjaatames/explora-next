@@ -5,7 +5,7 @@ metaTitle: "Addio al nubilato o al celibato a Barcellona: attività e regole"
 categoria: "barcelona"
 slug: "addio-al-nubilato-barcellona"
 fecha: "2026-07-31"
-fecha_actualizacion: "2026-09-20"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -54,7 +54,7 @@ Barcellona resta una meta per gli addii al nubilato e al celibato, ma le regole 
 
 | Attività | Durata | Prezzo | Per quale gruppo |
 | --- | --- | --- | --- |
-| [Degustazione di vini su una terrazza di Barcellona: 6 vini spagnoli](/it/cities/barcelona/activities/barcellona-degustazione-vini-in-terrazza) | 2 h | 48 € a persona | Sei vini spagnoli: spumante, bianchi, rosato e rossi |
+| [Degustazione di vini su una terrazza di Barcellona: 6 vini spagnoli](/it/cities/barcelona/activities/barcellona-degustazione-vini-in-terrazza) | 2 h | 60 € a persona | Sei vini spagnoli: spumante, bianchi, rosato e rossi |
 | [Sip & paint con sangria](/en/cities/barcelona/activities/barcelona-sip-and-paint-with-sangria) | 2 h 30 min | 19 € a persona | Gruppi che vogliono ridere senza uscire la sera |
 | [Boat party in catamarano con DJ](/en/cities/barcelona/activities/barcelona-boat-party-catamaran-dj) | 2 h | 53,10 € a persona | Gruppi con voglia di festa; non esce d'inverno |
 | [Lezione di salsa con sangria in terrazza](/en/cities/barcelona/activities/barcelona-salsa-class-and-sangria-rooftop) | 2 h | 48,60 € a persona | Gruppi che vogliono ballare; senza esperienza |

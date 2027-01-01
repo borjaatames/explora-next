@@ -4,7 +4,7 @@ descripcion: "Le Caminito del Rey par vous-même à partir de 12,50 € (billet 
 categoria: "malaga"
 slug: "caminito-del-rey-seul-en-groupe-ou-prive"
 fecha: "2026-06-29"
-fecha_actualizacion: "2026-10-22"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-11-01"
 autor: Borja
 publicada: true
@@ -96,7 +96,7 @@ Si vous comptez payer un privé à 4 ou plus, prenez celui avec guide privé : i
 | Depuis | En groupe | Privé, 2 | Privé, 4 | Privé, 6 |
 | --- | --- | --- | --- | --- |
 | Séville | — | [310 €](/en/cities/sevilla/activities/caminito-del-rey-private-transport-day-trip-from-seville) | 220 € | 200 € |
-| Grenade | [135 €](/en/cities/granada/activities/caminito-del-rey-day-trip-from-granada) avec déjeuner | [340 €](/en/cities/granada/activities/caminito-del-rey-from-granada-private-transport) | 210 € | 150 € |
+| Grenade | [135 €](/en/cities/granada/activities/caminito-del-rey-day-trip-from-granada) avec déjeuner | [340 €](/en/cities/granada/activities/caminito-del-rey-from-granada-private-transport) | 210 € | 135 € |
 
 Dans les deux cas, le transport est privé et le guide du sentier en groupe. Depuis Grenade, à 6 personnes, le privé n'est qu'à 15 € du groupe.
 

@@ -4,7 +4,7 @@ descripcion: 'O que fazer em Sevilha com crianças de várias idades sem cair no
 categoria: sevilla
 slug: sevilha-com-criancas
 fecha: "2026-06-23"
-fecha_actualizacion: "2026-10-23"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-10-27"
 autor: Borja
 publicada: true
@@ -61,8 +61,8 @@ faq:
 | Programa | Atividade | Desde |
 | --- | --- | --- |
 | Programa coberto com calor | [Aquário de Sevilha](/pt/cities/sevilla/activities/aquario-sevilha-bilhete-entrada), 4,6★ (2.295) | 17 € |
-| Ver Sevilha sem caminhar | [Tour privado em tuk-tuk elétrico](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville), 1 h, até 4 pessoas | 71 € por grupo |
-| Ver toda a Sevilha, com Cartuja e Macarena | [Grande tour privado em tuk-tuk de 2 horas](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville-2-hours), até 4 pessoas | 124 € por grupo |
+| Ver Sevilha sem caminhar | [Tour privado em tuk-tuk elétrico](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville), 1 h, até 4 pessoas | 89 € por grupo |
+| Ver toda a Sevilha, com Cartuja e Macarena | [Grande tour privado em tuk-tuk de 2 horas](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville-2-hours), até 4 pessoas | 155 € por grupo |
 | Passeio de barco pelo rio | [Cruzeiro guiado pelo Guadalquivir](/pt/cities/sevilla/activities/sevilha-passeio-barco-guadalquivir-guiado), 4,7★ (1.746) | 25 € |
 | Adolescentes (a partir dos 8 anos) | [Caiaque pelo Guadalquivir](/pt/cities/sevilla/activities/caiaque-guadalquivir-sevilha-aluguer), 4,5★ (777) | 17 € |
 | De bicicleta (crianças que pedalam bem) | [Tour de bicicleta por Sevilha (em inglês)](/en/cities/sevilla/activities/seville-bike-tour-group), 4,9★ (1.636) | 28 € |

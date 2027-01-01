@@ -5,7 +5,7 @@ metaTitle: 'Billet Alhambra : prix et comment la visiter'
 categoria: granada
 slug: alhambra-comment-la-visiter
 fecha: "2026-08-24"
-fecha_actualizacion: "2026-10-14"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-11-18"
 autor: Borja
 publicada: true
@@ -89,7 +89,7 @@ Comment choisir :
 
 ## Prix officiels et quand réserver
 
-Prix fixés par le Patronato (2026, frais de réservation inclus) :
+Prix fixés par le Patronato (2027, frais de réservation inclus) :
 
 | Billet | Prix | Ce qu'il comprend |
 | --- | --- | --- |

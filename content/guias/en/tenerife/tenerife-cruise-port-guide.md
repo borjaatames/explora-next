@@ -5,7 +5,7 @@ metaTitle: "Tenerife Cruise Port: What to Do in Santa Cruz"
 categoria: "tenerife"
 slug: "tenerife-cruise-port-guide"
 fecha: "2026-06-06"
-fecha_actualizacion: "2026-10-16"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -33,7 +33,7 @@ faq:
   - pregunta: "How far is Santa Cruz de Tenerife cruise port from the city centre?"
     respuesta: "Not far. Ships dock on the Muelle Sur or Muelle de Enlace, a 10-20 minute walk from Plaza de España and Calle del Castillo, depending on the berth. A flat, signposted path runs through the port."
   - pregunta: "Can you visit Mount Teide on a cruise stop?"
-    respuesta: "With 8 hours or more, yes, but it's tight. It's about 65 km and 1 hr 15 min on mountain roads to the cable car (€42 return, timed booking). Allow at least 5 hours for the round trip and the cable car, and remember it closes in strong wind or ice, sometimes without warning."
+    respuesta: "With 8 hours or more, yes, but it's tight. It's about 65 km and 1 hr 15 min on mountain roads to the cable car (€43 return, timed booking). Allow at least 5 hours for the round trip and the cable car, and remember it closes in strong wind or ice, sometimes without warning."
   - pregunta: "How do I get from Santa Cruz port to La Laguna?"
     respuesta: "On tram line 1, from Intercambiador or Fundación to Trinidad, the last stop, a few minutes' walk from the historic centre. A single ticket costs €1.35 and the ride takes about 40 minutes. By taxi it's about 10 km."
   - pregunta: "What can I do in Tenerife on a cruise without going far?"
@@ -94,7 +94,7 @@ One thing to watch: many Tenerife hotels and tours are in the **south** (Costa A
 | Back to the port (plus afternoon traffic on the TF-5) | 1 hr 15 min - 1 hr 30 min |
 | **Minimum total** | **4 hr 30 min - 5 hr** |
 
-- **Cable car:** about **€42 return** (€21 children), with a **timed online booking**; there's rarely space at the ticket office. From late October to March it runs 9:00-17:00, last ride up at 16:00.
+- **Cable car:** about **€43 return** (€21.50 children), with a **timed online booking**; there's rarely space at the ticket office. From late October to March it runs 9:00-17:00, last ride up at 16:00.
 - **Summit (3,715 m):** the final stretch needs a separate permit from Tenerife ON (€15 for non-residents of the Canaries). There's no time on a port day: enjoy the La Rambleta viewpoints instead.
 - **Risks:** the cable car **closes in strong wind or ice**, sometimes without notice and mostly in winter. Bring a warm layer: it's cold up there even when the port is at 25°C.
 

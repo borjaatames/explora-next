@@ -1,10 +1,10 @@
 ---
 titulo: 'Visiter Timanfaya : billets à horaire, accès et que voir'
-descripcion: 'Comment visiter le parc national de Timanfaya en 2026 : le billet à 30 € vendu uniquement en ligne avec un créneau horaire, peut-on y aller en voiture, la Route des Volcans, El Diablo, les randonnées gratuites guidées par les gardes et le meilleur moment pour y aller.'
+descripcion: 'Comment visiter le parc national de Timanfaya en 2027 : le billet à 30 € vendu uniquement en ligne avec un créneau horaire, peut-on y aller en voiture, la Route des Volcans, El Diablo, les randonnées gratuites guidées par les gardes et le meilleur moment pour y aller.'
 categoria: lanzarote
 slug: visiter-timanfaya
 fecha: "2026-05-27"
-fecha_actualizacion: "2026-09-26"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -33,7 +33,7 @@ faq:
 - pregunta: Peut-on entrer à Timanfaya avec sa propre voiture ?
   respuesta: 'Oui, jusqu''au parking de l''Islote de Hilario, où se trouvent le restaurant El Diablo et les départs de la Route des Volcans. Du poste de contrôle d''El Taro jusqu''au parking, vous devez rester dans votre véhicule, et vous ne pouvez ni circuler ni marcher librement dans le parc.'
 - pregunta: Combien coûte le billet pour Timanfaya ?
-  respuesta: '30 € par adulte en 2026, gratuit pour les enfants de 0 à 6 ans. Il est vendu uniquement sur le site des Centres d''Art, de Culture et de Tourisme du Cabildo (conseil insulaire), pour un jour et une heure précis, sans échange ni remboursement.'
+  respuesta: '30 € par adulte en 2027, gratuit pour les enfants de 0 à 6 ans. Il est vendu uniquement sur le site des Centres d''Art, de Culture et de Tourisme du Cabildo (conseil insulaire), pour un jour et une heure précis, sans échange ni remboursement.'
 - pregunta: Combien de temps dure la visite des Montagnes de Feu ?
   respuesta: 'Le Cabildo estime la visite à environ 90 minutes au total. L''autocar de la Route des Volcans met environ 35-40 minutes et les départs ont lieu à peu près toutes les 20 minutes ; le reste, c''est l''attente, les démonstrations géothermiques et le belvédère.'
 - pregunta: Peut-on faire de la randonnée à Timanfaya ?
@@ -51,7 +51,7 @@ opciones:
     etiqueta: À pied sur la lave
 ---
 
-**Timanfaya est la raison pour laquelle Lanzarote ne ressemble à aucun autre endroit.** Entre le 1er septembre 1730 et avril 1736, une chaîne de volcans est restée en éruption, ensevelissant villages et terres agricoles dans le sud-ouest de l'île ; une autre éruption, plus courte, a eu lieu en 1824. Aujourd'hui, environ 51 km² forment un **parc national**, et la seule façon d'en parcourir l'intérieur est la **Route des Volcans** aux **Montagnes de Feu** (Montañas del Fuego), gérée par le Cabildo, le conseil insulaire. Ce guide explique son fonctionnement en octobre 2026.
+**Timanfaya est la raison pour laquelle Lanzarote ne ressemble à aucun autre endroit.** Entre le 1er septembre 1730 et avril 1736, une chaîne de volcans est restée en éruption, ensevelissant villages et terres agricoles dans le sud-ouest de l'île ; une autre éruption, plus courte, a eu lieu en 1824. Aujourd'hui, environ 51 km² forment un **parc national**, et la seule façon d'en parcourir l'intérieur est la **Route des Volcans** aux **Montagnes de Feu** (Montañas del Fuego), gérée par le Cabildo, le conseil insulaire. Ce guide explique son fonctionnement en janvier 2027.
 
 ## Quelle option choisir ?
 

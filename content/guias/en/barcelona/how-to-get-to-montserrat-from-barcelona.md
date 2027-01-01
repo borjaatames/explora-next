@@ -5,7 +5,7 @@ metaTitle: 'How to get to Montserrat from Barcelona'
 categoria: barcelona
 slug: how-to-get-to-montserrat-from-barcelona
 fecha: "2026-04-30"
-fecha_actualizacion: "2026-10-08"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: '2026-11-03'
 autor: Borja
 publicada: true
@@ -43,7 +43,7 @@ faq:
   - pregunta: Which is better for Montserrat, the cable car or the rack railway?
     respuesta: 'The Aeri cable car is quicker (5 minutes), runs every 15 minutes and has the better views, but it hangs in mid-air and can stop in strong wind. The rack railway takes 15 minutes, is calmer, works better with kids and strollers, and has a large free car park at Monistrol Vila. Both cost €15 return.'
   - pregunta: How much does the train to Montserrat cost?
-    respuesta: 'The combined FGC train and rack railway ticket costs €20.80 to €32.60 return, depending on how many fare zones you start from (2026 fares, valid until 31 December). The Trans Montserrat, which adds metro, the Sant Joan funicular and the audiovisual show, is €50, with no child or student discounts.'
+    respuesta: 'The combined FGC train and rack railway ticket costs €20.80 to €32.60 return, depending on how many fare zones you start from (2026 fares; check the 2027 ones on the FGC website). The Trans Montserrat, which adds metro, the Sant Joan funicular and the audiovisual show, is €50, with no child or student discounts.'
   - pregunta: Can you visit Montserrat without a tour?
     respuesta: 'Easily. The R5 train, cable car and rack railway are simple to use, and signs at the top are in English. A tour only saves you the planning and adds a guide. If you go alone, check the R5 timetable on fgc.cat, because trains are hourly.'
   - pregunta: Is the Trans Montserrat ticket worth it?
@@ -84,7 +84,8 @@ Buy tickets from the FGC machines at Plaça Espanya; they have an English option
 
 The **Aeri de Montserrat** climbs 1,350 m of cable in **5 minutes**, with departures **every 15 minutes**. It's the most dramatic way up.
 
-- **2026 adult fares:** €10 one way, €15 return. Children 4–13, €5.25 / €7.50; over-65s, €8.75 / €12.50. Return tickets are valid for three days from first use.
+- **2026 adult fares:** €10 one way, €15- **Annual closure:** it doesn't run from 11 January until early February 2027. Take the rack railway during those weeks.
+ return. Children 4–13, €5.25 / €7.50; over-65s, €8.75 / €12.50. Return tickets are valid for three days from first use.
 - **Parking:** free, by the lower station on the C-55 (km 11.5).
 - **Wind:** as with any cable car, it can stop in strong wind. On a very windy day, take the rack railway.
 
@@ -92,7 +93,7 @@ The **Aeri de Montserrat** climbs 1,350 m of cable in **5 minutes**, with depart
 
 The **Cremallera de Montserrat** starts at Monistrol de Montserrat, where it connects with the R5, and stops at Monistrol Vila before climbing to the monastery. The ride takes **15 minutes**.
 
-- **2026 adult fares:** €9 one way, €15 return. Children 4–13, €4.50 / €7.50; over-65s, €8.10 / €13.50. Valid until 31 December 2026.
+- **2026 adult fares:** €9 one way, €15 return. Children 4–13, €4.50 / €7.50; over-65s, €8.10 / €13.50. Check the 2027 fares on the FGC website.
 - **FGC train + rack railway combo:** €20.80 to €32.60 return per adult, depending on your starting fare zone.
 - **Timetable:** first departure 8:35, with 2 or 3 trains an hour depending on the season. The last one runs between 6:15 PM (low season) and 8:15 PM (high season). Check the calendar on cremallerademontserrat.cat the day before.
 

@@ -6,7 +6,7 @@ respuestaCorta: 'In **one day** you see the essentials of Santander: **Paseo de 
 categoria: "santander"
 slug: "what-to-see-in-santander"
 fecha: "2026-12-11"
-fecha_actualizacion: "2026-12-11"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -59,9 +59,9 @@ faq:
 | --- | --- | --- |
 | The city with a guide | [Small-group walking tour](/en/cities/santander/activities/santander-small-group-walking-tour), 4.7★ (40) | €37.50 |
 | See more without tiring | [Guided e-bike tour](/en/cities/santander/activities/santander-guided-e-bike-tour), 4.8★ (34) | €65 |
-| Santillana and Altamira | [Santillana del Mar and Altamira tour](/en/cities/santander/activities/santander-santillana-del-mar-altamira-tour), 4.8★ (162) | €68 |
+| Santillana and Altamira | [Santillana del Mar and Altamira tour](/en/cities/santander/activities/santander-santillana-del-mar-altamira-tour), 4.8★ (162) | €60 |
 | With children | [Cabárceno Nature Park ticket](/en/cities/santander/activities/cabarceno-nature-park-ticket), 4.7★ (184) | €25 |
-| Picos de Europa | [Picos de Europa, Santo Toribio and Potes](/en/cities/santander/activities/santander-day-trip-picos-de-europa-santo-toribio-potes), 4.8★ (359) | €90 |
+| Picos de Europa | [Picos de Europa, Santo Toribio and Potes](/en/cities/santander/activities/santander-day-trip-picos-de-europa-santo-toribio-potes), 4.8★ (359) | €85 |
 
 ## One-day route
 

@@ -5,7 +5,7 @@ metaTitle: 'Ruta por España en 10 días en tren'
 categoria: "madrid"
 slug: "ruta-por-espana-en-10-dias"
 fecha: "2026-08-19"
-fecha_actualizacion: "2026-09-16"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-11-03"
 autor: Borja
 publicada: true
@@ -100,7 +100,7 @@ Si la Alhambra ya no tiene entradas, no cambies la ruta: mira las alternativas e
 
 ## Días 1 a 3: Madrid y Toledo
 
-**Día 1.** **Palacio Real a las 10:00** (18 €), Plaza Mayor, comida en La Latina, Gran Vía y atardecer en el **Templo de Debod**. **Día 2:** **Prado a las 10:00** (15 €), el Retiro y el Barrio de las Letras; por la noche, un tablao (te ayudamos a elegir en [flamenco en Madrid](/guias/madrid/flamenco-madrid-que-tablao-elegir)). El reparto hora a hora está en [Madrid en 2 días](/guias/madrid/madrid-en-2-dias).
+**Día 1.** **Palacio Real a las 10:00** (21 €), Plaza Mayor, comida en La Latina, Gran Vía y atardecer en el **Templo de Debod**. **Día 2:** **Prado a las 10:00** (15 €), el Retiro y el Barrio de las Letras; por la noche, un tablao (te ayudamos a elegir en [flamenco en Madrid](/guias/madrid/flamenco-madrid-que-tablao-elegir)). El reparto hora a hora está en [Madrid en 2 días](/guias/madrid/madrid-en-2-dias).
 
 [actividad: museo-prado-entrada]
 

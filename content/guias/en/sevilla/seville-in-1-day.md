@@ -4,7 +4,7 @@ descripcion: "How to make the most of one day in Seville from Madrid by AVE: Alc
 categoria: "sevilla"
 slug: "seville-in-1-day"
 fecha: "2026-04-26"
-fecha_actualizacion: "2026-09-28"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -99,7 +99,7 @@ A 15-minute walk from the Cathedral through Parque de María Luisa. Built for th
 ## What you can skip today
 
 - **Barrio de Santa Cruz:** pretty but heavily touristed; you cross a slice of it walking between the Alcázar and the Cathedral, and that's enough.
-- **Torre del Oro** (€3) and **Las Setas** (€15): viewpoints that don't pay off today; the Giralda already gives you the view, and Las Setas costs you 30 minutes' round trip.
+- **Torre del Oro** (€3) and **Las Setas** (€16): viewpoints that don't pay off today; the Giralda already gives you the view, and Las Setas costs you 30 minutes' round trip.
 - **Casa de Pilatos** (€12, a solid hour) and the **Museum of Fine Arts**: save them for a second visit.
 - **Flamenco:** the good shows are at night, and at 9 PM you're heading for the train.
 

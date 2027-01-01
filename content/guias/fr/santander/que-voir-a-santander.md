@@ -6,7 +6,7 @@ respuestaCorta: "En **une journée**, vous voyez l'essentiel de Santander : le *
 categoria: "santander"
 slug: "que-voir-a-santander"
 fecha: "2026-12-11"
-fecha_actualizacion: "2026-12-11"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -60,7 +60,7 @@ faq:
 | --- | --- | --- |
 | La ville avec un guide | [Santander: small-group walking tour](/en/cities/santander/activities/santander-small-group-walking-tour), 4,7★ (40) | 37.5 € |
 | En voir plus sans se fatiguer | [Santander: guided e-bike tour](/en/cities/santander/activities/santander-guided-e-bike-tour), 4,8★ (34) | 65 € |
-| Santillana et Altamira | [From Santander: Santillana del Mar and Altamira Museum guided tour](/en/cities/santander/activities/santander-santillana-del-mar-altamira-tour), 4,8★ (162) | 68 € |
+| Santillana et Altamira | [From Santander: Santillana del Mar and Altamira Museum guided tour](/en/cities/santander/activities/santander-santillana-del-mar-altamira-tour), 4,8★ (162) | 60 € |
 | Avec des enfants | [Billet d'entrée au parc naturel de Cabárceno](/fr/cities/santander/activities/billet-parc-naturel-cabarceno), 4,7★ (184) | 25 € |
 
 ## Itinéraire d'une journée

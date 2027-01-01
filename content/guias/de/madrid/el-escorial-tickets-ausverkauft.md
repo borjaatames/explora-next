@@ -1,15 +1,15 @@
 ---
 titulo: 'El Escorial Tickets: Preis, mittwochs und sonntags gratis und was tun, wenn ausverkauft'
-descripcion: 'Tickets für das Kloster El Escorial: 14 € regulär, 22 € mit Führung. Für EU-Bürger mittwochs und sonntags nachmittags gratis, und was tun, wenn ausverkauft.'
+descripcion: 'Tickets für das Kloster El Escorial: 15 € regulär, 23 € mit Führung. Für EU-Bürger mittwochs und sonntags nachmittags gratis, und was tun, wenn ausverkauft.'
 metaTitle: 'El Escorial Tickets: Preis & gratis'
 categoria: madrid
 slug: el-escorial-tickets-ausverkauft
 fecha: "2026-07-14"
-fecha_actualizacion: "2026-10-04"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
-datosComprobados: '2026-11-06'
+datosComprobados: '2027-01-01'
 imagen_portada: /images/guias/el-escorial-entradas-agotadas.jpg
 imagen_alt: 'Hauptfassade des Königlichen Klosters San Lorenzo de El Escorial'
 tiempo_lectura: 4
@@ -28,17 +28,17 @@ slugs:
   it: escorial-biglietti-esauriti
   pt: escorial-bilhetes-esgotados
 reservasArriba: true
-respuestaCorta: 'Das reguläre Ticket für das Kloster kostet **14 €** (plus 0,77 € Online-Gebühr) auf `tickets.patrimonionacional.es`, die **offizielle Führung 22 €**. **Montags ist geschlossen.** Wenn dein Zeitfenster ausverkauft ist, probier eine andere Uhrzeit oder die **Kasse**. Bürger der EU und Iberoamerikas haben **mittwochs und sonntags nachmittags freien Eintritt**, nur an der Kasse. Und ein **Ausflug ab Madrid mit inbegriffenem Ticket** erledigt alles für dich, ab 62 €.'
+respuestaCorta: 'Das reguläre Ticket für das Kloster kostet **15 €** (plus 0,77 € Online-Gebühr) auf `tickets.patrimonionacional.es`, die **offizielle Führung 23 €**. **Montags ist geschlossen.** Wenn dein Zeitfenster ausverkauft ist, probier eine andere Uhrzeit oder die **Kasse**. Bürger der EU und Iberoamerikas haben **mittwochs und sonntags nachmittags freien Eintritt**, nur an der Kasse. Und ein **Ausflug ab Madrid mit inbegriffenem Ticket** erledigt alles für dich, ab 62 €.'
 webOficial:
   url: https://tickets.patrimonionacional.es/
-  precio: "Normaler Eintritt 14 €"
+  precio: "Normaler Eintritt 15 €"
 actividades:
   - escorial-valle-cuelgamuros-excursion-grupo
   - el-escorial-monasterio-entrada
   - tour-privado-escorial-monasterio-real
 faq:
 - pregunta: 'Was kostet der Eintritt in El Escorial?'
-  respuesta: 'Das reguläre Ticket kostet 14 €, das ermäßigte 7 € (von 5 bis 16 Jahren, ab 65 Jahren und Studierende bis 25 Jahre). Online kommen 0,77 € Bearbeitungsgebühr pro Ticket dazu. Die offizielle Führung kostet 22 € (15 € ermäßigt). Kinder unter 5 Jahren haben freien Eintritt.'
+  respuesta: 'Das reguläre Ticket kostet 15 €, das ermäßigte 8 € (ab 65 Jahren und Studierende bis 25 Jahre). Online kommen 0,77 € Bearbeitungsgebühr pro Ticket dazu. Die offizielle Führung kostet 23 € (16 € ermäßigt). Unter 18 Jahren ist der Eintritt frei.'
 - pregunta: 'Wann ist der Eintritt in El Escorial kostenlos?'
   respuesta: 'Für Bürger und Einwohner der EU und Iberoamerikas mittwochs und sonntags von 15:00 bis 18:00 Uhr (Oktober bis März) und von 15:00 bis 19:00 Uhr (April bis September), ohne Guide, nur an der Kasse und mit Ausweis. Am 18. Mai und am 12. Oktober ist der Eintritt für alle frei.'
 - pregunta: 'An welchem Tag ist El Escorial geschlossen?'
@@ -68,10 +68,10 @@ Das Kloster El Escorial verkauft seine Tickets auf der offiziellen Website von P
 
 Die offizielle Website ist `tickets.patrimonionacional.es`. Preise gültig seit dem 16. Oktober 2025:
 
-- **Regulär:** 14 € (plus 0,77 € Online-Gebühr).
-- **Ermäßigt:** 7 €, von 5 bis 16 Jahren, ab 65 Jahren und Studierende bis 25 Jahre mit Ausweis.
-- **Kostenlos:** Kinder unter 5 Jahren, kinderreiche Familien, Menschen mit einer Behinderung ab 33 % (und ihre Begleitperson), Arbeitslose, Lehrkräfte und offizielle Guides. Diese Gratistickets gibt es nur an der Kasse.
-- **Offizielle Führung:** 22 € (15 € ermäßigt), etwa 2 Stunden. Auf Spanisch dienstags bis sonntags um 10:30, 11:00, 11:30, 12:00, 12:30 und 13:30 Uhr. Auf Englisch dienstags bis sonntags um 10:45 Uhr.
+- **Regulär:** 15 € (plus 0,77 € Online-Gebühr).
+- **Ermäßigt:** 8 €, ab 65 Jahren und Studierende bis 25 Jahre mit Ausweis.
+- **Kostenlos:** unter 18 Jahren, kinderreiche Familien, Menschen mit einer Behinderung ab 33 % (und ihre Begleitperson), Arbeitslose, Lehrkräfte und offizielle Guides. Diese Gratistickets gibt es nur an der Kasse.
+- **Offizielle Führung:** 23 € (16 € ermäßigt), etwa 2 Stunden. Auf Spanisch dienstags bis sonntags um 10:30, 11:00, 11:30, 12:00, 12:30 und 13:30 Uhr. Auf Englisch dienstags bis sonntags um 10:45 Uhr.
 
 **Öffnungszeiten:** dienstags bis sonntags von 10:00 bis 18:00 Uhr von Oktober bis März und von 10:00 bis 19:00 Uhr von April bis September. **Montags ist geschlossen.** Kasse und Einlass schließen 1 Stunde und 15 Minuten vorher (um 16:45 Uhr im Winter, um 17:45 Uhr im Sommer).
 
@@ -102,7 +102,7 @@ Wenn du nicht von der Kasse abhängen willst, umfasst ein Ausflug ab Madrid Tran
 ## Fehler, die du vermeiden solltest
 
 1. **An einem Montag hinfahren.** Das Kloster ist jeden Montag im Jahr geschlossen.
-2. **Alten Preisangaben vertrauen.** Manche Websites nennen noch 12 €; seit Oktober 2025 sind es 14 €.
+2. **Alten Preisangaben vertrauen.** Manche Websites nennen noch 12 oder 14 €; seit dem 1. Januar 2027 sind es 15 €.
 3. **Auf Websites kaufen, die nicht die offizielle sind.** Gratistickets werden nie online verkauft: Wenn dir eine Website ein Gratisticket „verkauft“, ist sie nicht die offizielle.
 4. **Erst ganz spät zum freien Eintritt kommen.** Der Einlass schließt 1 Std. 15 Min. vor Schluss.
 

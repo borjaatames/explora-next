@@ -5,7 +5,7 @@ metaTitle: "Group and team activities in Madrid, with prices"
 categoria: "madrid"
 slug: "group-and-team-activities-madrid"
 fecha: "2026-09-07"
-fecha_actualizacion: "2026-10-07"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -33,7 +33,7 @@ faq:
   - pregunta: "What if there are 8 or 10 of us?"
     respuesta: "Tuk-tuks take up to 4 people: book two for 8 (€158 on the historic centre route) and three for 10 (€237). The price tables for the private walking tours go up to 6 people; for more, check the total in the booking calendar on the activity page by entering your number, or make two bookings at the same time."
   - pregunta: "What team-building activity is there in Madrid?"
-    respuesta: "The paella and sangria workshop (€64 per person, 3 hours, next to Sol) is the most hands-on: the whole group cooks and the paella is lunch or dinner. Note that it is a shared group, not private. For something just for you, the private tour of century-old taverns or a winery tasting in groups of eight at most."
+    respuesta: "The paella and sangria workshop (€59 per person, 3 hours, next to Sol) is the most hands-on: the whole group cooks and the paella is lunch or dinner. Note that it is a shared group, not private. For something just for you, the private tour of century-old taverns or a winery tasting in groups of eight at most."
   - pregunta: "Do private activities include hotel pick-up?"
     respuesta: "Some do: the private El Escorial trip (pick-up and drop-off), the private Royal Palace and Prado visits, and the century-old taverns tour all offer pick-up. The Gran Vía and Jewish Madrid walking tours start at a meeting point."
   - pregunta: "Can we cancel if numbers change?"
@@ -59,8 +59,8 @@ Planning something for a group of friends, a big family or a work team in Madrid
 | [El Escorial and Cuelgamuros, private](/en/cities/madrid/activities/el-escorial-royal-monastery-private-day-tour) | 5 h 30 min | €1,920 for 6 | Day trip with pick-up and tickets |
 | [Century-old taverns, private tour](/en/cities/madrid/activities/madrid-oldest-taverns-private-tour) | 2 h 10 min | €127 per person | After-work drinks or a team dinner |
 | [Jewish Madrid, private tour](/en/cities/madrid/activities/madrid-jewish-history-private-walking-tour) | 2 h | €450 for 6 | History-minded groups |
-| [Royal Palace, private visit](/en/cities/madrid/activities/royal-palace-madrid-private-tour) | 2 h 30 min | €141 per person | A cultural visit at a time you choose |
-| [Paella and sangria workshop](/en/cities/madrid/activities/madrid-paella-sangria-workshop-city-center) | 3 h | €64 per person | Informal team building (shared group) |
+| [Royal Palace, private visit](/en/cities/madrid/activities/royal-palace-madrid-private-tour) | 2 h 30 min | €148.44 per person | A cultural visit at a time you choose |
+| [Paella and sangria workshop](/en/cities/madrid/activities/madrid-paella-sangria-workshop-city-center) | 3 h | €59 per person | Informal team building (shared group) |
 | [Family winery with a sommelier](/en/cities/madrid/activities/madrid-family-winery-half-day-sommelier-tasting) | 4 h 30 min | €110 per person | Groups of up to 8 |
 
 "From" prices on each activity page as of 1 November 2026; they can change by date.
@@ -115,7 +115,7 @@ A driver and an **official guide** pick you up at your hotel at 9 am or 10 am an
 
 ## Private cultural visits
 
-The **private Royal Palace visit** (€141 per person, minimum 2) includes an official guide, skip-the-line entry and hotel pick-up, and you choose the start time. The **Prado Museum** private visit (€146 per person) lasts three hours. Both suit clients or colleagues in town on business with a free morning.
+The **private Royal Palace visit** (€148.44 per person, minimum 2) includes an official guide, skip-the-line entry and hotel pick-up, and you choose the start time. The **Prado Museum** private visit (€146 per person) lasts three hours. Both suit clients or colleagues in town on business with a free morning.
 
 [actividad: palacio-real-visita-privada-guia-oficial]
 

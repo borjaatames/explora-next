@@ -1,11 +1,11 @@
 ---
 titulo: "Despedida de solteira ou solteiro em Madrid: ideias, preços e regras locais (2026)"
-descripcion: "Despedida de solteira ou solteiro em Madrid: tuk-tuk de festa privado por 150 €, workshop de paella e sangria por 64 €, pub crawl por 19 € e flamenco desde 31 €. Preços e regras."
+descripcion: "Despedida de solteira ou solteiro em Madrid: tuk-tuk de festa privado por 150 €, workshop de paella e sangria por 59 €, pub crawl por 17 € e flamenco desde 31 €. Preços e regras."
 metaTitle: "Despedida de solteira ou solteiro em Madrid: ideias e preços"
 categoria: "madrid"
 slug: "despedida-de-solteira-madrid"
 fecha: "2026-10-08"
-fecha_actualizacion: "2026-11-09"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -26,10 +26,10 @@ slugs:
   it: addio-al-nubilato-madrid
   pt: despedida-de-solteira-madrid
 reservasArriba: true
-respuestaCorta: "Os três planos que melhor funcionam numa despedida de solteira ou solteiro em Madrid são o **tuk-tuk de festa privado com a vossa própria música** (150 € por tuk-tuk, 1h30), o **workshop de paella e sangria** a poucos passos de Sol (64 € por pessoa, 3 horas) e, para a noite, um **pub crawl** por três bares e uma discoteca com um shot grátis em cada paragem (19 € por pessoa, 5 horas). Se forem mais de oito, reservem com duas ou três semanas de antecedência e confirmem o código de vestuário: com roupa desportiva não se entra nos locais noturnos."
+respuestaCorta: "Os três planos que melhor funcionam numa despedida de solteira ou solteiro em Madrid são o **tuk-tuk de festa privado com a vossa própria música** (150 € por tuk-tuk, 1h30), o **workshop de paella e sangria** a poucos passos de Sol (59 € por pessoa, 3 horas) e, para a noite, um **pub crawl** por três bares e uma discoteca com um shot grátis em cada paragem (17 € por pessoa, 5 horas). Se forem mais de oito, reservem com duas ou três semanas de antecedência e confirmem o código de vestuário: com roupa desportiva não se entra nos locais noturnos."
 faq:
   - pregunta: "Quanto custa uma despedida de solteira ou solteiro em Madrid?"
-    respuesta: "Com as nossas atividades, um dia completo fica em cerca de 83 € por pessoa: o workshop de paella e sangria (64 €, almoço ou jantar incluído) e o pub crawl à noite (19 €, com quatro shots e entrada). Juntando o tuk-tuk de festa, são 150 € por veículo, a dividir entre quem vai nele."
+    respuesta: "Com as nossas atividades, um dia completo fica em cerca de 76 € por pessoa: o workshop de paella e sangria (59 €, almoço ou jantar incluído) e o pub crawl à noite (17 €, com quatro shots e entrada). Juntando o tuk-tuk de festa, são 150 € por veículo, a dividir entre quem vai nele."
   - pregunta: "O que se pode fazer em Madrid sem álcool?"
     respuesta: "O tuk-tuk de festa (não se pode beber a bordo), um espetáculo de flamenco, o workshop de paella com refrigerantes em vez de sangria e o piquenique privado, que é acompanhado de espumante sem álcool. Todos funcionam para grupos mistos ou quando a família vem também."
   - pregunta: "Podemos ir mascarados?"
@@ -55,8 +55,8 @@ Uma boa despedida de solteira ou solteiro em Madrid tem três partes: algo diver
 | Atividade | Duração | Preço | Ideal para |
 | --- | --- | --- | --- |
 | [Tuk-tuk de festa privado com música](/en/cities/madrid/activities/madrid-private-party-tuk-tuk-tour-music) | 1h30 | 150 € por tuk-tuk | Arrancar a tarde só com o vosso grupo |
-| [Workshop de paella e sangria](/en/cities/madrid/activities/madrid-paella-sangria-workshop-city-center) | 3 h | 64 € por pessoa | Qualquer grupo, incluindo grupos mistos ou com família |
-| [Pub crawl: 3 bares e uma discoteca](/pt/cities/madrid/activities/madrid-pub-crawl-bares-discoteca-shots) | 5 h | 19 € por pessoa | Maiores de 18 que querem uma grande noite |
+| [Workshop de paella e sangria](/en/cities/madrid/activities/madrid-paella-sangria-workshop-city-center) | 3 h | 59 € por pessoa | Qualquer grupo, incluindo grupos mistos ou com família |
+| [Pub crawl: 3 bares e uma discoteca](/pt/cities/madrid/activities/madrid-pub-crawl-bares-discoteca-shots) | 5 h | 17 € por pessoa | Maiores de 18 que querem uma grande noite |
 | [Flamenco no Torres Bermejas](/en/cities/madrid/activities/flamenco-torres-bermejas-dining-options) | 1 h | Desde 31 € por pessoa | Jantar e espetáculo junto à Gran Vía |
 | [Flamenco no Las Carboneras](/en/cities/madrid/activities/flamenco-tablao-las-carboneras) | 1 h | 45 € por pessoa, bebida incluída | Grupos que preferem um espaço pequeno e intimista |
 | [Cerveja artesanal e tapas em Malasaña](/en/cities/madrid/activities/craft-beer-tapas-tour-malasana-madrid) | 3 h | 85,50 € por pessoa | Amantes de cerveja; em inglês, até 15 por reserva |

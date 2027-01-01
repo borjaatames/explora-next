@@ -5,7 +5,7 @@ metaTitle: 'Roteiro Espanha 10 dias de comboio'
 categoria: madrid
 slug: roteiro-espanha-10-dias
 fecha: "2026-08-19"
-fecha_actualizacion: "2026-09-16"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: '2026-11-03'
 autor: Borja
 publicada: true
@@ -100,7 +100,7 @@ Se a Alhambra já não tiver bilhetes, não mude o roteiro: veja as alternativas
 
 ## Dias 1 a 3: Madrid e Toledo
 
-**Dia 1.** **Palácio Real às 10h00** (18 €), Plaza Mayor, almoço no bairro de La Latina, Gran Vía e pôr do sol no **Templo de Debod**. **Dia 2:** **Prado às 10h00** (15 €), o Retiro e o Barrio de las Letras; à noite, um tablao (ajudamos a escolher em [flamenco em Madrid](/pt/guides/madrid/flamenco-madrid-que-tablao-escolher)). O plano hora a hora está em [Madrid em 2 dias](/pt/guides/madrid/madrid-em-2-dias).
+**Dia 1.** **Palácio Real às 10h00** (21 €), Plaza Mayor, almoço no bairro de La Latina, Gran Vía e pôr do sol no **Templo de Debod**. **Dia 2:** **Prado às 10h00** (15 €), o Retiro e o Barrio de las Letras; à noite, um tablao (ajudamos a escolher em [flamenco em Madrid](/pt/guides/madrid/flamenco-madrid-que-tablao-escolher)). O plano hora a hora está em [Madrid em 2 dias](/pt/guides/madrid/madrid-em-2-dias).
 
 [actividad: museo-prado-entrada]
 

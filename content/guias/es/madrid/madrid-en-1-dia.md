@@ -1,10 +1,10 @@
 ---
 titulo: "Madrid en 1 día: ruta a pie del Prado al Templo de Debod, hora a hora"
-descripcion: "Madrid en un día a pie: Prado a las 10:00 (15 €), Barrio de las Letras, Sol, Plaza Mayor, Palacio Real (18 €) y atardecer en Debod. Horarios, tiempos y presupuesto."
+descripcion: "Madrid en un día a pie: Prado a las 10:00 (15 €), Barrio de las Letras, Sol, Plaza Mayor, Palacio Real (21 €) y atardecer en Debod. Horarios, tiempos y presupuesto."
 categoria: "madrid"
 slug: "madrid-en-1-dia"
 fecha: "2026-05-26"
-fecha_actualizacion: "2026-10-18"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-11-01"
 autor: Borja
 publicada: true
@@ -27,7 +27,7 @@ slugs:
   it: madrid-in-1-giorno
   pt: madrid-num-dia
 reservasArriba: true
-respuestaCorta: 'En un día, Madrid se hace **a pie y de este a oeste**: **Prado a las 10:00** (15 €, 2 h 30), Barrio de las Letras y comida en Huertas, **Sol y Plaza Mayor**, **Palacio Real** por la tarde (18 €; gratis para la UE de lunes a jueves en las dos últimas horas) y **atardecer en el Templo de Debod**. Son unos 5 km de paseo y solo hace falta reservar el Prado.'
+respuestaCorta: 'En un día, Madrid se hace **a pie y de este a oeste**: **Prado a las 10:00** (15 €, 2 h 30), Barrio de las Letras y comida en Huertas, **Sol y Plaza Mayor**, **Palacio Real** por la tarde (21 €; gratis para la UE de lunes a jueves en las dos últimas horas) y **atardecer en el Templo de Debod**. Son unos 5 km de paseo y solo hace falta reservar el Prado.'
 faq:
   - pregunta: "¿Se puede ver Madrid en un día?"
     respuesta: "Lo esencial del centro, sí: el Prado, el Barrio de las Letras, la Puerta del Sol, la Plaza Mayor, el Palacio Real y el Templo de Debod, todo a pie en unos 5 km. Se quedan fuera el Retiro con calma, el Reina Sofía y los barrios como Malasaña o Chamberí."
@@ -73,7 +73,7 @@ Los horarios de tarde están pensados para noviembre, con el sol poniéndose hac
 | Qué | Precio oficial | Antelación |
 | --- | --- | --- |
 | Museo del Prado | 15 € (reducida 7,50 €; gratis menores de 18 y estudiantes hasta 25) | 1-3 días; online te ahorras la cola |
-| Palacio Real | 18 € (más 0,77 € de gestión online) | el mismo día o la víspera |
+| Palacio Real | 21 € (más 0,77 € de gestión online) | el mismo día o la víspera |
 | Flamenco (opcional) | desde 45 € con bebida | 1-2 días |
 
 ## Mañana: el Prado
@@ -98,7 +98,7 @@ Si quieres que alguien te lleve directo a las obras clave y te las explique, la 
 
 **16:15 — Mercado de San Miguel** (media hora para mirar; comer aquí es caro) y la **Plaza de la Villa**, la más antigua del centro.
 
-**16:45 — Palacio Real.** De octubre a marzo abre de lunes a sábado de 10:00 a 18:00 y los domingos hasta las 16:00, y la taquilla cierra una hora antes: llega antes de las 17:00. Entrada 18 €; los ciudadanos de la UE e iberoamericanos entran **gratis de lunes a jueves de 16:00 a 18:00** (de 17:00 a 19:00 de abril a septiembre), con cola en taquilla. 45-60 minutos por dentro, y la **Catedral de la Almudena** y los Jardines de Sabatini, enfrente y al lado. Para la tarde entera con un guía local que cuenta los rincones que no salen en las guías:
+**16:45 — Palacio Real.** De octubre a marzo abre de lunes a sábado de 10:00 a 18:00 y los domingos hasta las 16:00, y la taquilla cierra una hora antes: llega antes de las 17:00. Entrada 21 €; los ciudadanos de la UE e iberoamericanos entran **gratis de lunes a jueves de 16:00 a 18:00** (de 17:00 a 19:00 de abril a septiembre), con cola en taquilla. 45-60 minutos por dentro, y la **Catedral de la Almudena** y los Jardines de Sabatini, enfrente y al lado. Para la tarde entera con un guía local que cuenta los rincones que no salen en las guías:
 
 [actividad: paseo-privado-madrid-secretos-imprescindibles]
 
@@ -117,10 +117,10 @@ Si quieres que alguien te lleve directo a las obras clave y te las explique, la 
 | Concepto | Por libre | Con algo guiado |
 | --- | --- | --- |
 | Prado | 15 € | desde 49 € con visita guiada |
-| Palacio Real | 0-18 € | 18 € |
+| Palacio Real | 0-21 € | 21 € |
 | Comida y cena | 40-60 € | 40-60 € |
 | Metro (si lo usas) | 0-3 € | 0-3 € |
-| **Total sin alojamiento** | **unos 55-95 €** | **unos 105-130 €** |
+| **Total sin alojamiento** | **unos 55-100 €** | **unos 110-135 €** |
 
 ## Variantes
 

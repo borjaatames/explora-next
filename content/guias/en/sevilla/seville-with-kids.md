@@ -4,7 +4,7 @@ descripcion: 'What to do in Seville with kids of various ages, without falling f
 categoria: sevilla
 slug: seville-with-kids
 fecha: "2026-06-23"
-fecha_actualizacion: "2026-10-23"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-10-27"
 autor: Borja
 publicada: true
@@ -61,8 +61,8 @@ tiempo_lectura: 3
 | Plan | Activity | From |
 | --- | --- | --- |
 | Indoor plan in the heat | [Seville Aquarium](/en/cities/sevilla/activities/seville-aquarium-ticket), 4.6★ (2,295) | €17 |
-| See Seville without walking | [Private electric tuk tuk tour](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville), 1 h, up to 4 people | €71 per group |
-| See all of Seville, incl. Cartuja and the Macarena | [2-hour private grand tuk tuk tour](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville-2-hours), up to 4 people | €124 per group |
+| See Seville without walking | [Private electric tuk tuk tour](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville), 1 h, up to 4 people | €89 per group |
+| See all of Seville, incl. Cartuja and the Macarena | [2-hour private grand tuk tuk tour](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville-2-hours), up to 4 people | €155 per group |
 | River boat trip | [Guided Guadalquivir river cruise](/en/cities/sevilla/activities/seville-guadalquivir-river-boat-tour), 4.7★ (1,746) | €25 |
 | Teens (from age 8) | [Kayaking on the Guadalquivir](/en/cities/sevilla/activities/guadalquivir-kayak-rental-seville), 4.5★ (777) | €17 |
 | By bike (confident young riders) | [Seville bike tour](/en/cities/sevilla/activities/seville-bike-tour-group), 4.9★ (1,636) | €28 |

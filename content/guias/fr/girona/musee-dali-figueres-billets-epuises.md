@@ -4,11 +4,11 @@ descripcion: 'Si le site officiel du Théâtre-musée Dalí n''a plus de billets
 categoria: girona
 slug: musee-dali-figueres-billets-epuises
 fecha: "2026-09-22"
-fecha_actualizacion: "2026-11-02"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
-datosComprobados: '2026-10-27'
+datosComprobados: '2027-01-01'
 imagen_portada: /images/guias/museo-dali-figueres-entradas-agotadas.jpg
 imagen_alt: La façade du Théâtre-musée Dalí de Figueres, avec les œufs géants sur la corniche
 tiempo_lectura: 4
@@ -26,10 +26,10 @@ slugs:
   it: museo-dali-figueres-biglietti-esauriti
   pt: museu-dali-figueres-bilhetes-esgotados
 reservasArriba: true
-respuestaCorta: 'Le billet général coûte **à partir de 18,50 €** sur `tickets.salvador-dali.org`, et la disponibilité dépend de la jauge du musée. Si votre jour est complet, essayez d''autres créneaux et d''autres jours, ou la **visite guidée avec billet inclus** (à partir de 31 €). Les billets officiels **ne sont ni échangeables ni remboursables** pour des raisons extérieures au musée, alors ne comptez pas sur les annulations.'
+respuestaCorta: 'Le billet général coûte **à partir de 19 €** sur `tickets.salvador-dali.org`, et la disponibilité dépend de la jauge du musée. Si votre jour est complet, essayez d''autres créneaux et d''autres jours, ou la **visite guidée avec billet inclus** (à partir de 31 €). Les billets officiels **ne sont ni échangeables ni remboursables** pour des raisons extérieures au musée, alors ne comptez pas sur les annulations.'
 webOficial:
   url: https://www.salvador-dali.org/
-  precio: "Entrée générale dès 18,50 €"
+  precio: "Entrée générale dès 19 €"
 actividades:
   - teatro-museo-dali-figueres-visita-guiada
   - girona-figueres-dali-cadaques-desde-barcelona
@@ -56,11 +56,11 @@ Le Théâtre-musée Dalí de Figueres vend ses billets en ligne par jour et par 
 | Si vous cherchez… | Option | À partir de |
 | --- | --- | --- |
 | Entrer avec un guide sans dépendre du site officiel | [Théâtre-musée Dalí : visite guidée avec billet](/fr/cities/girona/activities/figueres-visite-guidee-theatre-musee-dali-billets), 4,7★ (105) | 31 € |
-| Venir de Barcelone avec le transport organisé | [Gérone, Figueres et Cadaqués : excursion d'une journée depuis Barcelone](/en/cities/girona/activities/girona-figueres-dali-cadaques-from-barcelona), 4,7★ (2 352) | 40 € |
+| Venir de Barcelone avec le transport organisé | [Gérone, Figueres et Cadaqués : excursion d'une journée depuis Barcelone](/en/cities/girona/activities/girona-figueres-dali-cadaques-from-barcelona), 4,7★ (2 352) | 39 € |
 
 ## 1. Retournez sur le site officiel
 
-Le seul site officiel de vente est `tickets.salvador-dali.org`, accessible depuis `salvador-dali.org`, le site de la Fundació Gala-Salvador Dalí. Le billet général coûte **à partir de 18,50 €**, le tarif réduit **à partir de 15 €** et le billet avec **visite guidée officielle, 26,50 €**. Les moins de 9 ans entrent gratuitement. Si votre date est complète :
+Le seul site officiel de vente est `tickets.salvador-dali.org`, accessible depuis `salvador-dali.org`, le site de la Fundació Gala-Salvador Dalí. Le billet général coûte **à partir de 19 €**, le tarif réduit **à partir de 16 €** et le billet avec **visite guidée officielle, 26,50 €**. Les moins de 9 ans entrent gratuitement. Si votre date est complète :
 
 - **Regardez tous les créneaux de la journée :** ne vous limitez pas à ceux du milieu de matinée ; tôt le matin et en fin de journée, il peut rester de la place.
 - **Regardez le billet avec visite guidée officielle**, qui apparaît séparément sur le site.

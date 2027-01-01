@@ -6,7 +6,7 @@ respuestaCorta: 'Santillana del Mar está a **30 km de Santander** y el **Museo 
 categoria: "santander"
 slug: "santillana-del-mar-y-altamira"
 fecha: "2026-12-11"
-fecha_actualizacion: "2026-12-11"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -57,8 +57,8 @@ faq:
 
 | Si buscas… | Opción | Desde |
 | --- | --- | --- |
-| Santillana y Altamira con guía | [Excursión a Santillana del Mar y Altamira](/ciudades/santander/actividades/santander-excursion-santillana-del-mar-altamira), 4,8★ (162) | 68 € |
-| Añadir Comillas y San Vicente | [Santillana, Altamira, Comillas y San Vicente](/ciudades/santander/actividades/santander-santillana-altamira-comillas-san-vicente), 4,8★ (95) | 90 € |
+| Santillana y Altamira con guía | [Excursión a Santillana del Mar y Altamira](/ciudades/santander/actividades/santander-excursion-santillana-del-mar-altamira), 4,8★ (162) | 60 € |
+| Añadir Comillas y San Vicente | [Santillana, Altamira, Comillas y San Vicente](/ciudades/santander/actividades/santander-santillana-altamira-comillas-san-vicente), 4,8★ (95) | 72 € |
 | Gaudí y el bosque de secuoyas | [Capricho de Gaudí, Santillana y secuoyas](/ciudades/santander/actividades/santander-capricho-gaudi-santillana-secuoyas), 4,6★ (114) | 45 € |
 | Pinturas originales | [Cuevas de El Castillo: arte paleolítico](/ciudades/santander/actividades/santander-cuevas-el-castillo-arte-paleolitico), 4,9★ (76) | 110 € |
 

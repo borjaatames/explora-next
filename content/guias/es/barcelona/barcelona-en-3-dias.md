@@ -5,7 +5,7 @@ respuestaCorta: 'Tres días es la cifra justa para la primera vez: **día 1, Sag
 categoria: "barcelona"
 slug: "barcelona-en-3-dias"
 fecha: "2026-06-29"
-fecha_actualizacion: "2026-11-13"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -45,7 +45,7 @@ actividades:
 
 Un mal plan convierte Barcelona en un parque temático: Ramblas a las once, Sagrada Família sin reserva, paella en la Barceloneta. Tres días es la cifra justa para la primera vez: Gaudí en serio, dos barrios con carácter, Montjuïc y el mar. Con dos hay que elegir entre Gaudí o los barrios; con cuatro, añade Montserrat. Si solo tienes uno, [Barcelona en 1 día](/guias/barcelona/barcelona-en-1-dia).
 
-**2026 es Año Gaudí** (centenario de su muerte) y el 10 de junio se inauguró la Torre de Jesús, que convierte la Sagrada Família en la iglesia más alta del mundo: las entradas se agotan antes que nunca.
+El 10 de junio de 2026, **centenario de la muerte de Gaudí**, se inauguró la Torre de Jesús, que convierte la Sagrada Família en la iglesia más alta del mundo: las entradas se agotan antes que nunca.
 
 ## Cuándo ir, cómo llegar y dónde dormir
 
@@ -58,7 +58,7 @@ Un mal plan convierte Barcelona en un parque temático: Ramblas a las once, Sagr
 | Mobile World Congress (finales de febrero o marzo) | Evitar: los hoteles triplican precio |
 
 - **Aeropuerto:** Cercanías R2 Nord a Sants o Passeig de Gràcia (5 €, 25 minutos), Aerobús (7,25 €) o taxi (30-35 €). **AVE:** a Sants, desde Madrid en 2 h 30 (50-90 € con antelación). **Coche:** no vengas; parking a 25-35 € la noche y zona de bajas emisiones.
-- **Transporte:** T-casual de 10 viajes, 13 € en 2026 (sencillo, 2,90 €), compartible; menores de 4 gratis. El metro cierra a las 24:00 entre semana, a las 2:00 los viernes y no cierra los sábados.
+- **Transporte:** T-casual de 10 viajes, 13,60 € en 2027 (sencillo, 3 €), una por persona; menores de 4 gratis. El metro cierra a las 24:00 entre semana, a las 2:00 los viernes y no cierra los sábados.
 - **Dormir:** Eixample (comunicado, cerca de todo), Born (histórico y peatonal), Sant Antoni (mercado y precios razonables) o Gràcia (vida de barrio). **Evita** Ramblas y Plaça de Catalunya (caro, ruido, carteristas), la Barceloneta (tensión vecinal) y el Raval norte de noche.
 
 ## Día 1: Sagrada Família, Eixample y Casa Batlló

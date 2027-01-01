@@ -5,7 +5,7 @@ metaTitle: "Croisière à Tenerife : que faire à Santa Cruz"
 categoria: "tenerife"
 slug: "port-de-tenerife-escale-croisiere"
 fecha: "2026-06-06"
-fecha_actualizacion: "2026-10-16"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -33,7 +33,7 @@ faq:
   - pregunta: "Le port de Santa Cruz de Tenerife est-il loin du centre ?"
     respuesta: "Non. Les navires accostent au Muelle Sur ou au Muelle de Enlace, à 10-20 minutes à pied de la Plaza de España et de la calle del Castillo, selon le poste d'amarrage. On y va à pied par un chemin plat et balisé à l'intérieur du port."
   - pregunta: "A-t-on le temps de monter au Teide pendant une escale de croisière ?"
-    respuesta: "Avec 8 heures ou plus, oui, mais c'est juste. Il y a environ 65 km et 1 h 15 de route de montagne jusqu'au téléphérique (42 € aller-retour, avec créneau réservé). Comptez au moins 5 heures entre l'aller, le téléphérique et le retour, et sachez que le téléphérique ferme en cas de vent fort ou de verglas, parfois sans préavis."
+    respuesta: "Avec 8 heures ou plus, oui, mais c'est juste. Il y a environ 65 km et 1 h 15 de route de montagne jusqu'au téléphérique (43 € aller-retour, avec créneau réservé). Comptez au moins 5 heures entre l'aller, le téléphérique et le retour, et sachez que le téléphérique ferme en cas de vent fort ou de verglas, parfois sans préavis."
   - pregunta: "Comment aller du port de Santa Cruz à La Laguna ?"
     respuesta: "Avec la ligne 1 du tramway, de l'arrêt Intercambiador ou Fundación jusqu'à Trinidad, le terminus, à quelques minutes à pied du centre historique. Le ticket simple coûte 1,35 € et le trajet dure environ 40 minutes. En taxi, c'est une dizaine de kilomètres."
   - pregunta: "Que faire à Tenerife en croisière si je ne veux pas aller loin ?"
@@ -94,7 +94,7 @@ Attention : beaucoup d'hôtels et d'excursions de Tenerife se trouvent dans le *
 | Retour au port (plus les bouchons de la TF-5 en fin d'après-midi) | 1 h 15 - 1 h 30 |
 | **Total minimum** | **4 h 30 - 5 h** |
 
-- **Téléphérique :** environ **42 € aller-retour** (21 € enfants), avec **réservation en ligne par créneau horaire** ; au guichet, il n'y a presque jamais de places. De fin octobre à mars, il fonctionne de 9 h à 17 h, dernière montée à 16 h.
+- **Téléphérique :** environ **43 € aller-retour** (21,50 € enfants), avec **réservation en ligne par créneau horaire** ; au guichet, il n'y a presque jamais de places. De fin octobre à mars, il fonctionne de 9 h à 17 h, dernière montée à 16 h.
 - **Sommet (3 715 m) :** le dernier tronçon exige un permis séparé sur Tenerife ON (15 € pour les non-résidents des Canaries). Pendant une escale, vous n'aurez pas le temps : restez aux belvédères de La Rambleta.
 - **Risques :** le téléphérique **ferme en cas de vent fort ou de verglas**, parfois sans préavis et surtout en hiver. Prenez un manteau : en haut, il fait froid même s'il fait 25 degrés au port.
 

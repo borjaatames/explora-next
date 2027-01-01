@@ -5,7 +5,7 @@ respuestaCorta: 'Con niños, planea **como mucho dos cosas grandes al día** y m
 categoria: "barcelona"
 slug: "barcelona-con-ninos"
 fecha: "2026-04-20"
-fecha_actualizacion: "2026-09-28"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -76,7 +76,7 @@ Eixample (comunicado y seguro), Born (peatonal y junto a la Ciutadella, con habi
 
 ## Transporte
 
-Menores de 4 gratis; la T-casual de 10 viajes (13 € en 2026) vale para todos desde el primer día. De la Sagrada Família al Park Güell son 45 minutos de cuesta: metro o taxi. El metro tiene ascensor en casi todas las estaciones, pero no en Liceu ni Jaume I: con carrito, mira el plano de accesibilidad.
+Menores de 4 gratis; la T-casual de 10 viajes (13,60 € en 2027) es personal, una por viajero, y compensa desde el primer día. De la Sagrada Família al Park Güell son 45 minutos de cuesta: metro o taxi. El metro tiene ascensor en casi todas las estaciones, pero no en Liceu ni Jaume I: con carrito, mira el plano de accesibilidad.
 
 ## Errores típicos de los padres
 

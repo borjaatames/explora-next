@@ -5,7 +5,7 @@ respuestaCorta: 'Bilbao se ve en un día a pie siguiendo la ría: el **Guggenhei
 categoria: "bilbao"
 slug: "bilbao-en-un-dia"
 fecha: "2026-05-22"
-fecha_actualizacion: "2026-10-14"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -78,7 +78,7 @@ El **aeropuerto de Loiu** está a 12 minutos en bus. En tren, cuenta con más ti
 
 | Lugar | Precio | Horario |
 | --- | --- | --- |
-| Guggenheim | 18 € con audioguía, gratis menores de 18; online con franja (cola en taquilla) | Ma-D 10:00-19:00 (20:00 verano); **cierra lunes** salvo julio y agosto |
+| Guggenheim | 15 € con audioguía, gratis menores de 18; online con franja (cola en taquilla) | Ma-D 10:00-19:00 (20:00 verano); **cierra lunes** salvo julio y agosto |
 | Funicular de Artxanda | Más barato con Barik; cada 15 min | 7:15-22:00 (23:00 verano) |
 | Mercado de la Ribera | Gratis; gastroteca J-S hasta las 23:00 y domingos | L-S 8:00-14:30 |
 | Azkuna Zentroa | Gratis | |

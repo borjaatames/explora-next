@@ -5,7 +5,7 @@ respuestaCorta: 'Le **Prado est gratuit du lundi au samedi de 18 h à 20 h** (le
 categoria: "madrid"
 slug: "madrid-gratuit"
 fecha: "2026-05-02"
-fecha_actualizacion: "2026-10-23"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -100,7 +100,7 @@ Le **Barrio de las Letras** (citations au sol, Cervantes, Lope, les miroirs de V
 ## Ce qui vaut vraiment la peine d'être payé
 
 1. **Le Prado à 10 h (15 €).** Le meilleur billet de Madrid : Velázquez sans personne devant vous.
-2. **L'Escurial et la vallée de Cuelgamuros** (14 € et 9 €) : à 50 km, un autre monde. Sans voiture, des excursions à la journée à 50-70 € avec tout le transport.
+2. **L'Escurial et la vallée de Cuelgamuros** (15 € et 9 €) : à 50 km, un autre monde. Sans voiture, des excursions à la journée à 50-70 € avec tout le transport.
 3. **Un flamenco honnête (30-40 €)**, pas ceux de la Plaza Mayor avec dîner : [quel tablao choisir](/fr/guides/madrid/flamenco-madrid-quel-tablao-choisir).
 4. **Le toit-terrasse du Círculo de Bellas Artes (5 €) :** une meilleure vue que n'importe quel rooftop à la mode, pour un dixième du prix.
 

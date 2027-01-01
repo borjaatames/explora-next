@@ -1,11 +1,11 @@
 ---
 titulo: "Planes en pareja en Sevilla: los más románticos, con precios (2026)"
-descripcion: "Planes en pareja en Sevilla: azoteas al atardecer en privado (384 € los dos), coche de caballos (298 €), flamenco desde 24 € y clase de cocina andaluza."
+descripcion: "Planes en pareja en Sevilla: azoteas al atardecer en privado (344 € los dos), coche de caballos (298 €), flamenco desde 24 € y clase de cocina andaluza."
 metaTitle: "Planes en pareja en Sevilla: románticos y con precios"
 categoria: "sevilla"
 slug: "planes-en-pareja-sevilla"
 fecha: "2026-06-12"
-fecha_actualizacion: "2026-10-27"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
@@ -26,10 +26,10 @@ slugs:
   it: cose-romantiche-da-fare-a-siviglia
   pt: o-que-fazer-em-sevilha-a-dois
 reservasArriba: true
-respuestaCorta: 'Los tres planes en pareja más especiales de Sevilla son el **tour privado por las azoteas al atardecer**, que termina en las Setas con un cóctel (192 € por persona, 384 € los dos), el **paseo privado en coche de caballos con guía** (298 € por coche, 1 h 30 min) y un **espectáculo de flamenco íntimo** como el de la Casa de la Memoria (24 € por persona). Si el presupuesto es ajustado, el mirador de las Setas por libre (16 €) y un crucero por el Guadalquivir con bebida (25 €) dan un atardecer igual de bonito por mucho menos.'
+respuestaCorta: 'Los tres planes en pareja más especiales de Sevilla son el **tour privado por las azoteas al atardecer**, que termina en las Setas con un cóctel (172 € por persona, 344 € los dos), el **paseo privado en coche de caballos con guía** (298 € por coche, 1 h 30 min) y un **espectáculo de flamenco íntimo** como el de la Casa de la Memoria (24 € por persona). Si el presupuesto es ajustado, el mirador de las Setas por libre (16 €) y un crucero por el Guadalquivir con bebida (25 €) dan un atardecer igual de bonito por mucho menos.'
 faq:
   - pregunta: "¿Cuál es el plan más romántico de Sevilla?"
-    respuesta: "Para la mayoría de parejas, ver el atardecer desde arriba: el tour privado por dos azoteas termina en el mirador de las Setas con un cóctel incluido (192 € por persona). La alternativa clásica es el coche de caballos privado, 298 € por coche con refresco y un vino de la zona al final."
+    respuesta: "Para la mayoría de parejas, ver el atardecer desde arriba: el tour privado por dos azoteas termina en el mirador de las Setas con un cóctel incluido (172 € por persona). La alternativa clásica es el coche de caballos privado, 298 € por coche con refresco y un vino de la zona al final."
   - pregunta: "¿Cuánto cuesta un coche de caballos en Sevilla?"
     respuesta: "Nuestro paseo privado con guía experto en historia de Andalucía cuesta 298 € por coche (hasta 4 personas) y dura 1 h 30 min, con refresco y un vino tradicional al final. Sale de la calle Adriano, en el Arenal, junto a la Maestranza. Los coches que esperan en la calle tienen sus propias tarifas y recorridos."
   - pregunta: "¿A qué hora es el atardecer para el tour de azoteas?"
@@ -54,7 +54,7 @@ Sevilla es de las ciudades más fáciles para un viaje en pareja: el centro se r
 
 | Actividad | Duración | Precio para dos | Para qué pareja |
 | --- | --- | --- | --- |
-| [Azoteas al atardecer, tour privado](/ciudades/sevilla/actividades/azoteas-sevilla-atardecer-tour-privado-setas) | 2 h 30 min | 384 € (192 € por persona) | Ocasión especial; con cóctel en las Setas |
+| [Azoteas al atardecer, tour privado](/ciudades/sevilla/actividades/azoteas-sevilla-atardecer-tour-privado-setas) | 2 h 30 min | 344 € (172 € por persona) | Ocasión especial; con cóctel en las Setas |
 | [Coche de caballos privado con guía](/ciudades/sevilla/actividades/paseo-coche-caballos-sevilla-guia-privado) | 1 h 30 min | 298 € por coche | El clásico, con explicaciones de verdad |
 | [Flamenco en la Casa de la Memoria](/ciudades/sevilla/actividades/casa-de-la-memoria-flamenco-show-intimo-sevilla) | 1 h | 48 € | Flamenco cercano, en sala pequeña |
 | [Tablao El Arenal](/ciudades/sevilla/actividades/tablao-flamenco-el-arenal-sevilla-50-anos) | 1 h | Desde 90 € | Tablao clásico junto a la Maestranza |
@@ -69,7 +69,7 @@ Precios de cada ficha a 1 de noviembre de 2026; pueden variar según la fecha.
 
 Es el plan que recomendamos para una ocasión especial. Un guía solo para vosotros os sube a **dos azoteas** del centro, la segunda el **mirador de las Setas** (Metropol Parasol), justo cuando se encienden la Giralda y las cúpulas, y os cuenta leyendas que solo se entienden desde los tejados. Incluye la entrada a las Setas y **una bebida al final**.
 
-- **Precio:** 192 € por persona, mínimo 2 (grupos de 2 a 6).
+- **Precio:** 172 € por persona, mínimo 2 (grupos de 2 a 6).
 - **Hora de inicio:** 17:00 en invierno, 17:30 en otoño, 18:30 en primavera y 20:00 en verano.
 - Se queda en la calle Adriano 33, en el Arenal. Cancelación gratuita hasta 24 horas antes.
 

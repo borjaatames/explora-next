@@ -1,15 +1,15 @@
 ---
 titulo: 'Billets Escurial : prix, gratuit le mercredi et le dimanche, et que faire si c''est complet'
-descripcion: 'Monastère de l''Escurial : 14 € l''entrée générale, 22 € avec visite guidée. Gratuit mercredi et dimanche après-midi (UE) et que faire si c''est complet.'
+descripcion: 'Monastère de l''Escurial : 15 € l''entrée générale, 23 € avec visite guidée. Gratuit mercredi et dimanche après-midi (UE) et que faire si c''est complet.'
 metaTitle: 'Billets Escurial : prix et gratuité'
 categoria: madrid
 slug: escurial-billets-epuises
 fecha: "2026-07-14"
-fecha_actualizacion: "2026-10-04"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: false
-datosComprobados: '2026-11-06'
+datosComprobados: '2027-01-01'
 imagen_portada: /images/guias/el-escorial-entradas-agotadas.jpg
 imagen_alt: 'Façade principale du monastère royal de Saint-Laurent de l''Escurial'
 tiempo_lectura: 4
@@ -28,17 +28,17 @@ slugs:
   it: escorial-biglietti-esauriti
   pt: escorial-bilhetes-esgotados
 reservasArriba: true
-respuestaCorta: 'L''entrée générale au monastère coûte **14 €** (plus 0,77 € de frais de gestion en ligne) sur `tickets.patrimonionacional.es`, et la **visite guidée officielle 22 €**. **Fermé le lundi.** Si votre créneau est complet, essayez une autre heure ou le **guichet**. Les citoyens de l''UE et d''Amérique latine entrent **gratuitement le mercredi et le dimanche après-midi**, uniquement au guichet. Et une **excursion depuis Madrid avec billet inclus** règle la question à partir de 62 €.'
+respuestaCorta: 'L''entrée générale au monastère coûte **15 €** (plus 0,77 € de frais de gestion en ligne) sur `tickets.patrimonionacional.es`, et la **visite guidée officielle 23 €**. **Fermé le lundi.** Si votre créneau est complet, essayez une autre heure ou le **guichet**. Les citoyens de l''UE et d''Amérique latine entrent **gratuitement le mercredi et le dimanche après-midi**, uniquement au guichet. Et une **excursion depuis Madrid avec billet inclus** règle la question à partir de 62 €.'
 webOficial:
   url: https://tickets.patrimonionacional.es/
-  precio: "Entrée générale 14 €"
+  precio: "Entrée générale 15 €"
 actividades:
   - escorial-valle-cuelgamuros-excursion-grupo
   - el-escorial-monasterio-entrada
   - tour-privado-escorial-monasterio-real
 faq:
 - pregunta: 'Combien coûte l''entrée à l''Escurial ?'
-  respuesta: 'Le plein tarif est de 14 € et le tarif réduit de 7 € (de 5 à 16 ans, plus de 65 ans et étudiants jusqu''à 25 ans). En ligne, il faut ajouter 0,77 € de frais de gestion par billet. La visite guidée officielle coûte 22 € (15 € en tarif réduit). Les moins de 5 ans entrent gratuitement.'
+  respuesta: 'Le plein tarif est de 15 € et le tarif réduit de 8 € (plus de 65 ans et étudiants jusqu''à 25 ans). En ligne, il faut ajouter 0,77 € de frais de gestion par billet. La visite guidée officielle coûte 23 € (16 € en tarif réduit). Les moins de 18 ans entrent gratuitement.'
 - pregunta: 'Quand l''Escurial est-il gratuit ?'
   respuesta: 'Pour les citoyens et résidents de l''UE et d''Amérique latine, le mercredi et le dimanche de 15 h à 18 h (d''octobre à mars) et de 15 h à 19 h (d''avril à septembre), sans guide, uniquement au guichet et sur justificatif. Le 18 mai et le 12 octobre, l''entrée est gratuite pour tous.'
 - pregunta: 'Quel jour l''Escurial est-il fermé ?'
@@ -68,10 +68,10 @@ Le monastère de l'Escurial (El Escorial) vend ses billets sur le site officiel 
 
 Le site officiel est `tickets.patrimonionacional.es`. Tarifs en vigueur depuis le 16 octobre 2025 :
 
-- **Plein tarif :** 14 € (plus 0,77 € de frais de gestion en ligne).
-- **Tarif réduit :** 7 €, de 5 à 16 ans, plus de 65 ans et étudiants jusqu'à 25 ans sur présentation de leur carte.
-- **Gratuit :** moins de 5 ans, familles nombreuses, personnes handicapées à partir de 33 % (et leur accompagnateur), demandeurs d'emploi, enseignants et guides officiels. Ces billets gratuits se retirent uniquement au guichet.
-- **Visite guidée officielle :** 22 € (15 € en tarif réduit), environ 2 heures. En espagnol, du mardi au dimanche à 10 h 30, 11 h, 11 h 30, 12 h, 12 h 30 et 13 h 30. En anglais, du mardi au dimanche à 10 h 45.
+- **Plein tarif :** 15 € (plus 0,77 € de frais de gestion en ligne).
+- **Tarif réduit :** 8 €, plus de 65 ans et étudiants jusqu'à 25 ans sur présentation de leur carte.
+- **Gratuit :** moins de 18 ans, familles nombreuses, personnes handicapées à partir de 33 % (et leur accompagnateur), demandeurs d'emploi, enseignants et guides officiels. Ces billets gratuits se retirent uniquement au guichet.
+- **Visite guidée officielle :** 23 € (16 € en tarif réduit), environ 2 heures. En espagnol, du mardi au dimanche à 10 h 30, 11 h, 11 h 30, 12 h, 12 h 30 et 13 h 30. En anglais, du mardi au dimanche à 10 h 45.
 
 **Horaires :** du mardi au dimanche, de 10 h à 18 h d'octobre à mars et de 10 h à 19 h d'avril à septembre. **Fermé le lundi.** Le guichet et l'accès ferment 1 heure et 15 minutes avant (à 16 h 45 en hiver, à 17 h 45 en été).
 
@@ -102,7 +102,7 @@ Si vous ne voulez pas dépendre du guichet, une excursion depuis Madrid comprend
 ## Erreurs à éviter
 
 1. **Y aller un lundi.** Le monastère ferme tous les lundis de l'année.
-2. **Se fier à d'anciens tarifs.** Certains sites indiquent encore 12 € ; depuis octobre 2025, c'est 14 €.
+2. **Se fier à d'anciens tarifs.** Certains sites indiquent encore 12 ou 14 € ; depuis le 1er janvier 2027, c'est 15 €.
 3. **Acheter sur des sites qui ne sont pas le site officiel.** Les entrées gratuites ne sont jamais vendues en ligne : si un site vous « vend » un billet gratuit, ce n'est pas le site officiel.
 4. **Arriver pour l'entrée gratuite à la dernière minute.** L'accès ferme 1 h 15 avant la fermeture.
 

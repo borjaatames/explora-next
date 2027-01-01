@@ -4,7 +4,7 @@ descripcion: "Madrid in 3 days, with judgment: the Prado, El Escorial, the Valle
 categoria: "madrid"
 slug: "madrid-in-3-days"
 fecha: "2026-05-17"
-fecha_actualizacion: "2026-11-01"
+fecha_actualizacion: "2027-01-01"
 autor: Borja
 publicada: true
 destacada: true
@@ -70,7 +70,7 @@ Torn between the three big museums? See our [Prado vs Reina Sofía vs Thyssen co
 
 **El Escorial.** Philip II's palace, monastery, library and royal pantheon in one 16th-century UNESCO-listed building.
 
-- **Prices and hours (2026):** €14 general, €7 reduced (5–16, over 65, students up to 25). 10 AM–6 PM Oct–Mar, 10 AM–7 PM Apr–Sep. **Closed Mondays.**
+- **Prices and hours (2026):** €15 general, €8 reduced (over 65, students up to 25), free under 18. 10 AM–6 PM Oct–Mar, 10 AM–7 PM Apr–Sep. **Closed Mondays.**
 - **Free** for EU and Ibero-American citizens Wednesday and Sunday from 3 PM, with queues.
 - **Getting there:** Cercanías C-3 from Atocha or Chamartín (about an hour), then a 15–20 minute uphill walk. Or bus 661/664 from Moncloa (50 minutes), which stops next to the monastery.
 - **Allow 2–3 hours**, and bring a layer: it's cold inside even in summer.

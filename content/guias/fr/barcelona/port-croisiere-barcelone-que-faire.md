@@ -5,7 +5,7 @@ metaTitle: "Port de Barcelone en croisière : que faire pendant l'escale"
 categoria: "barcelona"
 slug: "port-croisiere-barcelone-que-faire"
 fecha: "2026-08-26"
-fecha_actualizacion: "2026-10-04"
+fecha_actualizacion: "2027-01-01"
 datosComprobados: "2026-11-01"
 autor: Borja
 publicada: true
@@ -35,7 +35,7 @@ faq:
   - pregunta: "Peut-on aller à pied du port de croisière à la Rambla ?"
     respuesta: "Depuis le World Trade Center, oui : environ 15 minutes. Depuis le Moll Adossat, il faut compter entre 25 et 45 minutes selon le terminal, sur un quai sans ombre. Par forte chaleur ou avec peu de temps, le Cruise Bus vaut le coup."
   - pregunta: "Comment aller du navire à la Sagrada Família ?"
-    respuesta: "Le plus rapide est le taxi, environ 20-25 € avec le supplément du Moll Adossat. Le moins cher : Cruise Bus jusqu'à Colomb puis métro depuis Drassanes (L3 jusqu'à Diagonal et L5 jusqu'à Sagrada Família), avec un ticket simple à 2,90 €. Réservez avant le billet avec horaire, car il n'y a pas de guichet."
+    respuesta: "Le plus rapide est le taxi, environ 20-25 € avec le supplément du Moll Adossat. Le moins cher : Cruise Bus jusqu'à Colomb puis métro depuis Drassanes (L3 jusqu'à Diagonal et L5 jusqu'à Sagrada Família), avec un ticket simple à 3 €. Réservez avant le billet avec horaire, car il n'y a pas de guichet."
   - pregunta: "A-t-on le temps d'aller à Montserrat pendant une escale de croisière ?"
     respuesta: "Seulement avec 8-9 heures au port. Montserrat est à 1 heure de route et l'excursion avec prise en charge au port que nous vendons dure 8 heures. Avec moins de temps, restez à Barcelone."
   - pregunta: "Qu'est-ce qui est fermé le dimanche à Barcelone ?"
@@ -72,7 +72,7 @@ Le port réduit le nombre de terminaux : le terminal Nord du World Trade Center 
 
 - **Le Cruise Bus** (anciennement Portbus ou T3) relie les terminaux du Moll Adossat aux abords du monument à Colomb. Le billet journée permet de faire plusieurs allers-retours, c'est donc celui qu'il vous faut si vous comptez déposer vos achats au navire.
 - **Le taxi** applique le tarif de l'aire métropolitaine : prise en charge de 2,80 €, 1,35 € par kilomètre les jours ouvrables de 8 h à 20 h et 1,66 € la nuit, le samedi et les jours fériés, plus le **supplément de 4,60 €** du Moll Adossat.
-- **Le métro** part de Drassanes (L3), au pied de la Rambla. Le ticket simple coûte 2,90 € et la T-casual, 13 € les 10 trajets, partageable entre plusieurs personnes.
+- **Le métro** part de Drassanes (L3), au pied de la Rambla. Le ticket simple coûte 3 € et la T-casual, 13,60 € les 10 trajets, mais elle est personnelle : chaque voyageur a besoin de la sienne.
 
 **Pour la Sagrada Família :** elle se trouve à environ 3 km de Colomb à vol d'oiseau. En métro, L3 de Drassanes à Diagonal puis L5 jusqu'à Sagrada Família, environ 20-25 minutes. Depuis le navire, le taxi direct vous évite la correspondance.
 
