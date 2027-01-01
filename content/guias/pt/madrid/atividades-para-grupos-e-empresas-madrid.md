@@ -54,14 +54,16 @@ Organizar algo para um grupo de amigos, uma família grande ou uma equipa de tra
 
 | Atividade | Duração | Preço | Ideal para |
 | --- | --- | --- | --- |
-| [Passeio a pé privado pela Gran Vía](/en/cities/madrid/activities/madrid-gran-via-private-walking-tour) | 2 h | 300 € para 6 | Dar as boas-vindas a um grupo ou equipa; acessível |
+| [Passeio a pé privado pela Gran Vía \*](/en/cities/madrid/activities/madrid-gran-via-private-walking-tour) | 2 h | 300 € para 6 | Dar as boas-vindas a um grupo ou equipa; acessível |
 | [Tuk-tuk privado, centro histórico](/pt/cities/madrid/activities/madrid-tuk-tuk-privado-centro-historico-gran-via) | 1h15 | 79 € por tuk-tuk (até 4) | Grupos de 6 a 10 em vários veículos |
-| [El Escorial e Cuelgamuros, em privado](/en/cities/madrid/activities/el-escorial-royal-monastery-private-day-tour) | 5h30 | 1920 € para 6 | Excursão de um dia com recolha e bilhetes |
-| [Tabernas centenárias, tour privado](/en/cities/madrid/activities/madrid-oldest-taverns-private-tour) | 2h10 | 127 € por pessoa | Copos depois do trabalho ou jantar de equipa |
-| [Madrid judaico, tour privado](/en/cities/madrid/activities/madrid-jewish-history-private-walking-tour) | 2 h | 450 € para 6 | Grupos interessados em história |
-| [Palácio Real, visita privada](/en/cities/madrid/activities/royal-palace-madrid-private-tour) | 2h30 | 140,63 € por pessoa | Uma visita cultural à hora que escolherem |
-| [Workshop de paella e sangria](/en/cities/madrid/activities/madrid-paella-sangria-workshop-city-center) | 3 h | 59 € por pessoa | Team building informal (grupo partilhado) |
-| [Adega familiar com sommelier](/en/cities/madrid/activities/madrid-family-winery-half-day-sommelier-tasting) | 4h30 | 110 € por pessoa | Grupos de até 8 |
+| [El Escorial e Cuelgamuros, em privado \*](/en/cities/madrid/activities/el-escorial-royal-monastery-private-day-tour) | 5h30 | 1920 € para 6 | Excursão de um dia com recolha e bilhetes |
+| [Tabernas centenárias, tour privado](/en/cities/madrid/activities/madrid-oldest-taverns-private-tour) (só em espanhol, inglês e italiano) | 2h10 | 127 € por pessoa | Copos depois do trabalho ou jantar de equipa |
+| [Madrid judaico, tour privado \*](/en/cities/madrid/activities/madrid-jewish-history-private-walking-tour) | 2 h | 450 € para 6 | Grupos interessados em história |
+| [Palácio Real, visita privada](/en/cities/madrid/activities/royal-palace-madrid-private-tour) (só em espanhol, inglês e italiano) | 2h30 | 140,63 € por pessoa | Uma visita cultural à hora que escolherem |
+| [Workshop de paella e sangria \*](/en/cities/madrid/activities/madrid-paella-sangria-workshop-city-center) | 3 h | 59 € por pessoa | Team building informal (grupo partilhado) |
+| [Adega familiar com sommelier \*](/en/cities/madrid/activities/madrid-family-winery-half-day-sommelier-tasting) | 4h30 | 110 € por pessoa | Grupos de até 8 |
+
+\* Estas atividades fazem-se só em espanhol e inglês.
 
 Preços «desde» na página de cada atividade a 1 de novembro de 2026; podem variar consoante a data.
 

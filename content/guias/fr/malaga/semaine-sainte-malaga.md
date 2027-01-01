@@ -49,8 +49,8 @@ actividades:
 
 | Activité | Durée | Prix à partir de |
 | --- | --- | --- |
-| [Alcazaba et théâtre romain : visite guidée](/en/cities/malaga/activities/alcazaba-roman-theatre-malaga-guided-tour), 4,70★ (7 412) | 1 h 30 min | 13 € |
-| [Tuk-tuk privé jusqu'à Gibralfaro](/en/cities/malaga/activities/malaga-private-tuk-tuk-tour-gibralfaro) | 1 h | 89 € par groupe |
+| [Alcazaba et théâtre romain : visite guidée](/en/cities/malaga/activities/alcazaba-roman-theatre-malaga-guided-tour) (uniquement en espagnol, anglais et italien), 4,70★ (7 412) | 1 h 30 min | 13 € |
+| [Tuk-tuk privé jusqu'à Gibralfaro](/en/cities/malaga/activities/malaga-private-tuk-tuk-tour-gibralfaro) (uniquement en espagnol, anglais et italien) | 1 h | 89 € par groupe |
 | [Caminito del Rey avec guide depuis Malaga](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga), 4,90★ (19 596) | 7 h | 54 € |
 
 **Attention aux après-midi :** le centre est fermé dès le début de l'après-midi. Gardez les visites et les excursions pour le matin et revenez à temps pour les processions.

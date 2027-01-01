@@ -56,7 +56,7 @@ faq:
 | Wenn du … suchst | Option | Ab |
 | --- | --- | --- |
 | Per Boot ab Huelva ankommen | [Huelva: Bootsfahrt zum Muelle de las Carabelas](/de/cities/huelva/activities/huelva-bootsfahrt-muelle-de-las-carabelas) | 45 € |
-| Vorher die Stadt mit Guide | [Huelva: 2-hour private walking tour with a local guide](/en/cities/huelva/activities/hola-huelva-private-walking-tour-local-guide) | 149 € |
+| Vorher die Stadt mit Guide | [Huelva: zweistündiger privater Rundgang mit einheimischem Guide](/en/cities/huelva/activities/hola-huelva-private-walking-tour-local-guide) (nur auf Spanisch und Englisch) | 149 € |
 | Eine weitere Bootsfahrt, durch die Marismas | [Huelva: private Bootsfahrt auf der Ría und in den Marschen des Odiel](/de/cities/huelva/activities/huelva-private-bootsfahrt-ria-odiel-marschen) | 480 € |
 
 ## Preise

@@ -53,13 +53,15 @@ imagen_alt: "O rio Onyar e as suas casas coloridas em Girona"
 
 | Plano | Atividade | Desde |
 | --- | --- | --- |
-| O essencial com guia | [Visita a pé ao Barri Vell em grupo reduzido](/en/cities/girona/activities/girona-walking-tour-small-group), 4,8★ (826) | 35 € |
-| Para fãs da série | [Tour de Guerra dos Tronos](/en/cities/girona/activities/girona-game-of-thrones-small-group-tour), 4,9★ (951) | 25 € |
+| O essencial com guia | [Visita a pé ao Barri Vell em grupo reduzido \*](/en/cities/girona/activities/girona-walking-tour-small-group), 4,8★ (826) | 35 € |
+| Para fãs da série | [Tour de Guerra dos Tronos \*](/en/cities/girona/activities/girona-game-of-thrones-small-group-tour), 4,9★ (951) | 25 € |
 | Catedral e museus | [Catedral, Museu de Arte e Sant Feliu](/en/cities/girona/activities/girona-cathedral-art-museum-sant-feliu-ticket), 4,5★ (195) | 12 € |
-| Bairro judeu com guia | [Visita à Girona judaica e ao Call](/en/cities/girona/activities/jewish-girona-guided-tour), 4,9★ (140) | 45 € |
+| Bairro judeu com guia | [Visita à Girona judaica e ao Call \*](/en/cities/girona/activities/jewish-girona-guided-tour), 4,9★ (140) | 45 € |
 | Ao seu ritmo | [Audioguia autoguiado com a app DareMapp](/pt/cities/girona/activities/tour-autoguiado-daremapp-girona) | 5 € |
-| Desde Barcelona com a Costa Brava | [Girona, Pals e Calella de Palafrugell em grupo reduzido](/en/cities/girona/activities/girona-costa-brava-small-group-hotel-pickup), 4,8★ (2096) | 98,50 € |
-| Desde Barcelona com Dalí | [Girona, Figueres, Dalí e Cadaqués](/en/cities/girona/activities/girona-figueres-dali-cadaques-from-barcelona), 4,7★ (2352) | 39 € |
+| Desde Barcelona com a Costa Brava | [Girona, Pals e Calella de Palafrugell em grupo reduzido \*](/en/cities/girona/activities/girona-costa-brava-small-group-hotel-pickup), 4,8★ (2096) | 98,50 € |
+| Desde Barcelona com Dalí | [Girona, Figueres, Dalí e Cadaqués \*](/en/cities/girona/activities/girona-figueres-dali-cadaques-from-barcelona), 4,7★ (2352) | 39 € |
+
+\* Estas atividades fazem-se só em espanhol e inglês.
 
 Se só reservar uma coisa, que seja a visita a pé na primeira manhã: 2h30 pelas muralhas, a catedral, o Call e a ponte Eiffel, terminando com dicas sobre o que visitar por dentro e onde comer. Decorre sempre ao ar livre, por isso os bilhetes dos monumentos pagam-se à parte.
 

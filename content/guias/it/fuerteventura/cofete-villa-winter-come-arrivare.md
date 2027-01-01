@@ -50,7 +50,7 @@ imagen_alt: "La spiaggia di Cofete vista dal belvedere, con il massiccio di Jand
 
 | Attività | Valutazione | Da |
 | --- | --- | --- |
-| [Tour a Cofete e Villa Winter da Jandía](/en/cities/fuerteventura/activities/cofete-villa-winter-tour) | 4,8★ (1.952) | 57 € |
+| [Tour a Cofete e Villa Winter da Jandía](/en/cities/fuerteventura/activities/cofete-villa-winter-tour) (solo in inglese e tedesco) | 4,8★ (1.952) | 57 € |
 | [Barca per i delfini da Morro Jable](/it/cities/fuerteventura/activities/morro-jable-gita-barca-delfini-balene) | 4,2★ (5.490) | 49 € |
 | [Catamarano con pranzo e bevande da Morro Jable](/en/cities/fuerteventura/activities/morro-jable-catamaran-lunch-drinks) | 4,4★ (1.786) | 79 € |
 

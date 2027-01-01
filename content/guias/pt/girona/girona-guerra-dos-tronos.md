@@ -52,10 +52,12 @@ imagen_alt: "Escadaria da catedral de Girona"
 
 | Plano | Atividade | Desde |
 | --- | --- | --- |
-| O mais bem avaliado | [Tour de A Guerra dos Tronos em grupo reduzido](/en/cities/girona/activities/girona-game-of-thrones-small-group-tour), 4,9★ (951) | 25 € |
-| Só para o seu grupo | [Tour privado de A Guerra dos Tronos](/en/cities/girona/activities/girona-game-of-thrones-private-tour), preço por grupo | 260 € |
-| História de Girona e cenários | [Tour a pé pelo Barri Vell](/en/cities/girona/activities/girona-walking-tour-small-group), 4,8★ (826) | 35 € |
+| O mais bem avaliado | [Tour de A Guerra dos Tronos em grupo reduzido \*](/en/cities/girona/activities/girona-game-of-thrones-small-group-tour), 4,9★ (951) | 25 € |
+| Só para o seu grupo | [Tour privado de A Guerra dos Tronos \*](/en/cities/girona/activities/girona-game-of-thrones-private-tour), preço por grupo | 260 € |
+| História de Girona e cenários | [Tour a pé pelo Barri Vell \*](/en/cities/girona/activities/girona-walking-tour-small-group), 4,8★ (826) | 35 € |
 | A catedral por dentro | [Catedral, Museu d'Art e Sant Feliu](/pt/cities/girona/activities/girona-catedral-museu-art-sant-feliu-bilhete), 4,5★ (195) | 12 € |
+
+\* Estas atividades fazem-se só em espanhol e inglês.
 
 O tour em grupo reduzido leva um iPad para comparar cada cena com o local real.
 

@@ -56,10 +56,12 @@ Enquanto meia Europa está abaixo de zero, nas Canárias almoça-se numa esplana
 | Plano | Duração | Preço desde |
 | --- | --- | --- |
 | [Tenerife: baleias e golfinhos em iate ecológico](/en/cities/tenerife/activities/eco-yacht-whale-dolphin-watching-tenerife), 4,70★ (19.490) | 1 h 30 min | 30 € |
-| [Tenerife: pôr do sol e estrelas no Teide](/en/cities/tenerife/activities/teide-sunset-stargazing-tour), 4,70★ (3.691) | 3-5 h | 35 € |
-| [Gran Canaria: volta à ilha num dia](/en/cities/gran-canaria/activities/gran-canaria-day-tour-from-the-south), 4,20★ (2.173) | 8 h | 44 € |
-| [Lanzarote: Timanfaya em meio dia](/en/cities/lanzarote/activities/timanfaya-national-park-half-day-tour), 4,30★ (2.901) | 4-6 h | 59 € |
+| [Tenerife: pôr do sol e estrelas no Teide \*](/en/cities/tenerife/activities/teide-sunset-stargazing-tour), 4,70★ (3.691) | 3-5 h | 35 € |
+| [Gran Canaria: volta à ilha num dia](/en/cities/gran-canaria/activities/gran-canaria-day-tour-from-the-south) (só em espanhol, inglês e alemão), 4,20★ (2.173) | 8 h | 44 € |
+| [Lanzarote: Timanfaya em meio dia](/en/cities/lanzarote/activities/timanfaya-national-park-half-day-tour) (só em espanhol, inglês e francês), 4,30★ (2.901) | 4-6 h | 59 € |
 | [Fuerteventura: ferry para a ilha de Lobos](/en/cities/fuerteventura/activities/fuerteventura-return-ferry-to-lobos-island-from-corralejo), 4,70★ (3.698) | 4 h | 17 € |
+
+\* Estas atividades fazem-se só em inglês.
 
 ## Que tempo faz?
 

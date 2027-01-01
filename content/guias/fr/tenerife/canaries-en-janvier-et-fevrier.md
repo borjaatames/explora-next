@@ -56,8 +56,8 @@ Pendant que la moitié de l'Europe grelotte, aux Canaries on déjeune en terrass
 | Activité | Durée | Prix à partir de |
 | --- | --- | --- |
 | [Tenerife : baleines et dauphins en yacht écologique](/en/cities/tenerife/activities/eco-yacht-whale-dolphin-watching-tenerife), 4,70★ (19 490) | 1 h 30 min | 30 € |
-| [Tenerife : coucher de soleil et étoiles au Teide](/en/cities/tenerife/activities/teide-sunset-stargazing-tour), 4,70★ (3 691) | 3-5 h | 35 € |
-| [Grande Canarie : tour de l'île en un jour](/en/cities/gran-canaria/activities/gran-canaria-day-tour-from-the-south), 4,20★ (2 173) | 8 h | 44 € |
+| [Teide : coucher de soleil et observation des étoiles au télescope, avec transfert et dîner](/en/cities/tenerife/activities/teide-sunset-stargazing-dinner-pickup) | 6 h 30 avec transfert | 40 € |
+| [Grande Canarie : tour de l'île en un jour](/en/cities/gran-canaria/activities/gran-canaria-day-tour-from-the-south) (uniquement en espagnol, anglais et allemand), 4,20★ (2 173) | 8 h | 44 € |
 | [Lanzarote : Timanfaya en une demi-journée](/en/cities/lanzarote/activities/timanfaya-national-park-half-day-tour), 4,30★ (2 901) | 4-6 h | 59 € |
 | [Fuerteventura : ferry pour l'île de Lobos](/en/cities/fuerteventura/activities/fuerteventura-return-ferry-to-lobos-island-from-corralejo), 4,70★ (3 698) | 4 h | 17 € |
 

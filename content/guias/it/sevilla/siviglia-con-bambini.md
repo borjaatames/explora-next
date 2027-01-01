@@ -61,14 +61,14 @@ faq:
 | Idea | Attività | Da |
 | --- | --- | --- |
 | Al coperto quando fa caldo | [Acquario di Siviglia](/it/cities/sevilla/activities/biglietto-acquario-di-siviglia), 4,6★ (2.295) | 17 € |
-| Vedere Siviglia senza camminare | [Tour privato in tuk tuk elettrico](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville), 1 h, fino a 4 persone | 89 € a gruppo |
-| Vedere tutta Siviglia, con Cartuja e Macarena | [Grande tour privato in tuk tuk di 2 ore](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville-2-hours), fino a 4 persone | 155 € a gruppo |
+| Vedere Siviglia senza camminare | [Tour privato in tuk tuk elettrico](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville) (solo in spagnolo e inglese), 1 h, fino a 4 persone | 89 € a gruppo |
+| Vedere tutta Siviglia, con Cartuja e Macarena | [Grande tour privato in tuk tuk di 2 ore](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville-2-hours) (solo in spagnolo e inglese), fino a 4 persone | 155 € a gruppo |
 | Giro in barca sul fiume | [Crociera guidata sul Guadalquivir](/it/cities/sevilla/activities/siviglia-crociera-guidata-guadalquivir-con-bevanda), 4,7★ (1.746) | 25 € |
 | Ragazzi (dagli 8 anni) | [Kayak sul Guadalquivir](/it/cities/sevilla/activities/siviglia-kayak-sul-guadalquivir), 4,5★ (777) | 17 € |
 | In bici (bambini che pedalano bene) | [Tour in bici di Siviglia (in inglese)](/en/cities/sevilla/activities/seville-bike-tour-group), 4,9★ (1.636) | 35 € |
 | Belvedere al tramonto | [Setas di Siviglia con belvedere a 360°](/it/cities/sevilla/activities/siviglia-biglietto-setas-metropol-parasol-belvedere), 4,6★ (12.014) | 16 € |
 | Alcázar senza code | [Siviglia: tour guidato salta fila di Real Alcázar, Cattedrale e Giralda](/it/cities/sevilla/activities/siviglia-alcazar-cattedrale-giralda-tour-salta-fila), 4,8★ (13.238) | 53 € |
-| Alcázar senza code | [Real Alcázar con guida e accesso senza code](/en/cities/sevilla/activities/royal-alcazar-seville-skip-line-guided-tour) (solo in spagnolo e inglese), 4,4★ (510) | 36 € |
+| Alcázar senza code | [Real Alcázar di Siviglia: visita guidata con ingresso salta fila](/en/cities/sevilla/activities/royal-alcazar-seville-guided-tour-skip-the-line), 4,6★ (4.379) | 37 € |
 | Foto impossibili al coperto | [Museo delle Illusioni](/it/cities/sevilla/activities/biglietto-museo-delle-illusioni-siviglia), 4,2★ (1.352) | 15 € |
 
 Isla Mágica chiude in inverno e riapre in primavera.

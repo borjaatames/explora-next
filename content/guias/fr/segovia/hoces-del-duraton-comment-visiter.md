@@ -56,7 +56,7 @@ faq:
 | Si vous cherchez… | Option | À partir de |
 | --- | --- | --- |
 | À cheval à Pedraza, à une demi-heure | [Pedraza : balade à cheval dans la nature avec pique-nique en option](/fr/cities/segovia/activities/pedraza-balade-cheval-nature-pique-nique-option) | 90 € |
-| À combiner avec la ville de Ségovie | [Segovia monumental: tour with an official guide](/en/cities/segovia/activities/segovia-monumental-tour-official-guide), 4,9★ (33) | 9.25 € |
+| À combiner avec la ville de Ségovie | [Ségovie monumentale : visite avec guide officiel](/en/cities/segovia/activities/segovia-monumental-tour-official-guide) (uniquement en espagnol et anglais), 4,9★ (33) | 9.25 € |
 | Une autre façon de voir la province : en montgolfière | [Ségovie : vol en montgolfière au lever du soleil avec cava](/fr/cities/segovia/activities/segovie-montgolfiere-lever-soleil-cava), 4,6★ (80) | 150 € |
 
 ## L'ermitage de San Frutos

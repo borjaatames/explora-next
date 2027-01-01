@@ -70,14 +70,16 @@ opciones:
 
 | Excursion depuis Barcelone | En groupe (par personne) | Privé, 2 personnes | Privé, 4 personnes | Privé, 6 personnes |
 | --- | --- | --- | --- | --- |
-| Montserrat | [47 €](/en/cities/barcelona/activities/montserrat-rack-railway-winery-castlexperience) · [59 €](/en/cities/barcelona/activities/montserrat-half-day-small-group) petit groupe · [109 €](/en/cities/barcelona/activities/montserrat-bages-farmhouse-lunch-and-wine) avec masia et déjeuner | [419 €](/en/cities/barcelona/activities/montserrat-private-tour-hotel-pickup) (838 € au total) | 219 € (876 €) | 149 € (894 €) |
+| Montserrat | [47 €](/en/cities/barcelona/activities/montserrat-rack-railway-winery-castlexperience) · [59 € \*](/en/cities/barcelona/activities/montserrat-half-day-small-group) petit groupe · [109 € \*](/en/cities/barcelona/activities/montserrat-bages-farmhouse-lunch-and-wine) avec masia et déjeuner | [419 € \*](/en/cities/barcelona/activities/montserrat-private-tour-hotel-pickup) (838 € au total) | 219 € (876 €) | 149 € (894 €) |
 | Montserrat en voiture, 8 max. | [121 €](/fr/cities/barcelona/activities/montserrat-voiture-guide-prive-semi-prive-basilique) semi-privé | — | — | — |
-| Barcelone et Montserrat en une journée | [149 €](/en/cities/barcelona/activities/barcelona-and-montserrat-small-group-hotel-pickup) groupe jusqu'à 12, avec prise en charge | — | — | — |
+| Barcelone et Montserrat en une journée | [149 €](/en/cities/barcelona/activities/barcelona-and-montserrat-small-group-hotel-pickup) (uniquement en anglais) groupe jusqu'à 12, avec prise en charge | — | — | — |
 | Montserrat et caves Codorníu | — | [environ 317 €](/fr/cities/barcelona/activities/montserrat-caves-codorniu-excursion-privee) | environ 206 € | — |
 | Montserrat et crypte de Gaudí (Colonia Güell) | — | [environ 286 €](/fr/cities/barcelona/activities/montserrat-crypte-gaudi-colonia-guell-visite-privee) | environ 186 € | — |
-| Montserrat et Sagrada Família | — | [environ 270 €](/en/cities/barcelona/activities/montserrat-and-sagrada-familia-day-trip) | environ 196 € | — |
-| Gérone, Besalú et Rupit avec repas | — | [environ 340 €](/en/cities/barcelona/activities/girona-besalu-rupit-private-day-trip-from-barcelona) | environ 207 € | — |
-| Journée complète à Barcelone avec la Sagrada Família | [109 €](/en/cities/barcelona/activities/barcelona-in-one-day-sagrada-familia-park-guell) petit groupe | [329 €](/en/cities/barcelona/activities/best-of-barcelona-private-tour-sagrada-familia) (658 €) | 209 € (836 €) | 169 € (1 014 €) |
+| Montserrat et Sagrada Família | — | [environ 270 €](/en/cities/barcelona/activities/montserrat-and-sagrada-familia-day-trip) (uniquement en anglais) | environ 196 € | — |
+| Gérone, Besalú et Rupit avec repas | — | [environ 340 € \*](/en/cities/barcelona/activities/girona-besalu-rupit-private-day-trip-from-barcelona) | environ 207 € | — |
+| Journée complète à Barcelone avec la Sagrada Família | [109 € \*](/en/cities/barcelona/activities/barcelona-in-one-day-sagrada-familia-park-guell) petit groupe | [329 € \*](/en/cities/barcelona/activities/best-of-barcelona-private-tour-sagrada-familia) (658 €) | 209 € (836 €) | 169 € (1 014 €) |
+
+\* Ces activités sont proposées uniquement en espagnol et anglais.
 
 Prix « à partir de » de nos fiches au 1er novembre 2026 ; le montant final dépend de la date et de l'option choisie. « — » indique que nous n'avons pas cette version ou que la fiche ne donne pas de prix pour ce groupe.
 

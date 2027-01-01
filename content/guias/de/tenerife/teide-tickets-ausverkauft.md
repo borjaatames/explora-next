@@ -61,8 +61,8 @@ Für den Teide brauchst du **zwei getrennte Reservierungen**: das Seilbahnticket
 | Wenn du … suchst | Option | Ab |
 | --- | --- | --- |
 | Seilbahn schon inbegriffen | [Teide-Ausflug mit Seilbahn und Transfer](/en/cities/tenerife/activities/teide-cable-car-tour-transfer), 4,3★ (6.121) | 92 € |
-| Zu Fuß zum Gipfel mit Guide | [Geführter Aufstieg zum Teide-Gipfel](/en/cities/tenerife/activities/mount-teide-summit-guided-hike), 4,9★ (94) | 189 € |
-| Den Teide bei Nacht | [Sonnenuntergang und Sterne im Nationalpark](/en/cities/tenerife/activities/teide-sunset-stargazing-tour), 4,7★ (3.691) | 35 € |
+| Zu Fuß zum Gipfel mit Guide | [Geführter Aufstieg zum Teide-Gipfel](/en/cities/tenerife/activities/mount-teide-summit-guided-hike) (nur auf Spanisch und Englisch), 4,9★ (94) | 189 € |
+| Den Teide bei Nacht | [Teide: Sonnenuntergang und Sternbeobachtung mit Teleskopen, Abholung und Abendessen](/en/cities/tenerife/activities/teide-sunset-stargazing-dinner-pickup) | 40 € |
 | Teide und der Norden der Insel | [Tour zum Teide, nach Icod, Garachico und Masca](/en/cities/tenerife/activities/tenerife-teide-masca-icod-garachico-tour), 4,6★ (3.066) | 58 € |
 
 ## 1. Die Seilbahn: noch einmal nachsehen und die Uhrzeit wechseln

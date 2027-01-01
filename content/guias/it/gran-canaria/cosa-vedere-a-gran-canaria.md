@@ -54,12 +54,14 @@ imagen_alt: "Plaza de Santa Ana a Vegueta, Las Palmas de Gran Canaria"
 
 | Attività | Valutazione | Da |
 | --- | --- | --- |
-| [Buggy fuoristrada nei barrancos del sud](/en/cities/gran-canaria/activities/gran-canaria-off-road-buggy-tour) | 4,8★ (3.728) | 75 € |
+| [Buggy fuoristrada nei barrancos del sud \*](/en/cities/gran-canaria/activities/gran-canaria-off-road-buggy-tour) | 4,8★ (3.728) | 75 € |
 | [Catamarano per vedere delfini e balene con snorkeling](/en/cities/gran-canaria/activities/gran-canaria-dolphin-catamaran-snorkeling) | 4,4★ (6.154) | 38 € |
-| [Tramonto sulle cime e osservazione delle stelle](/en/cities/gran-canaria/activities/gran-canaria-sunset-stargazing-tour) | 4,8★ (302) | 45 € |
-| [Tour di 1 giorno da Las Palmas: Guayadeque, Maspalomas e Mogán](/en/cities/gran-canaria/activities/gran-canaria-day-tour-from-las-palmas) | 4,6★ (716) | 48 € |
+| [Tramonto sulle cime e osservazione delle stelle](/en/cities/gran-canaria/activities/gran-canaria-sunset-stargazing-tour) (solo in inglese) | 4,8★ (302) | 45 € |
+| [Tour di 1 giorno da Las Palmas: Guayadeque, Maspalomas e Mogán](/en/cities/gran-canaria/activities/gran-canaria-day-tour-from-las-palmas) (solo in spagnolo e inglese) | 4,6★ (716) | 48 € |
 | [Passeggiata in cammello sulle Dune di Maspalomas](/en/cities/gran-canaria/activities/maspalomas-dunes-camel-ride) | 4,5★ (5.263) | 18 € |
 | [Jeep safari tra valli, dighe e paesi del sud](/it/cities/gran-canaria/activities/jeep-safari-sud-gran-canaria) | 4,5★ (1.443) | 69 € |
+
+\* Queste attività si svolgono solo in spagnolo, inglese, tedesco e francese.
 
 ## Quanti giorni
 
@@ -90,7 +92,7 @@ Un altro mondo. Il **Roque Nublo**, monolito di 80 metri a più di 1.800 m, si r
 
 **Maspalomas, Playa del Inglés e Meloneras** per sole e spiaggia; **Puerto de Mogán** per la calma con fascino; **Las Palmas** per la città, la gastronomia e il nord; case rurali a Tejeda o Artenara per dormire sotto le stelle.
 
-**Papas arrugadas con mojo**, **formaggio de flor de Guía**, **sancocho**, **gofio**, **bienmesabe** di Tejeda, **rum di Arucas** (si può [visitare la distilleria Arehucas](/en/cities/gran-canaria/activities/arehucas-rum-distillery-tour-tasting)) e i vini del Monte Lentiscal.
+**Papas arrugadas con mojo**, **formaggio de flor de Guía**, **sancocho**, **gofio**, **bienmesabe** di Tejeda, **rum di Arucas** (si può [visitare la distilleria Arehucas](/en/cities/gran-canaria/activities/arehucas-rum-distillery-tour-tasting) (solo in spagnolo, inglese e tedesco)) e i vini del Monte Lentiscal.
 
 ## Errori tipici
 

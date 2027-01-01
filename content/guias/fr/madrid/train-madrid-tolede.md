@@ -111,11 +111,11 @@ Environ 70 km par l'**A-42**, sans péage, soit une heure hors bouchons à la so
 
 ## L'excursion organisée
 
-Si vous ne voulez pas gérer les horaires, une excursion règle transport, guide et billets. L'[excursion d'une journée à Tolède avec entrée à la cathédrale](/en/cities/madrid/activities/toledo-full-day-from-madrid) (dès 79 €, 8 heures) est la plus directe. Pour ajouter autre chose, il y a [Tolède et les moulins de Don Quichotte](/fr/cities/madrid/activities/excursion-tolede-moulins-don-quichotte-depuis-madrid) (dès 125 €) ou [Ségovie et Tolède en une journée](/en/cities/madrid/activities/toledo-and-segovia-with-alcazar-from-madrid) (dès 41 €, 12 heures, beaucoup d'autocar). En couple avec une voiture, ce n'est pas rentable ; sans voiture et avec peu de temps, si.
+Si vous ne voulez pas gérer les horaires, une excursion règle transport, guide et billets. L'[excursion d'une journée à Tolède avec entrée à la cathédrale](/en/cities/madrid/activities/toledo-full-day-from-madrid) (dès 79 €, 8 heures) est la plus directe. Pour ajouter autre chose, il y a [Tolède et les moulins de Don Quichotte](/fr/cities/madrid/activities/excursion-tolede-moulins-don-quichotte-depuis-madrid) (dès 125 €) ou [Ségovie et Tolède en une journée](/en/cities/madrid/activities/toledo-and-segovia-with-alcazar-from-madrid) (uniquement en espagnol et anglais) (dès 41 €, 12 heures, beaucoup d'autocar). En couple avec une voiture, ce n'est pas rentable ; sans voiture et avec peu de temps, si.
 
 [actividad: excursion-toledo-dia-completo]
 
-Si vous y allez seul en train, le [bracelet touristique 7 monuments](/en/cities/madrid/activities/toledo-tourist-bracelet-7-monuments) (14 €) et la [visite guidée de la cathédrale](/en/cities/madrid/activities/toledo-cathedral-guided-tour) (dès 25 €) structurent la journée sans dépendre d'un groupe.
+Si vous y allez seul en train, le [bracelet touristique 7 monuments](/en/cities/madrid/activities/toledo-tourist-bracelet-7-monuments) (14 €) et la [visite guidée de la cathédrale](/en/cities/madrid/activities/toledo-cathedral-guided-tour) (uniquement en espagnol et anglais) (dès 25 €) structurent la journée sans dépendre d'un groupe.
 
 [actividad: toledo-pulsera-turistica-7-monumentos]
 

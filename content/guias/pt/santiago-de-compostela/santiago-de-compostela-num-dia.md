@@ -47,13 +47,15 @@ actividades:
 
 | Atividade | Avaliação | Desde |
 | --- | --- | --- |
-| [Visita à Catedral, museu e centro histórico](/en/cities/santiago-de-compostela/activities/santiago-cathedral-museum-old-town-tour) | 4,8★ (439) | 24 € |
-| [Visita a pé ao centro histórico com guia oficial](/en/cities/santiago-de-compostela/activities/santiago-old-town-walking-tour) | 4,8★ (356) | 10 € |
-| [Visita à catedral e ao museu sem filas](/en/cities/santiago-de-compostela/activities/santiago-cathedral-museum-guided-tour) | 4,7★ (2454) | 25 € |
-| [Tour de tapas com bebidas e música ao vivo](/en/cities/santiago-de-compostela/activities/santiago-tapas-tour-live-music) | 4,7★ (231) | 45 € |
-| [Finisterra, Muxía e Costa da Morte](/en/cities/santiago-de-compostela/activities/finisterre-muxia-costa-da-morte-day-trip) | 4,7★ (2372) | 52 € |
-| [Rías Baixas com passeio de barco e adega](/en/cities/santiago-de-compostela/activities/rias-baixas-boat-winery-day-trip) | 4,7★ (486) | 47 € |
-| [Praia das Catedrais, Lugo e Ribadeo](/en/cities/santiago-de-compostela/activities/las-catedrales-beach-lugo-ribadeo-day-trip) | 4,5★ (225) | 65 € |
+| [Visita à Catedral, museu e centro histórico \*](/en/cities/santiago-de-compostela/activities/santiago-cathedral-museum-old-town-tour) | 4,8★ (439) | 24 € |
+| [Visita a pé ao centro histórico com guia oficial \*](/en/cities/santiago-de-compostela/activities/santiago-old-town-walking-tour) | 4,8★ (356) | 10 € |
+| [Visita guiada à catedral e ao museu sem filas](/en/cities/santiago-de-compostela/activities/santiago-cathedral-museum-skip-line-tour) | 4,7★ (569) | 23 € |
+| [Tour de tapas com bebidas e música ao vivo](/en/cities/santiago-de-compostela/activities/santiago-tapas-tour-live-music) (só em espanhol, inglês e francês) | 4,7★ (231) | 45 € |
+| [Finisterra, Muxía e Costa da Morte \*](/en/cities/santiago-de-compostela/activities/finisterre-muxia-costa-da-morte-day-trip) | 4,7★ (2372) | 52 € |
+| [Rías Baixas com passeio de barco e adega \*](/en/cities/santiago-de-compostela/activities/rias-baixas-boat-winery-day-trip) | 4,7★ (486) | 47 € |
+| [Praia das Catedrais, Lugo e Ribadeo \*](/en/cities/santiago-de-compostela/activities/las-catedrales-beach-lugo-ribadeo-day-trip) | 4,5★ (225) | 65 € |
+
+\* Estas atividades fazem-se só em espanhol e inglês.
 
 A chave de Santiago não é só monumental, é de ambiente: a chuva na pedra, as gaitas de foles nas praças, os peregrinos que chegam emocionados ao Obradoiro e um centro histórico universitário com uma vida que não se vê numa visita relâmpago. Este roteiro organiza o dia para que não perca nem a catedral nem a alma da cidade.
 

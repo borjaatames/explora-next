@@ -61,8 +61,8 @@ Il Palazzo Reale di Madrid vende biglietti con orario sul sito ufficiale di Patr
 | Se cerchi… | Opzione | Da |
 | --- | --- | --- |
 | Con guida in italiano | [Madrid: Palazzo Reale con guida esperta e ingresso salta fila](/it/cities/madrid/activities/palazzo-reale-madrid-tour-guidato-salta-fila), 4,7★ (9.610) | 37 € |
-| Gruppo con guida esperta | [Tour premium con biglietti salta coda](/en/cities/madrid/activities/royal-palace-premium-tour-skip-line), 5★ (59) | 45 € |
-| Palazzo e centro storico | [Palazzo Reale e Cattedrale dell'Almudena](/en/cities/madrid/activities/royal-palace-almudena-cathedral-tour), 4,5★ (9) | 54 € |
+| Gruppo con guida esperta | [Tour premium con biglietti salta coda](/en/cities/madrid/activities/royal-palace-premium-tour-skip-line) (solo in spagnolo e inglese), 5★ (59) | 45 € |
+| Palazzo e centro storico | [Palazzo Reale e Cattedrale dell'Almudena](/en/cities/madrid/activities/royal-palace-almudena-cathedral-tour) (solo in spagnolo e inglese), 4,5★ (9) | 54 € |
 | Solo per voi | [Visita privata con guida ufficiale](/it/cities/madrid/activities/palazzo-reale-madrid-tour-privato-guida-ufficiale) | 140,63 € |
 
 ## 1. Ricontrolla il sito ufficiale

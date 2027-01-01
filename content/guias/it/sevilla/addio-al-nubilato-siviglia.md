@@ -54,15 +54,17 @@ Siviglia accoglie molti addii al nubilato e al celibato e il Comune lo sa: dal 2
 
 | Attività | Durata | Prezzo | Per quale gruppo |
 | --- | --- | --- | --- |
-| [Flamenco e tapas a Triana, privato](/en/cities/sevilla/activities/flamenco-tapas-triana-private-tour-seville) | 4 h | 310 € per 2, 540 € per 4, 720 € per 6 | Il programma completo dal pomeriggio alla sera |
-| [Tuk tuk elettrico privato (1 h)](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville) | 1 h | 89 € per 2, 99 € fino a 4 | Per iniziare il pomeriggio con le foto |
-| [Tuk tuk elettrico privato (2 h)](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville-2-hours) | 2 h | 155 € per 2, 165 € fino a 4 | Per chi vuole vedere più città |
+| [Flamenco e tapas a Triana, privato \*](/en/cities/sevilla/activities/flamenco-tapas-triana-private-tour-seville) | 4 h | 310 € per 2, 540 € per 4, 720 € per 6 | Il programma completo dal pomeriggio alla sera |
+| [Tuk tuk elettrico privato (1 h) \*](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville) | 1 h | 89 € per 2, 99 € fino a 4 | Per iniziare il pomeriggio con le foto |
+| [Tuk tuk elettrico privato (2 h) \*](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville-2-hours) | 2 h | 155 € per 2, 165 € fino a 4 | Per chi vuole vedere più città |
 | [Tapas a Triana, privato](/en/cities/sevilla/activities/triana-tapas-private-tour-traditional-taverns) | 3 h | 211 € a persona (da 2 a 6) | Pranzo o cena a base di tapas senza sconosciuti |
 | [Kayak sul Guadalquivir](/it/cities/sevilla/activities/siviglia-kayak-sul-guadalquivir) | 2 h | 17 € a persona | Gruppi attivi che sanno nuotare |
 | [Crociera sul Guadalquivir con bevanda](/it/cities/sevilla/activities/siviglia-crociera-guidata-guadalquivir-con-bevanda) | 1-1,5 h | 25 € a persona | Proposta tranquilla ed economica |
 | [Flamenco al Teatro Flamenco Triana](/it/cities/sevilla/activities/siviglia-spettacolo-flamenco-teatro-triana) | 1 h | 25 € a persona | Spettacolo a Triana |
 | [Flamenco alla Casa de la Memoria](/it/cities/sevilla/activities/siviglia-casa-de-la-memoria-spettacolo-flamenco-intimo) | 1 h | 24 € a persona | Spettacolo intimo in centro |
 | [Atelier di abiti da flamenca, visita privata](/en/cities/sevilla/activities/seville-haute-couture-flamenco-dress-atelier-private-visit) | 2 h | 214 € a persona (da 2 a 6) | Addio al nubilato tranquillo |
+
+\* Queste attività si svolgono solo in spagnolo e inglese.
 
 Prezzi di ogni scheda al 1° novembre 2026; possono variare in base alla data.
 

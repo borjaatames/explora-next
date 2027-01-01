@@ -49,12 +49,14 @@ imagen_alt: "Vista de Málaga a partir da Alcazaba"
 
 | Atividade | Avaliação | Desde |
 | --- | --- | --- |
-| [Alcazaba e Teatro Romano com guia](/en/cities/malaga/activities/alcazaba-roman-theatre-malaga-guided-tour) | 4,7★ (7.412) | 13 € |
+| [Alcazaba e Teatro Romano com guia](/en/cities/malaga/activities/alcazaba-roman-theatre-malaga-guided-tour) (só em espanhol, inglês e italiano) | 4,7★ (7.412) | 13 € |
 | [Museu Picasso, bilhete com audioguia](/pt/cities/malaga/activities/museu-picasso-malaga-bilhete-audioguia) | 4,5★ (14.246) | 13 € |
-| [Catedral, Alcazaba e Teatro com bilhetes](/en/cities/malaga/activities/malaga-essentials-cathedral-alcazaba-theatre) | 4,6★ (1.134) | 32,76 € |
+| [Catedral, Alcazaba e Teatro com bilhetes \*](/en/cities/malaga/activities/malaga-essentials-cathedral-alcazaba-theatre) | 4,6★ (1.134) | 32,76 € |
 | [Catamarã pela baía ao pôr do sol](/pt/cities/malaga/activities/malaga-passeio-catamara-baia-por-do-sol) | 4,4★ (10.537) | 13 € |
 | [Banhos árabes Hammam Al Ándalus](/en/cities/malaga/activities/hammam-al-andalus-malaga-ticket) | 4,7★ (2.909) | 60 € |
-| [Caminito del Rey guiado a partir de Málaga](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga) | 4,9★ (19.083) | 54 € |
+| [Caminito del Rey guiado a partir de Málaga \*](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga) | 4,9★ (19.083) | 54 € |
+
+\* Estas atividades fazem-se só em espanhol e inglês.
 
 ## Quando ir e como chegar
 

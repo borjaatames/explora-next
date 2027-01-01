@@ -54,12 +54,14 @@ imagen_alt: "Praça de Santa Ana em Vegueta, Las Palmas de Gran Canaria"
 
 | Atividade | Avaliação | Desde |
 | --- | --- | --- |
-| [Buggy todo-o-terreno pelos barrancos do sul](/en/cities/gran-canaria/activities/gran-canaria-off-road-buggy-tour) | 4,8★ (3.728) | 75 € |
+| [Buggy todo-o-terreno pelos barrancos do sul \*](/en/cities/gran-canaria/activities/gran-canaria-off-road-buggy-tour) | 4,8★ (3.728) | 75 € |
 | [Catamarã para ver golfinhos e baleias com snorkel](/pt/cities/gran-canaria/activities/gran-canaria-catamara-golfinhos-baleias-snorkel) | 4,4★ (6.154) | 38 € |
-| [Pôr do sol nas cumeadas e observação de estrelas](/en/cities/gran-canaria/activities/gran-canaria-sunset-stargazing-tour) | 4,8★ (302) | 45 € |
-| [Tour de 1 dia a partir de Las Palmas: Guayadeque, Maspalomas e Mogán](/en/cities/gran-canaria/activities/gran-canaria-day-tour-from-las-palmas) | 4,6★ (716) | 48 € |
+| [Pôr do sol nas cumeadas e observação de estrelas](/en/cities/gran-canaria/activities/gran-canaria-sunset-stargazing-tour) (só em inglês) | 4,8★ (302) | 45 € |
+| [Tour de 1 dia a partir de Las Palmas: Guayadeque, Maspalomas e Mogán](/en/cities/gran-canaria/activities/gran-canaria-day-tour-from-las-palmas) (só em espanhol e inglês) | 4,6★ (716) | 48 € |
 | [Passeio de camelo pelas Dunas de Maspalomas](/en/cities/gran-canaria/activities/maspalomas-dunes-camel-ride) | 4,5★ (5.263) | 18 € |
-| [Jeep safari por vales, barragens e vilas do sul](/en/cities/gran-canaria/activities/southern-gran-canaria-jeep-safari) | 4,5★ (1.443) | 69 € |
+| [Jeep safari por vales, barragens e vilas do sul](/en/cities/gran-canaria/activities/southern-gran-canaria-jeep-safari) (só em espanhol, inglês, alemão e italiano) | 4,5★ (1.443) | 69 € |
+
+\* Estas atividades fazem-se só em espanhol, inglês, alemão e francês.
 
 ## Quantos dias
 
@@ -90,7 +92,7 @@ Outro mundo. O **Roque Nublo**, monólito de 80 metros a mais de 1.800 m, alcan�
 
 **Maspalomas, Playa del Inglés e Meloneras** para sol e praia; **Puerto de Mogán** para calma com encanto; **Las Palmas** para cidade, gastronomia e o norte; casas rurais em Tejeda ou Artenara para dormir sob as estrelas.
 
-**Papas arrugadas com mojo**, **queijo de flor de Guía**, **sancocho**, **gofio**, **bienmesabe** de Tejeda, **rum de Arucas** (pode [visitar a destilaria Arehucas](/en/cities/gran-canaria/activities/arehucas-rum-distillery-tour-tasting)) e vinhos do Monte Lentiscal.
+**Papas arrugadas com mojo**, **queijo de flor de Guía**, **sancocho**, **gofio**, **bienmesabe** de Tejeda, **rum de Arucas** (pode [visitar a destilaria Arehucas](/en/cities/gran-canaria/activities/arehucas-rum-distillery-tour-tasting) (só em espanhol, inglês e alemão)) e vinhos do Monte Lentiscal.
 
 ## Erros típicos
 

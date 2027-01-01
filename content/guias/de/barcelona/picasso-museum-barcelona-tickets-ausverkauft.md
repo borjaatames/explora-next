@@ -55,8 +55,8 @@ Das Museu Picasso belegt fünf mittelalterliche Paläste in der Carrer de Montca
 
 | Wenn du … suchst | Option | Ab |
 | --- | --- | --- |
-| Die meisten Bewertungen | [Picasso-Museum: Führung ohne Anstehen](/en/cities/barcelona/activities/picasso-museum-skip-the-line-guided-tour), 4,5★ (3.552) | 37 € |
-| Die beste Bewertung | [Picasso-Museum: Führung ohne Anstehen mit Tours For Today](/en/cities/barcelona/activities/picasso-museum-tours-for-today-skip-the-line-guided-tour), 4,6★ (158) | 39 € |
+| Die meisten Bewertungen | [Picasso-Museum: Führung ohne Anstehen](/en/cities/barcelona/activities/picasso-museum-skip-the-line-guided-tour) (nur auf Spanisch und Englisch), 4,5★ (3.552) | 37 € |
+| Die beste Bewertung | [Picasso-Museum: Führung ohne Anstehen mit Tours For Today](/en/cities/barcelona/activities/picasso-museum-tours-for-today-skip-the-line-guided-tour) (nur auf Spanisch und Englisch), 4,6★ (158) | 39 € |
 
 ## 1. Schau noch einmal auf die offizielle Website
 

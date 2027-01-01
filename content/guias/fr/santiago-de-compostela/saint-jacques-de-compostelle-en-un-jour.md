@@ -47,13 +47,15 @@ actividades:
 
 | Activité | Note | À partir de |
 | --- | --- | --- |
-| [Visite de la cathédrale, du musée et de la vieille ville](/en/cities/santiago-de-compostela/activities/santiago-cathedral-museum-old-town-tour) | 4,8★ (439) | 24 € |
-| [Visite à pied de la vieille ville avec un guide officiel](/en/cities/santiago-de-compostela/activities/santiago-old-town-walking-tour) | 4,8★ (356) | 10 € |
-| [Visite de la cathédrale et du musée sans file d'attente](/en/cities/santiago-de-compostela/activities/santiago-cathedral-museum-guided-tour) | 4,7★ (2 454) | 25 € |
+| [Visite de la cathédrale, du musée et de la vieille ville \*](/en/cities/santiago-de-compostela/activities/santiago-cathedral-museum-old-town-tour) | 4,8★ (439) | 24 € |
+| [Visite à pied de la vieille ville avec un guide officiel \*](/en/cities/santiago-de-compostela/activities/santiago-old-town-walking-tour) | 4,8★ (356) | 10 € |
+| [Visite guidée coupe-file de la cathédrale et du musée](/en/cities/santiago-de-compostela/activities/santiago-cathedral-museum-skip-line-tour) | 4,7★ (569) | 23 € |
 | [Tournée des tapas avec boissons et musique live](/fr/cities/santiago-de-compostela/activities/santiago-tour-tapas-musique-live) | 4,7★ (231) | 45 € |
-| [Finisterre, Muxía et la Costa da Morte](/en/cities/santiago-de-compostela/activities/finisterre-muxia-costa-da-morte-day-trip) | 4,7★ (2 372) | 52 € |
-| [Rías Baixas avec balade en bateau et bodega](/en/cities/santiago-de-compostela/activities/rias-baixas-boat-winery-day-trip) | 4,7★ (486) | 47 € |
-| [Plage des Cathédrales, Lugo et Ribadeo](/en/cities/santiago-de-compostela/activities/las-catedrales-beach-lugo-ribadeo-day-trip) | 4,5★ (225) | 65 € |
+| [Finisterre, Muxía et la Costa da Morte \*](/en/cities/santiago-de-compostela/activities/finisterre-muxia-costa-da-morte-day-trip) | 4,7★ (2 372) | 52 € |
+| [Rías Baixas avec balade en bateau et bodega \*](/en/cities/santiago-de-compostela/activities/rias-baixas-boat-winery-day-trip) | 4,7★ (486) | 47 € |
+| [Plage des Cathédrales, Lugo et Ribadeo \*](/en/cities/santiago-de-compostela/activities/las-catedrales-beach-lugo-ribadeo-day-trip) | 4,5★ (225) | 65 € |
+
+\* Ces activités sont proposées uniquement en espagnol et anglais.
 
 ## Quand y aller et comment s'y rendre
 

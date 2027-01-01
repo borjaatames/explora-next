@@ -60,10 +60,12 @@ O Palácio Real de Madrid vende bilhetes com hora no site oficial do Patrimonio 
 
 | Se procura… | Opção | Desde |
 | --- | --- | --- |
-| A mais escolhida | [Visita guiada sem filas com Armaria Real](/en/cities/madrid/activities/royal-palace-skip-line-guided-tour-golden), 4,8★ (4.060) | 36 € |
-| Grupo com guia especialista | [Tour premium com bilhetes sem filas](/en/cities/madrid/activities/royal-palace-premium-tour-skip-line), 5★ (59) | 45 € |
-| Palácio e centro histórico | [Palácio Real e Catedral da Almudena](/en/cities/madrid/activities/royal-palace-almudena-cathedral-tour), 4,5★ (9) | 54 € |
-| Só para vocês | [Visita privada com guia oficial](/en/cities/madrid/activities/royal-palace-madrid-private-tour) | 140,63 € |
+| A mais escolhida | [Visita guiada sem filas com Armaria Real \*](/en/cities/madrid/activities/royal-palace-skip-line-guided-tour-golden), 4,8★ (4.060) | 36 € |
+| Grupo com guia especialista | [Tour premium com bilhetes sem filas \*](/en/cities/madrid/activities/royal-palace-premium-tour-skip-line), 5★ (59) | 45 € |
+| Palácio e centro histórico | [Palácio Real e Catedral da Almudena \*](/en/cities/madrid/activities/royal-palace-almudena-cathedral-tour), 4,5★ (9) | 54 € |
+| Só para vocês | [Visita privada com guia oficial](/en/cities/madrid/activities/royal-palace-madrid-private-tour) (só em espanhol, inglês e italiano) | 140,63 € |
+
+\* Estas atividades fazem-se só em espanhol e inglês.
 
 ## 1. Volte a ver o site oficial
 

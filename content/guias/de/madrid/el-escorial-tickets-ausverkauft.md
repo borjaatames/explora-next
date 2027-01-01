@@ -60,9 +60,9 @@ Das Kloster El Escorial verkauft seine Tickets auf der offiziellen Website von P
 
 | Wenn du … suchst | Option | Ab |
 | --- | --- | --- |
-| Ab Madrid, alles organisiert | [El Escorial und Valle de Cuelgamuros mit Guide](/en/cities/madrid/activities/el-escorial-valley-of-cuelgamuros-group-tour), 4,7★ (1.769) | 62 € |
+| Ab Madrid, alles organisiert | [El Escorial und Valle de Cuelgamuros mit Guide](/en/cities/madrid/activities/el-escorial-valley-of-cuelgamuros-group-tour) (nur auf Spanisch und Englisch), 4,7★ (1.769) | 62 € |
 | Nur das Ticket, auf eigene Faust | [Ticket für das Königliche Kloster](/de/cities/madrid/activities/el-escorial-kloster-ticket), 4,5★ (312) | 18 € |
-| Nur für euch, mit Abholung | [Private Tour mit offiziellem Guide ab Madrid](/en/cities/madrid/activities/el-escorial-royal-monastery-private-day-tour) | 820 € pro Gruppe |
+| Nur für euch, mit Abholung | [Private Tour mit offiziellem Guide ab Madrid](/en/cities/madrid/activities/el-escorial-royal-monastery-private-day-tour) (nur auf Spanisch und Englisch) | 820 € pro Gruppe |
 
 ## 1. Schau noch einmal auf die offizielle Website
 

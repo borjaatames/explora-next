@@ -60,9 +60,9 @@ Le monastère de l'Escurial (El Escorial) vend ses billets sur le site officiel 
 
 | Si vous cherchez… | Option | À partir de |
 | --- | --- | --- |
-| Partir de Madrid avec tout réglé | [L'Escurial et la vallée de Cuelgamuros avec guide](/en/cities/madrid/activities/el-escorial-valley-of-cuelgamuros-group-tour), 4,7★ (1 769) | 62 € |
+| Partir de Madrid avec tout réglé | [L'Escurial et la vallée de Cuelgamuros avec guide](/en/cities/madrid/activities/el-escorial-valley-of-cuelgamuros-group-tour) (uniquement en espagnol et anglais), 4,7★ (1 769) | 62 € |
 | Le billet seul, par vos propres moyens | [Billet pour le monastère royal](/fr/cities/madrid/activities/el-escorial-billet-monastere-royal), 4,5★ (312) | 18 € |
-| Rien que pour vous, avec prise en charge | [Visite privée avec guide officiel depuis Madrid](/en/cities/madrid/activities/el-escorial-royal-monastery-private-day-tour) | 820 € par groupe |
+| Rien que pour vous, avec prise en charge | [Visite privée avec guide officiel depuis Madrid](/en/cities/madrid/activities/el-escorial-royal-monastery-private-day-tour) (uniquement en espagnol et anglais) | 820 € par groupe |
 
 ## 1. Retournez sur le site officiel
 

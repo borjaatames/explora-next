@@ -114,9 +114,9 @@ Mehr zu Seilbahn und Genehmigungen in [Teide besteigen](/de/guides/tenerife/teid
 
 | Ausflug | Dauer | Ab |
 | --- | --- | --- |
-| [Geführte Wanderung im Lorbeerwald von Anaga](/en/cities/tenerife/activities/anaga-laurel-forest-guided-hike), 4,8★ (269) | 3-6 Std. je nach Variante | 24 € |
+| [Anaga-Gebirge: Rundwanderung durch den Lorbeerwald (max. 12)](/en/cities/tenerife/activities/anaga-mountains-circular-laurel-forest-hike-max-12), 4,8★ (158) | 2 Std. 30 Min. | 28 € |
 | [Casa del Vino in El Sauzal mit Weinprobe](/en/cities/tenerife/activities/tenerife-wine-house-tasting-el-sauzal), 4,6★ (477) | 2 Std. | 16 € |
-| [Bodegas Monje: Führung mit Wein- und Käseprobe](/en/cities/tenerife/activities/bodegas-monje-winery-tour-wine-cheese), 4,5★ (533) | 2 Std. | 35 € |
+| [Bodegas Monje: Führung mit Wein- und Käseprobe](/en/cities/tenerife/activities/bodegas-monje-winery-tour-wine-cheese) (nur auf Spanisch und Englisch), 4,5★ (533) | 2 Std. | 35 € |
 | [Loro Parque](/en/cities/tenerife/activities/loro-parque-tickets), 4,8★ (14.827) | Ganzer Tag | 44 € |
 | [Teide mit Seilbahn und Transfer](/en/cities/tenerife/activities/teide-cable-car-tour-transfer), 4,3★ (6.121) | 7 Std. | 92 € |
 

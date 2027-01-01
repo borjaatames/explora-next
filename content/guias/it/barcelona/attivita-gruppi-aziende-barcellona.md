@@ -59,10 +59,10 @@ A Barcellona, un gruppo di amici, una famiglia numerosa o un team di lavoro spen
 | [Tapas e vino, tour privato](/en/cities/barcelona/activities/private-tapas-and-wine-walking-tour) (solo in spagnolo e inglese) | 3 h | 594 € per 6 | Cena di team o tra amici |
 | [Montserrat e la cripta di Gaudí alla Colonia Güell: escursione privata con prelievo in hotel](/it/cities/barcelona/activities/montserrat-cripta-gaudi-colonia-guell-tour-privato) | 7 h | 286 € per 6 | Escursione privata in auto con guida e prelievo davanti al tuo hotel |
 | [Degustazione di vini su una terrazza di Barcellona: 6 vini spagnoli](/it/cities/barcelona/activities/barcellona-degustazione-vini-in-terrazza) | 2 h | 60 € a persona | Sei vini spagnoli: spumante, bianchi, rosato e rossi |
-| [Il meglio di Barcellona, giornata intera privata](/en/cities/barcelona/activities/best-of-barcelona-private-tour-sagrada-familia) | Circa 7 h | 1.014 € per 6 (massimo 6) | Una giornata con tutto organizzato |
+| [Il meglio di Barcellona, giornata intera privata](/en/cities/barcelona/activities/best-of-barcelona-private-tour-sagrada-familia) (solo in spagnolo e inglese) | Circa 7 h | 1.014 € per 6 (massimo 6) | Una giornata con tutto organizzato |
 | [Tapas, vino e flamenco, tour privato](/it/cities/barcelona/activities/barcellona-tour-privato-tapas-vino-flamenco) | 3 h | Circa 88 € a persona da 4 | Serata completa con spettacolo |
 | [Montserrat e cantine di cava Codorníu, privato](/it/cities/barcelona/activities/montserrat-cantine-codorniu-tour-privato-da-barcellona) | 8 h | Circa 206 € a persona in gruppo da 4 | Giornata di cava e montagna |
-| [Lezione di salsa con sangria in terrazza](/en/cities/barcelona/activities/barcelona-salsa-class-and-sangria-rooftop) | 2 h | 48,60 € a persona | Team building attivo (gruppo condiviso) |
+| [Lezione di salsa con sangria in terrazza](/en/cities/barcelona/activities/barcelona-salsa-class-and-sangria-rooftop) (solo in spagnolo e inglese) | 2 h | 48,60 € a persona | Team building attivo (gruppo condiviso) |
 
 Prezzi «da» di ogni scheda al 1° novembre 2026; possono variare in base alla data.
 

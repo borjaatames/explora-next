@@ -57,7 +57,7 @@ faq:
 
 | Se cerchi… | Opzione | Da |
 | --- | --- | --- |
-| La città con una guida locale | [Huelva: 2-hour private walking tour with a local guide](/en/cities/huelva/activities/hola-huelva-private-walking-tour-local-guide) | 149 € |
+| La città con una guida locale | [Huelva: tour privato a piedi di 2 ore con guida locale](/en/cities/huelva/activities/hola-huelva-private-walking-tour-local-guide) (solo in spagnolo e inglese) | 149 € |
 | Al Molo delle Caravelle in barca | [Huelva: gita in barca al Muelle de las Carabelas](/it/cities/huelva/activities/huelva-barca-muelle-de-las-carabelas) | 45 € |
 | La ría e le paludi dell'Odiel | [Huelva: barca privata sulla ría e nelle paludi dell'Odiel](/it/cities/huelva/activities/huelva-barca-privata-ria-paludi-odiel) | 480 € |
 | Doñana in 4x4 da El Rocío | [Da El Rocío: tour in 4x4 nel Parco Nazionale di Doñana](/it/cities/huelva/activities/el-rocio-tour-4x4-parco-nazionale-donana), 4,3★ (209) | 35 € |

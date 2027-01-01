@@ -56,9 +56,9 @@ Während halb Europa friert, isst man auf den Kanaren auf der Terrasse. Januar u
 | Plan | Dauer | Preis ab |
 | --- | --- | --- |
 | [Teneriffa: Wale und Delfine auf der Öko-Yacht](/en/cities/tenerife/activities/eco-yacht-whale-dolphin-watching-tenerife), 4,70★ (19.490) | 1 h 30 min | 30 € |
-| [Teneriffa: Sonnenuntergang und Sterne am Teide](/en/cities/tenerife/activities/teide-sunset-stargazing-tour), 4,70★ (3.691) | 3-5 h | 35 € |
+| [Teide: Sonnenuntergang und Sternbeobachtung mit Teleskopen, Abholung und Abendessen](/en/cities/tenerife/activities/teide-sunset-stargazing-dinner-pickup) | 6,5 Stunden mit Abholung | 40 € |
 | [Gran Canaria: Inselrundfahrt an einem Tag](/en/cities/gran-canaria/activities/gran-canaria-day-tour-from-the-south), 4,20★ (2.173) | 8 h | 44 € |
-| [Lanzarote: Timanfaya-Halbtagestour](/en/cities/lanzarote/activities/timanfaya-national-park-half-day-tour), 4,30★ (2.901) | 4-6 h | 59 € |
+| [Halbtagestour nach Timanfaya, La Geria und El Golfo](/en/cities/lanzarote/activities/timanfaya-la-geria-half-day-tour), 4,5★ (793) | 5 Stunden 30 Minuten | 63 € |
 | [Fuerteventura: Fähre zur Insel Lobos](/en/cities/fuerteventura/activities/fuerteventura-return-ferry-to-lobos-island-from-corralejo), 4,70★ (3.698) | 4 h | 17 € |
 
 ## Wie ist das Wetter?

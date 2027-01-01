@@ -54,14 +54,16 @@ Uma boa despedida de solteira ou solteiro em Madrid tem três partes: algo diver
 
 | Atividade | Duração | Preço | Ideal para |
 | --- | --- | --- | --- |
-| [Tuk-tuk de festa privado com música](/en/cities/madrid/activities/madrid-private-party-tuk-tuk-tour-music) | 1h30 | 150 € por tuk-tuk | Arrancar a tarde só com o vosso grupo |
-| [Workshop de paella e sangria](/en/cities/madrid/activities/madrid-paella-sangria-workshop-city-center) | 3 h | 59 € por pessoa | Qualquer grupo, incluindo grupos mistos ou com família |
+| [Tuk-tuk de festa privado com música \*](/en/cities/madrid/activities/madrid-private-party-tuk-tuk-tour-music) | 1h30 | 150 € por tuk-tuk | Arrancar a tarde só com o vosso grupo |
+| [Workshop de paella e sangria \*](/en/cities/madrid/activities/madrid-paella-sangria-workshop-city-center) | 3 h | 59 € por pessoa | Qualquer grupo, incluindo grupos mistos ou com família |
 | [Pub crawl: 3 bares e uma discoteca](/pt/cities/madrid/activities/madrid-pub-crawl-bares-discoteca-shots) | 5 h | 17 € por pessoa | Maiores de 18 que querem uma grande noite |
 | [Flamenco no Torres Bermejas](/en/cities/madrid/activities/flamenco-torres-bermejas-dining-options) | 1 h | Desde 31 € por pessoa | Jantar e espetáculo junto à Gran Vía |
 | [Flamenco no Las Carboneras](/en/cities/madrid/activities/flamenco-tablao-las-carboneras) | 1 h | 45 € por pessoa, bebida incluída | Grupos que preferem um espaço pequeno e intimista |
 | [Cerveja artesanal e tapas em Malasaña](/en/cities/madrid/activities/craft-beer-tapas-tour-malasana-madrid) | 3 h | 85,50 € por pessoa | Amantes de cerveja; em inglês, até 15 por reserva |
 | [Tour de tapas, tabernas e história](/en/cities/madrid/activities/madrid-tapas-taverns-history-tour) | 3 h 30 min | desde 63 € por pessoa | Jantar de tapas guiado pelos bares históricos do centro; em inglês ou espanhol |
-| [Adega familiar com sommelier](/en/cities/madrid/activities/madrid-family-winery-half-day-sommelier-tasting) | 4h30 | 110 € por pessoa | Um plano diurno descontraído; máximo 8 |
+| [Adega familiar com sommelier \*](/en/cities/madrid/activities/madrid-family-winery-half-day-sommelier-tasting) | 4h30 | 110 € por pessoa | Um plano diurno descontraído; máximo 8 |
+
+\* Estas atividades fazem-se só em espanhol e inglês.
 
 Preços «desde» na página de cada atividade a 1 de novembro de 2026; podem variar consoante a data e a opção.
 

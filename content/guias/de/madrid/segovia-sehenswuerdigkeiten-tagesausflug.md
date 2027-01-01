@@ -115,7 +115,7 @@ Achtung beim Bahnhof: Die Avant-Züge nach Segovia fahren ab **Chamartín**, nic
 
 ## Touren und Extras
 
-Wenn du es lieber organisiert hast: Der [Tagesausflug Ávila und Segovia mit Tickets](/en/cities/madrid/activities/avila-segovia-day-trip-with-tickets) (ab 79 €) enthält Kathedrale und Alcázar; die [günstige Variante](/en/cities/madrid/activities/avila-segovia-budget-day-trip) (ab 51 €) ist ohne Eintritte. Die [Tour Segovia und Toledo mit Alcázar](/en/cities/madrid/activities/toledo-and-segovia-with-alcazar-from-madrid) kostet ab 41 €, dauert aber 12 Stunden. Wenn du übernachtest: Die [Ballonfahrt über Segovia](/en/cities/madrid/activities/segovia-hot-air-balloon-ride) bei Sonnenaufgang gibt es ab 205 €. Ávila hat einen eigenen Ratgeber: [Ávila Sehenswürdigkeiten als Tagesausflug](/de/guides/madrid/avila-sehenswuerdigkeiten-tagesausflug).
+Wenn du es lieber organisiert hast: Der [Tagesausflug Ávila und Segovia mit Tickets](/en/cities/madrid/activities/avila-segovia-day-trip-with-tickets) (nur auf Spanisch und Englisch) (ab 79 €) enthält Kathedrale und Alcázar; die [günstige Variante](/en/cities/madrid/activities/avila-segovia-budget-day-trip) (nur auf Spanisch und Englisch) (ab 51 €) ist ohne Eintritte. Die [Tour Segovia und Toledo mit Alcázar](/en/cities/madrid/activities/toledo-and-segovia-with-alcazar-from-madrid) (nur auf Spanisch und Englisch) kostet ab 41 €, dauert aber 12 Stunden. Wenn du übernachtest: Die [Ballonfahrt über Segovia](/en/cities/madrid/activities/segovia-hot-air-balloon-ride) bei Sonnenaufgang gibt es ab 205 €. Ávila hat einen eigenen Ratgeber: [Ávila Sehenswürdigkeiten als Tagesausflug](/de/guides/madrid/avila-sehenswuerdigkeiten-tagesausflug).
 
 ## Segovia, Toledo oder Ávila?
 

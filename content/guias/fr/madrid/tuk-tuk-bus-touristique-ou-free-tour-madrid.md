@@ -74,7 +74,7 @@ opciones:
 | [Big Bus touristique](/en/cities/madrid/activities/madrid-big-bus-hop-on-hop-off-tour) | 24 h, 3 circuits | 29,70 € | 29,70 € | 29,70 € |
 | [Tuk-tuk privé, centre et Gran Vía](/fr/cities/madrid/activities/madrid-tuk-tuk-prive-centre-historique-gran-via) | 1 h 15 | 39,50 € (79 €) | 19,75 € (79 €) | 26,33 € (2 tuk-tuks, 158 €) |
 | [Tuk-tuk privé, circuit complet](/fr/cities/madrid/activities/madrid-complet-tuk-tuk-prive) | 2 h 15 | 64,50 € (129 €) | 32,25 € (129 €) | 43 € (258 €) |
-| [Visite privée à pied de la Gran Vía](/en/cities/madrid/activities/madrid-gran-via-private-walking-tour) | 2 h | 82 € (164 €) | 60 € (240 €) | 50 € (300 €) |
+| [Visite privée à pied de la Gran Vía](/en/cities/madrid/activities/madrid-gran-via-private-walking-tour) (uniquement en espagnol et anglais) | 2 h | 82 € (164 €) | 60 € (240 €) | 50 € (300 €) |
 
 Prix « à partir de » de nos fiches au 1er novembre 2026. Le bus propose des billets enfants de 5 à 15 ans et les moins de 4 ans voyagent gratuitement ; le prix enfant n'est pas indiqué sur la fiche. Le chiffre du free tour est le paiement moyen publié par Guruwalk, cité par El Salto en février 2025 : ce n'est pas un tarif fixe.
 

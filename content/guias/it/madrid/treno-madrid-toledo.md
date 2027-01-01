@@ -109,11 +109,11 @@ Sono circa 70 km lungo la **A-42**, senza pedaggio, più o meno un'ora se non c'
 
 ## Escursione organizzata
 
-Se non vuoi guardare orari, un'escursione risolve trasporto, guida e biglietti. La [gita di un giorno a Toledo con ingresso alla Cattedrale](/en/cities/madrid/activities/toledo-full-day-from-madrid) (da 79 €, 8 ore) è la più diretta. Se vuoi aggiungere qualcosa, c'è [Toledo e i mulini di Don Chisciotte](/it/cities/madrid/activities/toledo-mulini-don-chisciotte-da-madrid) (da 125 €) oppure [Segovia e Toledo in un giorno](/en/cities/madrid/activities/toledo-and-segovia-with-alcazar-from-madrid) (da 41 €, 12 ore, con molto pullman). In coppia e con l'auto non conviene; senza auto e con poco tempo, sì.
+Se non vuoi guardare orari, un'escursione risolve trasporto, guida e biglietti. La [gita di un giorno a Toledo con ingresso alla Cattedrale](/en/cities/madrid/activities/toledo-full-day-from-madrid) (da 79 €, 8 ore) è la più diretta. Se vuoi aggiungere qualcosa, c'è [Toledo e i mulini di Don Chisciotte](/it/cities/madrid/activities/toledo-mulini-don-chisciotte-da-madrid) (da 125 €) oppure [Segovia e Toledo in un giorno](/en/cities/madrid/activities/toledo-and-segovia-with-alcazar-from-madrid) (solo in spagnolo e inglese) (da 41 €, 12 ore, con molto pullman). In coppia e con l'auto non conviene; senza auto e con poco tempo, sì.
 
 [actividad: excursion-toledo-dia-completo]
 
-Se vai per conto tuo in treno, il [braccialetto turistico dei 7 monumenti](/en/cities/madrid/activities/toledo-tourist-bracelet-7-monuments) (14 €) e la [visita guidata alla Cattedrale](/en/cities/madrid/activities/toledo-cathedral-guided-tour) (da 25 €) ti organizzano la giornata senza dipendere da un gruppo.
+Se vai per conto tuo in treno, il [braccialetto turistico dei 7 monumenti](/en/cities/madrid/activities/toledo-tourist-bracelet-7-monuments) (14 €) e la [visita guidata alla Cattedrale](/en/cities/madrid/activities/toledo-cathedral-guided-tour) (solo in spagnolo e inglese) (da 25 €) ti organizzano la giornata senza dipendere da un gruppo.
 
 [actividad: toledo-pulsera-turistica-7-monumentos]
 

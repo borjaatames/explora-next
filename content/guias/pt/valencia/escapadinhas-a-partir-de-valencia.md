@@ -39,10 +39,12 @@ imagen_alt: "Guadalest e a sua albufeira"
 
 | Atividade | Avaliação | Desde |
 | --- | --- | --- |
-| [Guadalest, Altea e Fuentes del Algar](/en/cities/valencia/activities/guadalest-altea-algar-falls-day-trip) | 4,7★ (553) | 39 € |
-| [Excursão à Cala Granadella em Jávea](/en/cities/valencia/activities/cala-granadella-javea-day-trip) | — | 85 € |
-| [Excursão às Grutas de San José a partir de Valência](/en/cities/valencia/activities/san-jose-caves-day-trip) | 4,6★ (785) | 55 € |
-| [Excursão a Montanejos de autocarro](/en/cities/valencia/activities/montanejos-by-bus-day-trip) | — | 42 € |
+| [Guadalest, Altea e Fuentes del Algar \*](/en/cities/valencia/activities/guadalest-altea-algar-falls-day-trip) | 4,7★ (553) | 39 € |
+| [Excursão à Cala Granadella em Jávea](/en/cities/valencia/activities/cala-granadella-javea-day-trip) (só em espanhol) | — | 85 € |
+| [Excursão às Grutas de San José a partir de Valência \*](/en/cities/valencia/activities/san-jose-caves-day-trip) | 4,6★ (785) | 55 € |
+| [Excursão a Montanejos de autocarro](/en/cities/valencia/activities/montanejos-by-bus-day-trip) (só em espanhol) | — | 42 € |
+
+\* Estas atividades fazem-se só em espanhol e inglês.
 
 A mais próxima e imprescindível é a **Albufera**, a 20 minutos: para muitos, a melhor experiência da zona. As restantes escolhem-se consoante os gostos: história (Sagunto, Xàtiva), praia com castelo (Peñíscola) ou vinho (Requena).
 

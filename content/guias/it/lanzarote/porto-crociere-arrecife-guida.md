@@ -54,11 +54,13 @@ Lanzarote è un'isola piccola, e questo gioca a favore di chi arriva in crociera
 
 | Escursione | Durata | Prezzo da |
 | --- | --- | --- |
-| [Timanfaya, La Geria ed El Golfo in mezza giornata](/en/cities/lanzarote/activities/timanfaya-la-geria-half-day-tour), 4,5★ (793) | 5 h 30 min | 63 € |
-| [Parco Nazionale di Timanfaya in mezza giornata](/en/cities/lanzarote/activities/timanfaya-national-park-half-day-tour), 4,3★ (2.901) | 4-6 h | 59 € |
-| [Cueva de los Verdes e Jameos del Agua in mezza giornata](/en/cities/lanzarote/activities/cueva-de-los-verdes-jameos-del-agua-half-day-tour), 4,4★ (416) | 5 h | 63 € |
-| [Il nord di Lanzarote in piccolo gruppo](/en/cities/lanzarote/activities/northern-lanzarote-small-group-tour), 4,7★ (174) | 5 h | 75 € |
-| [Vigneto Finca Testeina con degustazione di vino e cioccolato](/en/cities/lanzarote/activities/finca-testeina-vineyard-wine-chocolate-tasting), 4,8★ (504) | 1 h 30 min | 24 € |
+| [Timanfaya, La Geria ed El Golfo in mezza giornata](/en/cities/lanzarote/activities/timanfaya-la-geria-half-day-tour) (solo in spagnolo, inglese, tedesco e francese), 4,5★ (793) | 5 h 30 min | 63 € |
+| [Parco Nazionale di Timanfaya in mezza giornata \*](/en/cities/lanzarote/activities/timanfaya-national-park-half-day-tour), 4,3★ (2.901) | 4-6 h | 59 € |
+| [Cueva de los Verdes e Jameos del Agua in mezza giornata](/en/cities/lanzarote/activities/cueva-de-los-verdes-jameos-del-agua-half-day-tour) (solo in spagnolo, inglese e tedesco), 4,4★ (416) | 5 h | 63 € |
+| [Il nord di Lanzarote in piccolo gruppo \*](/en/cities/lanzarote/activities/northern-lanzarote-small-group-tour), 4,7★ (174) | 5 h | 75 € |
+| [Vigneto Finca Testeina con degustazione di vino e cioccolato \*](/en/cities/lanzarote/activities/finca-testeina-vineyard-wine-chocolate-tasting), 4,8★ (504) | 1 h 30 min | 24 € |
+
+\* Queste attività si svolgono solo in spagnolo, inglese e francese.
 
 **Importante:** queste escursioni passano a prendere in hotel e alle fermate di Arrecife, Costa Teguise e Puerto del Carmen, non sotto la nave. Prima di prenotare, controlla la fermata di Arrecife più vicina al tuo molo e l'orario di rientro.
 

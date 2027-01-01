@@ -56,12 +56,14 @@ imagen_alt: "O Charco de los Clicos, a lagoa verde de El Golfo, junto à praia d
 
 | Atividade | Avaliação | Desde |
 | --- | --- | --- |
-| [Timanfaya, Jameos del Agua e Cueva de los Verdes com bilhetes](/en/cities/lanzarote/activities/timanfaya-jameos-cueva-de-los-verdes-tour) | 4,5★ (2.910) | 89 € |
-| [Tour de dia inteiro pelo melhor da ilha](/en/cities/lanzarote/activities/lanzarote-full-day-island-tour) | 4,7★ (3.379) | 51 € |
+| [Timanfaya, Jameos del Agua e Cueva de los Verdes com bilhetes \*](/en/cities/lanzarote/activities/timanfaya-jameos-cueva-de-los-verdes-tour) | 4,5★ (2.910) | 89 € |
+| [Tour de dia inteiro pelo melhor da ilha](/en/cities/lanzarote/activities/lanzarote-full-day-island-tour) (só em espanhol e inglês) | 4,7★ (3.379) | 51 € |
 | [La Graciosa de catamarã com almoço, banho e caiaque](/pt/cities/lanzarote/activities/la-graciosa-catamara-almoco-banho-caiaque) | 4,6★ (2.132) | 66 € |
-| [Caminhada guiada pelos vulcões de Timanfaya](/en/cities/lanzarote/activities/timanfaya-volcano-hike) | 4,8★ (990) | 47 € |
+| [Caminhada guiada pelos vulcões de Timanfaya](/en/cities/lanzarote/activities/timanfaya-volcano-hike) (só em espanhol, inglês e italiano) | 4,8★ (990) | 47 € |
 | [Caiaque e snorkel na praia de Papagayo](/pt/cities/lanzarote/activities/lanzarote-caiaque-snorkel-praia-papagayo) | 4,7★ (162) | 45 € |
-| [Buggy todo-o-terreno pelo norte vulcânico](/en/cities/lanzarote/activities/lanzarote-off-road-buggy-tour) | 4,6★ (5.653) | 150 € por buggy |
+| [Buggy todo-o-terreno pelo norte vulcânico](/en/cities/lanzarote/activities/lanzarote-off-road-buggy-tour) (só em espanhol, inglês e francês) | 4,6★ (5.653) | 150 € por buggy |
+
+\* Estas atividades fazem-se só em espanhol, inglês, alemão e francês.
 
 ## Quantos dias e quando ir
 

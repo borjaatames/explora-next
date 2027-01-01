@@ -73,7 +73,7 @@ Os três formam o **Paseo del Arte**: ficam a menos de 1 km uns dos outros, junt
 | --- | --- | --- | --- |
 | Bilhete geral do Prado (preço oficial) | 15 € | Só o Prado (7,50 € reduzido) | Quem vai por conta própria e compra no site do museu |
 | [Museu do Prado: bilhete oficial](/en/cities/madrid/activities/prado-museum-entry-ticket) | 18 € | Bilhete para o Prado e taxa de gestão; sem guia nem audioguia | Quem vai por conta própria e quer reservar tudo num só sítio |
-| [Museu do Prado: visita guiada com bilhete](/en/cities/madrid/activities/prado-museum-guided-tour) | 49 € | Guia oficial, bilhete e acesso sem filas (1,5-2 h) | Primeira visita, para ir direto ao imprescindível |
+| [Museu do Prado: visita guiada com bilhete](/en/cities/madrid/activities/prado-museum-guided-tour) (só em espanhol, inglês, francês e italiano) | 49 € | Guia oficial, bilhete e acesso sem filas (1,5-2 h) | Primeira visita, para ir direto ao imprescindível |
 | Passe Paseo del Arte | 32,80 € | Prado, Thyssen e Reina Sofía | Quem vai mesmo aos três |
 | [Art Walk Pass](/en/cities/madrid/activities/art-walk-pass-prado-reina-sofia-thyssen) | 38 € | Um bilhete para cada museu (Thyssen, coleção permanente); válido um ano | Quem vai aos três e prefere reservar aqui |
 

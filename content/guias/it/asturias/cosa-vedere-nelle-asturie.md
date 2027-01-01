@@ -59,10 +59,12 @@ faq:
 | Se cerchi… | Opzione | Da |
 | --- | --- | --- |
 | Covadonga e i Laghi senza guidare | [Da Oviedo: Laghi di Covadonga, Cangas de Onís e Lastres](/it/cities/asturias/activities/da-oviedo-laghi-covadonga-cangas-de-onis-lastres), 4,7★ (1000) | 39 € |
-| I borghi della costa occidentale | [From Oviedo: Luarca, Cudillero and Avilés day trip](/en/cities/asturias/activities/from-oviedo-luarca-cudillero-aviles-day-trip), 4,7★ (217) | 42 € |
-| La costa orientale | [From Oviedo: Llanes, Ribadesella, Fitu viewpoint and Tazones](/en/cities/asturias/activities/from-oviedo-llanes-ribadesella-fitu-tazones), 4,8★ (76) | 39 € |
-| Oviedo con una guida | [Oviedo: historic centre walking tour](/en/cities/asturias/activities/oviedo-historic-centre-walking-tour), 4,8★ (84) | 12 € |
-| Picos de Europa | [Picos de Europa: Bulnes by funicular and Cabrales cheese cave](/en/cities/asturias/activities/picos-de-europa-bulnes-funicular-cabrales-cheese-cave), 4,5★ (186) | 69 € |
+| I borghi della costa occidentale | [Da Oviedo: escursione a Luarca, Cudillero e Avilés \*](/en/cities/asturias/activities/from-oviedo-luarca-cudillero-aviles-day-trip), 4,7★ (217) | 42 € |
+| La costa orientale | [Da Oviedo: Llanes, Ribadesella, belvedere del Fitu e Tazones \*](/en/cities/asturias/activities/from-oviedo-llanes-ribadesella-fitu-tazones), 4,8★ (76) | 39 € |
+| Oviedo con una guida | [Oviedo: tour a piedi del centro storico \*](/en/cities/asturias/activities/oviedo-historic-centre-walking-tour), 4,8★ (84) | 12 € |
+| Picos de Europa | [Picos de Europa: Bulnes in funicolare e grotta del formaggio Cabrales \*](/en/cities/asturias/activities/picos-de-europa-bulnes-funicular-cabrales-cheese-cave), 4,5★ (186) | 69 € |
+
+\* Queste attività si svolgono solo in spagnolo e inglese.
 
 ## Itinerario di 5 giorni
 

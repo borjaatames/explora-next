@@ -120,7 +120,7 @@ Pegue na planta gratuita à entrada e marque estas obras antes de começar.
 
 ## A alternativa paga: 15 € e sem fila
 
-O bilhete geral custa **15 €** no site oficial e na bilheteira, e lá dentro não há limite de tempo. Às 10h00, com o museu meio vazio, vê em três horas o que na hora grátis nunca dá. Se o site oficial não tiver a hora que procura, o [bilhete para o Museu do Prado](/en/cities/madrid/activities/prado-museum-entry-ticket) de revenda custa desde 18 € e a [visita guiada com bilhete](/en/cities/madrid/activities/prado-museum-guided-tour) desde 49 €. O que fazer se esgotar e como funcionam as bilheteiras está no nosso guia [Museu do Prado bilhetes](/pt/guides/madrid/museu-do-prado-bilhetes-esgotados).
+O bilhete geral custa **15 €** no site oficial e na bilheteira, e lá dentro não há limite de tempo. Às 10h00, com o museu meio vazio, vê em três horas o que na hora grátis nunca dá. Se o site oficial não tiver a hora que procura, o [bilhete para o Museu do Prado](/en/cities/madrid/activities/prado-museum-entry-ticket) de revenda custa desde 18 € e a [visita guiada com bilhete](/en/cities/madrid/activities/prado-museum-guided-tour) (só em espanhol, inglês, francês e italiano) desde 49 €. O que fazer se esgotar e como funcionam as bilheteiras está no nosso guia [Museu do Prado bilhetes](/pt/guides/madrid/museu-do-prado-bilhetes-esgotados).
 
 [actividad: museo-prado-entrada]
 

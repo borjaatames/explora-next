@@ -55,9 +55,11 @@ faq:
 
 | Si vous cherchez… | Option | À partir de |
 | --- | --- | --- |
-| La plage, Ribadeo et Tapia, avec transport | [Day trip to Cathedrals Beach, Ribadeo and Tapia de Casariego](/en/cities/asturias/activities/asturias-day-trip-cathedrals-beach-ribadeo-tapia), 4,5★ (104) | 49 € |
-| La côte ouest asturienne | [From Oviedo: Luarca, Cudillero and Avilés day trip](/en/cities/asturias/activities/from-oviedo-luarca-cudillero-aviles-day-trip), 4,7★ (217) | 42 € |
-| Cudillero et le cap Peñas | [Tour of Cudillero, Avilés and Cape Peñas from Oviedo](/en/cities/asturias/activities/oviedo-tour-cudillero-aviles-cape-penas), 5,0★ (5) | 65 € |
+| La plage, Ribadeo et Tapia, avec transport | [Excursion d'une journée à la plage des Cathédrales, Ribadeo et Tapia de Casariego \*](/en/cities/asturias/activities/asturias-day-trip-cathedrals-beach-ribadeo-tapia), 4,5★ (104) | 49 € |
+| La côte ouest asturienne | [Depuis Oviedo : excursion à Luarca, Cudillero et Avilés \*](/en/cities/asturias/activities/from-oviedo-luarca-cudillero-aviles-day-trip), 4,7★ (217) | 42 € |
+| Cudillero et le cap Peñas | [Depuis Oviedo : Cudillero, Avilés et le cap de Peñas \*](/en/cities/asturias/activities/oviedo-tour-cudillero-aviles-cape-penas), 5,0★ (5) | 65 € |
+
+\* Ces activités sont proposées uniquement en espagnol et anglais.
 
 ## D'abord : la marée
 

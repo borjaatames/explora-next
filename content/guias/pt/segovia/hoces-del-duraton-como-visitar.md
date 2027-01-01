@@ -56,7 +56,7 @@ faq:
 | Se procura… | Opção | Desde |
 | --- | --- | --- |
 | A cavalo por Pedraza, a meia hora | [Pedraza: passeio a cavalo pela natureza com piquenique opcional](/pt/cities/segovia/activities/pedraza-passeio-cavalo-natureza-piquenique-opcional) | 90 € |
-| Combinar com a cidade de Segóvia | [Segovia monumental: tour with an official guide](/en/cities/segovia/activities/segovia-monumental-tour-official-guide), 4,9★ (33) | 9.25 € |
+| Combinar com a cidade de Segóvia | [Segóvia monumental: visita com guia oficial](/en/cities/segovia/activities/segovia-monumental-tour-official-guide) (só em espanhol e inglês), 4,9★ (33) | 9.25 € |
 | Outra forma de ver a província: de balão | [Segóvia: voo de balão ao nascer do sol com cava](/pt/cities/segovia/activities/segovia-balao-nascer-do-sol-cava), 4,6★ (80) | 150 € |
 
 ## A ermida de San Frutos

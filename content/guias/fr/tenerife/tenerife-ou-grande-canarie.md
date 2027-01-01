@@ -57,7 +57,7 @@ Ce sont les deux îles les plus visitées des Canaries et elles se ressemblent m
 | [Tenerife : baleines et dauphins en yacht écologique](/en/cities/tenerife/activities/eco-yacht-whale-dolphin-watching-tenerife), 4,70★ (19 490) | 1 h 30 min | 30 € |
 | [Tenerife : Teide, Masca, Icod et Garachico](/en/cities/tenerife/activities/tenerife-teide-masca-icod-garachico-tour), 4,60★ (3 282) | 9 h | 58 € |
 | [Tenerife : billet Siam Park](/en/cities/tenerife/activities/siam-park-tickets), 4,50★ (18 955) | 1 jour | 44 € |
-| [Grande Canarie : tour de l'île en un jour](/en/cities/gran-canaria/activities/gran-canaria-day-tour-from-the-south), 4,20★ (2 173) | 8 h | 44 € |
+| [Grande Canarie : tour de l'île en un jour](/en/cities/gran-canaria/activities/gran-canaria-day-tour-from-the-south) (uniquement en espagnol, anglais et allemand), 4,20★ (2 173) | 8 h | 44 € |
 | [Grande Canarie : buggy dans les ravins](/en/cities/gran-canaria/activities/gran-canaria-off-road-buggy-tour), 4,80★ (3 728) | 2 h | 75 € |
 | [Grande Canarie : balade à dos de chameau dans les dunes](/en/cities/gran-canaria/activities/maspalomas-dunes-camel-ride), 4,50★ (5 263) | 30 min | 18 € |
 

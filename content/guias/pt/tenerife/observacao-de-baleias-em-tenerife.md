@@ -106,7 +106,7 @@ Protetor solar, boné, fato de banho e toalha (muitos passeios incluem paragem p
 
 ## Outras formas de ver o mar
 
-O [passeio de caiaque e snorkel desde Los Cristianos](/pt/cities/tenerife/activities/los-cristianos-kayak-snorkel) (3 horas, desde 23 €, 4,7★ em 12 364 avaliações) acompanha a costa vulcânica e por vezes cruza-se com golfinhos ou tartarugas. E o [trilho do Barranco de Masca](/en/cities/tenerife/activities/masca-gorge-hike-boat-trip) (6 horas, desde 145 €) termina com um passeio de barco sob as falésias de Los Gigantes. Mais ideias em [o que ver em Tenerife](/pt/guides/tenerife/o-que-ver-em-tenerife).
+O [passeio de caiaque e snorkel desde Los Cristianos](/pt/cities/tenerife/activities/los-cristianos-kayak-snorkel) (3 horas, desde 23 €, 4,7★ em 12 364 avaliações) acompanha a costa vulcânica e por vezes cruza-se com golfinhos ou tartarugas. E o [trilho do Barranco de Masca](/en/cities/tenerife/activities/masca-gorge-hike-boat-trip) (só em espanhol, inglês e alemão) (6 horas, desde 145 €) termina com um passeio de barco sob as falésias de Los Gigantes. Mais ideias em [o que ver em Tenerife](/pt/guides/tenerife/o-que-ver-em-tenerife).
 
 ## Numa frase
 

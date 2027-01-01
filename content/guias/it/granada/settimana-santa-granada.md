@@ -51,7 +51,7 @@ Granada ha la Settimana Santa con la scenografia più bella: le confraternite sc
 | Attività | Durata | Prezzo da |
 | --- | --- | --- |
 | [Alhambra e Generalife: visita guidata](/en/cities/granada/activities/alhambra-generalife-guided-tour), 4,70★ (24.576) | 3 h | 49 € |
-| [Albaicín e Sacromonte al tramonto](/en/cities/granada/activities/albaicin-sacromonte-sunset-tour), 4,90★ (3.200) | 2 h 30 min | 15 € |
+| [Albaicín e Sacromonte al tramonto](/en/cities/granada/activities/albaicin-sacromonte-sunset-tour) (solo in spagnolo e inglese), 4,90★ (3.200) | 2 h 30 min | 15 € |
 | [Granada delle quattro culture: tour privato](/en/cities/granada/activities/granada-four-cultures-private-walking-tour), 5★ (43) | 2-3 h | 180 € a gruppo |
 | [Flamenco in una grotta del Sacromonte](/en/cities/granada/activities/flamenco-show-cueva-los-amayas-sacromonte), 4,70★ (1.922) | 1 h | 25 € |
 

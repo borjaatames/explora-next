@@ -54,9 +54,9 @@ Fuerteventura è la più lunga delle isole Canarie e la nave attracca nel capolu
 
 | Escursione | Durata | Prezzo da |
 | --- | --- | --- |
-| [Escursione per crocieristi alle dune di Corralejo dal porto](/en/cities/fuerteventura/activities/corralejo-dunes-shore-excursion-puerto-del-rosario), 4,6★ (352) | 5 h | 22 € |
+| [Escursione per crocieristi alle dune di Corralejo dal porto](/en/cities/fuerteventura/activities/corralejo-dunes-shore-excursion-puerto-del-rosario) (solo in tedesco), 4,6★ (352) | 5 h | 22 € |
 | [Traghetto andata e ritorno per l'isola di Lobos da Corralejo](/en/cities/fuerteventura/activities/lobos-island-ferry-corralejo-park-entry), 4,7★ (1.425) | Biglietto 1 giorno | 17 € |
-| [Tour a piedi di Corralejo con degustazioni](/en/cities/fuerteventura/activities/corralejo-walking-tour-tastings), 4,9★ (515) | 2 h 30 min | 18 € |
+| [Tour a piedi di Corralejo con degustazioni](/en/cities/fuerteventura/activities/corralejo-walking-tour-tastings) (solo in spagnolo, inglese e francese), 4,9★ (515) | 2 h 30 min | 18 € |
 | [Catamarano all'isola di Lobos con pranzo e snorkeling](/en/cities/fuerteventura/activities/corralejo-lobos-island-catamaran), 4,8★ (1.183) | 4 h | 75 € |
 | [Safari in buggy nel nord da Corralejo](/en/cities/fuerteventura/activities/corralejo-buggy-safari), 4,6★ (1.558) | 2 h 30 min | 60 € |
 

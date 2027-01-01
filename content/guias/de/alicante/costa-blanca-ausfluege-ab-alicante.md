@@ -45,9 +45,9 @@ actividades:
 
 | Aktivität | Bewertung | Ab |
 | --- | --- | --- |
-| [Guadalest, Altea und Fuentes del Algar](/en/cities/alicante/activities/guadalest-altea-algar-day-trip-from-alicante) | 4,8★ (3.714) | 47 € |
+| [Guadalest, Altea und Fuentes del Algar](/en/cities/alicante/activities/guadalest-altea-algar-day-trip-from-alicante) (nur auf Spanisch, Englisch und Französisch) | 4,8★ (3.714) | 47 € |
 | [Boot hin und zurück zur Insel Tabarca](/en/cities/alicante/activities/alicante-tabarca-island-return-boat) | 4,3★ (5.628) | 25 € |
-| [Weintour aufs Land mit 4 Verkostungen in kleiner Gruppe](/en/cities/alicante/activities/alicante-countryside-winery-tour-4-tastings) | 4,9★ (445) | 65 € |
+| [Weintour aufs Land mit 4 Verkostungen in kleiner Gruppe](/en/cities/alicante/activities/alicante-countryside-winery-tour-4-tastings) (nur auf Englisch) | 4,9★ (445) | 65 € |
 
 Neben der **Insel Tabarca**, die einen eigenen Guide hat ([so besuchst du Tabarca](/de/guides/alicante/isla-de-tabarca-besichtigen)), lohnen sich vor allem die folgenden Ausflüge.
 

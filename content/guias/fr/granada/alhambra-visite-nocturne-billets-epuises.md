@@ -75,9 +75,9 @@ L'Alhambra de nuit n'est pas une version réduite de la visite de jour : c'est u
 | Nasrides de nuit + jardins de jour | Alhambra Experiencias, deux jours consécutifs | 22,27 € |
 | Un quota différent | Granada Card 24 h, visite nocturne incluse | 50 € |
 | Gratuit | Pas de visite nocturne gratuite ; pour les moins de 12 ans, oui | 0 € |
-| Guide et billet inclus | [Visite nocturne des palais nasrides](/en/cities/granada/activities/alhambra-night-tour), 4,9★ (288) | 54 € |
+| Guide et billet inclus | [Visite nocturne des palais nasrides](/en/cities/granada/activities/alhambra-night-tour) (uniquement en espagnol et anglais), 4,9★ (288) | 54 € |
 | Generalife et Alcazaba de jour | [Jardins et Generalife sans les Nasrides](/fr/cities/granada/activities/billet-jardins-alhambra-generalife-sans-palais-nasrides), 4,5★ (2 256) | 17,50 € |
-| L'Alhambra vue de l'extérieur à la tombée de la nuit | [Albaicín et Sacromonte au coucher du soleil](/en/cities/granada/activities/albaicin-sacromonte-sunset-tour), 4,9★ (3 200) | 15 € |
+| L'Alhambra vue de l'extérieur à la tombée de la nuit | [Albaicín et Sacromonte au coucher du soleil](/en/cities/granada/activities/albaicin-sacromonte-sunset-tour) (uniquement en espagnol et anglais), 4,9★ (3 200) | 15 € |
 
 ## 1. Jours et horaires officiels de la visite nocturne
 

@@ -58,7 +58,7 @@ Toledo liegt gut eine halbe Stunde mit dem AVE von Madrid entfernt, und genau da
 | Wenn du suchst… | Option | Ab |
 | --- | --- | --- |
 | Dich um nichts kümmern | [Toledo Ganztag mit Guide und Kathedrale](/en/cities/madrid/activities/toledo-full-day-from-madrid), 4,6★ (869) | 79 € |
-| Nur die Kathedrale, mit Guide | [Führung durch die Kathedrale von Toledo](/en/cities/madrid/activities/toledo-cathedral-guided-tour), 4,5★ (444) | 25 € |
+| Nur die Kathedrale, mit Guide | [Führung durch die Kathedrale von Toledo](/en/cities/madrid/activities/toledo-cathedral-guided-tour) (nur auf Spanisch und Englisch), 4,5★ (444) | 25 € |
 | Auf eigene Faust und günstig | [Touristenarmband für 7 Monumente](/en/cities/madrid/activities/toledo-tourist-bracelet-7-monuments), 4,4★ (728) | 14 € |
 | Etwas anderes | [Toledo und die Windmühlen des Don Quijote, kleine Gruppe](/en/cities/madrid/activities/toledo-and-don-quixote-windmills-from-madrid), 4,9★ | 125 € |
 

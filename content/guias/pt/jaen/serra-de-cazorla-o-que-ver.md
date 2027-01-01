@@ -55,7 +55,7 @@ faq:
 
 | Se procura… | Opção | Desde |
 | --- | --- | --- |
-| Combinar com Úbeda e Baeza | [From Jaén: day trip to Úbeda and Baeza](/en/cities/jaen/activities/jaen-day-trip-ubeda-baeza), 5,0★ (1) | 150 € |
+| Combinar com Úbeda e Baeza | [A partir de Jaén: excursão de um dia a Úbeda e Baeza](/en/cities/jaen/activities/jaen-day-trip-ubeda-baeza) (só em espanhol e inglês), 5,0★ (1) | 150 € |
 | Outra serra de Jaén, de caiaque | [Andújar: percurso de caiaque na albufeira do Encinarejo](/pt/cities/jaen/activities/andujar-caiaque-albufeira-encinarejo) | 23 € |
 
 ## A vila de Cazorla

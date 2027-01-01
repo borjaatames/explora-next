@@ -70,11 +70,11 @@ opciones:
 | Opção | Duração | 2 pessoas | 4 pessoas | 6 pessoas |
 | --- | --- | --- | --- | --- |
 | Free tour (gorjeta) | A pé | 10-20 € em média | 10-20 € | 10-20 € |
-| [Visita a pé, máx. 10](/en/cities/madrid/activities/madrid-habsburgs-small-group-walking-tour) | 2 h | 29,95 € | 29,95 € | 29,95 € |
+| [Visita a pé, máx. 10](/en/cities/madrid/activities/madrid-habsburgs-small-group-walking-tour) (só em espanhol, inglês e francês) | 2 h | 29,95 € | 29,95 € | 29,95 € |
 | [Big Bus hop-on hop-off](/en/cities/madrid/activities/madrid-big-bus-hop-on-hop-off-tour) | 24 h, 3 rotas | 29,70 € | 29,70 € | 29,70 € |
 | [Tuk tuk privado, centro e Gran Vía](/pt/cities/madrid/activities/madrid-tuk-tuk-privado-centro-historico-gran-via) | 1h15 | 39,50 € (79 €) | 19,75 € (79 €) | 26,33 € (2 tuk tuks, 158 €) |
 | [Tuk tuk privado, rota completa](/pt/cities/madrid/activities/madrid-completa-tuk-tuk-privado) | 2h15 | 64,50 € (129 €) | 32,25 € (129 €) | 43 € (258 €) |
-| [Visita privada a pé pela Gran Vía](/en/cities/madrid/activities/madrid-gran-via-private-walking-tour) | 2 h | 82 € (164 €) | 60 € (240 €) | 50 € (300 €) |
+| [Visita privada a pé pela Gran Vía](/en/cities/madrid/activities/madrid-gran-via-private-walking-tour) (só em espanhol e inglês) | 2 h | 82 € (164 €) | 60 € (240 €) | 50 € (300 €) |
 
 Preços «desde» nas nossas páginas de atividades a 1 de novembro de 2026. O autocarro tem bilhetes de criança dos 5 aos 15 anos e os menores de 4 viajam grátis; o preço de criança não aparece na página. O valor do free tour é o pagamento médio publicado pela Guruwalk, citado pelo El Salto em fevereiro de 2025: não é uma tarifa fixa.
 

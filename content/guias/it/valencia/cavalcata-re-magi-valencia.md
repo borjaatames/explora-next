@@ -49,9 +49,11 @@ La sera del 5 gennaio i Re Magi attraversano il centro di Valencia tra carri, mu
 
 | Attività | Durata | Prezzo da |
 | --- | --- | --- |
-| [Valencia in famiglia: tour privato con churros e Museo delle Scienze](/en/cities/valencia/activities/valencia-private-family-tour-churros-science-museum) | 3 h | 90 € a persona |
-| [Tuk-tuk privato per Valencia](/en/cities/valencia/activities/valencia-private-tuk-tuk-tour-1-hour), 4,80★ (117) | 1 h | 23 € a persona |
-| [Laboratorio di paella con tapas e bevande](/en/cities/valencia/activities/valencia-evening-paella-workshop-tapas-drinks), 4,90★ (434) | 3 h | 65 € |
+| [Valencia in famiglia: tour privato con churros e Museo delle Scienze \*](/en/cities/valencia/activities/valencia-private-family-tour-churros-science-museum) | 3 h | 90 € a persona |
+| [Tuk-tuk privato per Valencia \*](/en/cities/valencia/activities/valencia-private-tuk-tuk-tour-1-hour), 4,80★ (117) | 1 h | 23 € a persona |
+| [Laboratorio di paella con tapas e bevande](/en/cities/valencia/activities/valencia-evening-paella-workshop-tapas-drinks) (solo in inglese), 4,90★ (434) | 3 h | 65 € |
+
+\* Queste attività si svolgono solo in spagnolo e inglese.
 
 **Attenzione al 5 gennaio:** nel pomeriggio il centro è chiuso al traffico, quindi lascia il tuk-tuk per la mattina o per un altro giorno.
 

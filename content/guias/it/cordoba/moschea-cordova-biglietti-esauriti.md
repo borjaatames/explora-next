@@ -63,8 +63,8 @@ La Moschea-cattedrale di Cordova vende i biglietti per data e ora, ma il monumen
 | Il tuo ritmo, con audioguida | [Biglietto della Moschea-cattedrale con audioguida](/it/cities/cordoba/activities/moschea-cattedrale-biglietto-con-audioguida), 4,2★ (3.788) | 22 € |
 | La più scelta | [Tour guidato salta-fila della Moschea-cattedrale](/it/cities/cordoba/activities/moschea-cattedrale-visita-guidata-salta-fila), 4,6★ (10.966) | 32 € |
 | La Mezquita e il centro storico in una mattina | [Mezquita e quartiere ebraico con biglietti](/it/cities/cordoba/activities/tour-a-piedi-mezquita-juderia-cordoba), 4,5★ (2.200) | 34 € |
-| Solo il tuo gruppo | [Tour privato della Moschea-cattedrale con ingresso](/en/cities/cordoba/activities/cordoba-mosque-cathedral-private-tour), 5★ (45) | 210 € a gruppo |
-| Privato, più il quartiere ebraico | [Tour privato della Mezquita e del quartiere ebraico](/en/cities/cordoba/activities/cordoba-mosque-jewish-quarter-private-tour), 5★ (130) | 260 € a gruppo |
+| Solo il tuo gruppo | [Tour privato della Moschea-cattedrale con ingresso](/en/cities/cordoba/activities/cordoba-mosque-cathedral-private-tour) (solo in spagnolo e inglese), 5★ (45) | 210 € a gruppo |
+| Privato, più il quartiere ebraico | [Tour privato della Mezquita e del quartiere ebraico](/en/cities/cordoba/activities/cordoba-mosque-jewish-quarter-private-tour) (solo in spagnolo e inglese), 5★ (130) | 260 € a gruppo |
 
 ## 1. Ricontrolla il sito ufficiale, e la biglietteria
 

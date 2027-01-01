@@ -57,10 +57,12 @@ faq:
 
 | Wenn du … suchst | Option | Ab |
 | --- | --- | --- |
-| Santillana und Altamira mit Guide | [From Santander: Santillana del Mar and Altamira Museum guided tour](/en/cities/santander/activities/santander-santillana-del-mar-altamira-tour), 4,8★ (162) | 60 € |
-| Comillas und San Vicente dazu | [From Santander: Santillana, Altamira, Comillas and San Vicente small-group tour](/en/cities/santander/activities/santander-santillana-altamira-comillas-san-vicente-tour), 4,8★ (95) | 72 € |
-| Gaudí und der Mammutbaumwald | [From Santander: Gaudí's El Capricho with ticket, Santillana del Mar and sequoia forest](/en/cities/santander/activities/santander-gaudi-capricho-santillana-sequoia-forest), 4,6★ (114) | 45 € |
-| Originale Malereien | [From Santander: El Castillo and Las Monedas caves, Palaeolithic art](/en/cities/santander/activities/santander-el-castillo-caves-paleolithic-art), 4,9★ (76) | 110 € |
+| Santillana und Altamira mit Guide | [Ab Santander: Führung durch Santillana del Mar und das Altamira-Museum \*](/en/cities/santander/activities/santander-santillana-del-mar-altamira-tour), 4,8★ (162) | 60 € |
+| Comillas und San Vicente dazu | [Ab Santander: Kleingruppentour nach Santillana, Altamira, Comillas und San Vicente \*](/en/cities/santander/activities/santander-santillana-altamira-comillas-san-vicente-tour), 4,8★ (95) | 72 € |
+| Gaudí und der Mammutbaumwald | [Ab Santander: El Capricho von Gaudí mit Ticket, Santillana del Mar und Mammutbaumwald \*](/en/cities/santander/activities/santander-gaudi-capricho-santillana-sequoia-forest), 4,6★ (114) | 45 € |
+| Originale Malereien | [Ab Santander: Höhlen El Castillo und Las Monedas, Kunst der Altsteinzeit \*](/en/cities/santander/activities/santander-el-castillo-caves-paleolithic-art), 4,9★ (76) | 110 € |
+
+\* Diese Aktivitäten gibt es nur auf Spanisch und Englisch.
 
 ## Santillana del Mar
 

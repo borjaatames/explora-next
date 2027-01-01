@@ -55,11 +55,13 @@ São as duas ilhas mais visitadas das Canárias e parecem-se menos do que se pen
 | Plano | Duração | Preço desde |
 | --- | --- | --- |
 | [Tenerife: baleias e golfinhos em iate ecológico](/en/cities/tenerife/activities/eco-yacht-whale-dolphin-watching-tenerife), 4,70★ (19.490) | 1 h 30 min | 30 € |
-| [Tenerife: Teide, Masca, Icod e Garachico](/en/cities/tenerife/activities/tenerife-teide-masca-icod-garachico-tour), 4,60★ (3.282) | 9 h | 58 € |
+| [Tenerife: Teide, Masca, Icod e Garachico \*](/en/cities/tenerife/activities/tenerife-teide-masca-icod-garachico-tour), 4,60★ (3.282) | 9 h | 58 € |
 | [Tenerife: bilhete Siam Park](/en/cities/tenerife/activities/siam-park-tickets), 4,50★ (18.955) | 1 dia | 44 € |
-| [Gran Canaria: volta à ilha num dia](/en/cities/gran-canaria/activities/gran-canaria-day-tour-from-the-south), 4,20★ (2.173) | 8 h | 44 € |
-| [Gran Canaria: buggy pelos barrancos](/en/cities/gran-canaria/activities/gran-canaria-off-road-buggy-tour), 4,80★ (3.728) | 2 h | 75 € |
+| [Gran Canaria: volta à ilha num dia](/en/cities/gran-canaria/activities/gran-canaria-day-tour-from-the-south) (só em espanhol, inglês e alemão), 4,20★ (2.173) | 8 h | 44 € |
+| [Gran Canaria: buggy pelos barrancos](/en/cities/gran-canaria/activities/gran-canaria-off-road-buggy-tour) (só em espanhol, inglês, alemão e francês), 4,80★ (3.728) | 2 h | 75 € |
 | [Gran Canaria: passeio de camelo nas dunas](/en/cities/gran-canaria/activities/maspalomas-dunes-camel-ride), 4,50★ (5.263) | 30 min | 18 € |
+
+\* Estas atividades fazem-se só em espanhol, inglês, alemão, francês e italiano.
 
 ## Qual escolher? Resposta rápida
 

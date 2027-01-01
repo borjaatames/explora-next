@@ -57,8 +57,8 @@ Barcelona tem tudo o que uma viagem a dois pede: o mar, o pôr do sol, edifício
 | [Tapas, vinho e flamenco, tour privado](/pt/cities/barcelona/activities/barcelona-tour-privado-tapas-vinho-flamenco) | 3 h | 228 € (114 € cada) | Uma noite completa sem nada para organizar |
 | [Flamenco no Palau Dalmases](/en/cities/barcelona/activities/palau-dalmases-flamenco-show-17th-century-palace) | 50-55 min | Desde 60 € | Flamenco num palácio barroco |
 | [La Pedrera à noite com cava](/en/cities/barcelona/activities/casa-mila-night-experience-cava) | 1 h 30 min | 79 € | Espetáculo de luz no terraço |
-| [Prova de vinhos num terraço](/en/cities/barcelona/activities/barcelona-rooftop-wine-tasting) | 2 h | 120 € | Seis vinhos com vista, de dia |
-| [Sessão fotográfica privada VIP](/en/cities/barcelona/activities/vip-private-photoshoot-barcelona) | 1 h | 125 € por sessão | Aniversários, luas de mel, pedidos de casamento |
+| [Prova de vinhos num terraço](/en/cities/barcelona/activities/barcelona-rooftop-wine-tasting) (só em espanhol, inglês, alemão, francês e italiano) | 2 h | 120 € | Seis vinhos com vista, de dia |
+| [Sessão fotográfica privada VIP](/en/cities/barcelona/activities/vip-private-photoshoot-barcelona) (só em espanhol e inglês) | 1 h | 125 € por sessão | Aniversários, luas de mel, pedidos de casamento |
 | [Tablao de Carmen com jantar](/en/cities/barcelona/activities/tablao-de-carmen-flamenco-dinner-show-poble-espanyol) | Cerca de 3 h com jantar | Desde 176 € | Jantar durante o espetáculo |
 
 Preços «desde» de cada página de atividade a 1 de novembro de 2026; podem variar consoante a data e a opção.

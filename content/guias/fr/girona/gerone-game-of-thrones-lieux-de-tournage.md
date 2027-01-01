@@ -52,10 +52,12 @@ imagen_alt: "L'escalier de la cathédrale de Gérone"
 
 | Formule | Activité | À partir de |
 | --- | --- | --- |
-| La mieux notée | [Visite Game of Thrones en petit groupe](/en/cities/girona/activities/girona-game-of-thrones-small-group-tour), 4,9★ (951) | 25 € |
-| Rien que pour votre groupe | [Visite privée Game of Thrones](/en/cities/girona/activities/girona-game-of-thrones-private-tour), prix par groupe | 260 € |
-| Histoire de Gérone et lieux de tournage | [Visite à pied du Barri Vell](/en/cities/girona/activities/girona-walking-tour-small-group), 4,8★ (826) | 35 € |
+| La mieux notée | [Visite Game of Thrones en petit groupe \*](/en/cities/girona/activities/girona-game-of-thrones-small-group-tour), 4,9★ (951) | 25 € |
+| Rien que pour votre groupe | [Visite privée Game of Thrones \*](/en/cities/girona/activities/girona-game-of-thrones-private-tour), prix par groupe | 260 € |
+| Histoire de Gérone et lieux de tournage | [Visite à pied du Barri Vell \*](/en/cities/girona/activities/girona-walking-tour-small-group), 4,8★ (826) | 35 € |
 | La cathédrale de l'intérieur | [Cathédrale, Museu d'Art et Sant Feliu](/fr/cities/girona/activities/gerone-billet-cathedrale-musee-art-sant-feliu), 4,5★ (195) | 12 € |
+
+\* Ces activités sont proposées uniquement en espagnol et anglais.
 
 La visite en petit groupe utilise un iPad pour comparer chaque scène avec le lieu réel.
 

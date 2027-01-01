@@ -61,7 +61,7 @@ faq:
 | Catamarano fino a una cala vergine | [Cabo de Gata: catamarano fino alla Cala de Enmedio](/it/cities/almeria/activities/cabo-de-gata-catamarano-cala-de-enmedio) | 30 € |
 | Kayak e snorkeling | [Cabo de Gata: kayak e snorkeling nel parco naturale](/it/cities/almeria/activities/cabo-de-gata-kayak-snorkeling-parco-naturale), 4,7★ (645) | 45 € |
 | Veliero tra le grotte | [Carboneras: barca a vela verso le grotte del Cabo de Gata e la spiaggia di Los Muertos](/it/cities/almeria/activities/carboneras-barca-a-vela-grotte-cabo-de-gata-los-muertos), 4,8★ (68) | 75 € |
-| Vederlo in un giorno senza guidare | [Day trip to Cabo de Gata Natural Park and Mojácar](/en/cities/almeria/activities/day-trip-cabo-de-gata-natural-park-mojacar), 4,5★ (17) | 70 € |
+| Vederlo in un giorno senza guidare | [Escursione di un giorno al Parco Naturale di Cabo de Gata e a Mojácar](/en/cities/almeria/activities/day-trip-cabo-de-gata-natural-park-mojacar) (solo in spagnolo e inglese), 4,5★ (17) | 70 € |
 
 ## Le spiagge più belle
 

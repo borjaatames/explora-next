@@ -50,7 +50,7 @@ imagen_alt: "La plage de Cofete vue depuis le belvédère, avec le massif de Jan
 
 | Activité | Note | À partir de |
 | --- | --- | --- |
-| [Excursion à Cofete et Villa Winter depuis Jandía](/en/cities/fuerteventura/activities/cofete-villa-winter-tour) | 4,8★ (1 952) | 57 € |
+| [Excursion à Cofete et Villa Winter depuis Jandía](/en/cities/fuerteventura/activities/cofete-villa-winter-tour) (uniquement en anglais et allemand) | 4,8★ (1 952) | 57 € |
 | [Bateau d'observation des dauphins depuis Morro Jable](/fr/cities/fuerteventura/activities/morro-jable-observation-dauphins-baleines-bateau) | 4,2★ (5 490) | 49 € |
 | [Catamaran avec repas et boissons depuis Morro Jable](/fr/cities/fuerteventura/activities/morro-jable-catamaran-repas-boissons) | 4,4★ (1 786) | 79 € |
 

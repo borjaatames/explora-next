@@ -65,7 +65,7 @@ Le Prado vend des billets horodatés et n'est presque jamais à court de places 
 | Billet horodaté, sans guide | [Billet pour le musée du Prado](/en/cities/madrid/activities/prado-museum-entry-ticket), 4,7★ (23 644) | 18 € |
 | La mieux notée | [Visite guidée du Prado avec billet](/fr/cities/madrid/activities/musee-du-prado-visite-guidee-billet-inclus), 4,9★ (885) | 49 € |
 | Les trois grands musées | [Pass Paseo del Arte : Prado, Reina Sofía et Thyssen](/en/cities/madrid/activities/art-walk-pass-prado-reina-sofia-thyssen), 4,4★ (489) | 38 € |
-| Rien que pour vous | [Visite privée avec guide officiel](/en/cities/madrid/activities/prado-museum-private-tour-official-guide) | 146 € |
+| Rien que pour vous | [Musée du Prado : visite privée avec guide et billets inclus](/en/cities/madrid/activities/prado-museum-private-tour-tickets-included) | 301,16 € pour 2 |
 
 ## 1. Retournez sur le site officiel
 
@@ -98,7 +98,7 @@ Quand le site officiel n'a pas l'heure que vous cherchez, les revendeurs agréé
 
 - **Billet horodaté sans guide (à partir de 18 €) :** l'option la moins chère pour garantir l'heure sans dépendre du guichet.
 - **Visite guidée avec billet (à partir de 49 €) :** un parcours des œuvres clés avec un guide, la mieux notée parmi celles que nous proposons.
-- **Visite privée avec guide officiel (à partir de 146 €) :** si vous venez en famille ou en petit groupe et voulez aller à votre rythme.
+- **Visite privée avec guide et billets (301,16 € pour deux) :** si vous venez en famille ou en petit groupe et voulez aller à votre rythme.
 
 Avant de payer, vérifiez que la fiche indique **« entrée au musée du Prado incluse »**. Certaines balades dans le centre ne font que passer devant la façade.
 

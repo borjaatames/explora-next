@@ -56,9 +56,9 @@ Mentre mezza Europa è sotto zero, alle Canarie si pranza in terrazza. Gennaio e
 | Attività | Durata | Prezzo da |
 | --- | --- | --- |
 | [Tenerife: balene e delfini in yacht ecologico](/en/cities/tenerife/activities/eco-yacht-whale-dolphin-watching-tenerife), 4,70★ (19.490) | 1 h 30 min | 30 € |
-| [Tenerife: tramonto e stelle sul Teide](/en/cities/tenerife/activities/teide-sunset-stargazing-tour), 4,70★ (3.691) | 3-5 h | 35 € |
-| [Gran Canaria: giro dell'isola in un giorno](/en/cities/gran-canaria/activities/gran-canaria-day-tour-from-the-south), 4,20★ (2.173) | 8 h | 44 € |
-| [Lanzarote: Timanfaya in mezza giornata](/en/cities/lanzarote/activities/timanfaya-national-park-half-day-tour), 4,30★ (2.901) | 4-6 h | 59 € |
+| [Teide: tramonto e osservazione delle stelle al telescopio, con trasferimento e cena](/en/cities/tenerife/activities/teide-sunset-stargazing-dinner-pickup) | 6 ore e 30 con trasferimento | 40 € |
+| [Gran Canaria: giro dell'isola in un giorno](/en/cities/gran-canaria/activities/gran-canaria-day-tour-from-the-south) (solo in spagnolo, inglese e tedesco), 4,20★ (2.173) | 8 h | 44 € |
+| [Lanzarote: Timanfaya in mezza giornata](/en/cities/lanzarote/activities/timanfaya-national-park-half-day-tour) (solo in spagnolo, inglese e francese), 4,30★ (2.901) | 4-6 h | 59 € |
 | [Fuerteventura: traghetto per l'isola di Lobos](/en/cities/fuerteventura/activities/fuerteventura-return-ferry-to-lobos-island-from-corralejo), 4,70★ (3.698) | 4 h | 17 € |
 
 ## Che tempo fa?

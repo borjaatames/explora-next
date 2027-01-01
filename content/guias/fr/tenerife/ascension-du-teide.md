@@ -57,9 +57,9 @@ opciones:
 | Activité | Note | À partir de |
 | --- | --- | --- |
 | [Excursion au Teide avec téléphérique et transfert](/fr/cities/tenerife/activities/teide-excursion-telepherique-transfert) | 4,3★ (6 121) | 92 € |
-| [Coucher de soleil et observation des étoiles dans le parc national du Teide](/en/cities/tenerife/activities/teide-sunset-stargazing-tour) | 4,7★ (3 691) | 35 € |
+| [Teide : coucher de soleil et observation des étoiles au télescope, avec transfert et dîner](/en/cities/tenerife/activities/teide-sunset-stargazing-dinner-pickup) | — | 40 € |
 | [Excursion Teide, Icod de los Vinos, Garachico et Masca](/fr/cities/tenerife/activities/tenerife-excursion-teide-masca-icod-garachico) | 4,6★ (3 066) | 58 € |
-| [Visite guidée de l'Observatoire du Teide](/en/cities/tenerife/activities/teide-observatory-guided-visit) | 4,6★ (918) | 21 € |
+| [Visite guidée de l'Observatoire du Teide](/en/cities/tenerife/activities/teide-observatory-guided-visit) (uniquement en espagnol et anglais) | 4,6★ (918) | 21 € |
 
 ## Quelle façon de monter vous convient
 

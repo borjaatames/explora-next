@@ -57,7 +57,7 @@ faq:
 
 | Se cerchi… | Opzione | Da |
 | --- | --- | --- |
-| Vedere il deserto da dentro | [Tabernas Desert: 4x4 guided tour of movie-land Almería](/en/cities/almeria/activities/tabernas-desert-4x4-guided-tour), 4,9★ (1650) | 38 € |
+| Vedere il deserto da dentro | [Deserto di Tabernas: tour guidato in 4x4 nell'Almería del cinema](/en/cities/almeria/activities/tabernas-desert-4x4-guided-tour) (solo in spagnolo, inglese e francese), 4,9★ (1650) | 38 € |
 | Un villaggio western | [Tabernas: biglietto per Fort Bravo Texas Hollywood](/it/cities/almeria/activities/tabernas-fort-bravo-texas-hollywood-biglietto), 4,3★ (97) | 22.9 € |
 | Sentirsi in un western | [Deserto di Tabernas: passeggiata a cavallo](/it/cities/almeria/activities/deserto-di-tabernas-passeggiata-a-cavallo), 4,9★ (504) | 45 € |
 | Un percorso più lungo a cavallo | [Deserto di Tabernas: passeggiata a cavallo per cavalieri esperti](/it/cities/almeria/activities/tabernas-passeggiata-cavallo-cavalieri-esperti), 4,9★ (17) | 80 € |

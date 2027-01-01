@@ -57,11 +57,11 @@ faq:
 
 | Se cerchi… | Opzione | Da |
 | --- | --- | --- |
-| L'Alcazaba con guida | [Almería: guided tour of the Alcazaba](/en/cities/almeria/activities/almeria-alcazaba-guided-tour), 5,0★ (31) | 28 € |
-| L'Alcazaba e i rifugi, in privato | [Almería: Private Guided Tour with the Alcazaba and Shelters](/en/cities/almeria/activities/almeria-private-guided-tour-alcazaba-shelters) | 244 € |
+| L'Alcazaba con guida | [Almería: visita guidata dell'Alcazaba](/en/cities/almeria/activities/almeria-alcazaba-guided-tour) (solo in spagnolo e inglese), 5,0★ (31) | 28 € |
+| L'Alcazaba e i rifugi, in privato | [Almería: visita guidata privata con Alcazaba e rifugi](/en/cities/almeria/activities/almeria-private-guided-tour-alcazaba-shelters) | 244 € |
 | La cattedrale all'interno | [Almería: biglietto per la Cattedrale dell'Encarnación](/it/cities/almeria/activities/almeria-biglietto-cattedrale-encarnacion), 4,3★ (68) | 8 € |
 | Tapas con uno del posto | [Almería: Private Tapas Tour](/en/cities/almeria/activities/almeria-private-tapas-tour) | 386 € |
-| Cabo de Gata senza guidare | [Day trip to Cabo de Gata Natural Park and Mojácar](/en/cities/almeria/activities/day-trip-cabo-de-gata-natural-park-mojacar), 4,5★ (17) | 70 € |
+| Cabo de Gata senza guidare | [Escursione di un giorno al Parco Naturale di Cabo de Gata e a Mojácar](/en/cities/almeria/activities/day-trip-cabo-de-gata-natural-park-mojacar) (solo in spagnolo e inglese), 4,5★ (17) | 70 € |
 
 ## Itinerario di un giorno
 

@@ -55,9 +55,9 @@ faq:
 
 | Si vous cherchez… | Option | À partir de |
 | --- | --- | --- |
-| Cudillero, Luarca et Avilés depuis Oviedo | [From Oviedo: Luarca, Cudillero and Avilés day trip](/en/cities/asturias/activities/from-oviedo-luarca-cudillero-aviles-day-trip), 4,7★ (217) | 42 € |
-| Cudillero, Avilés et le cap Peñas | [Tour of Cudillero, Avilés and Cape Peñas from Oviedo](/en/cities/asturias/activities/oviedo-tour-cudillero-aviles-cape-penas), 5,0★ (5) | 65 € |
-| Avec Covadonga et La Regalina | [From Oviedo and Gijón: Covadonga lakes, Cudillero and La Regalina](/en/cities/asturias/activities/oviedo-gijon-covadonga-lakes-cudillero-regalina), 5,0★ (4) | 49 € |
+| Cudillero, Luarca et Avilés depuis Oviedo | [Depuis Oviedo : excursion à Luarca, Cudillero et Avilés](/en/cities/asturias/activities/from-oviedo-luarca-cudillero-aviles-day-trip) (uniquement en espagnol et anglais), 4,7★ (217) | 42 € |
+| Cudillero, Avilés et le cap Peñas | [Depuis Oviedo : Cudillero, Avilés et le cap de Peñas](/en/cities/asturias/activities/oviedo-tour-cudillero-aviles-cape-penas) (uniquement en espagnol et anglais), 5,0★ (5) | 65 € |
+| Les lacs de Covadonga, avec guide en français | [Depuis Oviedo : lacs de Covadonga, Cangas de Onís et Lastres](/en/cities/asturias/activities/from-oviedo-covadonga-lakes-cangas-de-onis-lastres), 4,7★ (1 000) | 39 € |
 
 ## Que voir
 

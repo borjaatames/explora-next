@@ -39,10 +39,12 @@ imagen_alt: "Guadalest et son lac de barrage"
 
 | Activité | Note | À partir de |
 | --- | --- | --- |
-| [Guadalest, Altea et Fuentes del Algar](/en/cities/valencia/activities/guadalest-altea-algar-falls-day-trip) | 4,7★ (553) | 39 € |
-| [Excursion à la Cala Granadella à Jávea](/en/cities/valencia/activities/cala-granadella-javea-day-trip) | — | 85 € |
-| [Excursion aux grottes de San José depuis Valence](/en/cities/valencia/activities/san-jose-caves-day-trip) | 4,6★ (785) | 55 € |
-| [Excursion à Montanejos en bus](/en/cities/valencia/activities/montanejos-by-bus-day-trip) | — | 42 € |
+| [Guadalest, Altea et Fuentes del Algar](/en/cities/valencia/activities/guadalest-altea-algar-falls-day-trip) (uniquement en espagnol et anglais) | 4,7★ (553) | 39 € |
+| [Excursion à la Cala Granadella à Jávea \*](/en/cities/valencia/activities/cala-granadella-javea-day-trip) | — | 85 € |
+| [Grottes de San José : excursion depuis Valence avec promenade en barque et guide](/en/cities/valencia/activities/san-jose-caves-boat-guide-from-valencia) | 4,6★ (2 815) | 49 € |
+| [Excursion à Montanejos en bus \*](/en/cities/valencia/activities/montanejos-by-bus-day-trip) | — | 42 € |
+
+\* Ces activités sont proposées uniquement en espagnol.
 
 La plus proche et l'incontournable, c'est l'**Albufera**, à 20 minutes : pour beaucoup, la meilleure expérience de la région. Le reste se choisit selon vos goûts : histoire (Sagonte, Xàtiva), plage avec château (Peñíscola) ou vin (Requena).
 

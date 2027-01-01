@@ -56,7 +56,7 @@ faq:
 | Se procura… | Opção | Desde |
 | --- | --- | --- |
 | Chegar de barco a partir de Huelva | [Huelva: passeio de barco ao Muelle de las Carabelas](/pt/cities/huelva/activities/huelva-barco-muelle-de-las-carabelas) | 45 € |
-| Ver antes a cidade com guia | [Huelva: 2-hour private walking tour with a local guide](/en/cities/huelva/activities/hola-huelva-private-walking-tour-local-guide) | 149 € |
+| Ver antes a cidade com guia | [Huelva: tour privado a pé de 2 horas com guia local](/en/cities/huelva/activities/hola-huelva-private-walking-tour-local-guide) (só em espanhol e inglês) | 149 € |
 | Outro passeio de barco, pelos sapais | [Huelva: passeio privado de barco pela ria e pelos sapais do Odiel](/pt/cities/huelva/activities/huelva-barco-privado-ria-sapais-odiel) | 480 € |
 
 ## Preços

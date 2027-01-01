@@ -55,7 +55,7 @@ faq:
 
 | Se procura… | Opção | Desde |
 | --- | --- | --- |
-| Combinar com a cidade de Segóvia | [Segovia monumental: tour with an official guide](/en/cities/segovia/activities/segovia-monumental-tour-official-guide), 4,9★ (33) | 9.25 € |
+| Combinar com a cidade de Segóvia | [Segóvia monumental: visita com guia oficial](/en/cities/segovia/activities/segovia-monumental-tour-official-guide) (só em espanhol e inglês), 4,9★ (33) | 9.25 € |
 
 ## O palácio
 

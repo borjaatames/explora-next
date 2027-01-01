@@ -45,10 +45,12 @@ faq:
 
 | A partir de | Comboio | Carro | Excursão em grupo | Excursão privada |
 | --- | --- | --- | --- | --- |
-| Sevilha | AVE, cerca de 45 min | 1h30 | [desde 109 €](/en/cities/sevilla/activities/cordoba-full-day-essential-mezquita-tour-from-seville) | [de comboio: 432 € (2) · 668 € (4)](/en/cities/sevilla/activities/cordoba-by-train-private-day-trip-from-seville) · [de carro com guia: 780 € (2) · 960 € (4)](/en/cities/sevilla/activities/cordoba-private-day-trip-from-seville-mosque-jewish-quarter-guide) |
-| Málaga | alta velocidade, pouco menos de 1 h | 1h50 | [desde 76 €](/en/cities/malaga/activities/cordoba-mosque-day-trip-from-malaga) | [750 € (2) · 920 € (4)](/en/cities/malaga/activities/cordoba-private-day-trip-from-malaga) |
-| Granada | — | cerca de 2 h | — | [800 € (2) · 1.040 € (4)](/en/cities/granada/activities/cordoba-private-day-trip-from-granada) |
-| Cádis | — | 2h30 | — | [desde 780 € (2)](/en/cities/cadiz/activities/cordoba-private-day-trip-from-cadiz) |
+| Sevilha | AVE, cerca de 45 min | 1h30 | [desde 109 € \*](/en/cities/sevilla/activities/cordoba-full-day-essential-mezquita-tour-from-seville) | [de comboio: 432 € (2) · 668 € (4) \*](/en/cities/sevilla/activities/cordoba-by-train-private-day-trip-from-seville) · [de carro com guia: 780 € (2) · 960 € (4) \*](/en/cities/sevilla/activities/cordoba-private-day-trip-from-seville-mosque-jewish-quarter-guide) |
+| Málaga | alta velocidade, pouco menos de 1 h | 1h50 | [desde 76 € \*](/en/cities/malaga/activities/cordoba-mosque-day-trip-from-malaga) | [750 € (2) · 920 € (4) \*](/en/cities/malaga/activities/cordoba-private-day-trip-from-malaga) |
+| Granada | — | cerca de 2 h | — | [800 € (2) · 1.040 € (4) \*](/en/cities/granada/activities/cordoba-private-day-trip-from-granada) |
+| Cádis | — | 2h30 | — | [desde 780 € (2) \*](/en/cities/cadiz/activities/cordoba-private-day-trip-from-cadiz) |
+
+\* Estas atividades fazem-se só em espanhol e inglês.
 
 Preços das fichas à data deste guia; podem variar conforme a data.
 
@@ -61,7 +63,7 @@ Preços das fichas à data deste guia; podem variar conforme a data.
 
 ## Já em Córdova: visitas guiadas privadas
 
-Se chegar por conta própria e quiser um guia só para o seu grupo: [Mesquita-Catedral e Judiaria em privado](/en/cities/cordoba/activities/cordoba-mosque-jewish-quarter-private-tour) (260 € para 2, 396 € para 4, 2h30) ou [só a Mesquita-Catedral](/en/cities/cordoba/activities/cordoba-mosque-cathedral-private-tour) (210 € para 2, 1h30).
+Se chegar por conta própria e quiser um guia só para o seu grupo: [Mesquita-Catedral e Judiaria em privado](/en/cities/cordoba/activities/cordoba-mosque-jewish-quarter-private-tour) (só em espanhol e inglês) (260 € para 2, 396 € para 4, 2h30) ou [só a Mesquita-Catedral](/en/cities/cordoba/activities/cordoba-mosque-cathedral-private-tour) (só em espanhol e inglês) (210 € para 2, 1h30).
 
 ## Dicas
 

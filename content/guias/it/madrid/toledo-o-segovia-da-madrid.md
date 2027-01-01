@@ -74,7 +74,7 @@ Toledo è un'intera città medievale su un'ansa del Tago, dove cristiani, ebrei 
 
 Il **braccialetto turistico** (14 €) include sette di questi monumenti minori e conviene dal quarto in poi. Ciò che Toledo richiede è tempo e gambe: il centro storico è in salita e a luglio e agosto si superano i 35 °C. Se arrivi alle 11:00 e riparti alle 17:00, resti a metà.
 
-Il programma ora per ora è in [Toledo da Madrid in 1 giorno](/it/guides/madrid/toledo-da-madrid-in-un-giorno). Se preferisci trovarlo già fatto, l'[escursione di un'intera giornata a Toledo con ingresso alla Cattedrale](/en/cities/madrid/activities/toledo-full-day-from-madrid) include Cattedrale, Santo Tomé e Santa María la Blanca.
+Il programma ora per ora è in [Toledo da Madrid in 1 giorno](/it/guides/madrid/toledo-da-madrid-in-un-giorno). Se preferisci trovarlo già fatto, l'[escursione di un'intera giornata a Toledo con ingresso alla Cattedrale](/en/cities/madrid/activities/toledo-full-day-from-madrid) (solo in spagnolo e inglese) include Cattedrale, Santo Tomé e Santa María la Blanca.
 
 [actividad: excursion-toledo-dia-completo]
 
@@ -86,7 +86,7 @@ Segovia si percorre in linea retta, e questo fa parte del suo fascino: arrivi al
 - **Il cibo:** il maialino arrosto è il motivo per cui molti madrileni tornano a Segovia. Prenota un tavolo se vai nel fine settimana.
 - **Il clima:** a circa 1.000 metri di altitudine, d'estate al tramonto rinfresca; in inverno fa freddo davvero.
 
-In cinque o sei ore vedi l'essenziale senza fretta e pranzi con calma; l'itinerario passo per passo è in [cosa vedere a Segovia in un giorno](/it/guides/madrid/cosa-vedere-a-segovia-in-un-giorno). Per questo Segovia si abbina così spesso ad [Ávila](/it/guides/madrid/cosa-vedere-ad-avila-in-un-giorno) nella stessa escursione, come in [Ávila e Segovia con ingressi inclusi](/en/cities/madrid/activities/avila-segovia-day-trip-with-tickets). E se vuoi vedere acquedotto, Cattedrale e Alcázar tutti insieme, il [volo in mongolfiera su Segovia](/en/cities/madrid/activities/segovia-hot-air-balloon-ride) è il modo più memorabile.
+In cinque o sei ore vedi l'essenziale senza fretta e pranzi con calma; l'itinerario passo per passo è in [cosa vedere a Segovia in un giorno](/it/guides/madrid/cosa-vedere-a-segovia-in-un-giorno). Per questo Segovia si abbina così spesso ad [Ávila](/it/guides/madrid/cosa-vedere-ad-avila-in-un-giorno) nella stessa escursione, come in [Ávila e Segovia con ingressi inclusi](/en/cities/madrid/activities/avila-segovia-day-trip-with-tickets). E se vuoi vedere acquedotto, Cattedrale e Alcázar tutti insieme, il [volo in mongolfiera su Segovia](/en/cities/madrid/activities/segovia-hot-air-balloon-ride) (solo in spagnolo e inglese) è il modo più memorabile.
 
 [actividad: excursion-avila-segovia-con-entradas]
 
@@ -114,7 +114,7 @@ In cinque o sei ore vedi l'essenziale senza fretta e pranzi con calma; l'itinera
 
 ## E tutte e due nello stesso giorno?
 
-Si può fare con un'escursione organizzata come [Segovia e Toledo in un giorno con l'Alcázar](/en/cities/madrid/activities/toledo-and-segovia-with-alcazar-from-madrid): è economica e molto apprezzata, ma sono circa 12 ore con due di autobus tra le città, e la visita di ciascuna resta corta. Se hai due giorni, fanne una al giorno. Se ne hai solo uno, scegli e goditela bene.
+Si può fare con un'escursione organizzata come [Segovia e Toledo in un giorno con l'Alcázar](/en/cities/madrid/activities/toledo-and-segovia-with-alcazar-from-madrid) (solo in spagnolo e inglese): è economica e molto apprezzata, ma sono circa 12 ore con due di autobus tra le città, e la visita di ciascuna resta corta. Se hai due giorni, fanne una al giorno. Se ne hai solo uno, scegli e goditela bene.
 
 ## Altre gite di un giorno da Madrid (2026)
 

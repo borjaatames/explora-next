@@ -64,7 +64,7 @@ La Mosquée-cathédrale de Cordoue vend ses billets par date et par horaire, mai
 | La plus populaire | [Visite guidée coupe-file de la Mosquée-cathédrale](/fr/cities/cordoba/activities/mosquee-cathedrale-visite-guidee-coupe-file), 4,6★ (10 966) | 32 € |
 | La Mosquée et le vieux quartier en une matinée | [Mosquée et Juderia avec billets](/fr/cities/cordoba/activities/cordoue-visite-guidee-mosquee-juiverie-billets), 4,5★ (2 200) | 34 € |
 | Avec guide en français | [Cordoue : visite guidée coupe-file de la Mosquée, de la Juiverie et de l'Alcázar](/fr/cities/cordoba/activities/cordoue-visite-guidee-mosquee-juiverie-alcazar-coupe-file), 4,6★ (5 779) | 49 € |
-| En privé, avec la Juderia | [Visite privée de la Mosquée et de la Juderia](/en/cities/cordoba/activities/cordoba-mosque-jewish-quarter-private-tour), 5★ (130) | 260 € par groupe |
+| En privé, avec la Juderia | [Visite privée de la Mosquée et de la Juderia](/en/cities/cordoba/activities/cordoba-mosque-jewish-quarter-private-tour) (uniquement en espagnol et anglais), 5★ (130) | 260 € par groupe |
 
 ## 1. Revérifiez le site officiel, et le guichet
 

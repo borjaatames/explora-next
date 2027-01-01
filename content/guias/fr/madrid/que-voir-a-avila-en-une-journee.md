@@ -115,7 +115,7 @@ Les gares ferroviaire et routière sont voisines, à l'est et hors des remparts 
 
 ## Excursion organisée ou par vous-même
 
-Par vous-même, Ávila se visite mieux : du temps pour les remparts, un déjeuner sans regarder l'heure et les Cuatro Postes au coucher du soleil. Les excursions la combinent avec une autre ville et ne lui donnent qu'une demi-journée. Pour la voir avec Ségovie, l'[excursion Ávila et Ségovie avec entrées](/en/cities/madrid/activities/avila-segovia-day-trip-with-tickets) (dès 79 €) inclut San Vicente, la cathédrale et l'Alcazar de Ségovie ; l'[option économique](/en/cities/madrid/activities/avila-segovia-budget-day-trip) (dès 51 €) montre les remparts de l'extérieur. Celle d'[Ávila et Salamanque](/en/cities/madrid/activities/avila-salamanca-day-trip) (dès 92 €) dure 11 heures, avec montée sur les remparts si vous choisissez l'option avec entrées.
+Par vous-même, Ávila se visite mieux : du temps pour les remparts, un déjeuner sans regarder l'heure et les Cuatro Postes au coucher du soleil. Les excursions la combinent avec une autre ville et ne lui donnent qu'une demi-journée. Pour la voir avec Ségovie, l'[excursion Ávila et Ségovie avec entrées](/en/cities/madrid/activities/avila-segovia-day-trip-with-tickets) (uniquement en espagnol et anglais) (dès 79 €) inclut San Vicente, la cathédrale et l'Alcazar de Ségovie ; l'[option économique](/en/cities/madrid/activities/avila-segovia-budget-day-trip) (uniquement en espagnol et anglais) (dès 51 €) montre les remparts de l'extérieur. Celle d'[Ávila et Salamanque](/en/cities/madrid/activities/avila-salamanca-day-trip) (uniquement en espagnol et anglais) (dès 92 €) dure 11 heures, avec montée sur les remparts si vous choisissez l'option avec entrées.
 
 ## Ávila, Ségovie ou Tolède
 

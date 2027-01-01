@@ -54,7 +54,7 @@ Un addio al nubilato o al celibato a Madrid si risolve bene con tre elementi: qu
 
 | Attività | Durata | Prezzo | Per quale gruppo |
 | --- | --- | --- | --- |
-| [Tuk-tuk festa privato con musica](/en/cities/madrid/activities/madrid-private-party-tuk-tuk-tour-music) | 1 h 30 min | 150 € a tuk-tuk | Inizio del pomeriggio, gruppi che vogliono qualcosa tutto per sé |
+| [Tuk-tuk festa privato con musica](/en/cities/madrid/activities/madrid-private-party-tuk-tuk-tour-music) (solo in spagnolo e inglese) | 1 h 30 min | 150 € a tuk-tuk | Inizio del pomeriggio, gruppi che vogliono qualcosa tutto per sé |
 | [Tour enogastronomico a Madrid: bar nascosti, tapas e vino spagnolo](/it/cities/madrid/activities/madrid-tour-vini-tapas-bar-nascosti) | 3 h | 90 € a persona | Quattro soste in bar indipendenti, taverne tradizionali e banchi del mercato |
 | [Laboratorio di paella e sangria](/en/cities/madrid/activities/madrid-paella-sangria-workshop-city-center) (solo in spagnolo e inglese) | 3 h | 59 € a persona | Qualsiasi gruppo, anche misto o con la famiglia |
 | [Pub crawl: 3 bar e discoteca](/it/cities/madrid/activities/madrid-pub-crawl-bar-discoteca-shot) | 5 h | 17 € a persona | Maggiorenni che vogliono fare notte |
@@ -63,7 +63,7 @@ Un addio al nubilato o al celibato a Madrid si risolve bene con tre elementi: qu
 | [Tour privato delle taverne più antiche di Madrid](/it/cities/madrid/activities/madrid-tour-privato-taverne-storiche) | 2 h 10 min | 127 € a persona | Passeggiata privata di 2 h 10 min tra taverne con oltre 100 e 200 anni di storia |
 | [Birra artigianale e tapas a Malasaña](/en/cities/madrid/activities/craft-beer-tapas-tour-malasana-madrid) (solo in inglese) | 3 h | 85,50 € a persona | Amanti della birra; in inglese, fino a 15 per prenotazione |
 | [Tour di tapas, taverne e storia](/en/cities/madrid/activities/madrid-tapas-taverns-history-tour) | 3 h 30 min | da 63 € a persona | Cena di tapas guidata nei bar storici del centro; in inglese o spagnolo |
-| [Cantina di famiglia con sommelier](/en/cities/madrid/activities/madrid-family-winery-half-day-sommelier-tasting) | 4 h 30 min | 110 € a persona | Addio tranquillo di giorno; massimo 8 |
+| [Cantina di famiglia con sommelier](/en/cities/madrid/activities/madrid-family-winery-half-day-sommelier-tasting) (solo in spagnolo e inglese) | 4 h 30 min | 110 € a persona | Addio tranquillo di giorno; massimo 8 |
 
 Prezzi «da» di ogni scheda al 1° novembre 2026; possono variare in base alla data e all'opzione.
 

@@ -51,9 +51,11 @@ In Córdoba haben alle Bruderschaften dasselbe Ziel: die Mezquita-Kathedrale. Ei
 | Plan | Dauer | Preis ab |
 | --- | --- | --- |
 | [Mezquita-Kathedrale: Führung ohne Anstehen](/en/cities/cordoba/activities/mosque-cathedral-skip-the-line-guided-tour), 4,60★ (10.966) | 1 h 30 min | 32 € |
-| [Mezquita, Judenviertel und Alcázar mit Guide](/en/cities/cordoba/activities/mosque-jewish-quarter-alcazar-skip-line-tour), 4,60★ (5.779) | 3 h 30 min | 49 € |
-| [Patios von Córdoba: Tour mit Eintritt](/en/cities/cordoba/activities/cordoba-patios-tour-with-tickets), 4,30★ (1.106) | 2 h | 20 € |
-| [Medina Azahara: Führung](/en/cities/cordoba/activities/medina-azahara-3-hour-guided-tour), 4,60★ (1.034) | 3 h | 18 € |
+| [Mezquita, Judenviertel und Alcázar mit Guide \*](/en/cities/cordoba/activities/mosque-jewish-quarter-alcazar-skip-line-tour), 4,60★ (5.779) | 3 h 30 min | 49 € |
+| [Patios von Córdoba: Tour mit Eintritt](/en/cities/cordoba/activities/cordoba-patios-tour-with-tickets) (nur auf Spanisch und Englisch), 4,30★ (1.106) | 2 h | 20 € |
+| [Medina Azahara: Führung](/en/cities/cordoba/activities/medina-azahara-3-hour-guided-tour) (nur auf Spanisch), 4,60★ (1.034) | 3 h | 18 € |
+
+\* Diese Aktivitäten gibt es nur auf Spanisch, Englisch und Französisch.
 
 **Achtung bei der Mezquita-Kathedrale:** In der Karwoche ändert sie ihre Öffnungszeiten und schließt früher. Buchen Sie den Besuch für den Vormittag; Einzelheiten stehen in unserem Guide [Mezquita-Kathedrale besuchen](/de/guides/cordoba/mezquita-catedral-besichtigen).
 

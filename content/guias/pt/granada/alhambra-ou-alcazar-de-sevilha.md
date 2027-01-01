@@ -70,7 +70,7 @@ A Alhambra não é um palácio: é uma cidade amuralhada sobre uma colina, com t
 
 O preço dessa grandeza é a logística. O bilhete dá-lhe **uma hora fixa para os Palácios Nasridas** com apenas 30 minutos de margem, a visita completa leva **cerca de 4 horas** e há bastantes subidas. Os bilhetes saem até um ano antes e as manhãs de primavera desaparecem com semanas de antecedência. Se se vai organizar com tempo, nada disto importa; se for à última hora, pesa.
 
-Para escolher o formato, veja [como visitar a Alhambra](/pt/guides/granada/alhambra-como-visitar). Se quiser que lha expliquem, a opção mais escolhida é a [visita guiada à Alhambra e aos Nasridas](/en/cities/granada/activities/alhambra-generalife-guided-tour).
+Para escolher o formato, veja [como visitar a Alhambra](/pt/guides/granada/alhambra-como-visitar). Se quiser que lha expliquem, a opção mais escolhida é a [visita guiada à Alhambra e aos Nasridas](/en/cities/granada/activities/alhambra-generalife-guided-tour) (só em espanhol, inglês, alemão, francês e italiano).
 
 [actividad: visita-guiada-alhambra-generalife]
 
@@ -87,7 +87,7 @@ E na logística ganha em tudo:
 - **Mais fácil de conseguir:** mesmo que o site apareça esgotado, a bilheteira do Patio de Banderas guarda alguns bilhetes por intervalo para o próprio dia. Contamos isso em [o que fazer se os bilhetes do Alcázar estiverem esgotados](/pt/guides/sevilla/alcazar-de-sevilha-bilhetes-esgotados).
 - **Grátis às segundas:** na última hora de abertura, com reserva online e lugares que voam.
 
-Se não quiser guia, o [bilhete para o Real Alcázar com hora](/pt/cities/sevilla/activities/real-alcazar-sevilha-bilhete-entrada) é o mais direto; se também for ver a Catedral, a [visita com acesso prioritário à Catedral, Giralda e Alcázar](/en/cities/sevilla/activities/seville-priority-access-cathedral-giralda-alcazar-tour) resolve a manhã. Todos os detalhes em [como visitar o Real Alcázar](/pt/guides/sevilla/alcazar-de-sevilha-como-visitar).
+Se não quiser guia, o [bilhete para o Real Alcázar com hora](/pt/cities/sevilla/activities/real-alcazar-sevilha-bilhete-entrada) é o mais direto; se também for ver a Catedral, a [visita com acesso prioritário à Catedral, Giralda e Alcázar](/en/cities/sevilla/activities/seville-priority-access-cathedral-giralda-alcazar-tour) (só em espanhol e inglês) resolve a manhã. Todos os detalhes em [como visitar o Real Alcázar](/pt/guides/sevilla/alcazar-de-sevilha-como-visitar).
 
 ## Quem deve escolher cada um
 
@@ -115,7 +115,7 @@ A excursão de um dia de Sevilha à Alhambra existe, mas são cerca de 6 horas d
 
 ## Se a Alhambra já estiver esgotada
 
-Antes de mudar de plano, veja na véspera à noite no site oficial, o Granada Card e as visitas guiadas que incluem o bilhete. E se só restarem noites, a [visita noturna aos Palácios Nasridas](/en/cities/granada/activities/alhambra-night-tour) é outra experiência, mas não um remendo. Explicamos passo a passo em [bilhetes da Alhambra esgotados](/pt/guides/granada/alhambra-bilhetes-esgotados) e comparamos operadores em [que tour da Alhambra escolher](/pt/guides/granada/alhambra-que-tour-escolher).
+Antes de mudar de plano, veja na véspera à noite no site oficial, o Granada Card e as visitas guiadas que incluem o bilhete. E se só restarem noites, a [visita noturna aos Palácios Nasridas](/en/cities/granada/activities/alhambra-night-tour) (só em espanhol e inglês) é outra experiência, mas não um remendo. Explicamos passo a passo em [bilhetes da Alhambra esgotados](/pt/guides/granada/alhambra-bilhetes-esgotados) e comparamos operadores em [que tour da Alhambra escolher](/pt/guides/granada/alhambra-que-tour-escolher).
 
 [actividad: entrada-y-tour-guiado-alhambra]
 

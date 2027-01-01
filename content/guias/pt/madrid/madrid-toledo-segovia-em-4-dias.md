@@ -124,7 +124,7 @@ Se preferir ir com tudo resolvido, a excursão de dia inteiro inclui autocarro, 
 
 **Tarde:** desça pelo bairro de los Caballeros ou pela judiaria até ao aqueduto e regresse a Madrid sem pressa. Segóvia fica a cerca de 1.000 metros: leve agasalho de outubro a abril. Mais paragens e tempos de visita em [o que ver em Segóvia num dia](/pt/guides/madrid/o-que-ver-em-segovia-num-dia).
 
-Para quem não quer organizar nada, a excursão de Ávila e Segóvia com bilhetes inclui as duas muralhas e o Alcázar no mesmo dia; e, para algo diferente, o [voo de balão sobre Segóvia](/en/cities/madrid/activities/segovia-hot-air-balloon-ride) ao amanhecer, com pequeno-almoço e cava (desde 205 €).
+Para quem não quer organizar nada, a excursão de Ávila e Segóvia com bilhetes inclui as duas muralhas e o Alcázar no mesmo dia; e, para algo diferente, o [voo de balão sobre Segóvia](/en/cities/madrid/activities/segovia-hot-air-balloon-ride) (só em espanhol e inglês) ao amanhecer, com pequeno-almoço e cava (desde 205 €).
 
 [actividad: excursion-avila-segovia-con-entradas]
 
@@ -142,7 +142,7 @@ O alojamento em Madrid, em quarto duplo de gama média, costuma ser o maior gast
 
 ## Variantes
 
-- **Com 3 dias:** Madrid num e a excursão combinada de [Segóvia e Toledo num dia](/en/cities/madrid/activities/toledo-and-segovia-with-alcazar-from-madrid) (desde 41 €), sabendo que são cerca de 12 horas.
+- **Com 3 dias:** Madrid num e a excursão combinada de [Segóvia e Toledo num dia](/en/cities/madrid/activities/toledo-and-segovia-with-alcazar-from-madrid) (só em espanhol e inglês) (desde 41 €), sabendo que são cerca de 12 horas.
 - **Com crianças:** Segóvia é a que mais compensa (o Alcázar parece um castelo de conto de fadas e quase não há subidas); em Toledo, use as escadas rolantes de Recaredo e o autocarro. Mais em [Madrid com crianças](/pt/guides/madrid/madrid-com-criancas).
 - **Se chover:** em Toledo a Catedral, Santo Tomé e as sinagogas são cobertos; em Madrid, troque o Retiro pelo Thyssen (14 €).
 - **Toledo ou Segóvia, se só couber uma?** Analisamo-lo em [Toledo ou Segóvia a partir de Madrid](/pt/guides/madrid/toledo-ou-segovia-desde-madrid).

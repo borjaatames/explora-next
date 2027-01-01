@@ -62,10 +62,10 @@ Queste sei offerte descrivono lo stesso percorso — Alcazaba, Palazzi Nasridi e
 | [Visita guidata al Generalife](/it/cities/granada/activities/visita-guidata-alhambra-generalife) | 49 € | Il più economico dei sei. Ripartizione standard tra le tre aree |
 | [Alhambra e Palazzi Nasridi: tour privato salta la fila](/it/cities/granada/activities/alhambra-palazzi-nasridi-tour-privato-salta-fila) | 278 € per gruppo | Tour privato di circa 3 ore solo per il tuo gruppo |
 | [Palazzi Nasridi salta la fila](/en/cities/granada/activities/alhambra-nasrid-palaces-skip-the-line) (solo in spagnolo, inglese e francese) | 55 € | Stesso percorso, prezzo medio-alto |
-| [Visita guidata con biglietti](/en/cities/granada/activities/alhambra-guided-tour-with-tickets) | 99 € | Stesso percorso, il prezzo più alto del gruppo |
+| [Visita guidata con biglietti](/en/cities/granada/activities/alhambra-guided-tour-with-tickets) (solo in spagnolo, inglese e francese) | 99 € | Stesso percorso, il prezzo più alto del gruppo |
 | [Senza attese, Palazzi Nasridi](/it/cities/granada/activities/alhambra-palazzi-nasridi-visita-guidata-senza-attese) | 96 € | Tra i più cari del gruppo, senza differenze di contenuto che lo giustifichino |
 
-**Consiglio onesto**: in questo tour standard, ciò che determina davvero la tua esperienza è la fascia oraria d'ingresso ai Palazzi Nasridi che ti viene assegnata (è la stessa con qualunque operatore prenoti), non l'operatore in sé. Prenota quello più economico e con disponibilità nella tua data — di solito [Ingresso e visita guidata](/en/cities/granada/activities/alhambra-entry-and-guided-tour) (55 €) o [Visita guidata al Generalife](/it/cities/granada/activities/visita-guidata-alhambra-generalife) (49 €). L'unica differenza reale che abbiamo trovato è che [il tour in piccolo gruppo](/en/cities/granada/activities/alhambra-small-group-tour) dedica più tempo al Generalife, se per te i giardini contano più dei Palazzi.
+**Consiglio onesto**: in questo tour standard, ciò che determina davvero la tua esperienza è la fascia oraria d'ingresso ai Palazzi Nasridi che ti viene assegnata (è la stessa con qualunque operatore prenoti), non l'operatore in sé. Prenota quello più economico e con disponibilità nella tua data — di solito [Ingresso e visita guidata](/en/cities/granada/activities/alhambra-entry-and-guided-tour) (solo in spagnolo e inglese) (55 €) o [Visita guidata al Generalife](/it/cities/granada/activities/visita-guidata-alhambra-generalife) (49 €). L'unica differenza reale che abbiamo trovato è che [il tour in piccolo gruppo](/en/cities/granada/activities/alhambra-small-group-tour) (solo in spagnolo e inglese) dedica più tempo al Generalife, se per te i giardini contano più dei Palazzi.
 
 [actividad: alhambra-entry-and-guided-tour]
 
@@ -73,7 +73,7 @@ Queste sei offerte descrivono lo stesso percorso — Alcazaba, Palazzi Nasridi e
 
 | Opzione | Prezzo da | Perché è diversa |
 |---|---|---|
-| [Visita notturna](/en/cities/granada/activities/alhambra-night-tour) | 54 € | Un'altra fascia oraria (sera), 90 minuti invece di 3 ore, atmosfera e luce completamente diverse |
+| [Visita notturna](/en/cities/granada/activities/alhambra-night-tour) (solo in spagnolo e inglese) | 54 € | Un'altra fascia oraria (sera), 90 minuti invece di 3 ore, atmosfera e luce completamente diverse |
 | [Tour privato](/it/cities/granada/activities/alhambra-tour-privato) | 280 € | Una guida solo per il tuo gruppo, ritmo e contenuti su misura |
 | [Biglietto per i giardini del Generalife](/en/cities/granada/activities/alhambra-gardens-generalife-skip-line-ticket) | 17,50 € | Senza accesso ai Palazzi Nasridi — l'opzione se non hai trovato una fascia oraria per i Palazzi o vuoi vedere solo i giardini |
 | [Ingresso generale, senza guida](/en/cities/granada/activities/alhambra-general-admission-ticket) | 28 € | Il monumento completo con fascia oraria per i Palazzi Nasridi, al tuo ritmo |

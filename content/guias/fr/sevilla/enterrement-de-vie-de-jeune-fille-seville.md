@@ -54,7 +54,7 @@ Séville accueille beaucoup d'enterrements de vie de jeune fille et de garçon, 
 
 | Activité | Durée | Prix | Pour quel groupe |
 | --- | --- | --- | --- |
-| [Flamenco et tapas à Triana, en privé](/en/cities/sevilla/activities/flamenco-tapas-triana-private-tour-seville) | 4 h | 310 € pour 2, 540 € pour 4, 720 € pour 6 | La formule complète de fin d'après-midi et soirée |
+| [Flamenco et tapas à Triana, en privé](/en/cities/sevilla/activities/flamenco-tapas-triana-private-tour-seville) (uniquement en espagnol et anglais) | 4 h | 310 € pour 2, 540 € pour 4, 720 € pour 6 | La formule complète de fin d'après-midi et soirée |
 | [Tuk-tuk électrique privé (1 h)](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville) | 1 h | 89 € pour 2, 99 € jusqu'à 4 | Lancer l'après-midi avec des photos |
 | [Tuk-tuk électrique privé (2 h)](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville-2-hours) | 2 h | 155 € pour 2, 165 € jusqu'à 4 | Pour voir davantage la ville |
 | [Tapas à Triana, en privé](/en/cities/sevilla/activities/triana-tapas-private-tour-traditional-taverns) | 3 h | 211 € par personne (2 à 6) | Déjeuner ou dîner de tapas sans inconnus |

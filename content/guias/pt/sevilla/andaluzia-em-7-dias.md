@@ -110,13 +110,13 @@ Compre os comboios no site da Renfe assim que tiver datas: os preços baixos des
 
 ## Dia 4: Mesquita e comboio para Granada
 
-**8h30 — Mesquita-Catedral.** De segunda a sábado, das 8h30 às 9h30, a entrada é **gratuita** para visitantes individuais e sem grupos: a melhor hora do dia e grátis. Se preferir a visita completa com explicações, às 10h00 com bilhete de 15 € ou com o [tour guiado sem filas](/en/cities/cordoba/activities/mosque-cathedral-skip-the-line-guided-tour) (desde 32 €); em privado, o [tour da Mesquita e da Judiaria](/en/cities/cordoba/activities/cordoba-mosque-jewish-quarter-private-tour) (desde 260 € o grupo).
+**8h30 — Mesquita-Catedral.** De segunda a sábado, das 8h30 às 9h30, a entrada é **gratuita** para visitantes individuais e sem grupos: a melhor hora do dia e grátis. Se preferir a visita completa com explicações, às 10h00 com bilhete de 15 € ou com o [tour guiado sem filas](/en/cities/cordoba/activities/mosque-cathedral-skip-the-line-guided-tour) (só em espanhol, inglês, alemão, francês e italiano) (desde 32 €); em privado, o [tour da Mesquita e da Judiaria](/en/cities/cordoba/activities/cordoba-mosque-jewish-quarter-private-tour) (só em espanhol e inglês) (desde 260 € o grupo).
 
 **Meio-dia:** comboio para Granada (1h30). **Tarde:** deixe a mala, desça pela **Carrera del Darro** e suba ao **Albaicín** no miniautocarro C32 a partir da Plaza Nueva (1,60 €) ou a pé pela Cuesta del Chapiz (25 minutos). Pôr do sol no **miradouro de San Nicolás** e tapas grátis com cada imperial na calle Navas.
 
 ## Dia 5: a Alhambra
 
-**8h30 — Alhambra**, o dia inteiro gira à volta da sua hora dos Palácios Nasridas: só há **30 minutos de margem** e da entrada demora-se 30-45 minutos a pé até aos palácios. Alcazaba, Nasridas e Generalife somam cerca de 4 horas. Se não houver bilhetes, a [visita guiada com entrada incluída](/en/cities/granada/activities/alhambra-generalife-guided-tour) (desde 49 €) muitas vezes ainda tem lugares; em privado, o [tour sem filas só para vocês](/pt/cities/granada/activities/alhambra-palacios-nasridas-tour-privado-sem-filas) (desde 278 € o grupo).
+**8h30 — Alhambra**, o dia inteiro gira à volta da sua hora dos Palácios Nasridas: só há **30 minutos de margem** e da entrada demora-se 30-45 minutos a pé até aos palácios. Alcazaba, Nasridas e Generalife somam cerca de 4 horas. Se não houver bilhetes, a [visita guiada com entrada incluída](/en/cities/granada/activities/alhambra-generalife-guided-tour) (só em espanhol, inglês, alemão, francês e italiano) (desde 49 €) muitas vezes ainda tem lugares; em privado, o [tour sem filas só para vocês](/pt/cities/granada/activities/alhambra-palacios-nasridas-tour-privado-sem-filas) (desde 278 € o grupo).
 
 **Tarde:** Capela Real (7 €) com os túmulos dos Reis Católicos e a Catedral. **Noite:** zambra numa gruta do Sacromonte, 22-30 € com bebida. O detalhe está em [Granada num dia](/pt/guides/granada/granada-num-dia).
 
@@ -132,8 +132,8 @@ Manhã tranquila em Granada (o Realejo ou o Mosteiro da Cartuja, 7 €) e **Avan
 
 Autocarro a partir da estação de Málaga (1h45-2 h, cerca de oito por dia; aos fins de semana há menos diretos) ou excursão. Puente Nuevo sobre o desfiladeiro, a praça de touros, o bairro de La Ciudad e a descida aos miradouros; regresso a Málaga à tarde. As opções em detalhe estão em [Ronda a partir de Málaga](/pt/guides/malaga/ronda-a-partir-de-malaga):
 
-- **Em grupo:** [Ronda e Setenil de las Bodegas](/en/cities/malaga/activities/ronda-setenil-day-trip-from-malaga), desde 34 €.
-- **Em privado com recolha:** [excursão privada a Ronda](/en/cities/malaga/activities/ronda-private-day-trip-from-malaga), desde 580 € o grupo; para 4 pessoas fica em cerca de 180 € cada uma.
+- **Em grupo:** [Ronda e Setenil de las Bodegas](/en/cities/malaga/activities/ronda-setenil-day-trip-from-malaga) (só em espanhol e inglês), desde 34 €.
+- **Em privado com recolha:** [excursão privada a Ronda](/en/cities/malaga/activities/ronda-private-day-trip-from-malaga) (só em espanhol e inglês), desde 580 € o grupo; para 4 pessoas fica em cerca de 180 € cada uma.
 
 O aeroporto de Málaga fica a 12 minutos do centro no comboio suburbano C-1 (1,80 €), por isso pode voar na noite do dia 7 ou na manhã do dia 8.
 

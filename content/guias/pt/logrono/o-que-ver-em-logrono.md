@@ -57,10 +57,12 @@ faq:
 
 | Se procura… | Opção | Desde |
 | --- | --- | --- |
-| Pinchos com alguém de cá | [Logroño: pintxos and tapas tour with drinks](/en/cities/logrono/activities/logrono-pintxos-tapas-tour-drinks) | 125 € |
-| Uma adega na cidade | [Logroño: Viña Ijalba winery tour with 3-wine tasting](/en/cities/logrono/activities/logrono-vina-ijalba-winery-tour-3-wine-tasting), 4,7★ (59) | 25 € |
-| Uma cave do século XVI | [Logroño: secret 16th-century winery with lunch and transfer](/en/cities/logrono/activities/logrono-secret-16th-century-winery-lunch) | 325.19 € |
-| Três adegas num dia | [Rioja: Day Tour of Three Wineries with Tastings](/en/cities/logrono/activities/rioja-day-tour-three-wineries-tastings) | 350 € |
+| Pinchos com alguém de cá | [Logroño: rota de pintxos e tapas com bebidas](/en/cities/logrono/activities/logrono-pintxos-tapas-tour-drinks) (só em espanhol, inglês e francês) | 125 € |
+| Uma adega na cidade | [Logroño: visita à adega Viña Ijalba com prova de 3 vinhos \*](/en/cities/logrono/activities/logrono-vina-ijalba-winery-tour-3-wine-tasting), 4,7★ (59) | 25 € |
+| Uma cave do século XVI | [Logroño: adega secreta do século XVI com almoço e transporte](/en/cities/logrono/activities/logrono-secret-16th-century-winery-lunch) (só em espanhol, inglês e italiano) | 325.19 € |
+| Três adegas num dia | [La Rioja: um dia em três adegas com provas \*](/en/cities/logrono/activities/rioja-day-tour-three-wineries-tastings) | 350 € |
+
+\* Estas atividades fazem-se só em espanhol e inglês.
 
 ## Roteiro a pé
 

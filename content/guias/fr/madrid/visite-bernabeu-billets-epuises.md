@@ -71,7 +71,7 @@ Le stade Santiago Bernabéu rénové est l'une des visites les plus demandées d
 | Acheter sur place | Guichet du stade | 40 € |
 | Entrer gratuitement | Il n'existe pas de visite gratuite | — |
 | Le billet, sans guide | [Tour Bernabéu, billet officiel](/en/cities/madrid/activities/bernabeu-entry-ticket), 4,5★ (23 468) | 37 € |
-| Avec guide et annulation gratuite | [Visite guidée avec un guide expert](/en/cities/madrid/activities/bernabeu-guided-tour), 4,1★ (1 532) | 58 € |
+| Avec guide et annulation gratuite | [Visite guidée avec un guide expert](/en/cities/madrid/activities/bernabeu-guided-tour) (uniquement en espagnol et anglais), 4,1★ (1 532) | 58 € |
 | Un autre stade à Madrid | [Visite du Riyadh Air Metropolitano](/en/cities/madrid/activities/wanda-metropolitano-atletico-tour), 4,7★ (2 188) | 25 € |
 | Le Bernabéu de l'extérieur | [Tuk-tuk privé : Bernabéu et Milla de Oro](/fr/cities/madrid/activities/madrid-tuk-tuk-prive-bernabeu-mile-d-or) | 79 € par tuk-tuk |
 

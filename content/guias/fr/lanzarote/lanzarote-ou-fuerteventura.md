@@ -55,10 +55,10 @@ Elles sont voisines et très différentes. Lanzarote est l'île des volcans et d
 | Activité | Durée | Prix à partir de |
 | --- | --- | --- |
 | [Lanzarote : Timanfaya en une demi-journée](/en/cities/lanzarote/activities/timanfaya-national-park-half-day-tour), 4,30★ (2 901) | 4-6 h | 59 € |
-| [Lanzarote : tour de l'île en une journée](/en/cities/lanzarote/activities/lanzarote-full-day-island-tour), 4,70★ (3 379) | 9 h | 51 € |
+| [Lanzarote : tour de l'île en une journée](/en/cities/lanzarote/activities/lanzarote-full-day-island-tour) (uniquement en espagnol et anglais), 4,70★ (3 379) | 9 h | 51 € |
 | [Lanzarote : catamaran vers La Graciosa avec déjeuner](/en/cities/lanzarote/activities/la-graciosa-catamaran-cruise-lunch), 4,60★ (2 132) | 6 h | 66 € |
 | [Fuerteventura : ferry pour l'île de Lobos](/en/cities/fuerteventura/activities/fuerteventura-return-ferry-to-lobos-island-from-corralejo), 4,70★ (3 698) | 4 h | 17 € |
-| [Fuerteventura : safari en jeep à Cofete](/en/cities/fuerteventura/activities/cofete-jeep-safari-morro-jable), 4,50★ (2 679) | 3 h | 65 € |
+| [Fuerteventura : safari en jeep à Cofete](/en/cities/fuerteventura/activities/cofete-jeep-safari-morro-jable) (uniquement en espagnol, anglais, allemand et italien), 4,50★ (2 679) | 3 h | 65 € |
 | [Fuerteventura : sortie en bateau pour voir les dauphins](/en/cities/fuerteventura/activities/morro-jable-dolphin-whale-boat-trip), 4,20★ (5 490) | 2 h | 49 € |
 
 ## Laquelle choisir ? La réponse rapide

@@ -57,7 +57,7 @@ imagen_alt: "Elefantes no Bioparc de Valência"
 | [Bilhete para o Bioparc](/pt/cities/valencia/activities/bioparc-valencia-bilhete) | 4,8★ (2.988) | 29,5 € |
 | [Bilhete para o Oceanogràfic](/pt/cities/valencia/activities/oceanografic-valencia-bilhete) | 4,7★ (11.540) | 37 € |
 | [Bilhete combinado Oceanogràfic e Museu das Ciências](/pt/cities/valencia/activities/oceanografic-museu-ciencias-bilhete-combinado) | 4,7★ (2.797) | 39 € |
-| [Tour de tuk-tuk pelo centro, as praias e a Cidade das Artes](/en/cities/valencia/activities/valencia-tuk-tuk-tour-old-town-beaches) | 4,6★ (388) | 40 € |
+| [Tour de tuk-tuk pelo centro, as praias e a Cidade das Artes](/en/cities/valencia/activities/valencia-tuk-tuk-tour-old-town-beaches) (só em espanhol, inglês, alemão, francês e italiano) | 4,6★ (388) | 40 € |
 | [Passeio de catamarã de dia ou ao pôr do sol com bebida](/pt/cities/valencia/activities/passeio-catamara-valencia-por-do-sol) | 4,0★ (3.360) | 15 € |
 
 A chave com crianças em Valência é não tentar ver tudo. O centro histórico desfruta-se em doses curtas; o resto do tempo, água, animais e parque. Com isso, a cidade rende por si só.

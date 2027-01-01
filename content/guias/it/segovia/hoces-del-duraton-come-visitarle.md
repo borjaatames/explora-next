@@ -56,7 +56,7 @@ faq:
 | Se cerchi… | Opzione | Da |
 | --- | --- | --- |
 | A cavallo a Pedraza, a mezz'ora | [Pedraza: passeggiata a cavallo nella natura con picnic opzionale](/it/cities/segovia/activities/pedraza-passeggiata-cavallo-natura-picnic-opzionale) | 90 € |
-| Abbinare la città di Segovia | [Segovia monumental: tour with an official guide](/en/cities/segovia/activities/segovia-monumental-tour-official-guide), 4,9★ (33) | 9.25 € |
+| Abbinare la città di Segovia | [Segovia monumentale: visita con guida ufficiale](/en/cities/segovia/activities/segovia-monumental-tour-official-guide) (solo in spagnolo e inglese), 4,9★ (33) | 9.25 € |
 | Un altro modo di vedere la provincia: in mongolfiera | [Segovia: volo in mongolfiera all'alba con cava](/it/cities/segovia/activities/segovia-mongolfiera-alba-cava), 4,6★ (80) | 150 € |
 
 ## L'eremo di San Frutos

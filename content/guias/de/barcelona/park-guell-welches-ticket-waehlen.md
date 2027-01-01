@@ -95,7 +95,7 @@ Für den Park Güell gibt es zwei Tickets, die du einzeln buchen kannst: das Bas
 
 ## Wenn du lieber mit Guide gehst
 
-Im Park gibt es wenig Beschilderung. Wenn du Hintergrund willst, enthält die [Führung durch Sagrada Família und Park Güell](/en/cities/barcelona/activities/sagrada-familia-and-park-guell-guided-tour) (ab 104 €, 4 Stunden, 4,8/5 aus über 6.700 Bewertungen) beide Eintritte ohne Anstehen, einen Guide in beiden Monumenten und den Transfer dazwischen. Start ist um 10:00 Uhr an einem der Parkeingänge (Carrer d'Olot, 24), in Gruppen bis 16 Personen, und hier ist die Stornierung bis 24 Stunden vorher kostenlos. Die Türme der Sagrada Família sind nicht enthalten, und die Tour ist nicht für Rollstühle geeignet.
+Im Park gibt es wenig Beschilderung. Wenn du Hintergrund willst, enthält die [Führung durch Sagrada Família und Park Güell](/en/cities/barcelona/activities/sagrada-familia-and-park-guell-guided-tour) (nur auf Spanisch und Englisch) (ab 104 €, 4 Stunden, 4,8/5 aus über 6.700 Bewertungen) beide Eintritte ohne Anstehen, einen Guide in beiden Monumenten und den Transfer dazwischen. Start ist um 10:00 Uhr an einem der Parkeingänge (Carrer d'Olot, 24), in Gruppen bis 16 Personen, und hier ist die Stornierung bis 24 Stunden vorher kostenlos. Die Türme der Sagrada Família sind nicht enthalten, und die Tour ist nicht für Rollstühle geeignet.
 
 [actividad: sagrada-familia-park-guell-tour-guiado]
 

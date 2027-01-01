@@ -112,11 +112,13 @@ A excursão a partir de Las Palmas ao Roque Nublo, ao Pico de las Nieves e a Tej
 
 | Excursão | Duração | Preço desde |
 | --- | --- | --- |
-| [Tour privado panorâmico de táxi e a pé](/en/cities/gran-canaria/activities/las-palmas-private-panoramic-tour-taxi-walking), 4,8★ (37) | 3h30 | 100 € |
-| [Tour privado a pé por Triana e Vegueta com tapa](/en/cities/gran-canaria/activities/las-palmas-private-old-town-walking-tour-tapas), 4,7★ (219) | 2h30 | 55 € |
+| [Tour privado panorâmico de táxi e a pé \*](/en/cities/gran-canaria/activities/las-palmas-private-panoramic-tour-taxi-walking), 4,8★ (37) | 3h30 | 100 € |
+| [Tour privado a pé por Triana e Vegueta com tapa \*](/en/cities/gran-canaria/activities/las-palmas-private-old-town-walking-tour-tapas), 4,7★ (219) | 2h30 | 55 € |
 | [Aquário Poema del Mar, entrada sem filas](/pt/cities/gran-canaria/activities/las-palmas-aquario-poema-del-mar-bilhete-sem-filas), 4,8★ (4.610) | Bilhete de 1 dia | 29 € |
-| [Roque Nublo, Pico de las Nieves e Tejeda a partir de Las Palmas](/en/cities/gran-canaria/activities/roque-nublo-pico-de-las-nieves-tour-from-las-palmas), 4,7★ (1.283) | 8 h | 48 € |
-| [Tour de um dia por Gran Canaria a partir de Las Palmas](/en/cities/gran-canaria/activities/gran-canaria-day-tour-from-las-palmas), 4,6★ (716) | 7h30 | 48 € |
+| [Roque Nublo, Pico de las Nieves e Tejeda a partir de Las Palmas \*](/en/cities/gran-canaria/activities/roque-nublo-pico-de-las-nieves-tour-from-las-palmas), 4,7★ (1.283) | 8 h | 48 € |
+| [Tour de um dia por Gran Canaria a partir de Las Palmas \*](/en/cities/gran-canaria/activities/gran-canaria-day-tour-from-las-palmas), 4,6★ (716) | 7h30 | 48 € |
+
+\* Estas atividades fazem-se só em espanhol e inglês.
 
 O **Poema del Mar** fica no Muelle Sanapú, na mesma zona portuária: é o plano mais cómodo com crianças ou num dia de chuva.
 

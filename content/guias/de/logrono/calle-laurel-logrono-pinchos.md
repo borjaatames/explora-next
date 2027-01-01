@@ -55,8 +55,8 @@ faq:
 
 | Wenn du … suchst | Option | Ab |
 | --- | --- | --- |
-| Mit jemandem, der die Bars kennt | [Logroño: pintxos and tapas tour with drinks](/en/cities/logrono/activities/logrono-pintxos-tapas-tour-drinks) | 125 € |
-| Tagsüber Weingüter, am Ende Pinchos | [Rioja wine tour: 3 wineries and pintxos lunch](/en/cities/logrono/activities/rioja-wine-tour-3-wineries-pintxos), 5,0★ (7) | 390 € |
+| Mit jemandem, der die Bars kennt | [Logroño: Pintxos- und Tapastour mit Getränken](/en/cities/logrono/activities/logrono-pintxos-tapas-tour-drinks) (nur auf Spanisch, Englisch und Französisch) | 125 € |
+| Tagsüber Weingüter, am Ende Pinchos | [Weintour durch La Rioja: 3 Weingüter und Mittagessen mit Pintxos](/en/cities/logrono/activities/rioja-wine-tour-3-wineries-pintxos) (nur auf Spanisch und Englisch), 5,0★ (7) | 390 € |
 
 ## So funktioniert es
 

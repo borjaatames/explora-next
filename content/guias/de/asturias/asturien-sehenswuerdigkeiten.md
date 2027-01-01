@@ -58,11 +58,13 @@ faq:
 
 | Wenn du … suchst | Option | Ab |
 | --- | --- | --- |
-| Covadonga und die Seen ohne Fahren | [From Oviedo: Covadonga Lakes, Cangas de Onís and Lastres](/en/cities/asturias/activities/from-oviedo-covadonga-lakes-cangas-de-onis-lastres), 4,7★ (1000) | 39 € |
-| Die Dörfer der Westküste | [From Oviedo: Luarca, Cudillero and Avilés day trip](/en/cities/asturias/activities/from-oviedo-luarca-cudillero-aviles-day-trip), 4,7★ (217) | 42 € |
-| Die Ostküste | [From Oviedo: Llanes, Ribadesella, Fitu viewpoint and Tazones](/en/cities/asturias/activities/from-oviedo-llanes-ribadesella-fitu-tazones), 4,8★ (76) | 39 € |
-| Oviedo mit Guide | [Oviedo: historic centre walking tour](/en/cities/asturias/activities/oviedo-historic-centre-walking-tour), 4,8★ (84) | 12 € |
-| Picos de Europa | [Picos de Europa: Bulnes by funicular and Cabrales cheese cave](/en/cities/asturias/activities/picos-de-europa-bulnes-funicular-cabrales-cheese-cave), 4,5★ (186) | 69 € |
+| Covadonga und die Seen ohne Fahren | [Ab Oviedo: Seen von Covadonga, Cangas de Onís und Lastres](/en/cities/asturias/activities/from-oviedo-covadonga-lakes-cangas-de-onis-lastres) (nur auf Spanisch, Englisch, Französisch und Italienisch), 4,7★ (1000) | 39 € |
+| Die Dörfer der Westküste | [Ab Oviedo: Tagesausflug nach Luarca, Cudillero und Avilés \*](/en/cities/asturias/activities/from-oviedo-luarca-cudillero-aviles-day-trip), 4,7★ (217) | 42 € |
+| Die Ostküste | [Ab Oviedo: Llanes, Ribadesella, Aussichtspunkt Fitu und Tazones \*](/en/cities/asturias/activities/from-oviedo-llanes-ribadesella-fitu-tazones), 4,8★ (76) | 39 € |
+| Oviedo mit Guide | [Oviedo: Rundgang durch die Altstadt \*](/en/cities/asturias/activities/oviedo-historic-centre-walking-tour), 4,8★ (84) | 12 € |
+| Picos de Europa | [Picos de Europa: Bulnes mit der Standseilbahn und Cabrales-Käsehöhle \*](/en/cities/asturias/activities/picos-de-europa-bulnes-funicular-cabrales-cheese-cave), 4,5★ (186) | 69 € |
+
+\* Diese Aktivitäten gibt es nur auf Spanisch und Englisch.
 
 ## Route für 5 Tage
 

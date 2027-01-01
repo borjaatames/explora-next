@@ -82,7 +82,7 @@ Les horaires de l'après-midi sont pensés pour novembre, avec un coucher de sol
 
 [actividad: museo-prado-entrada]
 
-Si vous voulez qu'on vous emmène directement aux œuvres clés et qu'on vous les explique, la [visite guidée avec billet](/fr/cities/madrid/activities/musee-du-prado-visite-guidee-billet-inclus) est à partir de 49 € ; en privé, avec guide officiel et prise en charge à l'hôtel, il y a la [visite privée du Prado](/en/cities/madrid/activities/prado-museum-private-tour-official-guide) (à partir de 146 €).
+Si vous voulez qu'on vous emmène directement aux œuvres clés et qu'on vous les explique, la [visite guidée avec billet](/fr/cities/madrid/activities/musee-du-prado-visite-guidee-billet-inclus) est à partir de 49 € ; en privé, avec guide et billets inclus, il y a la [visite privée du Prado](/en/cities/madrid/activities/prado-museum-private-tour-tickets-included) (301,16 € pour deux).
 
 **12 h 45 — Barrio de las Letras**, à cinq minutes en traversant le Paseo del Prado : des citations de Cervantes et de Lope incrustées dans le pavé de la calle Huertas, la place Santa Ana et la maison de Lope de Vega vue de l'extérieur.
 

@@ -55,7 +55,7 @@ faq:
 
 | Se cerchi… | Opzione | Da |
 | --- | --- | --- |
-| Abbinarla a Úbeda e Baeza | [From Jaén: day trip to Úbeda and Baeza](/en/cities/jaen/activities/jaen-day-trip-ubeda-baeza), 5,0★ (1) | 150 € |
+| Abbinarla a Úbeda e Baeza | [Da Jaén: escursione di un giorno a Úbeda e Baeza](/en/cities/jaen/activities/jaen-day-trip-ubeda-baeza) (solo in spagnolo e inglese), 5,0★ (1) | 150 € |
 | Un'altra sierra di Jaén, in kayak | [Andújar: percorso in kayak sul bacino dell'Encinarejo](/it/cities/jaen/activities/andujar-kayak-bacino-encinarejo) | 23 € |
 
 ## Il paese di Cazorla

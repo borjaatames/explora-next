@@ -52,10 +52,12 @@ imagen_alt: "Scalinata della cattedrale di Girona"
 
 | Programma | Attività | Da |
 | --- | --- | --- |
-| Il più apprezzato | [Tour de Il Trono di Spade in gruppo ridotto](/en/cities/girona/activities/girona-game-of-thrones-small-group-tour), 4,9★ (951) | 25 € |
-| Solo per il tuo gruppo | [Tour privato de Il Trono di Spade](/en/cities/girona/activities/girona-game-of-thrones-private-tour), prezzo per gruppo | 260 € |
-| Storia di Girona e location | [Tour a piedi del Barri Vell](/en/cities/girona/activities/girona-walking-tour-small-group), 4,8★ (826) | 35 € |
+| Il più apprezzato | [Tour de Il Trono di Spade in gruppo ridotto \*](/en/cities/girona/activities/girona-game-of-thrones-small-group-tour), 4,9★ (951) | 25 € |
+| Solo per il tuo gruppo | [Tour privato de Il Trono di Spade \*](/en/cities/girona/activities/girona-game-of-thrones-private-tour), prezzo per gruppo | 260 € |
+| Storia di Girona e location | [Tour a piedi del Barri Vell \*](/en/cities/girona/activities/girona-walking-tour-small-group), 4,8★ (826) | 35 € |
 | La cattedrale dentro | [Cattedrale, Museu d'Art e Sant Feliu](/it/cities/girona/activities/girona-biglietto-cattedrale-museu-art-sant-feliu), 4,5★ (195) | 12 € |
+
+\* Queste attività si svolgono solo in spagnolo e inglese.
 
 Il tour in gruppo ridotto porta un iPad per confrontare ogni scena con il luogo reale.
 

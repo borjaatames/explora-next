@@ -57,8 +57,8 @@ Toledo è a poco più di mezz'ora da Madrid in AVE, ed è proprio questo il prob
 
 | Se cerchi… | Opzione | Da |
 | --- | --- | --- |
-| Non pensare a nulla | [Toledo giornata intera con guida e cattedrale](/en/cities/madrid/activities/toledo-full-day-from-madrid), 4,6★ (869) | 79 € |
-| Solo la cattedrale, con guida | [Visita guidata alla cattedrale di Toledo](/en/cities/madrid/activities/toledo-cathedral-guided-tour), 4,5★ (444) | 25 € |
+| Non pensare a nulla | [Toledo giornata intera con guida e cattedrale](/en/cities/madrid/activities/toledo-full-day-from-madrid) (solo in spagnolo e inglese), 4,6★ (869) | 79 € |
+| Solo la cattedrale, con guida | [Visita guidata alla cattedrale di Toledo](/en/cities/madrid/activities/toledo-cathedral-guided-tour) (solo in spagnolo e inglese), 4,5★ (444) | 25 € |
 | In autonomia e a poco | [Braccialetto turistico di 7 monumenti](/en/cities/madrid/activities/toledo-tourist-bracelet-7-monuments), 4,4★ (728) | 14 € |
 | Qualcosa di diverso | [Toledo e i mulini di Don Chisciotte, piccolo gruppo](/en/cities/madrid/activities/toledo-and-don-quixote-windmills-from-madrid), 4,9★ | 125 € |
 

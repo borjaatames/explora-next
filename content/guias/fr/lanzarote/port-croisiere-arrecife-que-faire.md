@@ -56,7 +56,7 @@ Lanzarote est une petite île, et c'est un atout pour les croisiéristes : depui
 | --- | --- | --- |
 | [Timanfaya, La Geria et El Golfo en demi-journée](/en/cities/lanzarote/activities/timanfaya-la-geria-half-day-tour), 4,5★ (793) | 5 h 30 | 63 € |
 | [Parc national de Timanfaya en demi-journée](/en/cities/lanzarote/activities/timanfaya-national-park-half-day-tour), 4,3★ (2 901) | 4-6 h | 59 € |
-| [Cueva de los Verdes et Jameos del Agua en demi-journée](/en/cities/lanzarote/activities/cueva-de-los-verdes-jameos-del-agua-half-day-tour), 4,4★ (416) | 5 h | 63 € |
+| [Cueva de los Verdes et Jameos del Agua en demi-journée](/en/cities/lanzarote/activities/cueva-de-los-verdes-jameos-del-agua-half-day-tour) (uniquement en espagnol, anglais et allemand), 4,4★ (416) | 5 h | 63 € |
 | [Le nord de Lanzarote en petit groupe](/en/cities/lanzarote/activities/northern-lanzarote-small-group-tour), 4,7★ (174) | 5 h | 75 € |
 | [Vignoble Finca Testeina avec dégustation de vin et de chocolat](/en/cities/lanzarote/activities/finca-testeina-vineyard-wine-chocolate-tasting), 4,8★ (504) | 1 h 30 | 24 € |
 

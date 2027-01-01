@@ -66,7 +66,7 @@ Les billets pour l'Alhambra s'achètent **jusqu'à un an à l'avance**, et au pr
 | Une entrée incluse avec un guide | [Visite guidée de l'Alhambra et des palais nasrides avec billets](/fr/cities/granada/activities/alhambra-visite-guidee-palais-nasrides-avec-billets), 4,9★ (1 018) | 99 € |
 | La plus populaire | [Visite guidée de l'Alhambra et des palais nasrides](/fr/cities/granada/activities/visite-guidee-alhambra-palais-nasrides-generalife), 4,7★ (21 100) | 49 € |
 | En petit groupe | [Alhambra : visite guidée en petit groupe avec palais nasrides et Generalife](/fr/cities/granada/activities/alhambra-generalife-palais-nasrides-visite-guidee-petit-groupe), 4,8★ (1 047) | 45 € |
-| S'il ne reste que le soir | [Visite nocturne des palais nasrides](/en/cities/granada/activities/alhambra-night-tour), 4,9★ (288) | 54 € |
+| S'il ne reste que le soir | [Visite nocturne des palais nasrides](/en/cities/granada/activities/alhambra-night-tour) (uniquement en espagnol et anglais), 4,9★ (288) | 54 € |
 | Sans les palais nasrides, moins cher | [Jardins, Generalife et Alcazaba](/en/cities/granada/activities/alhambra-gardens-generalife-skip-line-ticket), 4,5★ (2 256) | 17,50 € |
 
 ## 1. Revérifiez le site officiel (et au bon moment)

@@ -87,7 +87,7 @@ E sulla logistica vince su tutto:
 - **Più facile da ottenere:** anche se il sito risulta esaurito, la biglietteria del Patio de Banderas tiene da parte pochi biglietti per fascia per il giorno stesso. Lo raccontiamo in [cosa fare se i biglietti dell'Alcázar sono esauriti](/it/guides/sevilla/alcazar-siviglia-biglietti-esauriti).
 - **Gratis il lunedì:** nell'ultima ora di apertura, con prenotazione online e posti che volano.
 
-Se non vuoi la guida, il [biglietto per il Real Alcázar con orario](/it/cities/sevilla/activities/siviglia-biglietto-real-alcazar) è la soluzione più diretta; se vedrai anche la Cattedrale, la [visita con accesso prioritario a Cattedrale, Giralda e Alcázar](/en/cities/sevilla/activities/seville-priority-access-cathedral-giralda-alcazar-tour) risolve la mattinata. Tutti i dettagli in [come visitare il Real Alcázar](/it/guides/sevilla/real-alcazar-di-siviglia-come-visitarlo).
+Se non vuoi la guida, il [biglietto per il Real Alcázar con orario](/it/cities/sevilla/activities/siviglia-biglietto-real-alcazar) è la soluzione più diretta; se vedrai anche la Cattedrale, la [visita guidata in italiano di Cattedrale, Giralda e Alcázar](/en/cities/sevilla/activities/seville-cathedral-giralda-alcazar-guided-tour-tickets) risolve la mattinata. Tutti i dettagli in [come visitare il Real Alcázar](/it/guides/sevilla/real-alcazar-di-siviglia-come-visitarlo).
 
 ## Chi dovrebbe scegliere l'uno o l'altro
 
@@ -115,7 +115,7 @@ L'escursione di un giorno da Siviglia all'Alhambra esiste, ma sono circa 6 ore d
 
 ## Se l'Alhambra è già esaurita
 
-Prima di cambiare piano, controlla la sera prima sul sito ufficiale, la Granada Card e le visite guidate che includono l'ingresso. E se restano solo le sere, la [visita notturna ai Palazzi Nasridi](/en/cities/granada/activities/alhambra-night-tour) è un'altra esperienza, non un ripiego. Lo spieghiamo passo per passo in [biglietti dell'Alhambra esauriti](/it/guides/granada/alhambra-biglietti-esauriti) e confrontiamo gli operatori in [quale tour dell'Alhambra scegliere](/it/guides/granada/alhambra-quale-tour-scegliere).
+Prima di cambiare piano, controlla la sera prima sul sito ufficiale, la Granada Card e le visite guidate che includono l'ingresso. E se restano solo le sere, la [visita notturna ai Palazzi Nasridi](/en/cities/granada/activities/alhambra-night-tour) (solo in spagnolo e inglese) è un'altra esperienza, non un ripiego. Lo spieghiamo passo per passo in [biglietti dell'Alhambra esauriti](/it/guides/granada/alhambra-biglietti-esauriti) e confrontiamo gli operatori in [quale tour dell'Alhambra scegliere](/it/guides/granada/alhambra-quale-tour-scegliere).
 
 [actividad: entrada-y-tour-guiado-alhambra]
 

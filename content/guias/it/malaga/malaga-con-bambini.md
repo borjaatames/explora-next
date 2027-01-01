@@ -42,9 +42,9 @@ imagen_alt: "Lemuri al Bioparc Fuengirola"
 | Attività | Valutazione | Da |
 | --- | --- | --- |
 | [Catamarano nella baia](/it/cities/malaga/activities/malaga-giro-in-catamarano-al-tramonto) | 4,4★ (10.537) | 13 € |
-| [Grotte di Nerja e Frigiliana](/en/cities/malaga/activities/nerja-caves-frigiliana-from-malaga) | 4,6★ (3.192) | 69 € |
+| [Grotte di Nerja e Frigiliana](/en/cities/malaga/activities/nerja-caves-frigiliana-from-malaga) (solo in spagnolo e inglese) | 4,6★ (3.192) | 69 € |
 | [Alcazaba e Teatro Romano con guida](/it/cities/malaga/activities/malaga-visita-guidata-alcazaba-teatro-romano) | 4,7★ (7.412) | 13 € |
-| [Caminito del Rey (dagli 8 anni)](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga) | 4,9★ (19.083) | 54 € |
+| [Caminito del Rey (dagli 8 anni)](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga) (solo in spagnolo e inglese) | 4,9★ (19.083) | 54 € |
 
 La chiave è alternare: una mattina di castello o centro storico a piccole dosi e un pomeriggio di spiaggia o animali. Così Malaga rende senza stress.
 

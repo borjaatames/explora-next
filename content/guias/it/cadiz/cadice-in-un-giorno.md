@@ -1,7 +1,7 @@
 ---
 titulo: "Cadice in un giorno: la città più antica d'Occidente"
 descripcion: "Cosa vedere a Cadice in un giorno: Cattedrale, Torre Tavira, quartiere del Pópulo, La Viña e La Caleta. Un itinerario a piedi ora per ora, dove mangiare e cosa evitare."
-respuestaCorta: "Il centro storico di Cadice si gira in un giorno: la **Cattedrale e la Torre dell'Orologio** alle 9:30, il Pópulo e il Teatro Romano gratuito, la **camera oscura della Torre Tavira** e il Mercato Centrale. Pranza con pesce fritto nella **Viña**, poi chiudi alla **spiaggia della Caleta** al tramonto. Il treno da Siviglia impiega 1 h 40, e un tour guidato a piedi del centro storico costa da 20 €."
+respuestaCorta: "Il centro storico di Cadice si gira in un giorno: la **Cattedrale e la Torre dell'Orologio** alle 9:30, il Pópulo e il Teatro Romano gratuito, la **camera oscura della Torre Tavira** e il Mercato Centrale. Pranza con pesce fritto nella **Viña**, poi chiudi alla **spiaggia della Caleta** al tramonto. Il treno da Siviglia impiega 1 h 40, e un tour a piedi con guida in italiano costa da 29 €."
 categoria: "cadiz"
 slug: "cadice-in-un-giorno"
 fecha: "2026-09-13"
@@ -43,12 +43,14 @@ actividades:
 
 | Attività | Valutazione | Da |
 | --- | --- | --- |
-| [Tour guidato a piedi del centro storico](/en/cities/cadiz/activities/cadiz-guided-walking-tour) | 4,7★ (225) | 20 € |
+| [Tour a piedi delle cose imperdibili, anche privato](/en/cities/cadiz/activities/cadiz-must-see-walking-tour) | 4,7★ (112) | 29 € |
 | [Crociera in catamarano al tramonto con cava](/it/cities/cadiz/activities/cadice-crociera-in-catamarano-al-tramonto) | 4,6★ (856) | 27 € |
 | [Giro in catamarano nella baia di Cadice](/it/cities/cadiz/activities/cadice-giro-in-catamarano-baia) | 4,5★ (453) | 19 € |
-| [Jerez: visita alle Bodegas Fundador con degustazione di sherry e brandy](/en/cities/jerez-de-la-frontera/activities/bodegas-fundador-jerez-tasting-tour) | 4,8★ (959) | 18 € |
-| [Jerez: visita all'allevamento Yeguada de la Cartuja e spettacolo](/en/cities/jerez-de-la-frontera/activities/yeguada-de-la-cartuja-jerez-tour) | 4,8★ (1.097) | 19,50 € |
-| [Escursione di un giorno ai pueblos blancos della Sierra](/en/cities/cadiz/activities/white-villages-day-trip-from-cadiz) | 4,6★ (58) | 68 € |
+| [Jerez: visita alle Bodegas Fundador con degustazione di sherry e brandy \*](/en/cities/jerez-de-la-frontera/activities/bodegas-fundador-jerez-tasting-tour) | 4,8★ (959) | 18 € |
+| [Jerez: visita all'allevamento Yeguada de la Cartuja e spettacolo](/en/cities/jerez-de-la-frontera/activities/yeguada-de-la-cartuja-jerez-tour) (solo in spagnolo, inglese e tedesco) | 4,8★ (1.097) | 19,50 € |
+| [Escursione di un giorno ai pueblos blancos della Sierra \*](/en/cities/cadiz/activities/white-villages-day-trip-from-cadiz) | 4,6★ (58) | 68 € |
+
+\* Queste attività si svolgono solo in spagnolo e inglese.
 
 La chiave di Cadice non è un monumento, è la **luce** e il **mare su quattro lati**. È la "Tacita de Plata" (piccola tazza d'argento), una città di ironia, friggitorie e tramonti alla Caleta. Chi la vede solo di passaggio da Siviglia si porta a casa metà città; chi resta per il tramonto si porta a casa l'altra metà, che è la migliore.
 

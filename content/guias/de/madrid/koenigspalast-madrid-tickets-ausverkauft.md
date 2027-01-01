@@ -61,10 +61,12 @@ Der Königspalast in Madrid verkauft Tickets mit fester Uhrzeit auf der offiziel
 
 | Wenn du … suchst | Option | Ab |
 | --- | --- | --- |
-| Die beliebteste Option | [Führung ohne Anstehen mit Königlicher Waffenkammer](/en/cities/madrid/activities/royal-palace-skip-line-guided-tour-golden), 4,8★ (4.060) | 36 € |
-| Gruppe mit erfahrenem Guide | [Premium-Tour mit Tickets ohne Anstehen](/en/cities/madrid/activities/royal-palace-premium-tour-skip-line), 5★ (59) | 45 € |
-| Palast und Altstadt | [Königspalast und Almudena-Kathedrale](/en/cities/madrid/activities/royal-palace-almudena-cathedral-tour), 4,5★ (9) | 54 € |
-| Nur für euch | [Private Führung mit offiziellem Guide](/en/cities/madrid/activities/royal-palace-madrid-private-tour) | 140,63 € |
+| Die beliebteste Option | [Führung ohne Anstehen mit Königlicher Waffenkammer \*](/en/cities/madrid/activities/royal-palace-skip-line-guided-tour-golden), 4,8★ (4.060) | 36 € |
+| Gruppe mit erfahrenem Guide | [Premium-Tour mit Tickets ohne Anstehen \*](/en/cities/madrid/activities/royal-palace-premium-tour-skip-line), 5★ (59) | 45 € |
+| Palast und Altstadt | [Königspalast und Almudena-Kathedrale \*](/en/cities/madrid/activities/royal-palace-almudena-cathedral-tour), 4,5★ (9) | 54 € |
+| Nur für euch | [Private Führung mit offiziellem Guide](/en/cities/madrid/activities/royal-palace-madrid-private-tour) (nur auf Spanisch, Englisch und Italienisch) | 140,63 € |
+
+\* Diese Aktivitäten gibt es nur auf Spanisch und Englisch.
 
 ## 1. Schau noch einmal auf die offizielle Website
 

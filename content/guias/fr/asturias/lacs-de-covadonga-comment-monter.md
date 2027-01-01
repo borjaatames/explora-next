@@ -58,7 +58,7 @@ faq:
 | Si vous cherchez… | Option | À partir de |
 | --- | --- | --- |
 | Depuis Oviedo sans conduire | [Depuis Oviedo : lacs de Covadonga, Cangas de Onís et Lastres](/fr/cities/asturias/activities/depuis-oviedo-lacs-covadonga-cangas-de-onis-lastres), 4,7★ (1000) | 39 € |
-| Depuis Santander | [From Santander: Covadonga Lakes and Cangas de Onís](/en/cities/santander/activities/from-santander-covadonga-lakes-cangas-de-onis), 4,7★ (132) | 39 € |
+| Depuis Santander | [Depuis Santander : lacs de Covadonga et Cangas de Onís](/en/cities/santander/activities/from-santander-covadonga-lakes-cangas-de-onis) (uniquement en espagnol et anglais), 4,7★ (132) | 39 € |
 
 ## En voiture ou en bus
 

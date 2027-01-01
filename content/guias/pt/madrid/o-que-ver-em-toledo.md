@@ -97,7 +97,7 @@ A ordem lógica: entre pela Puerta de Bisagra, suba a Zocodover e à Catedral e 
 
 ### 1. Catedral Primaz
 
-Gótico do século XIII e a igreja mais rica de Espanha: a custódia de Arfe, o Transparente barroco, a sacristia com vários quadros de El Greco (entre eles *O Espólio*) e a sala capitular. É a visita mais longa e a que mais justifica o bilhete. **12 €** (reduzido 8 €, dos 8 aos 14 anos 6 €). **Segunda a sábado, 10:00-18:30; domingo, 14:00-18:30**; último acesso meia hora antes. Compre online em `catedralprimada.es` para evitar a fila. Para a perceber a sério, a [visita guiada à Catedral](/en/cities/madrid/activities/toledo-cathedral-guided-tour) compensa.
+Gótico do século XIII e a igreja mais rica de Espanha: a custódia de Arfe, o Transparente barroco, a sacristia com vários quadros de El Greco (entre eles *O Espólio*) e a sala capitular. É a visita mais longa e a que mais justifica o bilhete. **12 €** (reduzido 8 €, dos 8 aos 14 anos 6 €). **Segunda a sábado, 10:00-18:30; domingo, 14:00-18:30**; último acesso meia hora antes. Compre online em `catedralprimada.es` para evitar a fila. Para a perceber a sério, a [visita guiada à Catedral](/en/cities/madrid/activities/toledo-cathedral-guided-tour) (só em espanhol e inglês) compensa.
 
 ### 2. Igreja de Santo Tomé
 
@@ -170,7 +170,7 @@ O **passe de museus de Toledo** (5 €, válido cinco dias, só na bilheteira) j
 - **Não tente ver tudo.** Num dia cabem seis a oito locais bem vistos; o resto, por fora ou numa segunda visita.
 - **Como chegar desde Madrid:** o Avant demora 33 minutos desde Atocha. Horários, preços e como subir da estação ao centro em [comboio Madrid-Toledo](/pt/guides/madrid/comboio-madrid-toledo).
 
-Se preferir não organizar nada, a [excursão de dia inteiro desde Madrid](/en/cities/madrid/activities/toledo-full-day-from-madrid) inclui transporte, guia e entrada na Catedral; a de [Toledo e os moinhos de Dom Quixote](/en/cities/madrid/activities/toledo-and-don-quixote-windmills-from-madrid) junta Consuegra no mesmo dia.
+Se preferir não organizar nada, a [excursão de dia inteiro desde Madrid](/en/cities/madrid/activities/toledo-full-day-from-madrid) (só em espanhol e inglês) inclui transporte, guia e entrada na Catedral; a de [Toledo e os moinhos de Dom Quixote](/en/cities/madrid/activities/toledo-and-don-quixote-windmills-from-madrid) (só em espanhol, inglês, alemão, francês e italiano) junta Consuegra no mesmo dia.
 
 ## Numa frase
 

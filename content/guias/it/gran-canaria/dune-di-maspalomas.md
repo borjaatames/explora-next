@@ -49,8 +49,8 @@ imagen_alt: "Dune di Maspalomas al tramonto"
 | Attività | Valutazione | Da |
 | --- | --- | --- |
 | [Passeggiata in cammello sulle Dune di Maspalomas](/en/cities/gran-canaria/activities/maspalomas-dunes-camel-ride) | 4,5★ (5.263) | 18 € |
-| [Tour di 1 giorno da Las Palmas: Guayadeque, Maspalomas e Mogán](/en/cities/gran-canaria/activities/gran-canaria-day-tour-from-las-palmas) | 4,6★ (716) | 48 € |
-| [Buggy fuoristrada nei barrancos del sud](/en/cities/gran-canaria/activities/gran-canaria-off-road-buggy-tour) | 4,8★ (3.728) | 75 € |
+| [Tour di 1 giorno da Las Palmas: Guayadeque, Maspalomas e Mogán](/en/cities/gran-canaria/activities/gran-canaria-day-tour-from-las-palmas) (solo in spagnolo e inglese) | 4,6★ (716) | 48 € |
+| [Buggy fuoristrada nei barrancos del sud](/en/cities/gran-canaria/activities/gran-canaria-off-road-buggy-tour) (solo in spagnolo, inglese, tedesco e francese) | 4,8★ (3.728) | 75 € |
 
 [actividad: paseo-camello-dunas-maspalomas]
 

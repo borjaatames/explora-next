@@ -50,8 +50,8 @@ Granada tem a Semana Santa com o melhor cenário: as irmandades descem do Albaic
 
 | Plano | Duração | Preço desde |
 | --- | --- | --- |
-| [Alhambra e Generalife: visita guiada](/en/cities/granada/activities/alhambra-generalife-guided-tour), 4,70★ (24.576) | 3 h | 49 € |
-| [Albaicín e Sacromonte ao pôr do sol](/en/cities/granada/activities/albaicin-sacromonte-sunset-tour), 4,90★ (3.200) | 2 h 30 min | 15 € |
+| [Alhambra e Generalife: visita guiada em grupo reduzido com Palácios Nasridas](/en/cities/granada/activities/alhambra-generalife-small-group-guided-tour-skip-the-line) | Cerca de 3 horas | 59 € |
+| [Albaicín e Sacromonte ao pôr do sol](/en/cities/granada/activities/albaicin-sacromonte-sunset-tour) (só em espanhol e inglês), 4,90★ (3.200) | 2 h 30 min | 15 € |
 | [Granada das quatro culturas: tour privado](/en/cities/granada/activities/granada-four-cultures-private-walking-tour), 5★ (43) | 2-3 h | 180 € por grupo |
 | [Flamenco numa gruta do Sacromonte](/en/cities/granada/activities/flamenco-show-cueva-los-amayas-sacromonte), 4,70★ (1.922) | 1 h | 25 € |
 

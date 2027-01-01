@@ -114,11 +114,13 @@ San Sebastián fica a pouco mais de uma hora de estrada de Bilbau. Para lá esta
 | Excursão | Duração | Preço desde |
 | --- | --- | --- |
 | [Guggenheim Bilbao: visita VIP em grupo reduzido com bilhete](/pt/cities/bilbao/activities/guggenheim-bilbao-visita-vip-grupo-reduzido) | 2-2 h 30 min | 95 € |
-| [Tour privado a pé pelo centro e pelo Casco Viejo](/en/cities/bilbao/activities/bilbao-private-walking-tour-old-town-ribera), 4,6★ (133) | 2 h | 36 € |
+| [Tour privado a pé pelo centro e pelo Casco Viejo](/en/cities/bilbao/activities/bilbao-private-walking-tour-old-town-ribera) (só em espanhol, inglês e alemão), 4,6★ (133) | 2 h | 36 € |
 | [Guggenheim: visita guiada em espanhol com bilhete](/en/cities/bilbao/activities/guggenheim-bilbao-guided-tour-spanish), 4,9★ (182) | 2 h | 49 € |
-| [Getxo: percurso de bicicleta pela costa com pintxo](/en/cities/bilbao/activities/getxo-coastal-bike-tour-pintxos), 4,8★ (46) | 2h30 | 60 € |
-| [Tour de pintxos e bebidas pelo Casco Viejo](/en/cities/bilbao/activities/bilbao-pintxos-drinks-food-tour-old-town), 4,7★ (62) | 3h30 | 89 € |
-| [Gaztelugatxe, Mundaka e Gernika em privado](/en/cities/bilbao/activities/gaztelugatxe-mundaka-gernika-private-day-trip-from-bilbao) | 7 h | 920 € por grupo (1-2 pessoas) |
+| [Getxo: percurso de bicicleta pela costa com pintxo](/en/cities/bilbao/activities/getxo-coastal-bike-tour-pintxos) (só em inglês), 4,8★ (46) | 2h30 | 60 € |
+| [Tour de pintxos e bebidas pelo Casco Viejo \*](/en/cities/bilbao/activities/bilbao-pintxos-drinks-food-tour-old-town), 4,7★ (62) | 3h30 | 89 € |
+| [Gaztelugatxe, Mundaka e Gernika em privado \*](/en/cities/bilbao/activities/gaztelugatxe-mundaka-gernika-private-day-trip-from-bilbao) | 7 h | 920 € por grupo (1-2 pessoas) |
+
+\* Estas atividades fazem-se só em espanhol e inglês.
 
 A excursão privada a Gaztelugatxe faz a recolha no seu hotel de Bilbau: se chegar de cruzeiro, pergunte ao reservar se o podem ir buscar ao terminal de Getxo. Só encaixa em escalas de 9 horas ou mais.
 

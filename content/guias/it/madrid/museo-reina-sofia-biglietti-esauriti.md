@@ -72,8 +72,8 @@ Il Reina Sofía vende i biglietti per fasce orarie, e nei ponti, nei fine settim
 | Comprare sul posto | Biglietteria del museo, fino a 30 min prima della chiusura | 12 € |
 | Entrare gratis | Lunedì e da mercoledì a sabato, 19:00-21:00; domenica, 12:30-14:30 | 0 € |
 | Biglietto con orario, senza guida | [Biglietto per il Museo Reina Sofía](/en/cities/madrid/activities/reina-sofia-madrid-ticket), 4,5★ (10.347) | 12 € |
-| Guida e ingresso inclusi | [Visita guidata con il Guernica](/en/cities/madrid/activities/reina-sofia-museum-guided-tour-amigo-tours), 4,3★ (676) | 29,05 € |
-| Gruppo di massimo 6 | [Visita in piccolo gruppo](/en/cities/madrid/activities/reina-sofia-museum-small-group-guides-you-need), 4,9★ (418) | 45 € |
+| Guida e ingresso inclusi | [Visita guidata con il Guernica](/en/cities/madrid/activities/reina-sofia-museum-guided-tour-amigo-tours) (solo in spagnolo e inglese), 4,3★ (676) | 29,05 € |
+| Gruppo di massimo 6 | [Visita in piccolo gruppo](/en/cities/madrid/activities/reina-sofia-museum-small-group-guides-you-need) (solo in spagnolo e inglese), 4,9★ (418) | 45 € |
 | Solo per voi | [Visita privata con guida ufficiale](/it/cities/madrid/activities/museo-reina-sofia-tour-privato-guida) | 124 € |
 | Alternativa vicina | [Museo Thyssen-Bornemisza](/en/cities/madrid/activities/thyssen-museum-entry-ticket), 4,8★ (460) | 14 € |
 

@@ -50,7 +50,7 @@ imagen_alt: "A praia de Cofete vista do miradouro, com o maciço de Jandía"
 
 | Atividade | Avaliação | Desde |
 | --- | --- | --- |
-| [Tour a Cofete e à Villa Winter a partir de Jandía](/en/cities/fuerteventura/activities/cofete-villa-winter-tour) | 4,8★ (1.952) | 57 € |
+| [Tour a Cofete e à Villa Winter a partir de Jandía](/en/cities/fuerteventura/activities/cofete-villa-winter-tour) (só em inglês e alemão) | 4,8★ (1.952) | 57 € |
 | [Barco para ver golfinhos a partir de Morro Jable](/pt/cities/fuerteventura/activities/morro-jable-barco-golfinhos-bebidas-banho) | 4,2★ (5.490) | 49 € |
 | [Catamarã com comida e bebida a partir de Morro Jable](/pt/cities/fuerteventura/activities/morro-jable-catamara-magic-select-almoco-bebidas) | 4,4★ (1.786) | 79 € |
 

@@ -36,7 +36,7 @@ imagen_alt: "Paella valenciana nella sua paellera"
 
 | Attività | Valutazione | Da |
 | --- | --- | --- |
-| [Degustazione di birra artigianale e tapas a Ruzafa](/en/cities/valencia/activities/craft-beer-tapas-tasting-ruzafa) | 4,8★ (128) | 28,5 € |
+| [Degustazione di birra artigianale e tapas a Ruzafa](/en/cities/valencia/activities/craft-beer-tapas-tasting-ruzafa) (solo in spagnolo e inglese) | 4,8★ (128) | 28,5 € |
 
 La regola numero uno: **la paella valenciana non è la paella di frutti di mare**. Quella originale è di orto e di cortile, e si mangia a pranzo. Chi capisce questo ha già vinto metà della partita.
 

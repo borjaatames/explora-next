@@ -50,10 +50,12 @@ Cinco semanas de concursos e dez dias de festa na rua: o de Santa Cruz é o maio
 
 | Plano | Duração | Preço desde |
 | --- | --- | --- |
-| [Teide, Icod e Garachico desde Santa Cruz](/en/cities/tenerife/activities/from-santa-cruz-teide-volcano-icod-and-garachico-tour), 4,90★ (281) | 7 h 30 min | 75 € |
-| [Caminhada em Anaga com produtos locais](/en/cities/tenerife/activities/cruz-del-carmen-anaga-hike-with-local-products), 4,90★ (207) | 3 h 30 min | 55 € |
-| [Santa Cruz de bicicleta ou bicicleta elétrica](/en/cities/tenerife/activities/santa-cruz-de-tenerife-bike-and-e-bike-tour-of-the-city-highlights), 4,60★ (222) | 2 h 30 min | 26 € |
+| [Teide, Icod e Garachico desde Santa Cruz \*](/en/cities/tenerife/activities/from-santa-cruz-teide-volcano-icod-and-garachico-tour), 4,90★ (281) | 7 h 30 min | 75 € |
+| [Caminhada em Anaga com produtos locais](/en/cities/tenerife/activities/cruz-del-carmen-anaga-hike-with-local-products) (só em espanhol, inglês, alemão e francês), 4,90★ (207) | 3 h 30 min | 55 € |
+| [Santa Cruz de bicicleta ou bicicleta elétrica](/en/cities/tenerife/activities/santa-cruz-de-tenerife-bike-and-e-bike-tour-of-the-city-highlights) (só em espanhol, inglês, alemão, francês e italiano), 4,60★ (222) | 2 h 30 min | 26 € |
 | [Loro Parque: bilhete](/en/cities/tenerife/activities/loro-parque-tickets), 4,80★ (14.827) | 1 dia | 44 € |
+
+\* Estas atividades fazem-se só em espanhol e inglês.
 
 **Atenção às datas:** terça-feira, 23 de fevereiro, é feriado em Santa Cruz e nos dias grandes há ruas cortadas no centro. Reserve as excursões para as manhãs ou para os dias entre eventos.
 

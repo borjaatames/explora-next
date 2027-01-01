@@ -50,7 +50,7 @@ In Barcelona kommen die Heiligen Drei Könige übers Meer. Sie gehen im Hafen an
 | Plan | Dauer | Preis ab |
 | --- | --- | --- |
 | [Barcelona mit Kindern: Privattour mit Spielen und Churros](/en/cities/barcelona/activities/barcelona-private-family-tour-churros-games), 4,40★ (90) | 3 h | 76 € pro Person |
-| [Sagrada Família mit offiziellem Guide](/en/cities/barcelona/activities/sagrada-familia-official-guide-tour) | 1 h 30 min | 95 € |
+| [Sagrada Família: Führung ohne Anstehen mit offiziellem Guide](/en/cities/barcelona/activities/sagrada-familia-skip-the-line-tour-official-guide) | Etwa 1,5 Stunden | 54 € |
 | [Flamenco im Palau Dalmases](/en/cities/barcelona/activities/palau-dalmases-flamenco-show-17th-century-palace), 4,60★ (1.429) | 50-55 min | 30 € |
 
 **Achtung am 5. Januar:** Am Nachmittag wird der Verkehr am Hafen, am Paral·lel und an der Plaça d'Espanya gesperrt. Legen Sie Besichtigungen auf den Vormittag und prüfen Sie die Öffnungszeiten der Sagrada Família an diesen Tagen.

@@ -38,7 +38,7 @@ reservasArriba: true
 
 | Aktivität | Bewertung | Ab |
 | --- | --- | --- |
-| [Craft-Beer-Verkostung mit Tapas in Ruzafa](/en/cities/valencia/activities/craft-beer-tapas-tasting-ruzafa) | 4,8★ (128) | 28,5 € |
+| [Craft-Beer-Verkostung mit Tapas in Ruzafa](/en/cities/valencia/activities/craft-beer-tapas-tasting-ruzafa) (nur auf Spanisch und Englisch) | 4,8★ (128) | 28,5 € |
 
 Regel Nummer eins: **Die Paella valenciana ist keine Meeresfrüchte-Paella.** Das Original kommt aus Garten und Hühnerstall und wird mittags gegessen. Wer das verstanden hat, hat schon halb gewonnen.
 

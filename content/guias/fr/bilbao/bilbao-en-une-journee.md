@@ -42,13 +42,13 @@ actividades:
 
 | Activité | Note | À partir de |
 | --- | --- | --- |
-| [Visite à pied du Casco Viejo](/en/cities/bilbao/activities/bilbao-old-town-walking-tour) | 4,7★ (449) | 42 € |
+| [Visite à pied du Casco Viejo](/en/cities/bilbao/activities/bilbao-old-town-walking-tour) (uniquement en espagnol et anglais) | 4,7★ (449) | 42 € |
 | [Guggenheim Bilbao : l'art expliqué par des artistes](/fr/cities/bilbao/activities/guggenheim-bilbao-art-explique-par-des-artistes) | 4,9★ (129) | 90 € |
-| [Guggenheim avec guide et billet (en espagnol)](/en/cities/bilbao/activities/guggenheim-bilbao-guided-tour-spanish) (uniquement en espagnol) | 4,9★ (182) | 49 € |
-| [Tournée de pintxos avec vin](/en/cities/bilbao/activities/bilbao-pintxos-food-tour-wine) | 4,9★ (1 041) | 110 € |
+| [Guggenheim Bilbao : visite VIP en petit groupe avec billet](/en/cities/bilbao/activities/guggenheim-bilbao-vip-small-group-tour) | 4,5★ (763) | 95 € |
+| [Visite privée des pintxos dans la vieille ville avec un guide local](/en/cities/bilbao/activities/bilbao-private-pintxos-tour-old-town) | — | 95 € |
 | [Bateau sur la ría (1 h ou 2 h)](/fr/cities/bilbao/activities/bilbao-balade-bateau-ria-portugalete) | 4,2★ (3 389) | 15 € |
 | [Musée et stade de San Mamés](/fr/cities/bilbao/activities/san-mames-visite-stade-musee-athletic) | 4,8★ (1 710) | 16,5 € |
-| [Gaztelugatxe, Bermeo, Mundaka et Guernica avec txakoli](/en/cities/bilbao/activities/gaztelugatxe-bermeo-mundaka-guernica-from-bilbao) | 4,7★ (3 229) | 49 € |
+| [Gaztelugatxe, Bermeo, Mundaka et Guernica avec txakoli](/en/cities/bilbao/activities/gaztelugatxe-bermeo-mundaka-guernica-from-bilbao) (uniquement en espagnol et anglais) | 4,7★ (3 229) | 49 € |
 
 ## Quand y aller et comment se déplacer
 

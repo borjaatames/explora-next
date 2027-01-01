@@ -114,9 +114,9 @@ Più dettagli sulla funivia e i permessi in [come salire sul Teide](/it/guides/t
 
 | Escursione | Durata | Prezzo da |
 | --- | --- | --- |
-| [Percorso guidato nella laurisilva di Anaga](/en/cities/tenerife/activities/anaga-laurel-forest-guided-hike), 4,8★ (269) | 3-6 h a seconda dell'opzione | 24 € |
+| [Percorso guidato nella laurisilva di Anaga](/en/cities/tenerife/activities/anaga-laurel-forest-guided-hike) (solo in spagnolo e inglese), 4,8★ (269) | 3-6 h a seconda dell'opzione | 24 € |
 | [Casa del Vino di El Sauzal con degustazione](/en/cities/tenerife/activities/tenerife-wine-house-tasting-el-sauzal), 4,6★ (477) | 2 h | 16 € |
-| [Bodegas Monje: visita con degustazione di vini e formaggi](/en/cities/tenerife/activities/bodegas-monje-winery-tour-wine-cheese), 4,5★ (533) | 2 h | 35 € |
+| [Bodegas Monje: visita con degustazione di vini e formaggi](/en/cities/tenerife/activities/bodegas-monje-winery-tour-wine-cheese) (solo in spagnolo e inglese), 4,5★ (533) | 2 h | 35 € |
 | [Loro Parque](/en/cities/tenerife/activities/loro-parque-tickets), 4,8★ (14.827) | Giornata intera | 44 € |
 | [Teide con funivia e trasferimento](/it/cities/tenerife/activities/escursione-teide-funivia-trasferimento), 4,3★ (6.121) | 7 h | 92 € |
 

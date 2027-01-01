@@ -60,10 +60,12 @@ Subir ao Teide exige **duas reservas diferentes**: o bilhete do teleférico, ven
 
 | Se procura… | Opção | Desde |
 | --- | --- | --- |
-| Teleférico já incluído | [Excursão ao Teide com teleférico e transfer](/en/cities/tenerife/activities/teide-cable-car-tour-transfer), 4,3★ (6.121) | 92 € |
-| O cume a pé com guia | [Subida guiada ao cume do Teide](/en/cities/tenerife/activities/mount-teide-summit-guided-hike), 4,9★ (94) | 189 € |
-| O Teide à noite | [Pôr do sol e estrelas no Parque Nacional](/en/cities/tenerife/activities/teide-sunset-stargazing-tour), 4,7★ (3.691) | 35 € |
-| Teide e norte da ilha | [Tour ao Teide, Icod, Garachico e Masca](/en/cities/tenerife/activities/tenerife-teide-masca-icod-garachico-tour), 4,6★ (3.066) | 58 € |
+| Teleférico já incluído | [Excursão ao Teide com teleférico e transfer \*](/en/cities/tenerife/activities/teide-cable-car-tour-transfer), 4,3★ (6.121) | 92 € |
+| O cume a pé com guia | [Subida guiada ao cume do Teide](/en/cities/tenerife/activities/mount-teide-summit-guided-hike) (só em espanhol e inglês), 4,9★ (94) | 189 € |
+| O Teide à noite | [Pôr do sol e estrelas no Parque Nacional](/en/cities/tenerife/activities/teide-sunset-stargazing-tour) (só em inglês), 4,7★ (3.691) | 35 € |
+| Teide e norte da ilha | [Tour ao Teide, Icod, Garachico e Masca \*](/en/cities/tenerife/activities/tenerife-teide-masca-icod-garachico-tour), 4,6★ (3.066) | 58 € |
+
+\* Estas atividades fazem-se só em espanhol, inglês, alemão, francês e italiano.
 
 ## 1. O teleférico: volte a ver e mude de hora
 

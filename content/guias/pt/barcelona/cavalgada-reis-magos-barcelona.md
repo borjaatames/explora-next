@@ -50,7 +50,7 @@ Em Barcelona os Reis Magos chegam por mar. Desembarcam no porto, o presidente da
 | Plano | Duração | Preço desde |
 | --- | --- | --- |
 | [Barcelona em família: tour privado com jogos e churros](/en/cities/barcelona/activities/barcelona-private-family-tour-churros-games), 4,40★ (90) | 3 h | 76 € por pessoa |
-| [Sagrada Família com guia oficial](/en/cities/barcelona/activities/sagrada-familia-official-guide-tour) | 1 h 30 min | 95 € |
+| [Sagrada Família: visita guiada sem filas com guia oficial](/en/cities/barcelona/activities/sagrada-familia-skip-the-line-tour-official-guide) | Cerca de 1,5 horas | 54 € |
 | [Flamenco no Palau Dalmases](/en/cities/barcelona/activities/palau-dalmases-flamenco-show-17th-century-palace), 4,60★ (1.429) | 50-55 min | 30 € |
 
 **Atenção ao dia 5 de janeiro:** à tarde o trânsito é cortado junto ao porto, no Paral·lel e na plaça d'Espanya. Deixe as visitas para a manhã e confirme o horário da Sagrada Família nesses dias.

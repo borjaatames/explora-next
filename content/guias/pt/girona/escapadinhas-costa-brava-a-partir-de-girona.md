@@ -55,10 +55,12 @@ imagen_alt: "A Vila Vella de Tossa de Mar sobre a praia"
 | --- | --- | --- |
 | Enseadas e grutas de caiaque | [Caiaque e snorkel em S'Agaró](/pt/cities/girona/activities/costa-brava-caiaque-snorkel-grutas-sagaro), 4,7★ (1.393) | 34 € |
 | Ilhas Medes | [Barco às ilhas Medes a partir de L'Estartit](/pt/cities/girona/activities/ilhas-medes-barco-grutas-estartit), 4,6★ (634) | 24 € |
-| Museu Dalí com guia | [Visita guiada ao Teatro-Museu Dalí](/en/cities/girona/activities/dali-theatre-museum-figueres-guided-tour), 4,7★ (105) | 31 € |
-| Se dormir em Barcelona | [Girona, Figueres, Dalí e Cadaqués num dia](/en/cities/girona/activities/girona-figueres-dali-cadaques-from-barcelona), 4,7★ (2.352) | 39 € |
-| A partir de Barcelona, grupo reduzido | [Girona, Pals e Calella de Palafrugell em grupo reduzido](/en/cities/girona/activities/girona-costa-brava-small-group-hotel-pickup), 4,8★ (2.096) | 98,5 € |
-| Tossa de Mar a partir de Barcelona | [Tossa de Mar e a Costa Brava num dia](/en/cities/girona/activities/tossa-de-mar-costa-brava-day-trip-from-barcelona), 4,9★ (596) | 39 € |
+| Museu Dalí com guia | [Visita guiada ao Teatro-Museu Dalí](/en/cities/girona/activities/dali-theatre-museum-figueres-guided-tour) (só em espanhol, inglês e francês), 4,7★ (105) | 31 € |
+| Se dormir em Barcelona | [Girona, Figueres, Dalí e Cadaqués num dia \*](/en/cities/girona/activities/girona-figueres-dali-cadaques-from-barcelona), 4,7★ (2.352) | 39 € |
+| A partir de Barcelona, grupo reduzido | [Girona, Pals e Calella de Palafrugell em grupo reduzido \*](/en/cities/girona/activities/girona-costa-brava-small-group-hotel-pickup), 4,8★ (2.096) | 98,5 € |
+| Tossa de Mar a partir de Barcelona | [Tossa de Mar e a Costa Brava num dia \*](/en/cities/girona/activities/tossa-de-mar-costa-brava-day-trip-from-barcelona), 4,9★ (596) | 39 € |
+
+\* Estas atividades fazem-se só em espanhol e inglês.
 
 As duas últimas partem de Barcelona, não de Girona. Se dormir em Girona, as que lhe servem são o caiaque, os barcos e a visita ao Dalí.
 

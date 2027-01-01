@@ -55,8 +55,8 @@ faq:
 
 | Se procura… | Opção | Desde |
 | --- | --- | --- |
-| Belchite com prova de azeite, a partir de Saragoça | [From Zaragoza: olive oil tour and Belchite old town](/en/cities/zaragoza/activities/from-zaragoza-olive-oil-tour-belchite), 5,0★ (35) | 95 € |
-| Outra aldeia com lenda | [From Zaragoza: Trasmoz, the excommunicated and cursed village, with lunch](/en/cities/zaragoza/activities/from-zaragoza-trasmoz-cursed-village-witches), 4,7★ (6) | 186 € |
+| Belchite com prova de azeite, a partir de Saragoça | [A partir de Saragoça: rota do azeite e aldeia velha de Belchite](/en/cities/zaragoza/activities/from-zaragoza-olive-oil-tour-belchite) (só em espanhol, inglês e alemão), 5,0★ (35) | 95 € |
+| Outra aldeia com lenda | [A partir de Saragoça: Trasmoz, a aldeia excomungada e amaldiçoada, com almoço](/en/cities/zaragoza/activities/from-zaragoza-trasmoz-cursed-village-witches) (só em espanhol e inglês), 4,7★ (6) | 186 € |
 
 ## Como se visita
 

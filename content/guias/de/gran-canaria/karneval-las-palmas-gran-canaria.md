@@ -50,10 +50,12 @@ Mehr als ein Monat Fest am Meer, mit der Bühne fünf Minuten vom Strand Las Can
 
 | Plan | Dauer | Preis ab |
 | --- | --- | --- |
-| [Inselrundfahrt ab Las Palmas: Bandama und Dünen](/en/cities/gran-canaria/activities/gran-canaria-island-tour-from-las-palmas-bandama-dunes), 4,90★ (1.019) | 8 h 30 min | 46 € |
-| [Roque Nublo und Pico de las Nieves ab Las Palmas](/en/cities/gran-canaria/activities/roque-nublo-pico-de-las-nieves-tour-from-las-palmas), 4,70★ (1.283) | 8 h | 48 € |
-| [Vegueta und Triana: Privattour mit Tapa](/en/cities/gran-canaria/activities/las-palmas-private-old-town-walking-tour-tapas), 4,70★ (219) | 2 h 30 min | 55 € |
+| [Inselrundfahrt ab Las Palmas: Bandama und Dünen](/en/cities/gran-canaria/activities/gran-canaria-island-tour-from-las-palmas-bandama-dunes) (nur auf Englisch), 4,90★ (1.019) | 8 h 30 min | 46 € |
+| [Roque Nublo und Pico de las Nieves ab Las Palmas \*](/en/cities/gran-canaria/activities/roque-nublo-pico-de-las-nieves-tour-from-las-palmas), 4,70★ (1.283) | 8 h | 48 € |
+| [Vegueta und Triana: Privattour mit Tapa \*](/en/cities/gran-canaria/activities/las-palmas-private-old-town-walking-tour-tapas), 4,70★ (219) | 2 h 30 min | 55 € |
 | [Aquarium Poema del Mar: Ticket ohne Anstehen](/en/cities/gran-canaria/activities/poema-del-mar-aquarium-ticket), 4,80★ (4.610) | 1 Tag | 29 € |
+
+\* Diese Aktivitäten gibt es nur auf Spanisch und Englisch.
 
 **Achtung bei den Terminen:** Dienstag, 9. Februar, ist in Las Palmas de Gran Canaria Feiertag, und am Samstag, 20., sperrt der Umzug ab dem frühen Nachmittag die halbe Stadt. Legen Sie Ausflüge auf andere Tage.
 

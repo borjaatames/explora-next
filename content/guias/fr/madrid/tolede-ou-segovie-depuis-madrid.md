@@ -86,7 +86,7 @@ Ségovie se parcourt en ligne droite, et cela fait partie de son charme : vous a
 - **Le repas :** le cochon de lait rôti est la raison pour laquelle beaucoup de Madrilènes reviennent à Ségovie. Réservez une table si vous y allez le week-end.
 - **Le climat :** à environ 1 000 mètres d'altitude, il fait frais le soir en été ; en hiver, il fait vraiment froid.
 
-En cinq ou six heures, vous voyez l'essentiel sans vous presser et vous déjeunez tranquillement ; l'itinéraire pas à pas est dans [que voir à Ségovie en une journée](/fr/guides/madrid/que-voir-a-segovie-en-une-journee). C'est pourquoi Ségovie est si souvent associée à [Ávila](/fr/guides/madrid/que-voir-a-avila-en-une-journee) dans la même excursion, comme dans [Ávila et Ségovie avec billets inclus](/en/cities/madrid/activities/avila-segovia-day-trip-with-tickets). Et si vous voulez voir l'aqueduc, la cathédrale et l'Alcazar d'un seul coup d'œil, le [vol en montgolfière au-dessus de Ségovie](/en/cities/madrid/activities/segovia-hot-air-balloon-ride) est la manière la plus mémorable.
+En cinq ou six heures, vous voyez l'essentiel sans vous presser et vous déjeunez tranquillement ; l'itinéraire pas à pas est dans [que voir à Ségovie en une journée](/fr/guides/madrid/que-voir-a-segovie-en-une-journee). C'est pourquoi Ségovie est si souvent associée à [Ávila](/fr/guides/madrid/que-voir-a-avila-en-une-journee) dans la même excursion, comme dans [Ávila et Ségovie avec billets inclus](/en/cities/madrid/activities/avila-segovia-day-trip-with-tickets). Et si vous voulez voir l'aqueduc, la cathédrale et l'Alcazar d'un seul coup d'œil, le [vol en montgolfière au-dessus de Ségovie](/en/cities/madrid/activities/segovia-hot-air-balloon-ride) (uniquement en espagnol et anglais) est la manière la plus mémorable.
 
 [actividad: excursion-avila-segovia-con-entradas]
 
@@ -114,7 +114,7 @@ En cinq ou six heures, vous voyez l'essentiel sans vous presser et vous déjeune
 
 ## Et les deux le même jour ?
 
-C'est possible avec une excursion organisée comme [Ségovie et Tolède en un jour avec l'Alcazar](/en/cities/madrid/activities/toledo-and-segovia-with-alcazar-from-madrid) : elle est bon marché et très bien notée, mais cela fait environ 12 heures, dont deux de bus entre les villes, et la visite de chacune est trop courte. Si vous avez deux jours, faites-en une par jour. Si vous n'en avez qu'un, choisissez et profitez-en bien.
+C'est possible avec une excursion organisée comme [Ségovie et Tolède en un jour avec l'Alcazar](/en/cities/madrid/activities/toledo-and-segovia-with-alcazar-from-madrid) (uniquement en espagnol et anglais) : elle est bon marché et très bien notée, mais cela fait environ 12 heures, dont deux de bus entre les villes, et la visite de chacune est trop courte. Si vous avez deux jours, faites-en une par jour. Si vous n'en avez qu'un, choisissez et profitez-en bien.
 
 ## Autres excursions d'une journée depuis Madrid (2026)
 

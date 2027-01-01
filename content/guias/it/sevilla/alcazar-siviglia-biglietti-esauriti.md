@@ -66,9 +66,9 @@ Il Real Alcázar vende i biglietti per **fasce di 30 minuti con posti limitati**
 | --- | --- | --- |
 | Biglietto con orario, senza guida | [Ingresso al Real Alcázar con accesso prioritario](/it/cities/sevilla/activities/siviglia-biglietto-real-alcazar), 4,6★ (36.909) | 20 € |
 | Con guida in italiano | [Siviglia: tour guidato salta fila di Real Alcázar, Cattedrale e Giralda](/it/cities/sevilla/activities/siviglia-alcazar-cattedrale-giralda-tour-salta-fila), 4,8★ (13.238) | 53 € |
-| Con guida e il Cuarto Real Alto | [Real Alcázar, tour guidato senza code](/en/cities/sevilla/activities/royal-alcazar-seville-skip-line-guided-tour) (solo in spagnolo e inglese), 4,4★ (510) | 36 € |
+| Con guida in italiano | [Real Alcázar di Siviglia: visita guidata con ingresso salta fila](/en/cities/sevilla/activities/royal-alcazar-seville-guided-tour-skip-the-line), 4,6★ (4.379) | 37 € |
 | Con guida in italiano | [Siviglia: Cattedrale, Giralda e Alcázar con guida e biglietti salta fila](/it/cities/sevilla/activities/siviglia-cattedrale-giralda-alcazar-visita-guidata-biglietti), 4,6★ (8.899) | 54 € |
-| Con tempo libero nei giardini | [Cattedrale, Giralda e Alcázar: tour di 3,5 ore](/en/cities/sevilla/activities/seville-cathedral-giralda-alcazar-guided-tour-3-5h), 4,5★ (2.085) | 65 € |
+| Con tempo libero nei giardini | [Cattedrale, Giralda e Alcázar: tour di 3,5 ore](/en/cities/sevilla/activities/seville-cathedral-giralda-alcazar-guided-tour-3-5h) (solo in spagnolo e inglese), 4,5★ (2.085) | 65 € |
 
 ## 1. Il sito ufficiale e la biglietteria del giorno stesso
 
@@ -90,7 +90,7 @@ Il lunedì c'è un'ora di ingresso gratuito: dalle **18:00 alle 19:00** da april
 Quando il sito ufficiale non ha più nulla, i rivenditori autorizzati di solito hanno posti perché acquistano le loro quote in anticipo. Paghi di più che sul sito ufficiale:
 
 - **Biglietto con orario senza guida (da 20 €):** l'opzione più economica se vuoi solo entrare.
-- **Visita guidata solo all'Alcázar (da 36 €):** 105 minuti con guida, e quella che segnaliamo include anche il Cuarto Real Alto.
+- **Visita guidata solo all'Alcázar (37 €):** un'ora e mezza con guida in italiano e ingresso salta fila.
 - **Cattedrale, Giralda e Alcázar (da 53 €):** se non hai ancora la Cattedrale, risolvi i due monumenti in una mattinata.
 
 Prima di pagare, verifica che nella scheda ci sia scritto **«ingresso al Real Alcázar incluso»**. Ci sono passeggiate per Santa Cruz che passano solo dall'esterno.

@@ -55,7 +55,7 @@ faq:
 - **Da Malaga:** tra 1 h 30 e 1 h 45 in auto (circa 100 km); circa 2 ore in autobus. In treno c'è il cambio ad Antequera-Santa Ana e non conviene.
 - **Da Siviglia:** circa 2 ore in auto; c'è anche un autobus diretto.
 - **In auto:** parcheggia in uno dei parcheggi del Mercadillo (la parte nuova) e dimenticatela. Il centro storico non è fatto per le auto.
-- **Senza auto e senza voglia di orari:** l'[escursione di gruppo a Ronda e Setenil](/en/cities/malaga/activities/ronda-setenil-day-trip-from-malaga), da 34 €, o l'[escursione privata da Malaga](/en/cities/malaga/activities/ronda-private-day-trip-from-malaga).
+- **Senza auto e senza voglia di orari:** l'[escursione di gruppo a Ronda e Setenil](/en/cities/malaga/activities/ronda-setenil-day-trip-from-malaga) (solo in spagnolo e inglese), da 34 €, o l'[escursione privata da Malaga](/en/cities/malaga/activities/ronda-private-day-trip-from-malaga) (solo in spagnolo e inglese).
 
 ## L'itinerario ora per ora
 
@@ -75,7 +75,7 @@ faq:
 
 **Il Puente Nuevo.** Unisce il Mercadillo alla Ciudad sopra il Tajo, e dall'alto impressiona meno di quanto ti aspetti: si attraversa in un minuto e il parapetto copre la vista. Il bello è ai lati. Il **belvedere di Aldehuela**, accanto al ponte e di fronte al convento di Santo Domingo, mostra il salto del fiume; i **balconi dell'Alameda del Tajo** mostrano la sierra. Dentro il ponte c'è un piccolo centro di interpretazione, che è un extra, non un motivo per andarci.
 
-**La Plaza de Toros della Real Maestranza (1 h).** Della fine del XVIII secolo e tra le più antiche di Spagna, con l'arena in pietra e il doppio porticato. Anche se la corrida non ti interessa, l'edificio merita la visita. **10 €, o 12 € con audioguida** (sito della [Real Maestranza](https://www.rmcr.org)); apre tutti i giorni dalle 10:00. Se vuoi che qualcuno ti racconti la storia della tauromachia a Ronda, il [tour privato a piedi dell'arena e del Puente Nuevo](/en/cities/malaga/activities/ronda-private-walking-tour-puente-nuevo) dura 2 ore e costa 200 € per 1 o 2 persone.
+**La Plaza de Toros della Real Maestranza (1 h).** Della fine del XVIII secolo e tra le più antiche di Spagna, con l'arena in pietra e il doppio porticato. Anche se la corrida non ti interessa, l'edificio merita la visita. **10 €, o 12 € con audioguida** (sito della [Real Maestranza](https://www.rmcr.org)); apre tutti i giorni dalle 10:00. Se vuoi che qualcuno ti racconti la storia della tauromachia a Ronda, il [tour privato a piedi dell'arena e del Puente Nuevo](/en/cities/malaga/activities/ronda-private-walking-tour-puente-nuevo) (solo in spagnolo e inglese) dura 2 ore e costa 200 € per 1 o 2 persone.
 
 **La Ciudad, il centro storico (1 h).** Attraversato il ponte, il rumore si dimezza. Il **Palacio de Mondragón** (museo municipale, con cortili mudéjar) e la chiesa di **Santa María la Mayor** (4 €), costruita sull'antica moschea, sono le due visite. Il resto è passeggiare: la plaza Duquesa de Parcent e le stradine che scendono verso i ponti.
 

@@ -1,6 +1,6 @@
 ---
 titulo: "EVJF ou EVG à Barcelone : activités, prix et règles (2026)"
-descripcion: "Enterrement de vie de jeune fille ou de garçon à Barcelone : dégustation de bière privée sur toit-terrasse pour 55 €, sip & paint pour 19 €, boat party pour 53,10 € et séance photo dès 35 €. Règles 2026."
+descripcion: "Enterrement de vie de jeune fille ou de garçon à Barcelone : dégustation de bière privée sur toit-terrasse pour 55 €, sip & paint pour 19,60 €, boat party pour 53,10 € et séance photo dès 35 €. Règles 2026."
 metaTitle: "EVJF ou EVG à Barcelone : activités et règles"
 categoria: "barcelona"
 slug: "evjf-evg-barcelone-idees-et-regles"
@@ -26,12 +26,12 @@ slugs:
   it: addio-al-nubilato-barcellona
   pt: despedida-de-solteira-barcelona
 reservasArriba: true
-respuestaCorta: 'Pour un enterrement de vie de jeune fille ou de garçon à Barcelone, ce qui marche le mieux, c''est la **dégustation de bière rien que pour votre groupe sur un toit-terrasse** du Passeig de Gràcia (55 € par personne, 2 heures), le **sip & paint avec sangria à volonté** (19 € par personne, 2 h 30) et, hors de l''hiver, la **boat party en catamaran avec DJ** (53,10 € par personne, avec 4 boissons et l''entrée dans une discothèque). Attention aux règles : depuis le 29 octobre 2025, les tournées de bars organisées pour boire sont interdites dans toute la ville, et depuis février 2026, les accessoires à caractère sexuel dans la rue sont passibles d''amende.'
+respuestaCorta: 'Pour un enterrement de vie de jeune fille ou de garçon à Barcelone, ce qui marche le mieux, c''est la **dégustation de bière rien que pour votre groupe sur un toit-terrasse** du Passeig de Gràcia (55 € par personne, 2 heures), le **sip & paint avec sangria à volonté** (19,60 € par personne, 2 heures) et, hors de l''hiver, la **boat party en catamaran avec DJ** (53,10 € par personne, avec 4 boissons et l''entrée dans une discothèque). Attention aux règles : depuis le 29 octobre 2025, les tournées de bars organisées pour boire sont interdites dans toute la ville, et depuis février 2026, les accessoires à caractère sexuel dans la rue sont passibles d''amende.'
 faq:
   - pregunta: "Est-il interdit de faire un EVJF ou un EVG à Barcelone ?"
     respuesta: "Non. Ce qui est interdit depuis le 29 octobre 2025, c'est d'organiser, de vendre ou de participer à des tournées de plusieurs bars dont le but principal est de boire (pub crawls), dans toute la ville et à toute heure. En outre, l'ordonnance sur la vie en commun en vigueur depuis le 15 février 2026 interdit de circuler dans la rue avec des vêtements ou des objets représentant des organes génitaux. Une dégustation, un bateau ou un cours dans un seul lieu ne sont pas concernés par cette interdiction."
   - pregunta: "Combien coûte un EVJF ou un EVG à Barcelone ?"
-    respuesta: "Avec nos fiches, un après-midi complet revient à environ 74 € par personne : dégustation de bière privée sur toit-terrasse (55 €) et sip & paint avec sangria (19 €). Si vous faites la boat party à la place du sip & paint, cela fait 108,10 € par personne au total. La séance photo se paie par séance, à partir de 35 €."
+    respuesta: "Avec nos fiches, un après-midi complet revient à environ 75 € par personne : dégustation de bière privée sur toit-terrasse (55 €) et sip & paint avec sangria (19,60 €). Si vous faites la boat party à la place du sip & paint, cela fait 108,10 € par personne au total. La séance photo se paie par séance, à partir de 35 €."
   - pregunta: "Y a-t-il des boat parties en hiver ?"
     respuesta: "Non. Le catamaran avec DJ ne sort pas en hiver : au 1er novembre 2026, les premières dates disponibles sont en mars. Entre novembre et février, l'alternative est un toit-terrasse : la dégustation de bière privée, celle de vins ou le cours de salsa."
   - pregunta: "Où trouver un karaoké pour un EVJF ou un EVG à Barcelone ?"
@@ -55,13 +55,15 @@ Barcelone reste une destination d'enterrements de vie de jeune fille et de garç
 | Activité | Durée | Prix | Pour quel groupe |
 | --- | --- | --- | --- |
 | [Dégustation de vins sur un rooftop à Barcelone : 6 vins espagnols](/fr/cities/barcelona/activities/barcelona-degustation-vins-rooftop) | 2 h | 60 € par personne | Six vins espagnols : effervescent, blancs, rosé et rouges |
-| [Sip & paint avec sangria](/en/cities/barcelona/activities/barcelona-sip-and-paint-with-sangria) | 2 h 30 | 19 € par personne | Groupes qui veulent rire sans sortir la nuit |
+| [Atelier de peinture Sip & Paint avec sangria à volonté](/en/cities/barcelona/activities/barcelona-sip-and-paint-unlimited-sangria) | 2 heures | 19,60 € par personne | Groupes qui veulent rire sans sortir la nuit |
 | [Boat party en catamaran avec DJ](/en/cities/barcelona/activities/barcelona-boat-party-catamaran-dj) | 2 h | 53,10 € par personne | Groupes qui ont envie de faire la fête ; pas de sortie en hiver |
-| [Cours de salsa avec sangria sur toit-terrasse](/en/cities/barcelona/activities/barcelona-salsa-class-and-sangria-rooftop) | 2 h | 48,60 € par personne | Groupes qui veulent danser ; sans expérience |
-| [Dégustation de bière artisanale avec musique et karaoké](/en/cities/barcelona/activities/barcelona-craft-beer-tasting-live-music) | 2 h 30 | 17 € par personne | Soirée bon marché avec karaoké facultatif |
-| [Séance photo express](/en/cities/barcelona/activities/quick-photo-shoot-barcelona) | 20 min | 35 € par séance | Un souvenir du groupe devant la Sagrada Família |
+| [Cours de salsa avec sangria sur toit-terrasse \*](/en/cities/barcelona/activities/barcelona-salsa-class-and-sangria-rooftop) | 2 h | 48,60 € par personne | Groupes qui veulent danser ; sans expérience |
+| [Dégustation de bière artisanale avec musique et karaoké \*](/en/cities/barcelona/activities/barcelona-craft-beer-tasting-live-music) | 2 h 30 | 17 € par personne | Soirée bon marché avec karaoké facultatif |
+| [Séance photo express \*](/en/cities/barcelona/activities/quick-photo-shoot-barcelona) | 20 min | 35 € par séance | Un souvenir du groupe devant la Sagrada Família |
 | [Tapas, vin et flamenco : visite privée du quartier gothique et d'El Born](/fr/cities/barcelona/activities/barcelona-visite-privee-tapas-vin-flamenco) | 3 h | 114 € pour 2, 594 € pour 6 | Visite privée, rien que votre groupe, avec un guide local dans le quartier gothique et El Born |
 | [Flamenco au City Hall](/en/cities/barcelona/activities/flamenco-show-at-the-theater-city-hall-top-pick) | 1 h | À partir de 25 € par personne | Spectacle avant ou après le dîner |
+
+\* Ces activités sont proposées uniquement en espagnol et anglais.
 
 Prix « à partir de » de chaque fiche au 1er novembre 2026 ; ils peuvent varier selon la date et l'option.
 

@@ -57,9 +57,11 @@ faq:
 
 | Se procura… | Opção | Desde |
 | --- | --- | --- |
-| Catedral, judiaria e banhos árabes | [Jaén: 3-hour tour of the Cathedral, Jewish quarter and Arab Baths](/en/cities/jaen/activities/jaen-tour-cathedral-jewish-quarter-arab-baths), 4,9★ (282) | 19 € |
-| Um lagar com prova de azeite | [Jaén: olive oil mill guided tour with tasting](/en/cities/jaen/activities/jaen-olive-oil-mill-tour-tasting), 5,0★ (91) | 14 € |
-| Úbeda e Baeza num dia | [From Jaén: day trip to Úbeda and Baeza](/en/cities/jaen/activities/jaen-day-trip-ubeda-baeza), 5,0★ (1) | 150 € |
+| Catedral, judiaria e banhos árabes | [Jaén: visita de 3 horas à Catedral, à judiaria e aos Banhos Árabes \*](/en/cities/jaen/activities/jaen-tour-cathedral-jewish-quarter-arab-baths), 4,9★ (282) | 19 € |
+| Um lagar com prova de azeite | [Jaén: visita guiada a um lagar de azeite com prova](/en/cities/jaen/activities/jaen-olive-oil-mill-tour-tasting) (só em espanhol, inglês e francês), 5,0★ (91) | 14 € |
+| Úbeda e Baeza num dia | [A partir de Jaén: excursão de um dia a Úbeda e Baeza \*](/en/cities/jaen/activities/jaen-day-trip-ubeda-baeza), 5,0★ (1) | 150 € |
+
+\* Estas atividades fazem-se só em espanhol e inglês.
 
 ## Roteiro de um dia
 

@@ -52,7 +52,7 @@ faq:
 
 | Wenn du … suchst | Option | Ab |
 | --- | --- | --- |
-| Für den Stadttag: das Römische Theater, privat | [Cartagena: Private Walking Tour of the Ancient City, with Roman Theatre and Punic Wall](/en/cities/cartagena/activities/cartagena-private-walking-tour-roman-theatre-punic-wall) | 250 € |
+| Für den Stadttag: das Römische Theater, privat | [Cartagena: privater Rundgang durch die antike Stadt mit Römischem Theater und Punischer Mauer](/en/cities/cartagena/activities/cartagena-private-walking-tour-roman-theatre-punic-wall) (nur auf Spanisch und Englisch) | 250 € |
 | Cartagena im eigenen Tempo | [Cartagena: Self-Guided Tour on Your Phone](/en/cities/cartagena/activities/cartagena-self-guided-mobile-tour-daremapp) | 5 € |
 
 ## Calblanque

@@ -1,7 +1,7 @@
 ---
 titulo: "Cathédrale de Saint-Jacques-de-Compostelle : comment la visiter (Pórtico, toits et botafumeiro)"
 descripcion: "Guide pour visiter la cathédrale de Saint-Jacques-de-Compostelle : ce qui est gratuit et payant, le Pórtico de la Gloria, les toits, le botafumeiro et la messe du pèlerin. Conseils."
-respuestaCorta: 'Entrer dans la cathédrale de Saint-Jacques est **gratuit, tous les jours de 7 h à 21 h**, par la Puerta de Platerías. Les visites à horaire fixe sont payantes : le **Pórtico de la Gloria**, les **toits** et le musée, souvent complets en été (visites guidées à partir de 25 €). Depuis le 16 octobre 2026, les **messes du pèlerin sont célébrées dans l''église San Agustín** en raison de travaux.'
+respuestaCorta: 'Entrer dans la cathédrale de Saint-Jacques est **gratuit, tous les jours de 7 h à 21 h**, par la Puerta de Platerías. Les visites à horaire fixe sont payantes : le **Pórtico de la Gloria**, les **toits** et le musée, souvent complets en été (visites guidées à partir de 23 €). Depuis le 16 octobre 2026, les **messes du pèlerin sont célébrées dans l''église San Agustín** en raison de travaux.'
 categoria: "santiago-de-compostela"
 slug: "cathedrale-de-saint-jacques-comment-la-visiter"
 fecha: "2026-08-04"
@@ -46,9 +46,9 @@ opciones:
 
 | Activité | Note | À partir de |
 | --- | --- | --- |
-| [Visite de la cathédrale et du musée sans file d'attente](/en/cities/santiago-de-compostela/activities/santiago-cathedral-museum-guided-tour) | 4,7★ (2 454) | 25 € |
-| [Visite de la cathédrale, du musée et de la vieille ville](/en/cities/santiago-de-compostela/activities/santiago-cathedral-museum-old-town-tour) | 4,8★ (439) | 24 € |
-| [Visite des toits de la cathédrale et de la tour de la Carraca](/en/cities/santiago-de-compostela/activities/santiago-cathedral-rooftops-tour) | 4,6★ (134) | 37 € |
+| [Visite guidée coupe-file de la cathédrale et du musée](/en/cities/santiago-de-compostela/activities/santiago-cathedral-museum-skip-line-tour) | 4,7★ (569) | 23 € |
+| [Visite de la cathédrale, du musée et de la vieille ville](/en/cities/santiago-de-compostela/activities/santiago-cathedral-museum-old-town-tour) (uniquement en espagnol et anglais) | 4,8★ (439) | 24 € |
+| [Visite des toits de la cathédrale et de la tour de la Carraca](/en/cities/santiago-de-compostela/activities/santiago-cathedral-rooftops-tour) (uniquement en espagnol) | 4,6★ (134) | 37 € |
 
 La clé : distinguer ce qui est gratuit (l'édifice, le tombeau de l'Apôtre) des visites spéciales (Pórtico de la Gloria, toits, musée), qui nécessitent un billet et parfois une réservation préalable.
 

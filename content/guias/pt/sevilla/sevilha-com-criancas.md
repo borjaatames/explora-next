@@ -61,14 +61,16 @@ faq:
 | Programa | Atividade | Desde |
 | --- | --- | --- |
 | Programa coberto com calor | [Aquário de Sevilha](/pt/cities/sevilla/activities/aquario-sevilha-bilhete-entrada), 4,6★ (2.295) | 17 € |
-| Ver Sevilha sem caminhar | [Tour privado em tuk-tuk elétrico](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville), 1 h, até 4 pessoas | 89 € por grupo |
-| Ver toda a Sevilha, com Cartuja e Macarena | [Grande tour privado em tuk-tuk de 2 horas](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville-2-hours), até 4 pessoas | 155 € por grupo |
+| Ver Sevilha sem caminhar | [Tour privado em tuk-tuk elétrico \*](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville), 1 h, até 4 pessoas | 89 € por grupo |
+| Ver toda a Sevilha, com Cartuja e Macarena | [Grande tour privado em tuk-tuk de 2 horas \*](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville-2-hours), até 4 pessoas | 155 € por grupo |
 | Passeio de barco pelo rio | [Cruzeiro guiado pelo Guadalquivir](/pt/cities/sevilla/activities/sevilha-passeio-barco-guadalquivir-guiado), 4,7★ (1.746) | 25 € |
 | Adolescentes (a partir dos 8 anos) | [Caiaque pelo Guadalquivir](/pt/cities/sevilla/activities/caiaque-guadalquivir-sevilha-aluguer), 4,5★ (777) | 17 € |
 | De bicicleta (crianças que pedalam bem) | [Tour de bicicleta por Sevilha (em inglês)](/en/cities/sevilla/activities/seville-bike-tour-group), 4,9★ (1.636) | 35 € |
 | Miradouro ao pôr do sol | [Setas de Sevilha com miradouro 360°](/pt/cities/sevilla/activities/setas-sevilha-metropol-parasol-bilhete-miradouro), 4,6★ (12.014) | 16 € |
-| Alcázar sem filas | [Real Alcázar com guia e acesso sem filas](/en/cities/sevilla/activities/royal-alcazar-seville-skip-line-guided-tour), 4,4★ (510) | 36 € |
+| Alcázar sem filas | [Real Alcázar com guia e acesso sem filas \*](/en/cities/sevilla/activities/royal-alcazar-seville-skip-line-guided-tour), 4,4★ (510) | 36 € |
 | Fotografias impossíveis em espaço coberto | [Museu das Ilusões](/pt/cities/sevilla/activities/museu-das-ilusoes-sevilha-bilhete), 4,2★ (1.352) | 15 € |
+
+\* Estas atividades fazem-se só em espanhol e inglês.
 
 A Isla Mágica fecha no inverno e reabre na primavera.
 

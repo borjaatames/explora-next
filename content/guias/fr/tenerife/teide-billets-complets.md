@@ -61,8 +61,8 @@ Monter au Teide exige **deux réservations distinctes** : le billet de téléph�
 | Si vous voulez… | Option | À partir de |
 | --- | --- | --- |
 | Le téléphérique déjà inclus | [Excursion au Teide avec téléphérique et transfert](/fr/cities/tenerife/activities/teide-excursion-telepherique-transfert), 4,3★ (6 121) | 92 € |
-| Le sommet à pied avec un guide | [Randonnée guidée jusqu'au sommet du Teide](/en/cities/tenerife/activities/mount-teide-summit-guided-hike), 4,9★ (94) | 189 € |
-| Le Teide de nuit | [Coucher de soleil et observation des étoiles dans le parc national](/en/cities/tenerife/activities/teide-sunset-stargazing-tour), 4,7★ (3 691) | 35 € |
+| Le sommet à pied avec un guide | [Randonnée guidée jusqu'au sommet du Teide](/en/cities/tenerife/activities/mount-teide-summit-guided-hike) (uniquement en espagnol et anglais), 4,9★ (94) | 189 € |
+| Le Teide de nuit | [Teide : coucher de soleil et observation des étoiles au télescope, avec transfert et dîner](/en/cities/tenerife/activities/teide-sunset-stargazing-dinner-pickup) | 40 € |
 | Le Teide et le nord | [Excursion Teide, Icod, Garachico et Masca](/fr/cities/tenerife/activities/tenerife-excursion-teide-masca-icod-garachico), 4,6★ (3 066) | 58 € |
 
 ## 1. Le téléphérique : revérifiez et changez d'horaire

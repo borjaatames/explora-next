@@ -57,10 +57,10 @@ O mosteiro de Montserrat fica a uma hora de Barcelona, encravado na montanha, e 
 
 | Se procura… | Opção | Desde |
 | --- | --- | --- |
-| Cremalheira e uma adega | [Montserrat com cremalheira e adega do séc. X](/en/cities/barcelona/activities/montserrat-rack-railway-winery-castlexperience), 4,8★ (6.154) | 47 € |
+| Cremalheira e uma adega | [Montserrat com cremalheira e adega do séc. X](/en/cities/barcelona/activities/montserrat-rack-railway-winery-castlexperience) (só em espanhol e inglês), 4,8★ (6.154) | 47 € |
 | Meio dia, em grupo pequeno | [Montserrat em meio dia, grupo pequeno](/en/cities/barcelona/activities/montserrat-half-day-small-group) (em inglês ou espanhol), 4,9★ (6.372) | 59 € |
 | De carro, com bilhetes para a basílica | [Montserrat de carro com guia, privado ou semiprivado](/pt/cities/barcelona/activities/montserrat-privado-ou-semiprivado-bilhetes-basilica), 4,8★ (311) | 121 € |
-| Ao seu ritmo, privado | [Tour privado a Montserrat com recolha](/en/cities/barcelona/activities/montserrat-private-tour-hotel-pickup), 5,0★ (658) | 838 € |
+| Ao seu ritmo, privado | [Tour privado a Montserrat com recolha](/en/cities/barcelona/activities/montserrat-private-tour-hotel-pickup) (só em espanhol e inglês), 5,0★ (658) | 838 € |
 
 _Todas estas reservas são em espanhol e inglês._
 

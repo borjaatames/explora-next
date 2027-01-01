@@ -48,8 +48,8 @@ faq:
 | --- | --- | --- | --- |
 | Voiture personnelle ou de location | 1 h 45 | Essence et stationnement | Ceux qui veulent être libres et conduire dans la sierra |
 | Bus | environ 2 h | Billet de ligne régulière | Voyageurs sans voiture et pas pressés |
-| [Excursion en groupe](/en/cities/malaga/activities/ronda-setenil-day-trip-from-malaga) | 9 h au total | à partir de 35 € par personne | Voyageurs solo et couples ; Setenil inclus |
-| [Excursion privée](/en/cities/malaga/activities/ronda-private-day-trip-from-malaga) | 8 h au total | 580 € (2) · 720 € (4) | Familles et groupes qui veulent aller à leur rythme |
+| [Excursion en groupe](/en/cities/malaga/activities/ronda-setenil-day-trip-from-malaga) (uniquement en espagnol et anglais) | 9 h au total | à partir de 35 € par personne | Voyageurs solo et couples ; Setenil inclus |
+| [Excursion privée](/en/cities/malaga/activities/ronda-private-day-trip-from-malaga) (uniquement en espagnol et anglais) | 8 h au total | 580 € (2) · 720 € (4) | Familles et groupes qui veulent aller à leur rythme |
 
 En train, il n'y a pas de liaison directe : il faut changer et c'est plus long que le bus.
 
@@ -61,7 +61,7 @@ En train, il n'y a pas de liaison directe : il faut changer et c'est plus long q
 - **Les bains arabes**, à côté du Puente Viejo.
 - S'il vous reste du temps, **Setenil de las Bodegas**, le village aux maisons sous la roche, à 20 minutes.
 
-Si vous y allez par vos propres moyens et voulez qu'on vous raconte la ville, le [tour privé à pied de 2 heures dans Ronda](/en/cities/malaga/activities/ronda-private-walking-tour-puente-nuevo) coûte 200 € pour 2 personnes ou 260 € pour 4. L'itinéraire complet, étape par étape, est dans [que voir à Ronda en une journée](/fr/guides/malaga/que-voir-a-ronda-en-une-journee).
+Si vous y allez par vos propres moyens et voulez qu'on vous raconte la ville, le [tour privé à pied de 2 heures dans Ronda](/en/cities/malaga/activities/ronda-private-walking-tour-puente-nuevo) (uniquement en espagnol et anglais) coûte 200 € pour 2 personnes ou 260 € pour 4. L'itinéraire complet, étape par étape, est dans [que voir à Ronda en une journée](/fr/guides/malaga/que-voir-a-ronda-en-une-journee).
 
 ## L'excursion privée depuis Malaga, en détail
 

@@ -58,9 +58,11 @@ opciones:
 | Atividade | Avaliação | Desde |
 | --- | --- | --- |
 | Bilhete oficial para as Montañas del Fuego (site do Cabildo) | — | 30 € |
-| [Parque Nacional de Timanfaya em meio dia, com bilhete e recolha](/en/cities/lanzarote/activities/timanfaya-national-park-half-day-tour) | 4,3★ (2.901) | 59 € |
-| [Timanfaya, Jameos del Agua e Cueva de los Verdes com bilhetes](/en/cities/lanzarote/activities/timanfaya-jameos-cueva-de-los-verdes-tour) | 4,5★ (2.910) | 89 € |
-| [Caminhada guiada pelos vulcões junto a Timanfaya](/en/cities/lanzarote/activities/timanfaya-volcano-hike) | 4,8★ (990) | 47 € |
+| [Parque Nacional de Timanfaya em meio dia, com bilhete e recolha \*](/en/cities/lanzarote/activities/timanfaya-national-park-half-day-tour) | 4,3★ (2.901) | 59 € |
+| [Timanfaya, Jameos del Agua e Cueva de los Verdes com bilhetes](/en/cities/lanzarote/activities/timanfaya-jameos-cueva-de-los-verdes-tour) (só em espanhol, inglês, alemão e francês) | 4,5★ (2.910) | 89 € |
+| [Caminhada guiada pelos vulcões junto a Timanfaya](/en/cities/lanzarote/activities/timanfaya-volcano-hike) (só em espanhol, inglês e italiano) | 4,8★ (990) | 47 € |
+
+\* Estas atividades fazem-se só em espanhol, inglês e francês.
 
 ## O bilhete: só online e com hora
 

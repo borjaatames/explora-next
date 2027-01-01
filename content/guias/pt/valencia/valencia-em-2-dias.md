@@ -45,11 +45,11 @@ imagen_alt: "A Lonja da Seda de Valência (La Lonja)"
 | Atividade | Avaliação | Desde |
 | --- | --- | --- |
 | [Tour da Catedral, San Nicolás e Lonja da Seda](/pt/cities/valencia/activities/valencia-visita-guiada-catedral-lonja-san-nicolas) | 4,8★ (1243) | 49 € |
-| [Tour de tuk tuk pelo centro histórico, praias e Cidade das Artes](/en/cities/valencia/activities/valencia-tuk-tuk-tour-old-town-beaches) | 4,6★ (388) | 40 € |
+| [Tour de tuk tuk pelo centro histórico, praias e Cidade das Artes](/en/cities/valencia/activities/valencia-tuk-tuk-tour-old-town-beaches) (só em espanhol, inglês, alemão, francês e italiano) | 4,6★ (388) | 40 € |
 | [Bilhete do Oceanogràfic](/en/cities/valencia/activities/oceanografic-valencia-ticket) | 4,7★ (11 540) | 37 € |
 | [Bilhete do Bioparc](/en/cities/valencia/activities/bioparc-valencia-ticket) | 4,8★ (2988) | 29,5 € |
 | [Passeio de catamarã de dia ou ao pôr do sol com bebida](/en/cities/valencia/activities/valencia-catamaran-sunset-cruise) | 4,0★ (3360) | 15 € |
-| [Prova de cerveja artesanal e tapas em Ruzafa](/en/cities/valencia/activities/craft-beer-tapas-tasting-ruzafa) | 4,8★ (128) | 28,5 € |
+| [Prova de cerveja artesanal e tapas em Ruzafa](/en/cities/valencia/activities/craft-beer-tapas-tasting-ruzafa) (só em espanhol e inglês) | 4,8★ (128) | 28,5 € |
 
 ## Quando ir
 

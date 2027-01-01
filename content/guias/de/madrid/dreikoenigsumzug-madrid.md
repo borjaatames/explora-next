@@ -54,8 +54,8 @@ Am Abend des 5. Januar sperrt Madrid die Castellana, und Tausende Familien säum
 | Plan | Dauer | Preis ab |
 | --- | --- | --- |
 | [Private Tuk-Tuk-Tour zu den Weihnachtslichtern](/en/cities/madrid/activities/madrid-christmas-lights-tuk-tuk-tour) | 1 Std. 30 Min. | 99 € pro Tuk-Tuk |
-| [Königspalast: Führung ohne Anstehen](/en/cities/madrid/activities/royal-palace-skip-line-guided-tour-golden), 4,8★ (4.060) | 2 Std. | 36 € |
-| [Segovia und Toledo an einem Tag ab Madrid](/en/cities/madrid/activities/toledo-and-segovia-with-alcazar-from-madrid), 4,7★ (10.421) | 12 Std. | 41 € |
+| [Königspalast: Führung ohne Anstehen](/en/cities/madrid/activities/royal-palace-skip-line-guided-tour-golden) (nur auf Spanisch und Englisch), 4,8★ (4.060) | 2 Std. | 36 € |
+| [Segovia und Toledo an einem Tag ab Madrid](/en/cities/madrid/activities/toledo-and-segovia-with-alcazar-from-madrid) (nur auf Spanisch und Englisch), 4,7★ (10.421) | 12 Std. | 41 € |
 | [Big Bus Panorama-Nachtfahrt](/en/cities/madrid/activities/madrid-big-bus-panoramic-night-tour), 4,2★ (977) | 70 Min. | 23,40 € |
 
 **Achtung am 5. Januar:** Der abendliche Big Bus fährt um 20:30 Uhr ab, und am Umzugsabend ist das Zentrum gesperrt; buche ihn für einen anderen Abend. Die Weihnachtsbeleuchtung bleibt bis zum 6. Januar an.

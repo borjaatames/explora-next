@@ -56,7 +56,7 @@ faq:
 | Wenn du … suchst | Option | Ab |
 | --- | --- | --- |
 | Die Umgebung zu Pferd | [Pedraza: Ausritt durch die Natur mit optionalem Picknick](/de/cities/segovia/activities/pedraza-ausritt-natur-picknick-optional) | 90 € |
-| Mit der Stadt Segovia verbinden | [Segovia monumental: tour with an official guide](/en/cities/segovia/activities/segovia-monumental-tour-official-guide), 4,9★ (33) | 9.25 € |
+| Mit der Stadt Segovia verbinden | [Segovias Monumente: Führung mit offiziellem Guide](/en/cities/segovia/activities/segovia-monumental-tour-official-guide) (nur auf Spanisch und Englisch), 4,9★ (33) | 9.25 € |
 
 ## Was du siehst, der Reihe nach
 

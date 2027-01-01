@@ -67,7 +67,7 @@ Tickets für die Alhambra kannst du **bis zu einem Jahr im Voraus** kaufen, und 
 | Sicher hinein, mit Guide | [Ticket und Führung mit Nasridenpalästen](/en/cities/granada/activities/alhambra-entry-and-guided-tour) (nur auf Spanisch und Englisch), 4,7★ (3.516) | 55 € |
 | Die beliebteste Option | [Führung durch Alhambra und Nasridenpaläste](/en/cities/granada/activities/alhambra-generalife-guided-tour), 4,7★ (21.100) | 49 € |
 | Kleine Gruppe | [Granada: Alhambra mit Führung, Nasridenpaläste, Alcazaba und Generalife](/de/cities/granada/activities/alhambra-fuehrung-nasridenpalaeste-generalife), 4,7★ (2.448) | 55 € |
-| Wenn nur noch Abende frei sind | [Nachtbesuch der Nasridenpaläste](/en/cities/granada/activities/alhambra-night-tour), 4,9★ (288) | 54 € |
+| Wenn nur noch Abende frei sind | [Nachtbesuch der Nasridenpaläste](/en/cities/granada/activities/alhambra-night-tour) (nur auf Spanisch und Englisch), 4,9★ (288) | 54 € |
 | Ohne Nasridenpaläste, günstiger | [Gärten, Generalife und Alcazaba](/en/cities/granada/activities/alhambra-gardens-generalife-skip-line-ticket), 4,5★ (2.256) | 17,5 € |
 
 ## 1. Schau erneut auf der offiziellen Website nach (und zu welcher Uhrzeit)

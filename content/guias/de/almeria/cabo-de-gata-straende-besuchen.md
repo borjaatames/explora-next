@@ -61,7 +61,7 @@ faq:
 | Katamaran zu einer unberührten Bucht | [Cabo de Gata: Katamaranfahrt zur Cala de Enmedio](/de/cities/almeria/activities/cabo-de-gata-katamaran-cala-de-enmedio) | 30 € |
 | Kajak und Schnorcheln | [Cabo de Gata: Kajak- und Schnorcheltour im Naturpark](/de/cities/almeria/activities/cabo-de-gata-kajak-schnorcheln-naturpark), 4,7★ (645) | 45 € |
 | Segelboot zu den Höhlen | [Carboneras: Segeltörn zu den Höhlen des Cabo de Gata und zum Strand Los Muertos](/de/cities/almeria/activities/carboneras-segeltoern-hoehlen-cabo-de-gata-los-muertos), 4,8★ (68) | 75 € |
-| An einem Tag ohne Fahren | [Day trip to Cabo de Gata Natural Park and Mojácar](/en/cities/almeria/activities/day-trip-cabo-de-gata-natural-park-mojacar), 4,5★ (17) | 70 € |
+| An einem Tag ohne Fahren | [Tagesausflug in den Naturpark Cabo de Gata und nach Mojácar](/en/cities/almeria/activities/day-trip-cabo-de-gata-natural-park-mojacar) (nur auf Spanisch und Englisch), 4,5★ (17) | 70 € |
 
 ## Die schönsten Strände
 

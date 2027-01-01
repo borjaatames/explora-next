@@ -69,13 +69,15 @@ Diese sechs Angebote beschreiben dieselbe Route: Alcazaba, Nasridenpaläste und 
 | Führung | Ab | Was wirklich anders ist |
 |---|---|---|
 | [Granada: Alhambra mit Führung, Nasridenpaläste, Alcazaba und Generalife](/de/cities/granada/activities/alhambra-fuehrung-nasridenpalaeste-generalife) | 55 € | Inklusive Tickets für die Palacios Nazaríes, die Alcazaba und den Generalife |
-| [Alhambra in kleiner Gruppe](/en/cities/granada/activities/alhambra-small-group-tour) | 55 € | Mehr Zeit im Generalife (fast 1 Stunde, mehr als die anderen) |
+| [Alhambra in kleiner Gruppe](/en/cities/granada/activities/alhambra-small-group-tour) (nur auf Spanisch und Englisch) | 55 € | Mehr Zeit im Generalife (fast 1 Stunde, mehr als die anderen) |
 | [Führung durch Alhambra und Nasridenpaläste](/de/cities/granada/activities/alhambra-generalife-fuehrung) | 49 € | Die günstigste der sechs. Übliche Aufteilung auf die drei Bereiche |
-| [Nasridenpaläste ohne Anstehen](/en/cities/granada/activities/alhambra-nasrid-palaces-skip-the-line) | 55 € | Gleiche Route, Preis im mittleren bis oberen Bereich |
-| [Führung mit Tickets](/en/cities/granada/activities/alhambra-guided-tour-with-tickets) | 99 € | Gleiche Route, der höchste Preis der Gruppe |
+| [Nasridenpaläste ohne Anstehen \*](/en/cities/granada/activities/alhambra-nasrid-palaces-skip-the-line) | 55 € | Gleiche Route, Preis im mittleren bis oberen Bereich |
+| [Führung mit Tickets \*](/en/cities/granada/activities/alhambra-guided-tour-with-tickets) | 99 € | Gleiche Route, der höchste Preis der Gruppe |
 | [Führung ohne Warten, Nasridenpaläste](/de/cities/granada/activities/alhambra-nasridenpalaeste-fuehrung-ohne-warten) | 96 € | Eine der teuersten der Gruppe, ohne inhaltlichen Unterschied, der das rechtfertigt |
 
-**Unsere ehrliche Empfehlung:** Bei dieser Standardführung bestimmt vor allem dein Zeitfenster für die Nasridenpaläste das Erlebnis (es wird gleich zugeteilt, egal wo du buchst), nicht der Anbieter. Buch die günstigste Option, die an deinem Datum noch Platz hat, meist [Eintritt und Führung](/en/cities/granada/activities/alhambra-entry-and-guided-tour) (55 €) oder die [Führung durch Alhambra und Nasridenpaläste](/de/cities/granada/activities/alhambra-generalife-fuehrung) (49 €). Der einzige echte Unterschied, den wir gefunden haben: Die Tour [in kleiner Gruppe](/en/cities/granada/activities/alhambra-small-group-tour) bleibt länger im Generalife, falls dir die Gärten wichtiger sind als die Paläste.
+\* Diese Aktivitäten gibt es nur auf Spanisch, Englisch und Französisch.
+
+**Unsere ehrliche Empfehlung:** Bei dieser Standardführung bestimmt vor allem dein Zeitfenster für die Nasridenpaläste das Erlebnis (es wird gleich zugeteilt, egal wo du buchst), nicht der Anbieter. Buch die günstigste Option, die an deinem Datum noch Platz hat, meist [Eintritt und Führung](/en/cities/granada/activities/alhambra-entry-and-guided-tour) (nur auf Spanisch und Englisch) (55 €) oder die [Führung durch Alhambra und Nasridenpaläste](/de/cities/granada/activities/alhambra-generalife-fuehrung) (49 €). Der einzige echte Unterschied, den wir gefunden haben: Die Tour [in kleiner Gruppe](/en/cities/granada/activities/alhambra-small-group-tour) bleibt länger im Generalife, falls dir die Gärten wichtiger sind als die Paläste.
 
 [actividad: entrada-y-tour-guiado-alhambra]
 
@@ -83,7 +85,7 @@ Diese sechs Angebote beschreiben dieselbe Route: Alcazaba, Nasridenpaläste und 
 
 | Option | Ab | Warum anders |
 |---|---|---|
-| [Nachtbesuch](/en/cities/granada/activities/alhambra-night-tour) | 54 € | Andere Uhrzeit (abends), 90 Minuten statt 3 Stunden, ganz andere Stimmung und anderes Licht |
+| [Nachtbesuch](/en/cities/granada/activities/alhambra-night-tour) (nur auf Spanisch und Englisch) | 54 € | Andere Uhrzeit (abends), 90 Minuten statt 3 Stunden, ganz andere Stimmung und anderes Licht |
 | [Privatführung](/de/cities/granada/activities/alhambra-privatfuehrung) | 280 € | Guide nur für deine Gruppe, Tempo und Schwerpunkte nach deinen Wünschen |
 | [Ticket für die Gärten des Generalife](/en/cities/granada/activities/alhambra-gardens-generalife-skip-line-ticket) | 17,50 € | Ohne Nasridenpaläste. Die Option, wenn du kein Zeitfenster für die Paläste bekommen hast oder nur die Gärten willst |
 | [Allgemeines Ticket, ohne Guide](/en/cities/granada/activities/alhambra-general-admission-ticket) | 28 € | Das ganze Monument mit Zeitfenster für die Nasridenpaläste, im eigenen Tempo |

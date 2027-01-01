@@ -64,7 +64,7 @@ Ces six offres décrivent le même parcours — Alcazaba, palais nasrides et Gen
 | [Visite guidée avec billets](/fr/cities/granada/activities/alhambra-visite-guidee-palais-nasrides-avec-billets) | 99 € | Même parcours, le prix le plus élevé du groupe |
 | [Sans attente, palais nasrides](/fr/cities/granada/activities/visite-guidee-alhambra-sans-attente-palais-nasrides) | 96 € | L'une des plus chères du groupe, sans différence de contenu qui le justifie |
 
-**Recommandation honnête** : pour cette visite standard, ce qui détermine vraiment votre expérience, c'est le créneau d'entrée attribué pour les palais nasrides (il est le même quel que soit l'opérateur), pas l'opérateur lui-même. Réservez celle de ces visites qui est la moins chère et disponible à votre date — généralement [Entrée et visite guidée](/en/cities/granada/activities/alhambra-entry-and-guided-tour) (55 €) ou [Visite guidée avec le Generalife](/fr/cities/granada/activities/visite-guidee-alhambra-palais-nasrides-generalife) (49 €). La seule vraie différence que nous avons trouvée, c'est que [la visite en petit groupe](/en/cities/granada/activities/alhambra-small-group-tour) passe plus de temps au Generalife, si les jardins comptent plus pour vous que les palais.
+**Recommandation honnête** : pour cette visite standard, ce qui détermine vraiment votre expérience, c'est le créneau d'entrée attribué pour les palais nasrides (il est le même quel que soit l'opérateur), pas l'opérateur lui-même. Réservez celle de ces visites qui est la moins chère et disponible à votre date — généralement [Entrée et visite guidée](/en/cities/granada/activities/alhambra-entry-and-guided-tour) (uniquement en espagnol et anglais) (55 €) ou [Visite guidée avec le Generalife](/fr/cities/granada/activities/visite-guidee-alhambra-palais-nasrides-generalife) (49 €). La seule vraie différence que nous avons trouvée, c'est que [la visite en petit groupe](/en/cities/granada/activities/alhambra-small-group-tour) (uniquement en espagnol et anglais) passe plus de temps au Generalife, si les jardins comptent plus pour vous que les palais.
 
 [actividad: alhambra-entry-and-guided-tour]
 
@@ -72,7 +72,7 @@ Ces six offres décrivent le même parcours — Alcazaba, palais nasrides et Gen
 
 | Option | Prix à partir de | Pourquoi elle est différente |
 |---|---|---|
-| [Visite de nuit](/en/cities/granada/activities/alhambra-night-tour) | 54 € | Un autre créneau (le soir), 90 minutes au lieu de 3 heures, une ambiance et une lumière complètement différentes |
+| [Visite de nuit](/en/cities/granada/activities/alhambra-night-tour) (uniquement en espagnol et anglais) | 54 € | Un autre créneau (le soir), 90 minutes au lieu de 3 heures, une ambiance et une lumière complètement différentes |
 | [Visite privée](/fr/cities/granada/activities/visite-privee-alhambra-palais-nasrides) | 280 € | Un guide rien que pour votre groupe, rythme et contenu adaptés à vous |
 | [Billet jardins du Generalife](/en/cities/granada/activities/alhambra-gardens-generalife-skip-line-ticket) | 17,5 € | Sans accès aux palais nasrides — l'option si vous n'avez pas obtenu de créneau pour les palais ou si seuls les jardins vous intéressent |
 | [Entrée générale, sans guide](/en/cities/granada/activities/alhambra-general-admission-ticket) | 28 € | Tout le monument avec un créneau horaire pour les palais nasrides, à votre rythme |

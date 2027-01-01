@@ -41,10 +41,12 @@ imagen_alt: "Guadalest und sein Stausee"
 
 | Aktivität | Bewertung | Ab |
 | --- | --- | --- |
-| [Guadalest, Altea und Fuentes del Algar](/en/cities/valencia/activities/guadalest-altea-algar-falls-day-trip) | 4,7★ (553) | 39 € |
-| [Ausflug zur Cala Granadella in Jávea](/en/cities/valencia/activities/cala-granadella-javea-day-trip) | — | 85 € |
-| [Ausflug zu den Höhlen von San José ab Valencia](/en/cities/valencia/activities/san-jose-caves-day-trip) | 4,6★ (785) | 55 € |
-| [Ausflug nach Montanejos mit dem Bus](/en/cities/valencia/activities/montanejos-by-bus-day-trip) | — | 42 € |
+| [Guadalest, Altea und Fuentes del Algar](/en/cities/valencia/activities/guadalest-altea-algar-falls-day-trip) (nur auf Spanisch und Englisch) | 4,7★ (553) | 39 € |
+| [Ausflug zur Cala Granadella in Jávea \*](/en/cities/valencia/activities/cala-granadella-javea-day-trip) | — | 85 € |
+| [Höhlen von San José: Ausflug ab Valencia mit Bootsfahrt und Guide](/en/cities/valencia/activities/san-jose-caves-boat-guide-from-valencia) | 4,6★ (2.815) | 49 € |
+| [Ausflug nach Montanejos mit dem Bus \*](/en/cities/valencia/activities/montanejos-by-bus-day-trip) | — | 42 € |
+
+\* Diese Aktivitäten gibt es nur auf Spanisch.
 
 Der nächste und wichtigste Ausflug ist die **Albufera**, 20 Minuten entfernt: Für viele ist sie das beste Erlebnis der ganzen Gegend. Den Rest wählst du nach Vorliebe: Geschichte (Sagunto, Xàtiva), Strand mit Burg (Peñíscola) oder Wein (Requena).
 

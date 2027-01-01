@@ -44,11 +44,13 @@ imagen_alt: "Frigiliana, paese bianco dell'Axarquía"
 
 | Attività | Valutazione | Da |
 | --- | --- | --- |
-| [Caminito del Rey guidato](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga) | 4,9★ (19.083) | 54 € |
-| [Ronda e Setenil de las Bodegas](/en/cities/malaga/activities/ronda-setenil-day-trip-from-malaga) | 4,7★ (8.742) | 35 € |
-| [Grotte di Nerja, Nerja e Frigiliana](/en/cities/malaga/activities/nerja-caves-frigiliana-from-malaga) | 4,6★ (3.192) | 69 € |
-| [Gibilterra](/en/cities/malaga/activities/gibraltar-day-trip-from-malaga) | 4,6★ (5.510) | 35 € |
-| [Cordova con ingresso alla Mezquita](/en/cities/malaga/activities/cordoba-mosque-day-trip-from-malaga) | 4,5★ (753) | 76 € |
+| [Caminito del Rey guidato \*](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga) | 4,9★ (19.083) | 54 € |
+| [Ronda e Setenil de las Bodegas \*](/en/cities/malaga/activities/ronda-setenil-day-trip-from-malaga) | 4,7★ (8.742) | 35 € |
+| [Grotte di Nerja, Nerja e Frigiliana \*](/en/cities/malaga/activities/nerja-caves-frigiliana-from-malaga) | 4,6★ (3.192) | 69 € |
+| [Gibilterra \*](/en/cities/malaga/activities/gibraltar-day-trip-from-malaga) | 4,6★ (5.510) | 35 € |
+| [Cordova con ingresso alla Mezquita \*](/en/cities/malaga/activities/cordoba-mosque-day-trip-from-malaga) | 4,5★ (753) | 76 € |
+
+\* Queste attività si svolgono solo in spagnolo e inglese.
 
 Oltre al **Caminito del Rey** (che merita una guida a sé: [come visitarlo](/it/guides/malaga/caminito-del-rey-come-visitarlo)), queste sono le gite che valgono davvero la pena.
 

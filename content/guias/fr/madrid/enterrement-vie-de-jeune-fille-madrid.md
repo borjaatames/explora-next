@@ -54,14 +54,16 @@ Un enterrement de vie de jeune fille ou de garçon à Madrid se règle bien en t
 
 | Activité | Durée | Prix | Pour quel groupe |
 | --- | --- | --- | --- |
-| [Tuk-tuk fête privé en musique](/en/cities/madrid/activities/madrid-private-party-tuk-tuk-tour-music) | 1 h 30 min | 150 € par tuk-tuk | Pour lancer l'après-midi, groupes qui veulent quelque chose rien qu'à eux |
-| [Atelier paella et sangria](/en/cities/madrid/activities/madrid-paella-sangria-workshop-city-center) | 3 h | 59 € par personne | Tous les groupes, y compris mixtes ou en famille |
+| [Tuk-tuk fête privé en musique \*](/en/cities/madrid/activities/madrid-private-party-tuk-tuk-tour-music) | 1 h 30 min | 150 € par tuk-tuk | Pour lancer l'après-midi, groupes qui veulent quelque chose rien qu'à eux |
+| [Atelier paella et sangria \*](/en/cities/madrid/activities/madrid-paella-sangria-workshop-city-center) | 3 h | 59 € par personne | Tous les groupes, y compris mixtes ou en famille |
 | [Pub crawl : 3 bars et une discothèque](/fr/cities/madrid/activities/madrid-tournee-des-bars-boite-de-nuit-shots) | 5 h | 17 € par personne | Majeurs qui veulent sortir |
 | [Flamenco à Torres Bermejas](/en/cities/madrid/activities/flamenco-torres-bermejas-dining-options) | 1 h | À partir de 31 € par personne | Dîner-spectacle près de la Gran Vía |
 | [Flamenco à Las Carboneras](/en/cities/madrid/activities/flamenco-tablao-las-carboneras) | 1 h | 45 € par personne, boisson incluse | Groupes qui préfèrent un petit tablao |
 | [Bière artisanale et tapas à Malasaña](/en/cities/madrid/activities/craft-beer-tapas-tour-malasana-madrid) | 3 h | 85,50 € par personne | Amateurs de bière ; en anglais, jusqu'à 15 par réservation |
 | [Visite tapas, tavernes et histoire](/en/cities/madrid/activities/madrid-tapas-taverns-history-tour) | 3 h 30 | à partir de 63 € par personne | Dîner de tapas guidé dans les bars historiques du centre ; en anglais ou en espagnol |
-| [Bodega familiale avec sommelier](/en/cities/madrid/activities/madrid-family-winery-half-day-sommelier-tasting) | 4 h 30 min | 110 € par personne | EVJF/EVG tranquille en journée ; 8 maximum |
+| [Bodega familiale avec sommelier \*](/en/cities/madrid/activities/madrid-family-winery-half-day-sommelier-tasting) | 4 h 30 min | 110 € par personne | EVJF/EVG tranquille en journée ; 8 maximum |
+
+\* Ces activités sont proposées uniquement en espagnol et anglais.
 
 Prix « à partir de » de chaque fiche au 1er novembre 2026 ; ils peuvent varier selon la date et l'option.
 

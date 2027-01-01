@@ -78,8 +78,8 @@ Der Weg **Telesforo Bravo** (653 m lang, rund 40 Minuten, 168 m Anstieg) führt 
 | --- | --- | --- | --- |
 | Gipfelgenehmigung (Tenerife ON) | 15 € | Nur der Weg Telesforo Bravo zum Krater; Seilbahn extra | Wer auf eigene Faust zum Gipfel will |
 | [Ausflug mit Seilbahn und Transfer](/en/cities/tenerife/activities/teide-cable-car-tour-transfer) | 92 € | Transfer aus Nord und Süd, Guide und Seilbahnticket; ohne Gipfelgenehmigung | Wer ohne eigenes Auto hinauf will |
-| [Sonnenuntergang und Sterne](/en/cities/tenerife/activities/teide-sunset-stargazing-tour) | 35 € | Sternbeobachtung in kleiner Gruppe mit Starlight-Guides, ein Glas Cava; ohne Seilbahn | Wer den Teide bei Nacht erleben will |
-| [Geführter Aufstieg zum Gipfel](/en/cities/tenerife/activities/mount-teide-summit-guided-hike) | 189 € | Bergführer; ohne Seilbahnticket und Anfahrt | Wer zu Fuß mit Bergführer zum Gipfel will |
+| [Teide: Sonnenuntergang und Sternbeobachtung mit Teleskopen, Abholung und Abendessen](/en/cities/tenerife/activities/teide-sunset-stargazing-dinner-pickup) | 40 € | Sonnenuntergang und Sterne mit Teleskopen; Abholung und Abendessen je nach Option; ohne Seilbahn | Wer den Teide bei Nacht erleben will |
+| [Geführter Aufstieg zum Gipfel](/en/cities/tenerife/activities/mount-teide-summit-guided-hike) (nur auf Spanisch und Englisch) | 189 € | Bergführer; ohne Seilbahnticket und Anfahrt | Wer zu Fuß mit Bergführer zum Gipfel will |
 
 ## Die Hütte Altavista
 

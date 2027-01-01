@@ -59,8 +59,8 @@ A Gruta de Nerja é uma das visitas mais fáceis da Costa del Sol: não tem luga
 | Se procura… | Opção | Desde |
 | --- | --- | --- |
 | Ir por conta própria com audioguia | [Bilhete da Gruta de Nerja com audioguia](/pt/cities/malaga/activities/gruta-de-nerja-bilhete-audioguia), 4,6★ (2.107) | 15,50 € |
-| Transporte desde Málaga | [Gruta de Nerja, Nerja e Frigiliana num dia](/en/cities/malaga/activities/nerja-caves-frigiliana-from-malaga), 4,6★ (3.192) | 69 € |
-| Só o vosso grupo | [Excursão privada a Nerja e Frigiliana com a gruta](/en/cities/malaga/activities/nerja-frigiliana-private-day-trip-from-malaga) | 700 € por grupo |
+| Transporte desde Málaga | [Gruta de Nerja, Nerja e Frigiliana num dia](/en/cities/malaga/activities/nerja-caves-frigiliana-from-malaga) (só em espanhol e inglês), 4,6★ (3.192) | 69 € |
+| Só o vosso grupo | [Excursão privada a Nerja e Frigiliana com a gruta](/en/cities/malaga/activities/nerja-frigiliana-private-day-trip-from-malaga) (só em espanhol e inglês) | 700 € por grupo |
 
 As páginas de reserva das duas excursões estão em inglês.
 

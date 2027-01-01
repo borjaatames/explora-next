@@ -57,10 +57,12 @@ faq:
 
 | Se procura… | Opção | Desde |
 | --- | --- | --- |
-| Santillana e Altamira com guia | [From Santander: Santillana del Mar and Altamira Museum guided tour](/en/cities/santander/activities/santander-santillana-del-mar-altamira-tour), 4,8★ (162) | 60 € |
-| Juntar Comillas e San Vicente | [From Santander: Santillana, Altamira, Comillas and San Vicente small-group tour](/en/cities/santander/activities/santander-santillana-altamira-comillas-san-vicente-tour), 4,8★ (95) | 72 € |
-| Gaudí e o bosque de sequoias | [From Santander: Gaudí's El Capricho with ticket, Santillana del Mar and sequoia forest](/en/cities/santander/activities/santander-gaudi-capricho-santillana-sequoia-forest), 4,6★ (114) | 45 € |
-| Pinturas originais | [From Santander: El Castillo and Las Monedas caves, Palaeolithic art](/en/cities/santander/activities/santander-el-castillo-caves-paleolithic-art), 4,9★ (76) | 110 € |
+| Santillana e Altamira com guia | [A partir de Santander: visita guiada a Santillana del Mar e ao Museu de Altamira \*](/en/cities/santander/activities/santander-santillana-del-mar-altamira-tour), 4,8★ (162) | 60 € |
+| Juntar Comillas e San Vicente | [A partir de Santander: Santillana, Altamira, Comillas e San Vicente em grupo pequeno \*](/en/cities/santander/activities/santander-santillana-altamira-comillas-san-vicente-tour), 4,8★ (95) | 72 € |
+| Gaudí e o bosque de sequoias | [A partir de Santander: El Capricho de Gaudí com bilhete, Santillana del Mar e bosque de sequoias \*](/en/cities/santander/activities/santander-gaudi-capricho-santillana-sequoia-forest), 4,6★ (114) | 45 € |
+| Pinturas originais | [A partir de Santander: grutas de El Castillo e Las Monedas, arte paleolítica \*](/en/cities/santander/activities/santander-el-castillo-caves-paleolithic-art), 4,9★ (76) | 110 € |
+
+\* Estas atividades fazem-se só em espanhol e inglês.
 
 ## Santillana del Mar
 

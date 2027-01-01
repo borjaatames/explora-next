@@ -54,8 +54,8 @@ Siviglia è una delle città più facili per un viaggio in coppia: il centro si 
 
 | Attività | Durata | Prezzo per due | Per quale coppia |
 | --- | --- | --- | --- |
-| [Terrazze al tramonto, tour privato](/en/cities/sevilla/activities/seville-rooftops-sunset-private-tour-setas) | 2 h 30 min | 344 € (172 € a persona) | Occasione speciale; con cocktail alle Setas |
-| [Carrozza a cavalli privata con guida](/en/cities/sevilla/activities/seville-private-horse-carriage-ride-guide) | 1 h 30 min | 298 € a carrozza | Il classico, con spiegazioni vere |
+| [Terrazze al tramonto, tour privato](/en/cities/sevilla/activities/seville-rooftops-sunset-private-tour-setas) (solo in spagnolo e inglese) | 2 h 30 min | 344 € (172 € a persona) | Occasione speciale; con cocktail alle Setas |
+| [Carrozza a cavalli privata con guida](/en/cities/sevilla/activities/seville-private-horse-carriage-ride-guide) (solo in spagnolo e inglese) | 1 h 30 min | 298 € a carrozza | Il classico, con spiegazioni vere |
 | [Flamenco alla Casa de la Memoria](/it/cities/sevilla/activities/siviglia-casa-de-la-memoria-spettacolo-flamenco-intimo) | 1 h | 48 € | Flamenco da vicino, in una sala piccola |
 | [Tablao El Arenal](/it/cities/sevilla/activities/siviglia-tablao-flamenco-el-arenal-maestranza) | 1 h | Da 90 € | Tablao classico vicino alla Maestranza |
 | [Corso di cucina andalusa in una casa](/en/cities/sevilla/activities/andalusian-cooking-class-traditional-house-seville) | 5 h | 796 € (398 € a persona) | Coppie a cui piace cucinare |

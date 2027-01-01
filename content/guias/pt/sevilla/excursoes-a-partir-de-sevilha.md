@@ -68,36 +68,36 @@ Os tempos são por estrada ou comboio em condições normais; no verão e em fin
 De **AVE**, Sevilha-Córdova são cerca de 45 minutos, por isso é a única desta lista que se faz comodamente por conta própria. Vá diretamente à **Mesquita-Catedral** (compre o bilhete antes), perca-se pela **Judiaria** e atravesse a **ponte romana** ao pôr do sol. Se for em maio, coincide com os pátios.
 
 - **Por conta própria:** comboio e bilhete da Mesquita. O mais barato se forem 1 ou 2.
-- **Em grupo:** [de autocarro](/en/cities/sevilla/activities/cordoba-full-day-essential-mezquita-tour-from-seville) desde 109 €.
-- **Em privado:** [Córdova de comboio com bilhetes e visita privada](/en/cities/sevilla/activities/cordoba-by-train-private-day-trip-from-seville) (432 € o grupo de 2, 668 € o de 4) ou [de carro privado](/en/cities/sevilla/activities/cordoba-private-day-trip-from-seville-mosque-jewish-quarter-guide) com guia (780 € o grupo de 2, 960 € o de 4).
+- **Em grupo:** [de autocarro](/en/cities/sevilla/activities/cordoba-full-day-essential-mezquita-tour-from-seville) (só em espanhol e inglês) desde 109 €.
+- **Em privado:** [Córdova de comboio com bilhetes e visita privada](/en/cities/sevilla/activities/cordoba-by-train-private-day-trip-from-seville) (só em espanhol e inglês) (432 € o grupo de 2, 668 € o de 4) ou [de carro privado](/en/cities/sevilla/activities/cordoba-private-day-trip-from-seville-mosque-jewish-quarter-guide) (só em espanhol e inglês) com guia (780 € o grupo de 2, 960 € o de 4).
 
 ## Ronda e as aldeias brancas
 
 É a excursão mais bonita pela paisagem e a que pior se faz sem carro: os autocarros para as aldeias da serra são poucos. **Ronda** vê-se em meio dia (Puente Nuevo, o Tajo, a praça de touros) e o resto divide-se entre **Setenil de las Bodegas**, **Zahara de la Sierra** ou **Grazalema**.
 
-- **Em grupo:** [aldeias brancas e Ronda](/en/cities/sevilla/activities/pueblos-blancos-ronda-day-trip-from-seville) desde 47 € por pessoa; é a excursão a partir de Sevilha com mais avaliações (mais de 4.000).
-- **Em privado:** [Ronda com ou sem guia](/en/cities/sevilla/activities/ronda-private-day-trip-from-seville-with-or-without-guide) (500 € o grupo de 2, 720 € o de 4) ou [aldeias brancas e Ronda](/en/cities/sevilla/activities/white-villages-ronda-private-day-trip-from-seville) (desde 389 € por pessoa, mínimo 2).
+- **Em grupo:** [aldeias brancas e Ronda](/en/cities/sevilla/activities/pueblos-blancos-ronda-day-trip-from-seville) (só em espanhol e inglês) desde 47 € por pessoa; é a excursão a partir de Sevilha com mais avaliações (mais de 4.000).
+- **Em privado:** [Ronda com ou sem guia](/en/cities/sevilla/activities/ronda-private-day-trip-from-seville-with-or-without-guide) (só em inglês) (500 € o grupo de 2, 720 € o de 4) ou [aldeias brancas e Ronda](/en/cities/sevilla/activities/white-villages-ronda-private-day-trip-from-seville) (só em espanhol, inglês e alemão) (desde 389 € por pessoa, mínimo 2).
 
 ## Cádis e Jerez
 
 **Cádis** fica a 1h45 de comboio suburbano e percorre-se a pé: catedral, bairro de la Viña, La Caleta. **Jerez** fica a meio caminho e é o sítio para visitar uma adega de vinho de Jerez. Juntas são um dia longo, mas fazem-se.
 
-- **Em grupo:** [Cádis e Jerez](/en/cities/sevilla/activities/cadiz-jerez-de-la-frontera-day-trip-from-seville) desde 95 € por pessoa.
-- **Em privado:** [Cádis e Jerez com guia e adega](/en/cities/sevilla/activities/cadiz-jerez-private-day-trip-from-seville-winery) (870 € o grupo de 2, 1.160 € o de 4).
+- **Em grupo:** [Cádis e Jerez](/en/cities/sevilla/activities/cadiz-jerez-de-la-frontera-day-trip-from-seville) (só em espanhol e inglês) desde 95 € por pessoa.
+- **Em privado:** [Cádis e Jerez com guia e adega](/en/cities/sevilla/activities/cadiz-jerez-private-day-trip-from-seville-winery) (só em espanhol e inglês) (870 € o grupo de 2, 1.160 € o de 4).
 
 ## Mérida, Riotinto e Gibraltar: mais longe, melhor organizadas
 
 - **Mérida** (2 h): o teatro e o anfiteatro romanos estão entre o que há de mais bem conservado em Espanha. [Excursão privada](/en/cities/sevilla/activities/merida-roman-private-day-trip-from-seville) desde 394 € por pessoa, mínimo 2.
 - **Minas de Riotinto** (1h15): o rio vermelho, o bairro inglês e o comboio mineiro. [Excursão privada](/en/cities/sevilla/activities/rio-tinto-mines-private-day-trip-from-seville) desde 388 € por pessoa, mínimo 2.
-- **Gibraltar** (2h15): atravessa-se a fronteira a pé e aí o guia vai buscá-lo para subir ao Rochedo. [Excursão privada com bilhetes](/en/cities/sevilla/activities/gibraltar-private-day-trip-from-seville) (860 € o grupo de 2, 1.040 € o de 4). Leve passaporte ou cartão de cidadão consoante a sua nacionalidade.
-- **Tânger** (Marrocos): só com [tour organizado](/en/cities/sevilla/activities/tangier-morocco-day-trip-from-seville), com ferry incluído; são cerca de 15 horas.
+- **Gibraltar** (2h15): atravessa-se a fronteira a pé e aí o guia vai buscá-lo para subir ao Rochedo. [Excursão privada com bilhetes](/en/cities/sevilla/activities/gibraltar-private-day-trip-from-seville) (só em espanhol e inglês) (860 € o grupo de 2, 1.040 € o de 4). Leve passaporte ou cartão de cidadão consoante a sua nacionalidade.
+- **Tânger** (Marrocos): só com [tour organizado](/en/cities/sevilla/activities/tangier-morocco-day-trip-from-seville) (só em espanhol e inglês), com ferry incluído; são cerca de 15 horas.
 
 ## Natureza perto de Sevilha
 
-- **Doñana**: o parque nacional visita-se com guia e em veículo autorizado. [Excursão de dia inteiro](/en/cities/sevilla/activities/donana-full-day-tour-from-seville).
+- **Doñana**: o parque nacional visita-se com guia e em veículo autorizado. [Excursão de dia inteiro](/en/cities/sevilla/activities/donana-full-day-tour-from-seville) (só em espanhol, inglês e alemão).
 - **Cerro del Hierro** (Sierra Norte): antigas minas transformadas num labirinto de rocha. [Caminhada privada com piquenique](/en/cities/sevilla/activities/cerro-del-hierro-private-hike-picnic-from-seville).
-- **Aracena e o montado**: porco ibérico em liberdade e presunto. [Excursão ao montado](/en/cities/sevilla/activities/iberian-ham-farm-aracena-day-trip-from-seville).
-- **Itálica**, a 15 minutos, é a escapadinha mais curta: [visita privada de 2 horas](/en/cities/sevilla/activities/italica-private-guided-tour-santiponce) ou [tour em grupo com o mosteiro](/en/cities/sevilla/activities/italica-roman-ruins-medieval-monastery-from-seville) desde 42 €.
+- **Aracena e o montado**: porco ibérico em liberdade e presunto. [Excursão ao montado](/en/cities/sevilla/activities/iberian-ham-farm-aracena-day-trip-from-seville) (só em espanhol e inglês).
+- **Itálica**, a 15 minutos, é a escapadinha mais curta: [visita privada de 2 horas](/en/cities/sevilla/activities/italica-private-guided-tour-santiponce) (só em espanhol e inglês) ou [tour em grupo com o mosteiro](/en/cities/sevilla/activities/italica-roman-ruins-medieval-monastery-from-seville) (só em espanhol e inglês) desde 42 €.
 
 ## Em grupo ou em privado: quando compensa
 

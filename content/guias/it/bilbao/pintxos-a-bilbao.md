@@ -37,7 +37,7 @@ actividades:
 
 | Attività | Valutazione | Da |
 | --- | --- | --- |
-| [Tour di pintxos con vino](/en/cities/bilbao/activities/bilbao-pintxos-food-tour-wine) | 4,9★ (1.041) | 110 € |
+| [Tour di pintxos con vino](/en/cities/bilbao/activities/bilbao-pintxos-food-tour-wine) (solo in spagnolo e inglese) | 4,9★ (1.041) | 110 € |
 | [Corso di cucina di pintxos (in inglese)](/en/cities/bilbao/activities/bilbao-pintxos-cooking-class) | 4,8★ (70) | 80 € |
 
 La regola numero uno: **muoviti**. Il bello è assaggiare la specialità di ogni bar, non restare in uno solo. E spesso i pintxos migliori non sono in vista sul bancone: si ordinano caldi.

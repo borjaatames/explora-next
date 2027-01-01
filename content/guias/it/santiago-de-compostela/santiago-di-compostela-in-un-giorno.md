@@ -47,13 +47,15 @@ actividades:
 
 | Attività | Valutazione | Da |
 | --- | --- | --- |
-| [Tour della cattedrale, del museo e del centro storico](/en/cities/santiago-de-compostela/activities/santiago-cathedral-museum-old-town-tour) | 4,8★ (439) | 24 € |
-| [Tour a piedi del centro storico con guida ufficiale](/en/cities/santiago-de-compostela/activities/santiago-old-town-walking-tour) | 4,8★ (356) | 10 € |
-| [Tour della cattedrale e del museo senza code](/en/cities/santiago-de-compostela/activities/santiago-cathedral-museum-guided-tour) | 4,7★ (2.454) | 25 € |
-| [Tour di tapas con bevande e musica dal vivo](/en/cities/santiago-de-compostela/activities/santiago-tapas-tour-live-music) | 4,7★ (231) | 45 € |
-| [Finisterre, Muxía e la Costa da Morte](/en/cities/santiago-de-compostela/activities/finisterre-muxia-costa-da-morte-day-trip) | 4,7★ (2.372) | 52 € |
-| [Rías Baixas con giro in barca e cantina](/en/cities/santiago-de-compostela/activities/rias-baixas-boat-winery-day-trip) | 4,7★ (486) | 47 € |
-| [Playa de las Catedrales, Lugo e Ribadeo](/en/cities/santiago-de-compostela/activities/las-catedrales-beach-lugo-ribadeo-day-trip) | 4,5★ (225) | 65 € |
+| [Tour della cattedrale, del museo e del centro storico \*](/en/cities/santiago-de-compostela/activities/santiago-cathedral-museum-old-town-tour) | 4,8★ (439) | 24 € |
+| [Tour a piedi del centro storico con guida ufficiale \*](/en/cities/santiago-de-compostela/activities/santiago-old-town-walking-tour) | 4,8★ (356) | 10 € |
+| [Visita guidata salta fila della cattedrale e del museo](/en/cities/santiago-de-compostela/activities/santiago-cathedral-museum-skip-line-tour) | 4,7★ (569) | 23 € |
+| [Tour di tapas con bevande e musica dal vivo](/en/cities/santiago-de-compostela/activities/santiago-tapas-tour-live-music) (solo in spagnolo, inglese e francese) | 4,7★ (231) | 45 € |
+| [Finisterre, Muxía e la Costa da Morte \*](/en/cities/santiago-de-compostela/activities/finisterre-muxia-costa-da-morte-day-trip) | 4,7★ (2.372) | 52 € |
+| [Rías Baixas con giro in barca e cantina \*](/en/cities/santiago-de-compostela/activities/rias-baixas-boat-winery-day-trip) | 4,7★ (486) | 47 € |
+| [Playa de las Catedrales, Lugo e Ribadeo \*](/en/cities/santiago-de-compostela/activities/las-catedrales-beach-lugo-ribadeo-day-trip) | 4,5★ (225) | 65 € |
+
+\* Queste attività si svolgono solo in spagnolo e inglese.
 
 ## Quando andare e come arrivare
 

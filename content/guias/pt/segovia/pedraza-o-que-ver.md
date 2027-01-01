@@ -56,7 +56,7 @@ faq:
 | Se procura… | Opção | Desde |
 | --- | --- | --- |
 | Os arredores a cavalo | [Pedraza: passeio a cavalo pela natureza com piquenique opcional](/pt/cities/segovia/activities/pedraza-passeio-cavalo-natureza-piquenique-opcional) | 90 € |
-| Combinar com a cidade de Segóvia | [Segovia monumental: tour with an official guide](/en/cities/segovia/activities/segovia-monumental-tour-official-guide), 4,9★ (33) | 9.25 € |
+| Combinar com a cidade de Segóvia | [Segóvia monumental: visita com guia oficial](/en/cities/segovia/activities/segovia-monumental-tour-official-guide) (só em espanhol e inglês), 4,9★ (33) | 9.25 € |
 
 ## O que ver, por ordem
 

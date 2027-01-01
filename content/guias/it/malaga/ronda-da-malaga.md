@@ -48,8 +48,8 @@ faq:
 | --- | --- | --- | --- |
 | Auto propria o a noleggio | 1 h 45 | Benzina e parcheggio | Chi vuole libertà e guidare per la sierra |
 | Autobus | circa 2 h | Biglietto di linea regolare | Viaggiatori senza auto e senza fretta |
-| [Escursione di gruppo](/en/cities/malaga/activities/ronda-setenil-day-trip-from-malaga) | 9 h in totale | da 35 € a persona | Viaggiatori soli e coppie; include Setenil |
-| [Escursione privata](/en/cities/malaga/activities/ronda-private-day-trip-from-malaga) | 8 h in totale | 580 € (2) · 720 € (4) | Famiglie e gruppi che vogliono il proprio ritmo |
+| [Escursione di gruppo](/en/cities/malaga/activities/ronda-setenil-day-trip-from-malaga) (solo in spagnolo e inglese) | 9 h in totale | da 35 € a persona | Viaggiatori soli e coppie; include Setenil |
+| [Escursione privata](/en/cities/malaga/activities/ronda-private-day-trip-from-malaga) (solo in spagnolo e inglese) | 8 h in totale | 580 € (2) · 720 € (4) | Famiglie e gruppi che vogliono il proprio ritmo |
 
 In treno non c'è un collegamento diretto: bisogna cambiare e ci vuole più che in autobus.
 
@@ -61,7 +61,7 @@ In treno non c'è un collegamento diretto: bisogna cambiare e ci vuole più che 
 - **I Bagni Arabi**, accanto al puente Viejo.
 - Se vi avanza tempo, **Setenil de las Bodegas**, il paese delle case sotto la roccia, a 20 minuti.
 
-Se andate per conto vostro e volete che qualcuno ve la racconti, il [tour privato a piedi di 2 ore a Ronda](/en/cities/malaga/activities/ronda-private-walking-tour-puente-nuevo) costa 200 € per 2 persone o 260 € per 4. L'itinerario completo, tappa per tappa, è in [cosa vedere a Ronda in un giorno](/it/guides/malaga/cosa-vedere-a-ronda-in-un-giorno).
+Se andate per conto vostro e volete che qualcuno ve la racconti, il [tour privato a piedi di 2 ore a Ronda](/en/cities/malaga/activities/ronda-private-walking-tour-puente-nuevo) (solo in spagnolo e inglese) costa 200 € per 2 persone o 260 € per 4. L'itinerario completo, tappa per tappa, è in [cosa vedere a Ronda in un giorno](/it/guides/malaga/cosa-vedere-a-ronda-in-un-giorno).
 
 ## L'escursione privata da Malaga, nel dettaglio
 

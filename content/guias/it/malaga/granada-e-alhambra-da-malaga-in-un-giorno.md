@@ -47,9 +47,9 @@ L'**Alhambra** è la visita più desiderata dell'Andalusia e da Malaga si fa in 
 | --- | --- | --- | --- |
 | Auto propria o a noleggio | 1 h 30 per tratta | Li compri tu sul sito ufficiale | Benzina, parcheggio e biglietto |
 | Autobus di linea | poco meno di 2 h | Li compri tu | Biglietto dell'autobus e ingresso |
-| [Escursione privata](/en/cities/malaga/activities/granada-alhambra-private-day-trip-from-malaga) | Prelievo al tuo alloggio | Inclusi, con guida privata | 397 € a persona (minimo 2) |
+| [Escursione privata](/en/cities/malaga/activities/granada-alhambra-private-day-trip-from-malaga) (solo in spagnolo e inglese) | Prelievo al tuo alloggio | Inclusi, con guida privata | 397 € a persona (minimo 2) |
 
-Se arrivi in crociera, c'è un'[escursione dal porto di Malaga](/en/cities/malaga/activities/alhambra-granada-shore-excursion-malaga-port) pensata per tornare in tempo alla nave.
+Se arrivi in crociera, c'è un'[escursione dal porto di Malaga](/en/cities/malaga/activities/alhambra-granada-shore-excursion-malaga-port) (solo in inglese) pensata per tornare in tempo alla nave.
 
 ## Come organizzare la giornata da soli
 

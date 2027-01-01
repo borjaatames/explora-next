@@ -54,10 +54,12 @@ imagen_alt: "Die Treppe der Kathedrale von Girona"
 
 | Plan | Aktivität | Ab |
 | --- | --- | --- |
-| Am besten bewertet | [Game-of-Thrones-Tour in kleiner Gruppe](/en/cities/girona/activities/girona-game-of-thrones-small-group-tour), 4,9★ (951) | 25 € |
-| Nur für deine Gruppe | [Private Game-of-Thrones-Tour](/en/cities/girona/activities/girona-game-of-thrones-private-tour), Preis pro Gruppe | 260 € |
-| Geschichte Gironas und Drehorte | [Rundgang durch das Barri Vell](/en/cities/girona/activities/girona-walking-tour-small-group), 4,8★ (826) | 35 € |
+| Am besten bewertet | [Game-of-Thrones-Tour in kleiner Gruppe \*](/en/cities/girona/activities/girona-game-of-thrones-small-group-tour), 4,9★ (951) | 25 € |
+| Nur für deine Gruppe | [Private Game-of-Thrones-Tour \*](/en/cities/girona/activities/girona-game-of-thrones-private-tour), Preis pro Gruppe | 260 € |
+| Geschichte Gironas und Drehorte | [Rundgang durch das Barri Vell \*](/en/cities/girona/activities/girona-walking-tour-small-group), 4,8★ (826) | 35 € |
 | Die Kathedrale von innen | [Kathedrale, Museu d'Art und Sant Feliu](/en/cities/girona/activities/girona-cathedral-art-museum-sant-feliu-ticket), 4,5★ (195) | 12 € |
+
+\* Diese Aktivitäten gibt es nur auf Spanisch und Englisch.
 
 Bei der Kleingruppentour hat der Guide ein iPad dabei, um jede Szene mit dem echten Ort zu vergleichen.
 

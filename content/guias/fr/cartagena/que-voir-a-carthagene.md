@@ -52,7 +52,7 @@ faq:
 
 | Si vous cherchez… | Option | À partir de |
 | --- | --- | --- |
-| Théâtre romain et muraille punique, en privé | [Cartagena: Private Walking Tour of the Ancient City, with Roman Theatre and Punic Wall](/en/cities/cartagena/activities/cartagena-private-walking-tour-roman-theatre-punic-wall) | 250 € |
+| Théâtre romain et muraille punique, en privé | [Carthagène : visite privée à pied de la ville antique, avec théâtre romain et muraille punique](/en/cities/cartagena/activities/cartagena-private-walking-tour-roman-theatre-punic-wall) (uniquement en espagnol et anglais) | 250 € |
 | À votre rythme, avec votre téléphone | [Cartagena: Self-Guided Tour on Your Phone](/en/cities/cartagena/activities/cartagena-self-guided-mobile-tour-daremapp) | 5 € |
 
 ## Itinéraire à pied

@@ -49,7 +49,7 @@ Siviglia ha la cavalcata più antica di Spagna: l'Ateneo la organizza dal 1918. 
 
 | Attività | Durata | Prezzo da |
 | --- | --- | --- |
-| [Tuk-tuk elettrico privato per Siviglia](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville) | 1 h | 89 € a gruppo |
+| [Tuk-tuk elettrico privato per Siviglia](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville) (solo in spagnolo e inglese) | 1 h | 89 € a gruppo |
 | [Flamenco alla Casa de la Memoria](/en/cities/sevilla/activities/seville-casa-de-la-memoria-flamenco-show-intimate), 4,80★ (13.526) | 1 h | 24 € |
 | [Spettacolo al Teatro Flamenco Sevilla](/en/cities/sevilla/activities/seville-live-flamenco-dancing-show-theater-top-pick), 4,70★ (18.292) | 1 h | 25 € |
 

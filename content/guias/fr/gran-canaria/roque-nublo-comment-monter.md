@@ -50,8 +50,8 @@ imagen_alt: "Le Roque Nublo sur les sommets de Grande Canarie"
 
 | Activité | Note | À partir de |
 | --- | --- | --- |
-| [Coucher de soleil sur les sommets et observation des étoiles](/en/cities/gran-canaria/activities/gran-canaria-sunset-stargazing-tour) | 4,8★ (302) | 45 € |
-| [Jeep safari dans les vallées, barrages et villages du sud](/en/cities/gran-canaria/activities/southern-gran-canaria-jeep-safari) | 4,5★ (1 443) | 69 € |
+| [Coucher de soleil sur les sommets et observation des étoiles](/en/cities/gran-canaria/activities/gran-canaria-sunset-stargazing-tour) (uniquement en anglais) | 4,8★ (302) | 45 € |
+| [Jeep safari dans les vallées, barrages et villages du sud](/en/cities/gran-canaria/activities/southern-gran-canaria-jeep-safari) (uniquement en espagnol, anglais, allemand et italien) | 4,5★ (1 443) | 69 € |
 | [Buggy tout-terrain dans les ravins du sud](/fr/cities/gran-canaria/activities/gran-canaria-excursion-buggy-tout-terrain-ravins) | 4,8★ (3 728) | 75 € |
 
 [actividad: roque-nublo-pico-nieves-desde-las-palmas]

@@ -50,10 +50,12 @@ Em Córdova todas as irmandades têm o mesmo destino: a Mesquita-Catedral. Ver u
 
 | Plano | Duração | Preço desde |
 | --- | --- | --- |
-| [Mesquita-Catedral: visita guiada sem filas](/en/cities/cordoba/activities/mosque-cathedral-skip-the-line-guided-tour), 4,60★ (10.966) | 1 h 30 min | 32 € |
-| [Mesquita, Judiaria e Alcázar com guia](/en/cities/cordoba/activities/mosque-jewish-quarter-alcazar-skip-line-tour), 4,60★ (5.779) | 3 h 30 min | 49 € |
-| [Pátios de Córdova: tour com entradas](/en/cities/cordoba/activities/cordoba-patios-tour-with-tickets), 4,30★ (1.106) | 2 h | 20 € |
-| [Medina Azahara: visita guiada](/en/cities/cordoba/activities/medina-azahara-3-hour-guided-tour), 4,60★ (1.034) | 3 h | 18 € |
+| [Mesquita-Catedral: visita guiada sem filas \*](/en/cities/cordoba/activities/mosque-cathedral-skip-the-line-guided-tour), 4,60★ (10.966) | 1 h 30 min | 32 € |
+| [Mesquita, Judiaria e Alcázar com guia](/en/cities/cordoba/activities/mosque-jewish-quarter-alcazar-skip-line-tour) (só em espanhol, inglês e francês), 4,60★ (5.779) | 3 h 30 min | 49 € |
+| [Pátios de Córdova: tour com entradas](/en/cities/cordoba/activities/cordoba-patios-tour-with-tickets) (só em espanhol e inglês), 4,30★ (1.106) | 2 h | 20 € |
+| [Medina Azahara: visita guiada](/en/cities/cordoba/activities/medina-azahara-3-hour-guided-tour) (só em espanhol), 4,60★ (1.034) | 3 h | 18 € |
+
+\* Estas atividades fazem-se só em espanhol, inglês, alemão, francês e italiano.
 
 **Atenção à Mesquita-Catedral:** na Semana Santa muda de horário e fecha mais cedo. Reserve a visita para a manhã; os pormenores estão no nosso guia de [como visitar a Mesquita-Catedral](/pt/guides/cordoba/mesquita-catedral-de-cordova-como-visitar).
 

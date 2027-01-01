@@ -120,7 +120,7 @@ Nimm am Eingang den kostenlosen Plan mit und markiere die Werke, bevor du losgeh
 
 ## Die Alternative: 15 € und keine Schlange
 
-Das reguläre Ticket kostet **15 €** auf der offiziellen Website und an der Kasse, und drinnen gibt es kein Zeitlimit. Um 10:00 Uhr, wenn das Museum halb leer ist, siehst du in drei Stunden, was in der Gratiszeit nie klappt. Wenn die offizielle Website deine Uhrzeit nicht mehr hat, gibt es das [Ticket für das Prado-Museum](/en/cities/madrid/activities/prado-museum-entry-ticket) über einen Wiederverkäufer ab 18 € und die [Führung mit Eintritt](/en/cities/madrid/activities/prado-museum-guided-tour) ab 49 €. Was du tun kannst, wenn es ausverkauft ist, und wie die Kassen funktionieren, steht in unserem Artikel zu [Prado Museum Tickets](/de/guides/madrid/prado-museum-tickets-ausverkauft).
+Das reguläre Ticket kostet **15 €** auf der offiziellen Website und an der Kasse, und drinnen gibt es kein Zeitlimit. Um 10:00 Uhr, wenn das Museum halb leer ist, siehst du in drei Stunden, was in der Gratiszeit nie klappt. Wenn die offizielle Website deine Uhrzeit nicht mehr hat, gibt es das [Ticket für das Prado-Museum](/en/cities/madrid/activities/prado-museum-entry-ticket) über einen Wiederverkäufer ab 18 € und die [Führung mit Eintritt](/en/cities/madrid/activities/prado-museum-guided-tour) (nur auf Spanisch, Englisch, Französisch und Italienisch) ab 49 €. Was du tun kannst, wenn es ausverkauft ist, und wie die Kassen funktionieren, steht in unserem Artikel zu [Prado Museum Tickets](/de/guides/madrid/prado-museum-tickets-ausverkauft).
 
 [actividad: museo-prado-entrada]
 

@@ -70,15 +70,17 @@ opciones:
 
 | Excursão a partir de Madrid | Em grupo (por pessoa) | Privado, 2 pessoas | Privado, 4 pessoas | Privado, 6 pessoas |
 | --- | --- | --- | --- | --- |
-| Escorial e Valle de Cuelgamuros | [62 €](/en/cities/madrid/activities/el-escorial-valley-of-cuelgamuros-group-tour) | [410 €](/en/cities/madrid/activities/el-escorial-royal-monastery-private-day-tour) (820 € total) | 370 € (1.480 €) | 320 € (1.920 €) |
+| Escorial e Valle de Cuelgamuros | [62 € \*](/en/cities/madrid/activities/el-escorial-valley-of-cuelgamuros-group-tour) | [410 € \*](/en/cities/madrid/activities/el-escorial-royal-monastery-private-day-tour) (820 € total) | 370 € (1.480 €) | 320 € (1.920 €) |
 | Toledo, dia inteiro com bilhetes | [145 €](/pt/cities/madrid/activities/toledo-entradas-degustacao-grupo-reduzido-desde-madrid) | — | — | — |
 | Toledo, dia inteiro com bilhetes (só em inglês e espanhol) | [79 €](/en/cities/madrid/activities/toledo-full-day-from-madrid) | — | — | — |
 | Toledo e moinhos de Consuegra | [220 €](/pt/cities/madrid/activities/toledo-segovia-grupo-reduzido-degustacao-desde-madrid) (grupo reduzido em minivan) | — | — | — |
 | Toledo e moinhos de Consuegra (só em espanhol, inglês, italiano, alemão e francês) | [125 €](/en/cities/madrid/activities/toledo-and-don-quixote-windmills-from-madrid) (grupo reduzido em minivan) | — | — | — |
-| Segóvia e Toledo | [41 €](/en/cities/madrid/activities/toledo-and-segovia-with-alcazar-from-madrid) | — | — | — |
-| Ávila e Segóvia com bilhetes | [79 €](/en/cities/madrid/activities/avila-segovia-day-trip-with-tickets) | — | — | — |
-| Alcalá de Henares e adega | — | [desde 188 €](/en/cities/madrid/activities/alcala-henares-winery-private-tour) (375 € o grupo de até 2) | — | — |
-| Adega e almoço em Chinchón | — | [200 €](/en/cities/madrid/activities/winery-and-lunch-in-chinchon-from-madrid) por pessoa, transporte privado | 200 € | 200 € |
+| Segóvia e Toledo | [41 € \*](/en/cities/madrid/activities/toledo-and-segovia-with-alcazar-from-madrid) | — | — | — |
+| Ávila e Segóvia com bilhetes | [79 € \*](/en/cities/madrid/activities/avila-segovia-day-trip-with-tickets) | — | — | — |
+| Alcalá de Henares e adega | — | [desde 188 € \*](/en/cities/madrid/activities/alcala-henares-winery-private-tour) (375 € o grupo de até 2) | — | — |
+| Adega e almoço em Chinchón | — | [200 € \*](/en/cities/madrid/activities/winery-and-lunch-in-chinchon-from-madrid) por pessoa, transporte privado | 200 € | 200 € |
+
+\* Estas atividades fazem-se só em espanhol e inglês.
 
 Preços «desde» das nossas fichas a 1 de novembro de 2026. «—» indica que não temos essa versão ou que a ficha não dá preço para esse grupo. Chinchón cobra-se por pessoa (mínimo 2, máximo 8), por isso não desce com o número.
 
@@ -111,7 +113,7 @@ O [tour a Toledo e aos moinhos](/en/cities/madrid/activities/toledo-and-don-quix
 - **Grupo:** quase toda a gente, sobretudo casais e viajantes a solo.
 - **Por conta própria de comboio:** quem quer ir ao seu ritmo e gastar pouco; ideal para Toledo ou Segóvia com crianças mais crescidas.
 - **Privado ao Escorial:** pessoas mais velhas ou com mobilidade reduzida, famílias que não querem atravessar Madrid até ao ponto de encontro, ou quem quer guia em exclusivo.
-- **Vinho com transporte privado:** [Chinchón com adega e almoço](/en/cities/madrid/activities/winery-and-lunch-in-chinchon-from-madrid) (200 €) ou [Ribera del Duero](/en/cities/madrid/activities/ribera-del-duero-two-wineries-transport-from-madrid) (250 €, grupo de até 8), para um dia diferente.
+- **Vinho com transporte privado:** [Chinchón com adega e almoço](/en/cities/madrid/activities/winery-and-lunch-in-chinchon-from-madrid) (200 €) ou [Ribera del Duero](/en/cities/madrid/activities/ribera-del-duero-two-wineries-transport-from-madrid) (só em espanhol e inglês) (250 €, grupo de até 8), para um dia diferente.
 
 ## Erros típicos
 

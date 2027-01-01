@@ -54,14 +54,16 @@ Sevilha é uma das cidades mais fáceis para uma viagem a dois: o centro percorr
 
 | Atividade | Duração | Preço para dois | Para que casal |
 | --- | --- | --- | --- |
-| [Terraços ao pôr do sol, tour privado](/en/cities/sevilla/activities/seville-rooftops-sunset-private-tour-setas) | 2h30 | 344 € (172 € por pessoa) | Ocasião especial; com cocktail nas Setas |
-| [Charrete privada com guia](/en/cities/sevilla/activities/seville-private-horse-carriage-ride-guide) | 1h30 | 298 € por charrete | O clássico, com explicações a sério |
+| [Terraços ao pôr do sol, tour privado \*](/en/cities/sevilla/activities/seville-rooftops-sunset-private-tour-setas) | 2h30 | 344 € (172 € por pessoa) | Ocasião especial; com cocktail nas Setas |
+| [Charrete privada com guia \*](/en/cities/sevilla/activities/seville-private-horse-carriage-ride-guide) | 1h30 | 298 € por charrete | O clássico, com explicações a sério |
 | [Flamenco na Casa de la Memoria](/pt/cities/sevilla/activities/casa-de-la-memoria-espetaculo-flamenco-intimo-sevilha) | 1 h | 48 € | Flamenco de perto, em sala pequena |
 | [Tablao El Arenal](/pt/cities/sevilla/activities/tablao-flamenco-el-arenal-sevilha-50-anos) | 1 h | Desde 90 € | Tablao clássico junto à Maestranza |
 | [Aula de cozinha andaluza numa casa](/en/cities/sevilla/activities/andalusian-cooking-class-traditional-house-seville) | 5 h | 796 € (398 € por pessoa) | Casais que gostam de cozinhar |
-| [Judiaria e Santa Cruz, tour privado](/en/cities/sevilla/activities/seville-jewish-quarter-santa-cruz-private-tour) | 1h30 | 145 € por grupo | História e lendas nas vielas |
+| [Judiaria e Santa Cruz, tour privado \*](/en/cities/sevilla/activities/seville-jewish-quarter-santa-cruz-private-tour) | 1h30 | 145 € por grupo | História e lendas nas vielas |
 | [Cruzeiro pelo Guadalquivir com bebida](/pt/cities/sevilla/activities/sevilha-passeio-barco-guadalquivir-guiado) | 1-1,5 h | 50 € | Programa tranquilo e económico |
 | [Miradouro das Setas](/pt/cities/sevilla/activities/setas-sevilha-metropol-parasol-bilhete-miradouro) | 40 min | 32 € | Pôr do sol por conta própria |
+
+\* Estas atividades fazem-se só em espanhol e inglês.
 
 Preços de cada ficha a 1 de novembro de 2026; podem variar consoante a data.
 

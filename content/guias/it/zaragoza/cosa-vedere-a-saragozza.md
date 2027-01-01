@@ -57,8 +57,8 @@ faq:
 
 | Se cerchi… | Opzione | Da |
 | --- | --- | --- |
-| L'essenziale con guida ufficiale | [Zaragoza monumental: tour with an official guide](/en/cities/zaragoza/activities/zaragoza-monumental-tour-official-guide), 4,4★ (51) | 9.25 € |
-| Tapas a El Tubo | [Zaragoza: evening tapas tour in the old town](/en/cities/zaragoza/activities/zaragoza-evening-tapas-tour-old-town), 4,9★ (63) | 95 € |
+| L'essenziale con guida ufficiale | [Saragozza monumentale: visita con guida ufficiale](/en/cities/zaragoza/activities/zaragoza-monumental-tour-official-guide) (solo in spagnolo e inglese), 4,4★ (51) | 9.25 € |
+| Tapas a El Tubo | [Saragozza: tour serale di tapas nel centro storico](/en/cities/zaragoza/activities/zaragoza-evening-tapas-tour-old-town) (solo in spagnolo, inglese e tedesco), 4,9★ (63) | 95 € |
 
 ## Itinerario di un giorno
 

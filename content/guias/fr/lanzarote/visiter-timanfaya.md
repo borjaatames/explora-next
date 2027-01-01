@@ -60,7 +60,7 @@ opciones:
 | Billet officiel des Montagnes de Feu (site du Cabildo) | — | 30 € |
 | [Excursion d'une demi-journée au parc national de Timanfaya, avec entrée et prise en charge](/fr/cities/lanzarote/activities/lanzarote-excursion-parc-national-timanfaya-demi-journee) | 4,3★ (2 901) | 59 € |
 | [Timanfaya, Jameos del Agua et Cueva de los Verdes avec billets](/fr/cities/lanzarote/activities/lanzarote-excursion-timanfaya-jameos-cueva-de-los-verdes) | 4,5★ (2 910) | 89 € |
-| [Randonnée guidée parmi les volcans à côté de Timanfaya](/en/cities/lanzarote/activities/timanfaya-volcano-hike) | 4,8★ (990) | 47 € |
+| [Randonnée guidée dans le parc naturel de Los Volcanes](/en/cities/lanzarote/activities/lanzarote-volcanoes-natural-park-hike) | 4,8★ (432) | 44 € |
 
 ## Billets : uniquement en ligne, avec un créneau horaire
 
@@ -96,7 +96,7 @@ Le parc national organise aussi des **randonnées guidées gratuites**, les seul
 - **Route de Tremesana :** environ 3,5 km et 2 heures, facile.
 - **Route du Littoral (Ruta del Litoral) :** environ 10 km et 5 heures le long de la côte, exigeante, avec peu de dates.
 
-Les places sont très limitées et se réservent auprès du **centre de réservation des Parcs nationaux** (reservasparquesnacionales.es) ; le dépliant du parc fixe des limites d'âge et exige des chaussures fermées. Si vous n'obtenez pas de place, la [randonnée guidée privée dans le Parque Natural de los Volcanes](/en/cities/lanzarote/activities/timanfaya-volcano-hike) traverse à pied la lave autour du parc.
+Les places sont très limitées et se réservent auprès du **centre de réservation des Parcs nationaux** (reservasparquesnacionales.es) ; le dépliant du parc fixe des limites d'âge et exige des chaussures fermées. Si vous n'obtenez pas de place, la [randonnée guidée privée dans le Parque Natural de los Volcanes](/en/cities/lanzarote/activities/timanfaya-volcano-hike) (uniquement en espagnol, anglais et italien) traverse à pied la lave autour du parc.
 
 ## Quand y aller
 

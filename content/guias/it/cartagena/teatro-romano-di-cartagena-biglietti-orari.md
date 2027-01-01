@@ -52,7 +52,7 @@ faq:
 
 | Se cerchi… | Opzione | Da |
 | --- | --- | --- |
-| Con guida privata e la Muraglia Punica | [Cartagena: Private Walking Tour of the Ancient City, with Roman Theatre and Punic Wall](/en/cities/cartagena/activities/cartagena-private-walking-tour-roman-theatre-punic-wall) | 250 € |
+| Con guida privata e la Muraglia Punica | [Cartagena: tour privato a piedi della città antica, con Teatro Romano e Muraglia Punica](/en/cities/cartagena/activities/cartagena-private-walking-tour-roman-theatre-punic-wall) (solo in spagnolo e inglese) | 250 € |
 | La città con i tuoi tempi, con il telefono | [Cartagena: Self-Guided Tour on Your Phone](/en/cities/cartagena/activities/cartagena-self-guided-mobile-tour-daremapp) | 5 € |
 
 ## Orari

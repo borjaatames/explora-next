@@ -54,11 +54,13 @@ Lanzarote é uma ilha pequena, e isso joga a favor de quem chega de cruzeiro: a 
 
 | Excursão | Duração | Preço desde |
 | --- | --- | --- |
-| [Timanfaya, La Geria e El Golfo em meio dia](/en/cities/lanzarote/activities/timanfaya-la-geria-half-day-tour), 4,5★ (793) | 5 h 30 min | 63 € |
-| [Parque Nacional de Timanfaya em meio dia](/en/cities/lanzarote/activities/timanfaya-national-park-half-day-tour), 4,3★ (2.901) | 4-6 h | 59 € |
-| [Cueva de los Verdes e Jameos del Agua em meio dia](/en/cities/lanzarote/activities/cueva-de-los-verdes-jameos-del-agua-half-day-tour), 4,4★ (416) | 5 h | 63 € |
-| [Norte de Lanzarote em grupo pequeno](/en/cities/lanzarote/activities/northern-lanzarote-small-group-tour), 4,7★ (174) | 5 h | 75 € |
-| [Vinha da Finca Testeina com prova de vinho e chocolate](/en/cities/lanzarote/activities/finca-testeina-vineyard-wine-chocolate-tasting), 4,8★ (504) | 1 h 30 min | 24 € |
+| [Timanfaya, La Geria e El Golfo em meio dia](/en/cities/lanzarote/activities/timanfaya-la-geria-half-day-tour) (só em espanhol, inglês, alemão e francês), 4,5★ (793) | 5 h 30 min | 63 € |
+| [Parque Nacional de Timanfaya em meio dia \*](/en/cities/lanzarote/activities/timanfaya-national-park-half-day-tour), 4,3★ (2.901) | 4-6 h | 59 € |
+| [Cueva de los Verdes e Jameos del Agua em meio dia](/en/cities/lanzarote/activities/cueva-de-los-verdes-jameos-del-agua-half-day-tour) (só em espanhol, inglês e alemão), 4,4★ (416) | 5 h | 63 € |
+| [Norte de Lanzarote em grupo pequeno \*](/en/cities/lanzarote/activities/northern-lanzarote-small-group-tour), 4,7★ (174) | 5 h | 75 € |
+| [Vinha da Finca Testeina com prova de vinho e chocolate \*](/en/cities/lanzarote/activities/finca-testeina-vineyard-wine-chocolate-tasting), 4,8★ (504) | 1 h 30 min | 24 € |
+
+\* Estas atividades fazem-se só em espanhol, inglês e francês.
 
 **Importante:** estas excursões fazem a recolha em hotéis e paragens de Arrecife, Costa Teguise e Puerto del Carmen, não junto ao navio. Antes de reservar, confirma a paragem de Arrecife mais próxima do teu cais e a hora de regresso.
 

@@ -49,7 +49,7 @@ opciones:
 | --- | --- | --- |
 | [Bilhete para o Oceanogràfic](/pt/cities/valencia/activities/oceanografic-valencia-bilhete) | 4,7★ (11.540) | 37 € |
 | [Bilhete combinado Oceanogràfic e Museu das Ciências](/pt/cities/valencia/activities/oceanografic-museu-ciencias-bilhete-combinado) | 4,7★ (2.797) | 39 € |
-| [Tour de tuk-tuk pelo centro, as praias e a Cidade das Artes](/en/cities/valencia/activities/valencia-tuk-tuk-tour-old-town-beaches) | 4,6★ (388) | 40 € |
+| [Tour de tuk-tuk pelo centro, as praias e a Cidade das Artes](/en/cities/valencia/activities/valencia-tuk-tuk-tour-old-town-beaches) (só em espanhol, inglês, alemão, francês e italiano) | 4,6★ (388) | 40 € |
 
 A regra de ouro: **não é preciso entrar em tudo**. O conjunto arquitetónico, com os seus espelhos de água a refletir os edifícios brancos, é grátis e do mais fotogénico que há em Espanha. Lá dentro, dê prioridade consoante com quem viaja.
 

@@ -54,7 +54,7 @@ faq:
 - **Ab Málaga:** 1 Std. 30 bis 1 Std. 45 mit dem Auto (etwa 100 km), rund 2 Stunden mit dem Bus. Mit dem Zug musst du in Antequera-Santa Ana umsteigen, das lohnt sich nicht.
 - **Ab Sevilla:** etwa 2 Stunden mit dem Auto; es gibt auch einen Direktbus.
 - **Mit dem Auto:** Park in einem der Parkhäuser im Mercadillo, dem neueren Stadtteil, und geh zu Fuß. Die Altstadt ist nicht für Autos gebaut.
-- **Ohne Auto:** Der [Tagesausflug Ronda und Setenil de las Bodegas](/en/cities/malaga/activities/ronda-setenil-day-trip-from-malaga) ab Málaga kostet ab 34 €; mit eigenem Zeitplan der [private Tagesausflug nach Ronda ab Málaga](/en/cities/malaga/activities/ronda-private-day-trip-from-malaga).
+- **Ohne Auto:** Der [Tagesausflug Ronda und Setenil de las Bodegas](/en/cities/malaga/activities/ronda-setenil-day-trip-from-malaga) (nur auf Spanisch und Englisch) ab Málaga kostet ab 34 €; mit eigenem Zeitplan der [private Tagesausflug nach Ronda ab Málaga](/en/cities/malaga/activities/ronda-private-day-trip-from-malaga) (nur auf Spanisch und Englisch).
 
 ## Route für einen Tag in Ronda
 
@@ -74,7 +74,7 @@ faq:
 
 **Die Puente Nuevo.** Die Brücke aus dem 18. Jahrhundert verbindet den Mercadillo mit der Altstadt, *La Ciudad*. Darüber zu gehen ist eher ernüchternd: Es dauert eine Minute, und die Brüstung verdeckt die Sicht. Die Ausblicke hast du von der Seite. Der **Mirador de Aldehuela**, neben der Brücke gegenüber dem Kloster Santo Domingo, blickt direkt in den Abgrund; die **Balkone der Alameda del Tajo** schauen über die Berge. In der Brücke selbst gibt es ein kleines Informationszentrum: ein nettes Extra, kein Grund für die Reise.
 
-**Die Stierkampfarena (1 Std.).** Ende des 18. Jahrhunderts gebaut und eine der ältesten Spaniens, mit Steinring und doppelten Arkaden. Auch wenn Stierkampf nichts für dich ist, lohnt sich das Gebäude, drinnen gibt es ein Museum. **10 € oder 12 € mit Audioguide** ([Real Maestranza](https://www.rmcr.org)); täglich ab 10:00 Uhr geöffnet. Wer sich die Stierkampfgeschichte Rondas erklären lassen will: Der [private Rundgang durch Stierkampfarena und Puente Nuevo](/en/cities/malaga/activities/ronda-private-walking-tour-puente-nuevo) dauert 2 Stunden und kostet 200 € für 1 oder 2 Personen.
+**Die Stierkampfarena (1 Std.).** Ende des 18. Jahrhunderts gebaut und eine der ältesten Spaniens, mit Steinring und doppelten Arkaden. Auch wenn Stierkampf nichts für dich ist, lohnt sich das Gebäude, drinnen gibt es ein Museum. **10 € oder 12 € mit Audioguide** ([Real Maestranza](https://www.rmcr.org)); täglich ab 10:00 Uhr geöffnet. Wer sich die Stierkampfgeschichte Rondas erklären lassen will: Der [private Rundgang durch Stierkampfarena und Puente Nuevo](/en/cities/malaga/activities/ronda-private-walking-tour-puente-nuevo) (nur auf Spanisch und Englisch) dauert 2 Stunden und kostet 200 € für 1 oder 2 Personen.
 
 **La Ciudad, die Altstadt (1 Std.).** Über die Brücke, und der Lärm halbiert sich. Die zwei Besichtigungen sind der **Palacio de Mondragón**, heute Stadtmuseum, mit Mudéjar-Innenhöfen, und **Santa María la Mayor** (4 €), über der alten Moschee erbaut. Der Rest ist Schlendern: die Plaza Duquesa de Parcent und die Gassen hinunter zu den unteren Brücken.
 

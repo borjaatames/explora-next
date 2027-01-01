@@ -71,9 +71,9 @@ O Museu Picasso Málaga, no Palácio de Buenavista da calle San Agustín, é uma
 | Comprar no próprio local | Bilheteira do museu, em momentos de menor afluência | 13 € |
 | Entrar grátis | Domingos, nas duas últimas horas | 0 € |
 | O bilhete, com audioguia | [Bilhete para o Museu Picasso Málaga](/pt/cities/malaga/activities/museu-picasso-malaga-bilhete-audioguia), 4,5★ (14.246) | 13 € |
-| Museu e Casa Natal com guia | [Rota de Picasso, visita privada](/en/cities/malaga/activities/picasso-route-malaga-private-tour) | 166 € |
+| Museu e Casa Natal com guia | [Rota de Picasso, visita privada](/en/cities/malaga/activities/picasso-route-malaga-private-tour) (só em espanhol e inglês) | 166 € |
 | Arte moderna no porto | [Centre Pompidou Málaga](/pt/cities/malaga/activities/malaga-bilhete-centre-pompidou), 4,2★ (734) | 9 € |
-| A 3 minutos, com guia | [Alcazaba e Teatro Romano](/en/cities/malaga/activities/alcazaba-roman-theatre-malaga-guided-tour), 4,7★ (7.412) | 13 € |
+| A 3 minutos, com guia | [Alcazaba e Teatro Romano](/en/cities/malaga/activities/alcazaba-roman-theatre-malaga-guided-tour) (só em espanhol, inglês e italiano), 4,7★ (7.412) | 13 € |
 
 ## 1. O site oficial: preços e horário
 

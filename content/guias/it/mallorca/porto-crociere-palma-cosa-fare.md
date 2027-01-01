@@ -119,12 +119,14 @@ La **linea 203 del TIB** parte dall'Estació Intermodal (Plaça d'Espanya) per V
 
 | Escursione | Durata | Prezzo da |
 | --- | --- | --- |
-| [Visita guidata a piedi del centro storico](/en/cities/mallorca/activities/palma-old-town-guided-walking-tour), 4,9★ (914) | 1 h 45 min | 39 € |
-| [Tour a piedi con ingresso alla Cattedrale ed ensaïmada](/en/cities/mallorca/activities/palma-walking-tour-cathedral-ensaimada), 4,8★ (237) | 2 h 30 min | 39 € |
-| [Tour gastronomico nel centro storico](/en/cities/mallorca/activities/palma-old-town-food-walking-tour), 4,6★ (663) | 3 h | 65 € |
-| [Cuevas del Drach con concerto, da Palma](/en/cities/mallorca/activities/drach-caves-concert-boat-from-palma), 4,4★ (1.489) | 5 h, partenza alle 9:30 | 57 € |
+| [Visita guidata a piedi del centro storico \*](/en/cities/mallorca/activities/palma-old-town-guided-walking-tour), 4,9★ (914) | 1 h 45 min | 39 € |
+| [Tour a piedi con ingresso alla Cattedrale ed ensaïmada](/en/cities/mallorca/activities/palma-walking-tour-cathedral-ensaimada) (solo in spagnolo, inglese, tedesco e francese), 4,8★ (237) | 2 h 30 min | 39 € |
+| [Tour gastronomico nel centro storico \*](/en/cities/mallorca/activities/palma-old-town-food-walking-tour), 4,6★ (663) | 3 h | 65 € |
+| [Cuevas del Drach con concerto, da Palma](/en/cities/mallorca/activities/drach-caves-concert-boat-from-palma) (solo in spagnolo, inglese, tedesco e francese), 4,4★ (1.489) | 5 h, partenza alle 9:30 | 57 € |
 | [Maiorca: giro dell'isola con treno di Sóller, tram e barca](/it/cities/mallorca/activities/giro-maiorca-treno-soller-tram-barca), 4,4★ (4.540) | 8 h | 103 € |
 | [Valldemossa, Sóller e Port de Sóller in autobus e tram](/en/cities/mallorca/activities/valldemossa-soller-port-soller-bus-tram-tour) (solo in inglese e tedesco), 4,7★ (829) | 6 h | 49 € |
+
+\* Queste attività si svolgono solo in inglese e tedesco.
 
 L'escursione alle Cuevas del Drach parte alle 9:30 dal centro di Palma e rientra nel primo pomeriggio: fa al caso tuo solo se sbarchi presto e riparti nel pomeriggio.
 

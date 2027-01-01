@@ -50,7 +50,7 @@ A Barcellona i Re Magi arrivano dal mare. Sbarcano al porto, il sindaco consegna
 | Attività | Durata | Prezzo da |
 | --- | --- | --- |
 | [Barcellona in famiglia: tour privato con giochi e churros](/en/cities/barcelona/activities/barcelona-private-family-tour-churros-games), 4,40★ (90) | 3 h | 76 € a persona |
-| [Sagrada Família con guida ufficiale](/en/cities/barcelona/activities/sagrada-familia-official-guide-tour) | 1 h 30 min | 95 € |
+| [Sagrada Família: visita guidata salta fila con guida ufficiale](/en/cities/barcelona/activities/sagrada-familia-skip-the-line-tour-official-guide) | Circa 1,5 ore | 54 € |
 | [Flamenco al Palau Dalmases](/en/cities/barcelona/activities/palau-dalmases-flamenco-show-17th-century-palace), 4,60★ (1.429) | 50-55 min | 30 € |
 
 **Attenzione al 5 gennaio:** nel pomeriggio il traffico viene chiuso vicino al porto, sul Paral·lel e in plaça d'Espanya. Lascia le visite per la mattina e controlla gli orari della Sagrada Família in quei giorni.

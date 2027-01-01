@@ -64,9 +64,9 @@ La Sagrada Família vend ses billets **uniquement en ligne et avec horaire**, en
 | Si vous cherchez… | Option | À partir de |
 | --- | --- | --- |
 | Un billet seul de revente | [Billet avec audioguide](/en/cities/barcelona/activities/sagrada-familia-ticket-audio-guide), 4,6★ (113 748) | 34 € |
-| Avec guide et petit groupe | [Visite guidée en petit groupe](/en/cities/barcelona/activities/sagrada-familia-small-group-tour), 4,7★ (3 690) | 59 € |
-| Sagrada Família et Park Güell | [Visite coupe-file des deux](/en/cities/barcelona/activities/sagrada-familia-and-park-guell-guided-tour), 4,8★ (6 776) | 104 € |
-| Avec montée à une tour | [Visite guidée avec tour](/en/cities/barcelona/activities/sagrada-familia-tour-with-tower-access), 4,4★ (5 518) | 75 € |
+| Avec guide en français | [Sagrada Família : visite guidée coupe-file avec guide officiel](/en/cities/barcelona/activities/sagrada-familia-skip-the-line-tour-official-guide) | 54 € |
+| Sagrada Família et Park Güell | [Visite coupe-file des deux](/en/cities/barcelona/activities/sagrada-familia-and-park-guell-guided-tour) (uniquement en espagnol et anglais), 4,8★ (6 776) | 104 € |
+| Avec montée à une tour | [Visite guidée avec tour](/en/cities/barcelona/activities/sagrada-familia-tour-with-tower-access) (uniquement en espagnol et anglais), 4,4★ (5 518) | 75 € |
 
 ## 1. Retournez sur le site et l'appli officiels
 

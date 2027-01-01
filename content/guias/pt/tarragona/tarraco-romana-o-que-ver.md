@@ -38,7 +38,7 @@ actividades:
 
 | Atividade | Avaliação | Desde |
 | --- | --- | --- |
-| [Visita guiada a pé à Tarraco romana](/en/cities/tarragona/activities/roman-tarraco-walking-tour) | 4,7★ (334) | 15 € |
+| [Visita guiada a pé à Tarraco romana](/en/cities/tarragona/activities/roman-tarraco-walking-tour) (só em espanhol) | 4,7★ (334) | 15 € |
 | [Bilhete da Catedral com audioguia](/en/cities/tarragona/activities/tarragona-cathedral-ticket-audio-guide) | 4,4★ (105) | 12,50 € |
 | [Visita autoguiada em áudio (app DareMapp)](/pt/cities/tarragona/activities/tour-autoguiado-daremapp-tarragona) | — | 5 € |
 

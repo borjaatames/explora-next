@@ -97,7 +97,7 @@ L'ordine logico: entra dalla Puerta de Bisagra, sali a Zocodover e alla Cattedra
 
 ### 1. Cattedrale primaziale
 
-Gotico del XIII secolo e la chiesa più ricca di Spagna: l'ostensorio di Arfe, il Transparente barocco, la sacrestia con diversi Greco (tra cui *Il Disvelamento di Cristo*) e la sala capitolare. È la visita più lunga e quella che più giustifica il biglietto. **12 €** (ridotto 8 €, dagli 8 ai 14 anni 6 €). **Da lunedì a sabato 10:00-18:30; domenica 14:00-18:30**; ultimo ingresso mezz'ora prima. Compra online su `catedralprimada.es` per evitare la coda. Per capirla davvero, la [visita guidata della Cattedrale](/en/cities/madrid/activities/toledo-cathedral-guided-tour) vale la spesa.
+Gotico del XIII secolo e la chiesa più ricca di Spagna: l'ostensorio di Arfe, il Transparente barocco, la sacrestia con diversi Greco (tra cui *Il Disvelamento di Cristo*) e la sala capitolare. È la visita più lunga e quella che più giustifica il biglietto. **12 €** (ridotto 8 €, dagli 8 ai 14 anni 6 €). **Da lunedì a sabato 10:00-18:30; domenica 14:00-18:30**; ultimo ingresso mezz'ora prima. Compra online su `catedralprimada.es` per evitare la coda. Per capirla davvero, la [visita guidata della Cattedrale](/en/cities/madrid/activities/toledo-cathedral-guided-tour) (solo in spagnolo e inglese) vale la spesa.
 
 ### 2. Chiesa di Santo Tomé
 
@@ -170,7 +170,7 @@ L'**abbonamento ai musei di Toledo** (5 €, valido cinque giorni, solo in bigli
 - **Non provare a vedere tutto.** In un giorno stanno sei-otto luoghi visti bene; il resto da fuori o in una seconda visita.
 - **Come arrivare da Madrid:** l'Avant impiega 33 minuti da Atocha. Orari, prezzi e come salire dalla stazione al centro in [treno Madrid-Toledo](/it/guides/madrid/treno-madrid-toledo).
 
-Se preferisci non organizzare nulla, l'[escursione di un giorno da Madrid](/en/cities/madrid/activities/toledo-full-day-from-madrid) include trasporto, guida e ingresso alla Cattedrale; quella [Toledo e mulini di Don Chisciotte](/it/cities/madrid/activities/toledo-mulini-don-chisciotte-da-madrid) aggiunge Consuegra nella stessa giornata.
+Se preferisci non organizzare nulla, l'[escursione di un giorno da Madrid](/en/cities/madrid/activities/toledo-full-day-from-madrid) (solo in spagnolo e inglese) include trasporto, guida e ingresso alla Cattedrale; quella [Toledo e mulini di Don Chisciotte](/it/cities/madrid/activities/toledo-mulini-don-chisciotte-da-madrid) aggiunge Consuegra nella stessa giornata.
 
 ## In una frase
 

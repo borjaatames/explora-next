@@ -61,7 +61,7 @@ A Casa Batlló vende os bilhetes **com hora de entrada** e com **preço dinâmic
 | --- | --- | --- |
 | Bilhete com hora, sem guia | [Casa Batlló: bilhete com audioguia (bilhete oficial)](/en/cities/barcelona/activities/casa-batllo-entry-with-audioguide), 4,7★ (27.982) | 29 € |
 | Gaudí à noite | [La Pedrera: experiência noturna com espetáculo e cava](/pt/cities/barcelona/activities/casa-mila-experiencia-noturna-com-cava), 4,4★ (4.913) | 39,50 € |
-| Três casas de Gaudí com guia | [Casa Vicens, Casa Milà e Casa Batlló: tour guiado](/en/cities/barcelona/activities/casa-batllo-casa-mila-casa-vicens-3-gaudi-houses-tour), 4,6★ (331) | 119 € |
+| Três casas de Gaudí com guia | [Casa Vicens, Casa Milà e Casa Batlló: tour guiado](/en/cities/barcelona/activities/casa-batllo-casa-mila-casa-vicens-3-gaudi-houses-tour) (só em espanhol e inglês), 4,6★ (331) | 119 € |
 
 ## 1. O site oficial: outras horas e outras modalidades
 

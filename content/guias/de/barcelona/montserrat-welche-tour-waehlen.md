@@ -58,11 +58,13 @@ Montserrat lässt sich von Barcelona aus auf fünf sehr unterschiedliche Arten b
 
 | Option | Ab | Dauer | Format | Ideal für |
 |---|---|---|---|---|
-| [Halber Tag in kleiner Gruppe](/en/cities/barcelona/activities/montserrat-half-day-small-group) | 59 € | 5 Std. 30 Min. | Kleine Gruppe, 4 Varianten zur Wahl | Wer einen halben Tag hat und vor den Massen ankommen will |
+| [Halber Tag in kleiner Gruppe \*](/en/cities/barcelona/activities/montserrat-half-day-small-group) | 59 € | 5 Std. 30 Min. | Kleine Gruppe, 4 Varianten zur Wahl | Wer einen halben Tag hat und vor den Massen ankommen will |
 | [Zahnradbahn, Schwarze Madonna und Weingut (CastlExperience)](/en/cities/barcelona/activities/montserrat-rack-railway-winery-castlexperience) | 47 € | 6-10 Std. | Flexibel, in der Gruppe | Wer den günstigsten ganzen Tag will |
-| [Landgut im Bages mit Mittagessen und Weinbegleitung](/en/cities/barcelona/activities/montserrat-bages-farmhouse-lunch-and-wine) | 109 € | 9 Std. | Premium, in der Gruppe | Wer ein gutes kulinarisches Erlebnis dazunehmen will |
-| [Fotoshooting Montserrat Signature](/en/cities/barcelona/activities/montserrat-signature-photoshoot) | 180 € | 1 Std. | Privat, Fotografie | Wer professionelle Fotos sucht, keine Führung |
-| [Privattour mit Hotelabholung](/en/cities/barcelona/activities/montserrat-private-tour-hotel-pickup) | 838 € | 5 Std. | Privat, nur deine Gruppe | Wer Fahrzeug und Guide exklusiv will, mit niemandem geteilt |
+| [Landgut im Bages mit Mittagessen und Weinbegleitung \*](/en/cities/barcelona/activities/montserrat-bages-farmhouse-lunch-and-wine) | 109 € | 9 Std. | Premium, in der Gruppe | Wer ein gutes kulinarisches Erlebnis dazunehmen will |
+| [Fotoshooting Montserrat Signature \*](/en/cities/barcelona/activities/montserrat-signature-photoshoot) | 180 € | 1 Std. | Privat, Fotografie | Wer professionelle Fotos sucht, keine Führung |
+| [Privattour mit Hotelabholung \*](/en/cities/barcelona/activities/montserrat-private-tour-hotel-pickup) | 838 € | 5 Std. | Privat, nur deine Gruppe | Wer Fahrzeug und Guide exklusiv will, mit niemandem geteilt |
+
+\* Diese Aktivitäten gibt es nur auf Spanisch und Englisch.
 
 ## In 30 Sekunden entscheiden
 

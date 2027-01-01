@@ -55,13 +55,15 @@ Madrid n'a pas la réputation romantique de Paris ou de Venise, mais en couple e
 | Activité | Durée | Prix pour deux | Pour quel couple |
 | --- | --- | --- | --- |
 | [Flamenco à Las Carboneras](/en/cities/madrid/activities/flamenco-tablao-las-carboneras) | 1 h | 90 €, avec une boisson chacun | Soirée spéciale dans un petit tablao |
-| [Tavernes centenaires, balade privée](/en/cities/madrid/activities/madrid-oldest-taverns-private-tour) | 2 h 10 min | 254 € (127 € par personne) | L'histoire de Madrid avec des tapas et sans inconnus |
-| [Vol en montgolfière au-dessus de Ségovie](/en/cities/madrid/activities/segovia-hot-air-balloon-ride) | 4 h (1 h de vol) | 410 € (205 € par personne) | Anniversaires et occasions spéciales |
-| [Pique-nique chic privé](/en/cities/madrid/activities/private-chic-picnic-experience-madrid) | 2 h | 140 € (70 € par personne) | Après-midi tranquille, sans alcool |
-| [Vins et tapas dans des bars cachés](/en/cities/madrid/activities/madrid-food-and-wine-tour-hidden-bars) | 3 h | 180 € | Couples amateurs de vin |
-| [Bodega et déjeuner à Chinchón](/en/cities/madrid/activities/winery-and-lunch-in-chinchon-from-madrid) | 6 h | 400 € | Escapade d'une journée hors de Madrid |
-| [Tuk-tuk panoramique privé](/en/cities/madrid/activities/exclusive-panoramic-tuk-tuk-tour-madrid) | 2 h | 140 € par tuk-tuk | Voir Madrid sans marcher des kilomètres |
+| [Tavernes centenaires, balade privée](/en/cities/madrid/activities/madrid-oldest-taverns-private-tour) (uniquement en espagnol, anglais et italien) | 2 h 10 min | 254 € (127 € par personne) | L'histoire de Madrid avec des tapas et sans inconnus |
+| [Vol en montgolfière au-dessus de Ségovie \*](/en/cities/madrid/activities/segovia-hot-air-balloon-ride) | 4 h (1 h de vol) | 410 € (205 € par personne) | Anniversaires et occasions spéciales |
+| [Pique-nique chic privé \*](/en/cities/madrid/activities/private-chic-picnic-experience-madrid) | 2 h | 140 € (70 € par personne) | Après-midi tranquille, sans alcool |
+| [Vins et tapas dans des bars cachés](/en/cities/madrid/activities/madrid-food-and-wine-tour-hidden-bars) (uniquement en espagnol, anglais et italien) | 3 h | 180 € | Couples amateurs de vin |
+| [Bodega et déjeuner à Chinchón \*](/en/cities/madrid/activities/winery-and-lunch-in-chinchon-from-madrid) | 6 h | 400 € | Escapade d'une journée hors de Madrid |
+| [Madrid complet en tuk-tuk privé (itinéraires 1 et 2)](/en/cities/madrid/activities/complete-madrid-tuk-tuk-tour) | 2 h 15 min | 129 € par tuk-tuk | Voir Madrid sans marcher des kilomètres |
 | [Bus panoramique de nuit](/en/cities/madrid/activities/madrid-big-bus-panoramic-night-tour) | 70 min | À partir de 46,80 € | Madrid illuminée, sortie bon marché |
+
+\* Ces activités sont proposées uniquement en espagnol et anglais.
 
 Prix « à partir de » de chaque fiche au 1er novembre 2026 ; ils peuvent varier selon la date et l'option.
 

@@ -49,9 +49,9 @@ Am Abend des 5. Januar ziehen die Heiligen Drei Könige mit Festwagen, Musik und
 
 | Plan | Dauer | Preis ab |
 | --- | --- | --- |
-| [Valencia mit Kindern: Privattour mit Churros und Wissenschaftsmuseum](/en/cities/valencia/activities/valencia-private-family-tour-churros-science-museum) | 3 h | 90 € pro Person |
+| [Valencia mit Kindern: Privattour mit Churros und Wissenschaftsmuseum](/en/cities/valencia/activities/valencia-private-family-tour-churros-science-museum) (nur auf Spanisch und Englisch) | 3 h | 90 € pro Person |
 | [Private Tuk-Tuk-Tour durch Valencia](/en/cities/valencia/activities/valencia-private-tuk-tuk-tour-1-hour), 4,80★ (117) | 1 h | 23 € pro Person |
-| [Paella-Kochkurs mit Tapas und Getränken](/en/cities/valencia/activities/valencia-evening-paella-workshop-tapas-drinks), 4,90★ (434) | 3 h | 65 € |
+| [Paella-Kochkurs mit Tapas und Getränken](/en/cities/valencia/activities/valencia-evening-paella-workshop-tapas-drinks) (nur auf Englisch), 4,90★ (434) | 3 h | 65 € |
 
 **Achtung am 5. Januar:** Am Nachmittag ist das Zentrum für den Verkehr gesperrt. Planen Sie das Tuk-Tuk daher für den Vormittag oder einen anderen Tag.
 

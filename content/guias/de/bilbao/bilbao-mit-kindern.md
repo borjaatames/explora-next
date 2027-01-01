@@ -42,7 +42,7 @@ actividades:
 | --- | --- | --- |
 | [Bootsfahrt auf der Ría (1 oder 2 Std.)](/de/cities/bilbao/activities/bilbao-bootsfahrt-ria-portugalete) | 4,2★ (3.389) | 15 € |
 | [Museum und Stadion San Mamés](/en/cities/bilbao/activities/san-mames-stadium-museum-tour) | 4,8★ (1.710) | 16,5 € |
-| [Gaztelugatxe, Bermeo, Mundaka und Guernica mit Txakoli](/en/cities/bilbao/activities/gaztelugatxe-bermeo-mundaka-guernica-from-bilbao) | 4,7★ (3.229) | 49 € |
+| [Gaztelugatxe, Bermeo, Mundaka und Guernica mit Txakoli](/en/cities/bilbao/activities/gaztelugatxe-bermeo-mundaka-guernica-from-bilbao) (nur auf Spanisch und Englisch) | 4,7★ (3.229) | 49 € |
 
 Das Geheimnis ist der Wechsel: ein Vormittag an der Ría mit den Skulpturen, ein Nachmittag im Park oder am Strand. Und die Tatsache nutzen, dass der Nahverkehr alles in Reichweite bringt.
 

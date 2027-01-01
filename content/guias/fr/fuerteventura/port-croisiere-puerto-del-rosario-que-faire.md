@@ -54,7 +54,7 @@ Fuerteventura est la plus allongée des îles Canaries et le paquebot accoste da
 
 | Excursion | Durée | Prix à partir de |
 | --- | --- | --- |
-| [Excursion de croisière aux dunes de Corralejo depuis le port](/en/cities/fuerteventura/activities/corralejo-dunes-shore-excursion-puerto-del-rosario), 4,6★ (352) | 5 h | 22 € |
+| [Excursion de croisière aux dunes de Corralejo depuis le port](/en/cities/fuerteventura/activities/corralejo-dunes-shore-excursion-puerto-del-rosario) (uniquement en allemand), 4,6★ (352) | 5 h | 22 € |
 | [Ferry aller-retour pour l'île de Lobos depuis Corralejo](/en/cities/fuerteventura/activities/lobos-island-ferry-corralejo-park-entry), 4,7★ (1 425) | Billet 1 jour | 17 € |
 | [Visite à pied de Corralejo avec dégustations](/en/cities/fuerteventura/activities/corralejo-walking-tour-tastings), 4,9★ (515) | 2 h 30 | 18 € |
 | [Catamaran vers l'île de Lobos avec repas et snorkeling](/en/cities/fuerteventura/activities/corralejo-lobos-island-catamaran), 4,8★ (1 183) | 4 h | 75 € |

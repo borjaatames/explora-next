@@ -70,7 +70,7 @@ opciones:
 
 | Escursione da Madrid | In gruppo (a persona) | Privato, 2 persone | Privato, 4 persone | Privato, 6 persone |
 | --- | --- | --- | --- | --- |
-| Escorial e Valle de Cuelgamuros | [62 €](/en/cities/madrid/activities/el-escorial-valley-of-cuelgamuros-group-tour) | [410 €](/en/cities/madrid/activities/el-escorial-royal-monastery-private-day-tour) (820 € totali) | 370 € (1.480 €) | 320 € (1.920 €) |
+| Escorial e Valle de Cuelgamuros | [62 € \*](/en/cities/madrid/activities/el-escorial-valley-of-cuelgamuros-group-tour) | [410 € \*](/en/cities/madrid/activities/el-escorial-royal-monastery-private-day-tour) (820 € totali) | 370 € (1.480 €) | 320 € (1.920 €) |
 | Toledo, giornata intera con ingressi | [145 €](/it/cities/madrid/activities/toledo-ingressi-degustazione-piccolo-gruppo-da-madrid) | — | — | — |
 | Toledo, giornata intera con ingressi (solo in inglese e spagnolo) | [79 €](/en/cities/madrid/activities/toledo-full-day-from-madrid) | — | — | — |
 | Toledo e mulini di Consuegra | [125 €](/it/cities/madrid/activities/toledo-mulini-don-chisciotte-da-madrid) (piccolo gruppo in minivan) | — | — | — |
@@ -79,7 +79,9 @@ opciones:
 | Ávila e Segovia con ingressi | [140 €](/it/cities/madrid/activities/segovia-la-granja-piccolo-gruppo-da-madrid) | — | — | — |
 | Ávila e Segovia con ingressi (solo in spagnolo e inglese) | [79 €](/en/cities/madrid/activities/avila-segovia-day-trip-with-tickets) | — | — | — |
 | Alcalá de Henares e cantina | — | [da 390 € per gruppo](/it/cities/madrid/activities/cuenca-case-sospese-tour-privato-da-madrid) (375 € il gruppo fino a 2) | — | — |
-| Cantina e pranzo a Chinchón | — | [200 €](/en/cities/madrid/activities/winery-and-lunch-in-chinchon-from-madrid) a persona, trasporto privato | 200 € | 200 € |
+| Cantina e pranzo a Chinchón | — | [200 € \*](/en/cities/madrid/activities/winery-and-lunch-in-chinchon-from-madrid) a persona, trasporto privato | 200 € | 200 € |
+
+\* Queste attività si svolgono solo in spagnolo e inglese.
 
 Prezzi «da» delle nostre schede al 1° novembre 2026. «—» indica che non abbiamo quella versione o che la scheda non indica un prezzo per quel gruppo. Chinchón si paga a persona (minimo 2, massimo 8), quindi non scende con il numero.
 
@@ -112,7 +114,7 @@ Il [tour a Toledo e ai mulini](/it/cities/madrid/activities/toledo-mulini-don-ch
 - **Gruppo:** quasi tutti, soprattutto coppie e viaggiatori soli.
 - **Da soli in treno:** chi vuole andare per conto suo e spendere poco; ideale per Toledo o Segovia con bambini grandi.
 - **Privato all'Escorial:** persone anziane o con mobilità ridotta, famiglie che non vogliono attraversare Madrid fino al punto d'incontro, o chi vuole una guida in esclusiva.
-- **Vino con trasporto privato:** [Chinchón con cantina e pranzo](/en/cities/madrid/activities/winery-and-lunch-in-chinchon-from-madrid) (200 €) o [Ribera del Duero](/en/cities/madrid/activities/ribera-del-duero-two-wineries-transport-from-madrid) (250 €, gruppo fino a 8), per una giornata diversa.
+- **Vino con trasporto privato:** [Chinchón con cantina e pranzo](/en/cities/madrid/activities/winery-and-lunch-in-chinchon-from-madrid) (200 €) o [Ribera del Duero](/en/cities/madrid/activities/ribera-del-duero-two-wineries-transport-from-madrid) (solo in spagnolo e inglese) (250 €, gruppo fino a 8), per una giornata diversa.
 
 ## Errori tipici
 

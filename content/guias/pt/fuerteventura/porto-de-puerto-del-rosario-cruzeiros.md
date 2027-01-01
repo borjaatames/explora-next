@@ -54,11 +54,13 @@ Fuerteventura é a ilha mais comprida das Canárias e o navio atraca na capital,
 
 | Excursão | Duração | Preço desde |
 | --- | --- | --- |
-| [Excursão de cruzeiro às dunas de Corralejo a partir do porto](/en/cities/fuerteventura/activities/corralejo-dunes-shore-excursion-puerto-del-rosario), 4,6★ (352) | 5 h | 22 € |
+| [Excursão de cruzeiro às dunas de Corralejo a partir do porto \*](/en/cities/fuerteventura/activities/corralejo-dunes-shore-excursion-puerto-del-rosario), 4,6★ (352) | 5 h | 22 € |
 | [Ferry de ida e volta à ilha de Lobos a partir de Corralejo](/en/cities/fuerteventura/activities/lobos-island-ferry-corralejo-park-entry), 4,7★ (1.425) | Bilhete de 1 dia | 17 € |
-| [Passeio a pé por Corralejo com degustações](/en/cities/fuerteventura/activities/corralejo-walking-tour-tastings), 4,9★ (515) | 2 h 30 min | 18 € |
+| [Passeio a pé por Corralejo com degustações](/en/cities/fuerteventura/activities/corralejo-walking-tour-tastings) (só em espanhol, inglês e francês), 4,9★ (515) | 2 h 30 min | 18 € |
 | [Catamarã à ilha de Lobos com almoço e snorkel](/en/cities/fuerteventura/activities/corralejo-lobos-island-catamaran), 4,8★ (1.183) | 4 h | 75 € |
-| [Safari de buggy pelo norte a partir de Corralejo](/en/cities/fuerteventura/activities/corralejo-buggy-safari), 4,6★ (1.558) | 2 h 30 min | 60 € |
+| [Safari de buggy pelo norte a partir de Corralejo](/en/cities/fuerteventura/activities/corralejo-buggy-safari) (só em espanhol, inglês, francês e italiano), 4,6★ (1.558) | 2 h 30 min | 60 € |
+
+\* Estas atividades fazem-se só em alemão.
 
 **Importante:** só a primeira sai do porto de cruzeiros, e o guia fala **apenas alemão**. As outras começam em Corralejo: tens de lá chegar por conta própria (autocarro 6 ou táxi) e contar com o regresso.
 

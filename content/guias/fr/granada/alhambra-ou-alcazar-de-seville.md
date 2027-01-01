@@ -87,7 +87,7 @@ Et côté logistique, il gagne sur tous les plans :
 - **Plus facile à obtenir :** même si le site affiche complet, le guichet du Patio de Banderas garde quelques billets par créneau pour le jour même. Nous l'expliquons dans [que faire si les billets de l'Alcazar sont épuisés](/fr/guides/sevilla/alcazar-de-seville-billets-epuises).
 - **Gratuit le lundi :** pendant la dernière heure d'ouverture, sur réservation en ligne, avec des places qui partent très vite.
 
-Si vous ne voulez pas de guide, le [billet du Real Alcázar avec horaire](/fr/cities/sevilla/activities/seville-billet-real-alcazar) est le plus direct ; si vous visitez aussi la cathédrale, la [visite avec accès prioritaire à la cathédrale, à la Giralda et à l'Alcazar](/en/cities/sevilla/activities/seville-priority-access-cathedral-giralda-alcazar-tour) règle la matinée. Tous les détails dans [comment visiter le Real Alcázar](/fr/guides/sevilla/real-alcazar-de-seville-comment-le-visiter).
+Si vous ne voulez pas de guide, le [billet du Real Alcázar avec horaire](/fr/cities/sevilla/activities/seville-billet-real-alcazar) est le plus direct ; si vous visitez aussi la cathédrale, la [visite guidée en français de la cathédrale, de la Giralda et de l'Alcázar](/en/cities/sevilla/activities/seville-cathedral-giralda-alcazar-guided-tour-tickets) règle la matinée. Tous les détails dans [comment visiter le Real Alcázar](/fr/guides/sevilla/real-alcazar-de-seville-comment-le-visiter).
 
 ## Qui devrait choisir lequel
 
@@ -115,7 +115,7 @@ L'excursion d'une journée de Séville à l'Alhambra existe, mais c'est environ 
 
 ## Si l'Alhambra est déjà complète
 
-Avant de changer vos plans, regardez la veille au soir sur le site officiel, la Granada Card et les visites guidées qui incluent le billet. Et s'il ne reste que des soirées, la [visite nocturne des palais nasrides](/en/cities/granada/activities/alhambra-night-tour) est une autre expérience, pas un pis-aller. Nous l'expliquons pas à pas dans [billets de l'Alhambra épuisés](/fr/guides/granada/alhambra-billets-complets) et comparons les opérateurs dans [quelle visite de l'Alhambra choisir](/fr/guides/granada/alhambra-quelle-visite-choisir).
+Avant de changer vos plans, regardez la veille au soir sur le site officiel, la Granada Card et les visites guidées qui incluent le billet. Et s'il ne reste que des soirées, la [visite nocturne des palais nasrides](/en/cities/granada/activities/alhambra-night-tour) (uniquement en espagnol et anglais) est une autre expérience, pas un pis-aller. Nous l'expliquons pas à pas dans [billets de l'Alhambra épuisés](/fr/guides/granada/alhambra-billets-complets) et comparons les opérateurs dans [quelle visite de l'Alhambra choisir](/fr/guides/granada/alhambra-quelle-visite-choisir).
 
 [actividad: entrada-y-tour-guiado-alhambra]
 

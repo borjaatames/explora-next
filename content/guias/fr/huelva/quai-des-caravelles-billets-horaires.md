@@ -56,7 +56,7 @@ faq:
 | Si vous cherchez… | Option | À partir de |
 | --- | --- | --- |
 | Arriver en bateau depuis Huelva | [Huelva : bateau jusqu'au Muelle de las Carabelas](/fr/cities/huelva/activities/huelva-bateau-muelle-de-las-carabelas) | 45 € |
-| Voir d'abord la ville avec un guide | [Huelva: 2-hour private walking tour with a local guide](/en/cities/huelva/activities/hola-huelva-private-walking-tour-local-guide) | 149 € |
+| Voir d'abord la ville avec un guide | [Huelva : visite privée à pied de 2 heures avec un guide local](/en/cities/huelva/activities/hola-huelva-private-walking-tour-local-guide) (uniquement en espagnol et anglais) | 149 € |
 | Une autre balade en bateau, dans les marais | [Huelva : bateau privé sur la ría et les marais de l'Odiel](/fr/cities/huelva/activities/huelva-bateau-prive-ria-marais-odiel) | 480 € |
 
 ## Prix

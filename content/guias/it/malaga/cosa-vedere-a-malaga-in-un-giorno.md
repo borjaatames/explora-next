@@ -76,7 +76,7 @@ Orario invernale (da novembre a marzo). D'estate tutto chiude più tardi la sera
 
 **Il Teatro Romano (20 min).** È ai piedi dell'Alcazaba e si vede dalla calle Alcazabilla. Il centro di interpretazione è gratuito, apre dal martedì al sabato dalle 10:00 alle 18:00 e la domenica fino alle 16:00, e **chiude il lunedì**.
 
-**La Cattedrale (1 h).** «La Manquita», la monca, perché le manca una torre. **10 € con audioguida**; apre dal lunedì al venerdì dalle 10:00 alle 20:00, il sabato fino alle 18:00 e **la domenica solo dalle 14:00 alle 18:00**. Le **coperture non sono visitabili**: sono in restauro fino alla fine del 2027. Se ti interessa più la storia che l'interno, il [tour guidato salta fila](/en/cities/malaga/activities/malaga-cathedral-skip-the-line-guided-tour) parte da 24 €, e il [pacchetto Cattedrale, Alcazaba e Teatro](/en/cities/malaga/activities/malaga-essentials-cathedral-alcazaba-theatre) copre tutta la mattina con i biglietti.
+**La Cattedrale (1 h).** «La Manquita», la monca, perché le manca una torre. **10 € con audioguida**; apre dal lunedì al venerdì dalle 10:00 alle 20:00, il sabato fino alle 18:00 e **la domenica solo dalle 14:00 alle 18:00**. Le **coperture non sono visitabili**: sono in restauro fino alla fine del 2027. Se ti interessa più la storia che l'interno, il [tour guidato salta fila](/en/cities/malaga/activities/malaga-cathedral-skip-the-line-guided-tour) (solo in spagnolo e inglese) parte da 24 €, e il [pacchetto Cattedrale, Alcazaba e Teatro](/en/cities/malaga/activities/malaga-essentials-cathedral-alcazaba-theatre) (solo in spagnolo e inglese) copre tutta la mattina con i biglietti.
 
 **Il Museo Picasso (1 h 30).** Più di 200 opere nel palazzo di Buenavista. **13 €**, gratis per i minori di 17 anni e per tutti la domenica nelle ultime due ore. Da novembre a febbraio apre dalle 10:00 alle 18:00; da marzo a giugno e a settembre e ottobre, fino alle 19:00; a luglio e agosto, fino alle 20:00. Compra il [biglietto con audioguida](/it/cities/malaga/activities/biglietto-museo-picasso-malaga) per un orario preciso. Se risulta esaurito, ti spieghiamo cosa fare in [Museo Picasso: biglietti esauriti](/it/guides/malaga/museo-picasso-malaga-biglietti-esauriti).
 
@@ -94,7 +94,7 @@ Con uno scalo di 6-8 ore, fai l'itinerario fino al Picasso e torna dal Muelle Un
 - **Le strade intorno a plaza de la Merced e Carretería:** taverne da bancone con prezzi di quartiere, a dieci minuti dal Picasso.
 - **Malagueta, la sera:** espeto di sardine in un chiringuito (chiosco da spiaggia). È semplice ed è la cosa più malagueña che mangerai.
 
-Evita i dehors con il menù plastificato davanti alla Cattedrale e in calle Larios. Altre idee in [dove mangiare a Malaga](/it/guides/malaga/dove-mangiare-a-malaga), oppure, con qualcuno che ti accompagni, il [tour privato di tapas ad Atarazanas](/en/cities/malaga/activities/private-tapas-tour-malaga-atarazanas).
+Evita i dehors con il menù plastificato davanti alla Cattedrale e in calle Larios. Altre idee in [dove mangiare a Malaga](/it/guides/malaga/dove-mangiare-a-malaga), oppure, con qualcuno che ti accompagni, il [tour privato di tapas ad Atarazanas](/en/cities/malaga/activities/private-tapas-tour-malaga-atarazanas) (solo in spagnolo e inglese).
 
 ## Errori tipici
 

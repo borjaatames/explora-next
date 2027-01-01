@@ -58,11 +58,13 @@ faq:
 
 | Se procura… | Opção | Desde |
 | --- | --- | --- |
-| O essencial com guia | [San Sebastián: walking tour of the must-see sights](/en/cities/san-sebastian/activities/san-sebastian-walking-tour-must-see-sights), 4,6★ (129) | 35 € |
-| Pintxos sem errar | [San Sebastián: pintxos tour with wine](/en/cities/san-sebastian/activities/san-sebastian-pintxos-and-wine-tour), 4,8★ (848) | 132.05 € |
+| O essencial com guia | [San Sebastián: tour a pé pelos imperdíveis](/en/cities/san-sebastian/activities/san-sebastian-walking-tour-must-see-sights) (só em espanhol, inglês, francês e italiano), 4,6★ (129) | 35 € |
+| Pintxos sem errar | [San Sebastián: rota de pintxos com vinho \*](/en/cities/san-sebastian/activities/san-sebastian-pintxos-and-wine-tour), 4,8★ (848) | 132.05 € |
 | A baía a partir do mar | [San Sebastián: catamarã ao pôr do sol na baía de La Concha](/pt/cities/san-sebastian/activities/san-sebastian-catamara-por-do-sol-la-concha), 4,4★ (140) | 20 € |
-| Ver mais em menos tempo | [San Sebastián: city bike tour](/en/cities/san-sebastian/activities/san-sebastian-bike-tour), 4,6★ (122) | 43 € |
-| Uma excursão curta | [From San Sebastián: Hondarribia, Pasai San Pedro and Pasai San Juan](/en/cities/san-sebastian/activities/from-san-sebastian-hondarribia-pasaia-tour), 4,7★ (158) | 55 € |
+| Ver mais em menos tempo | [San Sebastián: city bike tour \*](/en/cities/san-sebastian/activities/san-sebastian-bike-tour), 4,6★ (122) | 43 € |
+| Uma excursão curta | [A partir de San Sebastián: Hondarribia, Pasai San Pedro e Pasai San Juan \*](/en/cities/san-sebastian/activities/from-san-sebastian-hondarribia-pasaia-tour), 4,7★ (158) | 55 € |
+
+\* Estas atividades fazem-se só em espanhol e inglês.
 
 ## Quando ir e como chegar
 

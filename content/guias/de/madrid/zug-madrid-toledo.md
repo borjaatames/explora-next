@@ -109,11 +109,11 @@ Etwa 70 km über die mautfreie **A-42**, außerhalb der Stoßzeiten rund eine St
 
 ## Lieber ein geführter Tagesausflug?
 
-Wer sich nicht mit Fahrplänen befassen will, bekommt bei einer Tour Transport, Reiseleitung und Eintritte in einem. Am einfachsten ist der [Ganztagesausflug nach Toledo mit Kathedrale](/en/cities/madrid/activities/toledo-full-day-from-madrid) (ab 79 €, 8 Stunden). Für mehrere Ziele an einem Tag gibt es [Toledo und die Windmühlen des Don Quijote](/de/cities/madrid/activities/toledo-don-quijote-windmuehlen-ausflug-ab-madrid) (ab 125 €) oder [Toledo und Segovia an einem Tag](/en/cities/madrid/activities/toledo-and-segovia-with-alcazar-from-madrid) (ab 41 €, 12 Stunden, viel Zeit im Bus). Für ein Paar mit Auto lohnt sich eine Tour selten. Ohne Auto und mit wenig Zeit meistens schon.
+Wer sich nicht mit Fahrplänen befassen will, bekommt bei einer Tour Transport, Reiseleitung und Eintritte in einem. Am einfachsten ist der [Ganztagesausflug nach Toledo mit Kathedrale](/en/cities/madrid/activities/toledo-full-day-from-madrid) (ab 79 €, 8 Stunden). Für mehrere Ziele an einem Tag gibt es [Toledo und die Windmühlen des Don Quijote](/de/cities/madrid/activities/toledo-don-quijote-windmuehlen-ausflug-ab-madrid) (ab 125 €) oder [Toledo und Segovia an einem Tag](/en/cities/madrid/activities/toledo-and-segovia-with-alcazar-from-madrid) (nur auf Spanisch und Englisch) (ab 41 €, 12 Stunden, viel Zeit im Bus). Für ein Paar mit Auto lohnt sich eine Tour selten. Ohne Auto und mit wenig Zeit meistens schon.
 
 [actividad: toledo-full-day-from-madrid]
 
-Fährst du auf eigene Faust mit dem Zug? Das [Touristenarmband für 7 Sehenswürdigkeiten](/en/cities/madrid/activities/toledo-tourist-bracelet-7-monuments) (14 €) und die [Führung durch die Kathedrale](/en/cities/madrid/activities/toledo-cathedral-guided-tour) (ab 25 €) geben dem Tag eine Struktur, ohne Gruppe.
+Fährst du auf eigene Faust mit dem Zug? Das [Touristenarmband für 7 Sehenswürdigkeiten](/en/cities/madrid/activities/toledo-tourist-bracelet-7-monuments) (14 €) und die [Führung durch die Kathedrale](/en/cities/madrid/activities/toledo-cathedral-guided-tour) (nur auf Spanisch und Englisch) (ab 25 €) geben dem Tag eine Struktur, ohne Gruppe.
 
 [actividad: toledo-tourist-bracelet-7-monuments]
 

@@ -58,11 +58,13 @@ faq:
 
 | Se procura… | Opção | Desde |
 | --- | --- | --- |
-| Covadonga e os Lagos sem conduzir | [From Oviedo: Covadonga Lakes, Cangas de Onís and Lastres](/en/cities/asturias/activities/from-oviedo-covadonga-lakes-cangas-de-onis-lastres), 4,7★ (1000) | 39 € |
-| As vilas da costa ocidental | [From Oviedo: Luarca, Cudillero and Avilés day trip](/en/cities/asturias/activities/from-oviedo-luarca-cudillero-aviles-day-trip), 4,7★ (217) | 42 € |
-| A costa oriental | [From Oviedo: Llanes, Ribadesella, Fitu viewpoint and Tazones](/en/cities/asturias/activities/from-oviedo-llanes-ribadesella-fitu-tazones), 4,8★ (76) | 39 € |
-| Oviedo com guia | [Oviedo: historic centre walking tour](/en/cities/asturias/activities/oviedo-historic-centre-walking-tour), 4,8★ (84) | 12 € |
-| Picos da Europa | [Picos de Europa: Bulnes by funicular and Cabrales cheese cave](/en/cities/asturias/activities/picos-de-europa-bulnes-funicular-cabrales-cheese-cave), 4,5★ (186) | 69 € |
+| Covadonga e os Lagos sem conduzir | [A partir de Oviedo: lagos de Covadonga, Cangas de Onís e Lastres](/en/cities/asturias/activities/from-oviedo-covadonga-lakes-cangas-de-onis-lastres) (só em espanhol, inglês, francês e italiano), 4,7★ (1000) | 39 € |
+| As vilas da costa ocidental | [A partir de Oviedo: excursão a Luarca, Cudillero e Avilés \*](/en/cities/asturias/activities/from-oviedo-luarca-cudillero-aviles-day-trip), 4,7★ (217) | 42 € |
+| A costa oriental | [A partir de Oviedo: Llanes, Ribadesella, miradouro do Fitu e Tazones \*](/en/cities/asturias/activities/from-oviedo-llanes-ribadesella-fitu-tazones), 4,8★ (76) | 39 € |
+| Oviedo com guia | [Oviedo: tour a pé pelo centro histórico \*](/en/cities/asturias/activities/oviedo-historic-centre-walking-tour), 4,8★ (84) | 12 € |
+| Picos da Europa | [Picos de Europa: Bulnes de funicular e gruta do queijo Cabrales \*](/en/cities/asturias/activities/picos-de-europa-bulnes-funicular-cabrales-cheese-cave), 4,5★ (186) | 69 € |
+
+\* Estas atividades fazem-se só em espanhol e inglês.
 
 ## Roteiro de 5 dias
 

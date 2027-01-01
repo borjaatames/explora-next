@@ -57,10 +57,10 @@ Il monastero di Montserrat è a un'ora da Barcellona, aggrappato alla montagna, 
 
 | Se cerchi… | Opzione | Da |
 | --- | --- | --- |
-| Cremagliera e una cantina | [Montserrat con cremagliera e cantina del X secolo](/en/cities/barcelona/activities/montserrat-rack-railway-winery-castlexperience), 4,8★ (6.154) | 47 € |
+| Cremagliera e una cantina | [Montserrat con cremagliera e cantina del X secolo](/en/cities/barcelona/activities/montserrat-rack-railway-winery-castlexperience) (solo in spagnolo e inglese), 4,8★ (6.154) | 47 € |
 | Mezza giornata, in piccolo gruppo | [Montserrat in mezza giornata, piccolo gruppo](/en/cities/barcelona/activities/montserrat-half-day-small-group) (in inglese o spagnolo), 4,9★ (6.372) | 59 € |
 | In auto, con biglietti per la basilica | [Montserrat in auto con guida, privato o semiprivato](/it/cities/barcelona/activities/montserrat-tour-privato-o-semiprivato-biglietti-basilica), 4,8★ (311) | 121 € |
-| Al tuo ritmo, privato | [Tour privato a Montserrat con prelievo](/en/cities/barcelona/activities/montserrat-private-tour-hotel-pickup), 5,0★ (658) | 838 € |
+| Al tuo ritmo, privato | [Tour privato a Montserrat con prelievo](/en/cities/barcelona/activities/montserrat-private-tour-hotel-pickup) (solo in spagnolo e inglese), 5,0★ (658) | 838 € |
 
 _Tutte queste prenotazioni avvengono in spagnolo e inglese._
 

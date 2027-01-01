@@ -57,10 +57,12 @@ faq:
 
 | Se cerchi… | Opzione | Da |
 | --- | --- | --- |
-| Pinchos con uno del posto | [Logroño: pintxos and tapas tour with drinks](/en/cities/logrono/activities/logrono-pintxos-tapas-tour-drinks) | 125 € |
-| Una cantina in città | [Logroño: Viña Ijalba winery tour with 3-wine tasting](/en/cities/logrono/activities/logrono-vina-ijalba-winery-tour-3-wine-tasting), 4,7★ (59) | 25 € |
-| Una cantina sotterranea del XVI secolo | [Logroño: secret 16th-century winery with lunch and transfer](/en/cities/logrono/activities/logrono-secret-16th-century-winery-lunch) | 325.19 € |
-| Tre cantine in un giorno | [Rioja: Day Tour of Three Wineries with Tastings](/en/cities/logrono/activities/rioja-day-tour-three-wineries-tastings) | 350 € |
+| Pinchos con uno del posto | [Logroño: tour di pintxos e tapas con bevande](/en/cities/logrono/activities/logrono-pintxos-tapas-tour-drinks) (solo in spagnolo, inglese e francese) | 125 € |
+| Una cantina in città | [Logroño: visita alla cantina Viña Ijalba con degustazione di 3 vini \*](/en/cities/logrono/activities/logrono-vina-ijalba-winery-tour-3-wine-tasting), 4,7★ (59) | 25 € |
+| Una cantina sotterranea del XVI secolo | [Logroño: cantina segreta del XVI secolo con pranzo e trasferimento](/en/cities/logrono/activities/logrono-secret-16th-century-winery-lunch) | 325.19 € |
+| Tre cantine in un giorno | [La Rioja: giornata in tre cantine con degustazioni \*](/en/cities/logrono/activities/rioja-day-tour-three-wineries-tastings) | 350 € |
+
+\* Queste attività si svolgono solo in spagnolo e inglese.
 
 ## Itinerario a piedi
 

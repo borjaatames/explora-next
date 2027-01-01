@@ -40,7 +40,7 @@ Nous comparons trois visites guidées dans les bars et tavernes du centre de Mad
 |---|---|---|---|---|
 | [Tournée des tapas de nuit](/ciudades/madrid/actividades/ruta-tapas-nocturna-madrid) | 35 € + 30 € de cagnotte | 2 h 30 | 3 bars traditionnels du centre | Ceux qui veulent une sortie simple le soir, ou un guide en allemand |
 | [Visite tapas et vin avec toit-terrasse](/ciudades/madrid/actividades/tour-tapas-vino-atardecer-azotea) | 69 € | 3 h 30 | De La Latina à la Plaza Mayor | Ceux qui veulent finir avec la vue au coucher du soleil depuis un toit-terrasse de la Gran Vía |
-| [Visite privée des tavernes centenaires](/en/cities/madrid/activities/madrid-oldest-taverns-private-tour) | 127 € par personne (min. 2) | 2 h 10 | Tavernes de plus de 100 ans du centre | Ceux qui veulent un guide rien que pour leur groupe et plus d'histoire que de nourriture |
+| [Visite privée des tavernes centenaires](/en/cities/madrid/activities/madrid-oldest-taverns-private-tour) (uniquement en espagnol, anglais et italien) | 127 € par personne (min. 2) | 2 h 10 | Tavernes de plus de 100 ans du centre | Ceux qui veulent un guide rien que pour leur groupe et plus d'histoire que de nourriture |
 
 ## Comment choisir en 30 secondes
 
@@ -63,8 +63,8 @@ Les trois offrent l'annulation gratuite jusqu'à 24 heures avant et aucune n'est
 
 Il existe deux autres visites du même opérateur local, toutes deux **en anglais**, au départ de la statue de la Plaza de Isabel II (Ópera), avec une option végétarienne sur demande à la réservation et un accès en fauteuil roulant :
 
-- **[Tapas et histoire avec dîner paella](/en/cities/madrid/activities/madrid-tapas-history-tour-dinner)** (à partir de 95 €, 3 h) : trois bars, dont un de croquetas depuis 1860 dans la calle del Arenal, passage par Sol, la Plaza Mayor, Botín et la Plaza de la Villa, et dîner complet avec paella et sangria maison.
-- **[Vins et tapas à La Latina avec déjeuner](/en/cities/madrid/activities/madrid-wine-tapas-lunch-tour)** (à partir de 80,55 €, 3 h) : version de midi avec dégustation de Rioja, Ribera del Duero et Rías Baixas dans trois tavernes, et déjeuner final avec paella, tortilla ou calamars.
+- **[Tapas et histoire avec dîner paella](/en/cities/madrid/activities/madrid-tapas-history-tour-dinner) (uniquement en anglais)** (à partir de 95 €, 3 h) : trois bars, dont un de croquetas depuis 1860 dans la calle del Arenal, passage par Sol, la Plaza Mayor, Botín et la Plaza de la Villa, et dîner complet avec paella et sangria maison.
+- **[Vins et tapas à La Latina avec déjeuner](/en/cities/madrid/activities/madrid-wine-tapas-lunch-tour) (uniquement en anglais)** (à partir de 80,55 €, 3 h) : version de midi avec dégustation de Rioja, Ribera del Duero et Rías Baixas dans trois tavernes, et déjeuner final avec paella, tortilla ou calamars.
 
 ## Ce qu'il faut savoir avant de réserver
 

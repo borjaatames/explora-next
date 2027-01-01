@@ -59,8 +59,8 @@ Das Kloster von Montserrat liegt eine Stunde von Barcelona entfernt, hoch am Ber
 | --- | --- | --- |
 | Zahnradbahn und ein Weingut | [Montserrat mit Zahnradbahn und Weingut aus dem 10. Jh.](/en/cities/barcelona/activities/montserrat-rack-railway-winery-castlexperience), 4,8★ (6.154) | 47 € |
 | Halber Tag, kleine Gruppe | [Montserrat halbtags in kleiner Gruppe](/en/cities/barcelona/activities/montserrat-half-day-small-group) (auf Englisch oder Spanisch), 4,9★ (6.372) | 59 € |
-| Im Auto, mit Basilika-Tickets | [Montserrat im Auto mit Guide, privat oder halbprivat](/en/cities/barcelona/activities/montserrat-private-or-semi-private-basilica-tickets), 4,8★ (311) | 121 € |
-| Eigenes Tempo, privat | [Private Tour nach Montserrat mit Abholung](/en/cities/barcelona/activities/montserrat-private-tour-hotel-pickup), 5,0★ (658) | 838 € |
+| Im Auto, mit Basilika-Tickets | [Montserrat im Auto mit Guide, privat oder halbprivat](/en/cities/barcelona/activities/montserrat-private-or-semi-private-basilica-tickets) (nur auf Spanisch, Englisch, Französisch, Italienisch und Portugiesisch), 4,8★ (311) | 121 € |
+| Eigenes Tempo, privat | [Private Tour nach Montserrat mit Abholung](/en/cities/barcelona/activities/montserrat-private-tour-hotel-pickup) (nur auf Spanisch und Englisch), 5,0★ (658) | 838 € |
 
 _Alle diese Touren werden auf Spanisch und Englisch gebucht._
 

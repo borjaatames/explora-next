@@ -1,7 +1,7 @@
 ---
 titulo: "Catedral de Santiago: como visitá-la (Pórtico, coberturas e botafumeiro)"
 descripcion: "Guia para visitar a Catedral de Santiago: o que é grátis e o que é pago, o Pórtico da Glória, as coberturas, o botafumeiro e a Missa do Peregrino. Conselhos."
-respuestaCorta: 'Entrar na Catedral de Santiago é **grátis, todos os dias das 7h00 às 21h00**, pela Porta de Platerías. Pagam-se as visitas com horário: o **Pórtico da Glória**, as **coberturas** e o museu, que esgotam no verão (tours guiados desde 25 €). Desde 16 de outubro de 2026, as **Missas do Peregrino celebram-se na igreja de San Agustín** devido a obras.'
+respuestaCorta: 'Entrar na Catedral de Santiago é **grátis, todos os dias das 7h00 às 21h00**, pela Porta de Platerías. Pagam-se as visitas com horário: o **Pórtico da Glória**, as **coberturas** e o museu, que esgotam no verão (tours guiados desde 23 €). Desde 16 de outubro de 2026, as **Missas do Peregrino celebram-se na igreja de San Agustín** devido a obras.'
 categoria: "santiago-de-compostela"
 slug: "catedral-de-santiago-como-visitar"
 fecha: "2026-08-04"
@@ -46,9 +46,9 @@ opciones:
 
 | Atividade | Avaliação | Desde |
 | --- | --- | --- |
-| [Tour pela catedral e pelo museu sem filas](/en/cities/santiago-de-compostela/activities/santiago-cathedral-museum-guided-tour) | 4,7★ (2.454) | 25 € |
-| [Tour pela catedral, pelo museu e pelo centro histórico](/en/cities/santiago-de-compostela/activities/santiago-cathedral-museum-old-town-tour) | 4,8★ (439) | 24 € |
-| [Tour pelas coberturas da catedral e a torre da Carraca](/en/cities/santiago-de-compostela/activities/santiago-cathedral-rooftops-tour) | 4,6★ (134) | 37 € |
+| [Visita guiada à catedral e ao museu sem filas](/en/cities/santiago-de-compostela/activities/santiago-cathedral-museum-skip-line-tour) | 4,7★ (569) | 23 € |
+| [Tour pela catedral, pelo museu e pelo centro histórico](/en/cities/santiago-de-compostela/activities/santiago-cathedral-museum-old-town-tour) (só em espanhol e inglês) | 4,8★ (439) | 24 € |
+| [Tour pelas coberturas da catedral e a torre da Carraca](/en/cities/santiago-de-compostela/activities/santiago-cathedral-rooftops-tour) (só em espanhol) | 4,6★ (134) | 37 € |
 
 A chave: separe o que é gratuito (o templo, o túmulo do Apóstolo) das visitas especiais (Pórtico da Glória, coberturas, museu), que exigem bilhete e, por vezes, reserva prévia.
 

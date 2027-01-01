@@ -56,7 +56,7 @@ faq:
 | Si vous cherchez… | Option | À partir de |
 | --- | --- | --- |
 | Les environs à cheval | [Pedraza : balade à cheval dans la nature avec pique-nique en option](/fr/cities/segovia/activities/pedraza-balade-cheval-nature-pique-nique-option) | 90 € |
-| À combiner avec la ville de Ségovie | [Segovia monumental: tour with an official guide](/en/cities/segovia/activities/segovia-monumental-tour-official-guide), 4,9★ (33) | 9.25 € |
+| À combiner avec la ville de Ségovie | [Ségovie monumentale : visite avec guide officiel](/en/cities/segovia/activities/segovia-monumental-tour-official-guide) (uniquement en espagnol et anglais), 4,9★ (33) | 9.25 € |
 
 ## Que voir, dans l'ordre
 

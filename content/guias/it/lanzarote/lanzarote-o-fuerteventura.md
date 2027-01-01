@@ -54,8 +54,8 @@ Sono una accanto all'altra e molto diverse. Lanzarote è l'isola dei vulcani e d
 
 | Attività | Durata | Prezzo da |
 | --- | --- | --- |
-| [Lanzarote: Timanfaya in mezza giornata](/en/cities/lanzarote/activities/timanfaya-national-park-half-day-tour), 4,30★ (2.901) | 4-6 h | 59 € |
-| [Lanzarote: giro dell'isola in un giorno](/en/cities/lanzarote/activities/lanzarote-full-day-island-tour), 4,70★ (3.379) | 9 h | 51 € |
+| [Lanzarote: Timanfaya in mezza giornata](/en/cities/lanzarote/activities/timanfaya-national-park-half-day-tour) (solo in spagnolo, inglese e francese), 4,30★ (2.901) | 4-6 h | 59 € |
+| [Lanzarote: giro dell'isola in un giorno](/en/cities/lanzarote/activities/lanzarote-full-day-island-tour) (solo in spagnolo e inglese), 4,70★ (3.379) | 9 h | 51 € |
 | [Lanzarote: catamarano a La Graciosa con pranzo](/en/cities/lanzarote/activities/la-graciosa-catamaran-cruise-lunch), 4,60★ (2.132) | 6 h | 66 € |
 | [Fuerteventura: traghetto per l'isola di Lobos](/en/cities/fuerteventura/activities/fuerteventura-return-ferry-to-lobos-island-from-corralejo), 4,70★ (3.698) | 4 h | 17 € |
 | [Fuerteventura: safari in jeep a Cofete](/en/cities/fuerteventura/activities/cofete-jeep-safari-morro-jable), 4,50★ (2.679) | 3 h | 65 € |

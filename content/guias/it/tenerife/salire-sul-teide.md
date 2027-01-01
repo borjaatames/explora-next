@@ -57,9 +57,9 @@ opciones:
 | Attività | Valutazione | Da |
 | --- | --- | --- |
 | [Escursione al Teide con funivia e transfer](/it/cities/tenerife/activities/escursione-teide-funivia-trasferimento) | 4,3★ (6.121) | 92 € |
-| [Tramonto e stelle nel Parco Nazionale del Teide](/en/cities/tenerife/activities/teide-sunset-stargazing-tour) | 4,7★ (3.691) | 35 € |
+| [Teide: tramonto e osservazione delle stelle al telescopio, con trasferimento e cena](/en/cities/tenerife/activities/teide-sunset-stargazing-dinner-pickup) | — | 40 € |
 | [Tour Teide, Icod de los Vinos, Garachico e Masca](/it/cities/tenerife/activities/tour-teide-masca-icod-garachico) | 4,6★ (3.066) | 58 € |
-| [Visita guidata all'Osservatorio del Teide](/en/cities/tenerife/activities/teide-observatory-guided-visit) | 4,6★ (918) | 21 € |
+| [Visita guidata all'Osservatorio del Teide](/en/cities/tenerife/activities/teide-observatory-guided-visit) (solo in spagnolo e inglese) | 4,6★ (918) | 21 € |
 
 ## Quale salita fa per te
 

@@ -114,7 +114,7 @@ Es ist keine Schnellfahrstrecke: Der Zug ist ein Regionalzug, der Fahrplan also 
 
 ## Geführte Tour oder auf eigene Faust?
 
-Auf eigene Faust ist Ávila besser: Zeit auf der Mauer, ein Mittagessen ohne Eile und die Cuatro Postes bei Sonnenuntergang. Touren kombinieren es mit einer anderen Stadt und geben ihm einen halben Tag. Wenn du es zusammen mit Segovia sehen willst: Der [Tagesausflug Ávila und Segovia mit Tickets](/en/cities/madrid/activities/avila-segovia-day-trip-with-tickets) (ab 79 €) enthält San Vicente, die Kathedrale und den Alcázar von Segovia; die [günstige Variante](/en/cities/madrid/activities/avila-segovia-budget-day-trip) (ab 51 €) zeigt die Mauer von außen. Der [Tagesausflug Ávila und Salamanca](/en/cities/madrid/activities/avila-salamanca-day-trip) (ab 92 €) dauert 11 Stunden, die Mauer ist bei der Variante mit Tickets dabei.
+Auf eigene Faust ist Ávila besser: Zeit auf der Mauer, ein Mittagessen ohne Eile und die Cuatro Postes bei Sonnenuntergang. Touren kombinieren es mit einer anderen Stadt und geben ihm einen halben Tag. Wenn du es zusammen mit Segovia sehen willst: Der [Tagesausflug Ávila und Segovia mit Tickets](/en/cities/madrid/activities/avila-segovia-day-trip-with-tickets) (nur auf Spanisch und Englisch) (ab 79 €) enthält San Vicente, die Kathedrale und den Alcázar von Segovia; die [günstige Variante](/en/cities/madrid/activities/avila-segovia-budget-day-trip) (nur auf Spanisch und Englisch) (ab 51 €) zeigt die Mauer von außen. Der [Tagesausflug Ávila und Salamanca](/en/cities/madrid/activities/avila-salamanca-day-trip) (nur auf Spanisch und Englisch) (ab 92 €) dauert 11 Stunden, die Mauer ist bei der Variante mit Tickets dabei.
 
 ## Ávila, Segovia oder Toledo?
 

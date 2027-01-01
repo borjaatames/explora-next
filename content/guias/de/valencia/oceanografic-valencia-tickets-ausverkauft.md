@@ -74,7 +74,7 @@ Das Oceanogràfic ist das größte Aquarium Europas. Außerhalb der Saison ist e
 | Das Einzelticket | [Ticket für das Oceanogràfic](/en/cities/valencia/activities/oceanografic-valencia-ticket), 4,7★ (11.540) | 37 € |
 | Oceanogràfic und Wissenschaftsmuseum | [Kombiticket](/en/cities/valencia/activities/oceanografic-science-museum-combo-ticket), 4,7★ (2.797) | 39 € |
 | Alle drei Attraktionen | [3-in-1-Ticket mit Hemisfèric und Museum](/en/cities/valencia/activities/ciudad-artes-3-en-1-ticket), 4,5★ (3.518) | 46 € |
-| Private Tour mit Eintritt | [Jugendstil-Valencia mit Oceanogràfic-Option](/en/cities/valencia/activities/valencia-art-nouveau-private-tour-oceanografic) | 137 € mit Eintritt |
+| Private Tour mit Eintritt | [Jugendstil-Valencia mit Oceanogràfic-Option](/en/cities/valencia/activities/valencia-art-nouveau-private-tour-oceanografic) (nur auf Spanisch und Englisch) | 137 € mit Eintritt |
 | Alternative mit Tieren | [Bioparc Valencia](/en/cities/valencia/activities/bioparc-valencia-ticket), 4,8★ (2.988) | 29,50 € |
 
 ## 1. Die offizielle Website: Preise je nach Datum

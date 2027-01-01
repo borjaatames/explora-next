@@ -61,10 +61,12 @@ A Mesquita-Catedral de Córdova vende bilhetes com data e hora, mas o monumento 
 | Se procura… | Opção | Desde |
 | --- | --- | --- |
 | Entrar ao seu ritmo, com audioguia | [Mesquita-Catedral: bilhete com audioguia](/pt/cities/cordoba/activities/cordova-mesquita-catedral-bilhete-audioguia), 4,2★ (3.788) | 22 € |
-| A mais escolhida | [Mesquita-Catedral: tour guiado sem filas](/en/cities/cordoba/activities/mosque-cathedral-skip-the-line-guided-tour), 4,6★ (10.966) | 32 € |
-| Mesquita e bairro numa manhã | [Mesquita e Judiaria com bilhetes](/en/cities/cordoba/activities/mosque-jewish-quarter-walking-tour), 4,5★ (2.200) | 34 € |
-| Só para vocês | [Tour privado pela Mesquita com bilhete](/en/cities/cordoba/activities/cordoba-mosque-cathedral-private-tour), 5★ (45) | 210 € por grupo |
-| Privado, com a Judiaria | [Tour privado pela Mesquita e pela Judiaria](/en/cities/cordoba/activities/cordoba-mosque-jewish-quarter-private-tour), 5★ (130) | 260 € por grupo |
+| A mais escolhida | [Mesquita-Catedral: tour guiado sem filas](/en/cities/cordoba/activities/mosque-cathedral-skip-the-line-guided-tour) (só em espanhol, inglês, alemão, francês e italiano), 4,6★ (10.966) | 32 € |
+| Mesquita e bairro numa manhã | [Mesquita e Judiaria com bilhetes](/en/cities/cordoba/activities/mosque-jewish-quarter-walking-tour) (só em espanhol, inglês, francês e italiano), 4,5★ (2.200) | 34 € |
+| Só para vocês | [Tour privado pela Mesquita com bilhete \*](/en/cities/cordoba/activities/cordoba-mosque-cathedral-private-tour), 5★ (45) | 210 € por grupo |
+| Privado, com a Judiaria | [Tour privado pela Mesquita e pela Judiaria \*](/en/cities/cordoba/activities/cordoba-mosque-jewish-quarter-private-tour), 5★ (130) | 260 € por grupo |
+
+\* Estas atividades fazem-se só em espanhol e inglês.
 
 ## 1. Volte a consultar o site oficial e a bilheteira
 

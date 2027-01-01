@@ -50,7 +50,7 @@ imagen_alt: "La passerella del Caminito del Rey sospesa nella gola"
 
 | Attività | Valutazione | Da |
 | --- | --- | --- |
-| [Tour guidato con trasporto e biglietto](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga) | 4,9★ (19.083) | 54 € |
+| [Tour guidato con trasporto e biglietto](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga) (solo in spagnolo e inglese) | 4,9★ (19.083) | 54 € |
 
 La regola d'oro: **senza biglietto non si entra**, e si esaurisce con settimane o mesi di anticipo. Se il tuo viaggio a Malaga ruota intorno al Caminito, prenotalo prima ancora dell'alloggio.
 

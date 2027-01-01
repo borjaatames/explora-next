@@ -73,8 +73,8 @@ opciones:
 | Par vous-même, visite guidée officielle | Billet avec guide officiel (groupes jusqu'à 30) + navette | 20,50 € | 20,50 € | 20,50 € |
 | [Billet avec guide officiel](/fr/cities/malaga/activities/caminito-del-rey-billet-guide-officiel-sans-transport) (réservé sur notre site) | Billet, guide et casque ; sans transport | 30 € | 30 € | 30 € |
 | [Groupe depuis Malaga](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga) | Bus, billet et guide officiel | 54 € | 54 € | 54 € |
-| [Privé : transport privé](/en/cities/malaga/activities/caminito-del-rey-private-transport-from-malaga) | Prise en charge, billets, guide en groupe | 305 € (610 €) | 240 € (960 €) | 180 € (1 080 €) |
-| [Privé : guide privé](/en/cities/malaga/activities/caminito-del-rey-private-guide-from-malaga) | Transfert, billets et guide rien que pour vous | 396 € (792 €) | 214 € (856 €) | 156 € (936 €) |
+| [Privé : transport privé](/en/cities/malaga/activities/caminito-del-rey-private-transport-from-malaga) (uniquement en espagnol et anglais) | Prise en charge, billets, guide en groupe | 305 € (610 €) | 240 € (960 €) | 180 € (1 080 €) |
+| [Privé : guide privé](/en/cities/malaga/activities/caminito-del-rey-private-guide-from-malaga) (uniquement en espagnol et anglais) | Transfert, billets et guide rien que pour vous | 396 € (792 €) | 214 € (856 €) | 156 € (936 €) |
 
 Entrée générale (10 €), visite guidée officielle (18 €) et navette (2,50 €) : prix du site officiel du Caminito del Rey, vérifiés le 1er novembre 2026. Le reste : prix « à partir de » de nos fiches à cette date. Par vous-même, il faut ajouter la voiture (parking, 2 € par jour) ou le train.
 
@@ -95,8 +95,10 @@ Si vous comptez payer un privé à 4 ou plus, prenez celui avec guide privé : i
 
 | Depuis | En groupe | Privé, 2 | Privé, 4 | Privé, 6 |
 | --- | --- | --- | --- | --- |
-| Séville | — | [310 €](/en/cities/sevilla/activities/caminito-del-rey-private-transport-day-trip-from-seville) | 220 € | 200 € |
-| Grenade | [135 €](/en/cities/granada/activities/caminito-del-rey-day-trip-from-granada) avec déjeuner | [340 €](/en/cities/granada/activities/caminito-del-rey-from-granada-private-transport) | 210 € | 135 € |
+| Séville | — | [310 € \*](/en/cities/sevilla/activities/caminito-del-rey-private-transport-day-trip-from-seville) | 220 € | 200 € |
+| Grenade | [135 € \*](/en/cities/granada/activities/caminito-del-rey-day-trip-from-granada) avec déjeuner | [340 € \*](/en/cities/granada/activities/caminito-del-rey-from-granada-private-transport) | 210 € | 135 € |
+
+\* Ces activités sont proposées uniquement en espagnol et anglais.
 
 Dans les deux cas, le transport est privé et le guide du sentier en groupe. Depuis Grenade, à 6 personnes, le privé n'est qu'à 15 € du groupe.
 

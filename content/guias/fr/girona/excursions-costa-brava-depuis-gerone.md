@@ -55,9 +55,11 @@ imagen_alt: "La Vila Vella de Tossa de Mar au-dessus de la plage"
 | Criques et grottes en kayak | [Kayak et snorkeling à S'Agaró](/en/cities/girona/activities/costa-brava-kayak-snorkel-sea-caves-sagaro), 4,7★ (1 393) | 34 € |
 | Îles Medes | [Bateau vers les îles Medes depuis L'Estartit](/fr/cities/girona/activities/iles-medes-sortie-en-bateau-grottes-estartit), 4,6★ (634) | 24 € |
 | Musée Dalí avec guide | [Visite guidée du Théâtre-Musée Dalí](/fr/cities/girona/activities/figueres-visite-guidee-theatre-musee-dali-billets), 4,7★ (105) | 31 € |
-| Si vous logez à Barcelone | [Gérone, Figueres, Dalí et Cadaqués en une journée](/en/cities/girona/activities/girona-figueres-dali-cadaques-from-barcelona), 4,7★ (2 352) | 39 € |
-| Barcelone, petit groupe | [Gérone, Pals et Calella de Palafrugell en minibus](/en/cities/girona/activities/girona-costa-brava-small-group-hotel-pickup), 4,8★ (2 096) | 98,50 € |
-| Tossa de Mar depuis Barcelone | [Excursion à Tossa de Mar et sur la Costa Brava](/en/cities/girona/activities/tossa-de-mar-costa-brava-day-trip-from-barcelona), 4,9★ (596) | 39 € |
+| Si vous logez à Barcelone | [Gérone, Figueres, Dalí et Cadaqués en une journée \*](/en/cities/girona/activities/girona-figueres-dali-cadaques-from-barcelona), 4,7★ (2 352) | 39 € |
+| Barcelone, petit groupe | [Gérone, Pals et Calella de Palafrugell en minibus \*](/en/cities/girona/activities/girona-costa-brava-small-group-hotel-pickup), 4,8★ (2 096) | 98,50 € |
+| Tossa de Mar depuis Barcelone | [Excursion à Tossa de Mar et sur la Costa Brava \*](/en/cities/girona/activities/tossa-de-mar-costa-brava-day-trip-from-barcelona), 4,9★ (596) | 39 € |
+
+\* Ces activités sont proposées uniquement en espagnol et anglais.
 
 Les deux dernières partent de Barcelone, pas de Gérone. Si vous dormez à Gérone, ce sont le kayak, les bateaux et la visite Dalí que vous pourrez réellement faire.
 

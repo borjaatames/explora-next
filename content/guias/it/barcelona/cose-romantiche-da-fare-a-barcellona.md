@@ -58,7 +58,7 @@ Barcellona ha tutto ciò che serve a un viaggio di coppia: mare, tramonti, edifi
 | [Flamenco al Palau Dalmases](/en/cities/barcelona/activities/palau-dalmases-flamenco-show-17th-century-palace) | 50-55 min | Da 60 € | Flamenco in un palazzo barocco |
 | [La Pedrera di sera con cava](/en/cities/barcelona/activities/casa-mila-night-experience-cava) | 1 h 30 min | 79 € | Spettacolo di luci in terrazza |
 | [Degustazione di vini in terrazza](/it/cities/barcelona/activities/barcellona-degustazione-vini-in-terrazza) | 2 h | 120 € | Sei vini con vista, di giorno |
-| [Servizio fotografico privato VIP](/en/cities/barcelona/activities/vip-private-photoshoot-barcelona) | 1 h | 125 € a sessione | Anniversari, lune di miele, proposte di matrimonio |
+| [Servizio fotografico privato VIP](/en/cities/barcelona/activities/vip-private-photoshoot-barcelona) (solo in spagnolo e inglese) | 1 h | 125 € a sessione | Anniversari, lune di miele, proposte di matrimonio |
 | [Tablao de Carmen con cena](/en/cities/barcelona/activities/tablao-de-carmen-flamenco-dinner-show-poble-espanyol) | Circa 3 h con cena | Da 176 € | Cena durante lo spettacolo |
 
 Prezzi «da» di ogni scheda al 1° novembre 2026; possono variare in base alla data e all'opzione.

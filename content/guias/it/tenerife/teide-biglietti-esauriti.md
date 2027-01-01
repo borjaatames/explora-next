@@ -61,8 +61,8 @@ Per salire sul Teide servono **due prenotazioni separate**: il biglietto della f
 | Se vuoi… | Opzione | Da |
 | --- | --- | --- |
 | La funivia già inclusa | [Escursione al Teide con funivia e transfer](/it/cities/tenerife/activities/escursione-teide-funivia-trasferimento), 4,3★ (6.121) | 92 € |
-| La vetta a piedi con una guida | [Escursione guidata alla vetta del Teide](/en/cities/tenerife/activities/mount-teide-summit-guided-hike), 4,9★ (94) | 189 € |
-| Il Teide di notte | [Tramonto e stelle nel Parco Nazionale](/en/cities/tenerife/activities/teide-sunset-stargazing-tour), 4,7★ (3.691) | 35 € |
+| La vetta a piedi con una guida | [Escursione guidata alla vetta del Teide](/en/cities/tenerife/activities/mount-teide-summit-guided-hike) (solo in spagnolo e inglese), 4,9★ (94) | 189 € |
+| Il Teide di notte | [Teide: tramonto e osservazione delle stelle al telescopio, con trasferimento e cena](/en/cities/tenerife/activities/teide-sunset-stargazing-dinner-pickup) | 40 € |
 | Il Teide e il nord | [Tour Teide, Icod, Garachico e Masca](/it/cities/tenerife/activities/tour-teide-masca-icod-garachico), 4,6★ (3.066) | 58 € |
 
 ## 1. La funivia: ricontrolla e cambia orario

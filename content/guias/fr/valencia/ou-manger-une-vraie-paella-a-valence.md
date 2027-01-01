@@ -36,7 +36,7 @@ imagen_alt: "Paella valencienne dans sa paellera"
 
 | Activité | Note | À partir de |
 | --- | --- | --- |
-| [Dégustation de bières artisanales et tapas à Ruzafa](/en/cities/valencia/activities/craft-beer-tapas-tasting-ruzafa) | 4,8★ (128) | 28,5 € |
+| [Dégustation de bières artisanales et tapas à Ruzafa](/en/cities/valencia/activities/craft-beer-tapas-tasting-ruzafa) (uniquement en espagnol et anglais) | 4,8★ (128) | 28,5 € |
 
 La règle numéro un : **la paella valencienne n'est pas la paella aux fruits de mer**. L'originale est faite avec les produits du potager et de la basse-cour, et se mange le midi. Qui a compris cela a déjà gagné la moitié de la partie.
 

@@ -55,9 +55,11 @@ faq:
 
 | Se procura… | Opção | Desde |
 | --- | --- | --- |
-| Cudillero, Luarca e Avilés a partir de Oviedo | [From Oviedo: Luarca, Cudillero and Avilés day trip](/en/cities/asturias/activities/from-oviedo-luarca-cudillero-aviles-day-trip), 4,7★ (217) | 42 € |
-| Cudillero, Avilés e Cabo Peñas | [Tour of Cudillero, Avilés and Cape Peñas from Oviedo](/en/cities/asturias/activities/oviedo-tour-cudillero-aviles-cape-penas), 5,0★ (5) | 65 € |
-| Com Covadonga e La Regalina | [From Oviedo and Gijón: Covadonga lakes, Cudillero and La Regalina](/en/cities/asturias/activities/oviedo-gijon-covadonga-lakes-cudillero-regalina), 5,0★ (4) | 49 € |
+| Cudillero, Luarca e Avilés a partir de Oviedo | [A partir de Oviedo: excursão a Luarca, Cudillero e Avilés \*](/en/cities/asturias/activities/from-oviedo-luarca-cudillero-aviles-day-trip), 4,7★ (217) | 42 € |
+| Cudillero, Avilés e Cabo Peñas | [A partir de Oviedo: Cudillero, Avilés e Cabo Peñas \*](/en/cities/asturias/activities/oviedo-tour-cudillero-aviles-cape-penas), 5,0★ (5) | 65 € |
+| Com Covadonga e La Regalina | [A partir de Oviedo e Gijón: lagos de Covadonga, Cudillero e La Regalina \*](/en/cities/asturias/activities/oviedo-gijon-covadonga-lakes-cudillero-regalina), 5,0★ (4) | 49 € |
+
+\* Estas atividades fazem-se só em espanhol e inglês.
 
 ## O que ver
 

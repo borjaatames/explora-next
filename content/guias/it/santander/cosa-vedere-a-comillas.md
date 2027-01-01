@@ -56,10 +56,12 @@ faq:
 
 | Se cerchi… | Opzione | Da |
 | --- | --- | --- |
-| Comillas ed El Capricho da Santander | [From Santander: Comillas, modernism and Gaudí's El Capricho](/en/cities/santander/activities/santander-comillas-modernism-gaudi-capricho), 4,7★ (30) | 67 € |
-| Con Santillana, Altamira e San Vicente | [From Santander: Santillana, Altamira, Comillas and San Vicente small-group tour](/en/cities/santander/activities/santander-santillana-altamira-comillas-san-vicente-tour), 4,8★ (95) | 72 € |
-| El Capricho, Santillana e le sequoie | [From Santander: Gaudí's El Capricho with ticket, Santillana del Mar and sequoia forest](/en/cities/santander/activities/santander-gaudi-capricho-santillana-sequoia-forest), 4,6★ (114) | 45 € |
-| In privato, con i tuoi tempi | [From Santander: private day tour to Santillana and Comillas](/en/cities/santander/activities/from-santander-private-day-tour-santillana-comillas), 4,5★ (5) | 479 € |
+| Comillas ed El Capricho da Santander | [Da Santander: Comillas, modernismo ed El Capricho di Gaudí \*](/en/cities/santander/activities/santander-comillas-modernism-gaudi-capricho), 4,7★ (30) | 67 € |
+| Con Santillana, Altamira e San Vicente | [Da Santander: Santillana, Altamira, Comillas e San Vicente in piccolo gruppo \*](/en/cities/santander/activities/santander-santillana-altamira-comillas-san-vicente-tour), 4,8★ (95) | 72 € |
+| El Capricho, Santillana e le sequoie | [Da Santander: El Capricho di Gaudí con biglietto, Santillana del Mar e bosco di sequoie \*](/en/cities/santander/activities/santander-gaudi-capricho-santillana-sequoia-forest), 4,6★ (114) | 45 € |
+| In privato, con i tuoi tempi | [Da Santander: escursione privata a Santillana e Comillas \*](/en/cities/santander/activities/from-santander-private-day-tour-santillana-comillas), 4,5★ (5) | 479 € |
+
+\* Queste attività si svolgono solo in spagnolo e inglese.
 
 ## Itinerario a piedi
 

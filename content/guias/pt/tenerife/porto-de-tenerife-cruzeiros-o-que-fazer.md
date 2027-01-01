@@ -114,11 +114,13 @@ Mais detalhes sobre o teleférico e as autorizações em [como subir ao Teide](/
 
 | Excursão | Duração | Preço desde |
 | --- | --- | --- |
-| [Percurso guiado pela laurissilva de Anaga](/en/cities/tenerife/activities/anaga-laurel-forest-guided-hike), 4,8★ (269) | 3-6 h consoante a opção | 24 € |
+| [Percurso guiado pela laurissilva de Anaga \*](/en/cities/tenerife/activities/anaga-laurel-forest-guided-hike), 4,8★ (269) | 3-6 h consoante a opção | 24 € |
 | [Casa del Vino de El Sauzal com prova](/en/cities/tenerife/activities/tenerife-wine-house-tasting-el-sauzal), 4,6★ (477) | 2 h | 16 € |
-| [Bodegas Monje: visita com prova de vinhos e queijos](/en/cities/tenerife/activities/bodegas-monje-winery-tour-wine-cheese), 4,5★ (533) | 2 h | 35 € |
+| [Bodegas Monje: visita com prova de vinhos e queijos \*](/en/cities/tenerife/activities/bodegas-monje-winery-tour-wine-cheese), 4,5★ (533) | 2 h | 35 € |
 | [Loro Parque](/pt/cities/tenerife/activities/loro-parque-bilhete-puerto-de-la-cruz), 4,8★ (14.827) | Dia inteiro | 44 € |
-| [Teide com teleférico e transfer](/en/cities/tenerife/activities/teide-cable-car-tour-transfer), 4,3★ (6.121) | 7 h | 92 € |
+| [Teide com teleférico e transfer](/en/cities/tenerife/activities/teide-cable-car-tour-transfer) (só em espanhol, inglês, alemão, francês e italiano), 4,3★ (6.121) | 7 h | 92 € |
+
+\* Estas atividades fazem-se só em espanhol e inglês.
 
 El Sauzal fica na costa norte, a menos de meia hora de Santa Cruz por autoestrada: uma prova de vinhos é um bom programa para uma escala de 5-6 horas se não quiser subir à montanha. Nestas fichas o ponto de encontro é na própria adega ou no parque, por isso precisa de táxi.
 

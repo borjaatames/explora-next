@@ -110,7 +110,7 @@ Achetez les trains sur le site de la Renfe dès que vous avez vos dates : les pe
 
 ## Jour 4: la Mosquée et le train pour Grenade
 
-**8 h 30 — Mosquée-cathédrale.** Du lundi au samedi, de 8 h 30 à 9 h 30, l'entrée est **gratuite** pour les visiteurs individuels et sans groupes : la meilleure heure de la journée, et gratuite. Si vous préférez la visite complète avec explications, à 10 h avec un billet à 15 € ou avec la [visite guidée coupe-file](/fr/cities/cordoba/activities/mosquee-cathedrale-visite-guidee-coupe-file) (à partir de 32 €) ; en privé, le [tour de la Mosquée et de la Judería](/en/cities/cordoba/activities/cordoba-mosque-jewish-quarter-private-tour) (à partir de 260 € le groupe).
+**8 h 30 — Mosquée-cathédrale.** Du lundi au samedi, de 8 h 30 à 9 h 30, l'entrée est **gratuite** pour les visiteurs individuels et sans groupes : la meilleure heure de la journée, et gratuite. Si vous préférez la visite complète avec explications, à 10 h avec un billet à 15 € ou avec la [visite guidée coupe-file](/fr/cities/cordoba/activities/mosquee-cathedrale-visite-guidee-coupe-file) (à partir de 32 €) ; en privé, le [tour de la Mosquée et de la Judería](/en/cities/cordoba/activities/cordoba-mosque-jewish-quarter-private-tour) (uniquement en espagnol et anglais) (à partir de 260 € le groupe).
 
 **Midi :** train pour Grenade (1 h 30). **Après-midi :** déposez la valise, descendez la **Carrera del Darro** et montez à l'**Albaicín** en minibus C32 depuis Plaza Nueva (1,60 €) ou à pied par la Cuesta del Chapiz (25 minutes). Coucher de soleil au **mirador de San Nicolás** et tapas offertes avec chaque bière calle Navas.
 
@@ -132,8 +132,8 @@ Matinée tranquille à Grenade (le Realejo ou le monastère de la Cartuja, 7 €
 
 Bus depuis la gare routière de Malaga (1 h 45-2 h, environ huit par jour ; le week-end, il y a moins de directs) ou excursion. Le Puente Nuevo au-dessus du ravin, les arènes, le quartier de la Ciudad et la descente vers les belvédères ; retour à Malaga dans l'après-midi. Les options en détail sont dans [Ronda depuis Malaga](/fr/guides/malaga/ronda-depuis-malaga) :
 
-- **En groupe :** [Ronda et Setenil de las Bodegas](/en/cities/malaga/activities/ronda-setenil-day-trip-from-malaga), à partir de 34 €.
-- **En privé avec prise en charge :** [excursion privée à Ronda](/en/cities/malaga/activities/ronda-private-day-trip-from-malaga), à partir de 580 € le groupe ; pour 4 personnes, cela revient à environ 180 € chacun.
+- **En groupe :** [Ronda et Setenil de las Bodegas](/en/cities/malaga/activities/ronda-setenil-day-trip-from-malaga) (uniquement en espagnol et anglais), à partir de 34 €.
+- **En privé avec prise en charge :** [excursion privée à Ronda](/en/cities/malaga/activities/ronda-private-day-trip-from-malaga) (uniquement en espagnol et anglais), à partir de 580 € le groupe ; pour 4 personnes, cela revient à environ 180 € chacun.
 
 L'aéroport de Malaga est à 12 minutes du centre en train de banlieue C-1 (1,80 €) : vous pouvez donc prendre l'avion le soir du jour 7 ou le matin du jour 8.
 

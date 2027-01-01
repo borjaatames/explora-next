@@ -53,9 +53,11 @@ O Caminito del Rey tem **lotação diária limitada** e entre 2016 e 2025 vendeu
 | Se procura… | Opção | Desde |
 | --- | --- | --- |
 | Bilhete com guia, se for por conta própria | [Caminito del Rey: bilhete com guia oficial](/pt/cities/malaga/activities/caminito-del-rey-bilhete-guia-oficial-sem-transporte), 4,6★ (16.892) | 30 € |
-| Com transporte a partir de Málaga | [Tour guiado com transporte e bilhete](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga), 4,9★ (19.083) | 54 € |
-| Plano B de natureza | [Dólmenes de Antequera e El Torcal](/en/cities/malaga/activities/antequera-dolmens-el-torcal-day-trip-from-malaga), 4,7★ (102) | 65 € |
-| Plano B de aldeias | [Ronda e Setenil de las Bodegas](/en/cities/malaga/activities/ronda-setenil-day-trip-from-malaga), 4,7★ (8.742) | 35 € |
+| Com transporte a partir de Málaga | [Tour guiado com transporte e bilhete \*](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga), 4,9★ (19.083) | 54 € |
+| Plano B de natureza | [Dólmenes de Antequera e El Torcal](/en/cities/malaga/activities/antequera-dolmens-el-torcal-day-trip-from-malaga) (só em espanhol, inglês e francês), 4,7★ (102) | 65 € |
+| Plano B de aldeias | [Ronda e Setenil de las Bodegas \*](/en/cities/malaga/activities/ronda-setenil-day-trip-from-malaga), 4,7★ (8.742) | 35 € |
+
+\* Estas atividades fazem-se só em espanhol e inglês.
 
 ## 1. Volte a ver o site oficial
 

@@ -50,7 +50,7 @@ Fünf Wochen Wettbewerbe und zehn Tage Straßenfest: Santa Cruz feiert den grö�
 
 | Plan | Dauer | Preis ab |
 | --- | --- | --- |
-| [Teide, Icod und Garachico ab Santa Cruz](/en/cities/tenerife/activities/from-santa-cruz-teide-volcano-icod-and-garachico-tour), 4,90★ (281) | 7 h 30 min | 75 € |
+| [Teide, Icod und Garachico ab Santa Cruz](/en/cities/tenerife/activities/from-santa-cruz-teide-volcano-icod-and-garachico-tour) (nur auf Spanisch und Englisch), 4,90★ (281) | 7 h 30 min | 75 € |
 | [Wanderung im Anaga-Gebirge mit lokalen Produkten](/en/cities/tenerife/activities/cruz-del-carmen-anaga-hike-with-local-products), 4,90★ (207) | 3 h 30 min | 55 € |
 | [Santa Cruz mit Fahrrad oder E-Bike](/en/cities/tenerife/activities/santa-cruz-de-tenerife-bike-and-e-bike-tour-of-the-city-highlights), 4,60★ (222) | 2 h 30 min | 26 € |
 | [Loro Parque: Eintrittskarte](/en/cities/tenerife/activities/loro-parque-tickets), 4,80★ (14.827) | 1 Tag | 44 € |

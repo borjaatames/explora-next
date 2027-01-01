@@ -71,13 +71,13 @@ Das sind Winterzeiten (November bis März). Im Sommer geht die Sonne gegen 21:30
 
 ## Die wichtigsten Sehenswürdigkeiten in Málaga
 
-**Die Alcazaba (1 Std. 15).** Ein maurischer Festungspalast, der in Terrassen mit Höfen, Brunnen und Gärten den Hang hinaufsteigt, der besterhaltene seiner Art in Spanien. Er öffnet um 9:00 Uhr, dann ist er fast leer. **7 € oder 10 € inklusive Gibralfaro** auf der offiziellen Website [alcazabaygibralfaro.malaga.eu](https://alcazabaygibralfaro.malaga.eu). Wer Hintergründe statt nur Mauern will: Die [Führung durch Alcazaba und Römisches Theater](/en/cities/malaga/activities/alcazaba-roman-theatre-malaga-guided-tour) gibt es ab 13 € mit Eintritt.
+**Die Alcazaba (1 Std. 15).** Ein maurischer Festungspalast, der in Terrassen mit Höfen, Brunnen und Gärten den Hang hinaufsteigt, der besterhaltene seiner Art in Spanien. Er öffnet um 9:00 Uhr, dann ist er fast leer. **7 € oder 10 € inklusive Gibralfaro** auf der offiziellen Website [alcazabaygibralfaro.malaga.eu](https://alcazabaygibralfaro.malaga.eu). Wer Hintergründe statt nur Mauern will: Die [Führung durch Alcazaba und Römisches Theater](/en/cities/malaga/activities/alcazaba-roman-theatre-malaga-guided-tour) (nur auf Spanisch, Englisch und Italienisch) gibt es ab 13 € mit Eintritt.
 
 **Gibralfaro (45 Min.).** 20 bis 30 Minuten Aufstieg an der Mauer entlang, ohne Schatten, oder Bus 35, wenn du dir das sparen willst. In der Burg selbst gibt es nicht viel; du zahlst für den Blick über Hafen, Stierkampfarena, Strand und die ganze Bucht. Mit dem Kombiticket ein klares Ja.
 
 **Das Römische Theater (20 Min.).** Direkt unter der Alcazaba, von der Calle Alcazabilla aus sichtbar. Das kleine Besucherzentrum ist gratis, geöffnet dienstags bis samstags von 10:00 bis 18:00 Uhr und sonntags bis 16:00 Uhr, **montags geschlossen**.
 
-**Die Kathedrale von Málaga (1 Std.).** Die Einheimischen nennen sie *La Manquita*, „die Einarmige“, weil ihr zweiter Turm nie gebaut wurde. **10 € mit Audioguide**; geöffnet werktags 10:00 bis 20:00 Uhr, samstags bis 18:00 Uhr und **sonntags nur von 14:00 bis 18:00 Uhr**. Die **Dachführung ist ausgesetzt**, bis die Arbeiten am Dach abgeschlossen sind, voraussichtlich Ende 2027. Die [Führung ohne Anstehen](/en/cities/malaga/activities/malaga-cathedral-skip-the-line-guided-tour) gibt es ab 24 €, und die [Kombi aus Kathedrale, Alcazaba und Römischem Theater](/en/cities/malaga/activities/malaga-essentials-cathedral-alcazaba-theatre) deckt den ganzen Vormittag mit Tickets ab.
+**Die Kathedrale von Málaga (1 Std.).** Die Einheimischen nennen sie *La Manquita*, „die Einarmige“, weil ihr zweiter Turm nie gebaut wurde. **10 € mit Audioguide**; geöffnet werktags 10:00 bis 20:00 Uhr, samstags bis 18:00 Uhr und **sonntags nur von 14:00 bis 18:00 Uhr**. Die **Dachführung ist ausgesetzt**, bis die Arbeiten am Dach abgeschlossen sind, voraussichtlich Ende 2027. Die [Führung ohne Anstehen](/en/cities/malaga/activities/malaga-cathedral-skip-the-line-guided-tour) (nur auf Spanisch und Englisch) gibt es ab 24 €, und die [Kombi aus Kathedrale, Alcazaba und Römischem Theater](/en/cities/malaga/activities/malaga-essentials-cathedral-alcazaba-theatre) (nur auf Spanisch und Englisch) deckt den ganzen Vormittag mit Tickets ab.
 
 **Das Picasso-Museum (1 Std. 30).** Über 200 Werke im Palacio de Buenavista, wenige Minuten vom Geburtshaus Picassos entfernt. **13 €**, gratis für unter 17-Jährige und für alle sonntags in den letzten zwei Stunden. Geöffnet von November bis Februar 10:00 bis 18:00 Uhr, von März bis Juni sowie im September und Oktober bis 19:00 Uhr, im Juli und August bis 20:00 Uhr. Buch ein [Zeitfensterticket mit Audioguide](/de/cities/malaga/activities/picasso-museum-malaga-tickets-audioguide); ist es ausverkauft, lies [Picasso-Museum Málaga ausverkauft](/de/guides/malaga/picasso-museum-malaga-tickets-ausverkauft).
 
@@ -95,7 +95,7 @@ Málaga ist einer der einfachsten Kreuzfahrthäfen Spaniens: Das Zentrum erreich
 - **Rund um Plaza de la Merced und Calle Carretería:** Tapas-Bars zum Stehen mit Preisen für Einheimische, zehn Minuten vom Picasso-Museum.
 - **La Malagueta, am Abend:** *Espetos*, Sardinen am Spieß über Holzfeuer in einer Strandbar. Einfach, und das typischste Essen in Málaga.
 
-Meide die Terrassen mit laminierten Karten gegenüber der Kathedrale und an der Calle Larios. Mehr in [Essen in Málaga](/de/guides/malaga/essen-in-malaga), oder lass dich bei der [privaten Tapas-Tour durch Atarazanas](/en/cities/malaga/activities/private-tapas-tour-malaga-atarazanas) herumführen.
+Meide die Terrassen mit laminierten Karten gegenüber der Kathedrale und an der Calle Larios. Mehr in [Essen in Málaga](/de/guides/malaga/essen-in-malaga), oder lass dich bei der [privaten Tapas-Tour durch Atarazanas](/en/cities/malaga/activities/private-tapas-tour-malaga-atarazanas) (nur auf Spanisch und Englisch) herumführen.
 
 ## Typische Fehler
 

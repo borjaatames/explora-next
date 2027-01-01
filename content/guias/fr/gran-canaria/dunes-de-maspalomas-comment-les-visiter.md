@@ -49,7 +49,7 @@ imagen_alt: "Les dunes de Maspalomas au coucher du soleil"
 | Activité | Note | À partir de |
 | --- | --- | --- |
 | [Balade à dos de dromadaire dans les dunes de Maspalomas](/en/cities/gran-canaria/activities/maspalomas-dunes-camel-ride) | 4,5★ (5 263) | 18 € |
-| [Excursion d'une journée depuis Las Palmas : Guayadeque, Maspalomas et Mogán](/en/cities/gran-canaria/activities/gran-canaria-day-tour-from-las-palmas) | 4,6★ (716) | 48 € |
+| [Excursion d'une journée depuis Las Palmas : Guayadeque, Maspalomas et Mogán](/en/cities/gran-canaria/activities/gran-canaria-day-tour-from-las-palmas) (uniquement en espagnol et anglais) | 4,6★ (716) | 48 € |
 | [Buggy tout-terrain dans les ravins du sud](/fr/cities/gran-canaria/activities/gran-canaria-excursion-buggy-tout-terrain-ravins) | 4,8★ (3 728) | 75 € |
 
 [actividad: paseo-camello-dunas-maspalomas]

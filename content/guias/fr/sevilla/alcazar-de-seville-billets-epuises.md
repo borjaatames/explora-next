@@ -67,7 +67,7 @@ Le Real Alcázar vend ses billets par **créneaux de 30 minutes à jauge limité
 | Billet horodaté, sans guide | [Entrée au Real Alcázar avec accès prioritaire](/fr/cities/sevilla/activities/seville-billet-real-alcazar), 4,6★ (36 909) | 20 € |
 | Avec guide en français | [Séville : visite guidée coupe-file de l'Alcázar, de la cathédrale et de la Giralda](/fr/cities/sevilla/activities/seville-alcazar-cathedrale-giralda-visite-guidee-coupe-file), 4,8★ (13 238) | 53 € |
 | Avec guide en français | [Séville : cathédrale, Giralda et Alcázar avec guide et billets coupe-file](/fr/cities/sevilla/activities/seville-visite-guidee-cathedrale-giralda-alcazar-billets-inclus), 4,6★ (8 899) | 54 € |
-| Du temps libre dans les jardins | [Cathédrale, Giralda et Alcázar : visite de 3 h 30](/en/cities/sevilla/activities/seville-cathedral-giralda-alcazar-guided-tour-3-5h), 4,5★ (2 085) | 65 € |
+| Du temps libre dans les jardins | [Cathédrale, Giralda et Alcázar : visite de 3 h 30](/en/cities/sevilla/activities/seville-cathedral-giralda-alcazar-guided-tour-3-5h) (uniquement en espagnol et anglais), 4,5★ (2 085) | 65 € |
 
 ## 1. Le site officiel et le guichet du jour même
 

@@ -57,11 +57,13 @@ faq:
 
 | Wenn du … suchst | Option | Ab |
 | --- | --- | --- |
-| Fischerdörfer an einem halben Tag | [From San Sebastián: Hondarribia, Pasai San Pedro and Pasai San Juan](/en/cities/san-sebastian/activities/from-san-sebastian-hondarribia-pasaia-tour), 4,7★ (158) | 55 € |
-| Baskische Küste und Flysch | [From San Sebastián: Zarautz, Getaria and Zumaia](/en/cities/san-sebastian/activities/from-san-sebastian-zarautz-getaria-zumaia), 4,7★ (66) | 55 € |
-| Das französische Baskenland | [From San Sebastián or Bilbao: Biarritz, Bayonne and Saint-Jean-de-Luz](/en/cities/san-sebastian/activities/from-san-sebastian-biarritz-bayonne-saint-jean-de-luz), 4,8★ (41) | 190 € |
-| Frankreich, günstiger | [Biarritz and Bayonne: day trip from San Sebastián](/en/cities/san-sebastian/activities/biarritz-bayonne-day-trip-from-san-sebastian), 4,5★ (68) | 79 € |
-| Rioja-Weingüter | [From San Sebastián, Bilbao or Vitoria: Rioja wine tour](/en/cities/san-sebastian/activities/from-san-sebastian-rioja-wine-tour), 4,8★ (72) | 85 € |
+| Fischerdörfer an einem halben Tag | [Ab San Sebastián: Hondarribia, Pasai San Pedro und Pasai San Juan \*](/en/cities/san-sebastian/activities/from-san-sebastian-hondarribia-pasaia-tour), 4,7★ (158) | 55 € |
+| Baskische Küste und Flysch | [Ab San Sebastián: Zarautz, Getaria und Zumaia \*](/en/cities/san-sebastian/activities/from-san-sebastian-zarautz-getaria-zumaia), 4,7★ (66) | 55 € |
+| Das französische Baskenland | [Ab San Sebastián oder Bilbao: Biarritz, Bayonne und Saint-Jean-de-Luz \*](/en/cities/san-sebastian/activities/from-san-sebastian-biarritz-bayonne-saint-jean-de-luz), 4,8★ (41) | 190 € |
+| Frankreich, günstiger | [Biarritz und Bayonne: Tagesausflug ab San Sebastián \*](/en/cities/san-sebastian/activities/biarritz-bayonne-day-trip-from-san-sebastian), 4,5★ (68) | 79 € |
+| Rioja-Weingüter | [From San Sebastián, Bilbao or Vitoria: Rioja wine tour \*](/en/cities/san-sebastian/activities/from-san-sebastian-rioja-wine-tour), 4,8★ (72) | 85 € |
+
+\* Diese Aktivitäten gibt es nur auf Spanisch und Englisch.
 
 ## 1. Hondarribia und Pasaia (20–30 Min.)
 

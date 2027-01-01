@@ -39,9 +39,11 @@ actividades:
 
 | Activité | Note | À partir de |
 | --- | --- | --- |
-| [Gaztelugatxe, Bermeo, Mundaka et Guernica avec txakoli](/en/cities/bilbao/activities/gaztelugatxe-bermeo-mundaka-guernica-from-bilbao) | 4,7★ (3 229) | 49 € |
-| [Saint-Sébastien, Hondarribia et Getaria](/en/cities/bilbao/activities/san-sebastian-hondarribia-getaria-from-bilbao) | 4,6★ (1 022) | 35 € |
-| [Biarritz, Saint-Jean-de-Luz et Saint-Sébastien](/en/cities/bilbao/activities/biarritz-saint-jean-de-luz-san-sebastian-from-bilbao) | 4,7★ (898) | 70 € |
+| [Gaztelugatxe, Bermeo, Mundaka et Guernica avec txakoli \*](/en/cities/bilbao/activities/gaztelugatxe-bermeo-mundaka-guernica-from-bilbao) | 4,7★ (3 229) | 49 € |
+| [Saint-Sébastien, Hondarribia et Getaria](/en/cities/bilbao/activities/san-sebastian-hondarribia-getaria-from-bilbao) (uniquement en espagnol, anglais et italien) | 4,6★ (1 022) | 35 € |
+| [Biarritz, Saint-Jean-de-Luz et Saint-Sébastien \*](/en/cities/bilbao/activities/biarritz-saint-jean-de-luz-san-sebastian-from-bilbao) | 4,7★ (898) | 70 € |
+
+\* Ces activités sont proposées uniquement en espagnol et anglais.
 
 La plus célèbre est **Gaztelugatxe**, mais la côte d'Urdaibai et Saint-Sébastien rivalisent d'égal à égal. Choisissez selon le jour : mer, gastronomie, nature ou vin.
 

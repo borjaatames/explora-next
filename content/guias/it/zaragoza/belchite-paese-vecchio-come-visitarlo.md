@@ -55,8 +55,8 @@ faq:
 
 | Se cerchi… | Opzione | Da |
 | --- | --- | --- |
-| Belchite con degustazione di olio, da Saragozza | [From Zaragoza: olive oil tour and Belchite old town](/en/cities/zaragoza/activities/from-zaragoza-olive-oil-tour-belchite), 5,0★ (35) | 95 € |
-| Un altro paese con leggenda | [From Zaragoza: Trasmoz, the excommunicated and cursed village, with lunch](/en/cities/zaragoza/activities/from-zaragoza-trasmoz-cursed-village-witches), 4,7★ (6) | 186 € |
+| Belchite con degustazione di olio, da Saragozza | [Da Saragozza: tour dell'olio d'oliva e paese vecchio di Belchite](/en/cities/zaragoza/activities/from-zaragoza-olive-oil-tour-belchite) (solo in spagnolo, inglese e tedesco), 5,0★ (35) | 95 € |
+| Un altro paese con leggenda | [Da Saragozza: Trasmoz, il paese scomunicato e maledetto, con pranzo](/en/cities/zaragoza/activities/from-zaragoza-trasmoz-cursed-village-witches) (solo in spagnolo e inglese), 4,7★ (6) | 186 € |
 
 ## Come si visita
 

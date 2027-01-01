@@ -49,7 +49,7 @@ Sevilha tem a cavalgada mais antiga de Espanha: o Ateneo organiza-a desde 1918. 
 
 | Plano | Duração | Preço desde |
 | --- | --- | --- |
-| [Tuk-tuk elétrico privado por Sevilha](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville) | 1 h | 89 € por grupo |
+| [Tuk-tuk elétrico privado por Sevilha](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville) (só em espanhol e inglês) | 1 h | 89 € por grupo |
 | [Flamenco na Casa de la Memoria](/en/cities/sevilla/activities/seville-casa-de-la-memoria-flamenco-show-intimate), 4,80★ (13.526) | 1 h | 24 € |
 | [Espetáculo no Teatro Flamenco Sevilla](/en/cities/sevilla/activities/seville-live-flamenco-dancing-show-theater-top-pick), 4,70★ (18.292) | 1 h | 25 € |
 

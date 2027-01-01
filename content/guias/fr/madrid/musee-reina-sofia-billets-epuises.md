@@ -72,10 +72,12 @@ Le Reina Sofía vend ses billets par créneaux horaires et, pendant les ponts, l
 | Acheter sur place | Guichet du musée, jusqu'à 30 min avant la fermeture | 12 € |
 | Entrer gratuitement | Le lundi et du mercredi au samedi, 19 h-21 h ; le dimanche, 12 h 30-14 h 30 | 0 € |
 | Billet horodaté, sans guide | [Billet pour le musée Reina Sofía](/en/cities/madrid/activities/reina-sofia-madrid-ticket), 4,5★ (10 347) | 12 € |
-| Guide et billet inclus | [Visite guidée avec Guernica](/en/cities/madrid/activities/reina-sofia-museum-guided-tour-amigo-tours), 4,3★ (676) | 29,05 € |
-| Groupe de 6 maximum | [Visite en petit groupe](/en/cities/madrid/activities/reina-sofia-museum-small-group-guides-you-need), 4,9★ (418) | 45 € |
-| Rien que pour vous | [Visite privée avec guide officiel](/en/cities/madrid/activities/reina-sofia-museum-private-tour) | 124 € |
+| Guide et billet inclus | [Visite guidée avec Guernica \*](/en/cities/madrid/activities/reina-sofia-museum-guided-tour-amigo-tours), 4,3★ (676) | 29,05 € |
+| Groupe de 6 maximum | [Visite en petit groupe \*](/en/cities/madrid/activities/reina-sofia-museum-small-group-guides-you-need), 4,9★ (418) | 45 € |
+| Rien que pour vous | [Visite privée avec guide officiel](/en/cities/madrid/activities/reina-sofia-museum-private-tour) (uniquement en espagnol, anglais et italien) | 124 € |
 | Alternative proche | [Musée Thyssen-Bornemisza](/en/cities/madrid/activities/thyssen-museum-entry-ticket), 4,8★ (460) | 14 € |
+
+\* Ces activités sont proposées uniquement en espagnol et anglais.
 
 ## 1. Le site officiel : prix et créneaux
 

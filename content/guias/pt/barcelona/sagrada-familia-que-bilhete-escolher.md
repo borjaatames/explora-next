@@ -40,8 +40,8 @@ opciones:
     etiqueta: A mais barata
   - ficha: sagrada-familia-tour-con-torre
     etiqueta: Com torre
-  - ficha: sagrada-familia-visita-guiada-grupo-reducido
-    etiqueta: Grupo reduzido
+  - ficha: sagrada-familia-visita-guiada-sin-colas-guia-oficial
+    etiqueta: Em português
 ---
 
 A Sagrada Família pode reservar-se de sete formas diferentes. Se só quer visitar a basílica, há três opções que vão do bilhete com audioguia à subida a uma torre. Se a quer combinar com o Park Güell ou outros pontos de Barcelona, há mais quatro, e nem todas incluem o mesmo, por isso vale a pena ver bem o que acrescenta cada uma antes de reservar.
@@ -51,22 +51,24 @@ A Sagrada Família pode reservar-se de sete formas diferentes. Se só quer visit
 | Opção | Preço desde | Duração | Formato | Ideal para |
 |---|---|---|---|---|
 | [Bilhete com audioguia](/en/cities/barcelona/activities/sagrada-familia-ticket-audio-guide) | 34 € | 1-2 h | Visita livre, audioguia em 16 línguas | A mais barata, visitar ao seu ritmo |
-| [Tour guiado com subida a uma torre](/en/cities/barcelona/activities/sagrada-familia-tour-with-tower-access) | 75 € | 1h30-2h | Guiado + subida opcional a uma torre | A única com acesso a uma das torres |
-| [Visita guiada em grupo reduzido](/en/cities/barcelona/activities/sagrada-familia-small-group-tour) | 59 € | 1h45 | Guiado, grupo reduzido, acesso acessível | Quem dá prioridade a um grupo pequeno sobre o preço |
+| [Tour guiado com subida a uma torre](/en/cities/barcelona/activities/sagrada-familia-tour-with-tower-access) (só em espanhol e inglês) | 75 € | 1h30-2h | Guiado + subida opcional a uma torre | A única com acesso a uma das torres |
+| [Sagrada Família: visita guiada sem filas com guia oficial](/en/cities/barcelona/activities/sagrada-familia-skip-the-line-tour-official-guide) | 54 € | Cerca de 1,5 horas | Guiado, com guia oficial, sem filas | Quem quer a visita em português |
 
 ## Combinados com o Park Güell e outros monumentos
 
 | Opção | Preço desde | Duração | Inclui | Ideal para |
 |---|---|---|---|---|
-| [Tour guiado Sagrada Família + Park Güell](/en/cities/barcelona/activities/sagrada-familia-and-park-guell-guided-tour) | 104 € | 4 h | Só estes dois monumentos, com guia | Quem quer ambos com guia sem gastar o dia inteiro |
-| [Barcelona num dia: Sagrada Família e Park Güell](/en/cities/barcelona/activities/barcelona-in-one-day-sagrada-familia-park-guell) | 109 € | 7 h | Montjuïc, centro histórico, Passeig de Gràcia + ambos os monumentos | Quem quer ver o mais importante de Barcelona num só dia |
-| [O melhor de Barcelona em privado, com a Sagrada Família](/en/cities/barcelona/activities/best-of-barcelona-private-tour-sagrada-familia) | desde 658 €/grupo (1-2 pessoas) | 7 h | Montjuïc, Bairro Gótico, Passeig de Gràcia + Sagrada Família; **não inclui o Park Güell** | Quem quer um privado de dia inteiro centrado no resto da cidade, não no Park Güell |
+| [Tour guiado Sagrada Família + Park Güell \*](/en/cities/barcelona/activities/sagrada-familia-and-park-guell-guided-tour) | 104 € | 4 h | Só estes dois monumentos, com guia | Quem quer ambos com guia sem gastar o dia inteiro |
+| [Barcelona num dia: Sagrada Família e Park Güell \*](/en/cities/barcelona/activities/barcelona-in-one-day-sagrada-familia-park-guell) | 109 € | 7 h | Montjuïc, centro histórico, Passeig de Gràcia + ambos os monumentos | Quem quer ver o mais importante de Barcelona num só dia |
+| [O melhor de Barcelona em privado, com a Sagrada Família \*](/en/cities/barcelona/activities/best-of-barcelona-private-tour-sagrada-familia) | desde 658 €/grupo (1-2 pessoas) | 7 h | Montjuïc, Bairro Gótico, Passeig de Gràcia + Sagrada Família; **não inclui o Park Güell** | Quem quer um privado de dia inteiro centrado no resto da cidade, não no Park Güell |
+
+\* Estas atividades fazem-se só em espanhol e inglês.
 
 ## Como escolher em 30 segundos
 
 - **Só a basílica, orçamento apertado:** bilhete com audioguia (34 €).
 - **Quer subir a uma torre:** é a única opção que o permite, o tour guiado com torre (75 €).
-- **Quer grupo reduzido sem subir à torre:** visita guiada em grupo reduzido (59 €).
+- **Quer a visita em português, sem subir à torre:** visita com guia oficial (54 €).
 - **Quer também o Park Güell, sem gastar o dia:** tour guiado combinado (104 €), 4 horas.
 - **Quer ver Barcelona inteira num dia:** a excursão de dia inteiro (109 €).
 - **Quer tudo em privado:** o tour privado de dia inteiro (desde 658 €) inclui a Sagrada Família, mas não o Park Güell.

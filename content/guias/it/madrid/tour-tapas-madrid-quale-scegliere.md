@@ -64,8 +64,8 @@ Tutti e tre hanno la cancellazione gratuita fino a 24 ore prima e nessuno è ada
 
 Ci sono altri due tour dello stesso operatore locale, entrambi **in inglese**, con partenza dalla statua di Plaza de Isabel II (Ópera), opzione vegetariana se la chiedi al momento della prenotazione e accesso in sedia a rotelle:
 
-- **[Tapas e storia con cena di paella](/en/cities/madrid/activities/madrid-tapas-history-tour-dinner)** (da 95 €, 3 h): tre bar, uno di crocchette dal 1860 in calle del Arenal, passaggio per Sol, Plaza Mayor, Botín e Plaza de la Villa, e cena completa con paella e sangria fatta in casa.
-- **[Vini e tapas a La Latina con pranzo](/en/cities/madrid/activities/madrid-wine-tapas-lunch-tour)** (da 80,55 €, 3 h): versione di mezzogiorno con degustazione di Rioja, Ribera del Duero e Rías Baixas in tre taverne, e pranzo finale con paella, tortilla o calamari.
+- **[Tapas e storia con cena di paella](/en/cities/madrid/activities/madrid-tapas-history-tour-dinner) (solo in inglese)** (da 95 €, 3 h): tre bar, uno di crocchette dal 1860 in calle del Arenal, passaggio per Sol, Plaza Mayor, Botín e Plaza de la Villa, e cena completa con paella e sangria fatta in casa.
+- **[Vini e tapas a La Latina con pranzo](/en/cities/madrid/activities/madrid-wine-tapas-lunch-tour) (solo in inglese)** (da 80,55 €, 3 h): versione di mezzogiorno con degustazione di Rioja, Ribera del Duero e Rías Baixas in tre taverne, e pranzo finale con paella, tortilla o calamari.
 
 ## Cosa devi sapere prima di prenotare
 

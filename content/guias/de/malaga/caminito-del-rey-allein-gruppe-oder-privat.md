@@ -73,8 +73,8 @@ opciones:
 | Auf eigene Faust, offizielle Führung | Ticket mit offiziellem Guide (Gruppen bis 30) + Shuttle | 20,50 € | 20,50 € | 20,50 € |
 | [Ticket mit offiziellem Guide](/de/cities/malaga/activities/caminito-del-rey-ticket-offizieller-guide) (Buchung auf unserer Website) | Ticket, Guide und Helm; ohne Transport | 30 € | 30 € | 30 € |
 | [Gruppe ab Málaga](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga) | Bus, Ticket und offizieller Guide | 54 € | 54 € | 54 € |
-| [Privat: Privattransport](/en/cities/malaga/activities/caminito-del-rey-private-transport-from-malaga) | Abholung, Tickets, Gruppen-Guide | 305 € (610 €) | 240 € (960 €) | 180 € (1.080 €) |
-| [Privat: Privatguide](/en/cities/malaga/activities/caminito-del-rey-private-guide-from-malaga) | Transfer, Tickets und Guide nur für euch | 396 € (792 €) | 214 € (856 €) | 156 € (936 €) |
+| [Privat: Privattransport](/en/cities/malaga/activities/caminito-del-rey-private-transport-from-malaga) (nur auf Spanisch und Englisch) | Abholung, Tickets, Gruppen-Guide | 305 € (610 €) | 240 € (960 €) | 180 € (1.080 €) |
+| [Privat: Privatguide](/en/cities/malaga/activities/caminito-del-rey-private-guide-from-malaga) (nur auf Spanisch und Englisch) | Transfer, Tickets und Guide nur für euch | 396 € (792 €) | 214 € (856 €) | 156 € (936 €) |
 
 _Außer dem Ticket mit offiziellem Guide (auch auf Deutsch) werden die Touren auf Spanisch und Englisch gebucht._ Allgemeines Ticket (10 €), offizielle Führung (18 €) und Shuttle (2,50 €): Preise der offiziellen Website des Caminito del Rey, geprüft am 1. November 2026. Der Rest, „ab"-Preise unserer Produktseiten an diesem Datum. Auf eigene Faust kommen Auto (Parken, 2 € pro Tag) oder Zug dazu.
 
@@ -95,8 +95,10 @@ Zahlt ihr zu viert oder mehr für einen privaten, nehmt den mit Privatguide: gü
 
 | Von | In der Gruppe | Privat, 2 | Privat, 4 | Privat, 6 |
 | --- | --- | --- | --- | --- |
-| Sevilla | — | [310 €](/en/cities/sevilla/activities/caminito-del-rey-private-transport-day-trip-from-seville) | 220 € | 200 € |
-| Granada | [135 €](/en/cities/granada/activities/caminito-del-rey-day-trip-from-granada) mit Mittagessen | [340 €](/en/cities/granada/activities/caminito-del-rey-from-granada-private-transport) | 210 € | 135 € |
+| Sevilla | — | [310 € \*](/en/cities/sevilla/activities/caminito-del-rey-private-transport-day-trip-from-seville) | 220 € | 200 € |
+| Granada | [135 € \*](/en/cities/granada/activities/caminito-del-rey-day-trip-from-granada) mit Mittagessen | [340 € \*](/en/cities/granada/activities/caminito-del-rey-from-granada-private-transport) | 210 € | 135 € |
+
+\* Diese Aktivitäten gibt es nur auf Spanisch und Englisch.
 
 _Diese Buchungen sind auf Spanisch und Englisch._ In beiden Fällen ist der Transport privat und der Guide auf dem Weg in der Gruppe. Von Granada aus liegt der private zu sechst nur 15 € über der Gruppe.
 

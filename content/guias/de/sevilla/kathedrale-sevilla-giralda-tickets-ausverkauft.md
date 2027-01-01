@@ -65,8 +65,8 @@ Die Kathedrale von Sevilla verkauft ihre Tickets **mit fester Einlasszeit und be
 | --- | --- | --- |
 | Ticket mit Uhrzeit, ohne Guide | [Kathedrale und Giralda ohne Anstehen](/en/cities/sevilla/activities/seville-cathedral-giralda-entry-ticket), 4,6★ (3.500) | 17,50 € |
 | Mit Guide auf Deutsch | [Sevilla: Kathedrale, Giralda und Alcázar mit Führung und Tickets ohne Anstehen](/de/cities/sevilla/activities/sevilla-kathedrale-giralda-alcazar-fuehrung), 4,6★ (8.899) | 54 € |
-| Beide Monumente in Ruhe | [Kathedrale, Giralda und Alcázar: 3,5-stündige Tour](/en/cities/sevilla/activities/seville-cathedral-giralda-alcazar-guided-tour-3-5h), 4,5★ (2.085) | 65 € |
-| Ein Guide nur für deine Gruppe | [Real Alcázar und Kathedrale: private Tour mit Tickets](/en/cities/sevilla/activities/royal-alcazar-seville-cathedral-private-tour-tickets), 5,0★ (188) | 300 € pro Gruppe |
+| Beide Monumente in Ruhe | [Kathedrale, Giralda und Alcázar: 3,5-stündige Tour](/en/cities/sevilla/activities/seville-cathedral-giralda-alcazar-guided-tour-3-5h) (nur auf Spanisch und Englisch), 4,5★ (2.085) | 65 € |
+| Ein Guide nur für deine Gruppe | [Real Alcázar und Kathedrale: private Tour mit Tickets](/en/cities/sevilla/activities/royal-alcazar-seville-cathedral-private-tour-tickets) (nur auf Spanisch und Englisch), 5,0★ (188) | 300 € pro Gruppe |
 
 ## 1. Die offizielle Website und die Kasse an der Puerta del Príncipe
 

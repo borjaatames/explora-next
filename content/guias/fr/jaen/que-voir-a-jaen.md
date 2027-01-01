@@ -57,9 +57,9 @@ faq:
 
 | Si vous cherchez… | Option | À partir de |
 | --- | --- | --- |
-| Cathédrale, quartier juif et bains arabes | [Jaén: 3-hour tour of the Cathedral, Jewish quarter and Arab Baths](/en/cities/jaen/activities/jaen-tour-cathedral-jewish-quarter-arab-baths), 4,9★ (282) | 19 € |
+| Cathédrale, quartier juif et bains arabes | [Jaén : visite de 3 heures de la cathédrale, du quartier juif et des bains arabes](/en/cities/jaen/activities/jaen-tour-cathedral-jewish-quarter-arab-baths) (uniquement en espagnol et anglais), 4,9★ (282) | 19 € |
 | Un moulin avec dégustation d'huile | [Jaén : visite guidée d'un moulin à huile avec dégustation](/fr/cities/jaen/activities/jaen-moulin-huile-olive-visite-degustation), 5,0★ (91) | 14 € |
-| Úbeda et Baeza en une journée | [From Jaén: day trip to Úbeda and Baeza](/en/cities/jaen/activities/jaen-day-trip-ubeda-baeza), 5,0★ (1) | 150 € |
+| Úbeda et Baeza en une journée | [Depuis Jaén : excursion d'une journée à Úbeda et Baeza](/en/cities/jaen/activities/jaen-day-trip-ubeda-baeza) (uniquement en espagnol et anglais), 5,0★ (1) | 150 € |
 
 ## Itinéraire d'une journée
 

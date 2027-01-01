@@ -47,9 +47,9 @@ L'**Alhambra** est la visite la plus convoitée d'Andalousie et, depuis Malaga, 
 | --- | --- | --- | --- |
 | Voiture personnelle ou de location | 1 h 30 par trajet | Vous les achetez sur le site officiel | Essence, parking et billet |
 | Bus de ligne | un peu moins de 2 h | Vous les achetez | Ticket et billet |
-| [Excursion privée](/en/cities/malaga/activities/granada-alhambra-private-day-trip-from-malaga) | Prise en charge à votre logement | Inclus, avec guide privé | 397 € par personne (minimum 2) |
+| [Excursion privée](/en/cities/malaga/activities/granada-alhambra-private-day-trip-from-malaga) (uniquement en espagnol et anglais) | Prise en charge à votre logement | Inclus, avec guide privé | 397 € par personne (minimum 2) |
 
-Si vous arrivez en croisière, il existe une [excursion depuis le port de Malaga](/en/cities/malaga/activities/alhambra-granada-shore-excursion-malaga-port) conçue pour rentrer à temps au bateau.
+Si vous arrivez en croisière, il existe une [excursion depuis le port de Malaga](/en/cities/malaga/activities/alhambra-granada-shore-excursion-malaga-port) (uniquement en anglais) conçue pour rentrer à temps au bateau.
 
 ## Comment organiser la journée par vous-même
 

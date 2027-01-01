@@ -45,13 +45,15 @@ actividades:
 
 | Atividade | Avaliação | Desde |
 | --- | --- | --- |
-| [Visita guiada a pé pela Tarraco romana](/en/cities/tarragona/activities/roman-tarraco-walking-tour) | 4,7★ (334) | 15 € |
+| [Visita guiada a pé pela Tarraco romana](/en/cities/tarragona/activities/roman-tarraco-walking-tour) (só em espanhol) | 4,7★ (334) | 15 € |
 | [Bilhete da Catedral com audioguia](/en/cities/tarragona/activities/tarragona-cathedral-ticket-audio-guide) | 4,4★ (105) | 12,5 € |
 | [Passeio de catamarã com bar aberto, almoço e banho](/en/cities/tarragona/activities/cambrils-catamaran-open-bar-swim) | 4,5★ (2188) | 41 € |
-| [Safari guiado de moto 4 com recolha no hotel](/en/cities/tarragona/activities/salou-guided-quad-safari-hotel-pickup) | 4,8★ (1225) | 90 € |
-| [Visita às Bodegas Yzaguirre com prova de 5 vermutes](/en/cities/tarragona/activities/bodegas-yzaguirre-vermouth-tour-tasting) | 4,8★ (6) | 25 € |
+| [Safari guiado de moto 4 com recolha no hotel \*](/en/cities/tarragona/activities/salou-guided-quad-safari-hotel-pickup) | 4,8★ (1225) | 90 € |
+| [Visita às Bodegas Yzaguirre com prova de 5 vermutes](/en/cities/tarragona/activities/bodegas-yzaguirre-vermouth-tour-tasting) (só em espanhol e inglês) | 4,8★ (6) | 25 € |
 | [Passeio guiado de caiaque no rio Ebro até Miravet](/en/cities/tarragona/activities/ebro-river-kayak-tour-miravet) | 4,7★ (97) | 35 € |
-| [Observação de flamingos e aves ao pôr do sol](/en/cities/tarragona/activities/ebro-delta-flamingos-sunset-tour) | 4,7★ (63) | 40 € |
+| [Observação de flamingos e aves ao pôr do sol \*](/en/cities/tarragona/activities/ebro-delta-flamingos-sunset-tour) | 4,7★ (63) | 40 € |
+
+\* Estas atividades fazem-se só em espanhol, inglês e francês.
 
 O encanto de Tarragona está em o anfiteatro ficar mesmo junto à praia, o circo passar por baixo das ruas do centro histórico e a catedral medieval erguer-se sobre um templo romano. É a clássica excursão de um dia a partir de Barcelona, mas quem fica para comer marisco no Serrallo e ver o pôr do sol do Balcó del Mediterrani leva consigo uma cidade, e não uma visita relâmpago.
 

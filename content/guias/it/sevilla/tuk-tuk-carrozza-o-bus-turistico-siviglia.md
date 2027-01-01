@@ -59,7 +59,7 @@ opciones:
 
 ## Risposta rapida in base a chi viaggia
 
-- **Coppia con budget ridotto:** [bus turistico](/en/cities/sevilla/activities/seville-hop-on-hop-off-bus-tour-24h) (28 € a testa) o, meglio ancora, a piedi: il [tour in piccolo gruppo](/en/cities/sevilla/activities/seville-small-group-city-highlights-walking-tour) costa 25 €. Il centro di Siviglia è pianeggiante e si gira a piedi.
+- **Coppia con budget ridotto:** [bus turistico](/en/cities/sevilla/activities/seville-hop-on-hop-off-bus-tour-24h) (28 € a testa) o, meglio ancora, a piedi: il [tour guidato a piedi](/en/cities/sevilla/activities/seville-must-see-walking-tour) costa 19 €. Il centro di Siviglia è pianeggiante e si gira a piedi.
 - **Famiglia di 4:** [tuk tuk di 1 ora](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville), 99 € in quattro (24,75 € a persona). Senza camminare al caldo e con le spiegazioni dell'autista.
 - **Gruppo di 6:** due tuk tuk (188 €, 31,33 € a persona) o il bus se volete usarlo tutto il giorno.
 - **Prima volta:** [tuk tuk di 2 ore](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville-2-hours), che aggiunge Torre del Oro, la Cartuja, la Macarena e le mura al percorso breve.
@@ -70,12 +70,14 @@ opciones:
 | Opzione | Durata | 2 persone | 4 persone | 6 persone |
 | --- | --- | --- | --- | --- |
 | [Bus turistico City Sightseeing](/en/cities/sevilla/activities/seville-hop-on-hop-off-bus-tour-24h) | 24 h (giro di 75 min) | 28 € | 28 € | 28 € |
-| [Tuk tuk privato](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville) | 1 h | 44,50 € (89 €) | 24,75 € (99 €) | 31,33 € (2 tuk tuk, 188 €) |
-| [Tuk tuk privato](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville-2-hours) | 2 h | 77,50 € (155 €) | 41,25 € (165 €) | 53,33 € (320 €) |
-| [Carrozza a cavalli privata con guida](/en/cities/sevilla/activities/seville-private-horse-carriage-ride-guide) | 1 h 30 min | 149 € (298 €) | 74,50 € (298 €) | 99,33 € (2 carrozze, 596 €) |
+| [Tuk tuk privato \*](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville) | 1 h | 44,50 € (89 €) | 24,75 € (99 €) | 31,33 € (2 tuk tuk, 188 €) |
+| [Tuk tuk privato \*](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville-2-hours) | 2 h | 77,50 € (155 €) | 41,25 € (165 €) | 53,33 € (320 €) |
+| [Carrozza a cavalli privata con guida \*](/en/cities/sevilla/activities/seville-private-horse-carriage-ride-guide) | 1 h 30 min | 149 € (298 €) | 74,50 € (298 €) | 99,33 € (2 carrozze, 596 €) |
 | Carrozza a cavalli in sosta per strada | Variabile | Tariffa comunale: chiedi prima | — | — |
-| [Tour a piedi, gruppo di max 10](/en/cities/sevilla/activities/seville-small-group-city-highlights-walking-tour) | 2 h | 25 € | 25 € | 25 € |
+| [Tour a piedi, gruppo di max 10 \*](/en/cities/sevilla/activities/seville-small-group-city-highlights-walking-tour) | 2 h | 25 € | 25 € | 25 € |
 | [Tour in bici di gruppo](/en/cities/sevilla/activities/seville-bike-tour-group) (in inglese) | 3 h | 35 € | 35 € | 35 € |
+
+\* Queste attività si svolgono solo in spagnolo e inglese.
 
 Prezzi «da» delle nostre schede al 1° novembre 2026; per i tuk tuk usiamo le fasce per numero di persone pubblicate nella scheda. Tuk tuk e carrozza portano al massimo 4 passeggeri per veicolo.
 

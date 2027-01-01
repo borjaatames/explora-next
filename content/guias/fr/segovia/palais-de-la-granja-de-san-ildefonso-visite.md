@@ -55,7 +55,7 @@ faq:
 
 | Si vous cherchez… | Option | À partir de |
 | --- | --- | --- |
-| À combiner avec la ville de Ségovie | [Segovia monumental: tour with an official guide](/en/cities/segovia/activities/segovia-monumental-tour-official-guide), 4,9★ (33) | 9.25 € |
+| À combiner avec la ville de Ségovie | [Ségovie monumentale : visite avec guide officiel](/en/cities/segovia/activities/segovia-monumental-tour-official-guide) (uniquement en espagnol et anglais), 4,9★ (33) | 9.25 € |
 
 ## Le palais
 

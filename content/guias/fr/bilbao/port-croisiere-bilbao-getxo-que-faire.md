@@ -114,12 +114,14 @@ Saint-Sébastien est à un peu plus d'une heure de route de Bilbao. Pour y passe
 | Excursion | Durée | Prix à partir de |
 | --- | --- | --- |
 | [Bilbao : visite guidée privée du musée Guggenheim avec billet](/fr/cities/bilbao/activities/guggenheim-bilbao-visite-privee-avec-billet) | 1 h 30 min | 230 € par groupe |
-| [Visite privée à pied du centre et du Casco Viejo](/en/cities/bilbao/activities/bilbao-private-walking-tour-old-town-ribera), 4,6★ (133) | 2 h | 36 € |
+| [Visite privée à pied du centre et du Casco Viejo \*](/en/cities/bilbao/activities/bilbao-private-walking-tour-old-town-ribera), 4,6★ (133) | 2 h | 36 € |
 | [Guggenheim Bilbao : l'art expliqué par des artistes](/fr/cities/bilbao/activities/guggenheim-bilbao-art-explique-par-des-artistes), 4,9★ (129) | 1 h 30 min | 90 € |
-| [Guggenheim : visite guidée en espagnol avec billet](/en/cities/bilbao/activities/guggenheim-bilbao-guided-tour-spanish) (uniquement en espagnol), 4,9★ (182) | 2 h | 49 € |
-| [Getxo : balade à vélo sur la côte avec pintxo](/en/cities/bilbao/activities/getxo-coastal-bike-tour-pintxos), 4,8★ (46) | 2 h 30 | 60 € |
-| [Tournée de pintxos et boissons dans le Casco Viejo](/en/cities/bilbao/activities/bilbao-pintxos-drinks-food-tour-old-town), 4,7★ (62) | 3 h 30 | 89 € |
-| [Gaztelugatxe, Mundaka et Gernika en privé](/en/cities/bilbao/activities/gaztelugatxe-mundaka-gernika-private-day-trip-from-bilbao) | 7 h | 920 € par groupe (1-2 personnes) |
+| [Guggenheim Bilbao : visite VIP en petit groupe avec billet](/en/cities/bilbao/activities/guggenheim-bilbao-vip-small-group-tour), 4,5★ (763) | 2 h à 2 h 30 | 95 € |
+| [Getxo : balade à vélo sur la côte avec pintxo](/en/cities/bilbao/activities/getxo-coastal-bike-tour-pintxos) (uniquement en anglais), 4,8★ (46) | 2 h 30 | 60 € |
+| [Visite privée des pintxos dans la vieille ville avec un guide local](/en/cities/bilbao/activities/bilbao-private-pintxos-tour-old-town) | 3 heures | 95 € |
+| [Gaztelugatxe, Mundaka et Gernika en privé](/en/cities/bilbao/activities/gaztelugatxe-mundaka-gernika-private-day-trip-from-bilbao) (uniquement en espagnol et anglais) | 7 h | 920 € par groupe (1-2 personnes) |
+
+\* Ces activités sont proposées uniquement en espagnol, anglais et allemand.
 
 L'excursion privée à Gaztelugatxe vient vous chercher à votre hôtel de Bilbao : si vous arrivez en croisière, demandez à la réservation s'ils peuvent vous prendre au terminal de Getxo. Elle ne convient qu'aux escales de 9 heures ou plus.
 

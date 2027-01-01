@@ -36,7 +36,7 @@ imagen_alt: "Paella valenciana na sua paelleira"
 
 | Atividade | Avaliação | Desde |
 | --- | --- | --- |
-| [Prova de cerveja artesanal e tapas em Ruzafa](/en/cities/valencia/activities/craft-beer-tapas-tasting-ruzafa) | 4,8★ (128) | 28,5 € |
+| [Prova de cerveja artesanal e tapas em Ruzafa](/en/cities/valencia/activities/craft-beer-tapas-tasting-ruzafa) (só em espanhol e inglês) | 4,8★ (128) | 28,5 € |
 
 A regra número um: **a paella valenciana não é a paella de marisco**. A original é de horta e capoeira, e come-se ao almoço. Quem percebe isto já ganhou meio jogo.
 

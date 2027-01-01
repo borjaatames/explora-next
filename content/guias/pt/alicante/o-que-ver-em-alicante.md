@@ -45,10 +45,10 @@ actividades:
 
 | Atividade | Avaliação | Desde |
 | --- | --- | --- |
-| [Visita guiada a pé pelos imprescindíveis](/en/cities/alicante/activities/alicante-highlights-walking-tour) | 4,7★ (111) | 27 € |
+| [Visita guiada a pé pelos imprescindíveis](/en/cities/alicante/activities/alicante-highlights-walking-tour) (só em espanhol, inglês, francês e italiano) | 4,7★ (111) | 27 € |
 | [Tour premium de tuk tuk pelo centro, castelos e praias](/pt/cities/alicante/activities/tour-tuk-tuk-alicante-castelos-praias) | 4,7★ (234) | 50 € |
 | [Passeio de barco e parasailing com bebida](/en/cities/alicante/activities/alicante-parasailing-boat-trip) | 4,5★ (471) | 65 € |
-| [Aula de culinária de paelha com visita ao mercado, tapas e vinho](/en/cities/alicante/activities/alicante-paella-cooking-class-market) | 4,9★ (514) | 49 € |
+| [Aula de culinária de paelha com visita ao mercado, tapas e vinho](/en/cities/alicante/activities/alicante-paella-cooking-class-market) (só em espanhol e inglês) | 4,9★ (514) | 49 € |
 | [Espetáculo de flamenco no El Mentidero com opção de tapas](/en/cities/alicante/activities/alicante-flamenco-show-el-mentidero) | 4,8★ (1744) | 15 € |
 | [Barco de ida e volta à ilha de Tabarca](/en/cities/alicante/activities/alicante-tabarca-island-return-boat) | 4,3★ (5628) | 25 € |
 

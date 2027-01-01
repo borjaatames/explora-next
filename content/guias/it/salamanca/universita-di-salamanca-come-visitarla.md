@@ -37,8 +37,8 @@ L'Università di Salamanca è **la più antica di Spagna** (1218) e una delle qu
 
 | Attività | Valutazione | Da |
 | --- | --- | --- |
-| [Visita guidata all'Università con ingresso](/en/cities/salamanca/activities/university-of-salamanca-guided-tour) | 4,9★ (44) | 12 € |
-| [Tour a piedi con guida locale nel centro storico](/en/cities/salamanca/activities/salamanca-walking-tour-local-guide) | 4,8★ (364) | 17 € |
+| [Visita guidata all'Università con ingresso](/en/cities/salamanca/activities/university-of-salamanca-guided-tour) (solo in spagnolo) | 4,9★ (44) | 12 € |
+| [Tour a piedi con guida locale nel centro storico](/en/cities/salamanca/activities/salamanca-walking-tour-local-guide) (solo in spagnolo) | 4,8★ (364) | 17 € |
 
 [actividad: universidad-salamanca-visita-guiada]
 

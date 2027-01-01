@@ -54,15 +54,17 @@ Organiser quelque chose pour un groupe d'amis, une grande famille ou une équipe
 
 | Activité | Durée | Prix | Pour quel groupe |
 | --- | --- | --- | --- |
-| [Gran Vía, visite privée à pied](/en/cities/madrid/activities/madrid-gran-via-private-walking-tour) | 2 h | 300 € pour 6 | Accueil d'un groupe ou d'une équipe ; accessible |
+| [Gran Vía, visite privée à pied \*](/en/cities/madrid/activities/madrid-gran-via-private-walking-tour) | 2 h | 300 € pour 6 | Accueil d'un groupe ou d'une équipe ; accessible |
 | [Tuk-tuk privé dans le centre historique](/fr/cities/madrid/activities/madrid-tuk-tuk-prive-centre-historique-gran-via) | 1 h 15 min | 79 € par tuk-tuk (jusqu'à 4) | Groupes de 6 à 10 dans plusieurs véhicules |
-| [L'Escurial et Cuelgamuros, en privé](/en/cities/madrid/activities/el-escorial-royal-monastery-private-day-tour) | 5 h 30 min | 1 920 € pour 6 | Excursion à la journée avec prise en charge et billets |
-| [Tavernes centenaires, balade privée](/en/cities/madrid/activities/madrid-oldest-taverns-private-tour) | 2 h 10 min | 127 € par personne | Afterwork ou dîner d'équipe |
-| [Madrid juif, visite privée](/en/cities/madrid/activities/madrid-jewish-history-private-walking-tour) | 2 h | 450 € pour 6 | Groupes passionnés d'histoire |
+| [L'Escurial et Cuelgamuros, en privé \*](/en/cities/madrid/activities/el-escorial-royal-monastery-private-day-tour) | 5 h 30 min | 1 920 € pour 6 | Excursion à la journée avec prise en charge et billets |
+| [Tavernes centenaires, balade privée](/en/cities/madrid/activities/madrid-oldest-taverns-private-tour) (uniquement en espagnol, anglais et italien) | 2 h 10 min | 127 € par personne | Afterwork ou dîner d'équipe |
+| [Madrid juif, visite privée \*](/en/cities/madrid/activities/madrid-jewish-history-private-walking-tour) | 2 h | 450 € pour 6 | Groupes passionnés d'histoire |
 | [Madrid impériale : Palais royal et Madrid des Habsbourg en privé](/fr/cities/madrid/activities/madrid-imperial-palais-royal-habsbourg-visite-privee) | 3 h | 360 € par groupe | Visite privée avec guide officiel francophone |
 | [Palais royal, visite privée](/en/cities/madrid/activities/royal-palace-madrid-private-tour) (uniquement en espagnol, anglais et italien) | 2 h 30 min | 140,63 € par personne | Visite culturelle à l'heure de votre choix |
-| [Atelier paella et sangria](/en/cities/madrid/activities/madrid-paella-sangria-workshop-city-center) | 3 h | 59 € par personne | Team building informel (groupe partagé) |
-| [Bodega familiale avec sommelier](/en/cities/madrid/activities/madrid-family-winery-half-day-sommelier-tasting) | 4 h 30 min | 110 € par personne | Groupes jusqu'à 8 |
+| [Atelier paella et sangria \*](/en/cities/madrid/activities/madrid-paella-sangria-workshop-city-center) | 3 h | 59 € par personne | Team building informel (groupe partagé) |
+| [Bodega familiale avec sommelier \*](/en/cities/madrid/activities/madrid-family-winery-half-day-sommelier-tasting) | 4 h 30 min | 110 € par personne | Groupes jusqu'à 8 |
+
+\* Ces activités sont proposées uniquement en espagnol et anglais.
 
 Prix « à partir de » de chaque fiche au 1er novembre 2026 ; ils peuvent varier selon la date.
 

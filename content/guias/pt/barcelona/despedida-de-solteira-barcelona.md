@@ -1,6 +1,6 @@
 ---
 titulo: "Despedida de solteira ou de solteiro em Barcelona: planos, preços e regras (2026)"
-descripcion: "Despedida em Barcelona: prova de cerveja privada num terraço por 55 €, sip & paint por 19 €, boat party por 53,10 € e sessão fotográfica desde 35 €. Regras de 2026."
+descripcion: "Despedida em Barcelona: prova de cerveja privada num terraço por 55 €, sip & paint por 19,60 €, boat party por 53,10 € e sessão fotográfica desde 35 €. Regras de 2026."
 metaTitle: "Despedida de solteira ou de solteiro em Barcelona: planos e regras"
 categoria: "barcelona"
 slug: "despedida-de-solteira-barcelona"
@@ -26,12 +26,12 @@ slugs:
   it: addio-al-nubilato-barcellona
   pt: despedida-de-solteira-barcelona
 reservasArriba: true
-respuestaCorta: 'Para uma despedida em Barcelona, o que funciona melhor é a **prova de cerveja só para o vosso grupo num terraço** do Passeig de Gràcia (55 € por pessoa, 2 horas), o **sip & paint com sangria à vontade** (19 € por pessoa, 2h30) e, fora do inverno, a **boat party num catamarã com DJ** (53,10 € por pessoa, com 4 bebidas e entrada numa discoteca). Atenção às regras: desde 29 de outubro de 2025 as rotas organizadas de bares para beber estão proibidas em toda a cidade e, desde fevereiro de 2026, são multados os adereços de conteúdo sexual na rua.'
+respuestaCorta: 'Para uma despedida em Barcelona, o que funciona melhor é a **prova de cerveja só para o vosso grupo num terraço** do Passeig de Gràcia (55 € por pessoa, 2 horas), o **sip & paint com sangria à vontade** (19,60 € por pessoa, 2 horas) e, fora do inverno, a **boat party num catamarã com DJ** (53,10 € por pessoa, com 4 bebidas e entrada numa discoteca). Atenção às regras: desde 29 de outubro de 2025 as rotas organizadas de bares para beber estão proibidas em toda a cidade e, desde fevereiro de 2026, são multados os adereços de conteúdo sexual na rua.'
 faq:
   - pregunta: "É proibido fazer uma despedida em Barcelona?"
     respuesta: "Não. O que está proibido desde 29 de outubro de 2025 é organizar, vender ou participar em rotas por vários bares cujo objetivo principal é beber (pub crawls), em toda a cidade e a qualquer hora. Além disso, a portaria de convivência em vigor desde 15 de fevereiro de 2026 proíbe andar na rua com roupa ou objetos que representem genitais. Uma prova, um barco ou uma aula num único sítio não entram nessa proibição."
   - pregunta: "Quanto custa uma despedida em Barcelona?"
-    respuesta: "Com as nossas fichas, uma tarde completa fica por cerca de 74 € por pessoa: prova de cerveja privada num terraço (55 €) e sip & paint com sangria (19 €). Se em vez do sip & paint fizerem a boat party, são 108,10 € por pessoa no total. A sessão fotográfica paga-se por sessão, desde 35 €."
+    respuesta: "Com as nossas fichas, uma tarde completa fica por cerca de 75 € por pessoa: prova de cerveja privada num terraço (55 €) e sip & paint com sangria (19,60 €). Se em vez do sip & paint fizerem a boat party, são 108,10 € por pessoa no total. A sessão fotográfica paga-se por sessão, desde 35 €."
   - pregunta: "Há boat party no inverno?"
     respuesta: "Não. O catamarã com DJ não sai no inverno: a 1 de novembro de 2026, as primeiras datas disponíveis são em março. Entre novembro e fevereiro, a alternativa é um terraço: a prova de cerveja privada, a de vinhos ou a aula de salsa."
   - pregunta: "Onde há karaoke para uma despedida em Barcelona?"
@@ -54,14 +54,16 @@ Barcelona continua a ser um destino de despedidas, mas as regras mudaram: a Câm
 
 | Atividade | Duração | Preço | Para que grupo |
 | --- | --- | --- | --- |
-| [Prova de cerveja para grupos privados num terraço](/en/cities/barcelona/activities/barcelona-private-group-rooftop-beer-tasting) | 2 h | 55 € por pessoa | Só o vosso grupo; despedidas, aniversários e empresas |
-| [Sip & paint com sangria](/en/cities/barcelona/activities/barcelona-sip-and-paint-with-sangria) | 2h30 | 19 € por pessoa | Grupos que querem rir sem sair à noite |
+| [Prova de cerveja para grupos privados num terraço](/en/cities/barcelona/activities/barcelona-private-group-rooftop-beer-tasting) (só em inglês) | 2 h | 55 € por pessoa | Só o vosso grupo; despedidas, aniversários e empresas |
+| [Oficina de pintura Sip & Paint com sangria ilimitada](/en/cities/barcelona/activities/barcelona-sip-and-paint-unlimited-sangria) | 2 horas | 19,60 € por pessoa | Grupos que querem rir sem sair à noite |
 | [Boat party num catamarã com DJ](/en/cities/barcelona/activities/barcelona-boat-party-catamaran-dj) | 2 h | 53,10 € por pessoa | Grupos com vontade de festa; não sai no inverno |
-| [Aula de salsa com sangria num terraço](/en/cities/barcelona/activities/barcelona-salsa-class-and-sangria-rooftop) | 2 h | 48,60 € por pessoa | Grupos que querem dançar; sem experiência |
-| [Prova de cerveja artesanal com música e karaoke](/en/cities/barcelona/activities/barcelona-craft-beer-tasting-live-music) | 2h30 | 17 € por pessoa | Plano noturno barato com karaoke opcional |
-| [Sessão fotográfica rápida](/en/cities/barcelona/activities/quick-photo-shoot-barcelona) | 20 min | 35 € por sessão | Uma recordação do grupo junto à Sagrada Família |
+| [Aula de salsa com sangria num terraço \*](/en/cities/barcelona/activities/barcelona-salsa-class-and-sangria-rooftop) | 2 h | 48,60 € por pessoa | Grupos que querem dançar; sem experiência |
+| [Prova de cerveja artesanal com música e karaoke \*](/en/cities/barcelona/activities/barcelona-craft-beer-tasting-live-music) | 2h30 | 17 € por pessoa | Plano noturno barato com karaoke opcional |
+| [Sessão fotográfica rápida \*](/en/cities/barcelona/activities/quick-photo-shoot-barcelona) | 20 min | 35 € por sessão | Uma recordação do grupo junto à Sagrada Família |
 | [Tour de tapas em Barcelona com paella, sangria e história](/pt/cities/barcelona/activities/barcelona-tour-tapas-paella-sangria-centro-historico) | 3 h | 31 € para 2, 594 € para 6 | Paella tradicional, sangria e tapas espanholas acabadas de fazer |
 | [Flamenco no City Hall](/en/cities/barcelona/activities/flamenco-show-at-the-theater-city-hall-top-pick) | 1 h | Desde 25 € por pessoa | Espetáculo antes ou depois do jantar |
+
+\* Estas atividades fazem-se só em espanhol e inglês.
 
 Preços «desde» de cada ficha a 1 de novembro de 2026; podem variar consoante a data e a opção.
 

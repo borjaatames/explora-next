@@ -51,7 +51,7 @@ A Malaga i pasos si chiamano tronos, pesano diverse tonnellate e sono portati a 
 | --- | --- | --- |
 | [Alcazaba e Teatro Romano: visita guidata](/en/cities/malaga/activities/alcazaba-roman-theatre-malaga-guided-tour), 4,70★ (7.412) | 1 h 30 min | 13 € |
 | [Tuk-tuk privato fino a Gibralfaro](/en/cities/malaga/activities/malaga-private-tuk-tuk-tour-gibralfaro) | 1 h | 89 € a gruppo |
-| [Caminito del Rey con guida da Malaga](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga), 4,90★ (19.596) | 7 h | 54 € |
+| [Caminito del Rey con guida da Malaga](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga) (solo in spagnolo e inglese), 4,90★ (19.596) | 7 h | 54 € |
 
 **Attenzione ai pomeriggi:** il centro viene chiuso dal primo pomeriggio. Lascia visite ed escursioni per la mattina e rientra in tempo per le processioni.
 

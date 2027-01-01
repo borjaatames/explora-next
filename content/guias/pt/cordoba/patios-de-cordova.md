@@ -37,7 +37,7 @@ imagen_alt: "Ruela com vasos azuis na judiaria de Córdova"
 
 | Atividade | Avaliação | Desde |
 | --- | --- | --- |
-| [Os autênticos pátios cordoveses, tour de 2 horas com bilhetes](/en/cities/cordoba/activities/cordoba-patios-tour-with-tickets) | 4,3★ (1.106) | 20 € |
+| [Os autênticos pátios cordoveses, tour de 2 horas com bilhetes](/en/cities/cordoba/activities/cordoba-patios-tour-with-tickets) (só em espanhol e inglês) | 4,3★ (1.106) | 20 € |
 
 O essencial: se vier em maio, vai viver a Córdova mais bonita do ano (mas mais cheia); se vier noutra época, não fica sem pátios.
 

@@ -37,7 +37,7 @@ imagen_alt: "Vicolo con vasi azzurri nella Judería di Cordova"
 
 | Attività | Valutazione | Da |
 | --- | --- | --- |
-| [Gli autentici patios cordovesi, tour di 2 ore con biglietti](/en/cities/cordoba/activities/cordoba-patios-tour-with-tickets) | 4,3★ (1.106) | 20 € |
+| [Gli autentici patios cordovesi, tour di 2 ore con biglietti](/en/cities/cordoba/activities/cordoba-patios-tour-with-tickets) (solo in spagnolo e inglese) | 4,3★ (1.106) | 20 € |
 
 La chiave: se vieni a maggio, vivrai la Cordova più bella dell'anno (ma più affollata); se vieni in un altro periodo, non resti senza patios.
 

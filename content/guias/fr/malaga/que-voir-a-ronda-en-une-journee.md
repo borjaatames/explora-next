@@ -55,7 +55,7 @@ faq:
 - **Depuis Malaga :** 1 h 30 à 1 h 45 en voiture (environ 100 km) ; environ 2 heures en bus. En train, il faut changer à Antequera-Santa Ana, et ce n'est pas rentable.
 - **Depuis Séville :** environ 2 heures en voiture ; il y a aussi un bus direct.
 - **En voiture :** garez-vous dans l'un des parkings du Mercadillo (la partie moderne) et oubliez-la. La vieille ville n'est pas faite pour les voitures.
-- **Sans voiture et sans envie de gérer les horaires :** l'[excursion en groupe à Ronda et Setenil](/en/cities/malaga/activities/ronda-setenil-day-trip-from-malaga), dès 34 €, ou l'[excursion privée depuis Malaga](/en/cities/malaga/activities/ronda-private-day-trip-from-malaga).
+- **Sans voiture et sans envie de gérer les horaires :** l'[excursion en groupe à Ronda et Setenil](/en/cities/malaga/activities/ronda-setenil-day-trip-from-malaga) (uniquement en espagnol et anglais), dès 34 €, ou l'[excursion privée depuis Malaga](/en/cities/malaga/activities/ronda-private-day-trip-from-malaga) (uniquement en espagnol et anglais).
 
 ## L'itinéraire heure par heure
 
@@ -75,7 +75,7 @@ faq:
 
 **Le Puente Nuevo.** Il relie le Mercadillo à la Ciudad au-dessus du Tajo, et d'en haut il impressionne moins qu'on ne l'imagine : on le traverse en une minute et le parapet cache la vue. Le meilleur est sur les côtés. Le **belvédère d'Aldehuela**, à côté du pont et face au couvent de Santo Domingo, donne la chute vers la rivière ; les **balcons de l'Alameda del Tajo** donnent la sierra. Dans le pont, un petit centre d'interprétation : un bonus, pas une raison d'y aller.
 
-**Les arènes de la Real Maestranza (1 h).** De la fin du XVIIIe siècle, parmi les plus anciennes d'Espagne, avec une piste ceinte de pierre et une double arcade. Même si la tauromachie ne vous intéresse pas, le bâtiment mérite la visite. **10 €, ou 12 € avec audioguide** (site de la [Real Maestranza](https://www.rmcr.org)) ; ouvert tous les jours à partir de 10 h. Si vous voulez qu'on vous raconte l'histoire de la tauromachie à Ronda, la [visite privée à pied des arènes et du Puente Nuevo](/en/cities/malaga/activities/ronda-private-walking-tour-puente-nuevo) dure 2 heures et coûte 200 € pour 1 ou 2 personnes.
+**Les arènes de la Real Maestranza (1 h).** De la fin du XVIIIe siècle, parmi les plus anciennes d'Espagne, avec une piste ceinte de pierre et une double arcade. Même si la tauromachie ne vous intéresse pas, le bâtiment mérite la visite. **10 €, ou 12 € avec audioguide** (site de la [Real Maestranza](https://www.rmcr.org)) ; ouvert tous les jours à partir de 10 h. Si vous voulez qu'on vous raconte l'histoire de la tauromachie à Ronda, la [visite privée à pied des arènes et du Puente Nuevo](/en/cities/malaga/activities/ronda-private-walking-tour-puente-nuevo) (uniquement en espagnol et anglais) dure 2 heures et coûte 200 € pour 1 ou 2 personnes.
 
 **La Ciudad, la vieille ville (1 h).** Une fois le pont franchi, le bruit baisse de moitié. Le **palais de Mondragón** (musée municipal, avec des patios mudéjars) et l'église **Santa María la Mayor** (4 €), élevée sur l'ancienne mosquée, sont les deux visites. Le reste, c'est la promenade : la place Duquesa de Parcent et les rues qui descendent vers les ponts.
 

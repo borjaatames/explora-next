@@ -54,15 +54,17 @@ Sevilha recebe muitas despedidas e a Câmara Municipal sabe-o: desde 2024 multa 
 
 | Atividade | Duração | Preço | Para que grupo |
 | --- | --- | --- | --- |
-| [Flamenco e tapas em Triana, privado](/en/cities/sevilla/activities/flamenco-tapas-triana-private-tour-seville) | 4 h | 310 € para 2, 540 € para 4, 720 € para 6 | O plano completo de fim de tarde e noite |
-| [Tuk-tuk elétrico privado (1 h)](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville) | 1 h | 89 € para 2, 99 € até 4 | Início da tarde com fotografias |
-| [Tuk-tuk elétrico privado (2 h)](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville-2-hours) | 2 h | 155 € para 2, 165 € até 4 | Quem quer ver mais cidade |
+| [Flamenco e tapas em Triana, privado \*](/en/cities/sevilla/activities/flamenco-tapas-triana-private-tour-seville) | 4 h | 310 € para 2, 540 € para 4, 720 € para 6 | O plano completo de fim de tarde e noite |
+| [Tuk-tuk elétrico privado (1 h) \*](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville) | 1 h | 89 € para 2, 99 € até 4 | Início da tarde com fotografias |
+| [Tuk-tuk elétrico privado (2 h) \*](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville-2-hours) | 2 h | 155 € para 2, 165 € até 4 | Quem quer ver mais cidade |
 | [Tapas em Triana, privado](/en/cities/sevilla/activities/triana-tapas-private-tour-traditional-taverns) | 3 h | 211 € por pessoa (2 a 6) | Almoço ou jantar de tapas sem desconhecidos |
 | [Caiaque pelo Guadalquivir](/pt/cities/sevilla/activities/caiaque-guadalquivir-sevilha-aluguer) | 2 h | 17 € por pessoa | Grupos ativos que sabem nadar |
 | [Cruzeiro pelo Guadalquivir com bebida](/pt/cities/sevilla/activities/sevilha-passeio-barco-guadalquivir-guiado) | 1-1,5 h | 25 € por pessoa | Plano tranquilo e barato |
 | [Flamenco no Teatro Flamenco Triana](/pt/cities/sevilla/activities/teatro-flamenco-triana-espetaculo-ao-vivo) | 1 h | 25 € por pessoa | Espetáculo em Triana |
 | [Flamenco na Casa de la Memoria](/pt/cities/sevilla/activities/casa-de-la-memoria-espetaculo-flamenco-intimo-sevilha) | 1 h | 24 € por pessoa | Espetáculo intimista no centro |
 | [Ateliê de vestidos de flamenca, visita privada](/en/cities/sevilla/activities/seville-haute-couture-flamenco-dress-atelier-private-visit) | 2 h | 214 € por pessoa (2 a 6) | Despedida de solteira tranquila |
+
+\* Estas atividades fazem-se só em espanhol e inglês.
 
 Preços de cada ficha a 1 de novembro de 2026; podem variar consoante a data.
 

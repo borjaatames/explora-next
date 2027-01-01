@@ -108,11 +108,11 @@ São cerca de 70 km pela **A-42**, sem portagem, à volta de uma hora se não ho
 
 ## Excursão organizada
 
-Se não quer andar a ver horários, uma excursão resolve transporte, guia e bilhetes. A [excursão de dia inteiro a Toledo com entrada na Catedral](/en/cities/madrid/activities/toledo-full-day-from-madrid) (desde 79 €, 8 horas) é a mais direta. Se quiser juntar algo mais, há [Toledo e os moinhos do Quixote](/en/cities/madrid/activities/toledo-and-don-quixote-windmills-from-madrid) (desde 125 €) ou [Segóvia e Toledo num dia](/en/cities/madrid/activities/toledo-and-segovia-with-alcazar-from-madrid) (desde 41 €, 12 horas, com muito autocarro). Em casal e com carro não compensa; sem carro e com pouco tempo, sim.
+Se não quer andar a ver horários, uma excursão resolve transporte, guia e bilhetes. A [excursão de dia inteiro a Toledo com entrada na Catedral](/en/cities/madrid/activities/toledo-full-day-from-madrid) (desde 79 €, 8 horas) é a mais direta. Se quiser juntar algo mais, há [Toledo e os moinhos do Quixote](/en/cities/madrid/activities/toledo-and-don-quixote-windmills-from-madrid) (só em espanhol, inglês, alemão, francês e italiano) (desde 125 €) ou [Segóvia e Toledo num dia](/en/cities/madrid/activities/toledo-and-segovia-with-alcazar-from-madrid) (só em espanhol e inglês) (desde 41 €, 12 horas, com muito autocarro). Em casal e com carro não compensa; sem carro e com pouco tempo, sim.
 
 [actividad: excursion-toledo-dia-completo]
 
-Se for por conta própria de comboio, a [pulseira turística de 7 monumentos](/en/cities/madrid/activities/toledo-tourist-bracelet-7-monuments) (14 €) e a [visita guiada à Catedral](/en/cities/madrid/activities/toledo-cathedral-guided-tour) (desde 25 €) organizam-lhe o dia sem depender de um grupo.
+Se for por conta própria de comboio, a [pulseira turística de 7 monumentos](/en/cities/madrid/activities/toledo-tourist-bracelet-7-monuments) (14 €) e a [visita guiada à Catedral](/en/cities/madrid/activities/toledo-cathedral-guided-tour) (só em espanhol e inglês) (desde 25 €) organizam-lhe o dia sem depender de um grupo.
 
 [actividad: toledo-pulsera-turistica-7-monumentos]
 

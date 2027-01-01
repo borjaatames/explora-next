@@ -37,7 +37,7 @@ imagen_alt: "Ruelle ornée de pots de fleurs bleus dans le quartier juif de Cord
 
 | Activité | Note | À partir de |
 | --- | --- | --- |
-| [Les authentiques patios de Cordoue, visite de 2 heures avec entrées](/en/cities/cordoba/activities/cordoba-patios-tour-with-tickets) | 4,3★ (1 106) | 20 € |
+| [Les authentiques patios de Cordoue, visite de 2 heures avec entrées](/en/cities/cordoba/activities/cordoba-patios-tour-with-tickets) (uniquement en espagnol et anglais) | 4,3★ (1 106) | 20 € |
 
 L'essentiel : si vous venez en mai, vous vivrez la Cordoue la plus belle de l'année (mais aussi la plus fréquentée) ; si vous venez à une autre période, vous ne serez pas privé de patios pour autant.
 

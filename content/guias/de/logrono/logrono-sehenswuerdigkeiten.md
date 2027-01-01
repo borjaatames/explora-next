@@ -57,10 +57,12 @@ faq:
 
 | Wenn du … suchst | Option | Ab |
 | --- | --- | --- |
-| Pinchos mit jemandem von hier | [Logroño: pintxos and tapas tour with drinks](/en/cities/logrono/activities/logrono-pintxos-tapas-tour-drinks) | 125 € |
-| Ein Weingut in der Stadt | [Logroño: Viña Ijalba winery tour with 3-wine tasting](/en/cities/logrono/activities/logrono-vina-ijalba-winery-tour-3-wine-tasting), 4,7★ (59) | 25 € |
-| Ein Weinkeller aus dem 16. Jahrhundert | [Logroño: secret 16th-century winery with lunch and transfer](/en/cities/logrono/activities/logrono-secret-16th-century-winery-lunch) | 325.19 € |
-| Drei Weingüter an einem Tag | [Rioja: Day Tour of Three Wineries with Tastings](/en/cities/logrono/activities/rioja-day-tour-three-wineries-tastings) | 350 € |
+| Pinchos mit jemandem von hier | [Logroño: Pintxos- und Tapastour mit Getränken](/en/cities/logrono/activities/logrono-pintxos-tapas-tour-drinks) (nur auf Spanisch, Englisch und Französisch) | 125 € |
+| Ein Weingut in der Stadt | [Logroño: Weingut Viña Ijalba mit Verkostung von 3 Weinen \*](/en/cities/logrono/activities/logrono-vina-ijalba-winery-tour-3-wine-tasting), 4,7★ (59) | 25 € |
+| Ein Weinkeller aus dem 16. Jahrhundert | [Logroño: verborgener Weinkeller aus dem 16. Jahrhundert mit Mittagessen und Transfer](/en/cities/logrono/activities/logrono-secret-16th-century-winery-lunch) (nur auf Spanisch, Englisch und Italienisch) | 325.19 € |
+| Drei Weingüter an einem Tag | [La Rioja: Tagestour zu drei Weingütern mit Verkostungen \*](/en/cities/logrono/activities/rioja-day-tour-three-wineries-tastings) | 350 € |
+
+\* Diese Aktivitäten gibt es nur auf Spanisch und Englisch.
 
 ## Rundgang zu Fuß
 

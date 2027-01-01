@@ -49,8 +49,8 @@ actividades:
 
 | Activité | Durée | Prix à partir de |
 | --- | --- | --- |
-| [Barcelone en famille : visite privée avec jeux et churros](/en/cities/barcelona/activities/barcelona-private-family-tour-churros-games), 4,40★ (90) | 3 h | 76 € par personne |
-| [Sagrada Família avec guide officiel](/en/cities/barcelona/activities/sagrada-familia-official-guide-tour) | 1 h 30 min | 95 € |
+| [Barcelone en famille : visite privée avec jeux et churros](/en/cities/barcelona/activities/barcelona-private-family-tour-churros-games) (uniquement en espagnol, anglais, allemand, italien et portugais), 4,40★ (90) | 3 h | 76 € par personne |
+| [Sagrada Família : visite guidée coupe-file avec guide officiel](/en/cities/barcelona/activities/sagrada-familia-skip-the-line-tour-official-guide) | Environ 1,5 heure | 54 € |
 | [Flamenco au Palau Dalmases](/en/cities/barcelona/activities/palau-dalmases-flamenco-show-17th-century-palace), 4,60★ (1 429) | 50-55 min | 30 € |
 
 **Attention au 5 janvier :** l'après-midi, la circulation est coupée près du port, sur le Paral·lel et plaça d'Espanya. Gardez les visites pour le matin et vérifiez les horaires de la Sagrada Família ces jours-là.

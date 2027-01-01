@@ -57,7 +57,7 @@ faq:
 | Se cerchi… | Opzione | Da |
 | --- | --- | --- |
 | Con i tuoi tempi, con audioguida e realtà virtuale | [Saragozza: Palazzo dell'Aljafería con biglietto, audioguida e realtà virtuale](/it/cities/zaragoza/activities/saragozza-aljaferia-biglietto-audioguida-realta-virtuale) | 35 € |
-| Vederla in un tour della città | [Zaragoza monumental: tour with an official guide](/en/cities/zaragoza/activities/zaragoza-monumental-tour-official-guide), 4,4★ (51) | 9.25 € |
+| Vederla in un tour della città | [Saragozza monumentale: visita con guida ufficiale](/en/cities/zaragoza/activities/zaragoza-monumental-tour-official-guide) (solo in spagnolo e inglese), 4,4★ (51) | 9.25 € |
 
 ## Prezzi e giorni gratuiti
 

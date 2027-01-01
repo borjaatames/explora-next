@@ -63,12 +63,14 @@ faq:
 | Plano | Atividade | Desde |
 | --- | --- | --- |
 | Dia nublado | [Palma Aquarium](/pt/cities/mallorca/activities/palma-aquarium-bilhete-entrada), 4,5★ (3.744) | 30,5 € |
-| Comboio de Sóller a partir do norte | [Comboio e elétrico de Sóller, meio dia](/en/cities/mallorca/activities/soller-train-tram-half-day-from-the-north), 4,4★ (381) | 60 € |
-| Comboio, elétrico e barco | [Volta à ilha com o comboio de Sóller](/en/cities/mallorca/activities/mallorca-island-tour-soller-train-tram-boat), 4,4★ (4.540) | 103 € |
-| Grutas com concerto de barco | [Cuevas del Drach a partir de Alcúdia](/en/cities/mallorca/activities/drach-caves-from-alcudia), 4,3★ (641) | 57 € |
-| Grutas a partir de Palma | [Cuevas del Drach com concerto e barco](/en/cities/mallorca/activities/drach-caves-concert-boat-from-palma), 4,4★ (1.489) | 57 € |
+| Comboio de Sóller a partir do norte | [Comboio e elétrico de Sóller, meio dia \*](/en/cities/mallorca/activities/soller-train-tram-half-day-from-the-north), 4,4★ (381) | 60 € |
+| Comboio, elétrico e barco | [Volta à ilha com o comboio de Sóller](/en/cities/mallorca/activities/mallorca-island-tour-soller-train-tram-boat) (só em espanhol, inglês, alemão, francês e italiano), 4,4★ (4.540) | 103 € |
+| Grutas com concerto de barco | [Cuevas del Drach a partir de Alcúdia \*](/en/cities/mallorca/activities/drach-caves-from-alcudia), 4,3★ (641) | 57 € |
+| Grutas a partir de Palma | [Cuevas del Drach com concerto e barco](/en/cities/mallorca/activities/drach-caves-concert-boat-from-palma) (só em espanhol, inglês, alemão e francês), 4,4★ (1.489) | 57 € |
 | Golfinhos em liberdade | [Observação de golfinhos a partir de Alcúdia](/pt/cities/mallorca/activities/alcudia-observacao-golfinhos-garantida-coll-baix), 4,8★ (3.435) | 90 € |
-| Aventura nas árvores | [Forestal Park](/en/cities/mallorca/activities/forestal-park-mallorca-adventure), 4,8★ (277) | 26 € |
+| Aventura nas árvores | [Forestal Park](/en/cities/mallorca/activities/forestal-park-mallorca-adventure) (só em espanhol, inglês, alemão, francês e italiano), 4,8★ (277) | 26 € |
+
+\* Estas atividades fazem-se só em espanhol, inglês e alemão.
 
 O Marineland e o Western Water Park fecham no inverno e reabrem na primavera.
 

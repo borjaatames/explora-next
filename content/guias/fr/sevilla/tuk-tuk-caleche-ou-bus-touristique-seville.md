@@ -59,7 +59,7 @@ opciones:
 
 ## Réponse rapide selon qui voyage
 
-- **Couple au budget serré :** [bus touristique](/en/cities/sevilla/activities/seville-hop-on-hop-off-bus-tour-24h) (28 € chacun) ou, mieux encore, à pied : la [visite en petit groupe](/en/cities/sevilla/activities/seville-small-group-city-highlights-walking-tour) coûte 25 €. Le centre de Séville est plat et se parcourt à pied.
+- **Couple au budget serré :** [bus touristique](/en/cities/sevilla/activities/seville-hop-on-hop-off-bus-tour-24h) (28 € chacun) ou, mieux encore, à pied : la [visite guidée à pied](/en/cities/sevilla/activities/seville-must-see-walking-tour) coûte 19 €. Le centre de Séville est plat et se parcourt à pied.
 - **Famille de 4 :** [tuk-tuk d'une heure](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville), 99 € pour les quatre (24,75 € par personne). Sans marcher par la chaleur et avec les explications du chauffeur.
 - **Groupe de 6 :** deux tuk-tuks (188 €, 31,33 € par personne) ou le bus si vous voulez l'utiliser toute la journée.
 - **Première visite :** [tuk-tuk de 2 heures](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville-2-hours), qui ajoute la Torre del Oro, la Cartuja, la Macarena et les remparts au circuit court.
@@ -72,9 +72,9 @@ opciones:
 | [Bus touristique City Sightseeing](/en/cities/sevilla/activities/seville-hop-on-hop-off-bus-tour-24h) | 24 h (circuit de 75 min) | 28 € | 28 € | 28 € |
 | [Tuk-tuk privé](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville) | 1 h | 44,50 € (89 €) | 24,75 € (99 €) | 31,33 € (2 tuk-tuks, 188 €) |
 | [Tuk-tuk privé](/en/cities/sevilla/activities/private-tuk-tuk-tour-seville-2-hours) | 2 h | 77,50 € (155 €) | 41,25 € (165 €) | 53,33 € (320 €) |
-| [Calèche privée avec guide](/en/cities/sevilla/activities/seville-private-horse-carriage-ride-guide) | 1 h 30 | 149 € (298 €) | 74,50 € (298 €) | 99,33 € (2 calèches, 596 €) |
+| [Calèche privée avec guide](/en/cities/sevilla/activities/seville-private-horse-carriage-ride-guide) (uniquement en espagnol et anglais) | 1 h 30 | 149 € (298 €) | 74,50 € (298 €) | 99,33 € (2 calèches, 596 €) |
 | Calèche de station | Variable | Tarif municipal : demandez avant | — | — |
-| [Visite à pied, groupe de 10 max.](/en/cities/sevilla/activities/seville-small-group-city-highlights-walking-tour) | 2 h | 25 € | 25 € | 25 € |
+| [Visite à pied, groupe de 10 max.](/en/cities/sevilla/activities/seville-small-group-city-highlights-walking-tour) (uniquement en espagnol et anglais) | 2 h | 25 € | 25 € | 25 € |
 | [Tour à vélo en groupe](/en/cities/sevilla/activities/seville-bike-tour-group) (en anglais) | 3 h | 35 € | 35 € | 35 € |
 
 Prix « à partir de » de nos fiches au 1er novembre 2026 ; pour les tuk-tuks, nous utilisons les tranches par nombre de personnes publiées sur la fiche. Tuk-tuk et calèche accueillent au maximum 4 passagers par véhicule.

@@ -54,8 +54,8 @@ Na tarde de 5 de janeiro Madrid fecha a Castellana e milhares de famílias enche
 | Plano | Duração | Preço desde |
 | --- | --- | --- |
 | [Tuk-tuk privado pelas luzes de Natal](/en/cities/madrid/activities/madrid-christmas-lights-tuk-tuk-tour) | 1 h 30 min | 99 € por tuk-tuk |
-| [Palácio Real: visita guiada sem filas](/en/cities/madrid/activities/royal-palace-skip-line-guided-tour-golden), 4,8★ (4.060) | 2 h | 36 € |
-| [Segóvia e Toledo num dia a partir de Madrid](/en/cities/madrid/activities/toledo-and-segovia-with-alcazar-from-madrid), 4,7★ (10.421) | 12 h | 41 € |
+| [Palácio Real: visita guiada sem filas](/en/cities/madrid/activities/royal-palace-skip-line-guided-tour-golden) (só em espanhol e inglês), 4,8★ (4.060) | 2 h | 36 € |
+| [Segóvia e Toledo num dia a partir de Madrid](/en/cities/madrid/activities/toledo-and-segovia-with-alcazar-from-madrid) (só em espanhol e inglês), 4,7★ (10.421) | 12 h | 41 € |
 | [Big Bus panorâmico noturno](/en/cities/madrid/activities/madrid-big-bus-panoramic-night-tour), 4,2★ (977) | 70 min | 23,40 € |
 
 **Atenção ao dia 5 de janeiro:** o Big Bus noturno sai às 20:30 e na tarde da cavalgada o centro está cortado; reserva-o para outra noite. As luzes de Natal continuam acesas até 6 de janeiro.

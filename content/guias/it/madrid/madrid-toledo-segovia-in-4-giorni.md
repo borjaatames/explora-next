@@ -124,7 +124,7 @@ Se preferisci avere tutto organizzato, l'escursione di un giorno intero include 
 
 **Pomeriggio:** riscendi con calma verso l'acquedotto passando per il quartiere dei Caballeros o l'antico quartiere ebraico e torna a Madrid senza fretta. Segovia si trova a circa 1.000 metri: porta un cappotto da ottobre ad aprile. Più tappe e tempi di visita in [cosa vedere a Segovia in un giorno](/it/guides/madrid/cosa-vedere-a-segovia-in-un-giorno).
 
-Per non dover pianificare nulla, il tour di Ávila e Segovia con biglietti copre entrambe le città murate e l'Alcázar in un giorno; per qualcosa di diverso, c'è un [volo in mongolfiera su Segovia](/en/cities/madrid/activities/segovia-hot-air-balloon-ride) all'alba con colazione e cava (da 205 €).
+Per non dover pianificare nulla, il tour di Ávila e Segovia con biglietti copre entrambe le città murate e l'Alcázar in un giorno; per qualcosa di diverso, c'è un [volo in mongolfiera su Segovia](/en/cities/madrid/activities/segovia-hot-air-balloon-ride) (solo in spagnolo e inglese) all'alba con colazione e cava (da 205 €).
 
 [actividad: excursion-avila-segovia-con-entradas]
 

@@ -41,9 +41,11 @@ reservasArriba: true
 
 | Aktivität | Bewertung | Ab |
 | --- | --- | --- |
-| [Rundgang durch die Altstadt mit offiziellem Guide](/en/cities/santiago-de-compostela/activities/santiago-old-town-walking-tour) | 4,8★ (356) | 10 € |
-| [Führung durch Kathedrale und Museum ohne Anstehen](/en/cities/santiago-de-compostela/activities/santiago-cathedral-museum-guided-tour) | 4,7★ (2.454) | 25 € |
-| [Finisterre, Muxía und die Costa da Morte](/en/cities/santiago-de-compostela/activities/finisterre-muxia-costa-da-morte-day-trip) | 4,7★ (2.372) | 52 € |
+| [Rundgang durch die Altstadt mit offiziellem Guide \*](/en/cities/santiago-de-compostela/activities/santiago-old-town-walking-tour) | 4,8★ (356) | 10 € |
+| [Führung durch Kathedrale und Museum ohne Anstehen \*](/en/cities/santiago-de-compostela/activities/santiago-cathedral-museum-guided-tour) | 4,7★ (2.454) | 25 € |
+| [Finisterre, Muxía und die Costa da Morte \*](/en/cities/santiago-de-compostela/activities/finisterre-muxia-costa-da-morte-day-trip) | 4,7★ (2.372) | 52 € |
+
+\* Diese Aktivitäten gibt es nur auf Spanisch und Englisch.
 
 Das Wichtigste: Wähle den Startpunkt passend zur Route, lass deinen **Pilgerausweis (Credencial)** stempeln und genieße den Weg als das, was er ist – ein Erlebnis, kein Wettrennen.
 

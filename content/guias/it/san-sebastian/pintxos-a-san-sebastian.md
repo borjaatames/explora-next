@@ -57,10 +57,12 @@ faq:
 
 | Se cerchi… | Opzione | Da |
 | --- | --- | --- |
-| Il giro completo con vini | [San Sebastián: pintxos tour with wine](/en/cities/san-sebastian/activities/san-sebastian-pintxos-and-wine-tour), 4,8★ (848) | 132.05 € |
-| Andare con qualcuno di qui | [San Sebastián: pintxos food tour with a local](/en/cities/san-sebastian/activities/san-sebastian-food-tour-pintxos-with-a-local), 4,9★ (150) | 99 € |
-| Mercato, pintxos e vino | [San Sebastián: premium market tour with pintxos and wine](/en/cities/san-sebastian/activities/san-sebastian-premium-market-pintxos-wine-tour), 5,0★ (134) | 145 € |
-| Provare senza spendere molto | [San Sebastián: walking tour with a pintxo and a drink](/en/cities/san-sebastian/activities/san-sebastian-walking-tour-pintxo-drink), 4,5★ (325) | 14.25 € |
+| Il giro completo con vini | [San Sebastián: tour dei pintxos con vino \*](/en/cities/san-sebastian/activities/san-sebastian-pintxos-and-wine-tour), 4,8★ (848) | 132.05 € |
+| Andare con qualcuno di qui | [San Sebastián: tour dei pintxos con una persona del posto \*](/en/cities/san-sebastian/activities/san-sebastian-food-tour-pintxos-with-a-local), 4,9★ (150) | 99 € |
+| Mercato, pintxos e vino | [San Sebastián: tour premium del mercato con pintxos e vino](/en/cities/san-sebastian/activities/san-sebastian-premium-market-pintxos-wine-tour) (solo in spagnolo, inglese e francese), 5,0★ (134) | 145 € |
+| Provare senza spendere molto | [San Sebastián: tour a piedi con un pintxo e una bevanda \*](/en/cities/san-sebastian/activities/san-sebastian-walking-tour-pintxo-drink), 4,5★ (325) | 14.25 € |
+
+\* Queste attività si svolgono solo in spagnolo e inglese.
 
 ## Come funziona
 

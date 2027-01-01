@@ -47,9 +47,9 @@ opciones:
 
 | Atividade | Avaliação | Desde |
 | --- | --- | --- |
-| [Tour guiado pela Mesquita-Catedral sem filas](/en/cities/cordoba/activities/mosque-cathedral-skip-the-line-guided-tour) | 4,6★ (10.966) | 32 € |
+| [Tour guiado pela Mesquita-Catedral sem filas](/en/cities/cordoba/activities/mosque-cathedral-skip-the-line-guided-tour) (só em espanhol, inglês, alemão, francês e italiano) | 4,6★ (10.966) | 32 € |
 | [Bilhete para a Mesquita-Catedral com audioguia](/pt/cities/cordoba/activities/cordova-mesquita-catedral-bilhete-audioguia) | 4,2★ (3.788) | 22 € |
-| [Tour pela Mesquita e pela Judiaria com bilhetes](/en/cities/cordoba/activities/mosque-jewish-quarter-walking-tour) | 4,5★ (2.200) | 34 € |
+| [Tour pela Mesquita e pela Judiaria com bilhetes](/en/cities/cordoba/activities/mosque-jewish-quarter-walking-tour) (só em espanhol, inglês, francês e italiano) | 4,5★ (2.200) | 34 € |
 
 A regra de ouro: **vá logo de manhã**. É quando há menos gente, melhor luz entre as colunas e, além disso, existe um horário de **entrada gratuita** que quase ninguém aproveita.
 

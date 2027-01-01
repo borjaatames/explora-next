@@ -56,12 +56,14 @@ Madrid non ha la fama romantica di Parigi o Venezia, ma per le coppie funziona b
 | --- | --- | --- | --- |
 | [Flamenco a Las Carboneras](/en/cities/madrid/activities/flamenco-tablao-las-carboneras) | 1 h | 90 €, una consumazione a testa | Una serata speciale in un piccolo locale |
 | [Taverne centenarie, tour privato](/it/cities/madrid/activities/madrid-tour-privato-taverne-storiche) | 2 h 10 min | 254 € (127 € a testa) | Storia di Madrid con tapas, senza sconosciuti |
-| [Mongolfiera su Segovia](/en/cities/madrid/activities/segovia-hot-air-balloon-ride) | 4 h (1 h di volo) | 410 € (205 € a testa) | Anniversari e grandi occasioni |
-| [Picnic chic privato](/en/cities/madrid/activities/private-chic-picnic-experience-madrid) | 2 h | 140 € (70 € a testa) | Un pomeriggio tranquillo e analcolico |
+| [Mongolfiera su Segovia \*](/en/cities/madrid/activities/segovia-hot-air-balloon-ride) | 4 h (1 h di volo) | 410 € (205 € a testa) | Anniversari e grandi occasioni |
+| [Picnic chic privato \*](/en/cities/madrid/activities/private-chic-picnic-experience-madrid) | 2 h | 140 € (70 € a testa) | Un pomeriggio tranquillo e analcolico |
 | [Vino e tapas in bar nascosti](/it/cities/madrid/activities/madrid-tour-vini-tapas-bar-nascosti) | 3 h | 180 € | Coppie amanti del vino |
-| [Cantina e pranzo a Chinchón](/en/cities/madrid/activities/winery-and-lunch-in-chinchon-from-madrid) | 6 h | 400 € | Una giornata fuori città |
-| [Tuk-tuk panoramico privato](/en/cities/madrid/activities/exclusive-panoramic-tuk-tuk-tour-madrid) | 2 h | 140 € a tuk-tuk | Vedere Madrid senza camminare chilometri |
+| [Cantina e pranzo a Chinchón \*](/en/cities/madrid/activities/winery-and-lunch-in-chinchon-from-madrid) | 6 h | 400 € | Una giornata fuori città |
+| [Madrid completa in tuk-tuk privato (percorsi 1 e 2)](/en/cities/madrid/activities/complete-madrid-tuk-tuk-tour) | 2 h 15 min | 129 € a tuk-tuk | Vedere Madrid senza camminare chilometri |
 | [Bus panoramico notturno](/en/cities/madrid/activities/madrid-big-bus-panoramic-night-tour) | 70 min | Da 46,80 € | Madrid illuminata, spendendo poco |
+
+\* Queste attività si svolgono solo in spagnolo e inglese.
 
 Prezzi "a partire da" indicati nella pagina di ogni attività al 1° novembre 2026; possono cambiare in base alla data e all'opzione.
 

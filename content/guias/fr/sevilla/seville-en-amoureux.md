@@ -54,14 +54,16 @@ Séville est l'une des villes les plus faciles pour un voyage en amoureux : le c
 
 | Activité | Durée | Prix pour deux | Pour quel couple |
 | --- | --- | --- | --- |
-| [Toits au coucher du soleil, tour privé](/en/cities/sevilla/activities/seville-rooftops-sunset-private-tour-setas) | 2 h 30 | 344 € (172 € par personne) | Occasion spéciale ; avec cocktail aux Setas |
-| [Calèche privée avec guide](/en/cities/sevilla/activities/seville-private-horse-carriage-ride-guide) | 1 h 30 | 298 € par calèche | Le classique, avec de vraies explications |
+| [Toits au coucher du soleil, tour privé \*](/en/cities/sevilla/activities/seville-rooftops-sunset-private-tour-setas) | 2 h 30 | 344 € (172 € par personne) | Occasion spéciale ; avec cocktail aux Setas |
+| [Calèche privée avec guide \*](/en/cities/sevilla/activities/seville-private-horse-carriage-ride-guide) | 1 h 30 | 298 € par calèche | Le classique, avec de vraies explications |
 | [Flamenco à la Casa de la Memoria](/fr/cities/sevilla/activities/seville-casa-de-la-memoria-spectacle-flamenco-intimiste) | 1 h | 48 € | Flamenco de près, dans une petite salle |
 | [Tablao El Arenal](/fr/cities/sevilla/activities/seville-tablao-flamenco-el-arenal-50-ans-maestranza) | 1 h | À partir de 90 € | Tablao classique à côté de la Maestranza |
 | [Cours de cuisine andalouse chez l'habitant](/en/cities/sevilla/activities/andalusian-cooking-class-traditional-house-seville) | 5 h | 796 € (398 € par personne) | Couples qui aiment cuisiner |
-| [Quartier juif et Santa Cruz, visite privée](/en/cities/sevilla/activities/seville-jewish-quarter-santa-cruz-private-tour) | 1 h 30 | 145 € par groupe | Histoire et légendes dans les ruelles |
+| [Quartier juif et Santa Cruz, visite privée \*](/en/cities/sevilla/activities/seville-jewish-quarter-santa-cruz-private-tour) | 1 h 30 | 145 € par groupe | Histoire et légendes dans les ruelles |
 | [Croisière sur le Guadalquivir avec boisson](/fr/cities/sevilla/activities/seville-croisiere-guidee-guadalquivir-boisson-incluse) | 1 h-1 h 30 | 50 € | Formule tranquille et économique |
 | [Belvédère des Setas](/fr/cities/sevilla/activities/seville-billet-setas-metropol-parasol-belvedere) | 40 min | 32 € | Coucher de soleil en autonomie |
+
+\* Ces activités sont proposées uniquement en espagnol et anglais.
 
 Prix de chaque fiche au 1er novembre 2026 ; ils peuvent varier selon la date.
 

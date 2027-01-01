@@ -58,7 +58,7 @@ Tolède est à un peu plus d'une demi-heure de Madrid en AVE, et c'est précisé
 | Si vous cherchez… | Option | À partir de |
 | --- | --- | --- |
 | Ne vous occuper de rien | [Tolède journée complète avec guide et cathédrale](/en/cities/madrid/activities/toledo-full-day-from-madrid), 4,6★ (869) | 79 € |
-| La cathédrale seule, avec guide | [Visite guidée de la cathédrale de Tolède](/en/cities/madrid/activities/toledo-cathedral-guided-tour), 4,5★ (444) | 25 € |
+| La cathédrale seule, avec guide | [Visite guidée de la cathédrale de Tolède](/en/cities/madrid/activities/toledo-cathedral-guided-tour) (uniquement en espagnol et anglais), 4,5★ (444) | 25 € |
 | En autonomie et pas cher | [Bracelet touristique de 7 monuments](/en/cities/madrid/activities/toledo-tourist-bracelet-7-monuments), 4,4★ (728) | 14 € |
 | Quelque chose de différent | [Tolède et les moulins de Don Quichotte, petit groupe](/en/cities/madrid/activities/toledo-and-don-quixote-windmills-from-madrid), 4,9★ | 125 € |
 

@@ -57,11 +57,11 @@ imagen_alt: "Il Charco de los Clicos, la laguna verde di El Golfo, accanto alla 
 | Attività | Valutazione | Da |
 | --- | --- | --- |
 | [Lanzarote: escursione di un giorno a Timanfaya, El Golfo e Jameos del Agua](/it/cities/lanzarote/activities/escursione-timanfaya-el-golfo-jameos-del-agua) | 4,5★ (2.065) | 87 € |
-| [Tour di un giorno intero con il meglio dell'isola](/en/cities/lanzarote/activities/lanzarote-full-day-island-tour) | 4,7★ (3.379) | 51 € |
+| [Tour di un giorno intero con il meglio dell'isola](/en/cities/lanzarote/activities/lanzarote-full-day-island-tour) (solo in spagnolo e inglese) | 4,7★ (3.379) | 51 € |
 | [Crociera in catamarano a La Graciosa con pranzo, bagno e kayak](/it/cities/lanzarote/activities/la-graciosa-crociera-catamarano-pranzo) | 4,6★ (2.132) | 66 € |
 | [Escursione guidata tra i vulcani di Timanfaya](/it/cities/lanzarote/activities/trekking-vulcani-timanfaya) | 4,8★ (990) | 47 € |
 | [Kayak e snorkeling alla spiaggia di Papagayo](/it/cities/lanzarote/activities/tour-kayak-snorkeling-papagayo) | 4,7★ (162) | 45 € |
-| [Tour in buggy fuoristrada nel nord vulcanico](/en/cities/lanzarote/activities/lanzarote-off-road-buggy-tour) | 4,6★ (5.653) | 150 € a buggy |
+| [Tour in buggy 4 posti nel nord vulcanico da Costa Teguise](/en/cities/lanzarote/activities/lanzarote-4-seater-buggy-tour-costa-teguise) | 4,4★ (719) | 200 € a buggy |
 
 ## Quanti giorni e quando andare
 

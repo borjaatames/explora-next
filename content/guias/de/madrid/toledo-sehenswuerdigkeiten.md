@@ -98,7 +98,7 @@ Die sinnvolle Reihenfolge: durch die Puerta de Bisagra hinein, hinauf zum Zocodo
 
 ### 1. Kathedrale (Catedral Primada)
 
-Gotik aus dem 13. Jahrhundert und die reichste Kirche Spaniens: die Monstranz von Arfe, das barocke Transparente, die Sakristei mit mehreren Gemälden von El Greco (darunter *Die Entkleidung Christi*) und der Kapitelsaal. Der längste Besuch und der, der den Eintritt am meisten rechtfertigt. **12 €** (ermäßigt 8 €, 8 bis 14 Jahre 6 €). **Montag bis Samstag 10:00–18:30 Uhr, Sonntag 14:00–18:30 Uhr**; letzter Einlass eine halbe Stunde vorher. Online auf `catedralprimada.es` kaufen, dann sparst du dir die Schlange. Wer sie wirklich verstehen will: Die [Führung durch die Kathedrale](/en/cities/madrid/activities/toledo-cathedral-guided-tour) lohnt sich.
+Gotik aus dem 13. Jahrhundert und die reichste Kirche Spaniens: die Monstranz von Arfe, das barocke Transparente, die Sakristei mit mehreren Gemälden von El Greco (darunter *Die Entkleidung Christi*) und der Kapitelsaal. Der längste Besuch und der, der den Eintritt am meisten rechtfertigt. **12 €** (ermäßigt 8 €, 8 bis 14 Jahre 6 €). **Montag bis Samstag 10:00–18:30 Uhr, Sonntag 14:00–18:30 Uhr**; letzter Einlass eine halbe Stunde vorher. Online auf `catedralprimada.es` kaufen, dann sparst du dir die Schlange. Wer sie wirklich verstehen will: Die [Führung durch die Kathedrale](/en/cities/madrid/activities/toledo-cathedral-guided-tour) (nur auf Spanisch und Englisch) lohnt sich.
 
 ### 2. Kirche Santo Tomé
 

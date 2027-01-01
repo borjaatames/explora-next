@@ -57,11 +57,13 @@ faq:
 
 | Si vous cherchez… | Option | À partir de |
 | --- | --- | --- |
-| Villages de pêcheurs en une demi-journée | [From San Sebastián: Hondarribia, Pasai San Pedro and Pasai San Juan](/en/cities/san-sebastian/activities/from-san-sebastian-hondarribia-pasaia-tour), 4,7★ (158) | 55 € |
-| Côte basque et flysch | [From San Sebastián: Zarautz, Getaria and Zumaia](/en/cities/san-sebastian/activities/from-san-sebastian-zarautz-getaria-zumaia), 4,7★ (66) | 55 € |
-| Le Pays basque français | [From San Sebastián or Bilbao: Biarritz, Bayonne and Saint-Jean-de-Luz](/en/cities/san-sebastian/activities/from-san-sebastian-biarritz-bayonne-saint-jean-de-luz), 4,8★ (41) | 190 € |
-| La France, moins cher | [Biarritz and Bayonne: day trip from San Sebastián](/en/cities/san-sebastian/activities/biarritz-bayonne-day-trip-from-san-sebastian), 4,5★ (68) | 79 € |
-| Caves de la Rioja | [From San Sebastián, Bilbao or Vitoria: Rioja wine tour](/en/cities/san-sebastian/activities/from-san-sebastian-rioja-wine-tour), 4,8★ (72) | 85 € |
+| Villages de pêcheurs en une demi-journée | [Depuis Saint-Sébastien : Hondarribia, Pasai San Pedro et Pasai San Juan \*](/en/cities/san-sebastian/activities/from-san-sebastian-hondarribia-pasaia-tour), 4,7★ (158) | 55 € |
+| Côte basque et flysch | [Depuis Saint-Sébastien : Zarautz, Getaria et Zumaia \*](/en/cities/san-sebastian/activities/from-san-sebastian-zarautz-getaria-zumaia), 4,7★ (66) | 55 € |
+| Le Pays basque français | [Depuis Saint-Sébastien ou Bilbao : Biarritz, Bayonne et Saint-Jean-de-Luz \*](/en/cities/san-sebastian/activities/from-san-sebastian-biarritz-bayonne-saint-jean-de-luz), 4,8★ (41) | 190 € |
+| La France, moins cher | [Biarritz et Bayonne : excursion d'une journée depuis Saint-Sébastien \*](/en/cities/san-sebastian/activities/biarritz-bayonne-day-trip-from-san-sebastian), 4,5★ (68) | 79 € |
+| Caves de la Rioja | [From San Sebastián, Bilbao or Vitoria: Rioja wine tour \*](/en/cities/san-sebastian/activities/from-san-sebastian-rioja-wine-tour), 4,8★ (72) | 85 € |
+
+\* Ces activités sont proposées uniquement en espagnol et anglais.
 
 ## 1. Hondarribia et Pasaia (20-30 min)
 

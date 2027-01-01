@@ -50,9 +50,11 @@ imagen_alt: "O Roque Nublo no cume de Gran Canaria"
 
 | Atividade | Avaliação | Desde |
 | --- | --- | --- |
-| [Pôr do sol nas cumeadas e observação de estrelas](/en/cities/gran-canaria/activities/gran-canaria-sunset-stargazing-tour) | 4,8★ (302) | 45 € |
-| [Jeep safari por vales, barragens e vilas do sul](/en/cities/gran-canaria/activities/southern-gran-canaria-jeep-safari) | 4,5★ (1.443) | 69 € |
-| [Buggy todo-o-terreno pelos barrancos do sul](/en/cities/gran-canaria/activities/gran-canaria-off-road-buggy-tour) | 4,8★ (3.728) | 75 € |
+| [Pôr do sol nas cumeadas e observação de estrelas \*](/en/cities/gran-canaria/activities/gran-canaria-sunset-stargazing-tour) | 4,8★ (302) | 45 € |
+| [Jeep safari por vales, barragens e vilas do sul](/en/cities/gran-canaria/activities/southern-gran-canaria-jeep-safari) (só em espanhol, inglês, alemão e italiano) | 4,5★ (1.443) | 69 € |
+| [Buggy todo-o-terreno pelos barrancos do sul](/en/cities/gran-canaria/activities/gran-canaria-off-road-buggy-tour) (só em espanhol, inglês, alemão e francês) | 4,8★ (3.728) | 75 € |
+
+\* Estas atividades fazem-se só em inglês.
 
 [actividad: roque-nublo-pico-nieves-desde-las-palmas]
 

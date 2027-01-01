@@ -115,7 +115,7 @@ La stazione dei treni e quella degli autobus sono vicine, a est e fuori dalle mu
 
 ## Escursione organizzata o per conto tuo
 
-Per conto tuo Ávila si vede meglio: tempo per le mura, pranzo senza fretta e i Cuatro Postes al tramonto. Le escursioni la abbinano a un'altra città e le dedicano mezza giornata. Se vuoi vederla con Segovia, l'[escursione ad Ávila e Segovia con biglietti](/en/cities/madrid/activities/avila-segovia-day-trip-with-tickets) (da 79 €) include San Vicente, la Cattedrale e l'Alcázar di Segovia; l'[opzione economica](/en/cities/madrid/activities/avila-segovia-budget-day-trip) (da 51 €) vede le mura da fuori. Quella di [Ávila e Salamanca](/en/cities/madrid/activities/avila-salamanca-day-trip) (da 92 €) dura 11 ore, con salita sulle mura se scegli l'opzione con biglietti.
+Per conto tuo Ávila si vede meglio: tempo per le mura, pranzo senza fretta e i Cuatro Postes al tramonto. Le escursioni la abbinano a un'altra città e le dedicano mezza giornata. Se vuoi vederla con Segovia, l'[escursione ad Ávila e Segovia con biglietti](/en/cities/madrid/activities/avila-segovia-day-trip-with-tickets) (solo in spagnolo e inglese) (da 79 €) include San Vicente, la Cattedrale e l'Alcázar di Segovia; l'[opzione economica](/en/cities/madrid/activities/avila-segovia-budget-day-trip) (solo in spagnolo e inglese) (da 51 €) vede le mura da fuori. Quella di [Ávila e Salamanca](/en/cities/madrid/activities/avila-salamanca-day-trip) (solo in spagnolo e inglese) (da 92 €) dura 11 ore, con salita sulle mura se scegli l'opzione con biglietti.
 
 ## Ávila, Segovia o Toledo
 

@@ -57,8 +57,8 @@ faq:
 
 | Se cerchi… | Opzione | Da |
 | --- | --- | --- |
-| Tutte e due da Jaén, senza guidare | [From Jaén: day trip to Úbeda and Baeza](/en/cities/jaen/activities/jaen-day-trip-ubeda-baeza), 5,0★ (1) | 150 € |
-| In privato, con i tuoi tempi | [From Jaén: Private Day Trip to Úbeda and Baeza](/en/cities/jaen/activities/ubeda-baeza-private-day-trip-from-jaen) | 794 € |
+| Tutte e due da Jaén, senza guidare | [Da Jaén: escursione di un giorno a Úbeda e Baeza](/en/cities/jaen/activities/jaen-day-trip-ubeda-baeza) (solo in spagnolo e inglese), 5,0★ (1) | 150 € |
+| In privato, con i tuoi tempi | [Da Jaén: escursione privata di un giorno a Úbeda e Baeza](/en/cities/jaen/activities/ubeda-baeza-private-day-trip-from-jaen) (solo in spagnolo e inglese) | 794 € |
 
 ## Baeza (2-3 ore)
 

@@ -55,7 +55,7 @@ faq:
 
 | Se cerchi… | Opzione | Da |
 | --- | --- | --- |
-| Toledo e i mulini, da Madrid | [From Madrid: Toledo and Don Quixote windmills day trip](/en/cities/toledo/activities/from-madrid-toledo-don-quixote-windmills), 4,9★ (142) | 135 € |
+| Toledo e i mulini, da Madrid | [Da Madrid: escursione a Toledo e ai mulini di Don Chisciotte](/en/cities/toledo/activities/from-madrid-toledo-don-quixote-windmills) (solo in spagnolo e inglese), 4,9★ (142) | 135 € |
 
 ## I mulini
 

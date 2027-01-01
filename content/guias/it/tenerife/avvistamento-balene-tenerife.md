@@ -106,7 +106,7 @@ Crema solare, un cappellino, costume e asciugamano (molte uscite includono una s
 
 ## Altri modi per vivere il mare
 
-Il [tour in kayak e snorkeling da Los Cristianos](/it/cities/tenerife/activities/kayak-snorkeling-los-cristianos) (3 ore, da 23 €, 4,7★ su 12.364 recensioni) segue la costa vulcanica e a volte incontra delfini o tartarughe. E l'[escursione nel Barranco di Masca](/en/cities/tenerife/activities/masca-gorge-hike-boat-trip) (6 ore, da 145 €) termina con un giro in barca sotto le scogliere di Los Gigantes. Altre idee in [cosa vedere a Tenerife](/it/guides/tenerife/cosa-vedere-a-tenerife).
+Il [tour in kayak e snorkeling da Los Cristianos](/it/cities/tenerife/activities/kayak-snorkeling-los-cristianos) (3 ore, da 23 €, 4,7★ su 12.364 recensioni) segue la costa vulcanica e a volte incontra delfini o tartarughe. E l'[escursione nel Barranco di Masca](/en/cities/tenerife/activities/masca-gorge-hike-boat-trip) (solo in spagnolo, inglese e tedesco) (6 ore, da 145 €) termina con un giro in barca sotto le scogliere di Los Gigantes. Altre idee in [cosa vedere a Tenerife](/it/guides/tenerife/cosa-vedere-a-tenerife).
 
 ## In una frase
 

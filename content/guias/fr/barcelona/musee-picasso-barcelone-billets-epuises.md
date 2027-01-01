@@ -55,8 +55,8 @@ Le Museu Picasso occupe cinq palais médiévaux de la rue Montcada et a une **ja
 
 | Si vous cherchez… | Option | À partir de |
 | --- | --- | --- |
-| La plus commentée | [Musée Picasso : visite guidée coupe-file](/en/cities/barcelona/activities/picasso-museum-skip-the-line-guided-tour), 4,5★ (3 552) | 37 € |
-| La mieux notée | [Musée Picasso : visite guidée coupe-file avec Tours For Today](/en/cities/barcelona/activities/picasso-museum-tours-for-today-skip-the-line-guided-tour), 4,6★ (158) | 39 € |
+| La plus commentée | [Musée Picasso : visite guidée coupe-file](/en/cities/barcelona/activities/picasso-museum-skip-the-line-guided-tour) (uniquement en espagnol et anglais), 4,5★ (3 552) | 37 € |
+| La mieux notée | [Musée Picasso : visite guidée coupe-file avec Tours For Today](/en/cities/barcelona/activities/picasso-museum-tours-for-today-skip-the-line-guided-tour) (uniquement en espagnol et anglais), 4,6★ (158) | 39 € |
 
 ## 1. Retournez sur le site officiel
 

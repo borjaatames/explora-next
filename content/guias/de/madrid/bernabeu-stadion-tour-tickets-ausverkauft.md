@@ -71,7 +71,7 @@ Das umgebaute Estadio Santiago Bernabéu gehört zu den gefragtesten Besuchen in
 | Direkt vor Ort kaufen | Stadionkasse | 40 € |
 | Kostenlosen Eintritt | Es gibt keine kostenlose Tour | — |
 | Das Ticket ohne Guide | [Tour Bernabéu, offizielles Ticket](/en/cities/madrid/activities/bernabeu-entry-ticket), 4,5★ (23.468) | 37 € |
-| Guide und kostenlose Stornierung | [Führung mit Fußballexperten](/en/cities/madrid/activities/bernabeu-guided-tour), 4,1★ (1.532) | 58 € |
+| Guide und kostenlose Stornierung | [Führung mit Fußballexperten](/en/cities/madrid/activities/bernabeu-guided-tour) (nur auf Spanisch und Englisch), 4,1★ (1.532) | 58 € |
 | Ein anderes Stadion in Madrid | [Tour durch das Riyadh Air Metropolitano](/en/cities/madrid/activities/wanda-metropolitano-atletico-tour), 4,7★ (2.188) | 25 € |
 | Das Bernabéu von außen | [Privates Tuk-Tuk: Bernabéu und Goldene Meile](/en/cities/madrid/activities/tuk-tuk-bernabeu-golden-mile-madrid) | 79 € pro Tuk-Tuk |
 

@@ -39,9 +39,9 @@ actividades:
 
 | Attività | Valutazione | Da |
 | --- | --- | --- |
-| [Tour a piedi del centro storico con guida ufficiale](/en/cities/santiago-de-compostela/activities/santiago-old-town-walking-tour) | 4,8★ (356) | 10 € |
-| [Tour della cattedrale e del museo senza code](/en/cities/santiago-de-compostela/activities/santiago-cathedral-museum-guided-tour) | 4,7★ (2.454) | 25 € |
-| [Finisterre, Muxía e la Costa da Morte](/en/cities/santiago-de-compostela/activities/finisterre-muxia-costa-da-morte-day-trip) | 4,7★ (2.372) | 52 € |
+| [Tour a piedi del centro storico con guida ufficiale](/en/cities/santiago-de-compostela/activities/santiago-old-town-walking-tour) (solo in spagnolo e inglese) | 4,8★ (356) | 10 € |
+| [Visita guidata salta fila della cattedrale e del museo](/en/cities/santiago-de-compostela/activities/santiago-cathedral-museum-skip-line-tour) | 4,7★ (569) | 23 € |
+| [Finisterre, Muxía e la Costa da Morte](/en/cities/santiago-de-compostela/activities/finisterre-muxia-costa-da-morte-day-trip) (solo in spagnolo e inglese) | 4,7★ (2.372) | 52 € |
 
 La chiave: scegli bene il punto di partenza in base al percorso, porta la **credenziale** timbrata e goditi il Cammino per quello che è: un'esperienza, non una gara.
 

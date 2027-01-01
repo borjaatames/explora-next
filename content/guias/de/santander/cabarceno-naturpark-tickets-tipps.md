@@ -56,8 +56,8 @@ faq:
 | Wenn du … suchst | Option | Ab |
 | --- | --- | --- |
 | Das Parkticket | [Eintrittskarte für den Naturpark Cabárceno](/de/cities/santander/activities/naturpark-cabarceno-eintrittskarte), 4,7★ (184) | 25 € |
-| Mit Transport ab Santander | [From Santander: Cabárceno Nature Park small-group guided tour](/en/cities/santander/activities/from-santander-cabarceno-small-group-tour), 4,7★ (82) | 85 € |
-| Santander zu Fuß, für einen anderen Tag | [Santander: small-group walking tour](/en/cities/santander/activities/santander-small-group-walking-tour), 4,7★ (40) | 37.5 € |
+| Mit Transport ab Santander | [Ab Santander: geführte Kleingruppentour in den Naturpark Cabárceno](/en/cities/santander/activities/from-santander-cabarceno-small-group-tour) (nur auf Spanisch und Englisch), 4,7★ (82) | 85 € |
+| Santander zu Fuß, für einen anderen Tag | [Santander: Rundgang in kleiner Gruppe](/en/cities/santander/activities/santander-small-group-walking-tour) (nur auf Spanisch und Englisch), 4,7★ (40) | 37.5 € |
 
 ## So läuft der Besuch
 

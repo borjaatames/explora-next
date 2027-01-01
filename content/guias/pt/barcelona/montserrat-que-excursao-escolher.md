@@ -55,8 +55,8 @@ Montserrat pode visitar-se a partir de Barcelona de cinco formas muito diferente
 | [Cremalheira, Virgem Negra e adega (CastlExperience)](/en/cities/barcelona/activities/montserrat-rack-railway-winery-castlexperience) (só em espanhol e inglês) | 47 € | 6-10 h | Flexível, em grupo | Quem quer o dia inteiro mais económico |
 | [Montserrat e a cripta de Gaudí na Colónia Güell: excursão privada com recolha no hotel](/pt/cities/barcelona/activities/montserrat-cripta-gaudi-colonia-guell-tour-privado) | 286 € | 7 h | Excursão privada de carro com guia e recolha à porta do seu hotel | A cripta de Gaudí na Colónia Güell com entrada sem filas |
 | [Masia do Bages com almoço e harmonização](/en/cities/barcelona/activities/montserrat-bages-farmhouse-lunch-and-wine) (só em espanhol e inglês) | 109 € | 9 h | Premium, em grupo | Quem quer juntar uma experiência gastronómica de nível |
-| [Sessão fotográfica Montserrat Signature](/en/cities/barcelona/activities/montserrat-signature-photoshoot) | 180 € | 1 h | Privada, fotográfica | Quem procura fotografias profissionais, não uma visita guiada |
-| [Tour privado com recolha no hotel](/en/cities/barcelona/activities/montserrat-private-tour-hotel-pickup) | 838 € | 5 h | Privado, só o seu grupo | Quem quer veículo e guia em exclusivo, sem partilhar com ninguém |
+| [Sessão fotográfica Montserrat Signature](/en/cities/barcelona/activities/montserrat-signature-photoshoot) (só em espanhol e inglês) | 180 € | 1 h | Privada, fotográfica | Quem procura fotografias profissionais, não uma visita guiada |
+| [Tour privado com recolha no hotel](/en/cities/barcelona/activities/montserrat-private-tour-hotel-pickup) (só em espanhol e inglês) | 838 € | 5 h | Privado, só o seu grupo | Quem quer veículo e guia em exclusivo, sem partilhar com ninguém |
 
 ## Como escolher em 30 segundos
 

@@ -58,10 +58,12 @@ faq:
 
 | Se cerchi… | Opzione | Da |
 | --- | --- | --- |
-| La città con una guida | [Santander: small-group walking tour](/en/cities/santander/activities/santander-small-group-walking-tour), 4,7★ (40) | 37.5 € |
-| Vedere di più senza stancarsi | [Santander: guided e-bike tour](/en/cities/santander/activities/santander-guided-e-bike-tour), 4,8★ (34) | 65 € |
-| Santillana e Altamira | [From Santander: Santillana del Mar and Altamira Museum guided tour](/en/cities/santander/activities/santander-santillana-del-mar-altamira-tour), 4,8★ (162) | 60 € |
+| La città con una guida | [Santander: tour a piedi in piccolo gruppo \*](/en/cities/santander/activities/santander-small-group-walking-tour), 4,7★ (40) | 37.5 € |
+| Vedere di più senza stancarsi | [Santander: guided e-bike tour \*](/en/cities/santander/activities/santander-guided-e-bike-tour), 4,8★ (34) | 65 € |
+| Santillana e Altamira | [Da Santander: visita guidata di Santillana del Mar e del Museo di Altamira \*](/en/cities/santander/activities/santander-santillana-del-mar-altamira-tour), 4,8★ (162) | 60 € |
 | Con i bambini | [Biglietto d'ingresso al Parco Naturale di Cabárceno](/it/cities/santander/activities/biglietto-parco-naturale-cabarceno), 4,7★ (184) | 25 € |
+
+\* Queste attività si svolgono solo in spagnolo e inglese.
 
 ## Itinerario di un giorno
 

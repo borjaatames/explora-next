@@ -63,9 +63,11 @@ La Pedrera verkauft ihre Tickets **online nach Tag und Uhrzeit**, und die offizi
 | --- | --- | --- |
 | Ticket mit Uhrzeit, ohne Guide | [Casa Milà (La Pedrera): Ticket mit Audioguide ohne Anstehen](/en/cities/barcelona/activities/casa-mila-la-pedrera-audio-ticket), 4,7★ (18.195) | 29 € |
 | Abends, mit Show und Cava | [Casa Milà: Nachterlebnis mit Show und Cava](/en/cities/barcelona/activities/casa-mila-night-experience-cava), 4,4★ (4.913) | 39,50 € |
-| Vor allen anderen hinein, mit Guide | [Casa Milà: Führung mit frühem Einlass](/en/cities/barcelona/activities/casa-mila-early-morning-access-guided-tour), 4,8★ (220) | 39,50 € |
-| Drei Gaudí-Häuser mit Guide | [Casa Vicens, Casa Milà und Casa Batlló: Führung](/en/cities/barcelona/activities/casa-batllo-casa-mila-casa-vicens-3-gaudi-houses-tour), 4,6★ (331) | 119 € |
-| Ein Guide nur für euch | [La Pedrera und Casa Vicens: private Tour](/en/cities/barcelona/activities/gaudi-houses-pedrera-casa-vicens-private-tour) | 156 € |
+| Vor allen anderen hinein, mit Guide | [Casa Milà: Führung mit frühem Einlass \*](/en/cities/barcelona/activities/casa-mila-early-morning-access-guided-tour), 4,8★ (220) | 39,50 € |
+| Drei Gaudí-Häuser mit Guide | [Casa Vicens, Casa Milà und Casa Batlló: Führung \*](/en/cities/barcelona/activities/casa-batllo-casa-mila-casa-vicens-3-gaudi-houses-tour), 4,6★ (331) | 119 € |
+| Ein Guide nur für euch | [La Pedrera und Casa Vicens: private Tour](/en/cities/barcelona/activities/gaudi-houses-pedrera-casa-vicens-private-tour) (nur auf Spanisch, Englisch, Französisch und Italienisch) | 156 € |
+
+\* Diese Aktivitäten gibt es nur auf Spanisch und Englisch.
 
 ## 1. Die offizielle Website: andere Uhrzeiten und Varianten
 

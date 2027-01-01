@@ -48,8 +48,8 @@ faq:
 | --- | --- | --- | --- |
 | Carro próprio ou alugado | 1h45 | Combustível e estacionamento | Quem quer liberdade e conduzir pela serra |
 | Autocarro | cerca de 2 h | Bilhete de carreira regular | Viajantes sem carro e sem pressa |
-| [Excursão em grupo](/en/cities/malaga/activities/ronda-setenil-day-trip-from-malaga) | 9 h no total | desde 35 € por pessoa | Sozinhos e casais; inclui Setenil |
-| [Excursão privada](/en/cities/malaga/activities/ronda-private-day-trip-from-malaga) | 8 h no total | 580 € (2) · 720 € (4) | Famílias e grupos que querem o seu ritmo |
+| [Excursão em grupo](/en/cities/malaga/activities/ronda-setenil-day-trip-from-malaga) (só em espanhol e inglês) | 9 h no total | desde 35 € por pessoa | Sozinhos e casais; inclui Setenil |
+| [Excursão privada](/en/cities/malaga/activities/ronda-private-day-trip-from-malaga) (só em espanhol e inglês) | 8 h no total | 580 € (2) · 720 € (4) | Famílias e grupos que querem o seu ritmo |
 
 De comboio não há ligação direta: é preciso fazer transbordo e demora mais do que o autocarro.
 
@@ -61,7 +61,7 @@ De comboio não há ligação direta: é preciso fazer transbordo e demora mais 
 - **Os Banhos Árabes**, junto à Puente Viejo.
 - Se sobrar tempo, **Setenil de las Bodegas**, a vila das casas debaixo da rocha, a 20 minutos.
 
-Se forem por conta própria e quiserem que alguém vos conte a história, o [tour privado a pé de 2 horas por Ronda](/en/cities/malaga/activities/ronda-private-walking-tour-puente-nuevo) custa 200 € para 2 pessoas ou 260 € para 4. O roteiro completo, paragem a paragem, está em [o que ver em Ronda num dia](/pt/guides/malaga/o-que-ver-em-ronda-num-dia).
+Se forem por conta própria e quiserem que alguém vos conte a história, o [tour privado a pé de 2 horas por Ronda](/en/cities/malaga/activities/ronda-private-walking-tour-puente-nuevo) (só em espanhol e inglês) custa 200 € para 2 pessoas ou 260 € para 4. O roteiro completo, paragem a paragem, está em [o que ver em Ronda num dia](/pt/guides/malaga/o-que-ver-em-ronda-num-dia).
 
 ## A excursão privada a partir de Málaga, em detalhe
 

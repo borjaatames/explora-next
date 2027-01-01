@@ -40,7 +40,7 @@ actividades:
 | --- | --- | --- |
 | [Barco pela ria (1 h ou 2 h)](/pt/cities/bilbao/activities/bilbau-passeio-barco-ria-portugalete) | 4,2★ (3.389) | 15 € |
 | [Museu e estádio de San Mamés](/pt/cities/bilbao/activities/bilbau-san-mames-museu-estadio-athletic) | 4,8★ (1.710) | 16,5 € |
-| [Gaztelugatxe, Bermeo, Mundaka e Guernica com txakoli](/en/cities/bilbao/activities/gaztelugatxe-bermeo-mundaka-guernica-from-bilbao) | 4,7★ (3.229) | 49 € |
+| [Gaztelugatxe, Bermeo, Mundaka e Guernica com txakoli](/en/cities/bilbao/activities/gaztelugatxe-bermeo-mundaka-guernica-from-bilbao) (só em espanhol e inglês) | 4,7★ (3.229) | 49 € |
 
 O segredo é alternar: uma manhã de ria e esculturas, uma tarde de parque ou praia. E aproveitar que os transportes públicos põem tudo ao alcance.
 

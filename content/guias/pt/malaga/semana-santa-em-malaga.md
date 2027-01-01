@@ -49,9 +49,11 @@ Em Málaga os andores chamam-se tronos, pesam várias toneladas e são levados a
 
 | Plano | Duração | Preço desde |
 | --- | --- | --- |
-| [Alcazaba e Teatro Romano: visita guiada](/en/cities/malaga/activities/alcazaba-roman-theatre-malaga-guided-tour), 4,70★ (7.412) | 1 h 30 min | 13 € |
-| [Tuk-tuk privado até Gibralfaro](/en/cities/malaga/activities/malaga-private-tuk-tuk-tour-gibralfaro) | 1 h | 89 € por grupo |
-| [Caminito del Rey com guia desde Málaga](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga), 4,90★ (19.596) | 7 h | 54 € |
+| [Alcazaba e Teatro Romano: visita guiada \*](/en/cities/malaga/activities/alcazaba-roman-theatre-malaga-guided-tour), 4,70★ (7.412) | 1 h 30 min | 13 € |
+| [Tuk-tuk privado até Gibralfaro \*](/en/cities/malaga/activities/malaga-private-tuk-tuk-tour-gibralfaro) | 1 h | 89 € por grupo |
+| [Caminito del Rey com guia desde Málaga](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga) (só em espanhol e inglês), 4,90★ (19.596) | 7 h | 54 € |
+
+\* Estas atividades fazem-se só em espanhol, inglês e italiano.
 
 **Atenção às tardes:** o centro fica cortado desde o início da tarde. Deixe as visitas e as excursões para a manhã e regresse a tempo das procissões.
 

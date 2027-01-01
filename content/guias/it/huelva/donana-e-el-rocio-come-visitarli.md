@@ -57,7 +57,7 @@ faq:
 | Se cerchi… | Opzione | Da |
 | --- | --- | --- |
 | Doñana in 4x4 da El Rocío | [Da El Rocío: tour in 4x4 nel Parco Nazionale di Doñana](/it/cities/huelva/activities/el-rocio-tour-4x4-parco-nazionale-donana), 4,3★ (209) | 35 € |
-| In privato, con partenza da Huelva | [From Huelva: Private 4x4 Trip to Doñana and El Rocío](/en/cities/huelva/activities/donana-private-4x4-trip-from-huelva) | 772 € |
+| In privato, con partenza da Huelva | [Da Huelva: escursione privata in 4x4 a Doñana e El Rocío](/en/cities/huelva/activities/donana-private-4x4-trip-from-huelva) (solo in spagnolo e inglese) | 772 € |
 | A cavallo al tramonto, a Mazagón | [Mazagón: passeggiata a cavallo al tramonto a Doñana](/it/cities/huelva/activities/mazagon-passeggiata-cavallo-tramonto-donana) | 40 € |
 | Un percorso più lungo a cavallo | [Mazagón: passeggiata a cavallo completa a Doñana](/it/cities/huelva/activities/mazagon-passeggiata-cavallo-donana), 5,0★ (3) | 40 € |
 

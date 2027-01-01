@@ -39,7 +39,7 @@ reservasArriba: true
 
 | Aktivität | Bewertung | Ab |
 | --- | --- | --- |
-| [Die echten Patios von Córdoba, 2-stündige Tour mit Eintritt](/en/cities/cordoba/activities/cordoba-patios-tour-with-tickets) | 4,3★ (1.106) | 20 € |
+| [Die echten Patios von Córdoba, 2-stündige Tour mit Eintritt](/en/cities/cordoba/activities/cordoba-patios-tour-with-tickets) (nur auf Spanisch und Englisch) | 4,3★ (1.106) | 20 € |
 
 Das Wichtigste: Wenn du im Mai kommst, erlebst du das schönste Córdoba des Jahres (aber auch das vollste); wenn du zu einer anderen Zeit kommst, musst du trotzdem nicht auf Patios verzichten.
 

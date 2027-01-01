@@ -52,7 +52,7 @@ imagen_alt: "A Ilha de Lobos e a montanha de La Caldera vistas do mar"
 | --- | --- | --- |
 | [Ferry de ida e volta a Lobos com entrada no parque](/pt/cities/fuerteventura/activities/corralejo-ferry-ilha-de-lobos-ida-volta) | 4,7★ (1.425) | 17 € |
 | [Catamarã a Lobos com comida, bebida e snorkel](/pt/cities/fuerteventura/activities/corralejo-catamara-ilha-de-lobos-almoco-snorkel) | 4,8★ (1.183) | 75 € |
-| [Tour a pé por Corralejo com provas](/en/cities/fuerteventura/activities/corralejo-walking-tour-tastings) | 4,9★ (515) | 18 € |
+| [Tour a pé por Corralejo com provas](/en/cities/fuerteventura/activities/corralejo-walking-tour-tastings) (só em espanhol, inglês e francês) | 4,9★ (515) | 18 € |
 
 ## A autorização: como pedi-la passo a passo
 

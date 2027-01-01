@@ -52,8 +52,8 @@ actividades:
 | --- | --- | --- |
 | [Mosquée-Cathédrale : visite guidée coupe-file](/en/cities/cordoba/activities/mosque-cathedral-skip-the-line-guided-tour), 4,60★ (10 966) | 1 h 30 min | 32 € |
 | [Mosquée-Cathédrale, quartier juif et Alcázar avec guide](/en/cities/cordoba/activities/mosque-jewish-quarter-alcazar-skip-line-tour), 4,60★ (5 779) | 3 h 30 min | 49 € |
-| [Patios de Cordoue : visite avec entrées](/en/cities/cordoba/activities/cordoba-patios-tour-with-tickets), 4,30★ (1 106) | 2 h | 20 € |
-| [Medina Azahara : visite guidée](/en/cities/cordoba/activities/medina-azahara-3-hour-guided-tour), 4,60★ (1 034) | 3 h | 18 € |
+| [Patios de Cordoue : visite avec entrées](/en/cities/cordoba/activities/cordoba-patios-tour-with-tickets) (uniquement en espagnol et anglais), 4,30★ (1 106) | 2 h | 20 € |
+| [Medina Azahara : visite guidée](/en/cities/cordoba/activities/medina-azahara-3-hour-guided-tour) (uniquement en espagnol), 4,60★ (1 034) | 3 h | 18 € |
 
 **Attention à la Mosquée-Cathédrale :** pendant la Semaine sainte, elle change d'horaires et ferme plus tôt. Réservez la visite pour le matin ; les détails sont dans notre guide [comment visiter la Mosquée-Cathédrale](/fr/guides/cordoba/mosquee-cathedrale-cordoue-comment-la-visiter).
 

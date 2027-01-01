@@ -51,7 +51,7 @@ imagen_alt: "Passadiço do Caminito del Rey suspenso no desfiladeiro"
 
 | Atividade | Avaliação | Desde |
 | --- | --- | --- |
-| [Tour guiado com transporte e bilhete](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga) | 4,9★ (19.083) | 54 € |
+| [Tour guiado com transporte e bilhete](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga) (só em espanhol e inglês) | 4,9★ (19.083) | 54 € |
 
 A regra de ouro: **sem bilhete não se entra**, e esgota com semanas ou meses de antecedência. Se a sua viagem a Málaga gira à volta do Caminito, reserve antes até do alojamento.
 

@@ -69,13 +69,15 @@ opciones:
 
 | Destinazione da Siviglia | In gruppo (a persona) | Privato, 2 persone | Privato, 4 persone | Privato, 6 persone |
 | --- | --- | --- | --- | --- |
-| Cordova | [109 € in pullman](/en/cities/sevilla/activities/cordoba-full-day-essential-mezquita-tour-from-seville) | [216 €](/en/cities/sevilla/activities/cordoba-by-train-private-day-trip-from-seville) (432 € totale) | 167 € (668 €) | 147 € (882 €) |
-| Cordova in auto privata | — | [390 €](/en/cities/sevilla/activities/cordoba-private-day-trip-from-seville-mosque-jewish-quarter-guide) (780 €) | 240 € (960 €) | 170 € (1.020 €) |
-| Ronda (e pueblos blancos) | [47 €](/en/cities/sevilla/activities/pueblos-blancos-ronda-day-trip-from-seville) | [250 €](/en/cities/sevilla/activities/ronda-private-day-trip-from-seville-with-or-without-guide) senza guida (500 €) | 180 € (720 €) | 125 € (750 €) |
-| Pueblos blancos e Ronda in privato | — | [389 €](/en/cities/sevilla/activities/white-villages-ronda-private-day-trip-from-seville) (778 €) | — | 160 € (960 €) |
-| Cadice e Jerez | [95 €](/en/cities/sevilla/activities/cadiz-jerez-de-la-frontera-day-trip-from-seville) | [435 €](/en/cities/sevilla/activities/cadiz-jerez-private-day-trip-from-seville-winery) (870 €) | 290 € (1.160 €) | 230 € (1.380 €) |
-| Gibilterra | — | [430 €](/en/cities/sevilla/activities/gibraltar-private-day-trip-from-seville) (860 €) | 260 € (1.040 €) | 200 € (1.200 €) |
-| Caminito del Rey | — | [310 €](/en/cities/sevilla/activities/caminito-del-rey-private-transport-day-trip-from-seville) (620 €) | 220 € (880 €) | 200 € (1.200 €) |
+| Cordova | [109 € in pullman \*](/en/cities/sevilla/activities/cordoba-full-day-essential-mezquita-tour-from-seville) | [216 € \*](/en/cities/sevilla/activities/cordoba-by-train-private-day-trip-from-seville) (432 € totale) | 167 € (668 €) | 147 € (882 €) |
+| Cordova in auto privata | — | [390 € \*](/en/cities/sevilla/activities/cordoba-private-day-trip-from-seville-mosque-jewish-quarter-guide) (780 €) | 240 € (960 €) | 170 € (1.020 €) |
+| Ronda (e pueblos blancos) | [47 € \*](/en/cities/sevilla/activities/pueblos-blancos-ronda-day-trip-from-seville) | [250 €](/en/cities/sevilla/activities/ronda-private-day-trip-from-seville-with-or-without-guide) (solo in inglese) senza guida (500 €) | 180 € (720 €) | 125 € (750 €) |
+| Pueblos blancos e Ronda in privato | — | [389 €](/en/cities/sevilla/activities/white-villages-ronda-private-day-trip-from-seville) (solo in spagnolo, inglese e tedesco) (778 €) | — | 160 € (960 €) |
+| Cadice e Jerez | [95 € \*](/en/cities/sevilla/activities/cadiz-jerez-de-la-frontera-day-trip-from-seville) | [435 € \*](/en/cities/sevilla/activities/cadiz-jerez-private-day-trip-from-seville-winery) (870 €) | 290 € (1.160 €) | 230 € (1.380 €) |
+| Gibilterra | — | [430 € \*](/en/cities/sevilla/activities/gibraltar-private-day-trip-from-seville) (860 €) | 260 € (1.040 €) | 200 € (1.200 €) |
+| Caminito del Rey | — | [310 € \*](/en/cities/sevilla/activities/caminito-del-rey-private-transport-day-trip-from-seville) (620 €) | 220 € (880 €) | 200 € (1.200 €) |
+
+\* Queste attività si svolgono solo in spagnolo e inglese.
 
 Prezzi «da» delle nostre schede al 1° novembre 2026; l'importo esatto dipende dalla data. «—» significa che non abbiamo quella versione o che la scheda non indica il prezzo per quella dimensione di gruppo. Cordova in auto e pueblos blancos in privato si pagano a persona con un minimo di 2; il resto, a gruppo.
 

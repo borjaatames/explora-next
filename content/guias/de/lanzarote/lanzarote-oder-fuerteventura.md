@@ -54,8 +54,8 @@ Sie liegen direkt nebeneinander und sind sehr verschieden. Lanzarote ist die Ins
 
 | Plan | Dauer | Preis ab |
 | --- | --- | --- |
-| [Lanzarote: Timanfaya-Halbtagestour](/en/cities/lanzarote/activities/timanfaya-national-park-half-day-tour), 4,30★ (2.901) | 4-6 h | 59 € |
-| [Lanzarote: Inselrundfahrt an einem Tag](/en/cities/lanzarote/activities/lanzarote-full-day-island-tour), 4,70★ (3.379) | 9 h | 51 € |
+| [Halbtagestour nach Timanfaya, La Geria und El Golfo](/en/cities/lanzarote/activities/timanfaya-la-geria-half-day-tour), 4,5★ (793) | 5 Stunden 30 Minuten | 63 € |
+| [Lanzarote: Inselrundfahrt an einem Tag](/en/cities/lanzarote/activities/lanzarote-full-day-island-tour) (nur auf Spanisch und Englisch), 4,70★ (3.379) | 9 h | 51 € |
 | [Lanzarote: Katamaran nach La Graciosa mit Mittagessen](/en/cities/lanzarote/activities/la-graciosa-catamaran-cruise-lunch), 4,60★ (2.132) | 6 h | 66 € |
 | [Fuerteventura: Fähre zur Insel Lobos](/en/cities/fuerteventura/activities/fuerteventura-return-ferry-to-lobos-island-from-corralejo), 4,70★ (3.698) | 4 h | 17 € |
 | [Fuerteventura: Jeep-Safari nach Cofete](/en/cities/fuerteventura/activities/cofete-jeep-safari-morro-jable), 4,50★ (2.679) | 3 h | 65 € |

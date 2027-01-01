@@ -56,7 +56,7 @@ Fuerteventura ist die längste Kanareninsel, und das Schiff legt in der Hauptsta
 | --- | --- | --- |
 | [Landausflug zu den Dünen von Corralejo ab Hafen](/en/cities/fuerteventura/activities/corralejo-dunes-shore-excursion-puerto-del-rosario), 4,6★ (352) | 5 Std. | 22 € |
 | [Fähre zur Isla de Lobos ab Corralejo, hin und zurück](/en/cities/fuerteventura/activities/lobos-island-ferry-corralejo-park-entry), 4,7★ (1.425) | Tagesticket | 17 € |
-| [Rundgang durch Corralejo mit Verkostungen](/en/cities/fuerteventura/activities/corralejo-walking-tour-tastings), 4,9★ (515) | 2 Std. 30 Min. | 18 € |
+| [Rundgang durch Corralejo mit Verkostungen](/en/cities/fuerteventura/activities/corralejo-walking-tour-tastings) (nur auf Spanisch, Englisch und Französisch), 4,9★ (515) | 2 Std. 30 Min. | 18 € |
 | [Katamaran zur Isla de Lobos mit Essen und Schnorcheln](/en/cities/fuerteventura/activities/corralejo-lobos-island-catamaran), 4,8★ (1.183) | 4 Std. | 75 € |
 | [Buggy-Safari im Norden ab Corralejo](/en/cities/fuerteventura/activities/corralejo-buggy-safari), 4,6★ (1.558) | 2 Std. 30 Min. | 60 € |
 

@@ -55,8 +55,8 @@ Il Teatro-Museo Dalí di Figueres vende i biglietti online per giorno e fascia o
 
 | Se cerchi… | Opzione | Da |
 | --- | --- | --- |
-| Entrare con guida e senza dipendere dal sito ufficiale | [Teatro-Museo Dalí: visita guidata con biglietto](/en/cities/girona/activities/dali-theatre-museum-figueres-guided-tour), 4,7★ (105) | 31 € |
-| Andarci da Barcellona con il trasporto organizzato | [Girona, Figueres e Cadaqués: escursione di un giorno da Barcellona](/en/cities/girona/activities/girona-figueres-dali-cadaques-from-barcelona), 4,7★ (2.352) | 39 € |
+| Entrare con guida e senza dipendere dal sito ufficiale | [Teatro-Museo Dalí: visita guidata con biglietto](/en/cities/girona/activities/dali-theatre-museum-figueres-guided-tour) (solo in spagnolo, inglese e francese), 4,7★ (105) | 31 € |
+| Andarci da Barcellona con il trasporto organizzato | [Girona, Figueres e Cadaqués: escursione di un giorno da Barcellona](/en/cities/girona/activities/girona-figueres-dali-cadaques-from-barcelona) (solo in spagnolo e inglese), 4,7★ (2.352) | 39 € |
 
 ## 1. Ricontrolla il sito ufficiale
 

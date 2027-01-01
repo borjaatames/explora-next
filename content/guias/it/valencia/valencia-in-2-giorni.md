@@ -49,7 +49,7 @@ imagen_alt: "La Lonja de la Seda di Valencia"
 | [Ingresso all'Oceanogràfic](/en/cities/valencia/activities/oceanografic-valencia-ticket) | 4,7★ (11.540) | 37 € |
 | [Ingresso al Bioparc](/en/cities/valencia/activities/bioparc-valencia-ticket) | 4,8★ (2.988) | 29,5 € |
 | [Giro in catamarano di giorno o al tramonto con bevanda](/en/cities/valencia/activities/valencia-catamaran-sunset-cruise) | 4,0★ (3.360) | 15 € |
-| [Degustazione di birra artigianale e tapas a Ruzafa](/en/cities/valencia/activities/craft-beer-tapas-tasting-ruzafa) | 4,8★ (128) | 28,5 € |
+| [Degustazione di birra artigianale e tapas a Ruzafa](/en/cities/valencia/activities/craft-beer-tapas-tasting-ruzafa) (solo in spagnolo e inglese) | 4,8★ (128) | 28,5 € |
 
 ## Quando andare e come arrivare
 

@@ -57,10 +57,12 @@ faq:
 
 | Si vous cherchez… | Option | À partir de |
 | --- | --- | --- |
-| Une cave sans quitter Logroño | [Logroño: Viña Ijalba winery tour with 3-wine tasting](/en/cities/logrono/activities/logrono-vina-ijalba-winery-tour-3-wine-tasting), 4,7★ (59) | 25 € |
-| Petite cave d'auteur | [Logroño: Arizcuren winery visit](/en/cities/logrono/activities/logrono-arizcuren-winery), 4,8★ (28) | 35 € |
-| Trois caves en une journée, sans conduire | [Rioja: Day Tour of Three Wineries with Tastings](/en/cities/logrono/activities/rioja-day-tour-three-wineries-tastings) | 350 € |
-| Laguardia avec un expert local | [La Rioja: wine tour with a local expert from Laguardia](/en/cities/logrono/activities/laguardia-wine-tour-local-expert), 5,0★ (5) | 375 € |
+| Une cave sans quitter Logroño | [Logroño : visite du domaine Viña Ijalba avec dégustation de 3 vins \*](/en/cities/logrono/activities/logrono-vina-ijalba-winery-tour-3-wine-tasting), 4,7★ (59) | 25 € |
+| Petite cave d'auteur | [Logroño: Arizcuren winery visit \*](/en/cities/logrono/activities/logrono-arizcuren-winery), 4,8★ (28) | 35 € |
+| Trois caves en une journée, sans conduire | [La Rioja : journée dans trois domaines viticoles avec dégustations \*](/en/cities/logrono/activities/rioja-day-tour-three-wineries-tastings) | 350 € |
+| Laguardia avec un expert local | [La Rioja : circuit des vins depuis Laguardia avec un expert local](/en/cities/logrono/activities/laguardia-wine-tour-local-expert), 5,0★ (5) | 375 € |
+
+\* Ces activités sont proposées uniquement en espagnol et anglais.
 
 ## Les trois zones
 

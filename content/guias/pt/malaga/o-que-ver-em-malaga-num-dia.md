@@ -70,13 +70,13 @@ Horário de inverno (de novembro a março). No verão tudo fecha mais tarde e o 
 
 ## O que ver, com critério
 
-**A Alcazaba (1 h 15).** A fortaleza palaciana andaluza mais bem conservada de Espanha: pátios, fontes e jardins em socalcos pela encosta acima. Abre às 9h00 e a essa hora está quase vazia. **Preço oficial: 7 €, ou 10 € com Gibralfaro**, no site [alcazabaygibralfaro.malaga.eu](https://alcazabaygibralfaro.malaga.eu). Se quer que lha expliquem, a [visita guiada à Alcazaba e ao Teatro Romano](/en/cities/malaga/activities/alcazaba-roman-theatre-malaga-guided-tour) custa desde 13 € com a entrada.
+**A Alcazaba (1 h 15).** A fortaleza palaciana andaluza mais bem conservada de Espanha: pátios, fontes e jardins em socalcos pela encosta acima. Abre às 9h00 e a essa hora está quase vazia. **Preço oficial: 7 €, ou 10 € com Gibralfaro**, no site [alcazabaygibralfaro.malaga.eu](https://alcazabaygibralfaro.malaga.eu). Se quer que lha expliquem, a [visita guiada à Alcazaba e ao Teatro Romano](/en/cities/malaga/activities/alcazaba-roman-theatre-malaga-guided-tour) (só em espanhol, inglês e italiano) custa desde 13 € com a entrada.
 
 **Gibralfaro (45 min).** Sobe-se a pé pelo caminho da muralha, uns 20-30 minutos de subida sem sombra, ou no autocarro 35. Lá dentro há pouco para ver; o que se paga é a vista: o porto, a praça de touros, a Malagueta e a baía inteira. Com a entrada conjunta, nem pense duas vezes.
 
 **O Teatro Romano (20 min).** Fica aos pés da Alcazaba e vê-se da calle Alcazabilla. O centro de interpretação é gratuito, abre de terça a sábado das 10h00 às 18h00 e aos domingos até às 16h00, e **fecha às segundas-feiras**.
 
-**A Catedral (1 h).** «La Manquita», a manetinha, porque lhe falta uma torre. **10 € com audioguia**; abre de segunda a sexta das 10h00 às 20h00, aos sábados até às 18h00 e **aos domingos só das 14h00 às 18h00**. As **coberturas não se podem visitar**: estão em obras até ao fim de 2027. Se lhe interessa mais a história do que o interior, o [tour guiado sem filas](/en/cities/malaga/activities/malaga-cathedral-skip-the-line-guided-tour) custa desde 24 €, e o [pack Catedral, Alcazaba e Teatro](/en/cities/malaga/activities/malaga-essentials-cathedral-alcazaba-theatre) junta a manhã inteira com entradas.
+**A Catedral (1 h).** «La Manquita», a manetinha, porque lhe falta uma torre. **10 € com audioguia**; abre de segunda a sexta das 10h00 às 20h00, aos sábados até às 18h00 e **aos domingos só das 14h00 às 18h00**. As **coberturas não se podem visitar**: estão em obras até ao fim de 2027. Se lhe interessa mais a história do que o interior, o [tour guiado sem filas](/en/cities/malaga/activities/malaga-cathedral-skip-the-line-guided-tour) (só em espanhol e inglês) custa desde 24 €, e o [pack Catedral, Alcazaba e Teatro](/en/cities/malaga/activities/malaga-essentials-cathedral-alcazaba-theatre) (só em espanhol e inglês) junta a manhã inteira com entradas.
 
 **O Museu Picasso (1 h 30).** Mais de 200 obras no palácio de Buenavista. **13 €**, grátis para menores de 17 e para todos aos domingos nas duas últimas horas. De novembro a fevereiro abre das 10h00 às 18h00; de março a junho e em setembro e outubro, até às 19h00; em julho e agosto, até às 20h00. Compre o [bilhete com audioguia](/pt/cities/malaga/activities/museu-picasso-malaga-bilhete-audioguia) para uma hora concreta. Se estiver esgotado, explicamos o que fazer em [Museu Picasso: bilhetes esgotados](/pt/guides/malaga/museu-picasso-malaga-bilhetes-esgotados).
 
@@ -94,7 +94,7 @@ Com uma escala de 6-8 horas, faça o roteiro até ao Picasso e volte pelo Muelle
 - **Ruas à volta da plaza de la Merced e da calle Carretería:** tascas de balcão com preços de bairro, a dez minutos do Picasso.
 - **Malagueta, à noite:** espeto de sardinhas num chiringuito (bar de praia). É simples e é o mais malaguenho que vai comer.
 
-Evite as esplanadas com menu plastificado em frente à Catedral e na calle Larios. Mais ideias em [onde comer em Málaga](/pt/guides/malaga/onde-comer-em-malaga) ou, com alguém que o leve, o [tour privado de tapas por Atarazanas](/en/cities/malaga/activities/private-tapas-tour-malaga-atarazanas).
+Evite as esplanadas com menu plastificado em frente à Catedral e na calle Larios. Mais ideias em [onde comer em Málaga](/pt/guides/malaga/onde-comer-em-malaga) ou, com alguém que o leve, o [tour privado de tapas por Atarazanas](/en/cities/malaga/activities/private-tapas-tour-malaga-atarazanas) (só em espanhol e inglês).
 
 ## Erros típicos
 

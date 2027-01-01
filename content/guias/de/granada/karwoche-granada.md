@@ -51,7 +51,7 @@ Granada hat die Karwoche mit der schönsten Kulisse: Die Bruderschaften ziehen v
 | Plan | Dauer | Preis ab |
 | --- | --- | --- |
 | [Alhambra und Generalife: Führung](/en/cities/granada/activities/alhambra-generalife-guided-tour), 4,70★ (24.576) | 3 h | 49 € |
-| [Albaicín und Sacromonte bei Sonnenuntergang](/en/cities/granada/activities/albaicin-sacromonte-sunset-tour), 4,90★ (3.200) | 2 h 30 min | 15 € |
+| [Albaicín und Sacromonte bei Sonnenuntergang](/en/cities/granada/activities/albaicin-sacromonte-sunset-tour) (nur auf Spanisch und Englisch), 4,90★ (3.200) | 2 h 30 min | 15 € |
 | [Granada der vier Kulturen: Privattour](/en/cities/granada/activities/granada-four-cultures-private-walking-tour), 5★ (43) | 2-3 h | 180 € pro Gruppe |
 | [Flamenco in einer Höhle des Sacromonte](/en/cities/granada/activities/flamenco-show-cueva-los-amayas-sacromonte), 4,70★ (1.922) | 1 h | 25 € |
 

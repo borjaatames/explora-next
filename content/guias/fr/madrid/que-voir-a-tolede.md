@@ -98,7 +98,7 @@ L'ordre logique : entrez par Bisagra, montez à Zocodover et à la cathédrale, 
 
 ### 1. Cathédrale primatiale
 
-Gothique du XIIIe siècle et l'église la plus riche d'Espagne : l'ostensoir d'Arfe, le Transparent baroque, la sacristie avec plusieurs Greco (dont *Le Partage de la tunique du Christ*) et la salle capitulaire. C'est la visite la plus longue et celle qui justifie le plus son billet. **12 €** (réduit 8 €, 8-14 ans 6 €). **Du lundi au samedi 10 h-18 h 30 ; dimanche 14 h-18 h 30** ; dernier accès 30 minutes avant. Achetez en ligne sur `catedralprimada.es` pour éviter la file. Pour vraiment la comprendre, la [visite guidée de la cathédrale](/en/cities/madrid/activities/toledo-cathedral-guided-tour) vaut la peine.
+Gothique du XIIIe siècle et l'église la plus riche d'Espagne : l'ostensoir d'Arfe, le Transparent baroque, la sacristie avec plusieurs Greco (dont *Le Partage de la tunique du Christ*) et la salle capitulaire. C'est la visite la plus longue et celle qui justifie le plus son billet. **12 €** (réduit 8 €, 8-14 ans 6 €). **Du lundi au samedi 10 h-18 h 30 ; dimanche 14 h-18 h 30** ; dernier accès 30 minutes avant. Achetez en ligne sur `catedralprimada.es` pour éviter la file. Pour vraiment la comprendre, la [visite guidée de la cathédrale](/en/cities/madrid/activities/toledo-cathedral-guided-tour) (uniquement en espagnol et anglais) vaut la peine.
 
 ### 2. Église Santo Tomé
 

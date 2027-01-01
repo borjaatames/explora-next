@@ -55,10 +55,12 @@ imagen_alt: "La Vila Vella di Tossa de Mar sopra la spiaggia"
 | --- | --- | --- |
 | Calette e grotte in kayak | [Kayak e snorkeling a S'Agaró](/it/cities/girona/activities/costa-brava-kayak-snorkeling-grotte-sagaro), 4,7★ (1.393) | 34 € |
 | Isole Medes | [Barca per le isole Medes da L'Estartit](/it/cities/girona/activities/isole-medes-giro-in-barca-grotte-estartit), 4,6★ (634) | 24 € |
-| Museo Dalí con guida | [Visita guidata al Teatro-Museo Dalí](/en/cities/girona/activities/dali-theatre-museum-figueres-guided-tour), 4,7★ (105) | 31 € |
-| Se dormi a Barcellona | [Girona, Figueres, Dalí e Cadaqués in un giorno](/en/cities/girona/activities/girona-figueres-dali-cadaques-from-barcelona), 4,7★ (2.352) | 39 € |
-| Da Barcellona, gruppo ridotto | [Girona, Pals e Calella de Palafrugell in gruppo ridotto](/en/cities/girona/activities/girona-costa-brava-small-group-hotel-pickup), 4,8★ (2.096) | 98,5 € |
-| Tossa de Mar da Barcellona | [Tossa de Mar e la Costa Brava in giornata](/en/cities/girona/activities/tossa-de-mar-costa-brava-day-trip-from-barcelona), 4,9★ (596) | 39 € |
+| Museo Dalí con guida | [Visita guidata al Teatro-Museo Dalí](/en/cities/girona/activities/dali-theatre-museum-figueres-guided-tour) (solo in spagnolo, inglese e francese), 4,7★ (105) | 31 € |
+| Se dormi a Barcellona | [Girona, Figueres, Dalí e Cadaqués in un giorno \*](/en/cities/girona/activities/girona-figueres-dali-cadaques-from-barcelona), 4,7★ (2.352) | 39 € |
+| Da Barcellona, gruppo ridotto | [Da Barcellona: tour in piccolo gruppo a Girona, Peratallada e Calella de Palafrugell](/en/cities/girona/activities/girona-peratallada-calella-small-group-from-barcelona), 4,9★ (456) | 95 € |
+| Tossa de Mar da Barcellona | [Tossa de Mar e la Costa Brava in giornata \*](/en/cities/girona/activities/tossa-de-mar-costa-brava-day-trip-from-barcelona), 4,9★ (596) | 39 € |
+
+\* Queste attività si svolgono solo in spagnolo e inglese.
 
 Le ultime due partono da Barcellona, non da Girona. Se dormi a Girona, quelle che ti servono sono il kayak, le barche e la visita al Dalí.
 

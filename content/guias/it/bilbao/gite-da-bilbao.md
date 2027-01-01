@@ -39,9 +39,9 @@ actividades:
 
 | Attività | Valutazione | Da |
 | --- | --- | --- |
-| [Gaztelugatxe, Bermeo, Mundaka e Guernica con txakoli](/en/cities/bilbao/activities/gaztelugatxe-bermeo-mundaka-guernica-from-bilbao) | 4,7★ (3.229) | 49 € |
+| [San Juan de Gaztelugatxe e camminata sulla costa basca](/en/cities/bilbao/activities/gaztelugatxe-basque-coast-walk-small-group-from-bilbao) | 4,9★ (258) | 70 € |
 | [San Sebastián, Hondarribia e Getaria](/it/cities/bilbao/activities/san-sebastian-hondarribia-getaria-escursione-da-bilbao) | 4,6★ (1.022) | 35 € |
-| [Biarritz, Saint-Jean-de-Luz e San Sebastián](/en/cities/bilbao/activities/biarritz-saint-jean-de-luz-san-sebastian-from-bilbao) | 4,7★ (898) | 70 € |
+| [Biarritz, Saint-Jean-de-Luz e San Sebastián](/en/cities/bilbao/activities/biarritz-saint-jean-de-luz-san-sebastian-from-bilbao) (solo in spagnolo e inglese) | 4,7★ (898) | 70 € |
 
 La più famosa è **Gaztelugatxe**, ma la costa di Urdaibai e San Sebastián se la giocano alla pari. Scegli in base alla giornata: mare, gastronomia, natura o vino.
 

@@ -124,7 +124,7 @@ Si vous préférez que tout soit organisé, l'excursion à la journée comprend 
 
 **L'après-midi :** redescendez par le quartier des Caballeros ou le quartier juif jusqu'à l'aqueduc et rentrez à Madrid sans vous presser. Ségovie est à environ 1 000 mètres d'altitude : prenez un manteau d'octobre à avril. Plus d'étapes et de temps de visite dans [que voir à Ségovie en une journée](/fr/guides/madrid/que-voir-a-segovie-en-une-journee).
 
-Pour ceux qui ne veulent rien organiser, l'excursion Ávila et Ségovie avec billets inclut les deux enceintes et l'Alcazar dans la même journée ; et pour quelque chose de différent, le [vol en montgolfière au-dessus de Ségovie](/en/cities/madrid/activities/segovia-hot-air-balloon-ride) au lever du soleil, avec petit-déjeuner et cava (à partir de 205 €).
+Pour ceux qui ne veulent rien organiser, l'excursion Ávila et Ségovie avec billets inclut les deux enceintes et l'Alcazar dans la même journée ; et pour quelque chose de différent, le [vol en montgolfière au-dessus de Ségovie](/en/cities/madrid/activities/segovia-hot-air-balloon-ride) (uniquement en espagnol et anglais) au lever du soleil, avec petit-déjeuner et cava (à partir de 205 €).
 
 [actividad: excursion-avila-segovia-con-entradas]
 
@@ -142,7 +142,7 @@ L'hébergement à Madrid, en chambre double de milieu de gamme, est généraleme
 
 ## Variantes
 
-- **Avec 3 jours :** Madrid sur une journée et l'excursion combinée [Ségovie et Tolède en un jour](/en/cities/madrid/activities/toledo-and-segovia-with-alcazar-from-madrid) (à partir de 41 €), en sachant que cela fait environ 12 heures.
+- **Avec 3 jours :** Madrid sur une journée et l'excursion combinée [Ségovie et Tolède en un jour](/en/cities/madrid/activities/toledo-and-segovia-with-alcazar-from-madrid) (uniquement en espagnol et anglais) (à partir de 41 €), en sachant que cela fait environ 12 heures.
 - **Avec des enfants :** Ségovie est la plus gratifiante (l'Alcazar ressemble à un château de conte de fées et il n'y a presque pas de pentes) ; à Tolède, utilisez les escalators de Recaredo et le bus. Plus d'idées dans [Madrid avec des enfants](/fr/guides/madrid/madrid-avec-des-enfants).
 - **S'il pleut :** à Tolède, la cathédrale, Santo Tomé et les synagogues sont couverts ; à Madrid, remplacez le Retiro par le Thyssen (14 €).
 - **Tolède ou Ségovie si vous ne pouvez en faire qu'une ?** Nous l'analysons dans [Tolède ou Ségovie depuis Madrid](/fr/guides/madrid/tolede-ou-segovie-depuis-madrid).

@@ -114,9 +114,9 @@ Plus de détails sur le téléphérique et les permis dans [comment monter au Te
 
 | Excursion | Durée | Prix à partir de |
 | --- | --- | --- |
-| [Randonnée guidée dans la laurisilva d'Anaga](/en/cities/tenerife/activities/anaga-laurel-forest-guided-hike), 4,8★ (269) | 3-6 h selon l'option | 24 € |
+| [Massif d'Anaga : randonnée en boucle dans la forêt de lauriers (12 max.)](/en/cities/tenerife/activities/anaga-mountains-circular-laurel-forest-hike-max-12), 4,8★ (158) | 2 h 30 | 28 € |
 | [Casa del Vino d'El Sauzal avec dégustation](/en/cities/tenerife/activities/tenerife-wine-house-tasting-el-sauzal), 4,6★ (477) | 2 h | 16 € |
-| [Bodegas Monje : visite avec dégustation de vins et de fromages](/en/cities/tenerife/activities/bodegas-monje-winery-tour-wine-cheese), 4,5★ (533) | 2 h | 35 € |
+| [Bodegas Monje : visite avec dégustation de vins et de fromages](/en/cities/tenerife/activities/bodegas-monje-winery-tour-wine-cheese) (uniquement en espagnol et anglais), 4,5★ (533) | 2 h | 35 € |
 | [Loro Parque](/en/cities/tenerife/activities/loro-parque-tickets), 4,8★ (14 827) | Journée complète | 44 € |
 | [Teide avec téléphérique et transfert](/fr/cities/tenerife/activities/teide-excursion-telepherique-transfert), 4,3★ (6 121) | 7 h | 92 € |
 

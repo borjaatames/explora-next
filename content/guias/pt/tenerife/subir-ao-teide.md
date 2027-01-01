@@ -56,9 +56,11 @@ opciones:
 
 | Atividade | Avaliação | Desde |
 | --- | --- | --- |
-| [Excursão ao Teide com teleférico e transfer](/en/cities/tenerife/activities/teide-cable-car-tour-transfer) | 4,3★ (6.121) | 92 € |
-| [Pôr do sol e estrelas no Parque Nacional do Teide](/en/cities/tenerife/activities/teide-sunset-stargazing-tour) | 4,7★ (3.691) | 35 € |
-| [Tour ao Teide, Icod de los Vinos, Garachico e Masca](/en/cities/tenerife/activities/tenerife-teide-masca-icod-garachico-tour) | 4,6★ (3.066) | 58 € |
+| [Excursão ao Teide com teleférico e transfer \*](/en/cities/tenerife/activities/teide-cable-car-tour-transfer) | 4,3★ (6.121) | 92 € |
+| [Pôr do sol e estrelas no Parque Nacional do Teide](/en/cities/tenerife/activities/teide-sunset-stargazing-tour) (só em inglês) | 4,7★ (3.691) | 35 € |
+| [Tour ao Teide, Icod de los Vinos, Garachico e Masca \*](/en/cities/tenerife/activities/tenerife-teide-masca-icod-garachico-tour) | 4,6★ (3.066) | 58 € |
+
+\* Estas atividades fazem-se só em espanhol, inglês, alemão, francês e italiano.
 
 ## O teleférico
 

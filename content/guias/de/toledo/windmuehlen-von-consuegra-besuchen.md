@@ -55,7 +55,7 @@ faq:
 
 | Wenn du … suchst | Option | Ab |
 | --- | --- | --- |
-| Toledo und die Windmühlen, ab Madrid | [From Madrid: Toledo and Don Quixote windmills day trip](/en/cities/toledo/activities/from-madrid-toledo-don-quixote-windmills), 4,9★ (142) | 135 € |
+| Toledo und die Windmühlen, ab Madrid | [Ab Madrid: Tagesausflug nach Toledo und zu den Windmühlen von Don Quijote](/en/cities/toledo/activities/from-madrid-toledo-don-quixote-windmills) (nur auf Spanisch und Englisch), 4,9★ (142) | 135 € |
 
 ## Die Mühlen
 

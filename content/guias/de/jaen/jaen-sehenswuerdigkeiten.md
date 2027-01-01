@@ -57,9 +57,11 @@ faq:
 
 | Wenn du … suchst | Option | Ab |
 | --- | --- | --- |
-| Kathedrale, Judenviertel und arabische Bäder | [Jaén: 3-hour tour of the Cathedral, Jewish quarter and Arab Baths](/en/cities/jaen/activities/jaen-tour-cathedral-jewish-quarter-arab-baths), 4,9★ (282) | 19 € |
-| Eine Ölmühle mit Verkostung | [Jaén: olive oil mill guided tour with tasting](/en/cities/jaen/activities/jaen-olive-oil-mill-tour-tasting), 5,0★ (91) | 14 € |
-| Úbeda und Baeza an einem Tag | [From Jaén: day trip to Úbeda and Baeza](/en/cities/jaen/activities/jaen-day-trip-ubeda-baeza), 5,0★ (1) | 150 € |
+| Kathedrale, Judenviertel und arabische Bäder | [Jaén: dreistündige Führung durch Kathedrale, jüdisches Viertel und Arabische Bäder \*](/en/cities/jaen/activities/jaen-tour-cathedral-jewish-quarter-arab-baths), 4,9★ (282) | 19 € |
+| Eine Ölmühle mit Verkostung | [Jaén: Führung durch eine Ölmühle mit Verkostung](/en/cities/jaen/activities/jaen-olive-oil-mill-tour-tasting) (nur auf Spanisch, Englisch und Französisch), 5,0★ (91) | 14 € |
+| Úbeda und Baeza an einem Tag | [Ab Jaén: Tagesausflug nach Úbeda und Baeza \*](/en/cities/jaen/activities/jaen-day-trip-ubeda-baeza), 5,0★ (1) | 150 € |
+
+\* Diese Aktivitäten gibt es nur auf Spanisch und Englisch.
 
 ## Route für einen Tag
 

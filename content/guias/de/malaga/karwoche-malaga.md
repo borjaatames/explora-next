@@ -49,7 +49,7 @@ In Málaga heißen die Prozessionsaltäre Tronos, wiegen mehrere Tonnen und werd
 
 | Plan | Dauer | Preis ab |
 | --- | --- | --- |
-| [Alcazaba und Römisches Theater: Führung](/en/cities/malaga/activities/alcazaba-roman-theatre-malaga-guided-tour), 4,70★ (7.412) | 1 h 30 min | 13 € |
+| [Alcazaba und Römisches Theater: Führung](/en/cities/malaga/activities/alcazaba-roman-theatre-malaga-guided-tour) (nur auf Spanisch, Englisch und Italienisch), 4,70★ (7.412) | 1 h 30 min | 13 € |
 | [Privates Tuk-Tuk hinauf zum Gibralfaro](/en/cities/malaga/activities/malaga-private-tuk-tuk-tour-gibralfaro) | 1 h | 89 € pro Gruppe |
 | [Caminito del Rey mit Guide ab Málaga](/en/cities/malaga/activities/caminito-del-rey-guided-tour-from-malaga), 4,90★ (19.596) | 7 h | 54 € |
 

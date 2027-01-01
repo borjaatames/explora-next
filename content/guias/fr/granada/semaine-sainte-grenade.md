@@ -51,7 +51,7 @@ Grenade offre à la Semaine sainte son plus beau décor : les confréries descen
 | Activité | Durée | Prix à partir de |
 | --- | --- | --- |
 | [Alhambra et Generalife : visite guidée](/en/cities/granada/activities/alhambra-generalife-guided-tour), 4,70★ (24 576) | 3 h | 49 € |
-| [Albaicín et Sacromonte au coucher du soleil](/en/cities/granada/activities/albaicin-sacromonte-sunset-tour), 4,90★ (3 200) | 2 h 30 min | 15 € |
+| [Albaicín et Sacromonte au coucher du soleil](/en/cities/granada/activities/albaicin-sacromonte-sunset-tour) (uniquement en espagnol et anglais), 4,90★ (3 200) | 2 h 30 min | 15 € |
 | [Grenade des quatre cultures : visite privée](/en/cities/granada/activities/granada-four-cultures-private-walking-tour), 5★ (43) | 2-3 h | 180 € par groupe |
 | [Flamenco dans une grotte du Sacromonte](/en/cities/granada/activities/flamenco-show-cueva-los-amayas-sacromonte), 4,70★ (1 922) | 1 h | 25 € |
 

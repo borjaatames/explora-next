@@ -74,7 +74,7 @@ Das heißt nicht, dass der Reina Sofía schlecht ist — es heißt, dass er **ne
 | --- | --- | --- | --- |
 | Regulärer Eintritt Prado (offizieller Preis) | 15 € | Nur der Prado (7,50 € ermäßigt) | Wer auf eigene Faust geht und auf der Museumswebsite kauft |
 | [Prado: offizielles Ticket](/en/cities/madrid/activities/prado-museum-entry-ticket) | 18 € | Eintritt in den Prado und Buchungsgebühr; ohne Guide oder Audioguide | Wer auf eigene Faust geht und alles an einer Stelle buchen will |
-| [Prado: Führung mit Eintritt](/en/cities/madrid/activities/prado-museum-guided-tour) | 49 € | Offizieller Guide, Eintritt und Einlass ohne Anstehen (1,5–2 Std.) | Erstbesucher, die direkt zum Wesentlichen wollen |
+| [Prado: Führung mit Eintritt](/en/cities/madrid/activities/prado-museum-guided-tour) (nur auf Spanisch, Englisch, Französisch und Italienisch) | 49 € | Offizieller Guide, Eintritt und Einlass ohne Anstehen (1,5–2 Std.) | Erstbesucher, die direkt zum Wesentlichen wollen |
 | Abono Paseo del Arte | 32,80 € | Prado, Thyssen und Reina Sofía | Wer wirklich alle drei besucht |
 | [Art Walk Pass](/en/cities/madrid/activities/art-walk-pass-prado-reina-sofia-thyssen) | 38 € | Je ein Eintritt pro Museum (Thyssen: Dauerausstellung); ein Jahr gültig | Wer alle drei besucht und hier buchen will |
 

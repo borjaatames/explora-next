@@ -55,8 +55,8 @@ Montserrat peut se visiter depuis Barcelone de cinq façons très différentes �
 | [Crémaillère, Vierge noire et cave (CastlExperience)](/en/cities/barcelona/activities/montserrat-rack-railway-winery-castlexperience) (uniquement en espagnol et anglais) | 47 € | 6-10 h | Flexible, en groupe | Ceux qui veulent la journée complète la plus économique |
 | [Montserrat et la crypte de Gaudí à la Colonia Güell : excursion privée avec prise en charge à l'hôtel](/fr/cities/barcelona/activities/montserrat-crypte-gaudi-colonia-guell-visite-privee) | 286 € | 7 h | Excursion privée en voiture avec guide et prise en charge devant votre hôtel | La crypte de Gaudí à la Colonia Güell avec entrée coupe-file |
 | [Masia du Bages avec déjeuner et accord mets-vins](/en/cities/barcelona/activities/montserrat-bages-farmhouse-lunch-and-wine) (uniquement en espagnol et anglais) | 109 € | 9 h | Premium, en groupe | Ceux qui veulent y ajouter une expérience gastronomique de qualité |
-| [Séance photo Montserrat Signature](/en/cities/barcelona/activities/montserrat-signature-photoshoot) | 180 € | 1 h | Privée, photographique | Ceux qui cherchent des photos professionnelles, pas une visite guidée |
-| [Visite privée avec prise en charge à l'hôtel](/en/cities/barcelona/activities/montserrat-private-tour-hotel-pickup) | 838 € | 5 h | Privée, uniquement votre groupe | Ceux qui veulent un véhicule et un guide exclusifs, sans partager avec personne |
+| [Séance photo Montserrat Signature](/en/cities/barcelona/activities/montserrat-signature-photoshoot) (uniquement en espagnol et anglais) | 180 € | 1 h | Privée, photographique | Ceux qui cherchent des photos professionnelles, pas une visite guidée |
+| [Montserrat : excursion privée d’une demi-journée depuis Barcelone avec prise en charge](/en/cities/barcelona/activities/montserrat-private-half-day-trip-from-barcelona) | 700 € | 5 h 30 | Privée, uniquement votre groupe | Ceux qui veulent un véhicule et un guide exclusifs, sans partager avec personne |
 
 ## Comment choisir en 30 secondes
 
@@ -64,7 +64,7 @@ Montserrat peut se visiter depuis Barcelone de cinq façons très différentes �
 - **Budget serré :** fait curieux, l'option journée complète (47 €, 6-10 heures) revient moins cher que la demi-journée — elle vaut le coup si vous avez du temps devant vous.
 - **Vous voulez une expérience gastronomique de qualité :** masia du Bages avec accord mets-vins (109 €), avec un déjeuner en 3 plats sélectionné par un sommelier.
 - **Vous cherchez des photos professionnelles, pas une visite guidée :** séance Signature (180 €), avec 30 photos numériques retouchées.
-- **Vous voulez y aller sans partager le groupe avec personne :** visite privée avec prise en charge à l'hôtel (838 € par groupe), véhicule et guide exclusifs.
+- **Vous voulez y aller sans partager le groupe avec personne :** visite privée avec prise en charge à l'hôtel (700 € pour 2 personnes), véhicule et guide exclusifs.
 
 ## Ce qu'il faut savoir avant d'y aller
 

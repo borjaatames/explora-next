@@ -56,7 +56,7 @@ faq:
 | Se cerchi… | Opzione | Da |
 | --- | --- | --- |
 | Arrivare in barca da Huelva | [Huelva: gita in barca al Muelle de las Carabelas](/it/cities/huelva/activities/huelva-barca-muelle-de-las-carabelas) | 45 € |
-| Vedere prima la città con guida | [Huelva: 2-hour private walking tour with a local guide](/en/cities/huelva/activities/hola-huelva-private-walking-tour-local-guide) | 149 € |
+| Vedere prima la città con guida | [Huelva: tour privato a piedi di 2 ore con guida locale](/en/cities/huelva/activities/hola-huelva-private-walking-tour-local-guide) (solo in spagnolo e inglese) | 149 € |
 | Un altro giro in barca, tra le paludi | [Huelva: barca privata sulla ría e nelle paludi dell'Odiel](/it/cities/huelva/activities/huelva-barca-privata-ria-paludi-odiel) | 480 € |
 
 ## Prezzi

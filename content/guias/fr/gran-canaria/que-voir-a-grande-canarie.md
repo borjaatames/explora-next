@@ -56,10 +56,12 @@ imagen_alt: "La place Santa Ana à Vegueta, Las Palmas de Gran Canaria"
 | --- | --- | --- |
 | [Buggy tout-terrain dans les ravins du sud](/fr/cities/gran-canaria/activities/gran-canaria-excursion-buggy-tout-terrain-ravins) | 4,8★ (3 728) | 75 € |
 | [Catamaran pour voir dauphins et baleines avec snorkeling](/en/cities/gran-canaria/activities/gran-canaria-dolphin-catamaran-snorkeling) | 4,4★ (6 154) | 38 € |
-| [Coucher de soleil dans les sommets et observation des étoiles](/en/cities/gran-canaria/activities/gran-canaria-sunset-stargazing-tour) | 4,8★ (302) | 45 € |
-| [Excursion d'une journée depuis Las Palmas : Guayadeque, Maspalomas et Mogán](/en/cities/gran-canaria/activities/gran-canaria-day-tour-from-las-palmas) | 4,6★ (716) | 48 € |
+| [Coucher de soleil dans les sommets et observation des étoiles \*](/en/cities/gran-canaria/activities/gran-canaria-sunset-stargazing-tour) | 4,8★ (302) | 45 € |
+| [Excursion d'une journée depuis Las Palmas : Guayadeque, Maspalomas et Mogán](/en/cities/gran-canaria/activities/gran-canaria-day-tour-from-las-palmas) (uniquement en espagnol et anglais) | 4,6★ (716) | 48 € |
 | [Balade à dos de dromadaire dans les dunes de Maspalomas](/en/cities/gran-canaria/activities/maspalomas-dunes-camel-ride) | 4,5★ (5 263) | 18 € |
-| [Jeep safari dans les vallées, barrages et villages du sud](/en/cities/gran-canaria/activities/southern-gran-canaria-jeep-safari) | 4,5★ (1 443) | 69 € |
+| [Jeep safari dans les vallées, barrages et villages du sud](/en/cities/gran-canaria/activities/southern-gran-canaria-jeep-safari) (uniquement en espagnol, anglais, allemand et italien) | 4,5★ (1 443) | 69 € |
+
+\* Ces activités sont proposées uniquement en anglais.
 
 ## Combien de jours
 
@@ -90,7 +92,7 @@ Un autre monde. Le **Roque Nublo**, monolithe de 80 mètres à plus de 1 800 m d
 
 **Maspalomas, Playa del Inglés et Meloneras** pour le soleil et la plage ; **Puerto de Mogán** pour le calme et le charme ; **Las Palmas** pour la ville, la gastronomie et le nord ; des maisons rurales à Tejeda ou Artenara pour dormir sous les étoiles.
 
-**Papas arrugadas au mojo**, **fromage de flor de Guía**, **sancocho**, **gofio**, **bienmesabe** de Tejeda, **rhum d'Arucas** (on peut [visiter la distillerie Arehucas](/en/cities/gran-canaria/activities/arehucas-rum-distillery-tour-tasting)) et vins du Monte Lentiscal.
+**Papas arrugadas au mojo**, **fromage de flor de Guía**, **sancocho**, **gofio**, **bienmesabe** de Tejeda, **rhum d'Arucas** (on peut [visiter la distillerie Arehucas](/en/cities/gran-canaria/activities/arehucas-rum-distillery-tour-tasting) (uniquement en espagnol, anglais et allemand)) et vins du Monte Lentiscal.
 
 ## Erreurs fréquentes
 

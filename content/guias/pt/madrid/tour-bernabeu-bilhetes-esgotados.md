@@ -71,7 +71,7 @@ O renovado Santiago Bernabéu é uma das visitas mais procuradas de Madrid, e em
 | Comprar no local | Bilheteira do estádio | 40 € |
 | Entrada gratuita | Não há tour gratuito | — |
 | O bilhete, sem guia | [Bilhete oficial do Tour Bernabéu](/en/cities/madrid/activities/bernabeu-entry-ticket), 4,5★ (23 468) | 37 € |
-| Um guia e cancelamento gratuito | [Visita guiada com guia especialista](/en/cities/madrid/activities/bernabeu-guided-tour), 4,1★ (1532) | 58 € |
+| Um guia e cancelamento gratuito | [Visita guiada com guia especialista](/en/cities/madrid/activities/bernabeu-guided-tour) (só em espanhol e inglês), 4,1★ (1532) | 58 € |
 | Outro estádio de Madrid | [Tour do Riyadh Air Metropolitano](/en/cities/madrid/activities/wanda-metropolitano-atletico-tour), 4,7★ (2188) | 25 € |
 | O Bernabéu por fora | [Tuk-tuk privado: Bernabéu e Milla de Oro](/pt/cities/madrid/activities/madrid-tuk-tuk-privado-bernabeu-milha-de-ouro) | 79 € por tuk-tuk |
 

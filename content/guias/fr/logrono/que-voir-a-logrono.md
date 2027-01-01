@@ -57,10 +57,12 @@ faq:
 
 | Si vous cherchez… | Option | À partir de |
 | --- | --- | --- |
-| Des pinchos avec quelqu'un d'ici | [Logroño: pintxos and tapas tour with drinks](/en/cities/logrono/activities/logrono-pintxos-tapas-tour-drinks) | 125 € |
-| Une cave en ville | [Logroño: Viña Ijalba winery tour with 3-wine tasting](/en/cities/logrono/activities/logrono-vina-ijalba-winery-tour-3-wine-tasting), 4,7★ (59) | 25 € |
-| Un chai souterrain du XVIe siècle | [Logroño: secret 16th-century winery with lunch and transfer](/en/cities/logrono/activities/logrono-secret-16th-century-winery-lunch) | 325.19 € |
-| Trois caves en une journée | [Rioja: Day Tour of Three Wineries with Tastings](/en/cities/logrono/activities/rioja-day-tour-three-wineries-tastings) | 350 € |
+| Des pinchos avec quelqu'un d'ici | [Logroño : tournée de pintxos et tapas avec boissons](/en/cities/logrono/activities/logrono-pintxos-tapas-tour-drinks) | 125 € |
+| Une cave en ville | [Logroño : visite du domaine Viña Ijalba avec dégustation de 3 vins \*](/en/cities/logrono/activities/logrono-vina-ijalba-winery-tour-3-wine-tasting), 4,7★ (59) | 25 € |
+| Un chai souterrain du XVIe siècle | [Logroño : cave secrète du XVIe siècle avec déjeuner et transfert](/en/cities/logrono/activities/logrono-secret-16th-century-winery-lunch) (uniquement en espagnol, anglais et italien) | 325.19 € |
+| Trois caves en une journée | [La Rioja : journée dans trois domaines viticoles avec dégustations \*](/en/cities/logrono/activities/rioja-day-tour-three-wineries-tastings) | 350 € |
+
+\* Ces activités sont proposées uniquement en espagnol et anglais.
 
 ## Itinéraire à pied
 

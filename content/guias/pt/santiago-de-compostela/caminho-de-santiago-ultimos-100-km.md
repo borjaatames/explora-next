@@ -39,9 +39,9 @@ actividades:
 
 | Atividade | Avaliação | Desde |
 | --- | --- | --- |
-| [Tour a pé pelo centro histórico com guia oficial](/en/cities/santiago-de-compostela/activities/santiago-old-town-walking-tour) | 4,8★ (356) | 10 € |
-| [Tour pela catedral e pelo museu sem filas](/en/cities/santiago-de-compostela/activities/santiago-cathedral-museum-guided-tour) | 4,7★ (2.454) | 25 € |
-| [Finisterra, Muxía e a Costa da Morte](/en/cities/santiago-de-compostela/activities/finisterre-muxia-costa-da-morte-day-trip) | 4,7★ (2.372) | 52 € |
+| [Tour a pé pelo centro histórico com guia oficial](/en/cities/santiago-de-compostela/activities/santiago-old-town-walking-tour) (só em espanhol e inglês) | 4,8★ (356) | 10 € |
+| [Visita guiada à catedral e ao museu sem filas](/en/cities/santiago-de-compostela/activities/santiago-cathedral-museum-skip-line-tour) | 4,7★ (569) | 23 € |
+| [Finisterra, Muxía e a Costa da Morte](/en/cities/santiago-de-compostela/activities/finisterre-muxia-costa-da-morte-day-trip) (só em espanhol e inglês) | 4,7★ (2.372) | 52 € |
 
 A chave: escolha bem o ponto de partida consoante a rota, leve a **credencial** carimbada e desfrute do Caminho como aquilo que é —uma experiência, não uma corrida—.
 

@@ -63,8 +63,8 @@ Le Park Güell vend ses billets avec horaire et avec une jauge fixe de **700 per
 | --- | --- | --- |
 | Uniquement l'entrée | [Billet coupe-file pour la zone monumentale](/en/cities/barcelona/activities/park-guell-admission-ticket), 4,4★ (81 572) | 21,5 € |
 | Entrée et maison de Gaudí | [Park Güell + Casa Museu Gaudí](/en/cities/barcelona/activities/park-guell-and-gaudi-house-museum-ticket), 4,5★ (7 565) | 28 € |
-| Avec un guide à l'intérieur | [Visite de la Sagrada Família et du Park Güell](/en/cities/barcelona/activities/sagrada-familia-and-park-guell-guided-tour), 4,8★ (6 776) | 104 € |
-| Barcelone en une journée | [Sagrada Família, Park Güell et centre](/en/cities/barcelona/activities/barcelona-in-one-day-sagrada-familia-park-guell), 4,9★ (15 762) | 109 € |
+| Avec un guide à l'intérieur | [Visite de la Sagrada Família et du Park Güell](/en/cities/barcelona/activities/sagrada-familia-and-park-guell-guided-tour) (uniquement en espagnol et anglais), 4,8★ (6 776) | 104 € |
+| Barcelone en une journée | [Sagrada Família, Park Güell et centre](/en/cities/barcelona/activities/barcelona-in-one-day-sagrada-familia-park-guell) (uniquement en espagnol et anglais), 4,9★ (15 762) | 109 € |
 
 ## 1. Retournez sur le site officiel (et voici comment)
 
